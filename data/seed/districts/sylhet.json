@@ -1,0 +1,782 @@
+{
+  "district": {
+    "slug": "sylhet",
+    "name": {
+      "en": "Sylhet",
+      "bn": "সিলেট"
+    },
+    "division": "sylhet",
+    "tier": "flagship",
+    "tagline": {
+      "en": "Misty tea hills, freshwater swamp forests, and stone-filled border rivers",
+      "bn": "কুয়াশাচ্ছন্ন চা বাগান, মিঠাপানির জলাবন ও পাথুরে নদীর দেশ"
+    },
+    "knownFor": [
+      {
+        "en": "Rolling tea gardens",
+        "bn": "সবুজ চা বাগান"
+      },
+      {
+        "en": "Ratargul freshwater swamp forest",
+        "bn": "রাতারগুল মিঠাপানির জলাবন"
+      },
+      {
+        "en": "Jaflong and Bisnakandi stone rivers",
+        "bn": "জাফলং ও বিছনাকান্দির পাথুরে নদী"
+      },
+      {
+        "en": "Satkora citrus cuisine and tea culture",
+        "bn": "সাতকড়া রান্না ও চায়ের ঐতিহ্য"
+      }
+    ],
+    "distanceFromDhakaKm": 245,
+    "coordinates": {
+      "lat": 24.8949,
+      "lng": 91.8687
+    },
+    "heroMedia": {
+      "url": "/images/seed/sylhet-hero.webp",
+      "alt": {
+        "en": "Terraced green tea estates in Sylhet under morning mist",
+        "bn": "ভোরের কুয়াশায় ঘেরা সিলেটের সবুজ চা বাগান"
+      },
+      "credit": "64 Places Editorial Team",
+      "license": "own",
+      "width": 1600,
+      "height": 1067
+    },
+    "introStory": {
+      "en": "Set along the Surma Valley in northeastern Bangladesh, Sylhet blends lush tea estates, monsoon-fed haor wetlands, and clear Himalayan-runoff rivers with centuries of Sufi heritage and Manipuri craft traditions.",
+      "bn": "বাংলাদেশের উত্তর-পূর্বাঞ্চলে সুরমা উপত্যকা জুড়ে অবস্থিত সিলেট। সবুজ চা বাগান, বর্ষার জলাবন ও পাহাড়ি ঢলের স্বচ্ছ নদীর পাশাপাশি এখানে রয়েছে শতবর্ষী আধ্যাত্মিক ঐতিহ্য ও মণিপুরী কারুশিল্পের মেলবন্ধন।"
+    },
+    "bestMonths": [10, 11, 12, 1, 2, 3],
+    "climateSummary": {
+      "en": "Cool, clear weather from October to March is ideal for tea gardens and hill views; June to September brings heavy monsoon rains that submerge Ratargul and swell border waterfalls.",
+      "bn": "অক্টোবর থেকে মার্চ পর্যন্ত আবহাওয়া শীতল ও মনোরম থাকে, যা চা বাগান ও পাহাড় দেখার সেরা সময়। জুন থেকে সেপ্টেম্বরের ভারী বর্ষায় রাতারগুল জলমগ্ন হয় এবং ঝর্ণাগুলো প্রাণ ফিরে পায়।"
+    },
+    "foreignVisitorInfo": {
+      "permitRequired": false,
+      "permitDetails": {
+        "en": "No special travel permit is required for Sylhet district, though passports are recommended near border checkpoints such as Jaflong Zero Point.",
+        "bn": "সিলেট জেলায় ভ্রমণের জন্য আলাদা কোনো পারমিট লাগে না; তবে জাফলং জিরো পয়েন্টের মতো সীমান্ত এলাকার কাছে পাসপোর্ট সাথে রাখা ভালো।"
+      },
+      "atmAndCashNote": {
+        "en": "ATMs and card payments are widely available in Zindabazar and Amberkhana, while rural boat ghats, CNGs, and roadside stalls require Bangladeshi Taka in small notes.",
+        "bn": "জিন্দাবাজার ও আম্বরখানায় পর্যাপ্ত এটিএম ও কার্ড সুবিধা রয়েছে; তবে গ্রামীণ নৌঘাট, সিএনজি ও পথের পাশের দোকানের জন্য নগদ খুচরা টাকা সাথে রাখুন।"
+      },
+      "networkCoverage": {
+        "en": "Reliable 4G coverage across Sylhet city and highways; signal drops intermittently inside Ratargul and along remote border riverbanks.",
+        "bn": "সিলেট শহর ও মহাসড়কে ভালো ৪জি নেটওয়ার্ক থাকে; রাতারগুলের ভেতরে ও সীমান্তবর্তী নদীর পাড়ে মাঝে মাঝে সিগন্যাল দুর্বল হতে পারে।"
+      },
+      "etiquetteAndSafety": {
+        "en": "Dress modestly when visiting Hazrat Shahjalal and Shah Paran shrines. Use licensed boats and lifejackets at Ratargul and Bisnakandi during high monsoon currents.",
+        "bn": "হযরত শাহজালাল ও শাহপরান (রহ.) মাজারে শালীন পোশাক পরুন। বর্ষায় রাতারগুল ও বিছনাকান্দিতে অনুমোদিত নৌকা ও লাইফজ্যাকেট ব্যবহার করুন।"
+      },
+      "touristPoliceContact": "+8801320160000"
+    },
+    "nearbyDistrictSlugs": ["moulvibazar", "sunamganj", "habiganj"],
+    "updatedAt": "2026-12-01",
+    "searchAliases": ["sylhet", "সিলেট", "silet", "surma valley", "tea capital"]
+  },
+  "places": [
+    {
+      "slug": "ratargul-swamp-forest",
+      "districtSlug": "sylhet",
+      "name": {
+        "en": "Ratargul Swamp Forest",
+        "bn": "রাতারগুল জলাবন"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 25.0017,
+        "lng": 91.9333
+      },
+      "story": {
+        "en": "One of the few freshwater swamp forests in Bangladesh, where hijol and koroch trees stand submerged in clear water during the monsoon and visitors glide silently beneath the canopy in wooden dinghy boats.",
+        "bn": "বাংলাদেশের হাতেগোনা মিঠাপানির জলাবনগুলোর একটি রাতারগুল। বর্ষাকালে হিজল ও করচ গাছের গুঁড়ি স্বচ্ছ জলে ডুবে থাকে এবং কাঠের ডিঙি নৌকায় করে ছায়াঘেরা বনের ভেতর দিয়ে ভ্রমণ করা যায়।"
+      },
+      "entryFeeBdt": {
+        "min": 50,
+        "max": 200
+      },
+      "openingHours": {
+        "en": "7:00 AM - 5:00 PM daily",
+        "bn": "প্রতিদিন সকাল ৭:০০টা - বিকাল ৫:০০টা"
+      },
+      "bestMonths": [7, 8, 9, 10, 11],
+      "unescoFlag": false,
+      "safetyNote": {
+        "en": "Hire Forest Department-registered boats at Motorghat or Chourongi Ghat and avoid swimming in deep channels.",
+        "bn": "মোটরঘাট বা চৌরঙ্গী ঘাট থেকে বন বিভাগের নিবন্ধিত নৌকা নিন এবং গভীর খালে সাঁতার কাটবেন না।"
+      },
+      "media": [
+        {
+          "url": "/images/seed/sylhet-ratargul.webp",
+          "alt": {
+            "en": "Wooden boat drifting between flooded trees in Ratargul Swamp Forest",
+            "bn": "রাতারগুল জলাবনের পানিতে ভাসা গাছের সারির ভেতর কাঠের নৌকা"
+          },
+          "credit": "64 Places Editorial Team",
+          "license": "own",
+          "width": 1600,
+          "height": 1067
+        }
+      ],
+      "updatedAt": "2026-12-01",
+      "searchAliases": ["ratargul", "রাতারগুল", "swamp forest", "motorghat"]
+    },
+    {
+      "slug": "jaflong",
+      "districtSlug": "sylhet",
+      "name": {
+        "en": "Jaflong",
+        "bn": "জাফলং"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 25.1636,
+        "lng": 92.0176
+      },
+      "story": {
+        "en": "Where the Piyain River pours down from the Meghalaya hills, leaving smooth river stones, hanging bridges in the distance, and vibrant Khasi villages nestled among betel-nut groves.",
+        "bn": "মেঘালয়ের পাহাড় থেকে নেমে আসা পিয়াইন নদীর স্বচ্ছ জলে ভেসে থাকা পাথর, দূরের ঝুলন্ত সেতু এবং সুপারি বাগানের মাঝে খাসিয়া পুঞ্জি নিয়ে জাফলং এক অনন্য প্রাকৃতিক গন্তব্য।"
+      },
+      "entryFeeBdt": {
+        "min": 20,
+        "max": 50
+      },
+      "openingHours": {
+        "en": "6:00 AM - 6:00 PM daily",
+        "bn": "প্রতিদিন সকাল ৬:০০টা - সন্ধ্যা ৬:০০টা"
+      },
+      "bestMonths": [10, 11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "safetyNote": {
+        "en": "Do not cross the marked river boundary near Zero Point and watch for sudden water surges after upstream rain.",
+        "bn": "জিরো পয়েন্টের চিহ্নিত সীমানা অতিক্রম করবেন না এবং উজানে বৃষ্টি হলে নদীর আকস্মিক স্রোতের বিষয়ে সতর্ক থাকুন।"
+      },
+      "media": [
+        {
+          "url": "/images/seed/sylhet-jaflong.webp",
+          "alt": {
+            "en": "Clear Piyain River stones with Meghalaya hills in the background at Jaflong",
+            "bn": "জাফলংয়ে মেঘালয় পাহাড়ের পাদদেশে পিয়াইন নদীর স্বচ্ছ জল ও পাথর"
+          },
+          "credit": "64 Places Editorial Team",
+          "license": "own",
+          "width": 1600,
+          "height": 1067
+        }
+      ],
+      "updatedAt": "2026-12-01",
+      "searchAliases": ["jaflong", "জাফলং", "piyain river", "zero point", "khasia punji"]
+    },
+    {
+      "slug": "bisnakandi",
+      "districtSlug": "sylhet",
+      "name": {
+        "en": "Bisnakandi",
+        "bn": "বিছনাকান্দি"
+      },
+      "category": "hill",
+      "coordinates": {
+        "lat": 25.1684,
+        "lng": 91.8742
+      },
+      "story": {
+        "en": "A dramatic meeting point of terraced mountain ridges and shallow rocky streams in Gowainghat, reached via an atmospheric boat ride from Hadarpar.",
+        "bn": "গোয়াইনঘাটের হাদারপার থেকে নৌপথে পৌঁছানো যায় বিছনাকান্দিতে, যেখানে ধাপে ধাপে নামা পাহাড় ও অগভীর পাথুরে স্রোত একসাথে মিলেছে।"
+      },
+      "entryFeeBdt": {
+        "min": 0,
+        "max": 50
+      },
+      "openingHours": {
+        "en": "7:00 AM - 5:00 PM daily",
+        "bn": "প্রতিদিন সকাল ৭:০০টা - বিকাল ৫:০০টা"
+      },
+      "bestMonths": [6, 7, 8, 9, 10, 11],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/seed/sylhet-bisnakandi.webp",
+          "alt": {
+            "en": "Shallow rocky stream meeting mist-covered hills at Bisnakandi",
+            "bn": "বিছনাকান্দিতে পাথুরে স্রোতধারা ও মেঘে ঢাকা পাহাড়ের সারি"
+          },
+          "credit": "64 Places Editorial Team",
+          "license": "own",
+          "width": 1600,
+          "height": 1067
+        }
+      ],
+      "updatedAt": "2026-12-01",
+      "searchAliases": ["bisnakandi", "bichnakandi", "বিছনাকান্দি", "hadarpar"]
+    }
+  ],
+  "foods": [
+    {
+      "slug": "satkora-beef",
+      "districtSlug": "sylhet",
+      "name": {
+        "en": "Satkora Beef (Gorur Mangsho)",
+        "bn": "সাতকড়া দিয়ে গরুর মাংস"
+      },
+      "description": {
+        "en": "Sylhet's signature slow-simmered beef curry fragrant with wild citrus (satkora) rind, balancing deep spice warmth with bright aromatic tartness.",
+        "bn": "বুনো লেবুজাতীয় ফল সাতকড়ার সুগন্ধি খোসা দিয়ে ধীর আঁচে রান্না করা সিলেটের ঐতিহ্যবাহী গরুর মাংস, যাতে মসলার স্বাদের সাথে টক-সুগন্ধের চমৎকার ভারসাম্য থাকে।"
+      },
+      "priceRangeBdt": {
+        "min": 250,
+        "max": 550
+      },
+      "seasonality": {
+        "en": "Served year-round; fresh green satkora peaks in autumn and winter.",
+        "bn": "সারা বছরই পাওয়া যায়; তবে শরৎ ও শীতে তাজা সাতকড়ার স্বাদ সবচেয়ে ভালো থাকে।"
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Panshi Restaurant",
+            "bn": "পানসি রেস্টুরেন্ট"
+          },
+          "area": {
+            "en": "Zindabazar, Sylhet",
+            "bn": "জিন্দাবাজার, সিলেট"
+          },
+          "note": {
+            "en": "Popular local staple for Sylheti rice platters and satkora dishes.",
+            "bn": "সিলেটি ভাত ও সাতকড়া পদের জন্য পরিচিত স্থানীয় রেস্টুরেন্ট।"
+          }
+        },
+        {
+          "name": {
+            "en": "Pach Bhai Restaurant",
+            "bn": "পাঁচ ভাই রেস্টুরেন্ট"
+          },
+          "area": {
+            "en": "Jallarpar Road, Zindabazar",
+            "bn": "জল্লারপাড় রোড, জিন্দাবাজার"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/seed/sylhet-satkora-beef.webp",
+        "alt": {
+          "en": "Bowl of Sylheti satkora beef curry served with steamed rice",
+          "bn": "গরম ভাতের সাথে পরিবেশিত সিলেটের ঐতিহ্যবাহী সাতকড়া গরুর মাংস"
+        },
+        "credit": "64 Places Editorial Team",
+        "license": "own",
+        "width": 1200,
+        "height": 900
+      },
+      "updatedAt": "2026-12-01",
+      "searchAliases": ["satkora", "সাতকড়া", "satkora beef", "sylheti curry"]
+    },
+    {
+      "slug": "seven-layer-tea",
+      "districtSlug": "sylhet",
+      "name": {
+        "en": "Seven-Layer Tea (Sat Ronger Cha)",
+        "bn": "সাত রঙের চা"
+      },
+      "description": {
+        "en": "An iconic Greater Sylhet tea-belt creation layering distinct densities of spiced black tea, green tea, lemon, and condensed milk in a single glass without mixing.",
+        "bn": "বৃহত্তর সিলেটের চা বলয়ের বিখ্যাত সৃষ্টি সাত রঙের চা, যেখানে মসলা চা, গ্রিন টি, লেবু ও কনডেন্সড মিল্কের সাতটি আলাদা স্তর এক গ্লাসে না মিশে ভেসে থাকে।"
+      },
+      "priceRangeBdt": {
+        "min": 70,
+        "max": 120
+      },
+      "seasonality": {
+        "en": "Available daily year-round, especially refreshing on cool evenings.",
+        "bn": "সারা বছরই প্রতিদিন পাওয়া যায়; শীতল সন্ধ্যায় পান করার জন্য দারুণ।"
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Lakkatura Tea Garden Gate Stalls",
+            "bn": "লাক্কাতুরা চা বাগান ফটকের চায়ের দোকান"
+          },
+          "area": {
+            "en": "Airport Road, Sylhet",
+            "bn": "এয়ারপোর্ট রোড, সিলেট"
+          },
+          "note": {
+            "en": "Conveniently located in Sylhet city; the original cabin recipe hails from neighboring Sreemangal.",
+            "bn": "সিলেট শহরে সহজেই পাওয়া যায়; মূল উদ্ভাবন পাশের শ্রীমঙ্গল চা অঞ্চলে।"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/seed/sylhet-seven-layer-tea.webp",
+        "alt": {
+          "en": "Clear glass showing seven distinct color layers of Sylhet tea",
+          "bn": "স্বচ্ছ গ্লাসে সাতটি আলাদা স্তরের সাত রঙের চা"
+        },
+        "credit": "64 Places Editorial Team",
+        "license": "own",
+        "width": 1200,
+        "height": 900
+      },
+      "updatedAt": "2026-12-01",
+      "searchAliases": ["7 layer tea", "seven layer tea", "sat ronger cha", "সাত রঙের চা"]
+    }
+  ],
+  "products": [
+    {
+      "slug": "sylhet-orthodox-tea",
+      "districtSlug": "sylhet",
+      "name": {
+        "en": "Sylhet Estate Orthodox Tea",
+        "bn": "সিলেটের বাগানের অর্থোডক্স চা"
+      },
+      "giCertified": false,
+      "craftStory": {
+        "en": "Grown on gently sloping red-soil hillocks established in the 19th century around Malnicherra and Lakkatura, whole-leaf Sylhet teas deliver brisk malty aroma and bright copper liquor.",
+        "bn": "উনিশ শতকে গড়ে ওঠা মালনীছড়া ও লাক্কাতুরার লাল মাটির টিলায় উৎপাদিত সিলেটের পূর্ণ-পাতার চা তার তাজা সুবাস ও উজ্জ্বল রঙের জন্য সুপরিচিত।"
+      },
+      "whereToBuy": {
+        "en": "Tea Board outlets and specialty tea shops along Amberkhana and Zindabazar",
+        "bn": "আম্বরখানা ও জিন্দাবাজারের বিশেষায়িত চায়ের দোকান ও টি বোর্ড বিক্রয়কেন্দ্র"
+      },
+      "priceRangeBdt": {
+        "min": 250,
+        "max": 1200
+      },
+      "media": {
+        "url": "/images/seed/sylhet-tea-leaves.webp",
+        "alt": {
+          "en": "Freshly plucked green tea leaves in a woven basket in Sylhet",
+          "bn": "সিলেটের চা বাগানে বেতের ঝুড়িতে তোলা তাজা চা পাতা"
+        },
+        "credit": "64 Places Editorial Team",
+        "license": "own",
+        "width": 1200,
+        "height": 900
+      },
+      "updatedAt": "2026-12-01",
+      "searchAliases": ["sylhet tea", "malnicherra", "lakkatura", "সিলেটের চা"]
+    },
+    {
+      "slug": "sylhet-shital-pati",
+      "districtSlug": "sylhet",
+      "name": {
+        "en": "Sylhet Shital Pati (Cool Cane Mat)",
+        "bn": "সিলেটের শীতল পাটি"
+      },
+      "giCertified": false,
+      "giRegistrationNote": {
+        "en": "Traditional art of Shital Pati weaving of Sylhet is inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity.",
+        "bn": "সিলেটের ঐতিহ্যবাহী শীতল পাটি বুনন শিল্প ইউনেস্কোর বিশ্ব সাংস্কৃতিক ঐতিহ্যের তালিকায় অন্তর্ভুক্ত।"
+      },
+      "craftStory": {
+        "en": "Handwoven by skilled Patikar artisans from split murta cane strips soaked for suppleness, producing naturally cooling mats patterned with floral and geometric motifs.",
+        "bn": "মুর্তা বেতের চিকন ফালি দিয়ে পাটিকর কারিগরদের হাতে বোনা শীতল পাটি গরমে আরামদায়ক ও নান্দনিক নকশায় সমৃদ্ধ।"
+      },
+      "whereToBuy": {
+        "en": "Balaganj artisan cooperatives and heritage craft stores in Sylhet city",
+        "bn": "বালাগঞ্জের কারিগর সমবায় ও সিলেট শহরের ঐতিহ্যবাহী হস্তশিল্প বিপণি"
+      },
+      "priceRangeBdt": {
+        "min": 800,
+        "max": 4500
+      },
+      "media": {
+        "url": "/images/seed/sylhet-shital-pati.webp",
+        "alt": {
+          "en": "Handwoven geometric patterned Shital Pati mat from Sylhet",
+          "bn": "সিলেটের হাতে বোনা নকশাদার শীতল পাটি"
+        },
+        "credit": "64 Places Editorial Team",
+        "license": "own",
+        "width": 1200,
+        "height": 900
+      },
+      "updatedAt": "2026-12-01",
+      "searchAliases": ["shital pati", "শীতল পাটি", "murta cane", "sylhet craft"]
+    }
+  ],
+  "routes": [
+    {
+      "id": "dhaka-to-sylhet-train",
+      "districtSlug": "sylhet",
+      "origin": "dhaka",
+      "summaryMode": "train",
+      "easiestBadge": true,
+      "totalDistanceKm": 245,
+      "totalDurationMin": {
+        "min": 360,
+        "max": 450
+      },
+      "totalFareBdt": {
+        "min": 320,
+        "max": 1150
+      },
+      "tips": {
+        "en": "Book intercity seats on Bangladesh Railway e-Ticket 5-10 days ahead for Thursday/Friday departures. Day trains offer scenic views through Sreemangal tea hills.",
+        "bn": "বৃহস্পতিবার বা শুক্রবারের যাত্রার জন্য বাংলাদেশ রেলওয়ে ই-টিকিট থেকে ৫-১০ দিন আগেই আসন সংরক্ষণ করুন। দিনের ট্রেনে শ্রীমঙ্গলের চা বাগানের চমৎকার দৃশ্য দেখা যায়।"
+      },
+      "bookingLinks": [
+        {
+          "label": {
+            "en": "Bangladesh Railway e-Ticket",
+            "bn": "বাংলাদেশ রেলওয়ে ই-টিকিট"
+          },
+          "url": "https://eticket.railway.gov.bd/"
+        }
+      ],
+      "legs": [
+        {
+          "mode": "train",
+          "fromHub": {
+            "en": "Kamalapur Railway Station, Dhaka",
+            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+          },
+          "toHub": {
+            "en": "Sylhet Railway Station",
+            "bn": "সিলেট রেলওয়ে স্টেশন"
+          },
+          "operators": ["Parabat Express", "Joyantika Express", "Kalni Express", "Upaban Express"],
+          "durationMin": {
+            "min": 360,
+            "max": 450
+          },
+          "fareBdt": {
+            "min": 320,
+            "max": 1150
+          },
+          "note": {
+            "en": "Shovon Chair, Snigdha (AC Chair), and AC Berth classes available depending on train.",
+            "bn": "ট্রেনভেদে শোভন চেয়ার, স্নিগ্ধা (এসি চেয়ার) ও এসি বার্থ আসন পাওয়া যায়।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-01",
+      "searchAliases": [
+        "dhaka sylhet train",
+        "kamalapur sylhet",
+        "parabat express",
+        "কমলাপুর সিলেট ট্রেন"
+      ]
+    },
+    {
+      "id": "dhaka-to-sylhet-bus",
+      "districtSlug": "sylhet",
+      "origin": "dhaka",
+      "summaryMode": "bus",
+      "easiestBadge": false,
+      "totalDistanceKm": 240,
+      "totalDurationMin": {
+        "min": 300,
+        "max": 420
+      },
+      "totalFareBdt": {
+        "min": 650,
+        "max": 1600
+      },
+      "tips": {
+        "en": "Early morning and late night departures avoid Dhaka and Bhairab bridge highway congestion.",
+        "bn": "ঢাকা ও ভৈরব সেতুর যানজট এড়াতে ভোরের বা রাতের বাস বেছে নেওয়া সুবিধাজনক।"
+      },
+      "bookingLinks": [
+        {
+          "label": {
+            "en": "Shohoz Bus Tickets",
+            "bn": "সহজ বাস টিকিট"
+          },
+          "url": "https://www.shohoz.com/bus-tickets"
+        }
+      ],
+      "legs": [
+        {
+          "mode": "bus",
+          "fromHub": {
+            "en": "Gabtoli & Fakirapool Bus Counters, Dhaka",
+            "bn": "গাবতলী ও ফকিরাপুল বাস কাউন্টার, ঢাকা"
+          },
+          "toHub": {
+            "en": "Kadamtali Bus Terminal / Humayun Rashid Chattar, Sylhet",
+            "bn": "কদমতলী বাস টার্মিনাল / হুমায়ুন রশীদ চত্বর, সিলেট"
+          },
+          "operators": [
+            "Green Line Paribahan",
+            "Ena Transport",
+            "Hanif Enterprise",
+            "London Express"
+          ],
+          "durationMin": {
+            "min": 300,
+            "max": 420
+          },
+          "fareBdt": {
+            "min": 650,
+            "max": 1600
+          },
+          "note": {
+            "en": "Both Non-AC coaches and Business/Sleeper AC coaches depart hourly.",
+            "bn": "প্রতি ঘণ্টায় নন-এসি ও এসি বিজনেস/স্লিপার বাস ছাড়ে।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-01",
+      "searchAliases": ["dhaka sylhet bus", "gabtoli sylhet", "ena sylhet", "গাবতলী সিলেট বাস"]
+    },
+    {
+      "id": "dhaka-to-sylhet-air",
+      "districtSlug": "sylhet",
+      "origin": "dhaka",
+      "summaryMode": "air",
+      "easiestBadge": false,
+      "totalDistanceKm": 205,
+      "totalDurationMin": {
+        "min": 45,
+        "max": 55
+      },
+      "totalFareBdt": {
+        "min": 4200,
+        "max": 9500
+      },
+      "tips": {
+        "en": "Arrive at HSIA Domestic Terminal at least 75 minutes prior to departure. Airport CNG/rideshare to Zindabazar takes ~25 minutes.",
+        "bn": "উড্ডয়নের অন্তত ৭৫ মিনিট আগে হযরত শাহজালাল আন্তর্জাতিক বিমানবন্দরের অভ্যন্তরীণ টার্মিনালে পৌঁছান। ওসমানী বিমানবন্দর থেকে জিন্দাবাজার যেতে প্রায় ২৫ মিনিট লাগে।"
+      },
+      "bookingLinks": [
+        {
+          "label": {
+            "en": "Biman Bangladesh Airlines",
+            "bn": "বিমান বাংলাদেশ এয়ারলাইন্স"
+          },
+          "url": "https://www.biman-airlines.com/"
+        }
+      ],
+      "legs": [
+        {
+          "mode": "air",
+          "fromHub": {
+            "en": "Hazrat Shahjalal International Airport (HSIA), Dhaka",
+            "bn": "হযরত শাহজালাল আন্তর্জাতিক বিমানবন্দর (এইচএসআইএ), ঢাকা"
+          },
+          "toHub": {
+            "en": "Osmani International Airport (ZYL), Sylhet",
+            "bn": "ওসমানী আন্তর্জাতিক বিমানবন্দর (জেডওয়াইএল), সিলেট"
+          },
+          "operators": ["Biman Bangladesh Airlines", "US-Bangla Airlines", "Novoair"],
+          "durationMin": {
+            "min": 45,
+            "max": 55
+          },
+          "fareBdt": {
+            "min": 4200,
+            "max": 9500
+          }
+        }
+      ],
+      "lastVerified": "2026-12-01",
+      "searchAliases": ["dhaka sylhet flight", "hsia to zyl", "osmani airport", "ঢাকা সিলেট বিমান"]
+    },
+    {
+      "id": "dhaka-to-sylhet-ratargul-multi",
+      "districtSlug": "sylhet",
+      "origin": "dhaka",
+      "summaryMode": "multi",
+      "easiestBadge": false,
+      "totalDistanceKm": 270,
+      "totalDurationMin": {
+        "min": 420,
+        "max": 525
+      },
+      "totalFareBdt": {
+        "min": 500,
+        "max": 1650
+      },
+      "seasonalMonths": [6, 7, 8, 9, 10, 11],
+      "tips": {
+        "en": "Take an overnight train from Kamalapur so you arrive in Sylhet at dawn and reach Motorghat before midday heat.",
+        "bn": "কমলাপুর থেকে রাতের ট্রেনে রওনা হলে ভোরে সিলেট পৌঁছে দুপুরের রোদের আগেই মোটরঘাট যাওয়া যায়।"
+      },
+      "legs": [
+        {
+          "mode": "train",
+          "fromHub": {
+            "en": "Kamalapur Railway Station, Dhaka",
+            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+          },
+          "toHub": {
+            "en": "Sylhet Railway Station",
+            "bn": "সিলেট রেলওয়ে স্টেশন"
+          },
+          "operators": ["Upaban Express", "Parabat Express"],
+          "durationMin": {
+            "min": 360,
+            "max": 440
+          },
+          "fareBdt": {
+            "min": 320,
+            "max": 1150
+          }
+        },
+        {
+          "mode": "bus",
+          "fromHub": {
+            "en": "Sylhet Railway Station / Amberkhana Point",
+            "bn": "সিলেট রেলওয়ে স্টেশন / আম্বরখানা পয়েন্ট"
+          },
+          "toHub": {
+            "en": "Motorghat Boat Ghat (Ratargul Gate)",
+            "bn": "মোটরঘাট নৌঘাট (রাতারগুল গেট)"
+          },
+          "operators": ["Local Tourist Shuttle / Reserved CNG"],
+          "durationMin": {
+            "min": 60,
+            "max": 85
+          },
+          "fareBdt": {
+            "min": 180,
+            "max": 500
+          },
+          "note": {
+            "en": "Shared leguna/bus via Airport Road & Dhopagul or reserved CNG direct to Motorghat.",
+            "bn": "এয়ারপোর্ট রোড ও ধোপাগুল হয়ে লোকাল লেগুনা/বাস অথবা রিজার্ভ সিএনজিতে সরাসরি মোটরঘাট যাওয়া যায়।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-01",
+      "searchAliases": ["dhaka ratargul route", "kamalapur ratargul", "রাতারগুল যাওয়ার উপায়"]
+    }
+  ],
+  "stays": [
+    {
+      "id": "sylhet-grand-palace",
+      "districtSlug": "sylhet",
+      "name": {
+        "en": "Grand Palace Hotel & Resorts",
+        "bn": "গ্র্যান্ড প্যালেস হোটেল অ্যান্ড রিসোর্টস"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Jallarpar Road, Zindabazar",
+        "bn": "জল্লারপাড় রোড, জিন্দাবাজার"
+      },
+      "priceBandBdt": {
+        "min": 4000,
+        "max": 8500
+      },
+      "bookingUrl": "https://example.com/stays/sylhet-grand-palace",
+      "isSponsored": false,
+      "lastVerified": "2026-12-01",
+      "searchAliases": ["grand palace sylhet", "zindabazar hotel"]
+    },
+    {
+      "id": "sylhet-nazimgarh-garden",
+      "districtSlug": "sylhet",
+      "name": {
+        "en": "Nazimgarh Garden Resort",
+        "bn": "নাজিমগড় গার্ডেন রিসোর্ট"
+      },
+      "tier": "luxury",
+      "area": {
+        "en": "Khadimnagar, Sylhet",
+        "bn": "খাদিমনগর, সিলেট"
+      },
+      "priceBandBdt": {
+        "min": 10500,
+        "max": 24000
+      },
+      "bookingUrl": "https://example.com/stays/nazimgarh-garden",
+      "isSponsored": false,
+      "lastVerified": "2026-12-01",
+      "searchAliases": ["nazimgarh", "khadimnagar resort"]
+    },
+    {
+      "id": "sylhet-hotel-supreme",
+      "districtSlug": "sylhet",
+      "name": {
+        "en": "Hotel Supreme",
+        "bn": "হোটেল সুপ্রিম"
+      },
+      "tier": "budget",
+      "area": {
+        "en": "East Mirabazar, Sylhet",
+        "bn": "পূর্ব মিরাবাজার, সিলেট"
+      },
+      "priceBandBdt": {
+        "min": 1500,
+        "max": 3200
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-01",
+      "searchAliases": ["hotel supreme sylhet", "budget stay sylhet"]
+    }
+  ],
+  "heritages": [
+    {
+      "slug": "keane-bridge",
+      "districtSlug": "sylhet",
+      "name": {
+        "en": "Keane Bridge & Ali Amjad's Clock",
+        "bn": "কিন ব্রিজ ও আলী আমজাদের ঘড়ি"
+      },
+      "heritageType": "architectural",
+      "summary": {
+        "en": "Sylhet's 1936 steel arch landmark over the Surma River paired with the 19th-century Victorian clock tower on its northern bank.",
+        "bn": "সুরমা নদীর ওপর ১৯৩৬ সালে নির্মিত লোহার কিন ব্রিজ ও এর উত্তর তীরে উনিশ শতকের ঐতিহাসিক আলী আমজাদের ঘড়িঘর সিলেটের অন্যতম পরিচিত ঐতিহ্য।"
+      },
+      "period": {
+        "en": "Late 19th - Early 20th Century",
+        "bn": "উনিশ শতকের শেষ থেকে বিশ শতকের শুরু"
+      },
+      "unescoFlag": false,
+      "coordinates": {
+        "lat": 24.8891,
+        "lng": 91.8685
+      },
+      "updatedAt": "2026-12-01",
+      "searchAliases": ["keane bridge", "ali amjad clock", "কিন ব্রিজ", "আলী আমজাদের ঘড়ি"]
+    }
+  ],
+  "itineraries": [
+    {
+      "slug": "sylhet-2-day-classic",
+      "districtSlug": "sylhet",
+      "title": {
+        "en": "2-Day Sylhet Classic: Swamp Forest, Rivers & Tea",
+        "bn": "সিলেটে ২ দিনের ভ্রমণ: জলাবন, পাথুরে নদী ও চা বাগান"
+      },
+      "durationDays": 2,
+      "summary": {
+        "en": "A balanced weekend plan pairing morning visits to Ratargul and Jaflong with tea-garden drives and local Sylheti cuisine.",
+        "bn": "সকালে রাতারগুল ও জাফলং ভ্রমণের সাথে চা বাগানের পথ ও স্থানীয় সিলেটি খাবারের সমন্বয়ে সাজানো সাপ্তাহিক ছুটির ভ্রমণ পরিকল্পনা।"
+      },
+      "days": [
+        {
+          "dayNumber": 1,
+          "title": {
+            "en": "Ratargul Swamp Forest & City Landmarks",
+            "bn": "রাতারগুল জলাবন ও শহর দর্শন"
+          },
+          "placeSlugs": ["ratargul-swamp-forest"],
+          "summary": {
+            "en": "Morning dinghy ride through Ratargul, afternoon walk across Lakkatura tea hills, and sunset by Keane Bridge followed by Satkora dinner.",
+            "bn": "সকালে রাতারগুলে নৌকা ভ্রমণ, বিকালে লাক্কাতুরা চা বাগান দেখা, সন্ধ্যায় কিন ব্রিজে সূর্যাস্ত ও রাতে সাতকড়া দিয়ে খাবার।"
+          }
+        },
+        {
+          "dayNumber": 2,
+          "title": {
+            "en": "Jaflong Stone River & Bisnakandi",
+            "bn": "জাফলং পাথুরে নদী ও বিছনাকান্দি"
+          },
+          "placeSlugs": ["jaflong", "bisnakandi"],
+          "summary": {
+            "en": "Early departure toward Jaflong's Piyain River and Khasi villages, continuing west to Bisnakandi before catching the evening train back to Dhaka.",
+            "bn": "ভোরে জাফলংয়ের পিয়াইন নদী ও খাসিয়া পুঞ্জি ভ্রমণ, এরপর বিছনাকান্দি ঘুরে সন্ধ্যায় ঢাকার ফিরতি ট্রেন ধরা।"
+          }
+        }
+      ],
+      "updatedAt": "2026-12-01",
+      "searchAliases": ["sylhet 2 day itinerary", "sylhet weekend plan"]
+    }
+  ]
+}
