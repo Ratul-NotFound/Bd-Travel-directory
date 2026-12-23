@@ -1,0 +1,12 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "types": ["node"],
+    "paths": {
+      "@64places/schema": ["./packages/schema/src/index.ts"],
+      "@64places/config": ["./packages/config/src/index.ts"]
+    }
+  },
+  "include": ["scripts/**/*.ts"]
+}

@@ -57,6 +57,8 @@ Live coordination board owned by **Pod 1 (Program Manager / Orchestrator)** per 
 | **1.12** | Pod 7     | Security & HTTP headers audit (CSP, HSTS, WAF, Turnstile, dependency audit)                                                                         | `BACKLOG` | Wave B & C |
 | **1.13** | Pod 7 + 1 | Full Release QA Gate (Playwright matrix, axe-core, Lighthouse CI, independent code review, Owner sign-off)                                          | `BACKLOG` | 1.11, 1.12 |
 
+> **Phase 1 Toolchain Note (Pod 2 / Pod 7):** `astro@7.x` (`>=7.2.8`) and `vitest@5.x` require Node.js 22+ (`>=22.23.4` / `^22.12 || >=24`). While Phase 0 runs on Node 20, CI runs `pnpm audit --audit-level=high` in a non-blocking `security-audit` job; upgrade runtime to Node 22+ in Phase 1 (Task 1.11/1.12) to unlock patched Astro 7 / Vitest 5 and enforce blocking audits.
+
 ---
 
 ## 4. Phase 0 Exit Criteria Checklist
