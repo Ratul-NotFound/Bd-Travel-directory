@@ -145,9 +145,20 @@
   .interactive-lift {
     transition:
       transform var(--duration-fast) var(--ease-snappy),
-      box-shadow var(--duration-fast) var(--ease-snappy),
-      border-color var(--duration-fast) ease,
-      background-color var(--duration-fast) ease;
+      opacity var(--duration-fast) var(--ease-snappy);
+  }
+
+  .reveal.interactive-lift {
+    transition:
+      transform var(--duration-slow) var(--ease-editorial),
+      opacity var(--duration-slow) var(--ease-editorial);
+  }
+
+  .reveal.interactive-lift:hover,
+  .reveal.interactive-lift:active {
+    transition:
+      transform var(--duration-fast) var(--ease-snappy),
+      opacity var(--duration-slow) var(--ease-editorial);
   }
 
   .interactive-lift:hover {

@@ -243,46 +243,48 @@ const formatMinutes = (min: number, max: number) =>
       <div class="grid gap-6 md:grid-cols-3">
         {
           districts.map((district) => (
-            <Card interactive padding="md" class="reveal">
-              <div
-                slot="media"
-                class="flex aspect-[3/2] flex-col justify-between bg-river-soft p-4 text-river"
-              >
-                <span class="font-mono text-xs uppercase tracking-wider opacity-80">
-                  {district.heroMedia.license} · {district.heroMedia.width}×{district.heroMedia.height}
-                </span>
-                <p class="m-0 text-sm font-medium leading-snug text-ink">
-                  {district.heroMedia.alt[lang]}
-                </p>
-              </div>
+            <div class="reveal flex">
+              <Card interactive padding="md" class="flex-1">
+                <div
+                  slot="media"
+                  class="flex aspect-[3/2] flex-col justify-between bg-river-soft p-4 text-river"
+                >
+                  <span class="font-mono text-xs uppercase tracking-wider opacity-80">
+                    {district.heroMedia.license} · {district.heroMedia.width}×{district.heroMedia.height}
+                  </span>
+                  <p class="m-0 text-sm font-medium leading-snug text-ink">
+                    {district.heroMedia.alt[lang]}
+                  </p>
+                </div>
 
-              <div class="flex flex-wrap items-center justify-between gap-2">
-                <Badge variant={district.tier === "flagship" ? "paddy" : "neutral"}>
-                  {district.tier === "flagship" ? copy.tierFlagship : copy.tierPreview}
-                </Badge>
-                <span class="type-caption text-ink-muted">
-                  {district.distanceFromDhakaKm.toLocaleString(lang)} {copy.distanceSuffix}
-                </span>
-              </div>
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <Badge variant={district.tier === "flagship" ? "paddy" : "neutral"}>
+                    {district.tier === "flagship" ? copy.tierFlagship : copy.tierPreview}
+                  </Badge>
+                  <span class="type-caption text-ink-muted">
+                    {district.distanceFromDhakaKm.toLocaleString(lang)} {copy.distanceSuffix}
+                  </span>
+                </div>
 
-              <h3 class="m-0 text-xl font-bold text-ink">{district.name[lang]}</h3>
-              <p class="m-0 text-sm text-ink-secondary">{district.tagline[lang]}</p>
+                <h3 class="m-0 text-xl font-bold text-ink">{district.name[lang]}</h3>
+                <p class="m-0 text-sm text-ink-secondary">{district.tagline[lang]}</p>
 
-              <ul class="m-0 flex list-none flex-wrap gap-1.5 p-0 pt-1">
-                {district.knownFor.slice(0, 3).map((item) => (
-                  <li class="rounded-sm bg-surface-muted px-2 py-1 text-xs text-ink-secondary">
-                    {item[lang]}
-                  </li>
-                ))}
-              </ul>
+                <ul class="m-0 flex list-none flex-wrap gap-1.5 p-0 pt-1">
+                  {district.knownFor.slice(0, 3).map((item) => (
+                    <li class="rounded-sm bg-surface-muted px-2 py-1 text-xs text-ink-secondary">
+                      {item[lang]}
+                    </li>
+                  ))}
+                </ul>
 
-              <div slot="footer" class="flex items-center justify-between text-xs text-ink-muted">
-                <span>
-                  {isBangla ? "বিভাগ:" : "Division:"} {district.division}
-                </span>
-                <span>{district.heroMedia.credit}</span>
-              </div>
-            </Card>
+                <div slot="footer" class="flex items-center justify-between text-xs text-ink-muted">
+                  <span>
+                    {isBangla ? "বিভাগ:" : "Division:"} {district.division}
+                  </span>
+                  <span>{district.heroMedia.credit}</span>
+                </div>
+              </Card>
+            </div>
           ))
         }
       </div>

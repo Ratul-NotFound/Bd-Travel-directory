@@ -101,4 +101,27 @@ describe("Delta Editorial design tokens and global styles", () => {
 
     expect(globalCss).not.toMatch(/transition\s*:[^;]*\b(?:max-height|height|width|top|left)\b/i);
   });
+
+  it("keeps .interactive-lift compositor-only and preserves .reveal opacity/transform timing when combined", async () => {
+    const globalCss = await readFile(GLOBAL_CSS_PATH, "utf8");
+
+    const liftBlock = extractBlock(globalCss, /\.interactive-lift\s*\{([\s\S]*?)\}/);
+    expect(liftBlock).toMatch(/transition\s*:[^;]*transform/i);
+    expect(liftBlock).not.toMatch(/box-shadow|border-color|background-color/i);
+
+    const combinedBlock = extractBlock(globalCss, /\.reveal\.interactive-lift\s*\{([\s\S]*?)\}/);
+    expect(combinedBlock).toMatch(/transform\s+var\(--duration-slow\)\s+var\(--ease-editorial\)/i);
+    expect(combinedBlock).toMatch(/opacity\s+var\(--duration-slow\)\s+var\(--ease-editorial\)/i);
+
+    const combinedHoverBlock = extractBlock(
+      globalCss,
+      /\.reveal\.interactive-lift:hover\s*,\s*\.reveal\.interactive-lift:active\s*\{([\s\S]*?)\}/,
+    );
+    expect(combinedHoverBlock).toMatch(
+      /transform\s+var\(--duration-fast\)\s+var\(--ease-snappy\)/i,
+    );
+    expect(combinedHoverBlock).toMatch(
+      /opacity\s+var\(--duration-slow\)\s+var\(--ease-editorial\)/i,
+    );
+  });
 });
