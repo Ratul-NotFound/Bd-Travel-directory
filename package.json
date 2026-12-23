@@ -13,7 +13,8 @@
     "format:check": "prettier --check .",
     "format": "prettier --write .",
     "build": "pnpm -r build",
-    "validate:seed": "tsx scripts/validate-seed.ts"
+    "validate:seed": "tsx scripts/validate-seed.ts",
+    "check:budget": "tsx scripts/check-bundle-budget.ts"
   },
   "devDependencies": {
     "@eslint/js": "^9.18.0",
