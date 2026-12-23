@@ -1,0 +1,39 @@
+---
+export interface Props {
+  variant?: "river" | "paddy" | "terracotta" | "brass" | "neutral";
+  size?: "sm" | "md";
+  class?: string;
+}
+
+const { variant = "river", size = "sm", class: className = "" } = Astro.props;
+
+const variantClasses: Record<NonNullable<Props["variant"]>, string> = {
+  river: "badge-tint bg-river-soft text-river",
+  paddy: "badge-tint bg-paddy-soft text-paddy",
+  terracotta: "badge-tint bg-terracotta-soft text-terracotta",
+  brass: "badge-tint bg-brass-soft text-brass",
+  neutral: "bg-surface-muted text-ink-secondary border-border-subtle",
+};
+
+const sizeClasses: Record<NonNullable<Props["size"]>, string> = {
+  sm: "px-2.5 py-1 text-xs",
+  md: "px-3 py-1.5 text-sm",
+};
+---
+
+<span
+  class:list={[
+    "inline-flex items-center gap-1.5 rounded-full border font-semibold leading-none whitespace-nowrap",
+    variantClasses[variant],
+    sizeClasses[size],
+    className,
+  ]}
+>
+  <slot />
+</span>
+
+<style>
+  .badge-tint {
+    border-color: color-mix(in srgb, currentColor 25%, transparent);
+  }
+</style>

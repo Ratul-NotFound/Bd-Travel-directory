@@ -5,12 +5,18 @@
   "type": "module",
   "dependencies": {
     "@64places/config": "workspace:*",
-    "@64places/schema": "workspace:*"
+    "@64places/schema": "workspace:*",
+    "@astrojs/tailwind": "^6.0.2",
+    "astro": "^5.18.2",
+    "tailwindcss": "~3.4.19"
   },
   "devDependencies": {
     "@types/node": "^20.17.19"
   },
   "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
     "typecheck": "tsc --noEmit",
     "lint": "eslint .",
     "test": "vitest run"

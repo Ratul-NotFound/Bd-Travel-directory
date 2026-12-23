@@ -1,0 +1,62 @@
+---
+import { BRAND_NAME } from "@64places/config";
+import Badge from "../components/ui/Badge.astro";
+import Button from "../components/ui/Button.astro";
+import Card from "../components/ui/Card.astro";
+import BaseLayout from "../layouts/BaseLayout.astro";
+
+const alternatePaths = {
+  en: "/en/styleguide",
+  bn: "/bn/styleguide",
+};
+---
+
+<BaseLayout
+  title={`${BRAND_NAME} — Delta Editorial Foundation`}
+  description="Choose English or Bangla to explore the 64 Places Delta Editorial design system and UI kit."
+  lang="en"
+  alternatePaths={alternatePaths}
+>
+  <section class="mx-auto flex max-w-4xl flex-col gap-10 px-4 py-14 sm:px-6 sm:py-20">
+    <div class="flex flex-col items-start gap-4">
+      <Badge variant="river" size="md">Phase 0 · Delta Editorial</Badge>
+      <h1 class="type-display m-0 font-bold text-ink">{BRAND_NAME}</h1>
+      <p class="m-0 max-w-2xl text-lg text-ink-secondary">
+        A bilingual travel and heritage platform covering all 64 districts of Bangladesh.
+      </p>
+      <p lang="bn" class="m-0 max-w-2xl font-bangla text-lg leading-relaxed text-ink-secondary">
+        বাংলাদেশের ৬৪ জেলার ইতিহাস, সংস্কৃতি, খাবার ও ভ্রমণ পথনির্দেশনার দ্বিভাষিক প্ল্যাটফর্ম।
+      </p>
+    </div>
+
+    <div class="grid gap-6 sm:grid-cols-2">
+      <Card interactive padding="lg">
+        <Badge variant="paddy">English</Badge>
+        <h2 class="m-0 text-2xl font-bold text-ink">Styleguide &amp; UI Kit</h2>
+        <p class="m-0 text-ink-secondary">
+          Inspect semantic HSL tokens, light/dark modes, fluid typography, touch-safe components,
+          and live seeded district cards.
+        </p>
+        <div slot="footer" class="flex justify-start">
+          <Button href="/en/styleguide" variant="primary">Open English Styleguide</Button>
+        </div>
+      </Card>
+
+      <Card interactive padding="lg">
+        <Badge variant="terracotta">বাংলা</Badge>
+        <h2 lang="bn" class="m-0 font-bangla text-2xl font-bold text-ink">
+          স্টাইলগাইড ও ইউআই কিট
+        </h2>
+        <p lang="bn" class="m-0 font-bangla leading-relaxed text-ink-secondary">
+          বাংলা ও ইংরেজি টাইপোগ্রাফি, ডেল্টা এডিটোরিয়াল রঙের টোকেন, ডার্ক মোড ও প্রাথমিক জেলার
+          তথ্য কার্ড দেখুন।
+        </p>
+        <div slot="footer" class="flex justify-start">
+          <Button href="/bn/styleguide" variant="terracotta">
+            <span lang="bn" class="font-bangla">বাংলা স্টাইলগাইড খুলুন</span>
+          </Button>
+        </div>
+      </Card>
+    </div>
+  </section>
+</BaseLayout>

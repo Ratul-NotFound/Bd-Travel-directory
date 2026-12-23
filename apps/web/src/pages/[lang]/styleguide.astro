@@ -1,0 +1,415 @@
+---
+import { BRAND_NAME, SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
+import Badge from "../../components/ui/Badge.astro";
+import Button from "../../components/ui/Button.astro";
+import Card from "../../components/ui/Card.astro";
+import DisclosureBadge from "../../components/ui/DisclosureBadge.astro";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { getContentSource } from "../../lib/content/index.js";
+
+export function getStaticPaths() {
+  return SUPPORTED_LOCALES.map((lang) => ({
+    params: { lang },
+  }));
+}
+
+const langParam = Astro.params.lang;
+const lang: SupportedLocale = langParam === "bn" ? "bn" : "en";
+const isBangla = lang === "bn";
+
+const source = getContentSource();
+const districts = await source.listDistricts();
+const sylhetBundle = await source.getDistrictBundle("sylhet");
+
+const alternatePaths: Record<SupportedLocale, string> = {
+  en: "/en/styleguide",
+  bn: "/bn/styleguide",
+};
+
+const copy = isBangla
+  ? {
+      title: `ডেল্টা এডিটোরিয়াল স্টাইলগাইড — ${BRAND_NAME}`,
+      description: "বাংলা ও ইংরেজি ডিজাইন টোকেন, টাইপোগ্রাফি, ইউআই কিট এবং সিড করা জেলার নমুনা।",
+      eyebrow: "ডিজাইন সিস্টেম · ধাপ ০",
+      heading: "ডেল্টা এডিটোরিয়াল স্টাইলগাইড",
+      intro:
+        "নদীর ফিরোজা, ধানের সবুজ, পোড়ামাটির লাল, পিতলের সোনালি ও উষ্ণ মসলিন রঙ নিয়ে তৈরি দ্বিভাষিক ডিজাইন সিস্টেম। ওপরের বাটন থেকে লাইট ও ডার্ক মোড এবং ভাষা বদলে যাচাই করুন।",
+      tokensTitle: "রঙের টোকেন (লাইট ও ডার্ক মোড)",
+      tokensNote: "সকল রঙ HSL টোকেন হিসেবে সংজ্ঞায়িত এবং WCAG 2.2 AA কনট্রাস্ট অনুসরণ করে।",
+      typeTitle: "টাইপোগ্রাফি স্কেল",
+      typeSampleDisplay: "নদীমাতৃক বাংলার ৬৪ জেলা",
+      typeSampleBody:
+        "ভ্রমণকারীর প্রয়োজনীয় সব তথ্য—দর্শনীয় স্থান, ঐতিহ্যবাহী খাবার, জিআই পণ্য, যাওয়ার উপায় ও সতর্কতা—একই পাতায় পরিষ্কারভাবে সাজানো।",
+      uiTitle: "ইউআই কম্পোনেন্ট ও স্পর্শ লক্ষ্যমাত্রা",
+      badgeHeading: "ব্যাজ ও বিজ্ঞাপন ঘোষণা",
+      buttonHeading: "বাটন (ন্যূনতম ৪৪×৪৪ পিক্সেল)",
+      districtsTitle: "সিড করা জেলার কার্ড (LocalJsonContentSource)",
+      districtsNote:
+        "নিচের কার্ডগুলো সরাসরি যাচাইকৃত লোকাল JSON ফিক্সচার থেকে তৈরি—কোনো হার্ডকোডেড নমুনা নয়।",
+      tierFlagship: "ফ্ল্যাগশিপ",
+      tierPreview: "প্রিভিউ",
+      distanceSuffix: "কিমি (ঢাকা থেকে)",
+      placesTitle: "সিলেট ফ্ল্যাগশিপ: দর্শনীয় স্থান, খাবার ও কারুশিল্প",
+      routesTitle: "বহু-ধাপের যাত্রাপথ ও ‘সবচেয়ে সহজ উপায়’ ব্যাজ",
+      easiestLabel: "সবচেয়ে সহজ উপায়",
+      multiLegLabel: "বহু-ধাপ",
+      motionTitle: "কম্পোজিটর-অনলি মোশন ও অ্যাকর্ডিয়ন",
+      motionNote:
+        "কেবল transform, opacity এবং CSS Grid (0fr → 1fr) অ্যানিমেট করা হয়; prefers-reduced-motion সক্রিয় থাকলে অ্যানিমেশন বন্ধ হয়ে যায়।",
+      accordionButton: "বিদেশি ভ্রমণকারীদের জন্য সিলেটের প্রয়োজনীয় তথ্য দেখুন",
+    }
+  : {
+      title: `Delta Editorial Styleguide — ${BRAND_NAME}`,
+      description:
+        "Bilingual design tokens, fluid typography, accessible UI kit, and live seeded district cards.",
+      eyebrow: "Design System · Phase 0",
+      heading: "Delta Editorial Styleguide",
+      intro:
+        "River teal, paddy green, terracotta clay, burnished brass, and warm muslin cream crafted for bilingual storytelling. Use the header controls to test light/dark mode and switch between English and Bangla.",
+      tokensTitle: "Semantic Color Tokens (Light & Dark)",
+      tokensNote:
+        "All colors are authored as HSL custom properties tuned for WCAG 2.2 AA contrast across both surfaces.",
+      typeTitle: "Typography Hierarchy",
+      typeSampleDisplay: "Sixty-Four Stories of the Delta",
+      typeSampleBody:
+        "Must-visit places, iconic local foods, official GI products, heritage sites, and verified multi-leg routes—crafted for fast reading on mobile networks.",
+      uiTitle: "UI Kit & Touch Ergonomics",
+      badgeHeading: "Badges & Commercial Disclosure",
+      buttonHeading: "Buttons (≥ 44×44 px Targets)",
+      districtsTitle: "Seeded District Cards (LocalJsonContentSource)",
+      districtsNote:
+        "Rendered directly from validated local JSON fixtures via the ContentSource adapter.",
+      tierFlagship: "Flagship",
+      tierPreview: "Preview",
+      distanceSuffix: "km from Dhaka",
+      placesTitle: "Sylhet Flagship: Places, Foods & Crafts",
+      routesTitle: "Multi-Leg Route Cards & Easiest Way Badge",
+      easiestLabel: "Easiest Way",
+      multiLegLabel: "Multi-leg",
+      motionTitle: "Compositor-Only Motion & Grid Accordion",
+      motionNote:
+        "Animations use exclusively transform, opacity, and CSS Grid row tracks (0fr → 1fr), honoring prefers-reduced-motion and prefers-reduced-transparency.",
+      accordionButton: "Toggle Sylhet foreign-visitor essentials preview",
+    };
+
+const tokenSwatches = [
+  { name: "--bg-app", label: isBangla ? "অ্যাপ ব্যাকগ্রাউন্ড" : "App Surface", border: true },
+  { name: "--bg-card", label: isBangla ? "কার্ড সারফেস" : "Card Surface", border: true },
+  { name: "--text-primary", label: isBangla ? "প্রধান লেখা" : "Primary Ink", border: false },
+  { name: "--text-secondary", label: isBangla ? "সহায়ক লেখা" : "Secondary Ink", border: false },
+  { name: "--accent-river", label: isBangla ? "নদী ফিরোজা" : "River Teal", border: false },
+  { name: "--accent-paddy", label: isBangla ? "ধানের সবুজ" : "Paddy Green", border: false },
+  { name: "--accent-terracotta", label: isBangla ? "পোড়ামাটি" : "Terracotta Clay", border: false },
+  { name: "--accent-brass", label: isBangla ? "পিতল সোনালি" : "Burnished Brass", border: false },
+  { name: "--border-subtle", label: isBangla ? "হালকা বর্ডার" : "Subtle Border", border: true },
+];
+
+const sampleProducts = sylhetBundle
+  ? [
+      sylhetBundle.products.find((item) => item.slug === "sylhet-shital-pati") ??
+        sylhetBundle.products[0],
+    ].filter((item): item is NonNullable<typeof item> => Boolean(item))
+  : [];
+
+const sampleRoutes = sylhetBundle
+  ? sylhetBundle.routes.filter((route) => route.easiestBadge || route.legs.length > 1)
+  : [];
+
+const formatRange = (min: number, max: number) =>
+  `${min.toLocaleString(lang)}–${max.toLocaleString(lang)}`;
+const formatMinutes = (min: number, max: number) =>
+  isBangla
+    ? `${formatRange(Math.round(min / 60), Math.round(max / 60))} ঘণ্টা`
+    : `${Math.floor(min / 60)}h ${min % 60}m – ${Math.floor(max / 60)}h ${max % 60}m`;
+---
+
+<BaseLayout
+  title={copy.title}
+  description={copy.description}
+  lang={lang}
+  alternatePaths={alternatePaths}
+>
+  <div class="mx-auto flex max-w-6xl flex-col gap-16 px-4 py-10 sm:px-6 sm:py-14">
+    <header class="flex flex-col items-start gap-4 border-b border-border-subtle pb-10">
+      <Badge variant="river" size="md">{copy.eyebrow}</Badge>
+      <h1 class="type-display m-0 font-bold text-ink">{copy.heading}</h1>
+      <p class="m-0 max-w-3xl text-lg text-ink-secondary">{copy.intro}</p>
+      <div class="flex flex-wrap gap-2 pt-2">
+        <Button href="#tokens" variant="secondary">{isBangla ? "রঙ" : "Tokens"}</Button>
+        <Button href="#components" variant="secondary">
+          {isBangla ? "কম্পোনেন্ট" : "UI Kit"}
+        </Button>
+        <Button href="#districts" variant="secondary">
+          {isBangla ? "জেলার কার্ড" : "Districts"}
+        </Button>
+        <Button href="#motion" variant="ghost">{isBangla ? "মোশন" : "Motion"}</Button>
+      </div>
+    </header>
+
+    <section id="tokens" class="flex flex-col gap-6">
+      <div>
+        <h2 class="m-0 font-bold text-ink">{copy.tokensTitle}</h2>
+        <p class="mt-2 max-w-2xl text-ink-secondary">{copy.tokensNote}</p>
+      </div>
+      <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        {
+          tokenSwatches.map((swatch) => (
+            <div class="flex items-center gap-4 rounded-md border border-border-subtle bg-card p-4 shadow-card">
+              <div
+                aria-hidden="true"
+                class:list={[
+                  "h-12 w-12 shrink-0 rounded-md",
+                  swatch.border ? "border border-border-strong" : "",
+                ]}
+                style={`background-color: var(${swatch.name});`}
+              />
+              <div class="min-w-0">
+                <p class="m-0 font-semibold text-ink">{swatch.label}</p>
+                <code class="font-mono text-xs text-ink-secondary">{swatch.name}</code>
+              </div>
+            </div>
+          ))
+        }
+      </div>
+    </section>
+
+    <section id="typography" class="flex flex-col gap-6">
+      <h2 class="m-0 font-bold text-ink">{copy.typeTitle}</h2>
+      <Card padding="lg">
+        <div class="flex flex-col gap-6">
+          <div>
+            <span class="type-caption font-mono text-ink-muted">Display / fluid clamp()</span>
+            <p class="type-display m-0 mt-1 font-bold text-ink">{copy.typeSampleDisplay}</p>
+          </div>
+          <div>
+            <span class="type-caption font-mono text-ink-muted">H2 / Section heading</span>
+            <h2 class="m-0 mt-1 font-bold text-ink">
+              {isBangla ? "সিলেট — সুরমা উপত্যকার সবুজ প্রান্তর" : "Sylhet — Surma Valley Heritage"}
+            </h2>
+          </div>
+          <div>
+            <span class="type-caption font-mono text-ink-muted">Body / 1.62–1.72 leading</span>
+            <p class="m-0 mt-1 max-w-3xl text-ink-secondary">{copy.typeSampleBody}</p>
+          </div>
+          <div>
+            <span class="type-caption font-mono text-ink-muted">
+              Caption / Mixed EN + বাংলা check
+            </span>
+            <p class="type-caption m-0 mt-1 text-ink-muted">
+              Kamalapur → Sylhet Railway Station · কমলাপুর → সিলেট রেলওয়ে স্টেশন
+            </p>
+          </div>
+        </div>
+      </Card>
+    </section>
+
+    <section id="components" class="flex flex-col gap-6">
+      <h2 class="m-0 font-bold text-ink">{copy.uiTitle}</h2>
+      <div class="grid gap-6 md:grid-cols-2">
+        <Card padding="md">
+          <h3 class="m-0 text-lg font-bold text-ink">{copy.badgeHeading}</h3>
+          <div class="flex flex-wrap gap-2">
+            <Badge variant="river">{isBangla ? "নদীপথ" : "River Route"}</Badge>
+            <Badge variant="paddy">{isBangla ? "প্রকৃতি" : "Nature"}</Badge>
+            <Badge variant="terracotta">{isBangla ? "ঐতিহ্য" : "Heritage"}</Badge>
+            <Badge variant="brass">{isBangla ? "জিআই পণ্য" : "GI Product"}</Badge>
+            <Badge variant="neutral">{copy.tierPreview}</Badge>
+          </div>
+          <div class="flex flex-wrap items-center gap-3 pt-2">
+            <DisclosureBadge lang={lang} />
+            <DisclosureBadge lang={isBangla ? "en" : "bn"} />
+          </div>
+        </Card>
+
+        <Card padding="md">
+          <h3 class="m-0 text-lg font-bold text-ink">{copy.buttonHeading}</h3>
+          <div class="flex flex-wrap items-center gap-3">
+            <Button variant="primary">{isBangla ? "প্রাথমিক" : "Primary"}</Button>
+            <Button variant="secondary">{isBangla ? "দ্বিতীয়" : "Secondary"}</Button>
+            <Button variant="terracotta">{isBangla ? "ভ্রমণ শুরু" : "Explore"}</Button>
+            <Button variant="ghost">{isBangla ? "বিস্তারিত" : "Ghost"}</Button>
+            <Button variant="primary" disabled>{isBangla ? "নিষ্ক্রিয়" : "Disabled"}</Button>
+          </div>
+        </Card>
+      </div>
+    </section>
+
+    <section id="districts" class="flex flex-col gap-6">
+      <div>
+        <h2 class="m-0 font-bold text-ink">{copy.districtsTitle}</h2>
+        <p class="mt-2 max-w-2xl text-ink-secondary">{copy.districtsNote}</p>
+      </div>
+
+      <div class="grid gap-6 md:grid-cols-3">
+        {
+          districts.map((district) => (
+            <Card interactive padding="md" class="reveal">
+              <div
+                slot="media"
+                class="flex aspect-[3/2] flex-col justify-between bg-river-soft p-4 text-river"
+              >
+                <span class="font-mono text-xs uppercase tracking-wider opacity-80">
+                  {district.heroMedia.license} · {district.heroMedia.width}×{district.heroMedia.height}
+                </span>
+                <p class="m-0 text-sm font-medium leading-snug text-ink">
+                  {district.heroMedia.alt[lang]}
+                </p>
+              </div>
+
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <Badge variant={district.tier === "flagship" ? "paddy" : "neutral"}>
+                  {district.tier === "flagship" ? copy.tierFlagship : copy.tierPreview}
+                </Badge>
+                <span class="type-caption text-ink-muted">
+                  {district.distanceFromDhakaKm.toLocaleString(lang)} {copy.distanceSuffix}
+                </span>
+              </div>
+
+              <h3 class="m-0 text-xl font-bold text-ink">{district.name[lang]}</h3>
+              <p class="m-0 text-sm text-ink-secondary">{district.tagline[lang]}</p>
+
+              <ul class="m-0 flex list-none flex-wrap gap-1.5 p-0 pt-1">
+                {district.knownFor.slice(0, 3).map((item) => (
+                  <li class="rounded-sm bg-surface-muted px-2 py-1 text-xs text-ink-secondary">
+                    {item[lang]}
+                  </li>
+                ))}
+              </ul>
+
+              <div slot="footer" class="flex items-center justify-between text-xs text-ink-muted">
+                <span>
+                  {isBangla ? "বিভাগ:" : "Division:"} {district.division}
+                </span>
+                <span>{district.heroMedia.credit}</span>
+              </div>
+            </Card>
+          ))
+        }
+      </div>
+    </section>
+
+    {
+      sylhetBundle && (
+        <section class="flex flex-col gap-6">
+          <h2 class="m-0 font-bold text-ink">{copy.placesTitle}</h2>
+          <div class="grid gap-6 md:grid-cols-3">
+            {sylhetBundle.places.slice(0, 1).map((place) => (
+              <Card padding="md" class="reveal">
+                <Badge variant="paddy">{isBangla ? "দর্শনীয় স্থান" : "Must-See Place"}</Badge>
+                <h3 class="m-0 text-lg font-bold text-ink">{place.name[lang]}</h3>
+                <p class="m-0 text-sm text-ink-secondary">{place.story[lang]}</p>
+                <div slot="footer" class="text-xs text-ink-muted">
+                  {place.openingHours?.[lang]}
+                </div>
+              </Card>
+            ))}
+
+            {sylhetBundle.foods.slice(0, 1).map((food) => (
+              <Card padding="md" class="reveal">
+                <Badge variant="terracotta">{isBangla ? "স্থানীয় খাবার" : "Iconic Food"}</Badge>
+                <h3 class="m-0 text-lg font-bold text-ink">{food.name[lang]}</h3>
+                <p class="m-0 text-sm text-ink-secondary">{food.description[lang]}</p>
+                <div slot="footer" class="text-xs text-ink-muted">
+                  BDT {formatRange(food.priceRangeBdt.min, food.priceRangeBdt.max)}
+                </div>
+              </Card>
+            ))}
+
+            {sampleProducts.map((product) => (
+              <Card padding="md" class="reveal">
+                <Badge variant="brass">{isBangla ? "কারুশিল্প" : "Heritage Craft"}</Badge>
+                <h3 class="m-0 text-lg font-bold text-ink">{product.name[lang]}</h3>
+                <p class="m-0 text-sm text-ink-secondary">{product.craftStory[lang]}</p>
+                <div slot="footer" class="text-xs text-ink-muted">
+                  BDT {formatRange(product.priceRangeBdt.min, product.priceRangeBdt.max)}
+                </div>
+              </Card>
+            ))}
+          </div>
+
+          <h2 class="m-0 pt-4 font-bold text-ink">{copy.routesTitle}</h2>
+          <div class="grid gap-4 md:grid-cols-2">
+            {sampleRoutes.map((route) => (
+              <Card padding="md">
+                <div class="flex flex-wrap items-center gap-2">
+                  <Badge variant="river">{route.summaryMode.toUpperCase()}</Badge>
+                  {route.easiestBadge && <Badge variant="paddy">{copy.easiestLabel}</Badge>}
+                  {route.legs.length > 1 && (
+                    <Badge variant="brass">
+                      {copy.multiLegLabel} · {route.legs.length.toLocaleString(lang)}
+                    </Badge>
+                  )}
+                </div>
+                <p class="m-0 text-sm font-semibold text-ink">
+                  {route.legs[0]?.fromHub[lang]} → {route.legs[route.legs.length - 1]?.toHub[lang]}
+                </p>
+                <p class="m-0 text-sm text-ink-secondary">{route.tips[lang]}</p>
+                <div slot="footer" class="flex flex-wrap justify-between gap-2 text-xs text-ink-muted">
+                  <span>{formatMinutes(route.totalDurationMin.min, route.totalDurationMin.max)}</span>
+                  <span>
+                    BDT {formatRange(route.totalFareBdt.min, route.totalFareBdt.max)}
+                  </span>
+                </div>
+              </Card>
+            ))}
+          </div>
+        </section>
+      )
+    }
+
+    <section id="motion" class="flex flex-col gap-4">
+      <h2 class="m-0 font-bold text-ink">{copy.motionTitle}</h2>
+      <p class="m-0 max-w-3xl text-ink-secondary">{copy.motionNote}</p>
+
+      {
+        sylhetBundle?.district.foreignVisitorInfo && (
+          <Card padding="md">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <Button
+                variant="secondary"
+                id="accordion-trigger"
+                aria-expanded="false"
+                aria-controls="accordion-demo"
+              >
+                {copy.accordionButton}
+              </Button>
+            </div>
+
+            <div id="accordion-demo" class="accordion-panel" data-open="false">
+              <div class="accordion-panel-inner">
+                <div class="mt-4 flex flex-col gap-2 border-t border-border-subtle pt-4 text-sm text-ink-secondary">
+                  <p class="m-0">
+                    <strong class="text-ink">
+                      {isBangla ? "এটিএম ও নগদ টাকা:" : "ATMs & Cash:"}
+                    </strong>{" "}
+                    {sylhetBundle.district.foreignVisitorInfo.atmAndCashNote[lang]}
+                  </p>
+                  <p class="m-0">
+                    <strong class="text-ink">
+                      {isBangla ? "ট্যুরিস্ট পুলিশ:" : "Tourist Police:"}
+                    </strong>{" "}
+                    <span class="font-mono">
+                      {sylhetBundle.district.foreignVisitorInfo.touristPoliceContact}
+                    </span>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </Card>
+        )
+      }
+    </section>
+  </div>
+
+  <script is:inline>
+    (() => {
+      const trigger = document.getElementById("accordion-trigger");
+      const panel = document.getElementById("accordion-demo");
+      trigger?.addEventListener("click", () => {
+        const nextOpen = panel?.getAttribute("data-open") !== "true";
+        panel?.setAttribute("data-open", nextOpen ? "true" : "false");
+        trigger.setAttribute("aria-expanded", nextOpen ? "true" : "false");
+      });
+    })();
+  </script>
+</BaseLayout>

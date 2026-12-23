@@ -1,0 +1,68 @@
+---
+export interface Props {
+  as?: "article" | "div" | "section";
+  href?: string;
+  interactive?: boolean;
+  padding?: "sm" | "md" | "lg";
+  class?: string;
+}
+
+const {
+  as: Tag = "article",
+  href,
+  interactive = Boolean(href),
+  padding = "md",
+  class: className = "",
+} = Astro.props;
+
+const paddingClasses: Record<NonNullable<Props["padding"]>, string> = {
+  sm: "p-4",
+  md: "p-5 sm:p-6",
+  lg: "p-6 sm:p-8",
+};
+
+const hasMedia = Astro.slots.has("media");
+const hasFooter = Astro.slots.has("footer");
+
+const cardClasses = [
+  "flex flex-col overflow-hidden rounded-lg border border-border-subtle bg-card text-ink shadow-card",
+  interactive ? "interactive-lift hover:border-border-strong hover:shadow-card-hover" : "",
+  className,
+];
+---
+
+{
+  href ? (
+    <a href={href} class:list={[...cardClasses, "no-underline"]}>
+      {hasMedia && (
+        <div class="w-full overflow-hidden border-b border-border-subtle">
+          <slot name="media" />
+        </div>
+      )}
+      <div class:list={["flex flex-1 flex-col gap-3", paddingClasses[padding]]}>
+        <slot />
+      </div>
+      {hasFooter && (
+        <div class="border-t border-border-subtle bg-surface-muted px-5 py-3 sm:px-6">
+          <slot name="footer" />
+        </div>
+      )}
+    </a>
+  ) : (
+    <Tag class:list={cardClasses}>
+      {hasMedia && (
+        <div class="w-full overflow-hidden border-b border-border-subtle">
+          <slot name="media" />
+        </div>
+      )}
+      <div class:list={["flex flex-1 flex-col gap-3", paddingClasses[padding]]}>
+        <slot />
+      </div>
+      {hasFooter && (
+        <div class="border-t border-border-subtle bg-surface-muted px-5 py-3 sm:px-6">
+          <slot name="footer" />
+        </div>
+      )}
+    </Tag>
+  )
+}
