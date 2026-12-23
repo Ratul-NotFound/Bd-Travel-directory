@@ -173,11 +173,22 @@
   .accordion-panel {
     display: grid;
     grid-template-rows: 0fr;
-    transition: grid-template-rows var(--duration-normal) var(--ease-editorial);
+    visibility: hidden;
+    transition:
+      grid-template-rows var(--duration-normal) var(--ease-editorial),
+      visibility var(--duration-normal) step-end;
+  }
+
+  .accordion-panel[data-open="false"] {
+    visibility: hidden;
   }
 
   .accordion-panel[data-open="true"] {
     grid-template-rows: 1fr;
+    visibility: visible;
+    transition:
+      grid-template-rows var(--duration-normal) var(--ease-editorial),
+      visibility 0s step-start;
   }
 
   .accordion-panel-inner {

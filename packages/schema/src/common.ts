@@ -4,8 +4,21 @@ import { z } from "zod";
 const ISO_DATE_ONLY_RE = /^(\d{4})-(\d{2})-(\d{2})$/;
 const ISO_DATETIME_RE =
   /^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})(?::(\d{2})(?:\.\d{1,9})?)?(?:Z|([+-])(\d{2}):(\d{2}))$/;
-const ROOT_RELATIVE_PATH_RE = /^\/(?!\/)\S+$/;
+const ROOT_RELATIVE_PATH_RE = /^\/(?![/\\])[^\s\\]+$/;
 const SLUG_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+
+function isSafeRootRelativePath(value: string): boolean {
+  if (!ROOT_RELATIVE_PATH_RE.test(value)) {
+    return false;
+  }
+  for (let i = 0; i < value.length; i += 1) {
+    const code = value.charCodeAt(i);
+    if (code <= 0x1f || code === 0x7f) {
+      return false;
+    }
+  }
+  return true;
+}
 
 function isValidCalendarDate(year: number, month: number, day: number): boolean {
   if (month < 1 || month > 12 || day < 1 || day > 31) {
@@ -82,7 +95,7 @@ export const HttpUrlSchema = z
 export const MediaUrlSchema = z
   .string()
   .refine(
-    (value) => HttpUrlSchema.safeParse(value).success || ROOT_RELATIVE_PATH_RE.test(value),
+    (value) => HttpUrlSchema.safeParse(value).success || isSafeRootRelativePath(value),
     "Must be an http(s) URL or root-relative path",
   );
 
@@ -146,16 +159,32 @@ export const SearchAliasesSchema = z.array(NonEmptyStringSchema).default([]);
 
 export const MediaLicenseSchema = z.enum(["own", "permissioned", "cc-by", "cc-by-sa", "cc0"]);
 
-export const MediaAssetSchema = z.object({
-  url: MediaUrlSchema,
-  alt: LocalizedTextSchema,
-  credit: NonEmptyStringSchema,
-  license: MediaLicenseSchema,
-  sourceUrl: HttpUrlSchema.optional(),
-  width: z.number().int().positive().optional(),
-  height: z.number().int().positive().optional(),
-  blurDataUrl: NonEmptyStringSchema.optional(),
-});
+const SOURCE_URL_REQUIRED_LICENSES: ReadonlySet<z.infer<typeof MediaLicenseSchema>> = new Set([
+  "cc-by",
+  "cc-by-sa",
+  "cc0",
+]);
+
+export const MediaAssetSchema = z
+  .object({
+    url: MediaUrlSchema,
+    alt: LocalizedTextSchema,
+    credit: NonEmptyStringSchema,
+    license: MediaLicenseSchema,
+    sourceUrl: HttpUrlSchema.optional(),
+    width: z.number().int().positive().optional(),
+    height: z.number().int().positive().optional(),
+    blurDataUrl: NonEmptyStringSchema.optional(),
+  })
+  .superRefine((asset, ctx) => {
+    if (SOURCE_URL_REQUIRED_LICENSES.has(asset.license) && !asset.sourceUrl) {
+      ctx.addIssue({
+        code: z.ZodIssueCode.custom,
+        message: `MediaAsset with license "${asset.license}" requires a valid sourceUrl`,
+        path: ["sourceUrl"],
+      });
+    }
+  });
 
 export type LocalizedText = z.infer<typeof LocalizedTextSchema>;
 export type Coordinates = z.infer<typeof CoordinatesSchema>;

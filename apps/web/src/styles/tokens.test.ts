@@ -124,4 +124,20 @@ describe("Delta Editorial design tokens and global styles", () => {
       /opacity\s+var\(--duration-slow\)\s+var\(--ease-editorial\)/i,
     );
   });
+
+  it("hides collapsed .accordion-panel content from assistive tech and reveals it when open", async () => {
+    const globalCss = await readFile(GLOBAL_CSS_PATH, "utf8");
+
+    const closedBlock = extractBlock(
+      globalCss,
+      /\.accordion-panel\[data-open="false"\]\s*\{([\s\S]*?)\}/,
+    );
+    expect(closedBlock).toMatch(/visibility\s*:\s*hidden/i);
+
+    const openBlock = extractBlock(
+      globalCss,
+      /\.accordion-panel\[data-open="true"\]\s*\{([\s\S]*?)\}/,
+    );
+    expect(openBlock).toMatch(/visibility\s*:\s*visible/i);
+  });
 });

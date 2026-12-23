@@ -15,14 +15,24 @@ import {
   parseIsoDateMs,
 } from "./common.js";
 
-export const ForeignVisitorInfoSchema = z.object({
-  permitRequired: z.boolean(),
-  permitDetails: LocalizedTextSchema.optional(),
-  atmAndCashNote: LocalizedTextSchema,
-  networkCoverage: LocalizedTextSchema,
-  etiquetteAndSafety: LocalizedTextSchema,
-  touristPoliceContact: NonEmptyStringSchema,
-});
+export const ForeignVisitorInfoSchema = z
+  .object({
+    permitRequired: z.boolean(),
+    permitDetails: LocalizedTextSchema.optional(),
+    atmAndCashNote: LocalizedTextSchema,
+    networkCoverage: LocalizedTextSchema,
+    etiquetteAndSafety: LocalizedTextSchema,
+    touristPoliceContact: NonEmptyStringSchema,
+  })
+  .superRefine((info, ctx) => {
+    if (info.permitRequired && !info.permitDetails) {
+      ctx.addIssue({
+        code: z.ZodIssueCode.custom,
+        message: "permitDetails (en and bn) is required when permitRequired is true",
+        path: ["permitDetails"],
+      });
+    }
+  });
 
 export const DistrictSchema = z.object({
   slug: SlugSchema,

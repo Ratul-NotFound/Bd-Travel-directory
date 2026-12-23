@@ -9,7 +9,9 @@ export interface Props {
 
 const { lang = "en", label, class: className = "" } = Astro.props;
 
-const resolvedLabel = label ?? (lang === "bn" ? "প্রচারিত" : "Sponsored");
+const trimmed = label?.trim();
+const resolvedLabel =
+  trimmed && trimmed.length > 0 ? trimmed : lang === "bn" ? "প্রচারিত" : "Sponsored";
 const ariaLabel =
   lang === "bn"
     ? `প্রচারিত বিষয়বস্তু: ${resolvedLabel}`

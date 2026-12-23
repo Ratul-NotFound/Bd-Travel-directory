@@ -27,8 +27,9 @@ Live coordination board owned by **Pod 1 (Program Manager / Orchestrator)** per 
 | **0.3** | Pod 2         | `@64places/schema` Zod domain contracts + publish validators                                                                  | `DONE` | `d1d6738`                                   |
 | **0.4** | Pod 5         | `ContentSource` + `LocalJsonContentSource` + Sylhet flagship & 2 preview seeds + `validate:seed`                              | `DONE` | `a8f875c`                                   |
 | **0.5** | Pod 3 + 4     | Astro shell, Delta Editorial `tokens.css` (light/dark), `global.css`, `BaseLayout`, UI kit, `/[lang]/styleguide`              | `DONE` | `6c81631`, `aa0ba8d`                        |
-| **0.6** | Pod 2         | `.github/workflows/ci.yml` + `scripts/check-bundle-budget.ts` (`<= 150 KB` gz) + unit tests                                   | `DONE` | Phase 0 Task 5                              |
-| **0.7** | Pod 6         | `docs/content/` SOPs (`style-guide.md`, `source-log-template.md`, `foreign-permit-checklist.md`, `image-license-register.md`) | `DONE` | Phase 0 Task 5                              |
+| **0.6** | Pod 2         | `.github/workflows/ci.yml` + `scripts/check-bundle-budget.ts` (`<= 150 KB` gz) + unit tests                                   | `DONE` | `a00f14c`, `a385725`                        |
+| **0.7** | Pod 6         | `docs/content/` SOPs (`style-guide.md`, `source-log-template.md`, `foreign-permit-checklist.md`, `image-license-register.md`) | `DONE` | `a00f14c`, `a385725`                        |
+| **0.8** | Pod 2 + 3 + 6 | Phase 0 final hardening pass (schema security/contracts, accordion a11y, DisclosureBadge/Bangla duration, SOP & CI alignment) | `DONE` | Final review fix wave                       |
 
 ---
 
@@ -36,14 +37,14 @@ Live coordination board owned by **Pod 1 (Program Manager / Orchestrator)** per 
 
 ### Wave B (Parallel Pods in Isolated Worktrees)
 
-| Task    | Pod       | Deliverable                                                                                         | Status  | Depends On |
-| ------- | --------- | --------------------------------------------------------------------------------------------------- | ------- | ---------- |
-| **1.1** | Pod 5     | Sanity Studio schemas + RBAC + `SanityContentSource`                                                | `READY` | 0.3, 0.4   |
-| **1.2** | Pod 5     | Cloudflare Edge Workers (`/api/live`, `/api/contact`, `/api/report`) via TDD                        | `READY` | 0.3        |
-| **1.3** | Pod 4     | Path i18n (`/en/`, `/bn/`), `hreflang`, language switcher, nav/footer, `/404`, `/offline`           | `READY` | 0.5        |
-| **1.4** | Pod 3 + 4 | Landing page: hero + interactive 64-district SVG Bangladesh map + spotlight rails                   | `READY` | 0.5, 1.3   |
-| **1.5** | Pod 4     | Flagship story-scroll district page + preview mini-page + permit callout + empty-safe promo slots   | `READY` | 0.4, 0.5   |
-| **1.6** | Pod 6     | Wave 1 content: 10 Flagships + 54 Previews (`data/seed/`) + `docs/content/sources/` + license audit | `READY` | 0.3, 0.7   |
+| Task    | Pod       | Deliverable                                                                                                                                   | Status  | Depends On |
+| ------- | --------- | --------------------------------------------------------------------------------------------------------------------------------------------- | ------- | ---------- |
+| **1.1** | Pod 5     | Sanity Studio schemas + RBAC + `SanityContentSource`                                                                                          | `READY` | 0.3, 0.4   |
+| **1.2** | Pod 5     | Cloudflare Edge Workers (`/api/live`, `/api/contact`, `/api/report`) via TDD                                                                  | `READY` | 0.3        |
+| **1.3** | Pod 4     | Wire `@astrojs/check` + `eslint-plugin-astro`, then path i18n (`/en/`, `/bn/`), `hreflang`, language switcher, nav/footer, `/404`, `/offline` | `READY` | 0.5        |
+| **1.4** | Pod 3 + 4 | Landing page: hero + interactive 64-district SVG Bangladesh map + spotlight rails                                                             | `READY` | 0.5, 1.3   |
+| **1.5** | Pod 4     | Flagship story-scroll district page + preview mini-page + permit callout + empty-safe promo slots                                             | `READY` | 0.4, 0.5   |
+| **1.6** | Pod 6     | Wave 1 content: 10 Flagships + 54 Previews (`data/seed/`) + `docs/content/sources/` + license audit                                           | `READY` | 0.3, 0.7   |
 
 ### Wave C & Wave D (Integration, Ops & Release Gate)
 
@@ -57,7 +58,7 @@ Live coordination board owned by **Pod 1 (Program Manager / Orchestrator)** per 
 | **1.12** | Pod 7     | Security & HTTP headers audit (CSP, HSTS, WAF, Turnstile, dependency audit)                                                                         | `BACKLOG` | Wave B & C |
 | **1.13** | Pod 7 + 1 | Full Release QA Gate (Playwright matrix, axe-core, Lighthouse CI, independent code review, Owner sign-off)                                          | `BACKLOG` | 1.11, 1.12 |
 
-> **Phase 1 Toolchain Note (Pod 2 / Pod 7):** `astro@7.x` (`>=7.2.8`) and `vitest@5.x` require Node.js 22+ (`>=22.23.4` / `^22.12 || >=24`). While Phase 0 runs on Node 20, CI runs `pnpm audit --audit-level=high` in a non-blocking `security-audit` job; upgrade runtime to Node 22+ in Phase 1 (Task 1.11/1.12) to unlock patched Astro 7 / Vitest 5 and enforce blocking audits.
+> **Phase 1 Toolchain Note (Pod 2 / Pod 4 / Pod 7):** Phase 1 Task 1.3 begins by wiring `@astrojs/check` + `eslint-plugin-astro` so `.astro` templates participate in typechecking and linting. Additionally, `astro@7.x` (`>=7.2.8`) and `vitest@5.x` require Node.js 22+ (`>=22.23.4` / `^22.12 || >=24`). While Phase 0 runs on Node 20, CI runs `pnpm audit --audit-level=high` in a non-blocking `security-audit` job; upgrade runtime to Node 22+ in Phase 1 (Task 1.11/1.12) to unlock patched Astro 7 / Vitest 5 and enforce blocking audits.
 
 ---
 
@@ -69,3 +70,4 @@ Live coordination board owned by **Pod 1 (Program Manager / Orchestrator)** per 
 - [x] Astro static build & Delta Editorial light/dark tokens + UI kit verified
 - [x] GitHub Actions CI workflow & `<= 150 KB` gzipped JS bundle budget check passing
 - [x] Editorial SOPs (`docs/content/*`) & Pod Task Board (`docs/plans/board.md`) published
+- [x] Phase 0 final hardening pass completed (schema hardening, accordion a11y, DisclosureBadge/styleguide fixes, SOP & CI sync)

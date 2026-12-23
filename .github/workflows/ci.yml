@@ -48,8 +48,8 @@ jobs:
       - name: Validate seed data
         run: pnpm validate:seed
 
-      - name: Build web app
-        run: pnpm --filter @64places/web build
+      - name: Build all workspaces and web app
+        run: pnpm build
 
       - name: Check JS bundle budget
         run: pnpm check:budget

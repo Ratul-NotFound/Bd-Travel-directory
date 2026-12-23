@@ -28,7 +28,7 @@ Every user-facing text field in `packages/schema` uses `LocalizedText` (`{ en: s
 
 ## 3. Search Aliases (`searchAliases[]`)
 
-Every district, place, food, product, route, tradition, heritage item, and itinerary should include `searchAliases[]` covering:
+Every `district`, `place`, `food`, `product`, `route`, `tradition`, `story`, `heritage`, `itinerary`, `event`, and `stay` should include `searchAliases[]` covering:
 
 1. **English spelling & legacy variants** (e.g., `"Bogura"`, `"Bogra"`)
 2. **Bangla script** (e.g., `"বগুড়া"`, `"বগুড়ার দই"`, `"মহাস্থানগড়"`)
@@ -41,8 +41,8 @@ Every district, place, food, product, route, tradition, heritage item, and itine
 1. **Coordinates (`CoordinatesSchema`):**
    - Must stay strictly inside Bangladesh bounds: `lat` in `20.5–26.7`, `lng` in `88.0–92.7`.
    - Always verify `lat` (~`20.x–26.x`) vs `lng` (~`88.x–92.x`) to prevent swapped coordinates.
-2. **Multi-Leg Routes (`RouteSchema`):**
-   - Every `Route` requires at least 1 `leg`, valid `min <= max` for `durationMin` and `fareBdt`, and an ISO-8601 `lastVerified` date (`YYYY-MM-DD`).
+2. **Multi-Leg Routes (`RouteSchema` & `RouteLegSchema`):**
+   - Every `Route` requires at least 1 `RouteLeg` in `legs[]`, valid `min <= max` for `totalDurationMin` and `totalFareBdt` (and each leg's `durationMin` and `fareBdt`), and an ISO-8601 `lastVerified` date (`YYYY-MM-DD`).
    - Use real Dhaka departure hubs (`Kamalapur Railway Station`, `Sadarghat Launch Terminal`, `Gabtoli Bus Terminal`, `Sayedabad Bus Terminal`, `Mohakhali Bus Terminal`, `Hazrat Shahjalal International Airport (HSIA)`).
    - Mark `easiestBadge: true` only on the single most reliable door-to-door option for first-time visitors.
    - Include `seasonalMonths[]` whenever access depends on season (e.g., Saint Martin's ships Nov–Mar, Haor boat routes Jun–Oct).
@@ -50,7 +50,8 @@ Every district, place, food, product, route, tradition, heritage item, and itine
    - `unescoFlag: true` is reserved strictly for official UNESCO World Heritage Sites (e.g., Historic Mosque City of Bagerhat, Ruins of the Buddhist Vihara at Paharpur / Somapura Mahavihara in Naogaon, The Sundarbans).
    - `giCertified: true` requires verification against the **Department of Patents, Designs and Trademarks (DPDT), Bangladesh** official GI registry, recorded in `giRegistrationNote` and logged in the district's source log.
 4. **Sponsored Content Firewall (Spec §5.4):**
-   - Any `Promotion` or sponsored `Stay` (`isSponsored: true`) must carry `disclosureLabel: { en: "Sponsored", bn: "প্রচারিত" }`.
+   - `Stay.isSponsored` (boolean in `StaySchema`) flags a sponsored stay entry so UI components always render an explicit disclosure badge when `true`.
+   - Commercial placements live in `PromotionSchema` and must include `disclosureLabel: { en: "Sponsored", bn: "প্রচারিত" }`, a valid date window with `startsAt < endsAt`, and `districtSlugs` covering the bundle's `district.slug`.
    - Sponsored placements never alter editorial rankings, "Must-See" selections, or "Easiest Way" route recommendations.
 
 ---

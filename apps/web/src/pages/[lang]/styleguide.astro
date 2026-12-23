@@ -115,11 +115,24 @@ const sampleRoutes = sylhetBundle
   ? sylhetBundle.routes.filter((route) => route.easiestBadge || route.legs.length > 1)
   : [];
 
+const BANGLA_DIGITS = ["০", "১", "২", "৩", "৪", "৫", "৬", "৭", "৮", "৯"] as const;
+const toBanglaDigits = (value: number) =>
+  String(value).replace(/\d/g, (digit) => BANGLA_DIGITS[Number(digit)] ?? digit);
+const formatSingleDurationBn = (totalMin: number) => {
+  const hours = Math.floor(totalMin / 60);
+  const rem = totalMin % 60;
+  if (hours === 0) {
+    return `${toBanglaDigits(rem)} মি.`;
+  }
+  return rem > 0
+    ? `${toBanglaDigits(hours)} ঘণ্টা ${toBanglaDigits(rem)} মি.`
+    : `${toBanglaDigits(hours)} ঘণ্টা`;
+};
 const formatRange = (min: number, max: number) =>
   `${min.toLocaleString(lang)}–${max.toLocaleString(lang)}`;
 const formatMinutes = (min: number, max: number) =>
   isBangla
-    ? `${formatRange(Math.round(min / 60), Math.round(max / 60))} ঘণ্টা`
+    ? `${formatSingleDurationBn(min)} – ${formatSingleDurationBn(max)}`
     : `${Math.floor(min / 60)}h ${min % 60}m – ${Math.floor(max / 60)}h ${max % 60}m`;
 ---
 
@@ -377,7 +390,7 @@ const formatMinutes = (min: number, max: number) =>
               </Button>
             </div>
 
-            <div id="accordion-demo" class="accordion-panel" data-open="false">
+            <div id="accordion-demo" class="accordion-panel" data-open="false" inert>
               <div class="accordion-panel-inner">
                 <div class="mt-4 flex flex-col gap-2 border-t border-border-subtle pt-4 text-sm text-ink-secondary">
                   <p class="m-0">
@@ -408,8 +421,10 @@ const formatMinutes = (min: number, max: number) =>
       const trigger = document.getElementById("accordion-trigger");
       const panel = document.getElementById("accordion-demo");
       trigger?.addEventListener("click", () => {
-        const nextOpen = panel?.getAttribute("data-open") !== "true";
-        panel?.setAttribute("data-open", nextOpen ? "true" : "false");
+        if (!panel) return;
+        const nextOpen = panel.getAttribute("data-open") !== "true";
+        panel.setAttribute("data-open", nextOpen ? "true" : "false");
+        panel.inert = nextOpen ? false : true;
         trigger.setAttribute("aria-expanded", nextOpen ? "true" : "false");
       });
     })();

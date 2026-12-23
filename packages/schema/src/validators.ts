@@ -85,6 +85,15 @@ export function validatePublishableDistrict(
     }
   }
 
+  for (const promo of data.promotions ?? []) {
+    if (!promo.districtSlugs.includes(district.slug)) {
+      const key = promo.id ?? promo.partnerId;
+      errors.push(
+        `promotion "${key}" districtSlugs [${promo.districtSlugs.join(", ")}] does not include "${district.slug}"`,
+      );
+    }
+  }
+
   if (district.tier === "flagship") {
     if (!district.tagline) {
       errors.push(`Flagship district "${district.slug}" requires tagline`);

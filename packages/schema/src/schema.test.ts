@@ -8,6 +8,7 @@ import {
   ForeignVisitorInfoSchema,
   LocalizedTextSchema,
   MediaAssetSchema,
+  MediaUrlSchema,
   PartnerSchema,
   PlaceSchema,
   ProductSchema,
@@ -260,6 +261,40 @@ describe("@64places/schema common primitives", () => {
       MediaAssetSchema.safeParse({ ...makeValidMedia(), alt: { en: " ", bn: "রাতারগুল" } }).success,
     ).toBe(false);
   });
+
+  it("rejects backslashes and ASCII control characters in MediaUrlSchema", () => {
+    expect(MediaUrlSchema.safeParse("/images/sylhet/ratargul.avif").success).toBe(true);
+    expect(MediaUrlSchema.safeParse("/\\evil.example/img.webp").success).toBe(false);
+    expect(MediaUrlSchema.safeParse("/images/dir\\file.webp").success).toBe(false);
+    expect(MediaUrlSchema.safeParse("/images/a\u0000b.webp").success).toBe(false);
+    expect(MediaUrlSchema.safeParse("/images/a\u001fb.webp").success).toBe(false);
+    expect(MediaUrlSchema.safeParse("/images/a\u007fb.webp").success).toBe(false);
+    expect(MediaUrlSchema.safeParse("/images/a\nb.webp").success).toBe(false);
+  });
+
+  it("requires valid sourceUrl for cc-by, cc-by-sa, and cc0 MediaAsset licenses", () => {
+    for (const license of ["cc-by", "cc-by-sa", "cc0"] as const) {
+      const missingSource = MediaAssetSchema.safeParse({ ...makeValidMedia(), license });
+      expect(missingSource.success).toBe(false);
+      if (!missingSource.success) {
+        expect(missingSource.error.issues.some((issue) => issue.path[0] === "sourceUrl")).toBe(
+          true,
+        );
+      }
+
+      const withSource = MediaAssetSchema.safeParse({
+        ...makeValidMedia(),
+        license,
+        sourceUrl: "https://commons.wikimedia.org/wiki/File:Ratargul.jpg",
+      });
+      expect(withSource.success).toBe(true);
+    }
+
+    expect(MediaAssetSchema.safeParse({ ...makeValidMedia(), license: "own" }).success).toBe(true);
+    expect(
+      MediaAssetSchema.safeParse({ ...makeValidMedia(), license: "permissioned" }).success,
+    ).toBe(true);
+  });
 });
 
 describe("@64places/schema entities", () => {
@@ -367,6 +402,37 @@ describe("@64places/schema entities", () => {
         active: true,
       }).success,
     ).toBe(true);
+  });
+
+  it("requires non-empty bilingual permitDetails when ForeignVisitorInfo permitRequired is true", () => {
+    const missingPermitDetails = ForeignVisitorInfoSchema.safeParse(
+      makeValidForeignVisitorInfo({ permitRequired: true }),
+    );
+    expect(missingPermitDetails.success).toBe(false);
+    if (!missingPermitDetails.success) {
+      expect(
+        missingPermitDetails.error.issues.some((issue) => issue.path[0] === "permitDetails"),
+      ).toBe(true);
+    }
+
+    const blankPermitDetails = ForeignVisitorInfoSchema.safeParse(
+      makeValidForeignVisitorInfo({
+        permitRequired: true,
+        permitDetails: { en: "   ", bn: "পারমিট প্রয়োজন" },
+      }),
+    );
+    expect(blankPermitDetails.success).toBe(false);
+
+    const validPermitDetails = ForeignVisitorInfoSchema.safeParse(
+      makeValidForeignVisitorInfo({
+        permitRequired: true,
+        permitDetails: {
+          en: "Register with the district administration prior to travel.",
+          bn: "ভ্রমণের আগে জেলা প্রশাসনের কাছে নিবন্ধন করতে হবে।",
+        },
+      }),
+    );
+    expect(validPermitDetails.success).toBe(true);
   });
 });
 
@@ -543,5 +609,29 @@ describe("@64places/schema validators", () => {
     const result = validatePublishableDistrict(mismatched, new Date("2026-12-24T00:00:00Z"));
     expect(result.valid).toBe(false);
     expect(result.errors.some((err) => err.includes("khulna"))).toBe(true);
+  });
+
+  it("rejects promotions whose districtSlugs omit the bundle district slug", () => {
+    const mismatchedPromo = makeValidFlagshipBundle({
+      promotions: [
+        {
+          id: "promo-wrong-district",
+          partnerId: "partner-coxs-resort",
+          placement: "stay-slot",
+          districtSlugs: ["coxs-bazar"],
+          startsAt: "2026-12-01",
+          endsAt: "2026-12-31",
+          targetUrl: "https://example.com/offer",
+          disclosureLabel: { en: "Sponsored", bn: "প্রচারিত" },
+          active: true,
+        },
+      ],
+    });
+
+    const result = validatePublishableDistrict(mismatchedPromo, new Date("2026-12-24T00:00:00Z"));
+    expect(result.valid).toBe(false);
+    expect(
+      result.errors.some((err) => err.includes("promo-wrong-district") && err.includes("sylhet")),
+    ).toBe(true);
   });
 });
