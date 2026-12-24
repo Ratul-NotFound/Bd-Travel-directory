@@ -1,7 +1,8 @@
 ---
 import type { SupportedLocale } from "@64places/config";
-import { parseIsoDateMs, type Promotion, type PromotionPlacement } from "@64places/schema";
+import type { Promotion, PromotionPlacement } from "@64places/schema";
 import { pickText } from "../../lib/i18n.js";
+import { filterActivePromotions } from "../../lib/promotions.js";
 import DisclosureBadge from "../ui/DisclosureBadge.astro";
 
 export interface Props {
@@ -14,22 +15,7 @@ export interface Props {
 
 const { promotions, placement, lang, districtSlug, now = new Date() } = Astro.props;
 const isBangla = lang === "bn";
-const nowMs = now.getTime();
-
-const activePromotions = promotions.filter((promo) => {
-  if (!promo.active || promo.placement !== placement) {
-    return false;
-  }
-  if (districtSlug && !promo.districtSlugs.includes(districtSlug)) {
-    return false;
-  }
-  const startMs = parseIsoDateMs(promo.startsAt);
-  const endMs = parseIsoDateMs(promo.endsAt);
-  if (startMs === null || endMs === null || Number.isNaN(nowMs)) {
-    return false;
-  }
-  return nowMs >= startMs && nowMs <= endMs;
-});
+const activePromotions = filterActivePromotions(promotions, { placement, districtSlug, now });
 
 const formatPartnerName = (partnerId: string): string =>
   partnerId

@@ -1,8 +1,9 @@
 ---
 import type { SupportedLocale } from "@64places/config";
-import type { District, DistrictBundle, PlaceCategory, StayTier } from "@64places/schema";
+import type { District, DistrictBundle, HeritageType, PlaceCategory, StayTier } from "@64places/schema";
 import { DIVISION_META } from "../../data/bangladesh-map-paths.js";
 import { localizedPath, pickText, toBanglaDigits } from "../../lib/i18n.js";
+import { filterActivePromotions } from "../../lib/promotions.js";
 import { formatFareRange, formatMonthsLabel } from "../../lib/routes.js";
 import PromoSlot from "../promo/PromoSlot.astro";
 import ForeignEssentialsBox from "../route/ForeignEssentialsBox.astro";
@@ -35,6 +36,12 @@ const hasCulture = traditions.length > 0 || stories.length > 0 || events.length 
 const heritages = bundle.heritages ?? [];
 const itineraries = bundle.itineraries ?? [];
 const promotions = bundle.promotions ?? [];
+const renderNow = new Date();
+const activeStayPromos = filterActivePromotions(promotions, {
+  placement: "stay-slot",
+  districtSlug: district.slug,
+  now: renderNow,
+});
 
 const categoryLabels: Record<PlaceCategory, { en: string; bn: string }> = {
   nature: { en: "Nature", bn: "প্রকৃতি" },
@@ -52,6 +59,13 @@ const stayTierLabels: Record<StayTier, { en: string; bn: string }> = {
   mid: { en: "Mid-range", bn: "মাঝারি" },
   luxury: { en: "Luxury", bn: "বিলাসবহুল" },
   "eco-resort": { en: "Eco-resort", bn: "ইকো-রিসোর্ট" },
+};
+
+const heritageTypeLabels: Record<HeritageType, { en: string; bn: string }> = {
+  unesco: { en: "UNESCO", bn: "ইউনেস্কো" },
+  archaeological: { en: "Archaeological", bn: "প্রত্নতাত্ত্বিক" },
+  cultural: { en: "Cultural", bn: "সাংস্কৃতিক" },
+  architectural: { en: "Architectural", bn: "স্থাপত্য" },
 };
 
 const copy = isBangla
@@ -516,7 +530,9 @@ const districtName = pickText(district.name, lang);
                 <Card padding="md" class="reveal">
                   <div class="flex flex-wrap items-center gap-2">
                     <Badge variant="terracotta">
-                      {heritage.unescoFlag ? copy.unescoBadge : heritage.heritageType.toUpperCase()}
+                      {heritage.unescoFlag
+                        ? copy.unescoBadge
+                        : pickText(heritageTypeLabels[heritage.heritageType], lang)}
                     </Badge>
                     {heritage.period && (
                       <span class="type-caption text-ink-muted">
@@ -577,7 +593,7 @@ const districtName = pickText(district.name, lang);
 
     <!-- 9. Stay + PromoSlot -->
     {
-      (bundle.stays.length > 0 || promotions.length > 0) && (
+      (bundle.stays.length > 0 || activeStayPromos.length > 0) && (
         <section id="stay" aria-labelledby="stay-heading" class="flex flex-col gap-6">
           <div class="flex flex-col gap-2">
             <Badge variant="river" class="w-fit">{copy.stayEyebrow}</Badge>
@@ -589,6 +605,7 @@ const districtName = pickText(district.name, lang);
             placement="stay-slot"
             lang={lang}
             districtSlug={district.slug}
+            now={renderNow}
           />
 
           {bundle.stays.length > 0 && (
@@ -619,7 +636,7 @@ const districtName = pickText(district.name, lang);
                         href={stay.bookingUrl}
                         target="_blank"
                         rel={stay.isSponsored ? "sponsored noopener noreferrer" : "noopener noreferrer"}
-                        class="font-semibold text-river underline-offset-2 hover:underline"
+                        class="touch-target rounded-sm px-2 font-semibold text-river underline-offset-2 hover:underline"
                       >
                         {copy.bookStay}
                       </a>
@@ -668,13 +685,13 @@ const districtName = pickText(district.name, lang);
                       <p class="m-0 text-sm font-bold text-ink">{pickText(day.title, lang)}</p>
                       <p class="m-0 text-sm text-ink-secondary">{pickText(day.summary, lang)}</p>
                       {day.placeSlugs.length > 0 && (
-                        <div class="flex flex-wrap gap-1.5 pt-1">
+                        <div class="flex flex-wrap gap-2 pt-1">
                           {day.placeSlugs.map((slug) => {
                             const place = placeBySlug.get(slug);
                             return place ? (
                               <a
                                 href={`#place-${slug}`}
-                                class="rounded-sm border border-border-subtle bg-card px-2 py-0.5 text-xs font-medium text-river no-underline hover:bg-river-soft"
+                                class="touch-target rounded-sm border border-border-subtle bg-card px-3 py-1.5 text-xs font-medium text-river no-underline hover:bg-river-soft"
                               >
                                 {pickText(place.name, lang)}
                               </a>
