@@ -1,0 +1,197 @@
+---
+import { BRAND_NAME, SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
+import Badge from "../../components/ui/Badge.astro";
+import Button from "../../components/ui/Button.astro";
+import Card from "../../components/ui/Card.astro";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { getContentSource } from "../../lib/content/index.js";
+import { isSupportedLocale, localizedPath, pickText, toBanglaDigits } from "../../lib/i18n.js";
+
+export function getStaticPaths() {
+  return SUPPORTED_LOCALES.map((lang) => ({
+    params: { lang },
+  }));
+}
+
+const langParam = Astro.params.lang ?? "en";
+const lang: SupportedLocale = isSupportedLocale(langParam) ? langParam : "en";
+const isBangla = lang === "bn";
+
+const source = getContentSource();
+const districts = await source.listDistricts();
+
+const copy = isBangla
+  ? {
+      title: `${BRAND_NAME} — বাংলাদেশের ৬৪ জেলার ভ্রমণ ও ঐতিহ্য নির্দেশিকা`,
+      description:
+        "বাংলাদেশের সব ৬৪ জেলার দর্শনীয় স্থান, ঐতিহ্যবাহী খাবার, জিআই পণ্য ও ঢাকা থেকে যাওয়ার সহজ পথনির্দেশিকা।",
+      eyebrow: "বাংলাদেশ · ৬৪ জেলা",
+      heading: "নদীমাতৃক বাংলার ৬৪ জেলার গল্প",
+      intro:
+        "বাংলা ও ইংরেজি ভাষায় বাংলাদেশের প্রতিটি জেলার ঐতিহ্য, খাবার, জিআই কারুশিল্প ও ঢাকা থেকে যাওয়ার যাচাইকৃত পথনির্দেশনা—মোবাইল ও কম নেটওয়ার্কের জন্য উপযোগী।",
+      ctaDistricts: "৬৪ জেলা ঘুরে দেখুন",
+      ctaPlan: "ভ্রমণ পরিকল্পনা করুন",
+      ctaEssentials: "ভ্রমণের প্রয়োজনীয় তথ্য",
+      pillarsTitle: "প্রতিটি জেলায় যা পাচ্ছেন",
+      seededTitle: "প্রাথমিক জেলা নমুনা",
+      seededNote:
+        "ভ্রমণ গাইড, খাদ্যতালিকা ও যাচাইকৃত রুট কাঠামোসহ প্রাথমিক পর্যায়ের কয়েকটি জেলার তথ্য।",
+      tierFlagship: "ফ্ল্যাগশিপ",
+      tierPreview: "প্রিভিউ",
+      distanceSuffix: "কিমি (ঢাকা থেকে)",
+      styleguideLink: "ডেল্টা এডিটোরিয়াল স্টাইলগাইড দেখুন",
+    }
+  : {
+      title: `${BRAND_NAME} — Bilingual Travel & Heritage Guide to All 64 Districts`,
+      description:
+        "Explore all 64 districts of Bangladesh with verified multi-leg Dhaka routes, iconic foods, GI products, and heritage stories.",
+      eyebrow: "Bangladesh · 64 Districts",
+      heading: "Sixty-Four Stories of the Delta",
+      intro:
+        "Verified multi-leg routes from Dhaka, iconic local foods, official GI crafts, and heritage stories across every district of Bangladesh—crafted in English and Bangla for fast mobile reading.",
+      ctaDistricts: "Explore 64 Districts",
+      ctaPlan: "Plan Your Trip",
+      ctaEssentials: "Bangladesh Essentials",
+      pillarsTitle: "What Every Guide Covers",
+      seededTitle: "Featured Seed Districts",
+      seededNote:
+        "Early preview cards powered directly by our verified bilingual content schema and local seed fixtures.",
+      tierFlagship: "Flagship",
+      tierPreview: "Preview",
+      distanceSuffix: "km from Dhaka",
+      styleguideLink: "Inspect Delta Editorial Styleguide",
+    };
+
+const pillars = [
+  {
+    badge: { en: "Routes", bn: "যাতায়াত" },
+    variant: "river" as const,
+    title: { en: "Multi-Leg Dhaka Routes", bn: "ঢাকা থেকে বহু-ধাপের রুট" },
+    body: {
+      en: "Honest step-by-step trains, buses, launches, and local transfers with verified fare ranges and seasonal alerts.",
+      bn: "রেল, বাস, লঞ্চ ও স্থানীয় যানবাহনের ধাপে ধাপে নির্দেশনা, সম্ভাব্য ভাড়া এবং মৌসুমি সতর্কতা।",
+    },
+  },
+  {
+    badge: { en: "Heritage", bn: "ঐতিহ্য" },
+    variant: "terracotta" as const,
+    title: { en: "UNESCO & GI Crafts", bn: "ইউনেস্কো ও জিআই কারুশিল্প" },
+    body: {
+      en: "Stories behind Bangladesh's mosques, archaeological sites, and Geographical Indication products.",
+      bn: "ঐতিহাসিক স্থাপনা, প্রত্নতাত্ত্বিক নিদর্শন এবং সরকারি স্বীকৃত জিআই পণ্যের পেছনের গল্প।",
+    },
+  },
+  {
+    badge: { en: "Cuisine", bn: "খাবার" },
+    variant: "paddy" as const,
+    title: { en: "Iconic Regional Food", bn: "আঞ্চলিক ঐতিহ্যবাহী খাবার" },
+    body: {
+      en: "Signature dishes, trusted local eateries, and transparent BDT price bands in every district.",
+      bn: "প্রতিটি জেলার বিখ্যাত খাবার, জনপ্রিয় খাবারের জায়গা এবং টাকার পরিমাপে সম্ভাব্য মূল্য।",
+    },
+  },
+  {
+    badge: { en: "Prepared", bn: "সুরক্ষা" },
+    variant: "brass" as const,
+    title: { en: "Permits & Essentials", bn: "অনুমতি ও জরুরি তথ্য" },
+    body: {
+      en: "Upfront foreign-visitor permits for CHT and Sundarbans, cash/ATM realities, and Tourist Police contacts.",
+      bn: "পার্বত্য চট্টগ্রাম ও সুন্দরবন ভ্রমণের অনুমতি, এটিএম/নগদ টাকার সুবিধা এবং ট্যুরিস্ট পুলিশ সহায়তা।",
+    },
+  },
+] as const;
+---
+
+<BaseLayout
+  title={copy.title}
+  description={copy.description}
+  lang={lang}
+  alternatePaths={{ en: "/en/", bn: "/bn/" }}
+>
+  <div class="mx-auto flex max-w-6xl flex-col gap-16 px-4 py-12 sm:px-6 sm:py-16">
+    <section class="flex flex-col items-start gap-5 border-b border-border-subtle pb-12">
+      <Badge variant="river" size="md">{copy.eyebrow}</Badge>
+      <h1 class="type-display m-0 max-w-4xl font-bold text-ink">{copy.heading}</h1>
+      <p class="m-0 max-w-3xl text-lg text-ink-secondary">{copy.intro}</p>
+      <div class="flex flex-wrap gap-3 pt-2">
+        <Button href={localizedPath(lang, "/districts")} variant="primary" size="lg">
+          {copy.ctaDistricts}
+        </Button>
+        <Button href={localizedPath(lang, "/plan")} variant="secondary" size="lg">
+          {copy.ctaPlan}
+        </Button>
+        <Button href={localizedPath(lang, "/bangladesh-essentials")} variant="ghost" size="lg">
+          {copy.ctaEssentials}
+        </Button>
+      </div>
+    </section>
+
+    <section aria-labelledby="pillars-heading" class="flex flex-col gap-6">
+      <h2 id="pillars-heading" class="m-0 font-bold text-ink">{copy.pillarsTitle}</h2>
+      <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        {
+          pillars.map((pillar) => (
+            <Card padding="md">
+              <Badge variant={pillar.variant}>{pickText(pillar.badge, lang)}</Badge>
+              <h3 class="m-0 text-lg font-bold text-ink">{pickText(pillar.title, lang)}</h3>
+              <p class="m-0 text-sm text-ink-secondary">{pickText(pillar.body, lang)}</p>
+            </Card>
+          ))
+        }
+      </div>
+    </section>
+
+    <section aria-labelledby="seeded-heading" class="flex flex-col gap-6">
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <div>
+          <h2 id="seeded-heading" class="m-0 font-bold text-ink">{copy.seededTitle}</h2>
+          <p class="mt-2 max-w-2xl text-ink-secondary">{copy.seededNote}</p>
+        </div>
+        <Button href={localizedPath(lang, "/styleguide")} variant="secondary">
+          {copy.styleguideLink}
+        </Button>
+      </div>
+
+      <div class="grid gap-6 md:grid-cols-3">
+        {
+          districts.map((district) => {
+            const distanceText = isBangla
+              ? toBanglaDigits(district.distanceFromDhakaKm)
+              : district.distanceFromDhakaKm.toLocaleString("en-US");
+            return (
+              <div class="reveal flex">
+                <Card padding="md" class="flex-1">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <Badge variant={district.tier === "flagship" ? "paddy" : "neutral"}>
+                      {district.tier === "flagship" ? copy.tierFlagship : copy.tierPreview}
+                    </Badge>
+                    <span class="type-caption text-ink-muted">
+                      {distanceText} {copy.distanceSuffix}
+                    </span>
+                  </div>
+
+                  <h3 class="m-0 text-xl font-bold text-ink">{pickText(district.name, lang)}</h3>
+                  {
+                    district.tagline && (
+                      <p class="m-0 text-sm text-ink-secondary">
+                        {pickText(district.tagline, lang)}
+                      </p>
+                    )
+                  }
+
+                  <ul class="m-0 flex list-none flex-wrap gap-1.5 p-0 pt-1">
+                    {district.knownFor.slice(0, 3).map((item) => (
+                      <li class="rounded-sm bg-surface-muted px-2 py-1 text-xs text-ink-secondary">
+                        {pickText(item, lang)}
+                      </li>
+                    ))}
+                  </ul>
+                </Card>
+              </div>
+            );
+          })
+        }
+      </div>
+    </section>
+  </div>
+</BaseLayout>

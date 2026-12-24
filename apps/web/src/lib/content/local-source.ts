@@ -1,6 +1,6 @@
-import type { Dirent } from "node:fs";
+import { existsSync, type Dirent } from "node:fs";
 import { readFile, readdir } from "node:fs/promises";
-import { join } from "node:path";
+import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import {
   parseDistrictBundle,
@@ -12,9 +12,26 @@ import {
 } from "@64places/schema";
 import type { ContentSource, DistrictFilter } from "./types.js";
 
-const DEFAULT_SEED_DIR = fileURLToPath(
-  new URL("../../../../../data/seed/districts", import.meta.url),
-);
+function resolveDefaultSeedDir(): string {
+  const startDirs = [dirname(fileURLToPath(import.meta.url)), process.cwd()];
+  for (const start of startDirs) {
+    let current = resolve(start);
+    for (let depth = 0; depth < 8; depth += 1) {
+      const candidate = join(current, "data", "seed", "districts");
+      if (existsSync(candidate)) {
+        return candidate;
+      }
+      const parent = dirname(current);
+      if (parent === current) {
+        break;
+      }
+      current = parent;
+    }
+  }
+  return fileURLToPath(new URL("../../../../../data/seed/districts", import.meta.url));
+}
+
+const DEFAULT_SEED_DIR = resolveDefaultSeedDir();
 
 interface ZodIssueLike {
   path: Array<string | number>;

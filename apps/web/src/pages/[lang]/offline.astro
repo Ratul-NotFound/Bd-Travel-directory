@@ -1,0 +1,75 @@
+---
+import { BRAND_NAME, SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
+import Badge from "../../components/ui/Badge.astro";
+import Button from "../../components/ui/Button.astro";
+import Card from "../../components/ui/Card.astro";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { isSupportedLocale, localizedPath } from "../../lib/i18n.js";
+
+export function getStaticPaths() {
+  return SUPPORTED_LOCALES.map((lang) => ({
+    params: { lang },
+  }));
+}
+
+const langParam = Astro.params.lang ?? "en";
+const lang: SupportedLocale = isSupportedLocale(langParam) ? langParam : "en";
+const isBangla = lang === "bn";
+
+const copy = isBangla
+  ? {
+      title: `অফলাইন মোড — ${BRAND_NAME}`,
+      description: "ইন্টারনেট সংযোগ বিচ্ছিন্ন থাকলেও সংরক্ষিত জেলা গাইড পড়া যাবে।",
+      badge: "অফলাইন অবস্থা",
+      heading: "আপনি এখন অফলাইনে আছেন",
+      body: "এই মুহূর্তে নতুন পাতা লোড করার জন্য ইন্টারনেট সংযোগ পাওয়া যাচ্ছে না। আগে খোলা ও সংরক্ষিত জেলা গাইডগুলো অফলাইনেও পড়া যাবে।",
+      tip: "সংযোগ ফিরে এলে নিচের বাটনে চাপ দিয়ে আবার চেষ্টা করুন অথবা হোম পাতায় ফিরে যান।",
+      retryLabel: "পুনরায় চেষ্টা করুন",
+      homeLabel: "হোম পাতায় ফিরুন",
+    }
+  : {
+      title: `Offline — ${BRAND_NAME}`,
+      description: "You appear to be offline. Previously visited 64 Places guides remain cached.",
+      badge: "Offline Mode",
+      heading: "You are currently offline",
+      body: "A live network connection isn't available to fetch this page right now. Any district guides you previously opened remain readable from your device cache.",
+      tip: "Reconnect to mobile data or Wi-Fi and try again, or return to the cached home page.",
+      retryLabel: "Try Again",
+      homeLabel: "Back to Home",
+    };
+---
+
+<BaseLayout
+  title={copy.title}
+  description={copy.description}
+  lang={lang}
+  noindex={true}
+  alternatePaths={{ en: "/en/offline", bn: "/bn/offline" }}
+>
+  <section class="mx-auto flex max-w-3xl flex-col gap-8 px-4 py-16 sm:px-6 sm:py-24">
+    <Card padding="lg">
+      <Badge variant="brass" size="md">{copy.badge}</Badge>
+      <h1 class="m-0 font-bold text-ink">{copy.heading}</h1>
+      <p class="m-0 text-ink-secondary">{copy.body}</p>
+      <p class="m-0 text-sm text-ink-muted">{copy.tip}</p>
+
+      <div slot="footer" class="flex flex-wrap gap-3">
+        <Button type="button" id="offline-retry-btn" variant="primary">
+          {copy.retryLabel}
+        </Button>
+        <Button href={localizedPath(lang, "/")} variant="secondary">
+          {copy.homeLabel}
+        </Button>
+      </div>
+    </Card>
+  </section>
+
+  <script is:inline>
+    (() => {
+      const retryBtn = document.getElementById("offline-retry-btn");
+      retryBtn?.addEventListener("click", () => {
+        window.location.reload();
+      });
+    })();
+  </script>
+</BaseLayout>

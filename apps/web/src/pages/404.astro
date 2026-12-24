@@ -1,0 +1,41 @@
+---
+import { BRAND_NAME } from "@64places/config";
+import Badge from "../components/ui/Badge.astro";
+import Button from "../components/ui/Button.astro";
+import Card from "../components/ui/Card.astro";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { localizedPath } from "../lib/i18n.js";
+---
+
+<BaseLayout
+  title={`404 — Page Not Found | ${BRAND_NAME}`}
+  description="The requested page could not be found on 64 Places. Return to the English or Bangla guide."
+  lang="en"
+  noindex={true}
+  alternatePaths={{ en: "/en/", bn: "/bn/" }}
+>
+  <section class="mx-auto flex max-w-3xl flex-col gap-8 px-4 py-16 sm:px-6 sm:py-24">
+    <Card padding="lg">
+      <Badge variant="terracotta" size="md">404 · Route Not Found</Badge>
+      <h1 class="m-0 font-bold text-ink">This route doesn't exist on the map</h1>
+      <p class="m-0 text-ink-secondary">
+        The page you requested may have moved or the district slug could not be matched. Choose an
+        edition below to continue exploring Bangladesh.
+      </p>
+      <p lang="bn" class="m-0 font-bangla text-base leading-relaxed text-ink-secondary">
+        আপনি যে পাতাটি খুঁজছেন তা পাওয়া যায়নি। বাংলাদেশের ৬৪ জেলার ভ্রমণ নির্দেশিকা দেখতে নিচের
+        যেকোনো সংস্করণে ফিরে যান।
+      </p>
+
+      <div slot="footer" class="flex flex-wrap gap-3">
+        <Button href={localizedPath("en", "/")} variant="primary">English Home (/en/)</Button>
+        <Button href={localizedPath("bn", "/")} variant="terracotta">
+          <span lang="bn" class="font-bangla">বাংলা হোম (/bn/)</span>
+        </Button>
+        <Button href={localizedPath("en", "/districts")} variant="secondary">
+          All Districts
+        </Button>
+      </div>
+    </Card>
+  </section>
+</BaseLayout>

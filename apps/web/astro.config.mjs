@@ -2,6 +2,7 @@ import tailwind from "@astrojs/tailwind";
 import { defineConfig } from "astro/config";
 
 export default defineConfig({
+  site: "https://64places.bd",
   output: "static",
   integrations: [
     tailwind({

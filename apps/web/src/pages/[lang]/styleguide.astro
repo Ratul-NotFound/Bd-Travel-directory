@@ -258,17 +258,22 @@ const formatMinutes = (min: number, max: number) =>
           districts.map((district) => (
             <div class="reveal flex">
               <Card interactive padding="md" class="flex-1">
-                <div
-                  slot="media"
-                  class="flex aspect-[3/2] flex-col justify-between bg-river-soft p-4 text-river"
-                >
-                  <span class="font-mono text-xs uppercase tracking-wider opacity-80">
-                    {district.heroMedia.license} · {district.heroMedia.width}×{district.heroMedia.height}
-                  </span>
-                  <p class="m-0 text-sm font-medium leading-snug text-ink">
-                    {district.heroMedia.alt[lang]}
-                  </p>
-                </div>
+                {
+                  district.heroMedia && (
+                    <div
+                      slot="media"
+                      class="flex aspect-[3/2] flex-col justify-between bg-river-soft p-4 text-river"
+                    >
+                      <span class="font-mono text-xs uppercase tracking-wider opacity-80">
+                        {district.heroMedia.license} · {district.heroMedia.width ?? "?"}×
+                        {district.heroMedia.height ?? "?"}
+                      </span>
+                      <p class="m-0 text-sm font-medium leading-snug text-ink">
+                        {district.heroMedia.alt[lang]}
+                      </p>
+                    </div>
+                  )
+                }
 
                 <div class="flex flex-wrap items-center justify-between gap-2">
                   <Badge variant={district.tier === "flagship" ? "paddy" : "neutral"}>
@@ -280,7 +285,11 @@ const formatMinutes = (min: number, max: number) =>
                 </div>
 
                 <h3 class="m-0 text-xl font-bold text-ink">{district.name[lang]}</h3>
-                <p class="m-0 text-sm text-ink-secondary">{district.tagline[lang]}</p>
+                {
+                  district.tagline && (
+                    <p class="m-0 text-sm text-ink-secondary">{district.tagline[lang]}</p>
+                  )
+                }
 
                 <ul class="m-0 flex list-none flex-wrap gap-1.5 p-0 pt-1">
                   {district.knownFor.slice(0, 3).map((item) => (
@@ -294,7 +303,7 @@ const formatMinutes = (min: number, max: number) =>
                   <span>
                     {isBangla ? "বিভাগ:" : "Division:"} {district.division}
                   </span>
-                  <span>{district.heroMedia.credit}</span>
+                  <span>{district.heroMedia?.credit}</span>
                 </div>
               </Card>
             </div>
@@ -358,7 +367,7 @@ const formatMinutes = (min: number, max: number) =>
                 <p class="m-0 text-sm font-semibold text-ink">
                   {route.legs[0]?.fromHub[lang]} → {route.legs[route.legs.length - 1]?.toHub[lang]}
                 </p>
-                <p class="m-0 text-sm text-ink-secondary">{route.tips[lang]}</p>
+                {route.tips && <p class="m-0 text-sm text-ink-secondary">{route.tips[lang]}</p>}
                 <div slot="footer" class="flex flex-wrap justify-between gap-2 text-xs text-ink-muted">
                   <span>{formatMinutes(route.totalDurationMin.min, route.totalDurationMin.max)}</span>
                   <span>

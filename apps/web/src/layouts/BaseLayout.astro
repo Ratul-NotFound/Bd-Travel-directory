@@ -1,10 +1,8 @@
 ---
-import {
-  BRAND_NAME,
-  DEFAULT_LOCALE,
-  SUPPORTED_LOCALES,
-  type SupportedLocale,
-} from "@64places/config";
+import { DEFAULT_LOCALE, SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
+import SiteFooter from "../components/layout/SiteFooter.astro";
+import SiteHeader from "../components/layout/SiteHeader.astro";
+import { switchLocalePath } from "../lib/i18n.js";
 import "../styles/global.css";
 
 export interface Props {
@@ -12,31 +10,37 @@ export interface Props {
   description?: string;
   lang?: SupportedLocale;
   alternatePaths?: Partial<Record<SupportedLocale, string>>;
+  canonicalPath?: string;
+  noindex?: boolean;
 }
 
 const {
   title,
-  description = "Bilingual travel and heritage platform covering all 64 districts of Bangladesh.",
+  description,
   lang = DEFAULT_LOCALE,
   alternatePaths,
+  canonicalPath,
+  noindex = false,
 } = Astro.props;
 
 const isBangla = lang === "bn";
+const resolvedDescription =
+  description ??
+  (isBangla
+    ? "বাংলাদেশের ৬৪ জেলার ইতিহাস, দর্শনীয় স্থান, ঐতিহ্যবাহী খাবার, জিআই পণ্য ও ভ্রমণ পথনির্দেশিকার দ্বিভাষিক প্ল্যাটফর্ম।"
+    : "Bilingual travel and heritage platform covering all 64 districts of Bangladesh.");
+
+const siteBase = Astro.site ?? Astro.url;
+const canonicalUrl = new URL(canonicalPath ?? Astro.url.pathname, siteBase).href;
+
+const resolvedAlternates: Partial<Record<SupportedLocale, string>> = alternatePaths ?? {
+  en: switchLocalePath(Astro.url.pathname, "en"),
+  bn: switchLocalePath(Astro.url.pathname, "bn"),
+};
+
+const xDefaultPath = resolvedAlternates[DEFAULT_LOCALE];
+const xDefaultUrl = xDefaultPath ? new URL(xDefaultPath, siteBase).href : undefined;
 const skipLabel = isBangla ? "মূল অংশে যান" : "Skip to main content";
-const homeHref = alternatePaths?.[lang] ?? `/${lang}/styleguide`;
-const otherLang: SupportedLocale = lang === "en" ? "bn" : "en";
-const switchHref = alternatePaths?.[otherLang] ?? `/${otherLang}/styleguide`;
-const switchLabel = otherLang === "bn" ? "বাংলা" : "English";
-const switchAriaLabel =
-  otherLang === "bn" ? "বাংলা সংস্করণে পরিবর্তন করুন" : "Switch to English version";
-const themeToggleLabel = isBangla
-  ? "আলো ও অন্ধকার থিম পরিবর্তন করুন"
-  : "Toggle light and dark theme";
-const footerNote = isBangla
-  ? "বাংলাদেশের ৬৪ জেলার দ্বিভাষিক ভ্রমণ ও ঐতিহ্য নির্দেশিকা"
-  : "Bilingual travel and heritage guide to all 64 districts of Bangladesh.";
-const footerStatus = isBangla ? "ফাউন্ডেশন ও ডিজাইন সিস্টেম — ধাপ ০" : "Foundation & Design System — Phase 0";
-const xDefaultHref = alternatePaths?.[DEFAULT_LOCALE];
 ---
 
 <!doctype html>
@@ -45,22 +49,26 @@ const xDefaultHref = alternatePaths?.[DEFAULT_LOCALE];
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
-    <meta name="description" content={description} />
+    <meta name="description" content={resolvedDescription} />
     <meta name="color-scheme" content="light dark" />
+    {noindex && <meta name="robots" content="noindex, follow" />}
+    <link rel="canonical" href={canonicalUrl} />
     {
-      alternatePaths &&
-        SUPPORTED_LOCALES.map((locale) => {
-          const href = alternatePaths[locale];
-          return href ? <link rel="alternate" hreflang={locale} href={href} /> : null;
-        })
+      SUPPORTED_LOCALES.map((locale) => {
+        const href = resolvedAlternates[locale];
+        return href ? (
+          <link rel="alternate" hreflang={locale} href={new URL(href, siteBase).href} />
+        ) : null;
+      })
     }
-    {xDefaultHref && <link rel="alternate" hreflang="x-default" href={xDefaultHref} />}
+    {xDefaultUrl && <link rel="alternate" hreflang="x-default" href={xDefaultUrl} />}
     <script is:inline>
       (() => {
         try {
           const saved = window.localStorage.getItem("64places-theme");
           const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-          const theme = saved === "dark" || saved === "light" ? saved : prefersDark ? "dark" : "light";
+          const theme =
+            saved === "dark" || saved === "light" ? saved : prefersDark ? "dark" : "light";
           document.documentElement.dataset.theme = theme;
         } catch {
           // Storage may be blocked in strict privacy modes; keep light default.
@@ -71,98 +79,13 @@ const xDefaultHref = alternatePaths?.[DEFAULT_LOCALE];
   <body class="flex min-h-dvh flex-col bg-app text-ink antialiased">
     <a href="#main-content" class="skip-link">{skipLabel}</a>
 
-    <header class="glass-panel sticky top-0 z-40">
-      <div class="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-2 sm:px-6">
-        <a
-          href={homeHref}
-          class="touch-target gap-2 rounded-md px-2 text-ink no-underline hover:text-river"
-        >
-          <span
-            aria-hidden="true"
-            class="inline-flex h-8 w-8 items-center justify-center rounded-md bg-river text-xs font-extrabold tracking-tight text-on-accent"
-          >
-            64
-          </span>
-          <span class="font-display text-lg font-bold tracking-tight">{BRAND_NAME}</span>
-        </a>
-
-        <nav
-          aria-label={isBangla ? "প্রধান নেভিগেশন" : "Site utilities"}
-          class="flex items-center gap-2"
-        >
-          <a
-            href={switchHref}
-            hreflang={otherLang}
-            lang={otherLang}
-            aria-label={switchAriaLabel}
-            class="touch-target rounded-md border border-border-subtle bg-card px-3 text-sm font-semibold text-ink no-underline hover:border-border-strong hover:bg-card-hover"
-          >
-            {switchLabel}
-          </a>
-
-          <button
-            type="button"
-            data-theme-toggle
-            aria-label={themeToggleLabel}
-            aria-pressed="false"
-            class="touch-target rounded-md border border-border-subtle bg-card px-3 text-ink hover:border-border-strong hover:bg-card-hover"
-          >
-            <svg
-              aria-hidden="true"
-              data-icon-moon
-              viewBox="0 0 24 24"
-              fill="none"
-              class="h-5 w-5"
-              stroke="currentColor"
-              stroke-width="1.8"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-            >
-              <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"></path>
-            </svg>
-            <svg
-              aria-hidden="true"
-              data-icon-sun
-              viewBox="0 0 24 24"
-              fill="none"
-              class="h-5 w-5"
-              stroke="currentColor"
-              stroke-width="1.8"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-            >
-              <circle cx="12" cy="12" r="4"></circle>
-              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
-            </svg>
-          </button>
-        </nav>
-      </div>
-    </header>
+    <SiteHeader lang={lang} />
 
     <main id="main-content" tabindex="-1" class="flex-1 focus:outline-none">
       <slot />
     </main>
 
-    <footer class="mt-16 border-t border-border-subtle bg-card">
-      <div class="mx-auto flex max-w-6xl flex-col gap-2 px-4 py-8 text-sm text-ink-secondary sm:flex-row sm:items-center sm:justify-between sm:px-6">
-        <p class="m-0">
-          <strong class="font-semibold text-ink">{BRAND_NAME}</strong> — {footerNote}
-        </p>
-        <p class="m-0 text-ink-muted">{footerStatus}</p>
-      </div>
-    </footer>
-
-    <style is:global>
-      [data-icon-sun] {
-        display: none;
-      }
-      html[data-theme="dark"] [data-icon-sun] {
-        display: block;
-      }
-      html[data-theme="dark"] [data-icon-moon] {
-        display: none;
-      }
-    </style>
+    <SiteFooter lang={lang} />
 
     <script is:inline>
       (() => {
