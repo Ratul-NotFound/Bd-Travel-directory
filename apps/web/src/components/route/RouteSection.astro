@@ -1,0 +1,346 @@
+---
+import type { SupportedLocale } from "@64places/config";
+import { isRouteStale, type Route } from "@64places/schema";
+import { localizedPath, pickText, toBanglaDigits } from "../../lib/i18n.js";
+import { formatDurationRange, formatFareRange, formatMonthsLabel, sortDistrictRoutes } from "../../lib/routes.js";
+import Badge from "../ui/Badge.astro";
+import Card from "../ui/Card.astro";
+
+export interface Props {
+  routes: readonly Route[];
+  districtSlug: string;
+  districtName: string;
+  lang: SupportedLocale;
+  referenceDate?: Date;
+}
+
+const { routes, districtSlug, districtName, lang, referenceDate = new Date() } = Astro.props;
+const isBangla = lang === "bn";
+const sortedRoutes = sortDistrictRoutes(routes);
+
+const formatNum = (value: number): string =>
+  isBangla ? toBanglaDigits(value) : value.toLocaleString("en-US");
+
+const formatDate = (isoDate: string): string => (isBangla ? toBanglaDigits(isoDate) : isoDate);
+
+type ExtendedMode = Route["legs"][number]["mode"] | "ferry" | "boat" | "local" | "multi";
+
+const modeLabels: Record<ExtendedMode, { en: string; bn: string }> = {
+  bus: { en: "Bus", bn: "বাস" },
+  train: { en: "Train", bn: "ট্রেন" },
+  air: { en: "Air", bn: "বিমান" },
+  launch: { en: "Launch", bn: "লঞ্চ" },
+  ferry: { en: "Ferry", bn: "ফেরি" },
+  boat: { en: "Boat", bn: "নৌকা" },
+  local: { en: "Local", bn: "স্থানীয়" },
+  multi: { en: "Multi-leg", bn: "বহু-ধাপ" },
+};
+
+const getModeLabel = (mode: string): string => {
+  const entry = modeLabels[mode as ExtendedMode] ?? modeLabels.local;
+  return pickText(entry, lang);
+};
+
+const copy = isBangla
+  ? {
+      eyebrow: "ঢাকা থেকে যাতায়াত",
+      heading: `${districtName} যাওয়ার উপায়`,
+      intro:
+        "সবচেয়ে সহজ ও নির্ভরযোগ্য রুটটি সবার আগে দেখানো হয়েছে। ধাপে ধাপে বাস, ট্রেন, বিমান বা লঞ্চের তথ্য ও সম্ভাব্য ভাড়া নিচে দেখুন।",
+      easiestBadge: "সবচেয়ে সহজ পথ",
+      multiLegBadge: "বহু-ধাপ",
+      seasonalPrefix: "মৌসুমি:",
+      staleBadge: "পুনঃযাচাই প্রয়োজন",
+      durationLabel: "সময়",
+      fareLabel: "সম্ভাব্য ভাড়া",
+      distanceLabel: "দূরত্ব",
+      distanceSuffix: "কিমি",
+      legLabel: "ধাপ",
+      operatorsLabel: "অপারেটর:",
+      tipsLabel: "যাত্রা টিপস:",
+      bookingLabel: "অফিসিয়াল বুকিং লিংক",
+      verifiedLabel: "সর্বশেষ যাচাই:",
+      reportLabel: "পুরোনো তথ্য জানান",
+      emptyTitle: "রুট তথ্য শিগগিরই যুক্ত হবে",
+      emptyBody: "আপনার কাছে সাম্প্রতিক বাস, ট্রেন বা ভাড়ার তথ্য থাকলে আমাদের জানিয়ে সাহায্য করুন।",
+      suggestTip: "তথ্য পাঠান",
+    }
+  : {
+      eyebrow: "Getting There",
+      heading: `How to Get to ${districtName}`,
+      intro:
+        "Sorted with the easiest journey first, followed by shortest maximum travel time. Fares and schedules reflect our last verification date.",
+      easiestBadge: "Easiest Way",
+      multiLegBadge: "Multi-leg",
+      seasonalPrefix: "Seasonal:",
+      staleBadge: "Needs Re-verification",
+      durationLabel: "Duration",
+      fareLabel: "Est. Fare",
+      distanceLabel: "Distance",
+      distanceSuffix: "km",
+      legLabel: "Leg",
+      operatorsLabel: "Operators:",
+      tipsLabel: "Travel tip:",
+      bookingLabel: "Official Booking",
+      verifiedLabel: "Last verified:",
+      reportLabel: "Report outdated info",
+      emptyTitle: "Detailed routes coming soon",
+      emptyBody: "Have verified bus, train, or fare info from Dhaka? Share a tip with our editorial desk.",
+      suggestTip: "Share a Route Tip",
+    };
+---
+
+<section id="routes" aria-labelledby="routes-heading" class="flex flex-col gap-6">
+  <div class="flex flex-col gap-2">
+    <Badge variant="river" class="w-fit">{copy.eyebrow}</Badge>
+    <h2 id="routes-heading" class="m-0 font-bold text-ink">{copy.heading}</h2>
+    <p class="m-0 max-w-3xl text-ink-secondary">{copy.intro}</p>
+  </div>
+
+  {
+    sortedRoutes.length === 0 ? (
+      <Card padding="md">
+        <p class="m-0 font-semibold text-ink">{copy.emptyTitle}</p>
+        <p class="m-0 text-sm text-ink-secondary">{copy.emptyBody}</p>
+        <a
+          href={`${localizedPath(lang, "/contact")}?topic=tip&district=${encodeURIComponent(districtSlug)}`}
+          class="touch-target w-fit rounded-md border border-border-strong bg-card px-4 py-2 text-sm font-semibold text-river no-underline hover:bg-river-soft"
+        >
+          {copy.suggestTip}
+        </a>
+      </Card>
+    ) : (
+      <div class="grid gap-5">
+        {sortedRoutes.map((route) => {
+          const isStale = isRouteStale(route.lastVerified, referenceDate);
+          const seasonalText =
+            route.seasonalMonths && route.seasonalMonths.length > 0
+              ? formatMonthsLabel(route.seasonalMonths, lang)
+              : "";
+          const firstHub = route.legs[0]?.fromHub;
+          const lastHub = route.legs[route.legs.length - 1]?.toHub;
+          const reportHref = `${localizedPath(lang, "/contact")}?topic=outdated&district=${encodeURIComponent(districtSlug)}&route=${encodeURIComponent(route.id)}`;
+
+          return (
+            <Card
+              padding="md"
+              class={route.easiestBadge ? "route-card-easiest" : ""}
+            >
+              <div class="flex flex-wrap items-center gap-2">
+                <Badge variant="river">{getModeLabel(route.summaryMode)}</Badge>
+                {route.easiestBadge && <Badge variant="paddy">{copy.easiestBadge}</Badge>}
+                {route.legs.length > 1 && (
+                  <Badge variant="brass">
+                    {copy.multiLegBadge} · {formatNum(route.legs.length)}
+                  </Badge>
+                )}
+                {seasonalText && (
+                  <Badge variant="terracotta">
+                    <svg
+                      aria-hidden="true"
+                      viewBox="0 0 16 16"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                      class="h-3.5 w-3.5 shrink-0"
+                    >
+                      <path d="M8 2.2L1.8 13.2h12.4L8 2.2z" stroke-linejoin="round" />
+                      <path d="M8 6.4v3.2" stroke-linecap="round" />
+                      <circle cx="8" cy="11.4" r="0.6" fill="currentColor" stroke="none" />
+                    </svg>
+                    {`${copy.seasonalPrefix} ${seasonalText}`}
+                  </Badge>
+                )}
+                {isStale && <Badge variant="terracotta">{copy.staleBadge}</Badge>}
+              </div>
+
+              {firstHub && lastHub && (
+                <h3 class="m-0 text-lg font-bold text-ink sm:text-xl">
+                  {pickText(firstHub, lang)} <span class="text-river" aria-hidden="true">→</span>{" "}
+                  {pickText(lastHub, lang)}
+                </h3>
+              )}
+
+              <dl class="route-metrics m-0 grid grid-cols-2 gap-3 rounded-md border border-border-subtle p-3 sm:grid-cols-3">
+                <div class="flex flex-col gap-0.5">
+                  <dt class="text-xs font-semibold text-ink-muted">{copy.durationLabel}</dt>
+                  <dd class="m-0 text-sm font-bold text-ink">
+                    {formatDurationRange(route.totalDurationMin, lang)}
+                  </dd>
+                </div>
+                <div class="flex flex-col gap-0.5">
+                  <dt class="text-xs font-semibold text-ink-muted">{copy.fareLabel}</dt>
+                  <dd class="m-0 text-sm font-bold text-river">
+                    {formatFareRange(route.totalFareBdt, lang)}
+                  </dd>
+                </div>
+                <div class="flex flex-col gap-0.5">
+                  <dt class="text-xs font-semibold text-ink-muted">{copy.distanceLabel}</dt>
+                  <dd class="m-0 text-sm font-bold text-ink">
+                    {formatNum(route.totalDistanceKm)} {copy.distanceSuffix}
+                  </dd>
+                </div>
+              </dl>
+
+              <ol class="m-0 flex list-none flex-col gap-3 p-0">
+                {route.legs.map((leg, idx) => (
+                  <li class="route-leg flex gap-3 rounded-md border border-border-subtle p-3.5">
+                    <span
+                      aria-hidden="true"
+                      class="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-border-strong bg-card text-river"
+                    >
+                      {leg.mode === "bus" && (
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="h-4 w-4">
+                          <rect x="4" y="4" width="16" height="13" rx="2" />
+                          <path d="M4 11h16M8 17v2M16 17v2" stroke-linecap="round" />
+                          <circle cx="8" cy="14" r="0.9" fill="currentColor" stroke="none" />
+                          <circle cx="16" cy="14" r="0.9" fill="currentColor" stroke="none" />
+                        </svg>
+                      )}
+                      {leg.mode === "train" && (
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="h-4 w-4">
+                          <rect x="5" y="3.5" width="14" height="13.5" rx="2.5" />
+                          <path d="M5 10.5h14M9 17l-2 3.5M15 17l2 3.5M8 19h8" stroke-linecap="round" />
+                          <circle cx="9" cy="13.8" r="0.9" fill="currentColor" stroke="none" />
+                          <circle cx="15" cy="13.8" r="0.9" fill="currentColor" stroke="none" />
+                        </svg>
+                      )}
+                      {leg.mode === "air" && (
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="h-4 w-4">
+                          <path
+                            d="M12 3l1.8 6.8L21 12.2v1.6l-7.2-1.2V18l2.5 1.8V21L12 19.8 7.7 21v-1.2L10.2 18v-5.4L3 13.8v-1.6l7.2-2.4L12 3z"
+                            stroke-linejoin="round"
+                          />
+                        </svg>
+                      )}
+                      {(leg.mode === "launch" ||
+                        (leg.mode as string) === "ferry" ||
+                        (leg.mode as string) === "boat") && (
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="h-4 w-4">
+                          <path d="M5 12h14l-1.5 5H6.5L5 12z" stroke-linejoin="round" />
+                          <path d="M8 12V7h8v5M12 7V4" stroke-linecap="round" stroke-linejoin="round" />
+                          <path d="M3 19.5c2-1.5 4 1.5 6 0s4 1.5 6 0 4 1.5 6 0" stroke-linecap="round" />
+                        </svg>
+                      )}
+                      {leg.mode !== "bus" &&
+                        leg.mode !== "train" &&
+                        leg.mode !== "air" &&
+                        leg.mode !== "launch" &&
+                        (leg.mode as string) !== "ferry" &&
+                        (leg.mode as string) !== "boat" && (
+                          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="h-4 w-4">
+                            <circle cx="12" cy="12" r="8" />
+                            <path d="M9 12h6M12 9l3 3-3 3" stroke-linecap="round" stroke-linejoin="round" />
+                          </svg>
+                        )}
+                    </span>
+
+                    <div class="flex min-w-0 flex-1 flex-col gap-1.5">
+                      <div class="flex flex-wrap items-center justify-between gap-2">
+                        <span class="text-xs font-bold uppercase tracking-wide text-river">
+                          {route.legs.length > 1 ? `${copy.legLabel} ${formatNum(idx + 1)} · ` : ""}
+                          {getModeLabel(leg.mode)}
+                        </span>
+                        <span class="text-xs font-semibold text-ink-muted">
+                          {formatDurationRange(leg.durationMin, lang)} ·{" "}
+                          <span class="text-ink">{formatFareRange(leg.fareBdt, lang)}</span>
+                        </span>
+                      </div>
+
+                      <p class="m-0 text-sm font-semibold text-ink">
+                        {pickText(leg.fromHub, lang)}{" "}
+                        <span class="text-ink-muted" aria-hidden="true">→</span>{" "}
+                        {pickText(leg.toHub, lang)}
+                      </p>
+
+                      {leg.operators.length > 0 && (
+                        <p class="m-0 text-xs text-ink-secondary">
+                          <strong class="text-ink">{copy.operatorsLabel}</strong>{" "}
+                          {leg.operators.join(", ")}
+                        </p>
+                      )}
+
+                      {leg.note && (
+                        <p class="m-0 text-xs text-ink-secondary">{pickText(leg.note, lang)}</p>
+                      )}
+                    </div>
+                  </li>
+                ))}
+              </ol>
+
+              {route.tips && (
+                <p class="route-tip m-0 rounded-md border border-border-subtle px-3.5 py-2.5 text-sm text-ink-secondary">
+                  <strong class="text-river">{copy.tipsLabel}</strong> {pickText(route.tips, lang)}
+                </p>
+              )}
+
+              {route.bookingLinks.length > 0 && (
+                <div class="flex flex-wrap items-center gap-2 pt-1">
+                  <span class="text-xs font-semibold text-ink-muted">{copy.bookingLabel}:</span>
+                  {route.bookingLinks.map((link) => (
+                    <a
+                      href={link.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="touch-target rounded-md border border-border-strong bg-card px-3 py-1.5 text-xs font-semibold text-river no-underline hover:bg-river-soft"
+                    >
+                      <span>{pickText(link.label, lang)}</span>
+                      <svg
+                        aria-hidden="true"
+                        viewBox="0 0 16 16"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.6"
+                        class="ml-1 h-3 w-3 shrink-0"
+                      >
+                        <path d="M6 3h7v7" stroke-linecap="round" stroke-linejoin="round" />
+                        <path d="M13 3L4.5 11.5" stroke-linecap="round" />
+                      </svg>
+                    </a>
+                  ))}
+                </div>
+              )}
+
+              <div
+                slot="footer"
+                class="flex flex-wrap items-center justify-between gap-2 text-xs text-ink-muted"
+              >
+                <span>
+                  {copy.verifiedLabel}{" "}
+                  <time datetime={route.lastVerified}>{formatDate(route.lastVerified)}</time>
+                </span>
+                <a
+                  href={reportHref}
+                  class="inline-flex min-h-[44px] items-center font-semibold text-terracotta underline-offset-2 hover:underline"
+                >
+                  {copy.reportLabel}
+                </a>
+              </div>
+            </Card>
+          );
+        })}
+      </div>
+    )
+  }
+</section>
+
+<style>
+  .route-card-easiest {
+    border-color: color-mix(in srgb, var(--accent-paddy) 65%, var(--border-subtle));
+    box-shadow:
+      0 0 0 1px color-mix(in srgb, var(--accent-paddy) 22%, transparent),
+      var(--shadow-card);
+  }
+
+  .route-metrics {
+    background-color: color-mix(in srgb, var(--bg-surface-muted) 65%, var(--bg-card));
+  }
+
+  .route-leg {
+    background-color: color-mix(in srgb, var(--bg-app) 75%, var(--bg-card));
+  }
+
+  .route-tip {
+    background-color: color-mix(in srgb, var(--accent-river-soft) 45%, var(--bg-card));
+  }
+</style>

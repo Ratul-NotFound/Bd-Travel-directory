@@ -1,0 +1,345 @@
+---
+import type { SupportedLocale } from "@64places/config";
+import type { District, DistrictBundle } from "@64places/schema";
+import { DIVISION_META } from "../../data/bangladesh-map-paths.js";
+import { localizedPath, pickText, toBanglaDigits } from "../../lib/i18n.js";
+import { formatFareRange, formatMonthsLabel } from "../../lib/routes.js";
+import ForeignEssentialsBox from "../route/ForeignEssentialsBox.astro";
+import Badge from "../ui/Badge.astro";
+import Button from "../ui/Button.astro";
+import Card from "../ui/Card.astro";
+
+export interface Props {
+  bundle: DistrictBundle;
+  nearbyFlagships: readonly District[];
+  nearbyDistricts: readonly District[];
+  lang: SupportedLocale;
+}
+
+const { bundle, nearbyFlagships, nearbyDistricts, lang } = Astro.props;
+const { district } = bundle;
+const isBangla = lang === "bn";
+const divMeta = DIVISION_META[district.division];
+const districtName = pickText(district.name, lang);
+const highlights = district.knownFor.slice(0, 3);
+const bestMonthsText = district.bestMonths ? formatMonthsLabel(district.bestMonths, lang) : "";
+const hasTeasers = bundle.foods.length > 0 || bundle.products.length > 0;
+const tipHref = `${localizedPath(lang, "/contact")}?topic=tip&district=${encodeURIComponent(district.slug)}`;
+
+const formatNum = (value: number): string =>
+  isBangla ? toBanglaDigits(value) : value.toLocaleString("en-US");
+
+const copy = isBangla
+  ? {
+      breadcrumbHome: "হোম",
+      breadcrumbDistricts: "জেলাসমূহ",
+      previewBadge: "প্রিভিউ গাইড",
+      divisionSuffix: "বিভাগ",
+      distanceSuffix: "কিমি (ঢাকা থেকে)",
+      bestLabel: "ভ্রমণের সেরা সময়:",
+      highlightsEyebrow: "পরিচিতি",
+      highlightsHeading: `${districtName}-এর ৩টি বিশেষ আকর্ষণ`,
+      teaserEyebrow: "একঝলক",
+      teaserHeading: "স্থানীয় স্বাদ ও কারুশিল্প",
+      giBadge: "জিআই স্বীকৃত",
+      craftBadge: "কারুশিল্প",
+      foodBadge: "খাবার",
+      ctaEyebrow: "পূর্ণাঙ্গ গাইড আসছে",
+      ctaHeading: `${districtName}-এর স্থানীয় তথ্য জানেন?`,
+      ctaBody:
+        "এই জেলার বিস্তারিত ফ্ল্যাগশিপ গাইড তৈরি হচ্ছে। আপনার পরিচিত সেরা খাবার, রুট বা দর্শনীয় স্থানের পরামর্শ পাঠান অথবা প্রকাশের সময় জানতে নাম নিবন্ধন করুন।",
+      ctaButton: "স্থানীয় পরামর্শ পাঠান / নোটিফাই করুন",
+      nearbyFlagshipEyebrow: "পূর্ণাঙ্গ গাইড",
+      nearbyFlagshipHeading: "কাছাকাছি ফ্ল্যাগশিপ জেলা",
+      nearbyAllHeading: "পার্শ্ববর্তী অন্যান্য জেলা",
+      flagshipTag: "ফ্ল্যাগশিপ",
+      distanceShort: "কিমি",
+    }
+  : {
+      breadcrumbHome: "Home",
+      breadcrumbDistricts: "Districts",
+      previewBadge: "Interactive Preview",
+      divisionSuffix: "Division",
+      distanceSuffix: "km from Dhaka",
+      bestLabel: "Best months:",
+      highlightsEyebrow: "Signature Highlights",
+      highlightsHeading: `3 Reasons to Know ${districtName}`,
+      teaserEyebrow: "Early Taste",
+      teaserHeading: "Sample Food & Craft Teasers",
+      giBadge: "GI Certified",
+      craftBadge: "Craft",
+      foodBadge: "Local Food",
+      ctaEyebrow: "Full Guide in Progress",
+      ctaHeading: `Know ${districtName} well?`,
+      ctaBody:
+        "Our editorial team is building the full flagship story, multi-leg Dhaka routes, and verified stays for this district. Share a local tip or request a notification when the full guide launches.",
+      ctaButton: "Suggest a local tip / Notify me",
+      nearbyFlagshipEyebrow: "Explore Full Guides",
+      nearbyFlagshipHeading: "Nearby Flagship District",
+      nearbyAllHeading: "Other Neighboring Districts",
+      flagshipTag: "Flagship",
+      distanceShort: "km",
+    };
+---
+
+<article class="flex flex-col gap-12 pb-16 sm:gap-14">
+  <!-- Hero / Header -->
+  <header class="preview-hero border-b border-border-subtle">
+    <div class="mx-auto flex max-w-5xl flex-col gap-6 px-4 py-8 sm:px-6 sm:py-12">
+      <nav aria-label={isBangla ? "ব্রেডক্রাম্ব" : "Breadcrumb"} class="text-xs text-ink-muted">
+        <ol class="m-0 flex list-none flex-wrap items-center gap-1.5 p-0">
+          <li>
+            <a href={localizedPath(lang, "/")} class="text-ink-secondary no-underline hover:text-river">
+              {copy.breadcrumbHome}
+            </a>
+          </li>
+          <li aria-hidden="true">/</li>
+          <li>
+            <a
+              href={`${localizedPath(lang, "/")}#interactive-map`}
+              class="text-ink-secondary no-underline hover:text-river"
+            >
+              {copy.breadcrumbDistricts}
+            </a>
+          </li>
+          <li aria-hidden="true">/</li>
+          <li aria-current="page" class="font-semibold text-ink">{districtName}</li>
+        </ol>
+      </nav>
+
+      <div class="grid items-center gap-8 lg:grid-cols-12">
+        <div class="flex flex-col items-start gap-4 lg:col-span-6">
+          <div class="flex flex-wrap items-center gap-2">
+            <Badge variant={divMeta.badgeVariant}>
+              {pickText(divMeta.name, lang)} {copy.divisionSuffix}
+            </Badge>
+            <Badge variant="neutral">{copy.previewBadge}</Badge>
+          </div>
+
+          <h1 class="type-display m-0 font-bold text-ink">{districtName}</h1>
+
+          {
+            district.tagline && (
+              <p class="m-0 text-lg leading-relaxed text-ink-secondary">
+                {pickText(district.tagline, lang)}
+              </p>
+            )
+          }
+
+          <div class="flex flex-wrap items-center gap-3 pt-1 text-sm font-semibold text-ink">
+            <span class="rounded-full border border-border-subtle bg-surface-muted px-3.5 py-1.5">
+              {formatNum(district.distanceFromDhakaKm)} {copy.distanceSuffix}
+            </span>
+            {
+              bestMonthsText && (
+                <span class="rounded-full border border-border-subtle bg-river-soft px-3.5 py-1.5 text-river">
+                  {copy.bestLabel} {bestMonthsText}
+                </span>
+              )
+            }
+          </div>
+        </div>
+
+        {
+          district.heroMedia && (
+            <figure class="m-0 overflow-hidden rounded-lg border border-border-subtle bg-surface-muted shadow-card lg:col-span-6">
+              <div class="aspect-[3/2] w-full overflow-hidden">
+                <img
+                  src={district.heroMedia.url}
+                  alt={pickText(district.heroMedia.alt, lang)}
+                  width={district.heroMedia.width ?? 1600}
+                  height={district.heroMedia.height ?? 1067}
+                  loading="eager"
+                  decoding="async"
+                  fetchpriority="high"
+                  class="block h-full w-full object-cover"
+                />
+              </div>
+            </figure>
+          )
+        }
+      </div>
+    </div>
+  </header>
+
+  <div class="mx-auto flex w-full max-w-5xl flex-col gap-12 px-4 sm:px-6">
+    <!-- 3 Signature Highlights -->
+    <section aria-labelledby="preview-highlights-heading" class="flex flex-col gap-5">
+      <div class="flex flex-col gap-2">
+        <Badge variant="river" class="w-fit">{copy.highlightsEyebrow}</Badge>
+        <h2 id="preview-highlights-heading" class="m-0 font-bold text-ink">
+          {copy.highlightsHeading}
+        </h2>
+      </div>
+      <ol class="m-0 grid list-none gap-4 p-0 sm:grid-cols-3">
+        {
+          highlights.map((item, idx) => (
+            <li class="flex flex-col gap-2 rounded-lg border border-border-subtle bg-card p-5 shadow-card">
+              <span class="font-display text-2xl font-bold text-river">
+                {formatNum(idx + 1)}
+              </span>
+              <p class="m-0 text-base font-semibold text-ink">{pickText(item, lang)}</p>
+            </li>
+          ))
+        }
+      </ol>
+    </section>
+
+    <!-- Permit / safety advisory if present on preview (e.g. Khagrachari / Satkhira) -->
+    {
+      district.foreignVisitorInfo && (
+        <ForeignEssentialsBox info={district.foreignVisitorInfo} lang={lang} />
+      )
+    }
+
+    <!-- Sample Food / Product Teaser -->
+    {
+      hasTeasers && (
+        <section aria-labelledby="preview-teaser-heading" class="flex flex-col gap-5">
+          <div class="flex flex-col gap-2">
+            <Badge variant="brass" class="w-fit">{copy.teaserEyebrow}</Badge>
+            <h2 id="preview-teaser-heading" class="m-0 font-bold text-ink">
+              {copy.teaserHeading}
+            </h2>
+          </div>
+          <div class="grid gap-5 md:grid-cols-2">
+            {bundle.foods.map((food) => (
+              <Card padding="md">
+                <div slot="media" class="aspect-[4/3] w-full bg-surface-muted">
+                  <img
+                    src={food.media.url}
+                    alt={pickText(food.media.alt, lang)}
+                    width={food.media.width ?? 1200}
+                    height={food.media.height ?? 900}
+                    loading="lazy"
+                    decoding="async"
+                    class="block h-full w-full object-cover"
+                  />
+                </div>
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <Badge variant="terracotta">{copy.foodBadge}</Badge>
+                  <span class="type-caption font-semibold text-river">
+                    {formatFareRange(food.priceRangeBdt, lang)}
+                  </span>
+                </div>
+                <h3 class="m-0 text-lg font-bold text-ink">{pickText(food.name, lang)}</h3>
+                <p class="m-0 text-sm text-ink-secondary">{pickText(food.description, lang)}</p>
+              </Card>
+            ))}
+
+            {bundle.products.map((product) => (
+              <Card padding="md">
+                <div slot="media" class="aspect-[4/3] w-full bg-surface-muted">
+                  <img
+                    src={product.media.url}
+                    alt={pickText(product.media.alt, lang)}
+                    width={product.media.width ?? 1200}
+                    height={product.media.height ?? 900}
+                    loading="lazy"
+                    decoding="async"
+                    class="block h-full w-full object-cover"
+                  />
+                </div>
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <Badge variant={product.giCertified ? "paddy" : "brass"}>
+                    {product.giCertified ? copy.giBadge : copy.craftBadge}
+                  </Badge>
+                  <span class="type-caption font-semibold text-river">
+                    {formatFareRange(product.priceRangeBdt, lang)}
+                  </span>
+                </div>
+                <h3 class="m-0 text-lg font-bold text-ink">{pickText(product.name, lang)}</h3>
+                <p class="m-0 text-sm text-ink-secondary">{pickText(product.craftStory, lang)}</p>
+              </Card>
+            ))}
+          </div>
+        </section>
+      )
+    }
+
+    <!-- Suggest a Tip / Notify Me CTA -->
+    <section
+      aria-labelledby="preview-cta-heading"
+      class="preview-cta flex flex-col items-start justify-between gap-5 rounded-lg border p-6 sm:flex-row sm:items-center sm:p-8"
+    >
+      <div class="flex flex-col gap-2">
+        <Badge variant="river" class="w-fit">{copy.ctaEyebrow}</Badge>
+        <h2 id="preview-cta-heading" class="m-0 font-bold text-ink">{copy.ctaHeading}</h2>
+        <p class="m-0 max-w-2xl text-sm text-ink-secondary">{copy.ctaBody}</p>
+      </div>
+      <Button href={tipHref} variant="primary" size="lg" class="shrink-0">
+        {copy.ctaButton}
+      </Button>
+    </section>
+
+    <!-- Nearby Flagship Districts -->
+    {
+      nearbyFlagships.length > 0 && (
+        <section aria-labelledby="nearby-flagship-heading" class="flex flex-col gap-5">
+          <div class="flex flex-col gap-2">
+            <Badge variant="paddy" class="w-fit">{copy.nearbyFlagshipEyebrow}</Badge>
+            <h2 id="nearby-flagship-heading" class="m-0 font-bold text-ink">
+              {copy.nearbyFlagshipHeading}
+            </h2>
+          </div>
+          <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {nearbyFlagships.map((flagship) => {
+              const fDiv = DIVISION_META[flagship.division];
+              return (
+                <Card href={localizedPath(lang, `/districts/${flagship.slug}`)} padding="md">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <Badge variant="paddy">{copy.flagshipTag}</Badge>
+                    <span class="type-caption text-ink-muted">
+                      {pickText(fDiv.name, lang)} · {formatNum(flagship.distanceFromDhakaKm)}{" "}
+                      {copy.distanceShort}
+                    </span>
+                  </div>
+                  <h3 class="m-0 text-lg font-bold text-ink">{pickText(flagship.name, lang)}</h3>
+                  {flagship.tagline && (
+                    <p class="m-0 line-clamp-2 text-sm text-ink-secondary">
+                      {pickText(flagship.tagline, lang)}
+                    </p>
+                  )}
+                </Card>
+              );
+            })}
+          </div>
+        </section>
+      )
+    }
+
+    <!-- Other Neighboring Districts -->
+    {
+      nearbyDistricts.length > 0 && (
+        <section aria-labelledby="nearby-others-heading" class="flex flex-col gap-4">
+          <h3 id="nearby-others-heading" class="m-0 text-lg font-bold text-ink">
+            {copy.nearbyAllHeading}
+          </h3>
+          <ul class="m-0 flex list-none flex-wrap gap-2 p-0">
+            {nearbyDistricts.map((neighbor) => (
+              <li>
+                <a
+                  href={localizedPath(lang, `/districts/${neighbor.slug}`)}
+                  class="touch-target rounded-full border border-border-subtle bg-card px-4 py-2 text-sm font-semibold text-ink no-underline shadow-card hover:border-river hover:text-river"
+                >
+                  {pickText(neighbor.name, lang)}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )
+    }
+  </div>
+</article>
+
+<style>
+  .preview-hero {
+    background-color: color-mix(in srgb, var(--bg-card) 65%, var(--bg-app));
+  }
+
+  .preview-cta {
+    background-color: color-mix(in srgb, var(--accent-river-soft) 45%, var(--bg-card));
+    border-color: color-mix(in srgb, var(--accent-river) 35%, transparent);
+  }
+</style>

@@ -1,0 +1,95 @@
+---
+import type { SupportedLocale } from "@64places/config";
+import { parseIsoDateMs, type Promotion, type PromotionPlacement } from "@64places/schema";
+import { pickText } from "../../lib/i18n.js";
+import DisclosureBadge from "../ui/DisclosureBadge.astro";
+
+export interface Props {
+  promotions: readonly Promotion[];
+  placement: PromotionPlacement;
+  lang: SupportedLocale;
+  districtSlug?: string;
+  now?: Date;
+}
+
+const { promotions, placement, lang, districtSlug, now = new Date() } = Astro.props;
+const isBangla = lang === "bn";
+const nowMs = now.getTime();
+
+const activePromotions = promotions.filter((promo) => {
+  if (!promo.active || promo.placement !== placement) {
+    return false;
+  }
+  if (districtSlug && !promo.districtSlugs.includes(districtSlug)) {
+    return false;
+  }
+  const startMs = parseIsoDateMs(promo.startsAt);
+  const endMs = parseIsoDateMs(promo.endsAt);
+  if (startMs === null || endMs === null || Number.isNaN(nowMs)) {
+    return false;
+  }
+  return nowMs >= startMs && nowMs <= endMs;
+});
+
+const formatPartnerName = (partnerId: string): string =>
+  partnerId
+    .split(/[-_]+/)
+    .filter(Boolean)
+    .map((part) => part.charAt(0).toUpperCase() + part.slice(1))
+    .join(" ");
+
+const copy = isBangla
+  ? {
+      regionAria: "প্রচারিত পার্টনার অফার",
+      cta: "বিস্তারিত দেখুন",
+      note: "অংশীদারের অফার — সম্পাদকীয় মতামতের অংশ নয়।",
+    }
+  : {
+      regionAria: "Sponsored partner offer",
+      cta: "Visit Partner",
+      note: "Commercial placement — independent from editorial rankings.",
+    };
+---
+
+{
+  activePromotions.length > 0 && (
+    <aside aria-label={copy.regionAria} class="flex flex-col gap-3">
+      {activePromotions.map((promo) => (
+        <div class="promo-card flex flex-col items-start justify-between gap-4 rounded-lg border border-brass p-5 sm:flex-row sm:items-center">
+          <div class="flex flex-col gap-2">
+            <DisclosureBadge lang={lang} label={pickText(promo.disclosureLabel, lang)} />
+            <p class="m-0 font-display text-lg font-bold text-ink">
+              {formatPartnerName(promo.partnerId)}
+            </p>
+            <p class="m-0 text-xs text-ink-secondary">{copy.note}</p>
+          </div>
+          <a
+            href={promo.targetUrl}
+            target="_blank"
+            rel="sponsored noopener noreferrer"
+            class="touch-target interactive-lift shrink-0 rounded-md border border-brass bg-card px-4 py-2.5 text-sm font-semibold text-ink no-underline shadow-card hover:bg-card-hover"
+          >
+            <span>{copy.cta}</span>
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 16 16"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              class="ml-1.5 h-3.5 w-3.5 shrink-0"
+            >
+              <path d="M6 3h7v7" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M13 3L4.5 11.5" stroke-linecap="round" />
+            </svg>
+          </a>
+        </div>
+      ))}
+    </aside>
+  )
+}
+
+<style>
+  .promo-card {
+    background-color: color-mix(in srgb, var(--accent-brass-soft) 45%, var(--bg-card));
+  }
+</style>

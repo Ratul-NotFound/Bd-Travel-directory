@@ -1,0 +1,814 @@
+---
+import type { SupportedLocale } from "@64places/config";
+import type { District, DistrictBundle, PlaceCategory, StayTier } from "@64places/schema";
+import { DIVISION_META } from "../../data/bangladesh-map-paths.js";
+import { localizedPath, pickText, toBanglaDigits } from "../../lib/i18n.js";
+import { formatFareRange, formatMonthsLabel } from "../../lib/routes.js";
+import PromoSlot from "../promo/PromoSlot.astro";
+import ForeignEssentialsBox from "../route/ForeignEssentialsBox.astro";
+import RouteSection from "../route/RouteSection.astro";
+import Badge from "../ui/Badge.astro";
+import Button from "../ui/Button.astro";
+import Card from "../ui/Card.astro";
+import DisclosureBadge from "../ui/DisclosureBadge.astro";
+
+export interface Props {
+  bundle: DistrictBundle;
+  nearbyDistricts: readonly District[];
+  lang: SupportedLocale;
+}
+
+const { bundle, nearbyDistricts, lang } = Astro.props;
+const { district } = bundle;
+const isBangla = lang === "bn";
+const divMeta = DIVISION_META[district.division];
+
+const formatNum = (value: number): string =>
+  isBangla ? toBanglaDigits(value) : value.toLocaleString("en-US");
+
+const bestMonthsText = district.bestMonths ? formatMonthsLabel(district.bestMonths, lang) : "";
+const placeBySlug = new Map(bundle.places.map((p) => [p.slug, p]));
+const traditions = bundle.traditions ?? [];
+const stories = bundle.stories ?? [];
+const events = bundle.events ?? [];
+const hasCulture = traditions.length > 0 || stories.length > 0 || events.length > 0;
+const heritages = bundle.heritages ?? [];
+const itineraries = bundle.itineraries ?? [];
+const promotions = bundle.promotions ?? [];
+
+const categoryLabels: Record<PlaceCategory, { en: string; bn: string }> = {
+  nature: { en: "Nature", bn: "প্রকৃতি" },
+  heritage: { en: "Heritage", bn: "ঐতিহ্য" },
+  religious: { en: "Religious", bn: "ধর্মীয় স্থান" },
+  beach: { en: "Beach", bn: "সৈকত" },
+  hill: { en: "Hills", bn: "পাহাড়" },
+  haor: { en: "Haor", bn: "হাওর" },
+  museum: { en: "Museum", bn: "জাদুঘর" },
+  island: { en: "Island", bn: "দ্বীপ" },
+};
+
+const stayTierLabels: Record<StayTier, { en: string; bn: string }> = {
+  budget: { en: "Budget", bn: "বাজেট" },
+  mid: { en: "Mid-range", bn: "মাঝারি" },
+  luxury: { en: "Luxury", bn: "বিলাসবহুল" },
+  "eco-resort": { en: "Eco-resort", bn: "ইকো-রিসোর্ট" },
+};
+
+const copy = isBangla
+  ? {
+      breadcrumbHome: "হোম",
+      breadcrumbDistricts: "জেলাসমূহ",
+      flagshipBadge: "ফ্ল্যাগশিপ গাইড",
+      distanceLabel: "ঢাকা থেকে দূরত্ব",
+      distanceSuffix: "কিমি",
+      divisionSuffix: "বিভাগ",
+      jumpPlaces: "দর্শনীয় স্থান",
+      jumpFood: "খাবার",
+      jumpProducts: "জিআই ও ঐতিহ্য",
+      jumpStay: "থাকার জায়গা",
+      jumpRoutes: "যাওয়ার উপায়",
+      jumpEssentials: "পারমিট ও নিরাপত্তা",
+      seasonLabel: "ভ্রমণের সেরা সময়",
+      weatherFallback: "মৌসুমি নির্দেশিকা (লাইভ আবহাওয়া অফলাইনে বন্ধ)",
+      weatherLivePrefix: "বর্তমান আবহাওয়া:",
+      whyGoEyebrow: "কেন যাবেন",
+      whyGoHeading: `${pickText(district.name, lang)} ভ্রমণের পরিচিতি`,
+      knownForHeading: "যেসব কারণে বিখ্যাত",
+      placesEyebrow: "দর্শনীয় স্থান",
+      placesHeading: "অবশ্যই যা দেখবেন",
+      unescoBadge: "ইউনেস্কো বিশ্ব ঐতিহ্য",
+      entryFeeLabel: "প্রবেশ ফি:",
+      freeEntry: "বিনামূল্যে",
+      hoursLabel: "সময়:",
+      bestLabel: "সেরা সময়:",
+      safetyPrefix: "সতর্কতা:",
+      foodEyebrow: "রসনাতৃপ্তি",
+      foodHeading: "কী খাবেন ও কোথায় পাবেন",
+      whereToTryLabel: "কোথায় পাবেন",
+      cultureEyebrow: "সংস্কৃতি ও উৎসব",
+      cultureHeading: "ঐতিহ্য, গল্প ও অনুষ্ঠান",
+      traditionsTitle: "ঐতিহ্য",
+      storiesTitle: "স্থানীয় গল্প",
+      eventsTitle: "উৎসব ও অনুষ্ঠান",
+      heritageEyebrow: "ঐতিহ্য ও কারুশিল্প",
+      heritageHeading: "ঐতিহাসিক নিদর্শন ও জিআই পণ্য",
+      giBadge: "জিআই স্বীকৃত",
+      craftBadge: "হস্তশিল্প",
+      whereToBuyLabel: "কোথায় কিনবেন:",
+      stayEyebrow: "রাত্রিযাপন",
+      stayHeading: "কোথায় থাকবেন",
+      bookStay: "বুকিং তথ্য",
+      verifiedLabel: "যাচাই:",
+      itineraryEyebrow: "ভ্রমণসূচি",
+      itineraryHeading: "প্রস্তাবিত ভ্রমণ পরিকল্পনা",
+      dayLabel: "দিন",
+      nearbyEyebrow: "আশেপাশে",
+      nearbyHeading: "কাছাকাছি অন্যান্য জেলা",
+    }
+  : {
+      breadcrumbHome: "Home",
+      breadcrumbDistricts: "Districts",
+      flagshipBadge: "Flagship Guide",
+      distanceLabel: "Distance from Dhaka",
+      distanceSuffix: "km",
+      divisionSuffix: "Division",
+      jumpPlaces: "Must-See",
+      jumpFood: "Eat",
+      jumpProducts: "Heritage & GI",
+      jumpStay: "Stay",
+      jumpRoutes: "How to Get There",
+      jumpEssentials: "Permits & Info",
+      seasonLabel: "Best Months",
+      weatherFallback: "Seasonal window shown offline",
+      weatherLivePrefix: "Live now:",
+      whyGoEyebrow: "Why Go",
+      whyGoHeading: `Inside ${pickText(district.name, lang)}`,
+      knownForHeading: "Known For",
+      placesEyebrow: "Must-See",
+      placesHeading: "Places Worth the Journey",
+      unescoBadge: "UNESCO World Heritage",
+      entryFeeLabel: "Entry:",
+      freeEntry: "Free",
+      hoursLabel: "Hours:",
+      bestLabel: "Best:",
+      safetyPrefix: "Safety note:",
+      foodEyebrow: "What to Eat",
+      foodHeading: "Iconic Dishes & Where to Try Them",
+      whereToTryLabel: "Where to try",
+      cultureEyebrow: "Culture & Events",
+      cultureHeading: "Living Traditions, Stories & Festivals",
+      traditionsTitle: "Traditions",
+      storiesTitle: "Local Stories",
+      eventsTitle: "Seasonal Events",
+      heritageEyebrow: "Heritage & GI Crafts",
+      heritageHeading: "Landmarks & Geographical Indication Products",
+      giBadge: "GI Certified",
+      craftBadge: "Local Craft",
+      whereToBuyLabel: "Where to buy:",
+      stayEyebrow: "Where to Stay",
+      stayHeading: "Stays by Budget Tier",
+      bookStay: "View Stay",
+      verifiedLabel: "Verified:",
+      itineraryEyebrow: "Itineraries",
+      itineraryHeading: "Suggested Multi-Day Plans",
+      dayLabel: "Day",
+      nearbyEyebrow: "Keep Exploring",
+      nearbyHeading: "Nearby Districts",
+    };
+
+const districtName = pickText(district.name, lang);
+---
+
+<article class="flex flex-col gap-12 pb-16 sm:gap-16">
+  <!-- 1. Hero -->
+  <header class="district-hero border-b border-border-subtle">
+    <div class="mx-auto flex max-w-6xl flex-col gap-6 px-4 py-8 sm:px-6 sm:py-12">
+      <nav aria-label={isBangla ? "ব্রেডক্রাম্ব" : "Breadcrumb"} class="text-xs text-ink-muted">
+        <ol class="m-0 flex list-none flex-wrap items-center gap-1.5 p-0">
+          <li>
+            <a href={localizedPath(lang, "/")} class="text-ink-secondary no-underline hover:text-river">
+              {copy.breadcrumbHome}
+            </a>
+          </li>
+          <li aria-hidden="true">/</li>
+          <li>
+            <a
+              href={`${localizedPath(lang, "/")}#interactive-map`}
+              class="text-ink-secondary no-underline hover:text-river"
+            >
+              {copy.breadcrumbDistricts}
+            </a>
+          </li>
+          <li aria-hidden="true">/</li>
+          <li aria-current="page" class="font-semibold text-ink">{districtName}</li>
+        </ol>
+      </nav>
+
+      <div class="grid items-center gap-8 lg:grid-cols-12">
+        <div class="flex flex-col items-start gap-4 lg:col-span-6">
+          <div class="flex flex-wrap items-center gap-2">
+            <Badge variant={divMeta.badgeVariant}>
+              {pickText(divMeta.name, lang)} {copy.divisionSuffix}
+            </Badge>
+            <Badge variant="paddy">{copy.flagshipBadge}</Badge>
+            <span class="type-caption font-semibold text-ink-muted">
+              {formatNum(district.distanceFromDhakaKm)} {copy.distanceSuffix}
+            </span>
+          </div>
+
+          <h1 class="type-display m-0 font-bold text-ink">{districtName}</h1>
+
+          {
+            district.tagline && (
+              <p class="m-0 max-w-2xl text-lg leading-relaxed text-ink-secondary">
+                {pickText(district.tagline, lang)}
+              </p>
+            )
+          }
+
+          <div class="flex flex-wrap gap-2 pt-1">
+            {district.foreignVisitorInfo && (
+              <Button href="#essentials" variant="secondary">{copy.jumpEssentials}</Button>
+            )}
+            <Button href="#places" variant="secondary">{copy.jumpPlaces}</Button>
+            <Button href="#food" variant="secondary">{copy.jumpFood}</Button>
+            <Button href="#routes" variant="primary">{copy.jumpRoutes}</Button>
+          </div>
+        </div>
+
+        {
+          district.heroMedia && (
+            <figure class="m-0 overflow-hidden rounded-lg border border-border-subtle bg-surface-muted shadow-card lg:col-span-6">
+              <div class="aspect-[3/2] w-full overflow-hidden">
+                <img
+                  src={district.heroMedia.url}
+                  alt={pickText(district.heroMedia.alt, lang)}
+                  width={district.heroMedia.width ?? 1600}
+                  height={district.heroMedia.height ?? 1067}
+                  loading="eager"
+                  decoding="async"
+                  fetchpriority="high"
+                  class="block h-full w-full object-cover"
+                />
+              </div>
+              <figcaption class="border-t border-border-subtle bg-card px-4 py-2 text-xs text-ink-muted">
+                {district.heroMedia.credit}
+              </figcaption>
+            </figure>
+          )
+        }
+      </div>
+    </div>
+  </header>
+
+  <div class="mx-auto flex w-full max-w-6xl flex-col gap-14 px-4 sm:gap-16 sm:px-6">
+    <!-- 2. Live Weather / Season Slot -->
+    <section
+      aria-label={isBangla ? "মৌসুম ও আবহাওয়া" : "Season and live weather"}
+      class="flex flex-col gap-4 rounded-lg border border-border-subtle bg-card p-5 shadow-card sm:flex-row sm:items-center sm:justify-between"
+    >
+      <div class="flex flex-col gap-2">
+        <div
+          data-weather-pill
+          data-district-slug={district.slug}
+          data-lang={lang}
+          data-live-prefix={copy.weatherLivePrefix}
+          class="inline-flex w-fit flex-wrap items-center gap-2 rounded-full border border-border-strong bg-river-soft px-3.5 py-1.5 text-sm font-semibold text-river"
+        >
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 20 20"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.6"
+            class="h-4 w-4 shrink-0"
+          >
+            <circle cx="10" cy="10" r="3.5" />
+            <path
+              d="M10 2.5v2M10 15.5v2M2.5 10h2M15.5 10h2M4.7 4.7l1.4 1.4M13.9 13.9l1.4 1.4M15.3 4.7l-1.4 1.4M6.1 13.9l-1.4 1.4"
+              stroke-linecap="round"
+            />
+          </svg>
+          {
+            bestMonthsText && (
+              <span>
+                {copy.seasonLabel}: {bestMonthsText}
+              </span>
+            )
+          }
+          <span data-weather-live hidden class="weather-live-sep pl-2 text-ink"></span>
+        </div>
+
+        {
+          district.climateSummary && (
+            <p class="m-0 max-w-3xl text-sm text-ink-secondary">
+              {pickText(district.climateSummary, lang)}
+            </p>
+          )
+        }
+      </div>
+
+      <p class="type-caption m-0 shrink-0 text-ink-muted" data-weather-note>
+        {copy.weatherFallback}
+      </p>
+    </section>
+
+    <!-- 3. Why Go -->
+    <section aria-labelledby="why-go-heading" class="flex flex-col gap-5">
+      <div class="flex flex-col gap-2">
+        <Badge variant="river" class="w-fit">{copy.whyGoEyebrow}</Badge>
+        <h2 id="why-go-heading" class="m-0 font-bold text-ink">{copy.whyGoHeading}</h2>
+      </div>
+      {
+        district.introStory && (
+          <p class="m-0 max-w-4xl text-base leading-relaxed text-ink-secondary sm:text-lg">
+            {pickText(district.introStory, lang)}
+          </p>
+        )
+      }
+      <div class="flex flex-col gap-2">
+        <h3 class="m-0 text-sm font-bold uppercase tracking-wide text-ink-muted">
+          {copy.knownForHeading}
+        </h3>
+        <ul class="m-0 flex list-none flex-wrap gap-2 p-0">
+          {
+            district.knownFor.map((item) => (
+              <li class="rounded-full border border-border-subtle bg-surface-muted px-3.5 py-1.5 text-sm font-medium text-ink">
+                {pickText(item, lang)}
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+    </section>
+
+    <!-- 4. Foreign Visitor Permit / Essentials -->
+    {
+      district.foreignVisitorInfo && (
+        <ForeignEssentialsBox info={district.foreignVisitorInfo} lang={lang} />
+      )
+    }
+
+    <!-- 5. Must-See -->
+    {
+      bundle.places.length > 0 && (
+        <section id="places" aria-labelledby="places-heading" class="flex flex-col gap-6">
+          <div class="flex flex-col gap-2">
+            <Badge variant="paddy" class="w-fit">{copy.placesEyebrow}</Badge>
+            <h2 id="places-heading" class="m-0 font-bold text-ink">{copy.placesHeading}</h2>
+          </div>
+          <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+            {bundle.places.map((place) => {
+              const media = place.media[0];
+              const isFree =
+                place.entryFeeBdt && place.entryFeeBdt.min === 0 && place.entryFeeBdt.max === 0;
+              return (
+                <div id={`place-${place.slug}`} class="reveal flex scroll-mt-24">
+                  <Card padding="md" class="flex-1">
+                    {media && (
+                      <div slot="media" class="aspect-[3/2] w-full bg-surface-muted">
+                        <img
+                          src={media.url}
+                          alt={pickText(media.alt, lang)}
+                          width={media.width ?? 1600}
+                          height={media.height ?? 1067}
+                          loading="lazy"
+                          decoding="async"
+                          class="block h-full w-full object-cover"
+                        />
+                      </div>
+                    )}
+                    <div class="flex flex-wrap items-center gap-2">
+                      <Badge variant="paddy">{pickText(categoryLabels[place.category], lang)}</Badge>
+                      {place.unescoFlag && <Badge variant="terracotta">{copy.unescoBadge}</Badge>}
+                    </div>
+                    <h3 class="m-0 text-xl font-bold text-ink">{pickText(place.name, lang)}</h3>
+                    <p class="m-0 text-sm text-ink-secondary">{pickText(place.story, lang)}</p>
+                    {place.safetyNote && (
+                      <p class="safety-chip m-0 rounded-sm border px-3 py-2 text-xs text-ink">
+                        <strong class="text-terracotta">{copy.safetyPrefix}</strong>{" "}
+                        {pickText(place.safetyNote, lang)}
+                      </p>
+                    )}
+                    <div
+                      slot="footer"
+                      class="flex flex-col gap-1 text-xs text-ink-muted"
+                    >
+                      {place.entryFeeBdt && (
+                        <span>
+                          <strong class="text-ink">{copy.entryFeeLabel}</strong>{" "}
+                          {isFree ? copy.freeEntry : formatFareRange(place.entryFeeBdt, lang)}
+                        </span>
+                      )}
+                      {place.openingHours && (
+                        <span>
+                          <strong class="text-ink">{copy.hoursLabel}</strong>{" "}
+                          {pickText(place.openingHours, lang)}
+                        </span>
+                      )}
+                      {place.bestMonths.length > 0 && (
+                        <span>
+                          <strong class="text-ink">{copy.bestLabel}</strong>{" "}
+                          {formatMonthsLabel(place.bestMonths, lang)}
+                        </span>
+                      )}
+                    </div>
+                  </Card>
+                </div>
+              );
+            })}
+          </div>
+        </section>
+      )
+    }
+
+    <!-- 6. Eat -->
+    {
+      bundle.foods.length > 0 && (
+        <section id="food" aria-labelledby="food-heading" class="flex flex-col gap-6">
+          <div class="flex flex-col gap-2">
+            <Badge variant="terracotta" class="w-fit">{copy.foodEyebrow}</Badge>
+            <h2 id="food-heading" class="m-0 font-bold text-ink">{copy.foodHeading}</h2>
+          </div>
+          <div class="grid gap-6 md:grid-cols-2">
+            {bundle.foods.map((food) => (
+              <div class="reveal flex">
+                <Card padding="md" class="flex-1">
+                  <div slot="media" class="aspect-[4/3] w-full bg-surface-muted">
+                    <img
+                      src={food.media.url}
+                      alt={pickText(food.media.alt, lang)}
+                      width={food.media.width ?? 1200}
+                      height={food.media.height ?? 900}
+                      loading="lazy"
+                      decoding="async"
+                      class="block h-full w-full object-cover"
+                    />
+                  </div>
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <h3 class="m-0 text-xl font-bold text-ink">{pickText(food.name, lang)}</h3>
+                    <Badge variant="river">{formatFareRange(food.priceRangeBdt, lang)}</Badge>
+                  </div>
+                  <p class="m-0 text-sm text-ink-secondary">{pickText(food.description, lang)}</p>
+                  {food.seasonality && (
+                    <p class="m-0 text-xs font-medium text-ink-muted">
+                      {pickText(food.seasonality, lang)}
+                    </p>
+                  )}
+                  {food.whereToTry.length > 0 && (
+                    <div class="mt-auto border-t border-border-subtle pt-3">
+                      <p class="m-0 mb-2 text-xs font-bold uppercase tracking-wide text-ink-muted">
+                        {copy.whereToTryLabel}
+                      </p>
+                      <ul class="m-0 flex list-none flex-col gap-1.5 p-0 text-sm">
+                        {food.whereToTry.map((eatery) => (
+                          <li class="text-ink-secondary">
+                            <strong class="text-ink">{pickText(eatery.name, lang)}</strong>
+                            {eatery.area && ` — ${pickText(eatery.area, lang)}`}
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  )}
+                </Card>
+              </div>
+            ))}
+          </div>
+        </section>
+      )
+    }
+
+    <!-- 7. Culture -->
+    {
+      hasCulture && (
+        <section id="culture" aria-labelledby="culture-heading" class="flex flex-col gap-6">
+          <div class="flex flex-col gap-2">
+            <Badge variant="brass" class="w-fit">{copy.cultureEyebrow}</Badge>
+            <h2 id="culture-heading" class="m-0 font-bold text-ink">{copy.cultureHeading}</h2>
+          </div>
+          <div class="grid gap-6 md:grid-cols-2">
+            {traditions.map((tradition) => (
+              <Card padding="md">
+                <Badge variant="brass" class="w-fit">{copy.traditionsTitle}</Badge>
+                <h3 class="m-0 text-lg font-bold text-ink">{pickText(tradition.name, lang)}</h3>
+                <p class="m-0 text-sm text-ink-secondary">{pickText(tradition.description, lang)}</p>
+                {tradition.seasonality && (
+                  <p class="m-0 text-xs text-ink-muted">{pickText(tradition.seasonality, lang)}</p>
+                )}
+              </Card>
+            ))}
+            {stories.map((story) => (
+              <Card padding="md">
+                <Badge variant="neutral" class="w-fit">{copy.storiesTitle}</Badge>
+                <h3 class="m-0 text-lg font-bold text-ink">{pickText(story.title, lang)}</h3>
+                <p class="m-0 text-sm font-medium text-ink-secondary">
+                  {pickText(story.summary, lang)}
+                </p>
+                <p class="m-0 text-sm text-ink-secondary">{pickText(story.body, lang)}</p>
+              </Card>
+            ))}
+            {events.map((event) => (
+              <Card padding="md">
+                <Badge variant="terracotta" class="w-fit">
+                  {copy.eventsTitle} · {formatMonthsLabel(event.months, lang)}
+                </Badge>
+                <h3 class="m-0 text-lg font-bold text-ink">{pickText(event.name, lang)}</h3>
+                <p class="m-0 text-sm text-ink-secondary">{pickText(event.description, lang)}</p>
+              </Card>
+            ))}
+          </div>
+        </section>
+      )
+    }
+
+    <!-- 8. Heritage / GI -->
+    {
+      (heritages.length > 0 || bundle.products.length > 0) && (
+        <section id="products" aria-labelledby="heritage-gi-heading" class="flex flex-col gap-6">
+          <div id="heritage" class="flex flex-col gap-2 scroll-mt-24">
+            <Badge variant="brass" class="w-fit">{copy.heritageEyebrow}</Badge>
+            <h2 id="heritage-gi-heading" class="m-0 font-bold text-ink">{copy.heritageHeading}</h2>
+          </div>
+
+          {heritages.length > 0 && (
+            <div class="grid gap-5 md:grid-cols-2">
+              {heritages.map((heritage) => (
+                <Card padding="md" class="reveal">
+                  <div class="flex flex-wrap items-center gap-2">
+                    <Badge variant="terracotta">
+                      {heritage.unescoFlag ? copy.unescoBadge : heritage.heritageType.toUpperCase()}
+                    </Badge>
+                    {heritage.period && (
+                      <span class="type-caption text-ink-muted">
+                        {pickText(heritage.period, lang)}
+                      </span>
+                    )}
+                  </div>
+                  <h3 class="m-0 text-lg font-bold text-ink">{pickText(heritage.name, lang)}</h3>
+                  <p class="m-0 text-sm text-ink-secondary">{pickText(heritage.summary, lang)}</p>
+                </Card>
+              ))}
+            </div>
+          )}
+
+          {bundle.products.length > 0 && (
+            <div class="grid gap-6 md:grid-cols-2">
+              {bundle.products.map((product) => (
+                <div class="reveal flex">
+                  <Card padding="md" class="flex-1">
+                    <div slot="media" class="aspect-[4/3] w-full bg-surface-muted">
+                      <img
+                        src={product.media.url}
+                        alt={pickText(product.media.alt, lang)}
+                        width={product.media.width ?? 1200}
+                        height={product.media.height ?? 900}
+                        loading="lazy"
+                        decoding="async"
+                        class="block h-full w-full object-cover"
+                      />
+                    </div>
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                      <Badge variant={product.giCertified ? "paddy" : "brass"}>
+                        {product.giCertified ? copy.giBadge : copy.craftBadge}
+                      </Badge>
+                      <span class="type-caption font-semibold text-river">
+                        {formatFareRange(product.priceRangeBdt, lang)}
+                      </span>
+                    </div>
+                    <h3 class="m-0 text-xl font-bold text-ink">{pickText(product.name, lang)}</h3>
+                    <p class="m-0 text-sm text-ink-secondary">{pickText(product.craftStory, lang)}</p>
+                    {product.giRegistrationNote && (
+                      <p class="gi-note-chip m-0 rounded-sm px-3 py-2 text-xs text-ink">
+                        {pickText(product.giRegistrationNote, lang)}
+                      </p>
+                    )}
+                    <div slot="footer" class="text-xs text-ink-muted">
+                      <strong class="text-ink">{copy.whereToBuyLabel}</strong>{" "}
+                      {pickText(product.whereToBuy, lang)}
+                    </div>
+                  </Card>
+                </div>
+              ))}
+            </div>
+          )}
+        </section>
+      )
+    }
+
+    <!-- 9. Stay + PromoSlot -->
+    {
+      (bundle.stays.length > 0 || promotions.length > 0) && (
+        <section id="stay" aria-labelledby="stay-heading" class="flex flex-col gap-6">
+          <div class="flex flex-col gap-2">
+            <Badge variant="river" class="w-fit">{copy.stayEyebrow}</Badge>
+            <h2 id="stay-heading" class="m-0 font-bold text-ink">{copy.stayHeading}</h2>
+          </div>
+
+          <PromoSlot
+            promotions={promotions}
+            placement="stay-slot"
+            lang={lang}
+            districtSlug={district.slug}
+          />
+
+          {bundle.stays.length > 0 && (
+            <div class="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+              {bundle.stays.map((stay) => (
+                <Card padding="md">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <Badge variant="neutral">{pickText(stayTierLabels[stay.tier], lang)}</Badge>
+                    {stay.isSponsored && <DisclosureBadge lang={lang} />}
+                  </div>
+                  <h3 class="m-0 text-lg font-bold text-ink">{pickText(stay.name, lang)}</h3>
+                  <p class="m-0 text-sm text-ink-secondary">{pickText(stay.area, lang)}</p>
+                  <p class="m-0 text-sm font-bold text-river">
+                    {formatFareRange(stay.priceBandBdt, lang)}
+                  </p>
+                  <div
+                    slot="footer"
+                    class="flex flex-wrap items-center justify-between gap-2 text-xs text-ink-muted"
+                  >
+                    <span>
+                      {copy.verifiedLabel}{" "}
+                      <time datetime={stay.lastVerified}>
+                        {isBangla ? toBanglaDigits(stay.lastVerified) : stay.lastVerified}
+                      </time>
+                    </span>
+                    {stay.bookingUrl && (
+                      <a
+                        href={stay.bookingUrl}
+                        target="_blank"
+                        rel={stay.isSponsored ? "sponsored noopener noreferrer" : "noopener noreferrer"}
+                        class="font-semibold text-river underline-offset-2 hover:underline"
+                      >
+                        {copy.bookStay}
+                      </a>
+                    )}
+                  </div>
+                </Card>
+              ))}
+            </div>
+          )}
+        </section>
+      )
+    }
+
+    <!-- 10. How to Get There -->
+    <RouteSection
+      routes={bundle.routes}
+      districtSlug={district.slug}
+      districtName={districtName}
+      lang={lang}
+    />
+
+    <!-- 11. Itineraries -->
+    {
+      itineraries.length > 0 && (
+        <section id="itineraries" aria-labelledby="itineraries-heading" class="flex flex-col gap-6">
+          <div class="flex flex-col gap-2">
+            <Badge variant="paddy" class="w-fit">{copy.itineraryEyebrow}</Badge>
+            <h2 id="itineraries-heading" class="m-0 font-bold text-ink">{copy.itineraryHeading}</h2>
+          </div>
+          <div class="grid gap-6">
+            {itineraries.map((itinerary) => (
+              <Card padding="md">
+                <div class="flex flex-wrap items-center gap-2">
+                  <Badge variant="paddy">
+                    {formatNum(itinerary.durationDays)} {isBangla ? "দিন" : itinerary.durationDays === 1 ? "Day" : "Days"}
+                  </Badge>
+                </div>
+                <h3 class="m-0 text-xl font-bold text-ink">{pickText(itinerary.title, lang)}</h3>
+                <p class="m-0 text-sm text-ink-secondary">{pickText(itinerary.summary, lang)}</p>
+                <ol class="m-0 grid list-none gap-4 p-0 pt-2 md:grid-cols-2 lg:grid-cols-3">
+                  {itinerary.days.map((day) => (
+                    <li class="itinerary-day flex flex-col gap-2 rounded-md border border-border-subtle p-4">
+                      <span class="text-xs font-bold uppercase tracking-wide text-river">
+                        {copy.dayLabel} {formatNum(day.dayNumber)}
+                      </span>
+                      <p class="m-0 text-sm font-bold text-ink">{pickText(day.title, lang)}</p>
+                      <p class="m-0 text-sm text-ink-secondary">{pickText(day.summary, lang)}</p>
+                      {day.placeSlugs.length > 0 && (
+                        <div class="flex flex-wrap gap-1.5 pt-1">
+                          {day.placeSlugs.map((slug) => {
+                            const place = placeBySlug.get(slug);
+                            return place ? (
+                              <a
+                                href={`#place-${slug}`}
+                                class="rounded-sm border border-border-subtle bg-card px-2 py-0.5 text-xs font-medium text-river no-underline hover:bg-river-soft"
+                              >
+                                {pickText(place.name, lang)}
+                              </a>
+                            ) : null;
+                          })}
+                        </div>
+                      )}
+                    </li>
+                  ))}
+                </ol>
+              </Card>
+            ))}
+          </div>
+        </section>
+      )
+    }
+
+    <!-- 12. Nearby -->
+    {
+      nearbyDistricts.length > 0 && (
+        <section id="nearby" aria-labelledby="nearby-heading" class="flex flex-col gap-6">
+          <div class="flex flex-col gap-2">
+            <Badge variant="neutral" class="w-fit">{copy.nearbyEyebrow}</Badge>
+            <h2 id="nearby-heading" class="m-0 font-bold text-ink">{copy.nearbyHeading}</h2>
+          </div>
+          <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {nearbyDistricts.map((nearby) => {
+              const nearbyDiv = DIVISION_META[nearby.division];
+              return (
+                <Card
+                  href={localizedPath(lang, `/districts/${nearby.slug}`)}
+                  padding="md"
+                  class="flex-1"
+                >
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <Badge variant={nearbyDiv.badgeVariant}>{pickText(nearbyDiv.name, lang)}</Badge>
+                    <span class="type-caption text-ink-muted">
+                      {formatNum(nearby.distanceFromDhakaKm)} {copy.distanceSuffix}
+                    </span>
+                  </div>
+                  <h3 class="m-0 text-lg font-bold text-ink">{pickText(nearby.name, lang)}</h3>
+                  {nearby.tagline && (
+                    <p class="m-0 line-clamp-2 text-sm text-ink-secondary">
+                      {pickText(nearby.tagline, lang)}
+                    </p>
+                  )}
+                </Card>
+              );
+            })}
+          </div>
+        </section>
+      )
+    }
+  </div>
+</article>
+
+<style>
+  .district-hero {
+    background-color: color-mix(in srgb, var(--bg-card) 65%, var(--bg-app));
+  }
+
+  .weather-live-sep {
+    border-left: 1px solid color-mix(in srgb, var(--accent-river) 35%, transparent);
+  }
+
+  .safety-chip {
+    background-color: color-mix(in srgb, var(--accent-terracotta-soft) 55%, var(--bg-card));
+    border-color: color-mix(in srgb, var(--accent-terracotta) 40%, transparent);
+  }
+
+  .gi-note-chip {
+    background-color: color-mix(in srgb, var(--accent-paddy-soft) 55%, var(--bg-card));
+  }
+
+  .itinerary-day {
+    background-color: color-mix(in srgb, var(--bg-surface-muted) 65%, var(--bg-card));
+  }
+</style>
+
+<script>
+  const BANGLA_DIGITS = ["০", "১", "২", "৩", "৪", "৫", "৬", "৭", "৮", "৯"];
+  const toBn = (value: string): string =>
+    value.replace(/\d/g, (digit) => BANGLA_DIGITS[Number(digit)] ?? digit);
+
+  const pill = document.querySelector<HTMLElement>("[data-weather-pill]");
+  if (pill) {
+    const slug = pill.dataset.districtSlug;
+    const lang = pill.dataset.lang === "bn" ? "bn" : "en";
+    const prefix = pill.dataset.livePrefix ?? "";
+    const liveEl = pill.querySelector<HTMLElement>("[data-weather-live]");
+    const noteEl = document.querySelector<HTMLElement>("[data-weather-note]");
+
+    if (slug && liveEl && typeof fetch === "function") {
+      const controller = new AbortController();
+      const timeoutId = window.setTimeout(() => controller.abort(), 4000);
+
+      fetch(`/api/live?district=${encodeURIComponent(slug)}`, {
+        signal: controller.signal,
+        headers: { Accept: "application/json" },
+      })
+        .then((res) => (res.ok ? res.json() : null))
+        .then((data: Record<string, unknown> | null) => {
+          if (!data || typeof data !== "object" || data.available === false) {
+            return;
+          }
+          const weather =
+            data.weather && typeof data.weather === "object"
+              ? (data.weather as Record<string, unknown>)
+              : data;
+          if (weather.available === false || weather.unavailable === true) {
+            return;
+          }
+          const rawTemp = weather.tempC ?? weather.temperatureC;
+          if (typeof rawTemp !== "number" || !Number.isFinite(rawTemp)) {
+            return;
+          }
+          const rounded = String(Math.round(rawTemp));
+          const tempLabel = `${lang === "bn" ? toBn(rounded) : rounded}°C`;
+          const condition =
+            typeof weather.condition === "string" ? weather.condition.trim() : "";
+          liveEl.textContent = condition
+            ? `${prefix} ${tempLabel} · ${condition}`
+            : `${prefix} ${tempLabel}`;
+          liveEl.hidden = false;
+          if (noteEl) {
+            noteEl.hidden = true;
+          }
+        })
+        .catch(() => {
+          // Silently retain static bestMonths guidance when /api/live is offline or unavailable.
+        })
+        .finally(() => {
+          window.clearTimeout(timeoutId);
+        });
+    }
+  }
+</script>

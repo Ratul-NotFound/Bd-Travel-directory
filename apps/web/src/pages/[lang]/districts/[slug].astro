@@ -1,0 +1,128 @@
+---
+import { BRAND_NAME, SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
+import type { District, DistrictBundle } from "@64places/schema";
+import DistrictFlagshipView from "../../../components/story/DistrictFlagshipView.astro";
+import DistrictPreviewView from "../../../components/story/DistrictPreviewView.astro";
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import { getContentSource } from "../../../lib/content/index.js";
+import { isSupportedLocale, pickText } from "../../../lib/i18n.js";
+
+export async function getStaticPaths() {
+  const distanceSq = (a: District, b: District): number => {
+    if (!a.coordinates || !b.coordinates) {
+      return Number.POSITIVE_INFINITY;
+    }
+    const dLat = a.coordinates.lat - b.coordinates.lat;
+    const dLng = a.coordinates.lng - b.coordinates.lng;
+    return dLat * dLat + dLng * dLng;
+  };
+
+  const source = getContentSource();
+  const districts = await source.listDistricts();
+  const districtBySlug = new Map(districts.map((d) => [d.slug, d]));
+  const flagships = districts.filter((d) => d.tier === "flagship");
+
+  const bundles = await Promise.all(
+    districts.map(async (district) => {
+      const bundle = await source.getDistrictBundle(district.slug);
+      if (!bundle) {
+        throw new Error(`Missing district bundle for slug "${district.slug}"`);
+      }
+      return bundle;
+    }),
+  );
+
+  return SUPPORTED_LOCALES.flatMap((lang) =>
+    bundles.map((bundle) => {
+      const { district } = bundle;
+      const nearbyDistricts = (district.nearbyDistrictSlugs ?? [])
+        .map((slug) => districtBySlug.get(slug))
+        .filter((item): item is District => item !== undefined && item.slug !== district.slug);
+
+      let nearbyFlagships = nearbyDistricts.filter((item) => item.tier === "flagship");
+      if (nearbyFlagships.length === 0) {
+        nearbyFlagships = flagships.filter(
+          (item) => item.division === district.division && item.slug !== district.slug,
+        );
+      }
+      if (nearbyFlagships.length === 0) {
+        nearbyFlagships = [...flagships]
+          .filter((item) => item.slug !== district.slug)
+          .sort((a, b) => distanceSq(district, a) - distanceSq(district, b))
+          .slice(0, 3);
+      }
+
+      const cappedFlagships = nearbyFlagships.slice(0, 3);
+      const nearbyFlagshipSlugs = new Set(cappedFlagships.map((item) => item.slug));
+      const remainingNearby = nearbyDistricts.filter(
+        (item) => !nearbyFlagshipSlugs.has(item.slug),
+      );
+
+      return {
+        params: { lang, slug: district.slug },
+        props: {
+          bundle,
+          nearbyDistricts,
+          nearbyFlagships: cappedFlagships,
+          remainingNearby,
+        },
+      };
+    }),
+  );
+}
+
+export interface Props {
+  bundle: DistrictBundle;
+  nearbyDistricts: District[];
+  nearbyFlagships: District[];
+  remainingNearby: District[];
+}
+
+const langParam = Astro.params.lang ?? "en";
+const lang: SupportedLocale = isSupportedLocale(langParam) ? langParam : "en";
+const { bundle, nearbyDistricts, nearbyFlagships, remainingNearby } = Astro.props;
+const { district } = bundle;
+const isBangla = lang === "bn";
+const districtName = pickText(district.name, lang);
+
+const title =
+  district.tier === "flagship"
+    ? isBangla
+      ? `${districtName} ভ্রমণ গাইড — দর্শনীয় স্থান, খাবার ও যাওয়ার উপায় | ${BRAND_NAME}`
+      : `${districtName} Travel Guide — Places, Food & Routes | ${BRAND_NAME}`
+    : isBangla
+      ? `${districtName} জেলা প্রিভিউ | ${BRAND_NAME}`
+      : `${districtName} District Preview | ${BRAND_NAME}`;
+
+const description = district.tagline
+  ? pickText(district.tagline, lang)
+  : isBangla
+    ? `${districtName} জেলার পরিচিতি, আকর্ষণ ও আশেপাশের গন্তব্য সম্পর্কে জানুন।`
+    : `Discover ${districtName}, Bangladesh — highlights, travel essentials, and nearby guides.`;
+
+const alternatePaths: Record<SupportedLocale, string> = {
+  en: `/en/districts/${district.slug}`,
+  bn: `/bn/districts/${district.slug}`,
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  lang={lang}
+  alternatePaths={alternatePaths}
+  canonicalPath={`/${lang}/districts/${district.slug}`}
+>
+  {
+    district.tier === "flagship" ? (
+      <DistrictFlagshipView bundle={bundle} nearbyDistricts={nearbyDistricts} lang={lang} />
+    ) : (
+      <DistrictPreviewView
+        bundle={bundle}
+        nearbyFlagships={nearbyFlagships}
+        nearbyDistricts={remainingNearby}
+        lang={lang}
+      />
+    )
+  }
+</BaseLayout>
