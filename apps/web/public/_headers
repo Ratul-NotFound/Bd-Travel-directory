@@ -1,0 +1,16 @@
+/*
+  Content-Security-Policy: default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; script-src 'self' 'wasm-unsafe-eval' https://challenges.cloudflare.com 'sha256-m/f8WOmFv9b3N9kF6MU3rcHd3UlDAdvOlWEOvNpdbd4=' 'sha256-RQ85+WQTJDGMb8ytaPaJ4NGAOfxPwaLQ3BPjhqiA7Qk=' 'sha256-pCsp/FmLWaHANxPZXjExPKtEoHW48Ai+pbmssHIPSmk=' 'sha256-Q1XholB85xDxi5bl+HCQowcRPMZNV+8ym4RVjI5nl8U=' 'sha256-w3dSqH3cV720d8BsbT/RCGNF/Hmg196GCtZLDCBc1+U=' 'sha256-5uA+66w9SUwNADg93hxUeU64QYhIx/tVBIs2pPlMeNM=' 'sha256-BZGsUgTMMv5bW8I5SgA3FlQuoNQ1Y5Kj1m5fjM3EyF4=' 'sha256-aQ1lNyh1EcyijZHvS/tvofHrAYs/TJg+HTWrhidVUFo=' 'sha256-7zlcLJh0phw9UmiZaEqrfYVrykOnp+lnSm+Fmhh/ANI=' 'sha256-i5MEUApsuOKBUJ8E5/vvZZHmHVbbVi+3EN1ynep7xt8=' 'sha256-RNMiB/g6uWCbILtjVdUHsmIvaUw9g9kwo/aIUnoiK2w=' 'sha256-Nktq8LKu1iAQn1WmuFwu2MDX+f8I2XB4yIVrL5+N2Iw='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'self' https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com; worker-src 'self'; manifest-src 'self'
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+/_astro/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/images/seed/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/sw.js
+  Cache-Control: public, max-age=0, must-revalidate

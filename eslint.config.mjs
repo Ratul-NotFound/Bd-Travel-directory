@@ -12,6 +12,8 @@ export default tseslint.config(
       "**/.astro/**",
       "**/.sanity/**",
       "**/coverage/**",
+      "**/playwright-report/**",
+      "**/test-results/**",
       "**/.worktrees/**",
       "**/.superpowers/**",
     ],

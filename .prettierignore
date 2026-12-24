@@ -3,6 +3,8 @@ dist/
 .astro/
 .sanity/
 coverage/
+playwright-report/
+test-results/
 pnpm-lock.yaml
 .worktrees/
 .superpowers/

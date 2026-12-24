@@ -37,28 +37,28 @@ Live coordination board owned by **Pod 1 (Program Manager / Orchestrator)** per 
 
 ### Wave B (Parallel Pods in Isolated Worktrees)
 
-| Task    | Pod       | Deliverable                                                                                                                                   | Status  | Depends On |
-| ------- | --------- | --------------------------------------------------------------------------------------------------------------------------------------------- | ------- | ---------- |
-| **1.1** | Pod 5     | Sanity Studio schemas + RBAC + `SanityContentSource`                                                                                          | `READY` | 0.3, 0.4   |
-| **1.2** | Pod 5     | Cloudflare Edge Workers (`/api/live`, `/api/contact`, `/api/report`) via TDD                                                                  | `READY` | 0.3        |
-| **1.3** | Pod 4     | Wire `@astrojs/check` + `eslint-plugin-astro`, then path i18n (`/en/`, `/bn/`), `hreflang`, language switcher, nav/footer, `/404`, `/offline` | `READY` | 0.5        |
-| **1.4** | Pod 3 + 4 | Landing page: hero + interactive 64-district SVG Bangladesh map + spotlight rails                                                             | `READY` | 0.5, 1.3   |
-| **1.5** | Pod 4     | Flagship story-scroll district page + preview mini-page + permit callout + empty-safe promo slots                                             | `READY` | 0.4, 0.5   |
-| **1.6** | Pod 6     | Wave 1 content: 10 Flagships + 54 Previews (`data/seed/`) + `docs/content/sources/` + license audit                                           | `READY` | 0.3, 0.7   |
+| Task    | Pod       | Deliverable                                                                                                                                   | Status | Commit / Evidence    |
+| ------- | --------- | --------------------------------------------------------------------------------------------------------------------------------------------- | ------ | -------------------- |
+| **1.1** | Pod 5     | Sanity Studio schemas + RBAC + `SanityContentSource`                                                                                          | `DONE` | `52f78e1`, `d686ef7` |
+| **1.2** | Pod 5     | Cloudflare Edge Workers (`/api/live`, `/api/contact`, `/api/report`) via TDD                                                                  | `DONE` | `52f78e1`, `d686ef7` |
+| **1.3** | Pod 4     | Wire `@astrojs/check` + `eslint-plugin-astro`, then path i18n (`/en/`, `/bn/`), `hreflang`, language switcher, nav/footer, `/404`, `/offline` | `DONE` | `0d544ec`            |
+| **1.4** | Pod 3 + 4 | Landing page: hero + interactive 64-district SVG Bangladesh map + spotlight rails                                                             | `DONE` | `4fb4522`, `04952ea` |
+| **1.5** | Pod 4     | Flagship story-scroll district page + preview mini-page + permit callout + empty-safe promo slots                                             | `DONE` | `ecb4ee1`, `d2a53fa` |
+| **1.6** | Pod 6     | Wave 1 content: 10 Flagships + 54 Previews (`data/seed/`) + `docs/content/sources/` + license audit                                           | `DONE` | `5337e3b`            |
 
 ### Wave C & Wave D (Integration, Ops & Release Gate)
 
-| Task     | Pod       | Deliverable                                                                                                                                         | Status    | Depends On |
-| -------- | --------- | --------------------------------------------------------------------------------------------------------------------------------------------------- | --------- | ---------- |
-| **1.7**  | Pod 4     | Multi-Leg Route Engine ("Easiest Way", hubs, seasonal badges, `lastVerified`)                                                                       | `BACKLOG` | 1.5        |
-| **1.8**  | Pod 4     | Discovery hubs (`/districts`, `/places/[slug]`, `/food/[slug]`, `/products/[slug]`, `/heritage`, `/gi-products`, `/bangladesh-essentials`, `/plan`) | `BACKLOG` | 1.5        |
-| **1.9**  | Pod 4     | Pagefind static search (EN + BN + Banglish) + PWA offline caching                                                                                   | `BACKLOG` | 1.8        |
-| **1.10** | Pod 4     | JSON-LD Schema.org, localized sitemaps, OpenGraph cards                                                                                             | `BACKLOG` | 1.8        |
-| **1.11** | Pod 2 + 5 | Cloudflare R2 media cache, debounced CMS webhook, weekly backup & stale-route/link-audit crons                                                      | `BACKLOG` | 1.1, 0.6   |
-| **1.12** | Pod 7     | Security & HTTP headers audit (CSP, HSTS, WAF, Turnstile, dependency audit)                                                                         | `BACKLOG` | Wave B & C |
-| **1.13** | Pod 7 + 1 | Full Release QA Gate (Playwright matrix, axe-core, Lighthouse CI, independent code review, Owner sign-off)                                          | `BACKLOG` | 1.11, 1.12 |
+| Task     | Pod       | Deliverable                                                                                                                                         | Status        | Commit / Evidence                                                                                 |
+| -------- | --------- | --------------------------------------------------------------------------------------------------------------------------------------------------- | ------------- | ------------------------------------------------------------------------------------------------- |
+| **1.7**  | Pod 4     | Multi-Leg Route Engine ("Easiest Way", hubs, seasonal badges, `lastVerified`)                                                                       | `DONE`        | `ecb4ee1`, `d2a53fa`                                                                              |
+| **1.8**  | Pod 4     | Discovery hubs (`/districts`, `/places/[slug]`, `/food/[slug]`, `/products/[slug]`, `/heritage`, `/gi-products`, `/bangladesh-essentials`, `/plan`) | `DONE`        | `a6e2422`, `60960c6`                                                                              |
+| **1.9**  | Pod 4     | Pagefind static search (EN + BN + Banglish) + PWA offline caching                                                                                   | `DONE`        | `f3051b6`, `48b41bc`                                                                              |
+| **1.10** | Pod 4     | JSON-LD Schema.org, localized sitemaps, OpenGraph cards                                                                                             | `DONE`        | `f3051b6`, `48b41bc`                                                                              |
+| **1.11** | Pod 2 + 5 | Cloudflare R2 media cache, debounced CMS webhook, weekly backup & stale-route/link-audit crons                                                      | `DONE`        | `52f78e1`, `d686ef7`                                                                              |
+| **1.12** | Pod 7     | Security & HTTP headers audit (`apps/web/public/_headers` strict CSP w/ SHA-256 hashes, HSTS, WAF/Turnstile hooks)                                  | `DONE`        | Task 8 (`_headers` + `search.astro` eval removal; Node 22+ blocking audit remains post-MVP)       |
+| **1.13** | Pod 7 + 1 | Full Release QA Gate (Playwright matrix, `@axe-core/playwright`, CI integration, Lighthouse CI, independent code review, Owner sign-off)            | `IN_PROGRESS` | Task 8 (Playwright + axe-core + CI gate verified; Lighthouse CI & Owner sign-off pending release) |
 
-> **Phase 1 Toolchain Note (Pod 2 / Pod 4 / Pod 7):** Phase 1 Task 1.3 begins by wiring `@astrojs/check` + `eslint-plugin-astro` so `.astro` templates participate in typechecking and linting. Additionally, `astro@7.x` (`>=7.2.8`) and `vitest@5.x` require Node.js 22+ (`>=22.23.4` / `^22.12 || >=24`). While Phase 0 runs on Node 20, CI runs `pnpm audit --audit-level=high` in a non-blocking `security-audit` job; upgrade runtime to Node 22+ in Phase 1 (Task 1.11/1.12) to unlock patched Astro 7 / Vitest 5 and enforce blocking audits.
+> **Phase 1 Toolchain Note (Pod 2 / Pod 4 / Pod 7):** `@astrojs/check` + `eslint-plugin-astro` are wired (Task 1.3), and Playwright + `@axe-core/playwright` run in CI against built `apps/web/dist/` (Task 1.13). Additionally, `astro@7.x` (`>=7.2.8`) and `vitest@5.x` require Node.js 22+ (`>=22.23.4` / `^22.12 || >=24`). CI continues running `pnpm audit --audit-level=high` in a non-blocking `security-audit` job until runtime is upgraded to Node 22+ to unlock patched Astro 7 / Vitest 5 and enforce blocking audits.
 
 ---
 

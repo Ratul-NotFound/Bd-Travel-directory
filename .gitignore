@@ -8,6 +8,8 @@ dist/
 .sanity/
 .output/
 coverage/
+playwright-report/
+test-results/
 
 # Local & agent workspaces
 .worktrees/

@@ -379,15 +379,15 @@ const kindFilters = [
 
     const loadPagefind = (): Promise<PagefindModule> => {
       if (!pagefindPromise) {
-        const dynamicImport = new Function(
-          'return import("/pagefind/pagefind.js")',
-        ) as () => Promise<PagefindModule>;
-        pagefindPromise = dynamicImport().then(async (mod) => {
-          if (typeof mod.init === "function") {
-            await mod.init();
-          }
-          return mod;
-        });
+        const pagefindUrl = "/pagefind/pagefind.js";
+        pagefindPromise = (import(/* @vite-ignore */ pagefindUrl) as Promise<PagefindModule>).then(
+          async (mod) => {
+            if (typeof mod.init === "function") {
+              await mod.init();
+            }
+            return mod;
+          },
+        );
       }
       return pagefindPromise;
     };
