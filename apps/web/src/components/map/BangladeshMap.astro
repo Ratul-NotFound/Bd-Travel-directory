@@ -877,6 +877,11 @@ const routeArcs = dhakaShape
           tab.setAttribute("aria-pressed", isSelected ? "true" : "false");
         }
 
+        for (const dispatch of dispatches) {
+          const isSelected = dispatch.dataset.dispatchDivision === division;
+          dispatch.setAttribute("data-active", isSelected ? "true" : "false");
+        }
+
         if (resetBtn) {
           resetBtn.hidden = division === "all";
         }
@@ -1061,6 +1066,12 @@ const routeArcs = dhakaShape
     background-color: hsl(42 86% 62%);
     border-color: transparent;
     color: #0d181c;
+  }
+
+  .dispatch-btn[data-active="true"] {
+    background-color: var(--bg-atlas-card);
+    border-left: 2px solid hsl(42 86% 62%);
+    padding-left: 0.875rem;
   }
 
   @media (prefers-reduced-motion: reduce) {

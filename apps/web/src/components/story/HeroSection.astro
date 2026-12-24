@@ -184,10 +184,10 @@ const statItems = [
     ></path>
   </svg>
 
-  <div class="relative mx-auto flex w-full max-w-[90rem] flex-col px-4 pt-6 sm:px-6 sm:pt-10 lg:px-10">
+  <div class="relative mx-auto flex w-full max-w-[90rem] flex-col px-4 pt-4 sm:px-6 sm:pt-6 lg:px-10 lg:pt-7">
     <!-- Edge-to-Edge Editorial Ledger Header -->
     <div
-      class="hero-arrive flex flex-wrap items-center justify-between gap-3 border-b border-border-subtle pb-3"
+      class="hero-arrive flex flex-wrap items-center justify-between gap-3 border-b border-border-subtle pb-2.5"
       style="--stagger: 0;"
     >
       <span class="font-mono text-[11px] font-semibold uppercase tracking-[0.18em] text-river">
@@ -206,24 +206,24 @@ const statItems = [
     </div>
 
     <!-- Split Architectural Display Masthead -->
-    <div class="relative py-6 sm:py-9 lg:py-12">
+    <div class="relative py-4 sm:py-5 lg:py-6">
       <div
         aria-hidden="true"
-        class="pointer-events-none absolute -top-2 right-0 select-none font-bangla text-[8rem] font-extrabold leading-none tracking-tighter text-ink opacity-[0.045] sm:text-[13rem] lg:text-[17rem]"
+        class="pointer-events-none absolute -top-2 right-0 select-none font-bangla text-[7rem] font-extrabold leading-none tracking-tighter text-ink opacity-[0.045] sm:text-[11rem] lg:text-[13rem]"
       >
         ৬৪
       </div>
 
-      <h1 id="hero-heading" class="hero-arrive relative m-0 flex flex-col gap-1 sm:gap-2" style="--stagger: 1;">
-        <span class="block font-display text-5xl font-bold leading-[0.94] tracking-tight text-ink sm:text-7xl lg:text-[6.25rem]">
+      <h1 id="hero-heading" class="hero-arrive relative m-0 flex flex-col gap-1" style="--stagger: 1;">
+        <span class="block font-display text-4xl font-bold leading-[0.94] tracking-tight text-ink sm:text-6xl lg:text-[5rem]">
           {copy.headingLead}
         </span>
-        <span class="flex items-center gap-4 sm:gap-6 lg:pl-24">
+        <span class="flex items-center gap-4 sm:gap-6 lg:pl-20">
           <span
             aria-hidden="true"
             class="hidden h-[2px] flex-1 bg-border-strong/50 sm:block"
           ></span>
-          <span class="block font-display text-5xl italic font-bold leading-[0.98] tracking-tight text-terracotta sm:text-7xl lg:text-[6.25rem]">
+          <span class="block font-display text-4xl italic font-bold leading-[0.98] tracking-tight text-terracotta sm:text-6xl lg:text-[5rem]">
             {copy.headingAccent}
           </span>
         </span>
@@ -268,7 +268,7 @@ const statItems = [
                 hidden={idx !== 0}
                 class="mood-panel group relative"
               >
-                <div class="relative aspect-[16/9] w-full overflow-hidden bg-surface-muted lg:aspect-[21/9]">
+                <div class="relative aspect-[16/9] w-full overflow-hidden bg-surface-muted lg:aspect-[24/9] lg:max-h-[340px]">
                   {item.district.heroMedia && (
                     <img
                       src={item.district.heroMedia.url}
