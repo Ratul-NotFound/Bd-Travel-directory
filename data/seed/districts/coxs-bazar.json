@@ -1,0 +1,614 @@
+{
+  "district": {
+    "slug": "coxs-bazar",
+    "name": {
+      "en": "Cox's Bazar",
+      "bn": "কক্সবাজার"
+    },
+    "division": "chattogram",
+    "tier": "flagship",
+    "tagline": {
+      "en": "The world's longest unbroken sandy coastline, Marine Drive cliffs, and seasonal coral islands",
+      "bn": "বিশ্বের দীর্ঘতম অবিচ্ছিন্ন সমুদ্রসৈকত, মেরিন ড্রাইভ ও প্রবাল দ্বীপ সেন্ট মার্টিনের প্রবেশদ্বার"
+    },
+    "knownFor": [
+      {
+        "en": "120 km unbroken natural sea beach",
+        "bn": "১২০ কিলোমিটার দীর্ঘ প্রাকৃতিক সমুদ্রসৈকত"
+      },
+      {
+        "en": "Marine Drive highway & Inani coral stones",
+        "bn": "মেরিন ড্রাইভ সড়ক ও ইনানী প্রবাল পাথর"
+      },
+      {
+        "en": "Gateway to Saint Martin's Island (Nov–Mar)",
+        "bn": "সেন্ট মার্টিন দ্বীপের প্রবেশদ্বার (নভেম্বর–মার্চ)"
+      },
+      {
+        "en": "Rakhine weaving & dry seafood markets",
+        "bn": "রাখাইন তাঁত ও শুঁটকি বাজার"
+      }
+    ],
+    "distanceFromDhakaKm": 390,
+    "coordinates": {
+      "lat": 21.4272,
+      "lng": 92.0058
+    },
+    "heroMedia": {
+      "url": "/images/seed/coxs-bazar-hero.svg",
+      "alt": {
+        "en": "Golden sunset waves washing onto Cox's Bazar sandy coastline",
+        "bn": "গোধূলি বেলায় কক্সবাজারের বালুকাময় সৈকতে আছড়ে পড়া ঢেউ"
+      },
+      "credit": "64 Places Editorial Team",
+      "license": "own",
+      "width": 1600,
+      "height": 1067
+    },
+    "introStory": {
+      "en": "Stretching 120 kilometers along the Bay of Bengal, Cox's Bazar pairs sweeping surf beaches at Laboni, Sugandha, and Kolatoli with the cliff-hugging Marine Drive road south to Himchari, Inani, and Teknaf—the seasonal departure port for Saint Martin's coral island.",
+      "bn": "বঙ্গোপসাগরের কোল ঘেঁষে ১২০ কিলোমিটার বিস্তৃত কক্সবাজারে রয়েছে লাবনী, সুগন্ধা ও কলাতলী সৈকত এবং হিমছড়ি-ইনানী হয়ে টেকনাফগামী মেরিন ড্রাইভ। শীতকালে এখান থেকেই প্রবাল দ্বীপ সেন্ট মার্টিনে জাহাজ ছাড়ে।"
+    },
+    "bestMonths": [11, 12, 1, 2, 3],
+    "climateSummary": {
+      "en": "Dry, mild winter days from November to March offer calm seas and open Saint Martin's ships. Monsoon months (June–September) bring heavy surf, rip currents, and cyclone advisories.",
+      "bn": "নভেম্বর থেকে মার্চ পর্যন্ত আবহাওয়া শুষ্ক ও সাগর শান্ত থাকে এবং সেন্ট মার্টিনে জাহাজ চলাচল করে। জুন-সেপ্টেম্বরে ভারী বৃষ্টি ও উত্তাল ঢেউ দেখা দেয়।"
+    },
+    "foreignVisitorInfo": {
+      "permitRequired": false,
+      "permitDetails": {
+        "en": "No special permit is required for Cox's Bazar town or Marine Drive. Saint Martin's Island operates strictly Nov–Mar with a government QR Travel Pass and daily visitor cap.",
+        "bn": "কক্সবাজার শহর বা মেরিন ড্রাইভে আলাদা পারমিট লাগে না। সেন্ট মার্টিন দ্বীপ কেবল নভেম্বর-মার্চ মাসে সরকারি কিউআর ট্রাভেল পাসের মাধ্যমে খোলা থাকে।"
+      },
+      "atmAndCashNote": {
+        "en": "ATMs and card terminals operate along Kolatoli and town center. Carry cash for Marine Drive open jeeps (chander gari), beach umbrellas, and Teknaf stalls.",
+        "bn": "কলাতলী ও শহরে পর্যাপ্ত এটিএম ও কার্ড সুবিধা আছে; তবে মেরিন ড্রাইভ, জিপ ভাড়া ও টেকনাফে নগদ টাকা সাথে রাখুন।"
+      },
+      "networkCoverage": {
+        "en": "Reliable 4G along town beaches and most of Marine Drive; signal weakens south of Patuartek and offshore.",
+        "bn": "শহর ও মেরিন ড্রাইভের বেশিরভাগ অংশে ভালো ৪জি নেটওয়ার্ক থাকে; পাটুয়ারটেকের দক্ষিণে সিগন্যাল দুর্বল হতে পারে।"
+      },
+      "etiquetteAndSafety": {
+        "en": "Respect red flags signaling rip currents and swim only in lifeguard-monitored zones. Avoid single-use plastics along Marine Drive and Saint Martin's.",
+        "bn": "সৈকতে লাল পতাকা দেখলে পানিতে নামবেন না এবং লাইফগার্ডের নির্দেশ মানুন। মেরিন ড্রাইভ ও সেন্ট মার্টিনে একবার ব্যবহার্য প্লাস্টিক বর্জন করুন।"
+      },
+      "touristPoliceContact": "+8801320222222 (Emergency: 999)"
+    },
+    "nearbyDistrictSlugs": ["chattogram", "bandarban"],
+    "updatedAt": "2026-12-15",
+    "searchAliases": [
+      "coxs bazar",
+      "cox's bazar",
+      "কক্সবাজার",
+      "inani",
+      "marine drive",
+      "saint martin"
+    ]
+  },
+  "places": [
+    {
+      "slug": "inani-beach",
+      "districtSlug": "coxs-bazar",
+      "name": {
+        "en": "Inani Coral Beach",
+        "bn": "ইনানী সৈকত"
+      },
+      "category": "beach",
+      "coordinates": {
+        "lat": 21.2366,
+        "lng": 92.0493
+      },
+      "story": {
+        "en": "Framed by green hills along Marine Drive, Inani reveals fields of dark volcanic and coral boulders at low tide beside clearer, calmer water than the town beaches.",
+        "bn": "মেরিন ড্রাইভের সবুজ পাহাড়ঘেরা ইনানী সৈকতে ভাটার সময় জেগে ওঠে কালো প্রবাল পাথর এবং শহরের তুলনায় এখানকার পানি বেশি স্বচ্ছ ও শান্ত।"
+      },
+      "entryFeeBdt": {
+        "min": 0,
+        "max": 0
+      },
+      "openingHours": {
+        "en": "Open daily, best at low tide",
+        "bn": "প্রতিদিন খোলা, ভাটার সময় সেরা"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "safetyNote": {
+        "en": "Coral boulders become slippery with algae—wear gripped sandals.",
+        "bn": "শ্যাওলাযুক্ত পাথর পিচ্ছিল হতে পারে, তাই গ্রিপযুক্ত স্যান্ডেল পরুন।"
+      },
+      "media": [
+        {
+          "url": "/images/seed/coxs-bazar-inani.svg",
+          "alt": {
+            "en": "Volcanic coral stones meeting turquoise waves along Inani Beach at low tide",
+            "bn": "ভাটার সময় ইনানী সৈকতে প্রবাল পাথর ও নীল ঢেউয়ের মিতালি"
+          },
+          "credit": "64 Places Editorial Team",
+          "license": "own",
+          "width": 1600,
+          "height": 1067
+        }
+      ],
+      "updatedAt": "2026-12-15",
+      "searchAliases": ["inani", "ইনানী", "coral beach"]
+    },
+    {
+      "slug": "saint-martins-island",
+      "districtSlug": "coxs-bazar",
+      "name": {
+        "en": "Saint Martin's Island",
+        "bn": "সেন্ট মার্টিন দ্বীপ"
+      },
+      "category": "island",
+      "coordinates": {
+        "lat": 20.6272,
+        "lng": 92.323
+      },
+      "story": {
+        "en": "Bangladesh's only coral island sits in the southern Bay of Bengal, ringed with coconut groves, clear shallow lagoons, and the seasonal tidal sandbar to Chhera Dwip.",
+        "bn": "বাংলাদেশের একমাত্র প্রবাল দ্বীপ সেন্ট মার্টিন নারিকেল বাগান, স্বচ্ছ নীল জলরাশি এবং ছেঁড়াদ্বীপের জোয়ার-ভাটার বালুচরের জন্য অনন্য।"
+      },
+      "entryFeeBdt": {
+        "min": 100,
+        "max": 200
+      },
+      "openingHours": {
+        "en": "Seasonal: Nov 1 – Mar 15 (QR Travel Pass required)",
+        "bn": "মৌসুমি: ১ নভেম্বর – ১৫ মার্চ (কিউআর ট্রাভেল পাস আবশ্যক)"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "safetyNote": {
+        "en": "Never break or collect living coral. Ships cancel crossings during rough weather signals.",
+        "bn": "প্রবাল ভাঙা বা সংগ্রহ করা সম্পূর্ণ নিষিদ্ধ। আবহাওয়া খারাপ থাকলে জাহাজ চলাচল বন্ধ থাকে।"
+      },
+      "media": [
+        {
+          "url": "/images/seed/coxs-bazar-saint-martin.svg",
+          "alt": {
+            "en": "Turquoise coral lagoon and coconut palms at Saint Martin's Island",
+            "bn": "নারিকেল গাছের সারি ও নীল প্রবাল জলের সেন্ট মার্টিন দ্বীপ"
+          },
+          "credit": "64 Places Editorial Team",
+          "license": "own",
+          "width": 1600,
+          "height": 1067
+        }
+      ],
+      "updatedAt": "2026-12-15",
+      "searchAliases": ["saint martin", "narikel jinjira", "সেন্ট মার্টিন", "ছেঁড়াদ্বীপ", "chhera dwip"]
+    },
+    {
+      "slug": "himchari-national-park",
+      "districtSlug": "coxs-bazar",
+      "name": {
+        "en": "Himchari Hills & Waterfall",
+        "bn": "হিমছড়ি পাহাড় ও ঝর্ণা"
+      },
+      "category": "hill",
+      "coordinates": {
+        "lat": 21.3563,
+        "lng": 92.0258
+      },
+      "story": {
+        "en": "Steep forested cliffs rise directly beside the surf road, offering a panoramic ridge viewpoint over the endless curve of the Bay of Bengal.",
+        "bn": "সমুদ্রপাড়ের মেরিন ড্রাইভ ঘেঁষে খাড়া সবুজ পাহাড় ও ঝর্ণা নিয়ে হিমছড়ি, যার চূড়া থেকে বঙ্গোপসাগরের দিগন্তবিস্তৃত দৃশ্য দেখা যায়।"
+      },
+      "entryFeeBdt": {
+        "min": 50,
+        "max": 100
+      },
+      "openingHours": {
+        "en": "7:00 AM - 5:30 PM daily",
+        "bn": "প্রতিদিন সকাল ৭:০০টা - বিকাল ৫:৩০টা"
+      },
+      "bestMonths": [10, 11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/seed/coxs-bazar-himchari.svg",
+          "alt": {
+            "en": "Forested coastal ridge overlooking the Bay of Bengal at Himchari",
+            "bn": "হিমছড়ির সবুজ পাহাড়চূড়া থেকে বঙ্গোপসাগরের বিস্তৃত দৃশ্য"
+          },
+          "credit": "64 Places Editorial Team",
+          "license": "own",
+          "width": 1600,
+          "height": 1067
+        }
+      ],
+      "updatedAt": "2026-12-15",
+      "searchAliases": ["himchari", "হিমছড়ি", "marine drive cliff"]
+    }
+  ],
+  "foods": [
+    {
+      "slug": "loitta-fry-seafood",
+      "districtSlug": "coxs-bazar",
+      "name": {
+        "en": "Crispy Loitta Fry & Bay Seafood",
+        "bn": "মচমচে লইট্টা ফ্রাই ও সামুদ্রিক মাছ"
+      },
+      "description": {
+        "en": "Freshly landed Bombay duck (loitta) marinated in turmeric, chili, and lime, fried crisp alongside grilled rupchanda (pomfret) and red snapper.",
+        "bn": "তাজা লইট্টা মাছ হলুদ, মরিচ ও লেবু দিয়ে মাখিয়ে মচমচে ভাজা এবং কয়লায় পোড়ানো রূপচাঁদা ও কোরাল।"
+      },
+      "priceRangeBdt": {
+        "min": 180,
+        "max": 650
+      },
+      "seasonality": {
+        "en": "Peak fresh catch from October to March.",
+        "bn": "অক্টোবর থেকে মার্চ পর্যন্ত সবচেয়ে তাজা সামুদ্রিক মাছ পাওয়া যায়।"
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Poushee Restaurant",
+            "bn": "পৌষী রেস্টুরেন্ট"
+          },
+          "area": {
+            "en": "Jhawtala / Main Road, Cox's Bazar",
+            "bn": "ঝাউতলা, কক্সবাজার"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/seed/coxs-bazar-loitta-fry.svg",
+        "alt": {
+          "en": "Plate of golden crispy loitta fish fry served with lime and green chilies",
+          "bn": "লেবু ও কাঁচামরিচসহ সোনালি মচমচে লইট্টা ফ্রাই"
+        },
+        "credit": "64 Places Editorial Team",
+        "license": "own",
+        "width": 1200,
+        "height": 900
+      },
+      "updatedAt": "2026-12-15",
+      "searchAliases": ["loitta fry", "rupchanda", "লইট্টা ফ্রাই", "seafood cox"]
+    },
+    {
+      "slug": "shutki-bhorta",
+      "districtSlug": "coxs-bazar",
+      "name": {
+        "en": "Coastal Shutki Bhorta",
+        "bn": "সামুদ্রিক শুঁটকি ভর্তা"
+      },
+      "description": {
+        "en": "Sun-dried coastal fish mashed with roasted red chilies, garlic, and mustard oil—a bold staple across Nazirartek and Cox's Bazar dining tables.",
+        "bn": "নাজিরারটেকের রোদে শুকানো শুঁটকি ভাজা লাল মরিচ, রসুন ও সরিষার তেলে বাটা ঝাল ভর্তা।"
+      },
+      "priceRangeBdt": {
+        "min": 80,
+        "max": 200
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Jhautala Local Bhorta Houses",
+            "bn": "ঝাউতলার স্থানীয় রেস্টুরেন্ট"
+          },
+          "area": {
+            "en": "Hotel Motel Zone",
+            "bn": "হোটেল-মোটেল জোন"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/seed/coxs-bazar-shutki-bhorta.svg",
+        "alt": {
+          "en": "Traditional clay bowl of spicy coastal shutki bhorta with steamed rice",
+          "bn": "গরম ভাতের সাথে ঝাল সামুদ্রিক শুঁটকি ভর্তা"
+        },
+        "credit": "64 Places Editorial Team",
+        "license": "own",
+        "width": 1200,
+        "height": 900
+      },
+      "updatedAt": "2026-12-15",
+      "searchAliases": ["shutki", "শুঁটকি ভর্তা", "nazirartek"]
+    }
+  ],
+  "products": [
+    {
+      "slug": "rakhine-handloom-stole",
+      "districtSlug": "coxs-bazar",
+      "name": {
+        "en": "Rakhine Handloom Stole & Thami",
+        "bn": "রাখাইন তাঁতের ওড়না ও থামি"
+      },
+      "giCertified": false,
+      "craftStory": {
+        "en": "Woven on traditional floor looms by Rakhine artisans around Ramu and Burmese Market in vivid coastal stripes and geometric motifs.",
+        "bn": "রামু ও বার্মিজ মার্কেটের রাখাইন কারিগরদের হাতে বোনা উজ্জ্বল রঙ ও জ্যামিতিক নকশার তাঁতের বস্ত্র।"
+      },
+      "whereToBuy": {
+        "en": "Burmese Market & Ramu artisan villages",
+        "bn": "বার্মিজ মার্কেট ও রামু রাখাইন পল্লী"
+      },
+      "priceRangeBdt": {
+        "min": 450,
+        "max": 2400
+      },
+      "media": {
+        "url": "/images/seed/coxs-bazar-rakhine-weave.svg",
+        "alt": {
+          "en": "Brightly striped Rakhine handloom cotton textile folded neatly",
+          "bn": "রঙিন ডোরাকাটা রাখাইন তাঁতের কাপড়"
+        },
+        "credit": "64 Places Editorial Team",
+        "license": "own",
+        "width": 1200,
+        "height": 900
+      },
+      "updatedAt": "2026-12-15",
+      "searchAliases": ["rakhine", "burmese market", "রাখাইন তাঁত"]
+    }
+  ],
+  "routes": [
+    {
+      "id": "dhaka-to-coxs-bazar-train",
+      "districtSlug": "coxs-bazar",
+      "origin": "dhaka",
+      "summaryMode": "train",
+      "easiestBadge": true,
+      "totalDistanceKm": 410,
+      "totalDurationMin": {
+        "min": 480,
+        "max": 540
+      },
+      "totalFareBdt": {
+        "min": 695,
+        "max": 2430
+      },
+      "tips": {
+        "en": "Cox's Bazar Express and Parjatak Express run direct from Kamalapur to the iconic oyster-shaped station. Reserve 10 days ahead on Bangladesh Railway e-Ticket.",
+        "bn": "কমলাপুর থেকে কক্সবাজার এক্সপ্রেস ও পর্যটক এক্সপ্রেস সরাসরি ঝিনুক-আকৃতির স্টেশনে পৌঁছায়। ১০ দিন আগে ই-টিকিট কেটে নিন।"
+      },
+      "bookingLinks": [
+        {
+          "label": {
+            "en": "Bangladesh Railway e-Ticket",
+            "bn": "বাংলাদেশ রেলওয়ে ই-টিকিট"
+          },
+          "url": "https://eticket.railway.gov.bd/"
+        }
+      ],
+      "legs": [
+        {
+          "mode": "train",
+          "fromHub": {
+            "en": "Kamalapur Railway Station, Dhaka",
+            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+          },
+          "toHub": {
+            "en": "Cox's Bazar Railway Station",
+            "bn": "কক্সবাজার রেলওয়ে স্টেশন"
+          },
+          "operators": ["Cox's Bazar Express", "Parjatak Express"],
+          "durationMin": {
+            "min": 480,
+            "max": 540
+          },
+          "fareBdt": {
+            "min": 695,
+            "max": 2430
+          }
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "searchAliases": ["coxs bazar express", "dhaka cox train", "কক্সবাজার এক্সপ্রেস"]
+    },
+    {
+      "id": "dhaka-to-coxs-bazar-air",
+      "districtSlug": "coxs-bazar",
+      "origin": "dhaka",
+      "summaryMode": "air",
+      "easiestBadge": false,
+      "totalDistanceKm": 315,
+      "totalDurationMin": {
+        "min": 60,
+        "max": 70
+      },
+      "totalFareBdt": {
+        "min": 4800,
+        "max": 11500
+      },
+      "bookingLinks": [
+        {
+          "label": {
+            "en": "Biman Bangladesh Airlines",
+            "bn": "বিমান বাংলাদেশ এয়ারলাইন্স"
+          },
+          "url": "https://www.biman-airlines.com/"
+        }
+      ],
+      "legs": [
+        {
+          "mode": "air",
+          "fromHub": {
+            "en": "Hazrat Shahjalal International Airport (HSIA), Dhaka",
+            "bn": "হযরত শাহজালাল আন্তর্জাতিক বিমানবন্দর (এইচএসআইএ), ঢাকা"
+          },
+          "toHub": {
+            "en": "Cox's Bazar Airport (CXB)",
+            "bn": "কক্সবাজার বিমানবন্দর (সিএক্সবি)"
+          },
+          "operators": ["Biman Bangladesh Airlines", "US-Bangla Airlines", "Novoair"],
+          "durationMin": {
+            "min": 60,
+            "max": 70
+          },
+          "fareBdt": {
+            "min": 4800,
+            "max": 11500
+          }
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "searchAliases": ["dhaka cox flight", "cxb", "কক্সবাজার ফ্লাইট"]
+    },
+    {
+      "id": "dhaka-to-saint-martin-multi",
+      "districtSlug": "coxs-bazar",
+      "origin": "dhaka",
+      "summaryMode": "multi",
+      "easiestBadge": false,
+      "totalDistanceKm": 495,
+      "totalDurationMin": {
+        "min": 720,
+        "max": 900
+      },
+      "totalFareBdt": {
+        "min": 1900,
+        "max": 4800
+      },
+      "seasonalMonths": [11, 12, 1, 2, 3],
+      "tips": {
+        "en": "Ships run strictly from November to March (verify daily quota & government QR Travel Pass before booking). Departures run from Teknaf / Cox's Bazar Nuniarchara depending on annual maritime approval.",
+        "bn": "নভেম্বর থেকে মার্চ পর্যন্ত কেবল সেন্ট মার্টিনের জাহাজ চলাচল করে। টিকিটের আগে সরকারি কিউআর ট্রাভেল পাস নিশ্চিত করুন।"
+      },
+      "legs": [
+        {
+          "mode": "bus",
+          "fromHub": {
+            "en": "Sayedabad / Fakirapool Bus Terminal, Dhaka",
+            "bn": "সায়েদাবাদ / ফকিরাপুল বাস টার্মিনাল, ঢাকা"
+          },
+          "toHub": {
+            "en": "Teknaf Damdamiya Ghat / Cox's Bazar Nuniarchara",
+            "bn": "টেকনাফ দমদমিয়া ঘাট / নুনিয়ারছড়া ঘাট"
+          },
+          "operators": ["Saint Martin Travels", "Green Line", "Shyamoli NR"],
+          "durationMin": {
+            "min": 570,
+            "max": 720
+          },
+          "fareBdt": {
+            "min": 1100,
+            "max": 2600
+          }
+        },
+        {
+          "mode": "launch",
+          "fromHub": {
+            "en": "Teknaf / Nuniarchara Tourist Ship Jetty",
+            "bn": "টেকনাফ / নুনিয়ারছড়া জাহাজ ঘাট"
+          },
+          "toHub": {
+            "en": "Saint Martin's Island Jetty",
+            "bn": "সেন্ট মার্টিন দ্বীপ জেটি"
+          },
+          "operators": ["Keari Sindbad", "Karnaphuli Express", "MV Baro Awlia"],
+          "durationMin": {
+            "min": 150,
+            "max": 180
+          },
+          "fareBdt": {
+            "min": 800,
+            "max": 2200
+          }
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "searchAliases": ["saint martin ship", "teknaf launch", "সেন্ট মার্টিন জাহাজ"]
+    }
+  ],
+  "stays": [
+    {
+      "id": "cox-seagull",
+      "districtSlug": "coxs-bazar",
+      "name": {
+        "en": "Sayeman Beach Resort",
+        "bn": "সায়মন বিচ রিসোর্ট"
+      },
+      "tier": "luxury",
+      "area": {
+        "en": "Marine Drive, Kolatoli",
+        "bn": "মেরিন ড্রাইভ, কলাতলী"
+      },
+      "priceBandBdt": {
+        "min": 11000,
+        "max": 26000
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-15",
+      "searchAliases": ["sayeman", "luxury resort coxs bazar"]
+    },
+    {
+      "id": "cox-mermaid",
+      "districtSlug": "coxs-bazar",
+      "name": {
+        "en": "Mermaid Beach Resort",
+        "bn": "মারমেইড বিচ রিসোর্ট"
+      },
+      "tier": "eco-resort",
+      "area": {
+        "en": "Pechardwip, Marine Drive",
+        "bn": "প্যাঁচারদ্বীপ, মেরিন ড্রাইভ"
+      },
+      "priceBandBdt": {
+        "min": 9500,
+        "max": 21000
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-15",
+      "searchAliases": ["mermaid beach", "pechardwip eco resort"]
+    }
+  ],
+  "itineraries": [
+    {
+      "slug": "coxs-bazar-3-day-coast",
+      "districtSlug": "coxs-bazar",
+      "title": {
+        "en": "3-Day Coastline: Marine Drive & Coral Waters",
+        "bn": "কক্সবাজারে ৩ দিন: মেরিন ড্রাইভ ও প্রবাল দ্বীপ"
+      },
+      "durationDays": 3,
+      "summary": {
+        "en": "Combine Cox's Bazar beach sunsets, Himchari–Inani drive, and a seasonal Saint Martin's crossing.",
+        "bn": "সমুদ্রসৈকত, হিমছড়ি-ইনানী মেরিন ড্রাইভ ও শীতকালীন সেন্ট মার্টিন ভ্রমণের পরিকল্পনা।"
+      },
+      "days": [
+        {
+          "dayNumber": 1,
+          "title": {
+            "en": "Town Beach & Seafood",
+            "bn": "সৈকত ও সামুদ্রিক খাবার"
+          },
+          "placeSlugs": ["himchari-national-park"],
+          "summary": {
+            "en": "Afternoon viewpoint hike at Himchari and sunset surf walk.",
+            "bn": "বিকালে হিমছড়ি পাহাড় ও সূর্যাস্ত দর্শন।"
+          }
+        },
+        {
+          "dayNumber": 2,
+          "title": {
+            "en": "Inani Coral Stones",
+            "bn": "ইনানী প্রবাল সৈকত"
+          },
+          "placeSlugs": ["inani-beach"],
+          "summary": {
+            "en": "Drive Marine Drive south at low tide to explore Inani.",
+            "bn": "ভাটার সময় মেরিন ড্রাইভ হয়ে ইনানী ঘুরে আসুন।"
+          }
+        },
+        {
+          "dayNumber": 3,
+          "title": {
+            "en": "Seasonal Saint Martin's Excursion",
+            "bn": "মৌসুমি সেন্ট মার্টিন ভ্রমণ"
+          },
+          "placeSlugs": ["saint-martins-island"],
+          "summary": {
+            "en": "Morning ship crossing Nov–Mar with QR Travel Pass.",
+            "bn": "নভেম্বর-মার্চে কিউআর পাস নিয়ে জাহাজে সেন্ট মার্টিন যাত্রা।"
+          }
+        }
+      ],
+      "updatedAt": "2026-12-15",
+      "searchAliases": ["coxs bazar 3 day"]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "district": {
+    "slug": "mymensingh",
+    "name": {
+      "en": "Mymensingh",
+      "bn": "ময়মনসিংহ"
+    },
+    "division": "mymensingh",
+    "tier": "preview",
+    "tagline": {
+      "en": "Shashi Lodge palaces, Zainul Abedin Art Gallery, and Old Brahmaputra breezes",
+      "bn": "শশী লজ, জয়নুল আবেদিন সংগ্রহশালা ও পুরাতন ব্রহ্মপুত্রের সাংস্কৃতিক শহর"
+    },
+    "knownFor": [
+      {
+        "en": "Shashi Lodge & Muktagachha palace",
+        "bn": "শশী লজ ও মুক্তাগাছা রাজবাড়ি"
+      },
+      {
+        "en": "Zainul Abedin Sangrahashala",
+        "bn": "জয়নুল আবেদিন সংগ্রহশালা"
+      },
+      {
+        "en": "Muktagachha Monda (GI)",
+        "bn": "মুক্তাগাছার মণ্ডা"
+      }
+    ],
+    "distanceFromDhakaKm": 120,
+    "coordinates": {
+      "lat": 24.7471,
+      "lng": 90.4203
+    },
+    "heroMedia": {
+      "url": "/images/seed/mymensingh-hero.svg",
+      "alt": {
+        "en": "Editorial vector vista representing Mymensingh district in mymensingh division",
+        "bn": "ময়মনসিংহ বিভাগের ময়মনসিংহ জেলার দৃশ্যপট"
+      },
+      "credit": "64 Places Editorial Team",
+      "license": "own",
+      "width": 1600,
+      "height": 1067
+    },
+    "bestMonths": [10, 11, 12, 1, 2, 3],
+    "nearbyDistrictSlugs": ["sherpur", "netrokona", "jamalpur", "tangail", "gazipur"],
+    "updatedAt": "2026-12-15",
+    "searchAliases": ["mymensingh", "ময়মনসিংহ", "shashi lodge", "muktagachha", "monda"]
+  },
+  "places": [],
+  "foods": [],
+  "products": [],
+  "routes": [],
+  "stays": []
+}

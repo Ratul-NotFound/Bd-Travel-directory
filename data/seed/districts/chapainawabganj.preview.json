@@ -1,0 +1,93 @@
+{
+  "district": {
+    "slug": "chapainawabganj",
+    "name": {
+      "en": "Chapainawabganj",
+      "bn": "চাঁপাইনবাবগঞ্জ"
+    },
+    "division": "rajshahi",
+    "tier": "preview",
+    "tagline": {
+      "en": "Historic Gaur mosques and the fragrant Fazli mango capital along the Mahananda",
+      "bn": "প্রাচীন গৌড়ের সুলতানি মসজিদ ও সুস্বাদু আমবাগানের রাজধানী"
+    },
+    "knownFor": [
+      {
+        "en": "Choto Sona Mosque (Gaur)",
+        "bn": "ছোট সোনা মসজিদ (গৌড়)"
+      },
+      {
+        "en": "GI-certified Fazli & Khirsapat mangoes",
+        "bn": "ফজলি ও খিরসাপাত আম (জিআই)"
+      },
+      {
+        "en": "Kansa brassware artisans",
+        "bn": "কাঁসা ও পিতল শিল্প"
+      }
+    ],
+    "distanceFromDhakaKm": 302,
+    "coordinates": {
+      "lat": 24.5965,
+      "lng": 88.2775
+    },
+    "heroMedia": {
+      "url": "/images/seed/chapainawabganj-hero.svg",
+      "alt": {
+        "en": "Editorial vector vista representing Chapainawabganj district in rajshahi division",
+        "bn": "রাজশাহী বিভাগের চাঁপাইনবাবগঞ্জ জেলার দৃশ্যপট"
+      },
+      "credit": "64 Places Editorial Team",
+      "license": "own",
+      "width": 1600,
+      "height": 1067
+    },
+    "bestMonths": [5, 6, 7, 11, 12, 1],
+    "nearbyDistrictSlugs": ["rajshahi", "naogaon"],
+    "updatedAt": "2026-12-15",
+    "searchAliases": ["chapainawabganj", "nawabganj", "চাঁপাইনবাবগঞ্জ", "gaur", "choto sona", "mango"]
+  },
+  "places": [],
+  "foods": [],
+  "products": [
+    {
+      "slug": "khirsapat-mango",
+      "districtSlug": "chapainawabganj",
+      "name": {
+        "en": "Khirsapat & Fazli Mango",
+        "bn": "খিরসাপাত ও ফজলি আম"
+      },
+      "giCertified": true,
+      "giRegistrationNote": {
+        "en": "DPDT Bangladesh GI-certified mango varieties of Chapainawabganj and Rajshahi.",
+        "bn": "বাংলাদেশ ডিপিডিটি কর্তৃক জিআই সনদপ্রাপ্ত চাঁপাইনবাবগঞ্জ ও রাজশাহীর বিখ্যাত আম।"
+      },
+      "craftStory": {
+        "en": "Orchard-ripened along the Mahananda alluvial plains during peak May–July harvest.",
+        "bn": "মহানন্দা নদীর উর্বর তীরে মে-জুলাই মাসে পাকা সুগন্ধি ও রসালো আম।"
+      },
+      "whereToBuy": {
+        "en": "Kansat Wholesale Mango Bazaar, Shibganj",
+        "bn": "কানসাট আম বাজার, শিবগঞ্জ"
+      },
+      "priceRangeBdt": {
+        "min": 100,
+        "max": 300
+      },
+      "media": {
+        "url": "/images/seed/chapainawabganj-khirsapat-mango.svg",
+        "alt": {
+          "en": "Khirsapat & Fazli Mango craft or specialty from chapainawabganj",
+          "bn": "খিরসাপাত ও ফজলি আম"
+        },
+        "credit": "64 Places Editorial Team",
+        "license": "own",
+        "width": 1200,
+        "height": 900
+      },
+      "updatedAt": "2026-12-15",
+      "searchAliases": ["khirsapat", "fazli", "mango", "আম"]
+    }
+  ],
+  "routes": [],
+  "stays": []
+}

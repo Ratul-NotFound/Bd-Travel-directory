@@ -1,0 +1,54 @@
+{
+  "district": {
+    "slug": "madaripur",
+    "name": {
+      "en": "Madaripur",
+      "bn": "মাদারীপুর"
+    },
+    "division": "dhaka",
+    "tier": "preview",
+    "tagline": {
+      "en": "Arial Khan River town known for Shakuni Lake and winter rasgulla stalls",
+      "bn": "আড়িয়াল খাঁ নদীর তীরে শকুনি লেক ও ঐতিহ্যবাহী মিষ্টির জেলা"
+    },
+    "knownFor": [
+      {
+        "en": "Shakuni Lake promenade",
+        "bn": "শকুনি লেক"
+      },
+      {
+        "en": "Arial Khan riverbanks",
+        "bn": "আড়িয়াল খাঁ নদী"
+      },
+      {
+        "en": "Rajoir & Shibchar weaving",
+        "bn": "শিবচর ও রাজৈর ঐতিহ্য"
+      }
+    ],
+    "distanceFromDhakaKm": 138,
+    "coordinates": {
+      "lat": 23.1641,
+      "lng": 90.1897
+    },
+    "heroMedia": {
+      "url": "/images/seed/madaripur-hero.svg",
+      "alt": {
+        "en": "Editorial vector vista representing Madaripur district in dhaka division",
+        "bn": "ঢাকা বিভাগের মাদারীপুর জেলার দৃশ্যপট"
+      },
+      "credit": "64 Places Editorial Team",
+      "license": "own",
+      "width": 1600,
+      "height": 1067
+    },
+    "bestMonths": [11, 12, 1, 2],
+    "nearbyDistrictSlugs": ["faridpur", "shariatpur", "gopalganj", "barishal"],
+    "updatedAt": "2026-12-15",
+    "searchAliases": ["madaripur", "মাদারীপুর", "shakuni lake"]
+  },
+  "places": [],
+  "foods": [],
+  "products": [],
+  "routes": [],
+  "stays": []
+}

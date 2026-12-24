@@ -28,15 +28,15 @@ describe("LocalJsonContentSource", () => {
 
     const allDistricts = await source.listDistricts();
     const slugs = allDistricts.map((district) => district.slug);
-    expect(slugs).toHaveLength(3);
+    expect(slugs).toHaveLength(64);
     expect(slugs).toContain("sylhet");
     expect(slugs).toContain("coxs-bazar");
     expect(slugs).toContain("bogura");
 
     const bySlug = new Map(allDistricts.map((district) => [district.slug, district]));
     expect(bySlug.get("sylhet")?.tier).toBe("flagship");
-    expect(bySlug.get("coxs-bazar")?.tier).toBe("preview");
-    expect(bySlug.get("bogura")?.tier).toBe("preview");
+    expect(bySlug.get("coxs-bazar")?.tier).toBe("flagship");
+    expect(bySlug.get("bogura")?.tier).toBe("flagship");
 
     const sylhetFlagship = await source.listDistricts({
       division: "sylhet",
@@ -45,11 +45,17 @@ describe("LocalJsonContentSource", () => {
     expect(sylhetFlagship).toHaveLength(1);
     expect(sylhetFlagship[0]?.slug).toBe("sylhet");
 
+    const flagships = await source.listDistricts({ tier: "flagship" });
+    expect(flagships).toHaveLength(10);
+
     const previews = await source.listDistricts({ tier: "preview" });
-    expect(previews.map((district) => district.slug).sort()).toEqual(["bogura", "coxs-bazar"]);
+    expect(previews).toHaveLength(54);
 
     const chattogramDistricts = await source.listDistricts({ division: "chattogram" });
-    expect(chattogramDistricts.map((district) => district.slug)).toEqual(["coxs-bazar"]);
+    expect(chattogramDistricts).toHaveLength(11);
+    expect(chattogramDistricts.map((district) => district.slug)).toEqual(
+      expect.arrayContaining(["bandarban", "coxs-bazar", "rangamati", "khagrachari"]),
+    );
 
     const allPlaces = await source.listAllPlaces();
     const allFoods = await source.listAllFoods();

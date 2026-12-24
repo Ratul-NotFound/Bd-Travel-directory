@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Coastal Crab Bhuna (Kakra)">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="hsl(34 55% 92%)"/>
+      <stop offset="100%" stop-color="hsl(40 33% 96%)"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <g stroke="hsl(16 58% 36%)" stroke-opacity="0.08" stroke-width="1.5" fill="none">
+    <path d="M0,180 Q420,108 840,216 T1200,162"/>
+    <path d="M0,306 Q360,243 780,342 T1200,288"/>
+  </g>
+  <circle cx="863" cy="380" r="202" fill="hsl(37 78% 34%)" opacity="0.16"/>
+  <circle cx="863" cy="380" r="143" fill="hsl(16 58% 36%)" opacity="0.22"/>
+  <circle cx="863" cy="380" r="89" fill="none" stroke="hsl(142 42% 24%)" stroke-width="5" opacity="0.5"/>
+  <path d="M0,641 L1200,641 L1200,900 L0,900 Z" fill="hsl(16 58% 36%)" opacity="0.18"/>
+  <rect x="72" y="603" width="672" height="225" rx="14" fill="hsl(42 40% 99% / 0.92)" stroke="hsl(16 58% 36%)" stroke-opacity="0.18" stroke-width="2"/>
+  <rect x="100" y="629" width="48" height="4" rx="2" fill="hsl(142 42% 24%)"/>
+  <text x="100" y="662" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="600" letter-spacing="2.2" fill="hsl(16 58% 36%)">PATUAKHALI · SIGNATURE CUISINE</text>
+  <text x="100" y="720" font-family="Georgia, serif" font-size="43" font-weight="700" fill="hsl(204 28% 14%)">Coastal Crab Bhuna (Kakra)</text>
+  <text x="100" y="767" font-family="system-ui, sans-serif" font-size="26" font-weight="500" fill="hsl(204 16% 36%)">উপকূলীয় কাঁকড়া ভুনা</text>
+  <text x="100" y="806" font-family="ui-monospace, monospace" font-size="17" fill="hsl(16 58% 36%)">BDT 250–550</text>
+</svg>

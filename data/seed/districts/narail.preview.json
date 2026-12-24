@@ -1,0 +1,54 @@
+{
+  "district": {
+    "slug": "narail",
+    "name": {
+      "en": "Narail",
+      "bn": "নড়াইল"
+    },
+    "division": "khulna",
+    "tier": "preview",
+    "tagline": {
+      "en": "Chitra River home of painter SM Sultan and serene rural boat landings",
+      "bn": "বরেণ্য চিত্রশিল্পী এস এম সুলতানের স্মৃতিধন্য চিত্রা পাড়ের জেলা"
+    },
+    "knownFor": [
+      {
+        "en": "SM Sultan Memorial Museum",
+        "bn": "এস এম সুলতান স্মৃতি সংগ্রহশালা"
+      },
+      {
+        "en": "Chitra River embankments",
+        "bn": "চিত্রা নদী"
+      },
+      {
+        "en": "Jorabangla heritage estates",
+        "bn": "নড়াইলের গ্রামীণ ঐতিহ্য"
+      }
+    ],
+    "distanceFromDhakaKm": 165,
+    "coordinates": {
+      "lat": 23.1725,
+      "lng": 89.5127
+    },
+    "heroMedia": {
+      "url": "/images/seed/narail-hero.svg",
+      "alt": {
+        "en": "Editorial vector vista representing Narail district in khulna division",
+        "bn": "খুলনা বিভাগের নড়াইল জেলার দৃশ্যপট"
+      },
+      "credit": "64 Places Editorial Team",
+      "license": "own",
+      "width": 1600,
+      "height": 1067
+    },
+    "bestMonths": [10, 11, 12, 1, 2],
+    "nearbyDistrictSlugs": ["magura", "jashore", "khulna", "gopalganj"],
+    "updatedAt": "2026-12-15",
+    "searchAliases": ["narail", "নড়াইল", "sm sultan", "chitra"]
+  },
+  "places": [],
+  "foods": [],
+  "products": [],
+  "routes": [],
+  "stays": []
+}

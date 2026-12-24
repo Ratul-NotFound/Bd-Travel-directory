@@ -1,0 +1,54 @@
+{
+  "district": {
+    "slug": "noakhali",
+    "name": {
+      "en": "Noakhali",
+      "bn": "নোয়াখালী"
+    },
+    "division": "chattogram",
+    "tier": "preview",
+    "tagline": {
+      "en": "Bay island horizons of Nijhum Dwip deer sanctuaries and Bajra Shahi Mosque",
+      "bn": "নিঝুম দ্বীপের চিত্রা হরিণ, বজরা শাহী মসজিদ ও উপকূলীয় চরাঞ্চলের জেলা"
+    },
+    "knownFor": [
+      {
+        "en": "Nijhum Dwip National Park (Hatiya)",
+        "bn": "নিঝুম দ্বীপ জাতীয় উদ্যান"
+      },
+      {
+        "en": "Bajra Shahi Mosque",
+        "bn": "বজরা শাহী মসজিদ"
+      },
+      {
+        "en": "Gandhi Ashram Trust",
+        "bn": "গান্ধী আশ্রম"
+      }
+    ],
+    "distanceFromDhakaKm": 158,
+    "coordinates": {
+      "lat": 22.8696,
+      "lng": 91.0994
+    },
+    "heroMedia": {
+      "url": "/images/seed/noakhali-hero.svg",
+      "alt": {
+        "en": "Editorial vector vista representing Noakhali district in chattogram division",
+        "bn": "চট্টগ্রাম বিভাগের নোয়াখালী জেলার দৃশ্যপট"
+      },
+      "credit": "64 Places Editorial Team",
+      "license": "own",
+      "width": 1600,
+      "height": 1067
+    },
+    "bestMonths": [11, 12, 1, 2],
+    "nearbyDistrictSlugs": ["feni", "lakshmipur", "chattogram"],
+    "updatedAt": "2026-12-15",
+    "searchAliases": ["noakhali", "নোয়াখালী", "nijhum dwip", "hatiya", "bajra"]
+  },
+  "places": [],
+  "foods": [],
+  "products": [],
+  "routes": [],
+  "stays": []
+}

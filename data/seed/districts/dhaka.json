@@ -1,0 +1,566 @@
+{
+  "district": {
+    "slug": "dhaka",
+    "name": {
+      "en": "Dhaka",
+      "bn": "ঢাকা"
+    },
+    "division": "dhaka",
+    "tier": "flagship",
+    "tagline": {
+      "en": "Four centuries of Mughal courtyards, Buriganga river bustle, and spice-rich Old Dhaka lanes",
+      "bn": "চারশ বছরের মুঘল স্থাপত্য, বুড়িগঙ্গার কোলাহল ও পুরান ঢাকার মসলাদার স্বাদের রাজধানী"
+    },
+    "knownFor": [
+      {
+        "en": "Lalbagh Fort & Ahsan Manzil",
+        "bn": "লালবাগ কেল্লা ও আহসান মঞ্জিল"
+      },
+      {
+        "en": "Old Dhaka Kachchi Biryani & Bakarkhani",
+        "bn": "পুরান ঢাকার কাচ্চি বিরিয়ানি ও বাকরখানি"
+      },
+      {
+        "en": "Sadarghat historic launch terminal",
+        "bn": "ঐতিহাসিক সদরঘাট লঞ্চ টার্মিনাল"
+      },
+      {
+        "en": "National Parliament (Jatiya Sangsad Bhaban)",
+        "bn": "জাতীয় সংসদ ভবন"
+      }
+    ],
+    "distanceFromDhakaKm": 0,
+    "coordinates": {
+      "lat": 23.8103,
+      "lng": 90.4125
+    },
+    "heroMedia": {
+      "url": "/images/seed/dhaka-hero.svg",
+      "alt": {
+        "en": "Sunset silhouettes of domes and riverboats along the Buriganga waterfront in Dhaka",
+        "bn": "বুড়িগঙ্গার তীরে গোধূলির আলোয় ঢাকার ঐতিহাসিক গম্বুজ ও নৌকার সারি"
+      },
+      "credit": "64 Places Editorial Team",
+      "license": "own",
+      "width": 1600,
+      "height": 1067
+    },
+    "introStory": {
+      "en": "Bangladesh's capital bridges two rhythms: the monumental concrete geometry of Louis Kahn's Parliament and modern Gulshan–Banani avenues in the north, and the dense Mughal gateways, brass workshops, book bazaars, and morning biryani cauldrons of Old Dhaka beside the Buriganga River.",
+      "bn": "বাংলাদেশের রাজধানী ঢাকায় একসাথে চলে দুটি ছন্দ: উত্তরে লুই কানের নকশা করা জাতীয় সংসদ ভবন ও আধুনিক গুলশান-বনানী, আর দক্ষিণে বুড়িগঙ্গার তীরে মুঘল তোরণ, তামার কারখানা, বইয়ের বাজার ও ভোরের বিরিয়ানির হাঁড়িঘেরা পুরান ঢাকা।"
+    },
+    "bestMonths": [11, 12, 1, 2],
+    "climateSummary": {
+      "en": "November to February brings cool, dry mornings ideal for walking Old Dhaka. March–May is hot and humid; June–September monsoon showers frequently slow traffic.",
+      "bn": "নভেম্বর থেকে ফেব্রুয়ারি পর্যন্ত শীতল ও শুষ্ক আবহাওয়া পুরান ঢাকা হেঁটে ঘোরার সেরা সময়। মার্চ-মে গরম ও আর্দ্র থাকে এবং জুন-সেপ্টেম্বরে বর্ষার বৃষ্টিতে যানজট বাড়ে।"
+    },
+    "foreignVisitorInfo": {
+      "permitRequired": false,
+      "permitDetails": {
+        "en": "No special travel permit is needed anywhere in Dhaka district. Carry a passport photocopy for hotel check-in and domestic flight security.",
+        "bn": "ঢাকা জেলায় ভ্রমণের জন্য কোনো আলাদা পারমিটের প্রয়োজন নেই। হোটেল চেক-ইন ও অভ্যন্তরীণ ফ্লাইটের জন্য পাসপোর্টের কপি সাথে রাখুন।"
+      },
+      "atmAndCashNote": {
+        "en": "International Visa/Mastercard ATMs and card terminals operate widely in Gulshan, Banani, Dhanmondi, and Motijheel. Carry small BDT notes for Old Dhaka eateries, rickshaws, and ferry crossings.",
+        "bn": "গুলশান, বনানী, ধানমন্ডি ও মতিঝিলে আন্তর্জাতিক কার্ড ও এটিএম চালু রয়েছে। পুরান ঢাকার দোকান, রিকশা ও নৌকা পারাপারের জন্য খুচরা নগদ টাকা রাখুন।"
+      },
+      "networkCoverage": {
+        "en": "Strong 4G/5G coverage across Dhaka metropolitan areas; purchase registered tourist SIM cards at HSIA arrivals using passport and visa.",
+        "bn": "ঢাকা শহরজুড়ে শক্তিশালী ৪জি/৫জি নেটওয়ার্ক পাওয়া যায়; বিমানবন্দরের আগমন লাউঞ্জ থেকে পাসপোর্ট ও ভিসা দেখিয়ে ট্যুরিস্ট সিম নেওয়া যায়।"
+      },
+      "etiquetteAndSafety": {
+        "en": "Use the Metro Rail (MRT Line-6) or rideshare apps to bypass peak traffic. Dress modestly inside mosques, temples, and Tara Masjid, and remove footwear before prayer halls.",
+        "bn": "যানজট এড়াতে মেট্রোরেল (এমআরটি লাইন-৬) বা রাইডশেয়ার ব্যবহার করুন। মসজিদ, মন্দির ও তারা মসজিদে শালীন পোশাক পরুন এবং জুতা বাইরে খুলে প্রবেশ করুন।"
+      },
+      "touristPoliceContact": "+8801320222222 (Emergency: 999)"
+    },
+    "nearbyDistrictSlugs": ["narayanganj", "gazipur", "munshiganj", "manikganj"],
+    "updatedAt": "2026-12-15",
+    "searchAliases": ["dhaka", "dakka", "daca", "ঢাকা", "old dhaka", "puran dhaka", "capital"]
+  },
+  "places": [
+    {
+      "slug": "lalbagh-fort",
+      "districtSlug": "dhaka",
+      "name": {
+        "en": "Lalbagh Fort",
+        "bn": "লালবাগ কেল্লা"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 23.7189,
+        "lng": 90.3881
+      },
+      "story": {
+        "en": "Begun in 1678 under Mughal Prince Muhammad Azam and continued by Subahdar Shaista Khan, this unfinished brick fortress houses the marble tomb of Pari Bibi, a three-domed mosque, and a museum of Mughal manuscripts and armor.",
+        "bn": "১৬৭৮ সালে মুঘল শাহজাদা মুহাম্মদ আজম শুরু করা এবং পরবর্তীতে সুবেদার শায়েস্তা খাঁর তত্ত্বাবধানে নির্মিত এই অসমাপ্ত দুর্গে রয়েছে পরীবিবির সমাধি, তিন গম্বুজ মসজিদ ও মুঘল যুগের অস্ত্র-পাণ্ডুলিপির জাদুঘর।"
+      },
+      "entryFeeBdt": {
+        "min": 30,
+        "max": 500
+      },
+      "openingHours": {
+        "en": "10:00 AM - 6:00 PM (closed Sundays & Monday mornings)",
+        "bn": "সকাল ১০:০০টা - সন্ধ্যা ৬:০০টা (রবিবার ও সোমবার সকাল বন্ধ)"
+      },
+      "bestMonths": [11, 12, 1, 2],
+      "unescoFlag": false,
+      "safetyNote": {
+        "en": "Approach early morning to avoid midday crowds and keep valuables zipped in narrow approach lanes.",
+        "bn": "দুপুরের ভিড় এড়াতে সকালে যান এবং সরু রাস্তায় মূল্যবান জিনিসপত্র সাবধানে রাখুন।"
+      },
+      "media": [
+        {
+          "url": "/images/seed/dhaka-lalbagh-fort.svg",
+          "alt": {
+            "en": "Red-brick Mughal gateway and manicured garden courtyard at Lalbagh Fort",
+            "bn": "লালবাগ কেল্লার লাল ইটের মুঘল তোরণ ও সাজানো বাগান প্রাঙ্গণ"
+          },
+          "credit": "64 Places Editorial Team",
+          "license": "own",
+          "width": 1600,
+          "height": 1067
+        }
+      ],
+      "updatedAt": "2026-12-15",
+      "searchAliases": ["lalbagh", "lalbagh fort", "লালবাগ কেল্লা", "pari bibi"]
+    },
+    {
+      "slug": "ahsan-manzil",
+      "districtSlug": "dhaka",
+      "name": {
+        "en": "Ahsan Manzil (Pink Palace)",
+        "bn": "আহসান মঞ্জিল"
+      },
+      "category": "museum",
+      "coordinates": {
+        "lat": 23.7086,
+        "lng": 90.406
+      },
+      "story": {
+        "en": "Rising in soft rose stucco above the Buriganga River at Kumartuli, the 19th-century seat of the Nawabs of Dhaka showcases period furniture, porcelain, and chronicles of Bengal's civic history.",
+        "bn": "বুড়িগঙ্গার তীরে গোলাপি রঙের প্রাসাদোপম আহসান মঞ্জিল ছিল ঢাকার নবাবদের আবাসস্থল ও দপ্তর। উনিশ শতকের এই জাদুঘরে রয়েছে ঐতিহাসিক আসবাব, চীনামাটির সামগ্রী ও ঢাকার নগর ইতিহাস।"
+      },
+      "entryFeeBdt": {
+        "min": 40,
+        "max": 500
+      },
+      "openingHours": {
+        "en": "10:30 AM - 5:30 PM (closed Thursdays)",
+        "bn": "সকাল ১০:৩০টা - বিকাল ৫:৩০টা (বৃহস্পতিবার বন্ধ)"
+      },
+      "bestMonths": [11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/seed/dhaka-ahsan-manzil.svg",
+          "alt": {
+            "en": "Rose-pink domed facade of Ahsan Manzil overlooking the Buriganga River",
+            "bn": "বুড়িগঙ্গার পাড়ে গোলাপি গম্বুজবিশিষ্ট আহসান মঞ্জিলের সম্মুখভাগ"
+          },
+          "credit": "64 Places Editorial Team",
+          "license": "own",
+          "width": 1600,
+          "height": 1067
+        }
+      ],
+      "updatedAt": "2026-12-15",
+      "searchAliases": ["ahsan manzil", "pink palace", "আহসান মঞ্জিল", "nawabs of dhaka"]
+    },
+    {
+      "slug": "jatiya-sangsad-bhaban",
+      "districtSlug": "dhaka",
+      "name": {
+        "en": "Jatiya Sangsad Bhaban",
+        "bn": "জাতীয় সংসদ ভবন"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 23.7623,
+        "lng": 90.3785
+      },
+      "story": {
+        "en": "Architect Louis I. Kahn's monumental geometric masterpiece rises out of reflective artificial lakes in Sher-e-Bangla Nagar, pairing raw concrete light-wells with local red-brick plaza geometry.",
+        "bn": "স্থপতি লুই আই কানের নকশায় শেরেবাংলা নগরের কৃত্রিম হ্রদের মাঝে দাঁড়িয়ে থাকা জাতীয় সংসদ ভবন আধুনিক স্থাপত্যের এক অনন্য নিদর্শন, যেখানে আলো-ছায়া ও কংক্রিট-ইটের জ্যামিতিক সমন্বয় দেখা যায়।"
+      },
+      "entryFeeBdt": {
+        "min": 0,
+        "max": 0
+      },
+      "openingHours": {
+        "en": "Exterior plaza open sunrise to evening daily",
+        "bn": "বাইরের চত্বর প্রতিদিন সূর্যোদয় থেকে সন্ধ্যা পর্যন্ত খোলা"
+      },
+      "bestMonths": [10, 11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/seed/dhaka-sangsad.svg",
+          "alt": {
+            "en": "Geometric concrete arches of Bangladesh National Parliament reflected in surrounding lake",
+            "bn": "হ্রদের জলে প্রতিফলিত জাতীয় সংসদ ভবনের জ্যামিতিক স্থাপত্য"
+          },
+          "credit": "64 Places Editorial Team",
+          "license": "own",
+          "width": 1600,
+          "height": 1067
+        }
+      ],
+      "updatedAt": "2026-12-15",
+      "searchAliases": ["parliament", "sangsad", "louis kahn", "সংসদ ভবন"]
+    }
+  ],
+  "foods": [
+    {
+      "slug": "old-dhaka-kachchi-biryani",
+      "districtSlug": "dhaka",
+      "name": {
+        "en": "Old Dhaka Kachchi Biryani",
+        "bn": "পুরান ঢাকার কাচ্চি বিরিয়ানি"
+      },
+      "description": {
+        "en": "Aromatic chinigura rice and spice-marinated mutton slow-cooked together in a dough-sealed pot (dum) with saffron, golden potatoes, and ghee.",
+        "bn": "সুগন্ধি চিনিগুঁড়া চাল, মশলাদার খাসির মাংস, জাফরান, আলু ও ঘি দিয়ে আটা-সিল করা হাঁড়িতে দমে রান্না করা পুরান ঢাকার ঐতিহ্যবাহী কাচ্চি বিরিয়ানি।"
+      },
+      "priceRangeBdt": {
+        "min": 260,
+        "max": 480
+      },
+      "seasonality": {
+        "en": "Available year-round; busiest during lunch hours and winter weekends.",
+        "bn": "সারা বছরই পাওয়া যায়; দুপুরের সময় ও শীতের সাপ্তাহিক ছুটিতে সবচেয়ে বেশি ভিড় থাকে।"
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Kacchi Bhai / Haji Biriyani (Nazira Bazar)",
+            "bn": "হাজী বিরিয়ানি (নাজিরাবাজার)"
+          },
+          "area": {
+            "en": "Nazira Bazar & Kazi Alauddin Road",
+            "bn": "নাজিরাবাজার ও কাজী আলাউদ্দিন রোড"
+          },
+          "note": {
+            "en": "Famous mustard-oil morog/mutton biryani served in jackfruit leaf packets.",
+            "bn": "সরিষার তেলে রান্না করা ঐতিহ্যবাহী বিরিয়ানি কাঁঠালপাতার ঠোঙায় পরিবেশন করা হয়।"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/seed/dhaka-kachchi.svg",
+        "alt": {
+          "en": "Steaming platter of Old Dhaka saffron mutton kachchi biryani with egg and potato",
+          "bn": "আলু ও ডিমসহ পুরান ঢাকার জাফরানি কাচ্চি বিরিয়ানির থালা"
+        },
+        "credit": "64 Places Editorial Team",
+        "license": "own",
+        "width": 1200,
+        "height": 900
+      },
+      "updatedAt": "2026-12-15",
+      "searchAliases": ["kachchi", "biryani", "haji biryani", "কাচ্চি বিরিয়ানি", "পুরান ঢাকা"]
+    },
+    {
+      "slug": "bakarkhani",
+      "districtSlug": "dhaka",
+      "name": {
+        "en": "Old Dhaka Bakarkhani",
+        "bn": "পুরান ঢাকার বাকরখানি"
+      },
+      "description": {
+        "en": "Crisp, flaky flatbread baked against clay tandoor walls at dawn, served warm with spiced milk tea (malai cha) across Lalbagh and Nazimuddin Road.",
+        "bn": "মাটির তন্দুরে ভোরবেলা সেঁকা মচমচে ও স্তরযুক্ত রুটি, যা লালবাগ ও নাজিমুদ্দিন রোডে ঘন মালাই চায়ের সাথে খাওয়া হয়।"
+      },
+      "priceRangeBdt": {
+        "min": 15,
+        "max": 60
+      },
+      "seasonality": {
+        "en": "Best fresh early morning and late afternoon, especially in winter.",
+        "bn": "ভোর ও বিকালের তাজা বাকরখানি সবচেয়ে সুস্বাদু, বিশেষ করে শীতে।"
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Lalbagh Bakery Lanes",
+            "bn": "লালবাগের বাকরখানি গলি"
+          },
+          "area": {
+            "en": "Lalbagh & Chawk Bazar",
+            "bn": "লালবাগ ও চকবাজার"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/seed/dhaka-bakarkhani.svg",
+        "alt": {
+          "en": "Golden flaky Old Dhaka bakarkhani flatbreads stacked beside spiced milk tea",
+          "bn": "মসলাদার চায়ের পাশে সাজানো পুরান ঢাকার মচমচে বাকরখানি"
+        },
+        "credit": "64 Places Editorial Team",
+        "license": "own",
+        "width": 1200,
+        "height": 900
+      },
+      "updatedAt": "2026-12-15",
+      "searchAliases": ["bakarkhani", "বাকরখানি", "old dhaka tea", "malai cha"]
+    }
+  ],
+  "products": [
+    {
+      "slug": "dhakai-muslin-heritage-weave",
+      "districtSlug": "dhaka",
+      "name": {
+        "en": "Dhakai Muslin (Revival Weave)",
+        "bn": "ঢাকাই মসলিন"
+      },
+      "giCertified": true,
+      "giRegistrationNote": {
+        "en": "Registered by DPDT Bangladesh as a Geographical Indication (GI) product honoring historic Dhaka-Sonargaon ultra-fine phuti karpas cotton weaving.",
+        "bn": "ফুটি কার্পাস তুলা থেকে বোনা ঐতিহাসিক ঢাকাই মসলিন বাংলাদেশ ডিপিডিটি কর্তৃক ভৌগোলিক নির্দেশক (জিআই) পণ্য হিসেবে নিবন্ধিত।"
+      },
+      "craftStory": {
+        "en": "Revived through state botanical and handloom research, contemporary Dhakai Muslin recreates the gossamer cotton translucency celebrated across Mughal courts and global trade ports.",
+        "bn": "সরকারি বোটানিক্যাল ও তাঁত গবেষণার মাধ্যমে পুনরুজ্জীবিত ঢাকাই মসলিনে আবারও ফুটে উঠেছে মুঘল আমলের মিহি সুতার সূক্ষ্ম বুনন।"
+      },
+      "whereToBuy": {
+        "en": "Aarong Flagship (Dhanmondi/Gulshan) & Bangladesh Handloom Board outlets",
+        "bn": "আড়ং ফ্ল্যাগশিপ (ধানমন্ডি/গুলশান) ও বাংলাদেশ তাঁত বোর্ড বিক্রয়কেন্দ্র"
+      },
+      "priceRangeBdt": {
+        "min": 18000,
+        "max": 120000
+      },
+      "media": {
+        "url": "/images/seed/dhaka-muslin.svg",
+        "alt": {
+          "en": "Sheer handwoven ivory Dhakai Muslin textile draped across a wooden loom",
+          "bn": "কাঠের তাঁতে বোনা সূক্ষ্ম ঢাকাই মসলিন কাপড়"
+        },
+        "credit": "64 Places Editorial Team",
+        "license": "own",
+        "width": 1200,
+        "height": 900
+      },
+      "updatedAt": "2026-12-15",
+      "searchAliases": ["dhakai muslin", "muslin", "মসলিন", "ঢাকাই মসলিন"]
+    }
+  ],
+  "routes": [
+    {
+      "id": "hsia-to-old-dhaka-multi",
+      "districtSlug": "dhaka",
+      "origin": "dhaka",
+      "summaryMode": "multi",
+      "easiestBadge": true,
+      "totalDistanceKm": 24,
+      "totalDurationMin": {
+        "min": 65,
+        "max": 120
+      },
+      "totalFareBdt": {
+        "min": 80,
+        "max": 850
+      },
+      "tips": {
+        "en": "Take the Dhaka Elevated Expressway rideshare or airport shuttle toward Uttara North / Agargaon Metro Rail (MRT Line-6) to reach Motijheel quickly before a short rickshaw hop to Old Dhaka.",
+        "bn": "দ্রুত পৌঁছাতে এয়ারপোর্ট থেকে মেট্রোরেল (এমআরটি লাইন-৬) ব্যবহার করে মতিঝিল বা শাহবাগ নামুন, সেখান থেকে রিকশায় পুরান ঢাকায় যান।"
+      },
+      "legs": [
+        {
+          "mode": "bus",
+          "fromHub": {
+            "en": "Hazrat Shahjalal International Airport (HSIA), Dhaka",
+            "bn": "হযরত শাহজালাল আন্তর্জাতিক বিমানবন্দর (এইচএসআইএ), ঢাকা"
+          },
+          "toHub": {
+            "en": "Uttara North / Motijheel MRT Line-6 Corridor",
+            "bn": "উত্তরা উত্তর / মতিঝিল এমআরটি লাইন-৬ স্টেশন"
+          },
+          "operators": ["Dhaka BRT / Rideshare", "Airport Shuttle"],
+          "durationMin": {
+            "min": 25,
+            "max": 45
+          },
+          "fareBdt": {
+            "min": 40,
+            "max": 500
+          }
+        },
+        {
+          "mode": "train",
+          "fromHub": {
+            "en": "Uttara North / Farmgate Metro Station",
+            "bn": "উত্তরা উত্তর / ফার্মগেট মেট্রো স্টেশন"
+          },
+          "toHub": {
+            "en": "Motijheel Metro Station (Old Dhaka Gate)",
+            "bn": "মতিঝিল মেট্রো স্টেশন"
+          },
+          "operators": ["Dhaka Metro Rail (MRT Line-6)"],
+          "durationMin": {
+            "min": 25,
+            "max": 40
+          },
+          "fareBdt": {
+            "min": 40,
+            "max": 100
+          },
+          "note": {
+            "en": "Fastest air-conditioned north-south corridor in Dhaka; closed on Fridays before afternoon.",
+            "bn": "ঢাকার দ্রুততম শীতাতপ নিয়ন্ত্রিত গণপরিবহন; শুক্রবার দুপুরে চলাচল সীমিত থাকে।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "searchAliases": ["hsia to old dhaka", "dhaka metro rail", "মেট্রোরেল", "ঢাকা বিমানবন্দর"]
+    },
+    {
+      "id": "kamalapur-to-sadarghat-bus",
+      "districtSlug": "dhaka",
+      "origin": "dhaka",
+      "summaryMode": "bus",
+      "easiestBadge": false,
+      "totalDistanceKm": 6,
+      "totalDurationMin": {
+        "min": 25,
+        "max": 55
+      },
+      "totalFareBdt": {
+        "min": 30,
+        "max": 250
+      },
+      "legs": [
+        {
+          "mode": "bus",
+          "fromHub": {
+            "en": "Kamalapur Railway Station, Dhaka",
+            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+          },
+          "toHub": {
+            "en": "Sadarghat Launch Terminal, Dhaka",
+            "bn": "সদরঘাট লঞ্চ টার্মিনাল, ঢাকা"
+          },
+          "operators": ["City Bus / CNG Auto-rickshaw"],
+          "durationMin": {
+            "min": 25,
+            "max": 55
+          },
+          "fareBdt": {
+            "min": 30,
+            "max": 250
+          }
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "searchAliases": ["kamalapur sadarghat", "sadarghat", "কমলাপুর সদরঘাট"]
+    }
+  ],
+  "stays": [
+    {
+      "id": "dhaka-amari",
+      "districtSlug": "dhaka",
+      "name": {
+        "en": "Amari Dhaka",
+        "bn": "আমারি ঢাকা"
+      },
+      "tier": "luxury",
+      "area": {
+        "en": "Gulshan-2, Dhaka",
+        "bn": "গুলশান-২, ঢাকা"
+      },
+      "priceBandBdt": {
+        "min": 14000,
+        "max": 28000
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-15",
+      "searchAliases": ["amari dhaka", "gulshan luxury hotel"]
+    },
+    {
+      "id": "dhaka-fars",
+      "districtSlug": "dhaka",
+      "name": {
+        "en": "FARS Hotel & Resorts",
+        "bn": "ফার্স হোটেল অ্যান্ড রিসোর্টস"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Purana Paltan, Dhaka",
+        "bn": "পুরানা পল্টন, ঢাকা"
+      },
+      "priceBandBdt": {
+        "min": 5500,
+        "max": 11000
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-15",
+      "searchAliases": ["fars hotel", "paltan hotel dhaka"]
+    }
+  ],
+  "heritages": [
+    {
+      "slug": "star-mosque-tara-masjid",
+      "districtSlug": "dhaka",
+      "name": {
+        "en": "Tara Masjid (Star Mosque)",
+        "bn": "তারা মসজিদ"
+      },
+      "heritageType": "architectural",
+      "summary": {
+        "en": "An 18th-century Armanitola mosque adorned in chini-tikri porcelain mosaic star motifs imported from Japan and England.",
+        "bn": "আঠারো শতকের আরমানিটোলার এই মসজিদটি চিনি-টিকরি শৈলীর চীনামাটির তারকা নকশায় অলংকৃত।"
+      },
+      "unescoFlag": false,
+      "coordinates": {
+        "lat": 23.7152,
+        "lng": 90.4017
+      },
+      "updatedAt": "2026-12-15",
+      "searchAliases": ["tara masjid", "star mosque", "তারা মসজিদ"]
+    }
+  ],
+  "itineraries": [
+    {
+      "slug": "dhaka-2-day-heritage",
+      "districtSlug": "dhaka",
+      "title": {
+        "en": "2-Day Dhaka: Mughal Lanes & Modern Architecture",
+        "bn": "ঢাকায় ২ দিন: মুঘল ঐতিহ্য ও আধুনিক স্থাপত্য"
+      },
+      "durationDays": 2,
+      "summary": {
+        "en": "Pair an early Old Dhaka heritage walk along Lalbagh and Ahsan Manzil with Louis Kahn's Parliament and local crafts.",
+        "bn": "লালবাগ কেল্লা ও আহসান মঞ্জিলের পাশাপাশি জাতীয় সংসদ ভবন ও ঐতিহ্যবাহী খাবার উপভোগের ২ দিনের পরিকল্পনা।"
+      },
+      "days": [
+        {
+          "dayNumber": 1,
+          "title": {
+            "en": "Old Dhaka Forts & Buriganga",
+            "bn": "পুরান ঢাকা ও বুড়িগঙ্গা"
+          },
+          "placeSlugs": ["lalbagh-fort", "ahsan-manzil"],
+          "summary": {
+            "en": "Start with bakarkhani and tea, tour Lalbagh Fort and Ahsan Manzil, and dine on Nazira Bazar kachchi.",
+            "bn": "সকালে বাকরখানি ও চা খেয়ে লালবাগ কেল্লা ও আহসান মঞ্জিল ঘুরে নাজিরাবাজারে কাচ্চি খান।"
+          }
+        },
+        {
+          "dayNumber": 2,
+          "title": {
+            "en": "Parliament & Museum Quarter",
+            "bn": "সংসদ ভবন ও জাদুঘর এলাকা"
+          },
+          "placeSlugs": ["jatiya-sangsad-bhaban"],
+          "summary": {
+            "en": "Visit Dhaka University and Shahbagh museums before golden hour at Jatiya Sangsad Bhaban.",
+            "bn": "ঢাকা বিশ্ববিদ্যালয় ও শাহবাগ ঘুরে বিকালের আলোয় জাতীয় সংসদ ভবন দেখুন।"
+          }
+        }
+      ],
+      "updatedAt": "2026-12-15",
+      "searchAliases": ["dhaka itinerary", "dhaka 2 day"]
+    }
+  ]
+}

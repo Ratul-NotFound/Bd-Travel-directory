@@ -1,0 +1,54 @@
+{
+  "district": {
+    "slug": "rajbari",
+    "name": {
+      "en": "Rajbari",
+      "bn": "রাজবাড়ী"
+    },
+    "division": "dhaka",
+    "tier": "preview",
+    "tagline": {
+      "en": "Padma ferry crossroads celebrated for Goalanda ghosh sweets and rail heritage",
+      "bn": "গোয়ালন্দ ঘাটের ঐতিহ্য, রেলজংশন ও পদ্মাপাড়ের মিষ্টান্ন জেলা"
+    },
+    "knownFor": [
+      {
+        "en": "Goalanda Padma riverbank",
+        "bn": "গোয়ালন্দ পদ্মা ঘাট"
+      },
+      {
+        "en": "Rajbari rail heritage town",
+        "bn": "রাজবাড়ী রেল ঐতিহ্য"
+      },
+      {
+        "en": "Fresh Padma ilish dishes",
+        "bn": "তাজা পদ্মার ইলিশ"
+      }
+    ],
+    "distanceFromDhakaKm": 136,
+    "coordinates": {
+      "lat": 23.7574,
+      "lng": 89.6445
+    },
+    "heroMedia": {
+      "url": "/images/seed/rajbari-hero.svg",
+      "alt": {
+        "en": "Editorial vector vista representing Rajbari district in dhaka division",
+        "bn": "ঢাকা বিভাগের রাজবাড়ী জেলার দৃশ্যপট"
+      },
+      "credit": "64 Places Editorial Team",
+      "license": "own",
+      "width": 1600,
+      "height": 1067
+    },
+    "bestMonths": [10, 11, 12, 1, 2],
+    "nearbyDistrictSlugs": ["faridpur", "manikganj", "kushtia", "pabna"],
+    "updatedAt": "2026-12-15",
+    "searchAliases": ["rajbari", "রাজবাড়ী", "goalanda"]
+  },
+  "places": [],
+  "foods": [],
+  "products": [],
+  "routes": [],
+  "stays": []
+}

@@ -1,0 +1,54 @@
+{
+  "district": {
+    "slug": "pirojpur",
+    "name": {
+      "en": "Pirojpur",
+      "bn": "পিরোজপুর"
+    },
+    "division": "barishal",
+    "tier": "preview",
+    "tagline": {
+      "en": "Atghar-Kuriana floating nurseries, timber boats, and quiet Swarupkathi canals",
+      "bn": "আটঘর-কুড়িয়ানার ভাসমান বাজার ও স্বরূপকাঠির নৌপথে সাজানো জেলা"
+    },
+    "knownFor": [
+      {
+        "en": "Atghar-Kuriana floating market",
+        "bn": "আটঘর-কুড়িয়ানা ভাসমান বাজার"
+      },
+      {
+        "en": "Swarupkathi boatbuilders",
+        "bn": "স্বরূপকাঠি নৌকা শিল্প"
+      },
+      {
+        "en": "Rayerkathi estate",
+        "bn": "রায়েরকাঠি জমিদার বাড়ি"
+      }
+    ],
+    "distanceFromDhakaKm": 205,
+    "coordinates": {
+      "lat": 22.5841,
+      "lng": 89.972
+    },
+    "heroMedia": {
+      "url": "/images/seed/pirojpur-hero.svg",
+      "alt": {
+        "en": "Editorial vector vista representing Pirojpur district in barishal division",
+        "bn": "বরিশাল বিভাগের পিরোজপুর জেলার দৃশ্যপট"
+      },
+      "credit": "64 Places Editorial Team",
+      "license": "own",
+      "width": 1600,
+      "height": 1067
+    },
+    "bestMonths": [7, 8, 9, 11, 12, 1],
+    "nearbyDistrictSlugs": ["barishal", "jhalokathi", "bagerhat", "barguna"],
+    "updatedAt": "2026-12-15",
+    "searchAliases": ["pirojpur", "পিরোজপুর", "kuriana", "swarupkathi"]
+  },
+  "places": [],
+  "foods": [],
+  "products": [],
+  "routes": [],
+  "stays": []
+}

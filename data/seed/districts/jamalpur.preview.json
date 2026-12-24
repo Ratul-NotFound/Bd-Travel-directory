@@ -1,0 +1,93 @@
+{
+  "district": {
+    "slug": "jamalpur",
+    "name": {
+      "en": "Jamalpur",
+      "bn": "জামালপুর"
+    },
+    "division": "mymensingh",
+    "tier": "preview",
+    "tagline": {
+      "en": "Bangladesh's embroidered Nakshi Kantha capital along the Old Brahmaputra",
+      "bn": "পুরাতন ব্রহ্মপুত্র তীরে জিআই স্বীকৃত নকশিকাঁথার রাজধানী জামালপুর"
+    },
+    "knownFor": [
+      {
+        "en": "GI-certified Nakshi Kantha quilts",
+        "bn": "জামালপুরের নকশিকাঁথা (জিআই)"
+      },
+      {
+        "en": "Lauchapra hill resort edge",
+        "bn": "লাউচাপড়া পাহাড়ি এলাকা"
+      },
+      {
+        "en": "Dayamoyee Temple & riverbanks",
+        "bn": "দয়াময়ী মন্দির"
+      }
+    ],
+    "distanceFromDhakaKm": 178,
+    "coordinates": {
+      "lat": 24.9375,
+      "lng": 89.9378
+    },
+    "heroMedia": {
+      "url": "/images/seed/jamalpur-hero.svg",
+      "alt": {
+        "en": "Editorial vector vista representing Jamalpur district in mymensingh division",
+        "bn": "ময়মনসিংহ বিভাগের জামালপুর জেলার দৃশ্যপট"
+      },
+      "credit": "64 Places Editorial Team",
+      "license": "own",
+      "width": 1600,
+      "height": 1067
+    },
+    "bestMonths": [10, 11, 12, 1, 2],
+    "nearbyDistrictSlugs": ["sherpur", "mymensingh", "tangail"],
+    "updatedAt": "2026-12-15",
+    "searchAliases": ["jamalpur", "জামালপুর", "nakshi kantha", "নকশিকাঁথা"]
+  },
+  "places": [],
+  "foods": [],
+  "products": [
+    {
+      "slug": "jamalpur-nakshi-kantha",
+      "districtSlug": "jamalpur",
+      "name": {
+        "en": "Jamalpur Nakshi Kantha",
+        "bn": "জামালপুরের নকশিকাঁথা"
+      },
+      "giCertified": true,
+      "giRegistrationNote": {
+        "en": "Certified by DPDT Bangladesh as a registered Geographical Indication (GI) textile craft.",
+        "bn": "বাংলাদেশ ডিপিডিটি কর্তৃক জিআই পণ্য হিসেবে নিবন্ধিত জামালপুরের ঐতিহ্যবাহী নকশিকাঁথা।"
+      },
+      "craftStory": {
+        "en": "Hand-stitched running embroidery created by women artisans across Jamalpur telling floral and village stories on layered cotton.",
+        "bn": "জামালপুরের নারী কারিগরদের সুঁই-সুতায় ফুটে ওঠা ফুল, লতা ও গ্রামীণ গল্পের নকশিকাঁথা।"
+      },
+      "whereToBuy": {
+        "en": "Srijani & Jamalpur Nakshi Kantha Palli",
+        "bn": "জামালপুর নকশিকাঁথা পল্লী"
+      },
+      "priceRangeBdt": {
+        "min": 1500,
+        "max": 9500
+      },
+      "media": {
+        "url": "/images/seed/jamalpur-jamalpur-nakshi-kantha.svg",
+        "alt": {
+          "en": "Jamalpur Nakshi Kantha craft or specialty from jamalpur",
+          "bn": "জামালপুরের নকশিকাঁথা"
+        },
+        "credit": "64 Places Editorial Team",
+        "license": "own",
+        "width": 1200,
+        "height": 900
+      },
+      "updatedAt": "2026-12-15",
+      "searchAliases": ["nakshi kantha", "নকশিকাঁথা"]
+    }
+  ],
+  "routes": [],
+  "stays": []
+}

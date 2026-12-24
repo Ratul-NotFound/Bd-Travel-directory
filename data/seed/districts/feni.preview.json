@@ -1,0 +1,54 @@
+{
+  "district": {
+    "slug": "feni",
+    "name": {
+      "en": "Feni",
+      "bn": "ফেনী"
+    },
+    "division": "chattogram",
+    "tier": "preview",
+    "tagline": {
+      "en": "Compact highway gateway linking Dhaka, Cumilla, Noakhali, and Chattogram",
+      "bn": "ঢাকা-চট্টগ্রাম মহাসড়কের প্রাণকেন্দ্র ও সবুজ ফেনী নদীর জনপদ"
+    },
+    "knownFor": [
+      {
+        "en": "Muhuri Project river dam",
+        "bn": "মুহুরী প্রজেক্ট"
+      },
+      {
+        "en": "Bijoy Singh Dighi",
+        "bn": "বিজয় সিংহ দিঘি"
+      },
+      {
+        "en": "Feni Mahipal transit hub",
+        "bn": "মহিপাল জংশন"
+      }
+    ],
+    "distanceFromDhakaKm": 152,
+    "coordinates": {
+      "lat": 23.0159,
+      "lng": 91.3976
+    },
+    "heroMedia": {
+      "url": "/images/seed/feni-hero.svg",
+      "alt": {
+        "en": "Editorial vector vista representing Feni district in chattogram division",
+        "bn": "চট্টগ্রাম বিভাগের ফেনী জেলার দৃশ্যপট"
+      },
+      "credit": "64 Places Editorial Team",
+      "license": "own",
+      "width": 1600,
+      "height": 1067
+    },
+    "bestMonths": [10, 11, 12, 1, 2],
+    "nearbyDistrictSlugs": ["comilla", "noakhali", "chattogram"],
+    "updatedAt": "2026-12-15",
+    "searchAliases": ["feni", "ফেনী", "muhuri"]
+  },
+  "places": [],
+  "foods": [],
+  "products": [],
+  "routes": [],
+  "stays": []
+}

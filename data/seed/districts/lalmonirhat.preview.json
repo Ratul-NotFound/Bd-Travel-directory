@@ -1,0 +1,54 @@
+{
+  "district": {
+    "slug": "lalmonirhat",
+    "name": {
+      "en": "Lalmonirhat",
+      "bn": "লালমনিরহাট"
+    },
+    "division": "rangpur",
+    "tier": "preview",
+    "tagline": {
+      "en": "Teesta Barrage horizons, Tin Bigha Corridor, and northern borderland calm",
+      "bn": "তিস্তা ব্যারেজ, তিন বিঘা করিডোর ও শান্ত উত্তরের সীমান্ত জেলা"
+    },
+    "knownFor": [
+      {
+        "en": "Teesta Barrage viewpoints",
+        "bn": "তিস্তা ব্যারেজ"
+      },
+      {
+        "en": "Tin Bigha Corridor (Patgram)",
+        "bn": "তিন বিঘা করিডোর"
+      },
+      {
+        "en": "Burimari land port",
+        "bn": "বুড়িমারী স্থলবন্দর"
+      }
+    ],
+    "distanceFromDhakaKm": 342,
+    "coordinates": {
+      "lat": 25.9923,
+      "lng": 89.2847
+    },
+    "heroMedia": {
+      "url": "/images/seed/lalmonirhat-hero.svg",
+      "alt": {
+        "en": "Editorial vector vista representing Lalmonirhat district in rangpur division",
+        "bn": "রংপুর বিভাগের লালমনিরহাট জেলার দৃশ্যপট"
+      },
+      "credit": "64 Places Editorial Team",
+      "license": "own",
+      "width": 1600,
+      "height": 1067
+    },
+    "bestMonths": [10, 11, 12, 1, 2],
+    "nearbyDistrictSlugs": ["nilphamari", "rangpur", "kurigram"],
+    "updatedAt": "2026-12-15",
+    "searchAliases": ["lalmonirhat", "লালমনিরহাট", "teesta", "tin bigha"]
+  },
+  "places": [],
+  "foods": [],
+  "products": [],
+  "routes": [],
+  "stays": []
+}

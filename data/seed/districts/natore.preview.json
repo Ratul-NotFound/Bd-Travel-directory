@@ -1,0 +1,93 @@
+{
+  "district": {
+    "slug": "natore",
+    "name": {
+      "en": "Natore",
+      "bn": "নাটোর"
+    },
+    "division": "rajshahi",
+    "tier": "preview",
+    "tagline": {
+      "en": "Royal palaces of Rani Bhabani, Chalan Beel wetlands, and GI-certified Kachagolla",
+      "bn": "রাণী ভবানীর রাজবাড়ি, চলন বিল ও জিআই স্বীকৃত কাঁচাগোল্লার জেলা"
+    },
+    "knownFor": [
+      {
+        "en": "Natore Rajbari & Uttara Gonobhaban",
+        "bn": "নাটোর রাজবাড়ি ও উত্তরা গণভবন"
+      },
+      {
+        "en": "Chalan Beel boat horizon",
+        "bn": "চলন বিল"
+      },
+      {
+        "en": "Natore Kachagolla (GI)",
+        "bn": "নাটোরের কাঁচাগোল্লা (জিআই)"
+      }
+    ],
+    "distanceFromDhakaKm": 206,
+    "coordinates": {
+      "lat": 24.4206,
+      "lng": 89.0006
+    },
+    "heroMedia": {
+      "url": "/images/seed/natore-hero.svg",
+      "alt": {
+        "en": "Editorial vector vista representing Natore district in rajshahi division",
+        "bn": "রাজশাহী বিভাগের নাটোর জেলার দৃশ্যপট"
+      },
+      "credit": "64 Places Editorial Team",
+      "license": "own",
+      "width": 1600,
+      "height": 1067
+    },
+    "bestMonths": [8, 9, 10, 11, 12, 1, 2],
+    "nearbyDistrictSlugs": ["rajshahi", "pabna", "sirajganj", "bogura", "naogaon"],
+    "updatedAt": "2026-12-15",
+    "searchAliases": ["natore", "নাটোর", "kachagolla", "uttara gonobhaban", "chalan beel"]
+  },
+  "places": [],
+  "foods": [],
+  "products": [
+    {
+      "slug": "natore-kachagolla",
+      "districtSlug": "natore",
+      "name": {
+        "en": "Natore Kachagolla",
+        "bn": "নাটোরের কাঁচাগোল্লা"
+      },
+      "giCertified": true,
+      "giRegistrationNote": {
+        "en": "Certified by DPDT Bangladesh as a registered Geographical Indication (GI) confection.",
+        "bn": "বাংলাদেশ ডিপিডিটি কর্তৃক জিআই পণ্য হিসেবে নিবন্ধিত নাটোরের ঐতিহ্যবাহী কাঁচাগোল্লা।"
+      },
+      "craftStory": {
+        "en": "Crumbly, lightly sweetened milk-curd (chhana) delicacy originated over two centuries ago in Natore royal kitchens.",
+        "bn": "খাঁটি ছানা ও চিনির কোমল মিশ্রণে তৈরি দুই শতাব্দীর ঐতিহ্যবাহী নাটোরের কাঁচাগোল্লা।"
+      },
+      "whereToBuy": {
+        "en": "Kalibari & Lal Bazar Sweet Shops, Natore",
+        "bn": "কালীবাড়ি ও লালবাজার, নাটোর"
+      },
+      "priceRangeBdt": {
+        "min": 500,
+        "max": 850
+      },
+      "media": {
+        "url": "/images/seed/natore-natore-kachagolla.svg",
+        "alt": {
+          "en": "Natore Kachagolla craft or specialty from natore",
+          "bn": "নাটোরের কাঁচাগোল্লা"
+        },
+        "credit": "64 Places Editorial Team",
+        "license": "own",
+        "width": 1200,
+        "height": 900
+      },
+      "updatedAt": "2026-12-15",
+      "searchAliases": ["kachagolla", "কাঁচাগোল্লা"]
+    }
+  ],
+  "routes": [],
+  "stays": []
+}

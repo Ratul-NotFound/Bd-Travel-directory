@@ -1,0 +1,54 @@
+{
+  "district": {
+    "slug": "panchagarh",
+    "name": {
+      "en": "Panchagarh",
+      "bn": "পঞ্চগড়"
+    },
+    "division": "rangpur",
+    "tier": "preview",
+    "tagline": {
+      "en": "Northernmost tea plains offering clear autumn morning glimpses of Kanchenjunga",
+      "bn": "সর্বউত্তরের সমতলের চা বাগান ও তেঁতুলিয়া থেকে কাঞ্চনজঙ্ঘার দৃশ্যের জেলা"
+    },
+    "knownFor": [
+      {
+        "en": "Tetulia & Kanchenjunga views",
+        "bn": "তেঁতুলিয়া ও কাঞ্চনজঙ্ঘা"
+      },
+      {
+        "en": "Plain-land organic tea gardens",
+        "bn": "সমতলের চা বাগান"
+      },
+      {
+        "en": "Rocks Museum & Banglabandha",
+        "bn": "রকস মিউজিয়াম ও বাংলাবান্ধা"
+      }
+    ],
+    "distanceFromDhakaKm": 435,
+    "coordinates": {
+      "lat": 26.3411,
+      "lng": 88.5542
+    },
+    "heroMedia": {
+      "url": "/images/seed/panchagarh-hero.svg",
+      "alt": {
+        "en": "Editorial vector vista representing Panchagarh district in rangpur division",
+        "bn": "রংপুর বিভাগের পঞ্চগড় জেলার দৃশ্যপট"
+      },
+      "credit": "64 Places Editorial Team",
+      "license": "own",
+      "width": 1600,
+      "height": 1067
+    },
+    "bestMonths": [10, 11, 12, 1, 2],
+    "nearbyDistrictSlugs": ["thakurgaon", "dinajpur", "nilphamari"],
+    "updatedAt": "2026-12-15",
+    "searchAliases": ["panchagarh", "পঞ্চগড়", "tetulia", "kanchenjunga", "banglabandha"]
+  },
+  "places": [],
+  "foods": [],
+  "products": [],
+  "routes": [],
+  "stays": []
+}

@@ -1,0 +1,54 @@
+{
+  "district": {
+    "slug": "gaibandha",
+    "name": {
+      "en": "Gaibandha",
+      "bn": "গাইবান্ধা"
+    },
+    "division": "rangpur",
+    "tier": "preview",
+    "tagline": {
+      "en": "Brahmaputra sandbar chars, Balashi ferry ghat, and crisp northern Rosmonjuri",
+      "bn": "ব্রহ্মপুত্রের চরাঞ্চল, বালাসী ঘাট ও বিখ্যাত রসমঞ্জুরির জেলা গাইবান্ধা"
+    },
+    "knownFor": [
+      {
+        "en": "Balashi Ghat Brahmaputra views",
+        "bn": "বালাসী ঘাট"
+      },
+      {
+        "en": "Gaibandha Rosmonjuri sweet",
+        "bn": "গাইবান্ধার রসমঞ্জুরি"
+      },
+      {
+        "en": "Friendship Center architecture",
+        "bn": "ফ্রেন্ডশিপ সেন্টার"
+      }
+    ],
+    "distanceFromDhakaKm": 262,
+    "coordinates": {
+      "lat": 25.3297,
+      "lng": 89.543
+    },
+    "heroMedia": {
+      "url": "/images/seed/gaibandha-hero.svg",
+      "alt": {
+        "en": "Editorial vector vista representing Gaibandha district in rangpur division",
+        "bn": "রংপুর বিভাগের গাইবান্ধা জেলার দৃশ্যপট"
+      },
+      "credit": "64 Places Editorial Team",
+      "license": "own",
+      "width": 1600,
+      "height": 1067
+    },
+    "bestMonths": [11, 12, 1, 2],
+    "nearbyDistrictSlugs": ["rangpur", "bogura", "joypurhat", "kurigram"],
+    "updatedAt": "2026-12-15",
+    "searchAliases": ["gaibandha", "গাইবান্ধা", "rosmonjuri", "balashi"]
+  },
+  "places": [],
+  "foods": [],
+  "products": [],
+  "routes": [],
+  "stays": []
+}

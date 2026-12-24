@@ -1,0 +1,54 @@
+{
+  "district": {
+    "slug": "joypurhat",
+    "name": {
+      "en": "Joypurhat",
+      "bn": "জয়পুরহাট"
+    },
+    "division": "rajshahi",
+    "tier": "preview",
+    "tagline": {
+      "en": "Barind rail junction close to Paharpur with ancient Buddhist mounds and sweet lotkon",
+      "bn": "বরেন্দ্র ভূমির কৃষিপ্রধান ও প্রত্নতাত্ত্বিক নিদর্শনসমৃদ্ধ জেলা জয়পুরহাট"
+    },
+    "knownFor": [
+      {
+        "en": "Baro Shibaloy Temple",
+        "bn": "বারো শিবালয় মন্দির"
+      },
+      {
+        "en": "Nandail Dighi lake",
+        "bn": "নান্দাইল দিঘি"
+      },
+      {
+        "en": "Gateway north of Paharpur",
+        "bn": "পাহাড়পুর সংলগ্ন উত্তরাঞ্চল"
+      }
+    ],
+    "distanceFromDhakaKm": 242,
+    "coordinates": {
+      "lat": 25.0968,
+      "lng": 89.0227
+    },
+    "heroMedia": {
+      "url": "/images/seed/joypurhat-hero.svg",
+      "alt": {
+        "en": "Editorial vector vista representing Joypurhat district in rajshahi division",
+        "bn": "রাজশাহী বিভাগের জয়পুরহাট জেলার দৃশ্যপট"
+      },
+      "credit": "64 Places Editorial Team",
+      "license": "own",
+      "width": 1600,
+      "height": 1067
+    },
+    "bestMonths": [11, 12, 1, 2],
+    "nearbyDistrictSlugs": ["naogaon", "bogura", "gaibandha", "dinajpur"],
+    "updatedAt": "2026-12-15",
+    "searchAliases": ["joypurhat", "জয়পুরহাট", "nandail"]
+  },
+  "places": [],
+  "foods": [],
+  "products": [],
+  "routes": [],
+  "stays": []
+}

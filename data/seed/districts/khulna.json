@@ -1,0 +1,559 @@
+{
+  "district": {
+    "slug": "khulna",
+    "name": {
+      "en": "Khulna",
+      "bn": "খুলনা"
+    },
+    "division": "khulna",
+    "tier": "flagship",
+    "tagline": {
+      "en": "Primary river gateway to the UNESCO-listed Sundarbans mangrove wilderness",
+      "bn": "ইউনেস্কো বিশ্ব ঐতিহ্য সুন্দরবনের প্রধান নদী-প্রবেশদ্বার ও দক্ষিণ-পশ্চিমের প্রাণকেন্দ্র"
+    },
+    "knownFor": [
+      {
+        "en": "Gateway to The Sundarbans (UNESCO)",
+        "bn": "সুন্দরবন ভ্রমণের প্রধান প্রবেশদ্বার (ইউনেস্কো)"
+      },
+      {
+        "en": "Chui Jhal spiced beef & mutton",
+        "bn": "খুলনার ঐতিহ্যবাহী চুইঝাল মাংস"
+      },
+      {
+        "en": "Rupsha riverfront & Batiaghata cruises",
+        "bn": "রূপসা নদী ও জাহাজ ভ্রমণ"
+      },
+      {
+        "en": "Sundarbans raw honey & mangrove craft",
+        "bn": "সুন্দরবনের মধু ও হস্তশিল্প"
+      }
+    ],
+    "distanceFromDhakaKm": 212,
+    "coordinates": {
+      "lat": 22.8456,
+      "lng": 89.5403
+    },
+    "heroMedia": {
+      "url": "/images/seed/khulna-hero.svg",
+      "alt": {
+        "en": "Winding tidal creeks bordered by dense emerald Sundarbans mangroves in Khulna",
+        "bn": "খুলনার সুন্দরবনে ঘন সবুজ ম্যানগ্রোভ বনের আঁকাবাঁকা খাল"
+      },
+      "credit": "64 Places Editorial Team",
+      "license": "own",
+      "width": 1600,
+      "height": 1067
+    },
+    "introStory": {
+      "en": "Anchored along the Rupsha and Bhairab rivers, Khulna is where river vessels stock up before slipping south into the world's largest mangrove forest—the Sundarbans, a UNESCO World Heritage refuge of Royal Bengal tigers, estuarine dolphins, and tidal sundari creeks. Back in town, peppery chui jhal vine curries define every memorable meal.",
+      "bn": "রূপসা ও ভৈরব নদীর তীরে অবস্থিত খুলনা থেকেই পর্যটন জাহাজগুলো যাত্রা করে বিশ্বের বৃহত্তম ম্যানগ্রোভ বন সুন্দরবনের উদ্দেশে। ইউনেস্কো ঘোষিত এই বিশ্ব ঐতিহ্যে রয়েছে রয়েল বেঙ্গল টাইগার, ইরাবতী ডলফিন ও সুন্দরী গাছের জাল। শহরের ভোজনরসিকদের কাছে খুলনা পরিচিত ঝাল-সুগন্ধি চুইঝাল মাংসের জন্য।"
+    },
+    "bestMonths": [11, 12, 1, 2],
+    "climateSummary": {
+      "en": "Cool, mist-lit winter cruises run November–February with comfortable wildlife spotting. The Sundarbans closes to all visitors annually June–August for wildlife breeding.",
+      "bn": "নভেম্বর-ফেব্রুয়ারি সুন্দরবন ভ্রমণের সেরা সময়। বন্যপ্রাণীর প্রজনন মৌসুমে জুন থেকে আগস্ট পর্যন্ত সুন্দরবনে প্রবেশ বন্ধ থাকে।"
+    },
+    "foreignVisitorInfo": {
+      "permitRequired": true,
+      "permitDetails": {
+        "en": "Entering the Sundarbans requires an official Bangladesh Forest Department entry permit, payment of foreign-national conservation tariffs, a licensed tour vessel, and a mandatory armed forest guard assigned at the Forest Station. Most travelers book through registered Khulna or Dhaka operators who arrange permits using passport and visa copies at least 5–7 days prior. Annual closed breeding season: June 1 – August 31. Khulna city itself requires no permit.",
+        "bn": "সুন্দরবন প্রবেশে বাংলাদেশ বন বিভাগের আনুষ্ঠানিক অনুমতি, বিদেশি নাগরিকের নির্ধারিত ফি, নিবন্ধিত ট্যুর ভেসেল এবং সশস্ত্র বনরক্ষী নেওয়া বাধ্যতামূলক। নিবন্ধিত ট্যুর অপারেটর পাসপোর্ট ও ভিসার কপি দিয়ে ৫–৭ দিন আগে অনুমতি সংগ্রহ করে। প্রতি বছর ১ জুন থেকে ৩১ আগস্ট পর্যন্ত বন বন্ধ থাকে।"
+      },
+      "atmAndCashNote": {
+        "en": "ATMs operate reliably in Khulna city (KDA Avenue / Shib Bari). Zero ATMs exist inside the Sundarbans—carry BDT cash for crew tips and Karamjal stalls.",
+        "bn": "খুলনা শহরে (শিববাড়ি/কেডিএ এভিনিউ) এটিএম চালু থাকলেও সুন্দরবনের ভেতরে কোনো এটিএম নেই; তাই আগেই নগদ টাকা তুলে নিন।"
+      },
+      "networkCoverage": {
+        "en": "Strong 4G across Khulna city. Signal drops off steeply south of Mongla and disappears inside deep Sundarbans sanctuaries.",
+        "bn": "খুলনা শহরে ৪জি ভালো থাকে; মংলার দক্ষিণে ও গভীর সুন্দরবনে মোবাইল নেটওয়ার্ক থাকে না।"
+      },
+      "etiquetteAndSafety": {
+        "en": "Never disembark or wander away from your armed forest guard inside the mangroves. Keep noise low and zero plastic litter overboard.",
+        "bn": "সুন্দরবনে বনরক্ষী ছাড়া কখনোই নৌকা থেকে নামবেন না বা দূরে যাবেন না। বনে নীরবতা বজায় রাখুন এবং পানিতে প্লাস্টিক ফেলবেন না।"
+      },
+      "touristPoliceContact": "+8801320222222 (Emergency: 999)"
+    },
+    "nearbyDistrictSlugs": ["bagerhat", "satkhira", "jashore", "narail"],
+    "updatedAt": "2026-12-15",
+    "searchAliases": ["khulna", "খুলনা", "sundarbans", "sundorbon", "সুন্দরবন", "chui jhal"]
+  },
+  "places": [
+    {
+      "slug": "the-sundarbans-mangrove-forest",
+      "districtSlug": "khulna",
+      "name": {
+        "en": "The Sundarbans (UNESCO World Heritage)",
+        "bn": "সুন্দরবন (ইউনেস্কো বিশ্ব ঐতিহ্য)"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 21.9497,
+        "lng": 89.1833
+      },
+      "story": {
+        "en": "Inscribed on the UNESCO World Heritage List in 1997, this tidal labyrinth of sundari trees, mudflats, and river creeks sustains Royal Bengal tigers, spotted deer, saltwater crocodiles, and thousands of coastal fishers.",
+        "bn": "১৯৯৭ সালে ইউনেস্কো বিশ্ব ঐতিহ্যের তালিকায় অন্তর্ভুক্ত সুন্দরবন হলো সুন্দরী গাছ, জোয়ার-ভাটার খাল ও বাদাবনের এক বিশাল প্রতিবেশব্যবস্থা—যা রয়েল বেঙ্গল টাইগার, চিত্রা হরিণ ও নোনাপানির কুমিরের আশ্রয়স্থল।"
+      },
+      "entryFeeBdt": {
+        "min": 150,
+        "max": 5200
+      },
+      "openingHours": {
+        "en": "Sep – May (Closed Jun 1 – Aug 31 for breeding)",
+        "bn": "সেপ্টেম্বর – মে (১ জুন – ৩১ আগস্ট বন্ধ)"
+      },
+      "bestMonths": [11, 12, 1, 2],
+      "unescoFlag": true,
+      "safetyNote": {
+        "en": "Forest Department permit and armed guard mandatory for every landing trail.",
+        "bn": "প্রতিটি ট্রেইলে নামার সময় বন বিভাগের অনুমতি ও সশস্ত্র বনরক্ষী থাকা বাধ্যতামূলক।"
+      },
+      "media": [
+        {
+          "url": "/images/seed/khulna-sundarbans.svg",
+          "alt": {
+            "en": "Sunrise reflection through tangled aerial roots along a Sundarbans tidal channel",
+            "bn": "সুন্দরবনের জোয়ারের খালে শ্বাসমূল ও সকালের প্রতিফলন"
+          },
+          "credit": "64 Places Editorial Team",
+          "license": "own",
+          "width": 1600,
+          "height": 1067
+        }
+      ],
+      "updatedAt": "2026-12-15",
+      "searchAliases": ["sundarbans", "sundorbon", "সুন্দরবন", "unesco", "kotka", "hiron point"]
+    },
+    {
+      "slug": "rupsha-riverfront-bridge",
+      "districtSlug": "khulna",
+      "name": {
+        "en": "Rupsha Riverfront & Khan Jahan Ali Bridge",
+        "bn": "রূপসা নদীর তীর ও খানজাহান আলী সেতু"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 22.7785,
+        "lng": 89.5841
+      },
+      "story": {
+        "en": "An evening gathering spot across southern Khulna where river barges, timber boats, and sunset light pass beneath the arched bridge.",
+        "bn": "খুলনা শহরের সন্ধ্যার জনপ্রিয় স্থান রূপসা নদীর তীর ও খানজাহান আলী সেতু, যেখান থেকে সূর্যাস্ত ও নৌযান চলাচল দেখা যায়।"
+      },
+      "entryFeeBdt": {
+        "min": 0,
+        "max": 0
+      },
+      "openingHours": {
+        "en": "Open daily",
+        "bn": "প্রতিদিন খোলা"
+      },
+      "bestMonths": [10, 11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/seed/khulna-rupsha.svg",
+          "alt": {
+            "en": "Wide Rupsha estuary with river barges drifting past illuminated dusk spans",
+            "bn": "গোধূলির আলোয় রূপসা নদী ও খানজাহান আলী সেতু"
+          },
+          "credit": "64 Places Editorial Team",
+          "license": "own",
+          "width": 1600,
+          "height": 1067
+        }
+      ],
+      "updatedAt": "2026-12-15",
+      "searchAliases": ["rupsha bridge", "রূপসা সেতু"]
+    },
+    {
+      "slug": "dakshin-dihi-tagore-house",
+      "districtSlug": "khulna",
+      "name": {
+        "en": "Dakshin Dihi Rabindra Complex",
+        "bn": "দক্ষিণডিহি রবীন্দ্র কমপ্লেক্স"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 22.9762,
+        "lng": 89.4239
+      },
+      "story": {
+        "en": "The quiet ancestral village in Phultala connected with Rabindranath Tagore's family, preserved as a small courtyard museum shaded by mature mango and banyan trees.",
+        "bn": "ফুলতলা উপজেলার দক্ষিণডিহিতে রবীন্দ্রনাথ ঠাকুরের শ্বশুরবাড়ির স্মৃতিবিজড়িত এই কমপ্লেক্সে রয়েছে শান্ত প্রাঙ্গণ ও সংগ্রহশালা।"
+      },
+      "entryFeeBdt": {
+        "min": 20,
+        "max": 100
+      },
+      "openingHours": {
+        "en": "10:00 AM - 5:00 PM (closed Sundays)",
+        "bn": "সকাল ১০:০০টা - বিকাল ৫:০০টা (রবিবার বন্ধ)"
+      },
+      "bestMonths": [11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/seed/khulna-dakshin-dihi.svg",
+          "alt": {
+            "en": "Brick courtyard heritage house shaded by green trees at Dakshin Dihi",
+            "bn": "সবুজ ছায়াঘেরা দক্ষিণডিহি রবীন্দ্র কমপ্লেক্স"
+          },
+          "credit": "64 Places Editorial Team",
+          "license": "own",
+          "width": 1600,
+          "height": 1067
+        }
+      ],
+      "updatedAt": "2026-12-15",
+      "searchAliases": ["dakshin dihi", "tagore", "দক্ষিণডিহি"]
+    }
+  ],
+  "foods": [
+    {
+      "slug": "khulna-chui-jhal-beef",
+      "districtSlug": "khulna",
+      "name": {
+        "en": "Chui Jhal Beef / Mutton",
+        "bn": "চুইঝাল মাংস"
+      },
+      "description": {
+        "en": "Slow-braised beef or mutton infused with sliced stem of the indigenous Piper chaba vine (chui jhal), imparting a deep, warming herbal pepperiness distinct from chili heat.",
+        "bn": "খুলনা অঞ্চলের বিখ্যাত লতাজাতীয় মশলা চুইঝালের কাণ্ড দিয়ে ধীর আঁচে রান্না করা সুগন্ধি ও ঝাল মাংস।"
+      },
+      "priceRangeBdt": {
+        "min": 220,
+        "max": 480
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Abbas Hotel (Chuknagar)",
+            "bn": "আব্বাস হোটেল (চুকনগর)"
+          },
+          "area": {
+            "en": "Chuknagar Highway, Dumuria",
+            "bn": "চুকনগর, ডুমুরিয়া"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/seed/khulna-chui-jhal.svg",
+        "alt": {
+          "en": "Rich spiced Khulna beef curry speckled with sliced aromatic chui jhal vine",
+          "bn": "চুইঝালের টুকরা দিয়ে রান্না খুলনার বিখ্যাত মাংস"
+        },
+        "credit": "64 Places Editorial Team",
+        "license": "own",
+        "width": 1200,
+        "height": 900
+      },
+      "updatedAt": "2026-12-15",
+      "searchAliases": ["chui jhal", "chuknagar", "চুইঝাল", "abbas hotel"]
+    },
+    {
+      "slug": "golda-chingri-malai",
+      "districtSlug": "khulna",
+      "name": {
+        "en": "Estuarine Golda Prawn Curry",
+        "bn": "গলদা চিংড়ির মালাইকারি"
+      },
+      "description": {
+        "en": "Sweetwater giant prawns from Khulna's river ghers simmered gently in fresh coconut milk, ginger, and whole green cardamom.",
+        "bn": "খুলনার মিঠাপানির তাজা গলদা চিংড়ি নারিকেলের দুধ ও গরম মশলায় রান্না করা সমৃদ্ধ পদ।"
+      },
+      "priceRangeBdt": {
+        "min": 350,
+        "max": 750
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Castle Salam & KDA Avenue Kitchens",
+            "bn": "কেডিএ এভিনিউ ও স্থানীয় রেস্তোরাঁ"
+          },
+          "area": {
+            "en": "Shib Bari / KDA Avenue",
+            "bn": "শিববাড়ি, খুলনা"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/seed/khulna-golda-chingri.svg",
+        "alt": {
+          "en": "Whole freshwater giant prawn simmered in creamy golden coconut gravy",
+          "bn": "নারিকেলের দুধে রান্না খুলনার গলদা চিংড়ি"
+        },
+        "credit": "64 Places Editorial Team",
+        "license": "own",
+        "width": 1200,
+        "height": 900
+      },
+      "updatedAt": "2026-12-15",
+      "searchAliases": ["golda chingri", "prawn", "গলদা চিংড়ি"]
+    }
+  ],
+  "products": [
+    {
+      "slug": "sundarbans-wild-honey",
+      "districtSlug": "khulna",
+      "name": {
+        "en": "Sundarbans Raw Wild Honey",
+        "bn": "সুন্দরবনের প্রাকৃতিক মধু"
+      },
+      "giCertified": true,
+      "giRegistrationNote": {
+        "en": "Sundarbans honey (Mawali harvest) is recognized under DPDT Bangladesh's Geographical Indication (GI) registry.",
+        "bn": "সুন্দরবনের মধু (মৌয়ালদের সংগৃহীত) বাংলাদেশ ডিপিডিটি কর্তৃক ভৌগোলিক নির্দেশক (জিআই) পণ্য হিসেবে স্বীকৃত।"
+      },
+      "craftStory": {
+        "en": "Harvested each spring by traditional Mawali collectors inside kholisha and goran blooms, delivering a thin, aromatic wildflower sweetness.",
+        "bn": "বসন্তকালে খলিসা ও গরান ফুল থেকে মৌয়ালদের সংগৃহীত সুন্দরবনের খাঁটি মধু অনন্য সুবাস ও স্বাদের জন্য খ্যাত।"
+      },
+      "whereToBuy": {
+        "en": "Authorized cooperative stores in Khulna & Forest Dept eco-centers",
+        "bn": "খুলনার নিবন্ধিত সমবায় ও বন বিভাগের কেন্দ্র"
+      },
+      "priceRangeBdt": {
+        "min": 900,
+        "max": 2200
+      },
+      "media": {
+        "url": "/images/seed/khulna-honey.svg",
+        "alt": {
+          "en": "Amber glass jar of raw Sundarbans mangrove honey with wooden dipper",
+          "bn": "কাচের জারে সুন্দরবনের খাঁটি প্রাকৃতিক মধু"
+        },
+        "credit": "64 Places Editorial Team",
+        "license": "own",
+        "width": 1200,
+        "height": 900
+      },
+      "updatedAt": "2026-12-15",
+      "searchAliases": ["sundarbans honey", "mawali", "সুন্দরবনের মধু"]
+    }
+  ],
+  "routes": [
+    {
+      "id": "dhaka-to-khulna-train",
+      "districtSlug": "khulna",
+      "origin": "dhaka",
+      "summaryMode": "train",
+      "easiestBadge": true,
+      "totalDistanceKm": 212,
+      "totalDurationMin": {
+        "min": 210,
+        "max": 270
+      },
+      "totalFareBdt": {
+        "min": 445,
+        "max": 1450
+      },
+      "tips": {
+        "en": "Jahanabad Express crosses the Padma Bridge rail link directly from Kamalapur to Khulna in ~3.5–4.5 hours—dramatically faster than the old northern detour.",
+        "bn": "পদ্মা সেতু রেল সংযোগ হয়ে জাহানাবাদ এক্সপ্রেস কমলাপুর থেকে মাত্র ৩.৫–৪.৫ ঘণ্টায় খুলনা পৌঁছায়।"
+      },
+      "bookingLinks": [
+        {
+          "label": {
+            "en": "Bangladesh Railway e-Ticket",
+            "bn": "বাংলাদেশ রেলওয়ে ই-টিকিট"
+          },
+          "url": "https://eticket.railway.gov.bd/"
+        }
+      ],
+      "legs": [
+        {
+          "mode": "train",
+          "fromHub": {
+            "en": "Kamalapur Railway Station, Dhaka",
+            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+          },
+          "toHub": {
+            "en": "Khulna Railway Station",
+            "bn": "খুলনা রেলওয়ে স্টেশন"
+          },
+          "operators": ["Jahanabad Express", "Sundarban Express", "Chitra Express"],
+          "durationMin": {
+            "min": 210,
+            "max": 270
+          },
+          "fareBdt": {
+            "min": 445,
+            "max": 1450
+          }
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "searchAliases": ["jahanabad express", "dhaka khulna train", "জাহানাবাদ এক্সপ্রেস"]
+    },
+    {
+      "id": "dhaka-to-khulna-air-multi",
+      "districtSlug": "khulna",
+      "origin": "dhaka",
+      "summaryMode": "multi",
+      "easiestBadge": false,
+      "totalDistanceKm": 256,
+      "totalDurationMin": {
+        "min": 150,
+        "max": 195
+      },
+      "totalFareBdt": {
+        "min": 4500,
+        "max": 10200
+      },
+      "legs": [
+        {
+          "mode": "air",
+          "fromHub": {
+            "en": "Hazrat Shahjalal International Airport (HSIA), Dhaka",
+            "bn": "হযরত শাহজালাল আন্তর্জাতিক বিমানবন্দর (এইচএসআইএ), ঢাকা"
+          },
+          "toHub": {
+            "en": "Jashore Airport (JSR)",
+            "bn": "যশোর বিমানবন্দর (জেএসআর)"
+          },
+          "operators": ["Biman Bangladesh Airlines", "US-Bangla Airlines", "Novoair"],
+          "durationMin": {
+            "min": 40,
+            "max": 50
+          },
+          "fareBdt": {
+            "min": 4100,
+            "max": 9000
+          }
+        },
+        {
+          "mode": "bus",
+          "fromHub": {
+            "en": "Jashore Airport Shuttle",
+            "bn": "যশোর বিমানবন্দর"
+          },
+          "toHub": {
+            "en": "Khulna Jailkhana / Shib Bari",
+            "bn": "খুলনা শিববাড়ি / জেলখানা ঘাট"
+          },
+          "operators": ["Airline Shuttle / Reserved Car"],
+          "durationMin": {
+            "min": 110,
+            "max": 145
+          },
+          "fareBdt": {
+            "min": 400,
+            "max": 1200
+          }
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "searchAliases": ["dhaka khulna flight", "jashore airport khulna"]
+    }
+  ],
+  "stays": [
+    {
+      "id": "khulna-city-inn",
+      "districtSlug": "khulna",
+      "name": {
+        "en": "City Inn Khulna",
+        "bn": "সিটি ইন খুলনা"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "KDA Avenue, Moylapota",
+        "bn": "কেডিএ এভিনিউ, ময়লাপোতা"
+      },
+      "priceBandBdt": {
+        "min": 4500,
+        "max": 9500
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-15",
+      "searchAliases": ["city inn khulna"]
+    },
+    {
+      "id": "khulna-tiger-garden",
+      "districtSlug": "khulna",
+      "name": {
+        "en": "Hotel Tiger Garden International",
+        "bn": "হোটেল টাইগার গার্ডেন ইন্টারন্যাশনাল"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Shib Bari Circle, Khulna",
+        "bn": "শিববাড়ি মোড়, খুলনা"
+      },
+      "priceBandBdt": {
+        "min": 4000,
+        "max": 8500
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-15",
+      "searchAliases": ["tiger garden khulna"]
+    }
+  ],
+  "heritages": [
+    {
+      "slug": "sundarbans-unesco-heritage",
+      "districtSlug": "khulna",
+      "name": {
+        "en": "The Sundarbans (Natural World Heritage)",
+        "bn": "সুন্দরবন (প্রাকৃতিক বিশ্ব ঐতিহ্য)"
+      },
+      "heritageType": "unesco",
+      "summary": {
+        "en": "UNESCO Natural World Heritage Site (1997) protecting Bengal's largest estuarine mangrove ecosystem.",
+        "bn": "১৯৯৭ সালে ইউনেস্কো কর্তৃক বিশ্ব প্রাকৃতিক ঐতিহ্য ঘোষিত বৃহত্তম ম্যানগ্রোভ বন।"
+      },
+      "unescoFlag": true,
+      "coordinates": {
+        "lat": 21.9497,
+        "lng": 89.1833
+      },
+      "updatedAt": "2026-12-15",
+      "searchAliases": ["sundarbans unesco"]
+    }
+  ],
+  "itineraries": [
+    {
+      "slug": "khulna-3-day-sundarbans",
+      "districtSlug": "khulna",
+      "title": {
+        "en": "3-Day Khulna & Sundarbans Cruise",
+        "bn": "খুলনা ও সুন্দরবনে ৩ দিনের ভ্রমণ"
+      },
+      "durationDays": 3,
+      "summary": {
+        "en": "Pair an afternoon of Khulna chui jhal with a licensed mangrove vessel voyage.",
+        "bn": "খুলনার চুইঝাল ও নিবন্ধিত জাহাজে সুন্দরবন ভ্রমণের ৩ দিনের পরিকল্পনা।"
+      },
+      "days": [
+        {
+          "dayNumber": 1,
+          "title": {
+            "en": "Arrival & Rupsha Dusk",
+            "bn": "খুলনা আগমন ও রূপসা"
+          },
+          "placeSlugs": ["rupsha-riverfront-bridge", "dakshin-dihi-tagore-house"],
+          "summary": {
+            "en": "Morning train via Padma Bridge, afternoon chui jhal, sunset by Rupsha.",
+            "bn": "সকালে ট্রেনে পৌঁছে চুইঝাল ও বিকালে রূপসা ভ্রমণ।"
+          }
+        },
+        {
+          "dayNumber": 2,
+          "title": {
+            "en": "Sundarbans Channels",
+            "bn": "সুন্দরবন নৌভ্রমণ"
+          },
+          "placeSlugs": ["the-sundarbans-mangrove-forest"],
+          "summary": {
+            "en": "Board registered Forest Dept-permitted vessel into deep mangrove creeks.",
+            "bn": "বন বিভাগের অনুমতিপ্রাপ্ত জাহাজে সুন্দরবনের গহিনে যাত্রা।"
+          }
+        }
+      ],
+      "updatedAt": "2026-12-15",
+      "searchAliases": ["sundarbans 3 day"]
+    }
+  ]
+}

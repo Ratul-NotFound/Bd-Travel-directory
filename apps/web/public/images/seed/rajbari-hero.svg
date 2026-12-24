@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1067" width="1600" height="1067" role="img" aria-label="Rajbari">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="hsl(188 42% 91%)"/>
+      <stop offset="100%" stop-color="hsl(40 33% 95%)"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1067" fill="url(#bg)"/>
+  <g stroke="hsl(188 64% 25%)" stroke-opacity="0.08" stroke-width="1.5" fill="none">
+    <path d="M0,213 Q560,128 1120,256 T1600,192"/>
+    <path d="M0,363 Q480,288 1040,405 T1600,341"/>
+  </g>
+  <circle cx="1240" cy="255" r="88" fill="hsl(37 78% 36%)" opacity="0.25"/>
+  <path d="M0,610 Q340,560 680,620 T1360,595 L1600,610 L1600,1067 L0,1067 Z" fill="hsl(188 48% 42%)" opacity="0.22"/>
+  <path d="M0,715 Q400,660 800,730 T1600,695 L1600,1067 L0,1067 Z" fill="hsl(188 64% 25%)" opacity="0.32"/>
+  <path d="M0,835 Q380,790 760,845 T1600,820 L1600,1067 L0,1067 Z" fill="hsl(188 64% 25%)" opacity="0.48"/>
+  <rect x="96" y="704" width="896" height="267" rx="19" fill="hsl(42 40% 99% / 0.92)" stroke="hsl(188 64% 25%)" stroke-opacity="0.18" stroke-width="2"/>
+  <rect x="124" y="730" width="64" height="4" rx="2" fill="hsl(37 78% 36%)"/>
+  <text x="124" y="773" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="600" letter-spacing="2.2" fill="hsl(188 64% 25%)">DHAKA DIVISION · DISTRICT PREVIEW</text>
+  <text x="124" y="843" font-family="Georgia, serif" font-size="58" font-weight="700" fill="hsl(204 28% 14%)">Rajbari</text>
+  <text x="124" y="899" font-family="system-ui, sans-serif" font-size="35" font-weight="500" fill="hsl(204 16% 36%)">রাজবাড়ী</text>
+  <text x="124" y="944" font-family="ui-monospace, monospace" font-size="22" fill="hsl(188 64% 25%)">23.7574° N, 89.6445° E · 136 km from Dhaka</text>
+</svg>

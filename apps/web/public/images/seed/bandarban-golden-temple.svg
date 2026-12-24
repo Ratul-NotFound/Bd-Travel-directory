@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1067" width="1600" height="1067" role="img" aria-label="Buddha Dhatu Jadi (Golden Temple)">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="hsl(28 40% 91%)"/>
+      <stop offset="100%" stop-color="hsl(40 33% 95%)"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1067" fill="url(#bg)"/>
+  <g stroke="hsl(16 58% 36%)" stroke-opacity="0.08" stroke-width="1.5" fill="none">
+    <path d="M0,213 Q560,128 1120,256 T1600,192"/>
+    <path d="M0,363 Q480,288 1040,405 T1600,341"/>
+  </g>
+  <circle cx="1230" cy="250" r="78" fill="hsl(37 64% 38%)" opacity="0.24"/>
+  <path d="M920,740 L920,520 Q1020,380 1120,520 Q1220,330 1320,520 Q1420,380 1520,520 L1520,740 Z" fill="hsl(16 58% 36%)" opacity="0.22"/>
+  <path d="M0,740 L1600,740 L1600,1067 L0,1067 Z" fill="hsl(16 58% 36%)" opacity="0.28"/>
+  <rect x="980" y="560" width="56" height="180" rx="28" fill="hsl(16 58% 36%)" opacity="0.34"/>
+  <rect x="1192" y="510" width="74" height="230" rx="37" fill="hsl(16 58% 36%)" opacity="0.34"/>
+  <rect x="1408" y="560" width="56" height="180" rx="28" fill="hsl(16 58% 36%)" opacity="0.34"/>
+  <rect x="96" y="704" width="896" height="267" rx="19" fill="hsl(42 40% 99% / 0.92)" stroke="hsl(16 58% 36%)" stroke-opacity="0.18" stroke-width="2"/>
+  <rect x="124" y="730" width="64" height="4" rx="2" fill="hsl(188 64% 25%)"/>
+  <text x="124" y="773" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="600" letter-spacing="2.2" fill="hsl(16 58% 36%)">BANDARBAN · RELIGIOUS</text>
+  <text x="124" y="843" font-family="Georgia, serif" font-size="58" font-weight="700" fill="hsl(204 28% 14%)">Buddha Dhatu Jadi (Golden Temple)</text>
+  <text x="124" y="899" font-family="system-ui, sans-serif" font-size="35" font-weight="500" fill="hsl(204 16% 36%)">বুদ্ধ ধাতু জাদি (স্বর্ণমন্দির)</text>
+  <text x="124" y="944" font-family="ui-monospace, monospace" font-size="22" fill="hsl(16 58% 36%)">22.1774° N, 92.1999° E</text>
+</svg>

@@ -1,0 +1,54 @@
+{
+  "district": {
+    "slug": "brahmanbaria",
+    "name": {
+      "en": "Brahmanbaria",
+      "bn": "ব্রাহ্মণবাড়িয়া"
+    },
+    "division": "chattogram",
+    "tier": "preview",
+    "tagline": {
+      "en": "Classical music heritage on the Titas River and home of Chhanamukhi sweets",
+      "bn": "তিতাস নদীর তীরে সুরের জনপদ ও ছানামুখী মিষ্টির ঐতিহ্যবাহী জেলা"
+    },
+    "knownFor": [
+      {
+        "en": "Titas River cultural heritage",
+        "bn": "তিতাস নদীর ঐতিহ্য"
+      },
+      {
+        "en": "Arifail & Kharampur shrines",
+        "bn": "আরিফাইল ও খরমপুর মাজার"
+      },
+      {
+        "en": "Chhanamukhi & tarka sweets",
+        "bn": "ব্রাহ্মণবাড়িয়ার ছানামুখী"
+      }
+    ],
+    "distanceFromDhakaKm": 108,
+    "coordinates": {
+      "lat": 23.9608,
+      "lng": 91.1115
+    },
+    "heroMedia": {
+      "url": "/images/seed/brahmanbaria-hero.svg",
+      "alt": {
+        "en": "Editorial vector vista representing Brahmanbaria district in chattogram division",
+        "bn": "চট্টগ্রাম বিভাগের ব্রাহ্মণবাড়িয়া জেলার দৃশ্যপট"
+      },
+      "credit": "64 Places Editorial Team",
+      "license": "own",
+      "width": 1600,
+      "height": 1067
+    },
+    "bestMonths": [10, 11, 12, 1, 2],
+    "nearbyDistrictSlugs": ["narsingdi", "kishoreganj", "habiganj", "comilla"],
+    "updatedAt": "2026-12-15",
+    "searchAliases": ["brahmanbaria", "bbaria", "ব্রাহ্মণবাড়িয়া", "chhanamukhi", "titas"]
+  },
+  "places": [],
+  "foods": [],
+  "products": [],
+  "routes": [],
+  "stays": []
+}

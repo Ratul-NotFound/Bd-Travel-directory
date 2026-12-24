@@ -1,0 +1,54 @@
+{
+  "district": {
+    "slug": "lakshmipur",
+    "name": {
+      "en": "Lakshmipur",
+      "bn": "লক্ষ্মীপুর"
+    },
+    "division": "chattogram",
+    "tier": "preview",
+    "tagline": {
+      "en": "Meghna riverfront orchards of betel nut, coconut, and historic Dalal Bazar",
+      "bn": "সুপারি ও নারিকেল বাগানে ঘেরা মেঘনাপাড়ের শান্ত জেলা লক্ষ্মীপুর"
+    },
+    "knownFor": [
+      {
+        "en": "Meghna Matir Hat riverfront",
+        "bn": "মতিরহাট মেঘনা তীর"
+      },
+      {
+        "en": "Dalal Bazar Zamindar House",
+        "bn": "দালাল বাজার জমিদার বাড়ি"
+      },
+      {
+        "en": "Soybean & betel-nut groves",
+        "bn": "সুপারি ও নারিকেল বাগান"
+      }
+    ],
+    "distanceFromDhakaKm": 138,
+    "coordinates": {
+      "lat": 22.9447,
+      "lng": 90.8282
+    },
+    "heroMedia": {
+      "url": "/images/seed/lakshmipur-hero.svg",
+      "alt": {
+        "en": "Editorial vector vista representing Lakshmipur district in chattogram division",
+        "bn": "চট্টগ্রাম বিভাগের লক্ষ্মীপুর জেলার দৃশ্যপট"
+      },
+      "credit": "64 Places Editorial Team",
+      "license": "own",
+      "width": 1600,
+      "height": 1067
+    },
+    "bestMonths": [10, 11, 12, 1, 2],
+    "nearbyDistrictSlugs": ["chandpur", "noakhali", "bhola"],
+    "updatedAt": "2026-12-15",
+    "searchAliases": ["lakshmipur", "laxmipur", "লক্ষ্মীপুর", "matir hat"]
+  },
+  "places": [],
+  "foods": [],
+  "products": [],
+  "routes": [],
+  "stays": []
+}

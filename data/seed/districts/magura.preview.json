@@ -1,0 +1,54 @@
+{
+  "district": {
+    "slug": "magura",
+    "name": {
+      "en": "Magura",
+      "bn": "মাগুরা"
+    },
+    "division": "khulna",
+    "tier": "preview",
+    "tagline": {
+      "en": "Quiet agricultural district between Nabaganga and Gorai known for Raja Sitaram ruins",
+      "bn": "নবগঙ্গা ও গড়াই তীরের শান্ত জনপদ ও রাজা সীতারামের ঐতিহাসিক স্থাপনা"
+    },
+    "knownFor": [
+      {
+        "en": "Raja Sitaram Ray's Palace",
+        "bn": "রাজা সীতারাম রায়ের বাড়ি"
+      },
+      {
+        "en": "Katyayani Puja autumn fair",
+        "bn": "কাত্যায়নী পূজা উৎসব"
+      },
+      {
+        "en": "Nabaganga riverbanks",
+        "bn": "নবগঙ্গা নদী"
+      }
+    ],
+    "distanceFromDhakaKm": 156,
+    "coordinates": {
+      "lat": 23.4873,
+      "lng": 89.4199
+    },
+    "heroMedia": {
+      "url": "/images/seed/magura-hero.svg",
+      "alt": {
+        "en": "Editorial vector vista representing Magura district in khulna division",
+        "bn": "খুলনা বিভাগের মাগুরা জেলার দৃশ্যপট"
+      },
+      "credit": "64 Places Editorial Team",
+      "license": "own",
+      "width": 1600,
+      "height": 1067
+    },
+    "bestMonths": [10, 11, 12, 1, 2],
+    "nearbyDistrictSlugs": ["jhenaidah", "faridpur", "narail", "jashore"],
+    "updatedAt": "2026-12-15",
+    "searchAliases": ["magura", "মাগুরা", "sitaram"]
+  },
+  "places": [],
+  "foods": [],
+  "products": [],
+  "routes": [],
+  "stays": []
+}

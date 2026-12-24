@@ -1,0 +1,54 @@
+{
+  "district": {
+    "slug": "gazipur",
+    "name": {
+      "en": "Gazipur",
+      "bn": "গাজীপুর"
+    },
+    "division": "dhaka",
+    "tier": "preview",
+    "tagline": {
+      "en": "Sal forest retreats, Nuhash Palli, and Bhawal heritage north of Dhaka",
+      "bn": "ভাওয়াল শালবন, নুহাশ পল্লী ও ঢাকার উত্তরের সবুজ অবকাশকেন্দ্র"
+    },
+    "knownFor": [
+      {
+        "en": "Bhawal National Park sal woods",
+        "bn": "ভাওয়াল জাতীয় উদ্যান"
+      },
+      {
+        "en": "Nuhash Palli (Humayun Ahmed)",
+        "bn": "নুহাশ পল্লী"
+      },
+      {
+        "en": "Bhawal & Turag river resorts",
+        "bn": "তুরাগ ও শালবনের রিসোর্ট"
+      }
+    ],
+    "distanceFromDhakaKm": 36,
+    "coordinates": {
+      "lat": 23.9999,
+      "lng": 90.4203
+    },
+    "heroMedia": {
+      "url": "/images/seed/gazipur-hero.svg",
+      "alt": {
+        "en": "Editorial vector vista representing Gazipur district in dhaka division",
+        "bn": "ঢাকা বিভাগের গাজীপুর জেলার দৃশ্যপট"
+      },
+      "credit": "64 Places Editorial Team",
+      "license": "own",
+      "width": 1600,
+      "height": 1067
+    },
+    "bestMonths": [10, 11, 12, 1, 2, 3],
+    "nearbyDistrictSlugs": ["dhaka", "tangail", "narsingdi", "kishoreganj"],
+    "updatedAt": "2026-12-15",
+    "searchAliases": ["gazipur", "গাজীপুর", "bhawal", "nuhash palli"]
+  },
+  "places": [],
+  "foods": [],
+  "products": [],
+  "routes": [],
+  "stays": []
+}

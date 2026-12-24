@@ -1,0 +1,74 @@
+{
+  "district": {
+    "slug": "satkhira",
+    "name": {
+      "en": "Satkhira",
+      "bn": "সাতক্ষীরা"
+    },
+    "division": "khulna",
+    "tier": "preview",
+    "tagline": {
+      "en": "Western Sundarbans edge (Munshiganj/Kalagachhia), Himsagar mangoes, and clay kilns",
+      "bn": "পশ্চিম সুন্দরবনের প্রবেশদ্বার, হিমসাগর আম ও কলাগাছিয়া ইকো-ট্যুরিজমের জেলা"
+    },
+    "knownFor": [
+      {
+        "en": "Sundarbans West (Kalagachhia)",
+        "bn": "সুন্দরবন পশ্চিম (কলাগাছিয়া)"
+      },
+      {
+        "en": "Himsagar mangoes",
+        "bn": "সাতক্ষীরার হিমসাগর আম"
+      },
+      {
+        "en": "Sunderbans bagda & honey",
+        "bn": "চিংড়ি ও প্রাকৃতিক মধু"
+      }
+    ],
+    "distanceFromDhakaKm": 262,
+    "coordinates": {
+      "lat": 22.7185,
+      "lng": 89.0705
+    },
+    "heroMedia": {
+      "url": "/images/seed/satkhira-hero.svg",
+      "alt": {
+        "en": "Editorial vector vista representing Satkhira district in khulna division",
+        "bn": "খুলনা বিভাগের সাতক্ষীরা জেলার দৃশ্যপট"
+      },
+      "credit": "64 Places Editorial Team",
+      "license": "own",
+      "width": 1600,
+      "height": 1067
+    },
+    "bestMonths": [11, 12, 1, 2, 5, 6],
+    "foreignVisitorInfo": {
+      "permitRequired": true,
+      "permitDetails": {
+        "en": "Satkhira town requires no permit. Entering Sundarbans West Range (Munshiganj, Burigoalini, Kalagachhia, or Dobeki) requires a Bangladesh Forest Department permit, foreign-visitor tariff payment, and licensed vessel/guide (closed June 1 – August 31 annually for breeding).",
+        "bn": "সাতক্ষীরা শহরে পারমিট লাগে না; তবে মুন্সিগঞ্জ-বুড়িগোয়ালিনী হয়ে পশ্চিম সুন্দরবন (কলাগাছিয়া/দোবেকি) প্রবেশে বন বিভাগের অনুমতি ও বিদেশি ফি বাধ্যতামূলক (১ জুন – ৩১ আগস্ট বন্ধ)।"
+      },
+      "atmAndCashNote": {
+        "en": "Use ATMs in Satkhira town before heading south toward Shyamnagar and Munshiganj.",
+        "bn": "শ্যামনগর ও মুন্সিগঞ্জ যাওয়ার আগে সাতক্ষীরা শহর থেকে নগদ টাকা তুলে নিন।"
+      },
+      "networkCoverage": {
+        "en": "Reliable 4G in Satkhira; weak/absent inside deep Sundarbans West channels.",
+        "bn": "শহরে ৪জি থাকলেও সুন্দরবনের গহিনে নেটওয়ার্ক থাকে না।"
+      },
+      "etiquetteAndSafety": {
+        "en": "Never wander past Forest Dept walkways without an armed forest guard.",
+        "bn": "বনরক্ষী ছাড়া নির্ধারিত ট্রেইলের বাইরে যাবেন না।"
+      },
+      "touristPoliceContact": "+8801320222222 (Emergency: 999)"
+    },
+    "nearbyDistrictSlugs": ["khulna", "jashore"],
+    "updatedAt": "2026-12-15",
+    "searchAliases": ["satkhira", "সাতক্ষীরা", "kalagachhia", "himsagar", "sundarbans"]
+  },
+  "places": [],
+  "foods": [],
+  "products": [],
+  "routes": [],
+  "stays": []
+}

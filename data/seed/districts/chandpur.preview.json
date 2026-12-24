@@ -1,0 +1,93 @@
+{
+  "district": {
+    "slug": "chandpur",
+    "name": {
+      "en": "Chandpur",
+      "bn": "চাঁদপুর"
+    },
+    "division": "chattogram",
+    "tier": "preview",
+    "tagline": {
+      "en": "Three-river confluence (Padma–Meghna–Dakatia) celebrated as Bangladesh's Ilish capital",
+      "bn": "পদ্মা-মেঘনা-ডাকাতিয়ার মোহনা ও ইলিশের বাড়ি খ্যাত নদীবন্দর"
+    },
+    "knownFor": [
+      {
+        "en": "Boro Station Molhead confluence",
+        "bn": "বড় স্টেশন মোলহেড তিন নদীর মোহনা"
+      },
+      {
+        "en": "Fresh Padma-Meghna Ilish (GI)",
+        "bn": "চাঁদপুরের ইলিশ (জিআই)"
+      },
+      {
+        "en": "Rupsha & Lohagarh zamindar sites",
+        "bn": "লোহাগড় মঠ ও ঐতিহ্য"
+      }
+    ],
+    "distanceFromDhakaKm": 112,
+    "coordinates": {
+      "lat": 23.2333,
+      "lng": 90.6713
+    },
+    "heroMedia": {
+      "url": "/images/seed/chandpur-hero.svg",
+      "alt": {
+        "en": "Editorial vector vista representing Chandpur district in chattogram division",
+        "bn": "চট্টগ্রাম বিভাগের চাঁদপুর জেলার দৃশ্যপট"
+      },
+      "credit": "64 Places Editorial Team",
+      "license": "own",
+      "width": 1600,
+      "height": 1067
+    },
+    "bestMonths": [8, 9, 10, 11, 12],
+    "nearbyDistrictSlugs": ["comilla", "lakshmipur", "shariatpur", "munshiganj"],
+    "updatedAt": "2026-12-15",
+    "searchAliases": ["chandpur", "চাঁদপুর", "ilish", "hilsa", "molhead"]
+  },
+  "places": [],
+  "foods": [],
+  "products": [
+    {
+      "slug": "bangladesh-hilsa-ilish",
+      "districtSlug": "chandpur",
+      "name": {
+        "en": "Bangladesh Hilsa (Ilish)",
+        "bn": "বাংলাদেশের ইলিশ"
+      },
+      "giCertified": true,
+      "giRegistrationNote": {
+        "en": "Certified by DPDT Bangladesh on August 17, 2017 as the country's second Geographical Indication (GI) product.",
+        "bn": "২০১৭ সালের ১৭ আগস্ট বাংলাদেশ ডিপিডিটি কর্তৃক দ্বিতীয় জিআই পণ্য হিসেবে নিবন্ধিত।"
+      },
+      "craftStory": {
+        "en": "Silver anadromous river fish thriving along the fresh Padma–Meghna confluence, prized for rich aroma and delicate flavor.",
+        "bn": "পদ্মা-মেঘনার মোহনায় ধরা রূপালী ইলিশ স্বাদ ও গন্ধের জন্য বাঙালির খাদ্যসংস্কৃতির প্রতীক।"
+      },
+      "whereToBuy": {
+        "en": "Chandpur Boro Station Fish Ghat",
+        "bn": "চাঁদপুর বড় স্টেশন মাছঘাট"
+      },
+      "priceRangeBdt": {
+        "min": 1100,
+        "max": 2600
+      },
+      "media": {
+        "url": "/images/seed/chandpur-bangladesh-hilsa-ilish.svg",
+        "alt": {
+          "en": "Bangladesh Hilsa (Ilish) craft or specialty from chandpur",
+          "bn": "বাংলাদেশের ইলিশ"
+        },
+        "credit": "64 Places Editorial Team",
+        "license": "own",
+        "width": 1200,
+        "height": 900
+      },
+      "updatedAt": "2026-12-15",
+      "searchAliases": ["ilish", "hilsa", "ইলিশ", "chandpur ilish"]
+    }
+  ],
+  "routes": [],
+  "stays": []
+}

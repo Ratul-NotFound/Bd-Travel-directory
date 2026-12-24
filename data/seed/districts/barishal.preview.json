@@ -1,0 +1,54 @@
+{
+  "district": {
+    "slug": "barishal",
+    "name": {
+      "en": "Barishal",
+      "bn": "বরিশাল"
+    },
+    "division": "barishal",
+    "tier": "preview",
+    "tagline": {
+      "en": "Venice of Bengal crisscrossed by Kirtankhola launches, Guthia Mosque, and floating orchards",
+      "bn": "কীর্তনখোলা নদীর শহর, গুঠিয়া মসজিদ ও বাংলার ভেনিস খ্যাত বরিশাল"
+    },
+    "knownFor": [
+      {
+        "en": "Guthia Baitul Aman Mosque",
+        "bn": "গুঠিয়া মসজিদ"
+      },
+      {
+        "en": "Durga Sagar pond",
+        "bn": "দুর্গাসাগর দিঘি"
+      },
+      {
+        "en": "Sadarghat to Barishal overnight launch",
+        "bn": "রাতের লঞ্চ ভ্রমণ"
+      }
+    ],
+    "distanceFromDhakaKm": 178,
+    "coordinates": {
+      "lat": 22.701,
+      "lng": 90.3535
+    },
+    "heroMedia": {
+      "url": "/images/seed/barishal-hero.svg",
+      "alt": {
+        "en": "Editorial vector vista representing Barishal district in barishal division",
+        "bn": "বরিশাল বিভাগের বরিশাল জেলার দৃশ্যপট"
+      },
+      "credit": "64 Places Editorial Team",
+      "license": "own",
+      "width": 1600,
+      "height": 1067
+    },
+    "bestMonths": [10, 11, 12, 1, 2, 8],
+    "nearbyDistrictSlugs": ["jhalokathi", "pirojpur", "patuakhali", "bhola", "madaripur"],
+    "updatedAt": "2026-12-15",
+    "searchAliases": ["barishal", "barisal", "বরিশাল", "guthia", "kirtankhola"]
+  },
+  "places": [],
+  "foods": [],
+  "products": [],
+  "routes": [],
+  "stays": []
+}

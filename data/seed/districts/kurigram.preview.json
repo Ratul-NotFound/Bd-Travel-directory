@@ -1,0 +1,54 @@
+{
+  "district": {
+    "slug": "kurigram",
+    "name": {
+      "en": "Kurigram",
+      "bn": "কুড়িগ্রাম"
+    },
+    "division": "rangpur",
+    "tier": "preview",
+    "tagline": {
+      "en": "Chilmari historical port on the wide Brahmaputra and Bhawaiya folk melodies",
+      "bn": "চিলমারী বন্দর, ব্রহ্মপুত্রের বিস্তীর্ণ চর ও ভাওয়াইয়া গানের জেলা"
+    },
+    "knownFor": [
+      {
+        "en": "Chilmari river port",
+        "bn": "চিলমারী বন্দর"
+      },
+      {
+        "en": "Dharla Bridge sunset",
+        "bn": "ধরলা সেতু"
+      },
+      {
+        "en": "Ulipur & Chandamari Mosque",
+        "bn": "চাঁদামারী মসজিদ"
+      }
+    ],
+    "distanceFromDhakaKm": 325,
+    "coordinates": {
+      "lat": 25.8072,
+      "lng": 89.6295
+    },
+    "heroMedia": {
+      "url": "/images/seed/kurigram-hero.svg",
+      "alt": {
+        "en": "Editorial vector vista representing Kurigram district in rangpur division",
+        "bn": "রংপুর বিভাগের কুড়িগ্রাম জেলার দৃশ্যপট"
+      },
+      "credit": "64 Places Editorial Team",
+      "license": "own",
+      "width": 1600,
+      "height": 1067
+    },
+    "bestMonths": [11, 12, 1, 2],
+    "nearbyDistrictSlugs": ["lalmonirhat", "rangpur", "gaibandha"],
+    "updatedAt": "2026-12-15",
+    "searchAliases": ["kurigram", "কুড়িগ্রাম", "chilmari", "bhawaiya"]
+  },
+  "places": [],
+  "foods": [],
+  "products": [],
+  "routes": [],
+  "stays": []
+}

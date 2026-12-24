@@ -1,0 +1,54 @@
+{
+  "district": {
+    "slug": "barguna",
+    "name": {
+      "en": "Barguna",
+      "bn": "বরগুনা"
+    },
+    "division": "barishal",
+    "tier": "preview",
+    "tagline": {
+      "en": "Harinaghat mangroves, Bibichini Mosque, and southern Payra–Bishkhali estuaries",
+      "bn": "হরিণঘাটা ইকোপার্ক, বিবিচিনি মসজিদ ও পায়রা-বিষখালী মোহনার উপকূলীয় জেলা"
+    },
+    "knownFor": [
+      {
+        "en": "Haringhata mangrove boardwalk",
+        "bn": "হরিণঘাটা বন ও সৈকত"
+      },
+      {
+        "en": "Bibichini Shahi Mosque",
+        "bn": "বিবিচিনি শাহী মসজিদ"
+      },
+      {
+        "en": "Sonakata coastal shore",
+        "bn": "সোনাকাটা সৈকত"
+      }
+    ],
+    "distanceFromDhakaKm": 248,
+    "coordinates": {
+      "lat": 22.1592,
+      "lng": 90.1256
+    },
+    "heroMedia": {
+      "url": "/images/seed/barguna-hero.svg",
+      "alt": {
+        "en": "Editorial vector vista representing Barguna district in barishal division",
+        "bn": "বরিশাল বিভাগের বরগুনা জেলার দৃশ্যপট"
+      },
+      "credit": "64 Places Editorial Team",
+      "license": "own",
+      "width": 1600,
+      "height": 1067
+    },
+    "bestMonths": [11, 12, 1, 2, 3],
+    "nearbyDistrictSlugs": ["patuakhali", "pirojpur", "jhalokathi"],
+    "updatedAt": "2026-12-15",
+    "searchAliases": ["barguna", "বরগুনা", "haringhata", "bibichini"]
+  },
+  "places": [],
+  "foods": [],
+  "products": [],
+  "routes": [],
+  "stays": []
+}

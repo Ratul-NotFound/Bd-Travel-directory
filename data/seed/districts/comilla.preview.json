@@ -1,0 +1,93 @@
+{
+  "district": {
+    "slug": "comilla",
+    "name": {
+      "en": "Cumilla",
+      "bn": "কুমিল্লা"
+    },
+    "division": "chattogram",
+    "tier": "preview",
+    "tagline": {
+      "en": "Mainamati Buddhist ruins, GI-certified Rasmalai, and hand-spun Khadi textiles",
+      "bn": "ময়নামতি শালবন বিহার, জিআই স্বীকৃত রসমালাই ও খাদি কাপড়ের জনপদ"
+    },
+    "knownFor": [
+      {
+        "en": "Shalban Vihara (Mainamati)",
+        "bn": "শালবন বৌদ্ধ বিহার (ময়নামতি)"
+      },
+      {
+        "en": "Cumilla Rasmalai (GI)",
+        "bn": "কুমিল্লার রসমালাই (জিআই)"
+      },
+      {
+        "en": "Handloom Khadi cotton",
+        "bn": "কুমিল্লার খাদি কাপড়"
+      }
+    ],
+    "distanceFromDhakaKm": 97,
+    "coordinates": {
+      "lat": 23.4607,
+      "lng": 91.1809
+    },
+    "heroMedia": {
+      "url": "/images/seed/comilla-hero.svg",
+      "alt": {
+        "en": "Editorial vector vista representing Cumilla district in chattogram division",
+        "bn": "চট্টগ্রাম বিভাগের কুমিল্লা জেলার দৃশ্যপট"
+      },
+      "credit": "64 Places Editorial Team",
+      "license": "own",
+      "width": 1600,
+      "height": 1067
+    },
+    "bestMonths": [10, 11, 12, 1, 2, 3],
+    "nearbyDistrictSlugs": ["brahmanbaria", "chandpur", "feni", "narayanganj"],
+    "updatedAt": "2026-12-15",
+    "searchAliases": ["comilla", "cumilla", "কুমিল্লা", "rasmalai", "mainamati", "khadi"]
+  },
+  "places": [],
+  "foods": [],
+  "products": [
+    {
+      "slug": "cumilla-rasmalai",
+      "districtSlug": "comilla",
+      "name": {
+        "en": "Cumilla Rasmalai",
+        "bn": "কুমিল্লার রসমালাই"
+      },
+      "giCertified": true,
+      "giRegistrationNote": {
+        "en": "Certified by DPDT Bangladesh as a registered Geographical Indication (GI) heritage sweet.",
+        "bn": "বাংলাদেশ ডিপিডিটি কর্তৃক জিআই পণ্য হিসেবে নিবন্ধিত ঐতিহ্যবাহী রসমালাই।"
+      },
+      "craftStory": {
+        "en": "Tiny hand-rolled chhana spheres poached in velvety reduced milk scented lightly with cardamom.",
+        "bn": "খাঁটি ছানা ও ঘন ক্ষীরে তৈরি কুমিল্লার শতবর্ষী জনপ্রিয় মিষ্টি রসমালাই।"
+      },
+      "whereToBuy": {
+        "en": "Matri Bhandar, Monoharpur, Cumilla",
+        "bn": "মাতৃভাণ্ডার, মনোহরপুর, কুমিল্লা"
+      },
+      "priceRangeBdt": {
+        "min": 300,
+        "max": 480
+      },
+      "media": {
+        "url": "/images/seed/comilla-cumilla-rasmalai.svg",
+        "alt": {
+          "en": "Cumilla Rasmalai craft or specialty from comilla",
+          "bn": "কুমিল্লার রসমালাই"
+        },
+        "credit": "64 Places Editorial Team",
+        "license": "own",
+        "width": 1200,
+        "height": 900
+      },
+      "updatedAt": "2026-12-15",
+      "searchAliases": ["rasmalai", "রসমালাই", "matri bhandar"]
+    }
+  ],
+  "routes": [],
+  "stays": []
+}

@@ -1,0 +1,54 @@
+{
+  "district": {
+    "slug": "sunamganj",
+    "name": {
+      "en": "Sunamganj",
+      "bn": "সুনামগঞ্জ"
+    },
+    "division": "sylhet",
+    "tier": "preview",
+    "tagline": {
+      "en": "Ramsar-listed Tanguar Haor houseboats, Jadukata River sands, and Niladri cliffs",
+      "bn": "টাঙ্গুয়ার হাওর, নীলাদ্রি লেক, যাদুকাটা নদী ও হাছন রাজার গানের জেলা"
+    },
+    "knownFor": [
+      {
+        "en": "Tanguar Haor Ramsar wetland",
+        "bn": "টাঙ্গুয়ার হাওর"
+      },
+      {
+        "en": "Niladri Lake & Shimul Bagan",
+        "bn": "নীলাদ্রি লেক ও শিমুল বাগান"
+      },
+      {
+        "en": "Hason Raja Museum",
+        "bn": "হাছন রাজা জাদুঘর"
+      }
+    ],
+    "distanceFromDhakaKm": 312,
+    "coordinates": {
+      "lat": 25.0658,
+      "lng": 91.395
+    },
+    "heroMedia": {
+      "url": "/images/seed/sunamganj-hero.svg",
+      "alt": {
+        "en": "Editorial vector vista representing Sunamganj district in sylhet division",
+        "bn": "সিলেট বিভাগের সুনামগঞ্জ জেলার দৃশ্যপট"
+      },
+      "credit": "64 Places Editorial Team",
+      "license": "own",
+      "width": 1600,
+      "height": 1067
+    },
+    "bestMonths": [7, 8, 9, 10, 2],
+    "nearbyDistrictSlugs": ["sylhet", "netrokona", "kishoreganj", "habiganj"],
+    "updatedAt": "2026-12-15",
+    "searchAliases": ["sunamganj", "সুনামগঞ্জ", "tanguar haor", "niladri", "jadukata", "shimul bagan"]
+  },
+  "places": [],
+  "foods": [],
+  "products": [],
+  "routes": [],
+  "stays": []
+}

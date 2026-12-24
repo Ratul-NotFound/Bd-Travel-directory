@@ -1,0 +1,93 @@
+{
+  "district": {
+    "slug": "rangpur",
+    "name": {
+      "en": "Rangpur",
+      "bn": "রংপুর"
+    },
+    "division": "rangpur",
+    "tier": "preview",
+    "tagline": {
+      "en": "Tajhat Palace, GI-certified Shataranji rugs, and sweet Haribhanga mangoes",
+      "bn": "তাজহাট জমিদার বাড়ি, জিআই স্বীকৃত শতরঞ্জি ও হাঁড়িভাঙা আমের জেলা"
+    },
+    "knownFor": [
+      {
+        "en": "Tajhat Zamindar Palace",
+        "bn": "তাজহাট জমিদার বাড়ি"
+      },
+      {
+        "en": "GI-certified Rangpur Shataranji",
+        "bn": "রংপুরের শতরঞ্জি (জিআই)"
+      },
+      {
+        "en": "Haribhanga mango season",
+        "bn": "হাঁড়িভাঙা আম"
+      }
+    ],
+    "distanceFromDhakaKm": 305,
+    "coordinates": {
+      "lat": 25.7439,
+      "lng": 89.2752
+    },
+    "heroMedia": {
+      "url": "/images/seed/rangpur-hero.svg",
+      "alt": {
+        "en": "Editorial vector vista representing Rangpur district in rangpur division",
+        "bn": "রংপুর বিভাগের রংপুর জেলার দৃশ্যপট"
+      },
+      "credit": "64 Places Editorial Team",
+      "license": "own",
+      "width": 1600,
+      "height": 1067
+    },
+    "bestMonths": [6, 7, 11, 12, 1, 2],
+    "nearbyDistrictSlugs": ["nilphamari", "lalmonirhat", "kurigram", "gaibandha", "dinajpur"],
+    "updatedAt": "2026-12-15",
+    "searchAliases": ["rangpur", "রংপুর", "tajhat", "shataranji", "haribhanga"]
+  },
+  "places": [],
+  "foods": [],
+  "products": [
+    {
+      "slug": "rangpur-shataranji",
+      "districtSlug": "rangpur",
+      "name": {
+        "en": "Rangpur Shataranji",
+        "bn": "রংপুরের শতরঞ্জি"
+      },
+      "giCertified": true,
+      "giRegistrationNote": {
+        "en": "Certified by DPDT Bangladesh as a Geographical Indication (GI) handwoven carpet.",
+        "bn": "বাংলাদেশ ডিপিডিটি কর্তৃক জিআই পণ্য হিসেবে নিবন্ধিত রংপুরের শতরঞ্জি।"
+      },
+      "craftStory": {
+        "en": "Hand-loomed in Nishbetganj from cotton and jute yarns in bold geometric heirloom patterns.",
+        "bn": "নিশবেতগঞ্জের কারিগরদের হাতে তুলা ও পাটের সুতায় বোনা জ্যামিতিক নকশার শতরঞ্জি।"
+      },
+      "whereToBuy": {
+        "en": "Nishbetganj Shataranji Palli, Rangpur",
+        "bn": "নিশবেতগঞ্জ শতরঞ্জি পল্লী, রংপুর"
+      },
+      "priceRangeBdt": {
+        "min": 1200,
+        "max": 8500
+      },
+      "media": {
+        "url": "/images/seed/rangpur-rangpur-shataranji.svg",
+        "alt": {
+          "en": "Rangpur Shataranji craft or specialty from rangpur",
+          "bn": "রংপুরের শতরঞ্জি"
+        },
+        "credit": "64 Places Editorial Team",
+        "license": "own",
+        "width": 1200,
+        "height": 900
+      },
+      "updatedAt": "2026-12-15",
+      "searchAliases": ["shataranji", "শতরঞ্জি", "nishbetganj"]
+    }
+  ],
+  "routes": [],
+  "stays": []
+}

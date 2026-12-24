@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1067" width="1600" height="1067" role="img" aria-label="Inani Coral Beach">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="hsl(36 62% 90%)"/>
+      <stop offset="100%" stop-color="hsl(188 38% 88%)"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1067" fill="url(#bg)"/>
+  <g stroke="hsl(188 64% 25%)" stroke-opacity="0.08" stroke-width="1.5" fill="none">
+    <path d="M0,213 Q560,128 1120,256 T1600,192"/>
+    <path d="M0,363 Q480,288 1040,405 T1600,341"/>
+  </g>
+  <circle cx="1180" cy="320" r="118" fill="hsl(40 76% 42%)" opacity="0.34"/>
+  <path d="M0,570 Q400,535 800,570 T1600,560 L1600,1067 L0,1067 Z" fill="hsl(188 64% 25%)" opacity="0.28"/>
+  <path d="M0,670 Q380,610 760,675 T1600,660 L1600,1067 L0,1067 Z" fill="hsl(188 64% 25%)" opacity="0.4"/>
+  <path d="M0,790 Q520,720 980,800 T1600,750 L1600,1067 L0,1067 Z" fill="hsl(16 58% 38%)" opacity="0.24"/>
+  <path d="M0,880 Q450,835 900,885 T1600,860 L1600,1067 L0,1067 Z" fill="hsl(40 76% 42%)" opacity="0.24"/>
+  <rect x="96" y="704" width="896" height="267" rx="19" fill="hsl(42 40% 99% / 0.92)" stroke="hsl(188 64% 25%)" stroke-opacity="0.18" stroke-width="2"/>
+  <rect x="124" y="730" width="64" height="4" rx="2" fill="hsl(40 76% 42%)"/>
+  <text x="124" y="773" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="600" letter-spacing="2.2" fill="hsl(188 64% 25%)">COX&apos;S BAZAR · BEACH</text>
+  <text x="124" y="843" font-family="Georgia, serif" font-size="58" font-weight="700" fill="hsl(204 28% 14%)">Inani Coral Beach</text>
+  <text x="124" y="899" font-family="system-ui, sans-serif" font-size="35" font-weight="500" fill="hsl(204 16% 36%)">ইনানী সৈকত</text>
+  <text x="124" y="944" font-family="ui-monospace, monospace" font-size="22" fill="hsl(188 64% 25%)">21.2366° N, 92.0493° E</text>
+</svg>

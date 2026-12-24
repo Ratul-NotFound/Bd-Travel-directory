@@ -1,0 +1,54 @@
+{
+  "district": {
+    "slug": "munshiganj",
+    "name": {
+      "en": "Munshiganj",
+      "bn": "মুন্সীগঞ্জ"
+    },
+    "division": "dhaka",
+    "tier": "preview",
+    "tagline": {
+      "en": "Historic Bikrampur capital facing the Padma Bridge and Idrakpur Fort",
+      "bn": "প্রাচীন বিক্রমপুর, ইদ্রাকপুর দুর্গ ও পদ্মা সেতুর তীরবর্তী জেলা"
+    },
+    "knownFor": [
+      {
+        "en": "Idrakpur Mughal river fort",
+        "bn": "ইদ্রাকপুর কেল্লা"
+      },
+      {
+        "en": "Padma Bridge Mawa viewpoint",
+        "bn": "মাওয়া ও পদ্মা সেতু"
+      },
+      {
+        "en": "Ancient Bikrampur archaeology",
+        "bn": "প্রাচীন বিক্রমপুর নিদর্শন"
+      }
+    ],
+    "distanceFromDhakaKm": 32,
+    "coordinates": {
+      "lat": 23.5422,
+      "lng": 90.5305
+    },
+    "heroMedia": {
+      "url": "/images/seed/munshiganj-hero.svg",
+      "alt": {
+        "en": "Editorial vector vista representing Munshiganj district in dhaka division",
+        "bn": "ঢাকা বিভাগের মুন্সীগঞ্জ জেলার দৃশ্যপট"
+      },
+      "credit": "64 Places Editorial Team",
+      "license": "own",
+      "width": 1600,
+      "height": 1067
+    },
+    "bestMonths": [10, 11, 12, 1, 2],
+    "nearbyDistrictSlugs": ["dhaka", "narayanganj", "shariatpur", "madaripur"],
+    "updatedAt": "2026-12-15",
+    "searchAliases": ["munshiganj", "মুন্সীগঞ্জ", "bikrampur", "mawa"]
+  },
+  "places": [],
+  "foods": [],
+  "products": [],
+  "routes": [],
+  "stays": []
+}

@@ -1,0 +1,93 @@
+{
+  "district": {
+    "slug": "tangail",
+    "name": {
+      "en": "Tangail",
+      "bn": "টাঙ্গাইল"
+    },
+    "division": "dhaka",
+    "tier": "preview",
+    "tagline": {
+      "en": "Madhupur forests, Tangail Tant sarees, and historic Porabari Chamcham",
+      "bn": "মধুপুর শালবন, টাঙ্গাইল তাঁতের শাড়ি ও পোড়াবাড়ির চমচমের জনপদ"
+    },
+    "knownFor": [
+      {
+        "en": "GI-certified Tangail Saree weaving",
+        "bn": "টাঙ্গাইল তাঁতের শাড়ি (জিআই)"
+      },
+      {
+        "en": "Porabari Chamcham sweets",
+        "bn": "পোড়াবাড়ির চমচম (জিআই)"
+      },
+      {
+        "en": "Madhupur National Park & Mohera Palace",
+        "bn": "মধুপুর উদ্যান ও মহেরা জমিদার বাড়ি"
+      }
+    ],
+    "distanceFromDhakaKm": 96,
+    "coordinates": {
+      "lat": 24.2513,
+      "lng": 89.9167
+    },
+    "heroMedia": {
+      "url": "/images/seed/tangail-hero.svg",
+      "alt": {
+        "en": "Editorial vector vista representing Tangail district in dhaka division",
+        "bn": "ঢাকা বিভাগের টাঙ্গাইল জেলার দৃশ্যপট"
+      },
+      "credit": "64 Places Editorial Team",
+      "license": "own",
+      "width": 1600,
+      "height": 1067
+    },
+    "bestMonths": [10, 11, 12, 1, 2],
+    "nearbyDistrictSlugs": ["gazipur", "sirajganj", "jamalpur", "mymensingh", "manikganj"],
+    "updatedAt": "2026-12-15",
+    "searchAliases": ["tangail", "টাঙ্গাইল", "chamcham", "porabari", "mohera"]
+  },
+  "places": [],
+  "foods": [],
+  "products": [
+    {
+      "slug": "tangail-tant-saree",
+      "districtSlug": "tangail",
+      "name": {
+        "en": "Tangail Tant Saree",
+        "bn": "টাঙ্গাইল তাঁতের শাড়ি"
+      },
+      "giCertified": true,
+      "giRegistrationNote": {
+        "en": "Officially registered by DPDT Bangladesh as a Geographical Indication (GI) textile product.",
+        "bn": "বাংলাদেশ ডিপিডিটি কর্তৃক জিআই পণ্য হিসেবে নিবন্ধিত ঐতিহ্যবাহী টাঙ্গাইল শাড়ি।"
+      },
+      "craftStory": {
+        "en": "Handwoven in Pathrail and Bajitpur featuring breathable cotton comfort and distinctive woven border motifs.",
+        "bn": "পাথরাইল ও বাজিতপুরের তাঁতিদের হাতে বোনা আরামদায়ক সুতি ও সিল্ক শাড়ি।"
+      },
+      "whereToBuy": {
+        "en": "Pathrail Tant Palli, Tangail",
+        "bn": "পাথরাইল তাঁত পল্লী, টাঙ্গাইল"
+      },
+      "priceRangeBdt": {
+        "min": 900,
+        "max": 12000
+      },
+      "media": {
+        "url": "/images/seed/tangail-tangail-tant-saree.svg",
+        "alt": {
+          "en": "Tangail Tant Saree craft or specialty from tangail",
+          "bn": "টাঙ্গাইল তাঁতের শাড়ি"
+        },
+        "credit": "64 Places Editorial Team",
+        "license": "own",
+        "width": 1200,
+        "height": 900
+      },
+      "updatedAt": "2026-12-15",
+      "searchAliases": ["tangail saree", "pathrail", "টাঙ্গাইল শাড়ি"]
+    }
+  ],
+  "routes": [],
+  "stays": []
+}

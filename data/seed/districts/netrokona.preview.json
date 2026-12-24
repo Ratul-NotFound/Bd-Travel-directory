@@ -1,0 +1,54 @@
+{
+  "district": {
+    "slug": "netrokona",
+    "name": {
+      "en": "Netrokona",
+      "bn": "নেত্রকোনা"
+    },
+    "division": "mymensingh",
+    "tier": "preview",
+    "tagline": {
+      "en": "Turquoise Bijoypur ceramic hills of Birisiri, Someshwari River, and Garo culture",
+      "bn": "বিরিশিরি বিজয়পুরের চীনামাটির পাহাড়, সোমেশ্বরী নদী ও গারো সংস্কৃতির জেলা"
+    },
+    "knownFor": [
+      {
+        "en": "Birisiri Bijoypur white clay hills",
+        "bn": "বিরিশিরি বিজয়পুর চীনামাটির পাহাড়"
+      },
+      {
+        "en": "Someshwari River banks",
+        "bn": "সোমেশ্বরী নদী"
+      },
+      {
+        "en": "Susang Durgapur heritage",
+        "bn": "সুসং দুর্গাপুর"
+      }
+    ],
+    "distanceFromDhakaKm": 160,
+    "coordinates": {
+      "lat": 24.871,
+      "lng": 90.7279
+    },
+    "heroMedia": {
+      "url": "/images/seed/netrokona-hero.svg",
+      "alt": {
+        "en": "Editorial vector vista representing Netrokona district in mymensingh division",
+        "bn": "ময়মনসিংহ বিভাগের নেত্রকোনা জেলার দৃশ্যপট"
+      },
+      "credit": "64 Places Editorial Team",
+      "license": "own",
+      "width": 1600,
+      "height": 1067
+    },
+    "bestMonths": [10, 11, 12, 1, 2],
+    "nearbyDistrictSlugs": ["mymensingh", "sunamganj", "kishoreganj"],
+    "updatedAt": "2026-12-15",
+    "searchAliases": ["netrokona", "নেত্রকোনা", "birisiri", "durgapur", "someshwari"]
+  },
+  "places": [],
+  "foods": [],
+  "products": [],
+  "routes": [],
+  "stays": []
+}

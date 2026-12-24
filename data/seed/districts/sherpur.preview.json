@@ -1,0 +1,54 @@
+{
+  "district": {
+    "slug": "sherpur",
+    "name": {
+      "en": "Sherpur",
+      "bn": "শেরপুর"
+    },
+    "division": "mymensingh",
+    "tier": "preview",
+    "tagline": {
+      "en": "Garo Hills vistas at Gajni Obokash, Madhutila Eco-Park, and Tulshimala rice",
+      "bn": "গারো পাহাড়ের গজনী অবকাশ, মধুটিলা ইকোপার্ক ও তুলশীমালা চালের জেলা"
+    },
+    "knownFor": [
+      {
+        "en": "Gajni Obokash hill viewpoint",
+        "bn": "গজনী অবকাশ কেন্দ্র"
+      },
+      {
+        "en": "Madhutila Eco-Park",
+        "bn": "মধুটিলা ইকোপার্ক"
+      },
+      {
+        "en": "Sherpur Tulshimala Rice (GI)",
+        "bn": "শেরপুরের তুলশীমালা চাল"
+      }
+    ],
+    "distanceFromDhakaKm": 195,
+    "coordinates": {
+      "lat": 25.0205,
+      "lng": 90.0153
+    },
+    "heroMedia": {
+      "url": "/images/seed/sherpur-hero.svg",
+      "alt": {
+        "en": "Editorial vector vista representing Sherpur district in mymensingh division",
+        "bn": "ময়মনসিংহ বিভাগের শেরপুর জেলার দৃশ্যপট"
+      },
+      "credit": "64 Places Editorial Team",
+      "license": "own",
+      "width": 1600,
+      "height": 1067
+    },
+    "bestMonths": [10, 11, 12, 1, 2],
+    "nearbyDistrictSlugs": ["jamalpur", "mymensingh"],
+    "updatedAt": "2026-12-15",
+    "searchAliases": ["sherpur", "শেরপুর", "gajni", "madhutila", "tulshimala"]
+  },
+  "places": [],
+  "foods": [],
+  "products": [],
+  "routes": [],
+  "stays": []
+}

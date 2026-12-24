@@ -35,7 +35,7 @@
       "lng": 91.8687
     },
     "heroMedia": {
-      "url": "/images/seed/sylhet-hero.webp",
+      "url": "/images/seed/sylhet-hero.svg",
       "alt": {
         "en": "Terraced green tea estates in Sylhet under morning mist",
         "bn": "ভোরের কুয়াশায় ঘেরা সিলেটের সবুজ চা বাগান"
@@ -72,10 +72,10 @@
         "en": "Dress modestly when visiting Hazrat Shahjalal and Shah Paran shrines. Use licensed boats and lifejackets at Ratargul and Bisnakandi during high monsoon currents.",
         "bn": "হযরত শাহজালাল ও শাহপরান (রহ.) মাজারে শালীন পোশাক পরুন। বর্ষায় রাতারগুল ও বিছনাকান্দিতে অনুমোদিত নৌকা ও লাইফজ্যাকেট ব্যবহার করুন।"
       },
-      "touristPoliceContact": "+8801320160000"
+      "touristPoliceContact": "+8801320160000 / +8801320222222 (Emergency: 999)"
     },
     "nearbyDistrictSlugs": ["moulvibazar", "sunamganj", "habiganj"],
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-15",
     "searchAliases": ["sylhet", "সিলেট", "silet", "surma valley", "tea capital"]
   },
   "places": [
@@ -111,7 +111,7 @@
       },
       "media": [
         {
-          "url": "/images/seed/sylhet-ratargul.webp",
+          "url": "/images/seed/sylhet-ratargul.svg",
           "alt": {
             "en": "Wooden boat drifting between flooded trees in Ratargul Swamp Forest",
             "bn": "রাতারগুল জলাবনের পানিতে ভাসা গাছের সারির ভেতর কাঠের নৌকা"
@@ -122,7 +122,7 @@
           "height": 1067
         }
       ],
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-15",
       "searchAliases": ["ratargul", "রাতারগুল", "swamp forest", "motorghat"]
     },
     {
@@ -157,7 +157,7 @@
       },
       "media": [
         {
-          "url": "/images/seed/sylhet-jaflong.webp",
+          "url": "/images/seed/sylhet-jaflong.svg",
           "alt": {
             "en": "Clear Piyain River stones with Meghalaya hills in the background at Jaflong",
             "bn": "জাফলংয়ে মেঘালয় পাহাড়ের পাদদেশে পিয়াইন নদীর স্বচ্ছ জল ও পাথর"
@@ -168,7 +168,7 @@
           "height": 1067
         }
       ],
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-15",
       "searchAliases": ["jaflong", "জাফলং", "piyain river", "zero point", "khasia punji"]
     },
     {
@@ -199,7 +199,7 @@
       "unescoFlag": false,
       "media": [
         {
-          "url": "/images/seed/sylhet-bisnakandi.webp",
+          "url": "/images/seed/sylhet-bisnakandi.svg",
           "alt": {
             "en": "Shallow rocky stream meeting mist-covered hills at Bisnakandi",
             "bn": "বিছনাকান্দিতে পাথুরে স্রোতধারা ও মেঘে ঢাকা পাহাড়ের সারি"
@@ -210,7 +210,7 @@
           "height": 1067
         }
       ],
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-15",
       "searchAliases": ["bisnakandi", "bichnakandi", "বিছনাকান্দি", "hadarpar"]
     }
   ],
@@ -261,7 +261,7 @@
         }
       ],
       "media": {
-        "url": "/images/seed/sylhet-satkora-beef.webp",
+        "url": "/images/seed/sylhet-satkora-beef.svg",
         "alt": {
           "en": "Bowl of Sylheti satkora beef curry served with steamed rice",
           "bn": "গরম ভাতের সাথে পরিবেশিত সিলেটের ঐতিহ্যবাহী সাতকড়া গরুর মাংস"
@@ -271,7 +271,7 @@
         "width": 1200,
         "height": 900
       },
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-15",
       "searchAliases": ["satkora", "সাতকড়া", "satkora beef", "sylheti curry"]
     },
     {
@@ -310,7 +310,7 @@
         }
       ],
       "media": {
-        "url": "/images/seed/sylhet-seven-layer-tea.webp",
+        "url": "/images/seed/sylhet-seven-layer-tea.svg",
         "alt": {
           "en": "Clear glass showing seven distinct color layers of Sylhet tea",
           "bn": "স্বচ্ছ গ্লাসে সাতটি আলাদা স্তরের সাত রঙের চা"
@@ -320,7 +320,7 @@
         "width": 1200,
         "height": 900
       },
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-15",
       "searchAliases": ["7 layer tea", "seven layer tea", "sat ronger cha", "সাত রঙের চা"]
     }
   ],
@@ -346,7 +346,7 @@
         "max": 1200
       },
       "media": {
-        "url": "/images/seed/sylhet-tea-leaves.webp",
+        "url": "/images/seed/sylhet-tea-leaves.svg",
         "alt": {
           "en": "Freshly plucked green tea leaves in a woven basket in Sylhet",
           "bn": "সিলেটের চা বাগানে বেতের ঝুড়িতে তোলা তাজা চা পাতা"
@@ -356,7 +356,7 @@
         "width": 1200,
         "height": 900
       },
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-15",
       "searchAliases": ["sylhet tea", "malnicherra", "lakkatura", "সিলেটের চা"]
     },
     {
@@ -366,10 +366,10 @@
         "en": "Sylhet Shital Pati (Cool Cane Mat)",
         "bn": "সিলেটের শীতল পাটি"
       },
-      "giCertified": false,
+      "giCertified": true,
       "giRegistrationNote": {
-        "en": "Traditional art of Shital Pati weaving of Sylhet is inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity.",
-        "bn": "সিলেটের ঐতিহ্যবাহী শীতল পাটি বুনন শিল্প ইউনেস্কোর বিশ্ব সাংস্কৃতিক ঐতিহ্যের তালিকায় অন্তর্ভুক্ত।"
+        "en": "Certified by DPDT Bangladesh as a Geographical Indication (GI) product (July 20, 2023), and traditional Shital Pati weaving of Sylhet is inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity.",
+        "bn": "২০২৩ সালের ২০ জুলাই বাংলাদেশ ডিপিডিটি কর্তৃক জিআই পণ্য হিসেবে নিবন্ধিত এবং সিলেটের ঐতিহ্যবাহী শীতল পাটি বুনন শিল্প ইউনেস্কোর বিশ্ব সাংস্কৃতিক ঐতিহ্যের তালিকায় অন্তর্ভুক্ত।"
       },
       "craftStory": {
         "en": "Handwoven by skilled Patikar artisans from split murta cane strips soaked for suppleness, producing naturally cooling mats patterned with floral and geometric motifs.",
@@ -384,7 +384,7 @@
         "max": 4500
       },
       "media": {
-        "url": "/images/seed/sylhet-shital-pati.webp",
+        "url": "/images/seed/sylhet-shital-pati.svg",
         "alt": {
           "en": "Handwoven geometric patterned Shital Pati mat from Sylhet",
           "bn": "সিলেটের হাতে বোনা নকশাদার শীতল পাটি"
@@ -394,7 +394,7 @@
         "width": 1200,
         "height": 900
       },
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-15",
       "searchAliases": ["shital pati", "শীতল পাটি", "murta cane", "sylhet craft"]
     }
   ],
@@ -453,7 +453,7 @@
           }
         }
       ],
-      "lastVerified": "2026-12-01",
+      "lastVerified": "2026-12-15",
       "searchAliases": [
         "dhaka sylhet train",
         "kamalapur sylhet",
@@ -520,7 +520,7 @@
           }
         }
       ],
-      "lastVerified": "2026-12-01",
+      "lastVerified": "2026-12-15",
       "searchAliases": ["dhaka sylhet bus", "gabtoli sylhet", "ena sylhet", "গাবতলী সিলেট বাস"]
     },
     {
@@ -573,7 +573,7 @@
           }
         }
       ],
-      "lastVerified": "2026-12-01",
+      "lastVerified": "2026-12-15",
       "searchAliases": ["dhaka sylhet flight", "hsia to zyl", "osmani airport", "ঢাকা সিলেট বিমান"]
     },
     {
@@ -642,7 +642,7 @@
           }
         }
       ],
-      "lastVerified": "2026-12-01",
+      "lastVerified": "2026-12-15",
       "searchAliases": ["dhaka ratargul route", "kamalapur ratargul", "রাতারগুল যাওয়ার উপায়"]
     }
   ],
@@ -665,7 +665,7 @@
       },
       "bookingUrl": "https://example.com/stays/sylhet-grand-palace",
       "isSponsored": false,
-      "lastVerified": "2026-12-01",
+      "lastVerified": "2026-12-15",
       "searchAliases": ["grand palace sylhet", "zindabazar hotel"]
     },
     {
@@ -686,7 +686,7 @@
       },
       "bookingUrl": "https://example.com/stays/nazimgarh-garden",
       "isSponsored": false,
-      "lastVerified": "2026-12-01",
+      "lastVerified": "2026-12-15",
       "searchAliases": ["nazimgarh", "khadimnagar resort"]
     },
     {
@@ -706,7 +706,7 @@
         "max": 3200
       },
       "isSponsored": false,
-      "lastVerified": "2026-12-01",
+      "lastVerified": "2026-12-15",
       "searchAliases": ["hotel supreme sylhet", "budget stay sylhet"]
     }
   ],
@@ -732,7 +732,7 @@
         "lat": 24.8891,
         "lng": 91.8685
       },
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-15",
       "searchAliases": ["keane bridge", "ali amjad clock", "কিন ব্রিজ", "আলী আমজাদের ঘড়ি"]
     }
   ],
@@ -775,7 +775,7 @@
           }
         }
       ],
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-15",
       "searchAliases": ["sylhet 2 day itinerary", "sylhet weekend plan"]
     }
   ]

@@ -1,0 +1,54 @@
+{
+  "district": {
+    "slug": "jhalokathi",
+    "name": {
+      "en": "Jhalokathi",
+      "bn": "ঝালকাঠি"
+    },
+    "division": "barishal",
+    "tier": "preview",
+    "tagline": {
+      "en": "Famous floating guava markets of Bhimruli weaving through monsoon canal networks",
+      "bn": "ভিমরুলি ভাসমান পেয়ারা বাজার ও সবুজ খাল-বিলের জেলা ঝালকাঠি"
+    },
+    "knownFor": [
+      {
+        "en": "Bhimruli floating guava market",
+        "bn": "ভিমরুলি ভাসমান পেয়ারা বাজার"
+      },
+      {
+        "en": "Shital Pati weaving cottages",
+        "bn": "ঝালকাঠির শীতল পাটি"
+      },
+      {
+        "en": "Kirtipasha zamindar heritage",
+        "bn": "কীর্তিপাশা জমিদার বাড়ি"
+      }
+    ],
+    "distanceFromDhakaKm": 196,
+    "coordinates": {
+      "lat": 22.6406,
+      "lng": 90.1987
+    },
+    "heroMedia": {
+      "url": "/images/seed/jhalokathi-hero.svg",
+      "alt": {
+        "en": "Editorial vector vista representing Jhalokathi district in barishal division",
+        "bn": "বরিশাল বিভাগের ঝালকাঠি জেলার দৃশ্যপট"
+      },
+      "credit": "64 Places Editorial Team",
+      "license": "own",
+      "width": 1600,
+      "height": 1067
+    },
+    "bestMonths": [7, 8, 9, 11, 12, 1],
+    "nearbyDistrictSlugs": ["barishal", "pirojpur", "barguna"],
+    "updatedAt": "2026-12-15",
+    "searchAliases": ["jhalokathi", "ঝালকাঠি", "bhimruli", "guava market"]
+  },
+  "places": [],
+  "foods": [],
+  "products": [],
+  "routes": [],
+  "stays": []
+}

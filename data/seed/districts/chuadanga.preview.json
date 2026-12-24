@@ -1,0 +1,54 @@
+{
+  "district": {
+    "slug": "chuadanga",
+    "name": {
+      "en": "Chuadanga",
+      "bn": "চুয়াডাঙ্গা"
+    },
+    "division": "khulna",
+    "tier": "preview",
+    "tagline": {
+      "en": "Western border railway town near Darshana and quiet Mathabhanga riverbanks",
+      "bn": "দর্শনা রেলবন্দর ও মাথাভাঙ্গা নদীর তীরে শান্ত পশ্চিমাঞ্চলীয় জেলা"
+    },
+    "knownFor": [
+      {
+        "en": "Carew & Co. historic sugar estate",
+        "bn": "কেরু অ্যান্ড কোং চিনিকল"
+      },
+      {
+        "en": "Mathabhanga riverside",
+        "bn": "মাথাভাঙ্গা নদী তীর"
+      },
+      {
+        "en": "Winter date-palm juice harvest",
+        "bn": "শীতের খেজুর রস"
+      }
+    ],
+    "distanceFromDhakaKm": 215,
+    "coordinates": {
+      "lat": 23.6402,
+      "lng": 88.8418
+    },
+    "heroMedia": {
+      "url": "/images/seed/chuadanga-hero.svg",
+      "alt": {
+        "en": "Editorial vector vista representing Chuadanga district in khulna division",
+        "bn": "খুলনা বিভাগের চুয়াডাঙ্গা জেলার দৃশ্যপট"
+      },
+      "credit": "64 Places Editorial Team",
+      "license": "own",
+      "width": 1600,
+      "height": 1067
+    },
+    "bestMonths": [11, 12, 1, 2],
+    "nearbyDistrictSlugs": ["meherpur", "kushtia", "jhenaidah"],
+    "updatedAt": "2026-12-15",
+    "searchAliases": ["chuadanga", "চুয়াডাঙ্গা", "darshana"]
+  },
+  "places": [],
+  "foods": [],
+  "products": [],
+  "routes": [],
+  "stays": []
+}

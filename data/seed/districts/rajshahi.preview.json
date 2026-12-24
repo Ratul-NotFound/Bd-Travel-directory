@@ -1,0 +1,93 @@
+{
+  "district": {
+    "slug": "rajshahi",
+    "name": {
+      "en": "Rajshahi",
+      "bn": "রাজশাহী"
+    },
+    "division": "rajshahi",
+    "tier": "preview",
+    "tagline": {
+      "en": "Clean Padma river city famed for silk looms, Puthia temples, and Fazli mangoes",
+      "bn": "রেশম শিল্প, পুঠিয়া রাজবাড়ি, পদ্মাপাড় ও ফজলি আমের পরিচ্ছন্ন শহর"
+    },
+    "knownFor": [
+      {
+        "en": "Puthia Temple Complex",
+        "bn": "পুঠিয়া রাজবাড়ি ও মন্দির"
+      },
+      {
+        "en": "Rajshahi Silk (GI)",
+        "bn": "রাজশাহী সিল্ক (জিআই)"
+      },
+      {
+        "en": "Varendra Research Museum",
+        "bn": "বরেন্দ্র গবেষণা জাদুঘর"
+      }
+    ],
+    "distanceFromDhakaKm": 256,
+    "coordinates": {
+      "lat": 24.3745,
+      "lng": 88.6042
+    },
+    "heroMedia": {
+      "url": "/images/seed/rajshahi-hero.svg",
+      "alt": {
+        "en": "Editorial vector vista representing Rajshahi district in rajshahi division",
+        "bn": "রাজশাহী বিভাগের রাজশাহী জেলার দৃশ্যপট"
+      },
+      "credit": "64 Places Editorial Team",
+      "license": "own",
+      "width": 1600,
+      "height": 1067
+    },
+    "bestMonths": [10, 11, 12, 1, 2, 5, 6],
+    "nearbyDistrictSlugs": ["chapainawabganj", "naogaon", "natore", "kushtia"],
+    "updatedAt": "2026-12-15",
+    "searchAliases": ["rajshahi", "রাজশাহী", "puthia", "silk", "varendra"]
+  },
+  "places": [],
+  "foods": [],
+  "products": [
+    {
+      "slug": "rajshahi-silk",
+      "districtSlug": "rajshahi",
+      "name": {
+        "en": "Rajshahi Silk",
+        "bn": "রাজশাহী সিল্ক"
+      },
+      "giCertified": true,
+      "giRegistrationNote": {
+        "en": "Officially registered by DPDT Bangladesh as a Geographical Indication (GI) silk textile.",
+        "bn": "বাংলাদেশ ডিপিডিটি কর্তৃক জিআই পণ্য হিসেবে নিবন্ধিত ঐতিহ্যবাহী রাজশাহী সিল্ক।"
+      },
+      "craftStory": {
+        "en": "Reeled and woven in Rajshahi silk factories into luminous sarees, scarves, and panjabis known for airy drape.",
+        "bn": "রেশমগুটি থেকে সূক্ষ্ম সুতা কেটে বোনা উজ্জ্বল ও আরামদায়ক রাজশাহী সিল্ক।"
+      },
+      "whereToBuy": {
+        "en": "Sapura Silk / Sopura Silk Showrooms, BSCIC Rajshahi",
+        "bn": "সপুরা সিল্ক শোরুম, বিসিক, রাজশাহী"
+      },
+      "priceRangeBdt": {
+        "min": 2500,
+        "max": 18000
+      },
+      "media": {
+        "url": "/images/seed/rajshahi-rajshahi-silk.svg",
+        "alt": {
+          "en": "Rajshahi Silk craft or specialty from rajshahi",
+          "bn": "রাজশাহী সিল্ক"
+        },
+        "credit": "64 Places Editorial Team",
+        "license": "own",
+        "width": 1200,
+        "height": 900
+      },
+      "updatedAt": "2026-12-15",
+      "searchAliases": ["rajshahi silk", "sopura", "রাজশাহী সিল্ক"]
+    }
+  ],
+  "routes": [],
+  "stays": []
+}

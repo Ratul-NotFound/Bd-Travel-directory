@@ -1,0 +1,93 @@
+{
+  "district": {
+    "slug": "kushtia",
+    "name": {
+      "en": "Kushtia",
+      "bn": "কুষ্টিয়া"
+    },
+    "division": "khulna",
+    "tier": "preview",
+    "tagline": {
+      "en": "Mystic heart of Lalon Shah's shrine, Rabindranath's Shilaidaha Kuthibari, and Tiler Khaja",
+      "bn": "ফকির লালন শাহের আখড়া, শিলাইদহ কুঠিবাড়ি ও তিলের খাজার সাংস্কৃতিক রাজধানী"
+    },
+    "knownFor": [
+      {
+        "en": "Lalon Shah Akhra (Chheuria)",
+        "bn": "লালন শাহের আখড়া (ছেঁউড়িয়া)"
+      },
+      {
+        "en": "Shilaidaha Rabindra Kuthibari",
+        "bn": "শিলাইদহ কুঠিবাড়ি"
+      },
+      {
+        "en": "GI-certified Tiler Khaja",
+        "bn": "কুষ্টিয়ার তিলের খাজা (জিআই)"
+      }
+    ],
+    "distanceFromDhakaKm": 186,
+    "coordinates": {
+      "lat": 23.9013,
+      "lng": 89.1205
+    },
+    "heroMedia": {
+      "url": "/images/seed/kushtia-hero.svg",
+      "alt": {
+        "en": "Editorial vector vista representing Kushtia district in khulna division",
+        "bn": "খুলনা বিভাগের কুষ্টিয়া জেলার দৃশ্যপট"
+      },
+      "credit": "64 Places Editorial Team",
+      "license": "own",
+      "width": 1600,
+      "height": 1067
+    },
+    "bestMonths": [10, 11, 12, 1, 2, 3],
+    "nearbyDistrictSlugs": ["pabna", "rajbari", "jhenaidah", "chuadanga", "meherpur"],
+    "updatedAt": "2026-12-15",
+    "searchAliases": ["kushtia", "কুষ্টিয়া", "lalon", "shilaidaha", "tiler khaja"]
+  },
+  "places": [],
+  "foods": [],
+  "products": [
+    {
+      "slug": "kushtia-tiler-khaja",
+      "districtSlug": "kushtia",
+      "name": {
+        "en": "Kushtia Tiler Khaja",
+        "bn": "কুষ্টিয়ার তিলের খাজা"
+      },
+      "giCertified": true,
+      "giRegistrationNote": {
+        "en": "Certified by DPDT Bangladesh as a Geographical Indication (GI) confection.",
+        "bn": "বাংলাদেশ ডিপিডিটি কর্তৃক জিআই পণ্য হিসেবে নিবন্ধিত কুষ্টিয়ার তিলের খাজা।"
+      },
+      "craftStory": {
+        "en": "Airy, hand-pulled sugar candy rolled in toasted sesame seeds, crafted around Millpara for over a century.",
+        "bn": "ভাজা সাদা তিল ও টানা চিনির পাকে তৈরি মচমচে কুষ্টিয়ার ঐতিহ্যবাহী তিলের খাজা।"
+      },
+      "whereToBuy": {
+        "en": "Millpara Khaja Workshops, Kushtia",
+        "bn": "মিলপাড়া, কুষ্টিয়া"
+      },
+      "priceRangeBdt": {
+        "min": 220,
+        "max": 420
+      },
+      "media": {
+        "url": "/images/seed/kushtia-kushtia-tiler-khaja.svg",
+        "alt": {
+          "en": "Kushtia Tiler Khaja craft or specialty from kushtia",
+          "bn": "কুষ্টিয়ার তিলের খাজা"
+        },
+        "credit": "64 Places Editorial Team",
+        "license": "own",
+        "width": 1200,
+        "height": 900
+      },
+      "updatedAt": "2026-12-15",
+      "searchAliases": ["tiler khaja", "তিলের খাজা"]
+    }
+  ],
+  "routes": [],
+  "stays": []
+}

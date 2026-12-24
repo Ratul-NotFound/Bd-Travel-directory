@@ -1,0 +1,54 @@
+{
+  "district": {
+    "slug": "faridpur",
+    "name": {
+      "en": "Faridpur",
+      "bn": "ফরিদপুর"
+    },
+    "division": "dhaka",
+    "tier": "preview",
+    "tagline": {
+      "en": "Padma riverland of poet Jasimuddin and historic terracotta shrines",
+      "bn": "পল্লীকবি জসীমউদ্দীনের জন্মভূমি ও পদ্মাপাড়ের ঐতিহ্যবাহী জেলা"
+    },
+    "knownFor": [
+      {
+        "en": "Poet Jasimuddin's Homestead",
+        "bn": "পল্লীকবি জসীমউদ্দীনের বাড়ি"
+      },
+      {
+        "en": "Riverine Bhanga crossroads",
+        "bn": "ভাঙ্গার নদীবেষ্টিত জনপদ"
+      },
+      {
+        "en": "Khejur gur (date-palm jaggery)",
+        "bn": "ফরিদপুরের খেজুর গুড়"
+      }
+    ],
+    "distanceFromDhakaKm": 130,
+    "coordinates": {
+      "lat": 23.6071,
+      "lng": 89.8429
+    },
+    "heroMedia": {
+      "url": "/images/seed/faridpur-hero.svg",
+      "alt": {
+        "en": "Editorial vector vista representing Faridpur district in dhaka division",
+        "bn": "ঢাকা বিভাগের ফরিদপুর জেলার দৃশ্যপট"
+      },
+      "credit": "64 Places Editorial Team",
+      "license": "own",
+      "width": 1600,
+      "height": 1067
+    },
+    "bestMonths": [11, 12, 1, 2],
+    "nearbyDistrictSlugs": ["rajbari", "madaripur", "gopalganj", "manikganj"],
+    "updatedAt": "2026-12-15",
+    "searchAliases": ["faridpur", "ফরিদপুর", "jasimuddin", "bhanga"]
+  },
+  "places": [],
+  "foods": [],
+  "products": [],
+  "routes": [],
+  "stays": []
+}

@@ -1,0 +1,54 @@
+{
+  "district": {
+    "slug": "chattogram",
+    "name": {
+      "en": "Chattogram",
+      "bn": "চট্টগ্রাম"
+    },
+    "division": "chattogram",
+    "tier": "preview",
+    "tagline": {
+      "en": "Historic maritime port flanked by Karnaphuli hills, Patenga shore, and Mezban feasts",
+      "bn": "কর্ণফুলী ও পাহাড়ঘেরা বন্দরনগরী, পতেঙ্গা সৈকত ও ঐতিহ্যবাহী মেজবানের শহর"
+    },
+    "knownFor": [
+      {
+        "en": "Patenga Beach & Karnaphuli Estuary",
+        "bn": "পতেঙ্গা সমুদ্রসৈকত ও কর্ণফুলী মোহনা"
+      },
+      {
+        "en": "Chattogram Mezban feast",
+        "bn": "চট্টগ্রামের ঐতিহ্যবাহী মেজবান"
+      },
+      {
+        "en": "Foy's Lake & Batali Hill views",
+        "bn": "ফয়'স লেক ও বাটালি হিল"
+      }
+    ],
+    "distanceFromDhakaKm": 248,
+    "coordinates": {
+      "lat": 22.3569,
+      "lng": 91.7832
+    },
+    "heroMedia": {
+      "url": "/images/seed/chattogram-hero.svg",
+      "alt": {
+        "en": "Editorial vector vista representing Chattogram district in chattogram division",
+        "bn": "চট্টগ্রাম বিভাগের চট্টগ্রাম জেলার দৃশ্যপট"
+      },
+      "credit": "64 Places Editorial Team",
+      "license": "own",
+      "width": 1600,
+      "height": 1067
+    },
+    "bestMonths": [10, 11, 12, 1, 2, 3],
+    "nearbyDistrictSlugs": ["feni", "coxs-bazar", "bandarban", "rangamati", "khagrachari"],
+    "updatedAt": "2026-12-15",
+    "searchAliases": ["chattogram", "chittagong", "চট্টগ্রাম", "mezban", "patenga"]
+  },
+  "places": [],
+  "foods": [],
+  "products": [],
+  "routes": [],
+  "stays": []
+}

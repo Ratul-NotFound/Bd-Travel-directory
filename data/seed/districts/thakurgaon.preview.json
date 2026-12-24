@@ -1,0 +1,54 @@
+{
+  "district": {
+    "slug": "thakurgaon",
+    "name": {
+      "en": "Thakurgaon",
+      "bn": "ঠাকুরগাঁও"
+    },
+    "division": "rangpur",
+    "tier": "preview",
+    "tagline": {
+      "en": "Giant century-old Haripur mango tree, Balia Mosque, and crisp winter orchards",
+      "bn": "বালিয়া মসজিদ, শতবর্ষী আমগাছ ও শীতল উত্তরের সবুজ জেলা ঠাকুরগাঁও"
+    },
+    "knownFor": [
+      {
+        "en": "Balia Mosque terracotta domes",
+        "bn": "বালিয়া মসজিদ"
+      },
+      {
+        "en": "Haripur Suryapuri mango tree",
+        "bn": "সূর্যপুরী আমগাছ"
+      },
+      {
+        "en": "Jamidar Bari & Tangon River",
+        "bn": "টাঙ্গন নদী"
+      }
+    ],
+    "distanceFromDhakaKm": 405,
+    "coordinates": {
+      "lat": 26.0337,
+      "lng": 88.4617
+    },
+    "heroMedia": {
+      "url": "/images/seed/thakurgaon-hero.svg",
+      "alt": {
+        "en": "Editorial vector vista representing Thakurgaon district in rangpur division",
+        "bn": "রংপুর বিভাগের ঠাকুরগাঁও জেলার দৃশ্যপট"
+      },
+      "credit": "64 Places Editorial Team",
+      "license": "own",
+      "width": 1600,
+      "height": 1067
+    },
+    "bestMonths": [10, 11, 12, 1, 2],
+    "nearbyDistrictSlugs": ["panchagarh", "dinajpur"],
+    "updatedAt": "2026-12-15",
+    "searchAliases": ["thakurgaon", "ঠাকুরগাঁও", "balia mosque"]
+  },
+  "places": [],
+  "foods": [],
+  "products": [],
+  "routes": [],
+  "stays": []
+}

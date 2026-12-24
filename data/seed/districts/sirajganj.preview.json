@@ -1,0 +1,54 @@
+{
+  "district": {
+    "slug": "sirajganj",
+    "name": {
+      "en": "Sirajganj",
+      "bn": "সিরাজগঞ্জ"
+    },
+    "division": "rajshahi",
+    "tier": "preview",
+    "tagline": {
+      "en": "Jamuna Bridge gateway lined with loom villages and Shahjadpur Tagore heritage",
+      "bn": "যমুনা সেতুর তীরে তাঁতপল্লী ও রবীন্দ্রস্মৃতিবিজড়িত শাহজাদপুরের জেলা"
+    },
+    "knownFor": [
+      {
+        "en": "Shahjadpur Rabindra Kachari Bari",
+        "bn": "শাহজাদপুর রবীন্দ্র কাচারি বাড়ি"
+      },
+      {
+        "en": "Navaratna Temple & China Badh",
+        "bn": "নবরত্ন মন্দির ও চায়না বাঁধ"
+      },
+      {
+        "en": "Enayetpur & Belkuchi handlooms",
+        "bn": "বেলকুচি ও এনায়েতপুর তাঁত"
+      }
+    ],
+    "distanceFromDhakaKm": 135,
+    "coordinates": {
+      "lat": 24.4534,
+      "lng": 89.7007
+    },
+    "heroMedia": {
+      "url": "/images/seed/sirajganj-hero.svg",
+      "alt": {
+        "en": "Editorial vector vista representing Sirajganj district in rajshahi division",
+        "bn": "রাজশাহী বিভাগের সিরাজগঞ্জ জেলার দৃশ্যপট"
+      },
+      "credit": "64 Places Editorial Team",
+      "license": "own",
+      "width": 1600,
+      "height": 1067
+    },
+    "bestMonths": [10, 11, 12, 1, 2],
+    "nearbyDistrictSlugs": ["tangail", "bogura", "natore", "pabna"],
+    "updatedAt": "2026-12-15",
+    "searchAliases": ["sirajganj", "সিরাজগঞ্জ", "shahjadpur", "jamuna"]
+  },
+  "places": [],
+  "foods": [],
+  "products": [],
+  "routes": [],
+  "stays": []
+}

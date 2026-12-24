@@ -1,0 +1,93 @@
+{
+  "district": {
+    "slug": "moulvibazar",
+    "name": {
+      "en": "Moulvibazar",
+      "bn": "মৌলভীবাজার"
+    },
+    "division": "sylhet",
+    "tier": "preview",
+    "tagline": {
+      "en": "Sreemangal's tea capital, Lawachara rainforest, Madhabkunda Falls, and agar attar",
+      "bn": "চায়ের রাজধানী শ্রীমঙ্গল, লাউয়াছড়া বন, মাধবকুণ্ড জলপ্রপাত ও আগর-আতরের ভূমি"
+    },
+    "knownFor": [
+      {
+        "en": "Sreemangal tea gardens & Baikka Beel",
+        "bn": "শ্রীমঙ্গল চা বাগান ও বাইক্কা বিল"
+      },
+      {
+        "en": "Lawachara National Park",
+        "bn": "লাউয়াছড়া জাতীয় উদ্যান"
+      },
+      {
+        "en": "Madhabkunda Waterfall & Agar Attar (GI)",
+        "bn": "মাধবকুণ্ড ও আগর-আতর (জিআই)"
+      }
+    ],
+    "distanceFromDhakaKm": 205,
+    "coordinates": {
+      "lat": 24.4829,
+      "lng": 91.7774
+    },
+    "heroMedia": {
+      "url": "/images/seed/moulvibazar-hero.svg",
+      "alt": {
+        "en": "Editorial vector vista representing Moulvibazar district in sylhet division",
+        "bn": "সিলেট বিভাগের মৌলভীবাজার জেলার দৃশ্যপট"
+      },
+      "credit": "64 Places Editorial Team",
+      "license": "own",
+      "width": 1600,
+      "height": 1067
+    },
+    "bestMonths": [10, 11, 12, 1, 2, 3],
+    "nearbyDistrictSlugs": ["sylhet", "habiganj"],
+    "updatedAt": "2026-12-15",
+    "searchAliases": ["moulvibazar", "মৌলভীবাজার", "sreemangal", "lawachara", "madhabkunda", "agar"]
+  },
+  "places": [],
+  "foods": [],
+  "products": [
+    {
+      "slug": "barlekha-agar-attar",
+      "districtSlug": "moulvibazar",
+      "name": {
+        "en": "Moulvibazar Agar & Attar",
+        "bn": "মৌলভীবাজারের আগর ও আতর"
+      },
+      "giCertified": true,
+      "giRegistrationNote": {
+        "en": "Certified by DPDT Bangladesh as a Geographical Indication (GI) aromatic product.",
+        "bn": "বাংলাদেশ ডিপিডিটি কর্তৃক জিআই পণ্য হিসেবে নিবন্ধিত বড়লেখার ঐতিহ্যবাহী আগর-আতর।"
+      },
+      "craftStory": {
+        "en": "Distilled in Sujanagar and Barlekha from resinous aquilaria timber cultivated for generations.",
+        "bn": "বড়লেখা ও সুজানগরের কারিগরদের হাতে প্রজন্মের পর প্রজন্ম ধরে আগর কাঠ থেকে তৈরি খাঁটি আতর।"
+      },
+      "whereToBuy": {
+        "en": "Sujanagar Agar Artisans, Barlekha",
+        "bn": "সুজানগর আগর পল্লী, বড়লেখা"
+      },
+      "priceRangeBdt": {
+        "min": 1500,
+        "max": 15000
+      },
+      "media": {
+        "url": "/images/seed/moulvibazar-barlekha-agar-attar.svg",
+        "alt": {
+          "en": "Moulvibazar Agar & Attar craft or specialty from moulvibazar",
+          "bn": "মৌলভীবাজারের আগর ও আতর"
+        },
+        "credit": "64 Places Editorial Team",
+        "license": "own",
+        "width": 1200,
+        "height": 900
+      },
+      "updatedAt": "2026-12-15",
+      "searchAliases": ["agar", "attar", "আগর আতর", "barlekha"]
+    }
+  ],
+  "routes": [],
+  "stays": []
+}

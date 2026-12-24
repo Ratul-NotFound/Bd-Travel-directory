@@ -1,0 +1,54 @@
+{
+  "district": {
+    "slug": "habiganj",
+    "name": {
+      "en": "Habiganj",
+      "bn": "হবিগঞ্জ"
+    },
+    "division": "sylhet",
+    "tier": "preview",
+    "tagline": {
+      "en": "Satchari forest trails, Rema-Kalenga wildlife sanctuary, and undulating tea valleys",
+      "bn": "সাতছড়ি জাতীয় উদ্যান, রেমা-কালেঙ্গা অভয়ারণ্য ও সবুজ চা বাগানের জেলা"
+    },
+    "knownFor": [
+      {
+        "en": "Satchari National Park",
+        "bn": "সাতছড়ি জাতীয় উদ্যান"
+      },
+      {
+        "en": "Rema-Kalenga Wildlife Sanctuary",
+        "bn": "রেমা-কালেঙ্গা অভয়ারণ্য"
+      },
+      {
+        "en": "Shankarpasha Shahi Mosque",
+        "bn": "শংকরপাশা শাহী মসজিদ"
+      }
+    ],
+    "distanceFromDhakaKm": 148,
+    "coordinates": {
+      "lat": 24.3749,
+      "lng": 91.4155
+    },
+    "heroMedia": {
+      "url": "/images/seed/habiganj-hero.svg",
+      "alt": {
+        "en": "Editorial vector vista representing Habiganj district in sylhet division",
+        "bn": "সিলেট বিভাগের হবিগঞ্জ জেলার দৃশ্যপট"
+      },
+      "credit": "64 Places Editorial Team",
+      "license": "own",
+      "width": 1600,
+      "height": 1067
+    },
+    "bestMonths": [10, 11, 12, 1, 2, 3],
+    "nearbyDistrictSlugs": ["moulvibazar", "brahmanbaria", "kishoreganj", "sunamganj"],
+    "updatedAt": "2026-12-15",
+    "searchAliases": ["habiganj", "হবিগঞ্জ", "satchari", "rema kalenga"]
+  },
+  "places": [],
+  "foods": [],
+  "products": [],
+  "routes": [],
+  "stays": []
+}

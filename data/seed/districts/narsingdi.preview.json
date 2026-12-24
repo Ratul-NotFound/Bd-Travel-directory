@@ -1,0 +1,54 @@
+{
+  "district": {
+    "slug": "narsingdi",
+    "name": {
+      "en": "Narsingdi",
+      "bn": "নরসিংদী"
+    },
+    "division": "dhaka",
+    "tier": "preview",
+    "tagline": {
+      "en": "Wari-Bateshwar 2,500-year-old fort city and handloom bazaars",
+      "bn": "আড়াই হাজার বছরের প্রাচীন উয়ারী-বটেশ্বর ও তাঁতের হাটের জেলা"
+    },
+    "knownFor": [
+      {
+        "en": "Wari-Bateshwar archaeological site",
+        "bn": "উয়ারী-বটেশ্বর প্রত্নস্থল"
+      },
+      {
+        "en": "Baburhat wholesale textile hub",
+        "bn": "বাবুরহাট কাপড়ের বাজার"
+      },
+      {
+        "en": "Amrit Sagar bananas",
+        "bn": "নরসিংদীর অমৃতসাগর কলা"
+      }
+    ],
+    "distanceFromDhakaKm": 54,
+    "coordinates": {
+      "lat": 23.9322,
+      "lng": 90.7154
+    },
+    "heroMedia": {
+      "url": "/images/seed/narsingdi-hero.svg",
+      "alt": {
+        "en": "Editorial vector vista representing Narsingdi district in dhaka division",
+        "bn": "ঢাকা বিভাগের নরসিংদী জেলার দৃশ্যপট"
+      },
+      "credit": "64 Places Editorial Team",
+      "license": "own",
+      "width": 1600,
+      "height": 1067
+    },
+    "bestMonths": [11, 12, 1, 2],
+    "nearbyDistrictSlugs": ["dhaka", "gazipur", "narayanganj", "kishoreganj", "brahmanbaria"],
+    "updatedAt": "2026-12-15",
+    "searchAliases": ["narsingdi", "নরসিংদী", "wari bateshwar", "baburhat"]
+  },
+  "places": [],
+  "foods": [],
+  "products": [],
+  "routes": [],
+  "stays": []
+}

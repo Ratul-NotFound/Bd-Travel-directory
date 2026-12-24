@@ -1,0 +1,54 @@
+{
+  "district": {
+    "slug": "manikganj",
+    "name": {
+      "en": "Manikganj",
+      "bn": "মানিকগঞ্জ"
+    },
+    "division": "dhaka",
+    "tier": "preview",
+    "tagline": {
+      "en": "Baliati Palace colonnades, Teota estates, and Paturia river vistas",
+      "bn": "বালিয়াটি জমিদার বাড়ি, তেওতা প্রাসাদ ও পাটুরিয়া নদীর জেলা"
+    },
+    "knownFor": [
+      {
+        "en": "Baliati Zamindar Palace",
+        "bn": "বালিয়াটি জমিদার বাড়ি"
+      },
+      {
+        "en": "Teota Zamindar Estate",
+        "bn": "তেওতা জমিদার বাড়ি"
+      },
+      {
+        "en": "Hajarigachhi date jaggery",
+        "bn": "হাজারী গুড়"
+      }
+    ],
+    "distanceFromDhakaKm": 62,
+    "coordinates": {
+      "lat": 23.8617,
+      "lng": 90.0003
+    },
+    "heroMedia": {
+      "url": "/images/seed/manikganj-hero.svg",
+      "alt": {
+        "en": "Editorial vector vista representing Manikganj district in dhaka division",
+        "bn": "ঢাকা বিভাগের মানিকগঞ্জ জেলার দৃশ্যপট"
+      },
+      "credit": "64 Places Editorial Team",
+      "license": "own",
+      "width": 1600,
+      "height": 1067
+    },
+    "bestMonths": [11, 12, 1, 2],
+    "nearbyDistrictSlugs": ["dhaka", "tangail", "rajbari", "faridpur"],
+    "updatedAt": "2026-12-15",
+    "searchAliases": ["manikganj", "মানিকগঞ্জ", "baliati", "hazari gur"]
+  },
+  "places": [],
+  "foods": [],
+  "products": [],
+  "routes": [],
+  "stays": []
+}

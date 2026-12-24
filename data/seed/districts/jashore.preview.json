@@ -1,0 +1,54 @@
+{
+  "district": {
+    "slug": "jashore",
+    "name": {
+      "en": "Jashore",
+      "bn": "যশোর"
+    },
+    "division": "khulna",
+    "tier": "preview",
+    "tagline": {
+      "en": "Flower capital of Godkhali, historic Benapole gate, and Nakshi stitching",
+      "bn": "গদখালীর ফুলের রাজ্য, বেনাপোল স্থলবন্দর ও খেজুর গুড়ের জেলা"
+    },
+    "knownFor": [
+      {
+        "en": "Godkhali wholesale flower fields",
+        "bn": "গদখালী ফুলের বাজার"
+      },
+      {
+        "en": "Michael Madhusudan Dutt home",
+        "bn": "সাগরদাঁড়ি (মধুসূদন দত্ত)"
+      },
+      {
+        "en": "Date-palm patali gur",
+        "bn": "যশোরের পাটালি গুড়"
+      }
+    ],
+    "distanceFromDhakaKm": 192,
+    "coordinates": {
+      "lat": 23.1634,
+      "lng": 89.2182
+    },
+    "heroMedia": {
+      "url": "/images/seed/jashore-hero.svg",
+      "alt": {
+        "en": "Editorial vector vista representing Jashore district in khulna division",
+        "bn": "খুলনা বিভাগের যশোর জেলার দৃশ্যপট"
+      },
+      "credit": "64 Places Editorial Team",
+      "license": "own",
+      "width": 1600,
+      "height": 1067
+    },
+    "bestMonths": [11, 12, 1, 2],
+    "nearbyDistrictSlugs": ["khulna", "satkhira", "jhenaidah", "narail"],
+    "updatedAt": "2026-12-15",
+    "searchAliases": ["jashore", "jessore", "যশোর", "godkhali", "sagardari"]
+  },
+  "places": [],
+  "foods": [],
+  "products": [],
+  "routes": [],
+  "stays": []
+}

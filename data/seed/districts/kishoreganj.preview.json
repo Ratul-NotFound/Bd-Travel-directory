@@ -1,0 +1,54 @@
+{
+  "district": {
+    "slug": "kishoreganj",
+    "name": {
+      "en": "Kishoreganj",
+      "bn": "কিশোরগঞ্জ"
+    },
+    "division": "dhaka",
+    "tier": "preview",
+    "tagline": {
+      "en": "Endless monsoon haor seas, all-weather wetland highways, and Sholakia Eidgah",
+      "bn": "বর্ষার বিশাল হাওর, অল-ওয়েদার সড়ক ও শোলাকিয়া ঈদগাহের জেলা"
+    },
+    "knownFor": [
+      {
+        "en": "Nikli & Itna-Mithamain haor roads",
+        "bn": "নিকলী ও মিঠামইন হাওর সড়ক"
+      },
+      {
+        "en": "Sholakia Eidgah ground",
+        "bn": "শোলাকিয়া ঈদগাহ মাঠ"
+      },
+      {
+        "en": "Egarosindur historic forts",
+        "bn": "এগারসিন্ধুর ঐতিহ্য"
+      }
+    ],
+    "distanceFromDhakaKm": 118,
+    "coordinates": {
+      "lat": 24.4331,
+      "lng": 90.7866
+    },
+    "heroMedia": {
+      "url": "/images/seed/kishoreganj-hero.svg",
+      "alt": {
+        "en": "Editorial vector vista representing Kishoreganj district in dhaka division",
+        "bn": "ঢাকা বিভাগের কিশোরগঞ্জ জেলার দৃশ্যপট"
+      },
+      "credit": "64 Places Editorial Team",
+      "license": "own",
+      "width": 1600,
+      "height": 1067
+    },
+    "bestMonths": [7, 8, 9, 10, 11],
+    "nearbyDistrictSlugs": ["narsingdi", "netrokona", "sunamganj", "habiganj"],
+    "updatedAt": "2026-12-15",
+    "searchAliases": ["kishoreganj", "কিশোরগঞ্জ", "nikli", "mithamain", "haor"]
+  },
+  "places": [],
+  "foods": [],
+  "products": [],
+  "routes": [],
+  "stays": []
+}

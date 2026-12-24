@@ -1,0 +1,54 @@
+{
+  "district": {
+    "slug": "shariatpur",
+    "name": {
+      "en": "Shariatpur",
+      "bn": "শরীয়তপুর"
+    },
+    "division": "dhaka",
+    "tier": "preview",
+    "tagline": {
+      "en": "Char islands between Padma and Meghna known for Haturia and Sureshwar",
+      "bn": "পদ্মা ও মেঘনার চরাঞ্চল ও ঐতিহ্যবাহী সুরেশ্বর ঘাটের জেলা"
+    },
+    "knownFor": [
+      {
+        "en": "Padma Bridge southern landing",
+        "bn": "জাজিরা পদ্মা সেতু সংলগ্ন এলাকা"
+      },
+      {
+        "en": "Sureshwar riverbanks",
+        "bn": "সুরেশ্বর নদী তীর"
+      },
+      {
+        "en": "Fresh river fish bazaars",
+        "bn": "নদীমাতৃক মাছের বাজার"
+      }
+    ],
+    "distanceFromDhakaKm": 128,
+    "coordinates": {
+      "lat": 23.2423,
+      "lng": 90.4348
+    },
+    "heroMedia": {
+      "url": "/images/seed/shariatpur-hero.svg",
+      "alt": {
+        "en": "Editorial vector vista representing Shariatpur district in dhaka division",
+        "bn": "ঢাকা বিভাগের শরীয়তপুর জেলার দৃশ্যপট"
+      },
+      "credit": "64 Places Editorial Team",
+      "license": "own",
+      "width": 1600,
+      "height": 1067
+    },
+    "bestMonths": [11, 12, 1, 2],
+    "nearbyDistrictSlugs": ["munshiganj", "madaripur", "chandpur", "barishal"],
+    "updatedAt": "2026-12-15",
+    "searchAliases": ["shariatpur", "শরীয়তপুর", "zajira", "sureshwar"]
+  },
+  "places": [],
+  "foods": [],
+  "products": [],
+  "routes": [],
+  "stays": []
+}

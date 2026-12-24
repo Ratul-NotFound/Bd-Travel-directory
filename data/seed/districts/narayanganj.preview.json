@@ -1,0 +1,93 @@
+{
+  "district": {
+    "slug": "narayanganj",
+    "name": {
+      "en": "Narayanganj",
+      "bn": "নারায়ণগঞ্জ"
+    },
+    "division": "dhaka",
+    "tier": "preview",
+    "tagline": {
+      "en": "Ancient Sonargaon capital and GI-certified Jamdani weaving villages",
+      "bn": "প্রাচীন রাজধানী সোনারগাঁও ও জিআই স্বীকৃত জামদানি তাঁতশিল্পের পীঠস্থান"
+    },
+    "knownFor": [
+      {
+        "en": "Panam Nagar & Sonargaon Folk Museum",
+        "bn": "পানাম নগর ও লোকশিল্প জাদুঘর"
+      },
+      {
+        "en": "GI-certified Jamdani weaving (Rupganj)",
+        "bn": "জামদানি শাড়ি (জিআই)"
+      },
+      {
+        "en": "Shitalakshya river port",
+        "bn": "শীতলক্ষ্যা নদীবন্দর"
+      }
+    ],
+    "distanceFromDhakaKm": 22,
+    "coordinates": {
+      "lat": 23.6238,
+      "lng": 90.5
+    },
+    "heroMedia": {
+      "url": "/images/seed/narayanganj-hero.svg",
+      "alt": {
+        "en": "Editorial vector vista representing Narayanganj district in dhaka division",
+        "bn": "ঢাকা বিভাগের নারায়ণগঞ্জ জেলার দৃশ্যপট"
+      },
+      "credit": "64 Places Editorial Team",
+      "license": "own",
+      "width": 1600,
+      "height": 1067
+    },
+    "bestMonths": [10, 11, 12, 1, 2],
+    "nearbyDistrictSlugs": ["dhaka", "munshiganj", "narsingdi", "comilla"],
+    "updatedAt": "2026-12-15",
+    "searchAliases": ["narayanganj", "নারায়ণগঞ্জ", "sonargaon", "panam nagar", "jamdani"]
+  },
+  "places": [],
+  "foods": [],
+  "products": [
+    {
+      "slug": "dhakai-jamdani-saree",
+      "districtSlug": "narayanganj",
+      "name": {
+        "en": "Dhakai Jamdani Saree",
+        "bn": "ঢাকাই জামদানি শাড়ি"
+      },
+      "giCertified": true,
+      "giRegistrationNote": {
+        "en": "First Geographical Indication (GI) product of Bangladesh, certified by DPDT on November 17, 2016.",
+        "bn": "২০১৬ সালের ১৭ নভেম্বর বাংলাদেশ ডিপিডিটি কর্তৃক প্রথম জিআই পণ্য হিসেবে নিবন্ধিত।"
+      },
+      "craftStory": {
+        "en": "Handwoven in Rupganj and Sonargaon cottages by master weavers inserting geometric floral motifs directly on the loom.",
+        "bn": "রূপগঞ্জ ও সোনারগাঁওয়ের তাঁতিদের হাতে বোনা জ্যামিতিক নকশার বিশ্বখ্যাত জামদানি শাড়ি।"
+      },
+      "whereToBuy": {
+        "en": "Noapara Jamdani Palli (Rupganj) & Aarong",
+        "bn": "নোয়াপাড়া জামদানি পল্লী (রূপগঞ্জ) ও আড়ং"
+      },
+      "priceRangeBdt": {
+        "min": 6000,
+        "max": 85000
+      },
+      "media": {
+        "url": "/images/seed/narayanganj-dhakai-jamdani-saree.svg",
+        "alt": {
+          "en": "Dhakai Jamdani Saree craft or specialty from narayanganj",
+          "bn": "ঢাকাই জামদানি শাড়ি"
+        },
+        "credit": "64 Places Editorial Team",
+        "license": "own",
+        "width": 1200,
+        "height": 900
+      },
+      "updatedAt": "2026-12-15",
+      "searchAliases": ["jamdani", "জামদানি", "rupganj"]
+    }
+  ],
+  "routes": [],
+  "stays": []
+}

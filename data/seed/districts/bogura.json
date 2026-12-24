@@ -1,0 +1,523 @@
+{
+  "district": {
+    "slug": "bogura",
+    "name": {
+      "en": "Bogura",
+      "bn": "বগুড়া"
+    },
+    "division": "rajshahi",
+    "tier": "flagship",
+    "tagline": {
+      "en": "Ancient Pundranagara citadel beside the Karatoya River and home of GI-certified Bogurar Doi",
+      "bn": "করতোয়া তীরের প্রাচীন পুণ্ড্রনগরী ও জিআই স্বীকৃত বগুড়ার দইয়ের জনপদ"
+    },
+    "knownFor": [
+      {
+        "en": "Bogurar Doi (GI-certified sweet yogurt)",
+        "bn": "বগুড়ার দই (জিআই সনদপ্রাপ্ত)"
+      },
+      {
+        "en": "Mahasthangarh archaeological citadel",
+        "bn": "মহাস্থানগড় প্রত্নতাত্ত্বিক দুর্গনগরী"
+      },
+      {
+        "en": "Behula-Laksmindar Basor Ghor (Gokul Medh)",
+        "bn": "গোকুল মেধ (বেহুলা-লখিন্দরের বাসর ঘর)"
+      },
+      {
+        "en": "Vasubihar Buddhist monastery ruins",
+        "bn": "ভাসু বিহার বৌদ্ধ বিহার"
+      }
+    ],
+    "distanceFromDhakaKm": 197,
+    "coordinates": {
+      "lat": 24.8481,
+      "lng": 89.373
+    },
+    "heroMedia": {
+      "url": "/images/seed/bogura-hero.svg",
+      "alt": {
+        "en": "Ancient brick citadel walls at Mahasthangarh in Bogura",
+        "bn": "বগুড়ার মহাস্থানগড়ের প্রাচীন ইটের দুর্গপ্রাচীর"
+      },
+      "credit": "64 Places Editorial Team",
+      "license": "own",
+      "width": 1600,
+      "height": 1067
+    },
+    "introStory": {
+      "en": "Sitting on northern Bengal's historic highway, Bogura pairs Bangladesh's oldest excavated urban citadel—3rd-century BCE Pundranagara at Mahasthangarh—with clay pots of caramelized, cardamom-scented Bogurar Doi prized across the country.",
+      "bn": "উত্তরবঙ্গের প্রবেশদ্বার বগুড়ায় একদিকে রয়েছে খ্রিস্টপূর্ব তৃতীয় শতকের প্রাচীন পুণ্ড্রনগরী মহাস্থানগড়, অন্যদিকে মাটির হাঁড়িতে জমাট বাঁধা বিশ্বখ্যাত জিআই পণ্য বগুড়ার দই।"
+    },
+    "bestMonths": [11, 12, 1, 2],
+    "climateSummary": {
+      "en": "Dry, crisp winter weather (Nov–Feb) is ideal for walking Mahasthangarh ramparts and pairing Bogura with Paharpur in neighboring Naogaon.",
+      "bn": "নভেম্বর-ফেব্রুয়ারি মহাস্থানগড় ও গোকুল মেধ হেঁটে দেখার সেরা সময়; এ সময় নওগাঁর পাহাড়পুরও সহজে ঘুরে আসা যায়।"
+    },
+    "foreignVisitorInfo": {
+      "permitRequired": false,
+      "permitDetails": {
+        "en": "No special travel permit is required anywhere in Bogura district. Standard Department of Archaeology tickets apply at Mahasthangarh Museum and Gokul Medh.",
+        "bn": "বগুড়া জেলায় ভ্রমণের জন্য কোনো পারমিটের প্রয়োজন নেই। মহাস্থানগড় জাদুঘর ও গোকুল মেধে প্রত্নতাত্ত্বিক টিকিট প্রযোজ্য।"
+      },
+      "atmAndCashNote": {
+        "en": "ATMs and card payments are available around Satmatha and downtown Bogura. Keep small BDT notes for clay-pot yogurt stalls and rickshaws.",
+        "bn": "সাতমাথা ও শহরে এটিএম ও কার্ড সুবিধা চালু রয়েছে; তবে দইয়ের দোকান ও রিকশার জন্য নগদ টাকা রাখুন।"
+      },
+      "networkCoverage": {
+        "en": "Consistent 4G coverage across Bogura town and Mahasthangarh.",
+        "bn": "বগুড়া শহর ও মহাস্থানগড়জুড়ে ভালো ৪জি নেটওয়ার্ক রয়েছে।"
+      },
+      "etiquetteAndSafety": {
+        "en": "Avoid climbing fragile excavated brickwork at Gokul Medh or Vasubihar; stick to marked footpaths.",
+        "bn": "গোকুল মেধ ও ভাসু বিহারের প্রাচীন ইটের ওপর উঠবেন না; নির্ধারিত হাঁটাপথ ব্যবহার করুন।"
+      },
+      "touristPoliceContact": "+8801320222222 (Emergency: 999)"
+    },
+    "nearbyDistrictSlugs": ["naogaon", "joypurhat", "gaibandha", "sirajganj", "natore"],
+    "updatedAt": "2026-12-15",
+    "searchAliases": ["bogura", "bogra", "বগুড়া", "bogurar doi", "mahasthangarh", "pundranagara"]
+  },
+  "places": [
+    {
+      "slug": "mahasthangarh",
+      "districtSlug": "bogura",
+      "name": {
+        "en": "Mahasthangarh Citadel & Museum",
+        "bn": "মহাস্থানগড় দুর্গনগরী ও জাদুঘর"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 24.9612,
+        "lng": 89.3428
+      },
+      "story": {
+        "en": "Overlooking the Karatoya River, Pundranagara preserves 2,300 years of Maurya, Gupta, Pala, and Sultanate brick ramparts, terracotta plaques, and the region's oldest Brahmi inscription.",
+        "bn": "করতোয়া নদীর তীরে অবস্থিত পুণ্ড্রনগরী বা মহাস্থানগড়ে মৌর্য, গুপ্ত, পাল ও সুলতানি আমলের দুর্গপ্রাচীর, পোড়ামাটির ফলক ও প্রাচীন ব্রাহ্মী লিপির নিদর্শন রয়েছে।"
+      },
+      "entryFeeBdt": {
+        "min": 30,
+        "max": 500
+      },
+      "openingHours": {
+        "en": "9:00 AM - 5:00 PM (closed Sundays)",
+        "bn": "সকাল ৯:০০টা - বিকাল ৫:০০টা (রবিবার বন্ধ)"
+      },
+      "bestMonths": [11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/seed/bogura-mahasthangarh.svg",
+          "alt": {
+            "en": "Sunlit ancient rampart bricks and museum courtyard at Mahasthangarh",
+            "bn": "মহাস্থানগড়ের প্রাচীন ইটের দুর্গপ্রাচীর ও জাদুঘর"
+          },
+          "credit": "64 Places Editorial Team",
+          "license": "own",
+          "width": 1600,
+          "height": 1067
+        }
+      ],
+      "updatedAt": "2026-12-15",
+      "searchAliases": ["mahasthangarh", "মহাস্থানগড়", "pundranagara"]
+    },
+    {
+      "slug": "gokul-medh",
+      "districtSlug": "bogura",
+      "name": {
+        "en": "Gokul Medh (Behula's Basor Ghor)",
+        "bn": "গোকুল মেধ (বেহুলা-লখিন্দরের বাসর ঘর)"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 24.9371,
+        "lng": 89.343
+      },
+      "story": {
+        "en": "A dramatic terraced honeycomb of 172 blind brick cells dating to the 6th–7th century, popularly woven into the medieval Manasamangal legend of Behula and Laksmindar.",
+        "bn": "ষষ্ঠ-সপ্তম শতকের ১৭২টি বর্গাকার ইটের কক্ষ নিয়ে গঠিত এই স্থাপনাটি লোককথায় বেহুলা-লখিন্দরের বাসর ঘর হিসেবে পরিচিত।"
+      },
+      "entryFeeBdt": {
+        "min": 20,
+        "max": 200
+      },
+      "openingHours": {
+        "en": "9:00 AM - 5:00 PM daily",
+        "bn": "প্রতিদিন সকাল ৯:০০টা - বিকাল ৫:০০টা"
+      },
+      "bestMonths": [11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/seed/bogura-gokul-medh.svg",
+          "alt": {
+            "en": "Stepped terraced brick cells rising over emerald fields at Gokul Medh",
+            "bn": "সবুজ মাঠের মাঝে ধাপে ধাপে ওঠা গোকুল মেধ"
+          },
+          "credit": "64 Places Editorial Team",
+          "license": "own",
+          "width": 1600,
+          "height": 1067
+        }
+      ],
+      "updatedAt": "2026-12-15",
+      "searchAliases": ["gokul medh", "basor ghor", "গোকুল মেধ"]
+    },
+    {
+      "slug": "vasubihar",
+      "districtSlug": "bogura",
+      "name": {
+        "en": "Vasubihar Archaeological Site",
+        "bn": "ভাসু বিহার"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 24.9803,
+        "lng": 89.2995
+      },
+      "story": {
+        "en": "Thought to correspond to the Po-Shi-Po monastery noted by 7th-century Chinese pilgrim Xuanzang, Vasubihar preserves quiet Pala-era monastic courtyards amid rural mustard fields.",
+        "bn": "চৈনিক পরিব্রাজক হিউয়েন সাঙ বর্ণিত পো-শি-পো বিহারের সাথে শনাক্তকৃত ভাসু বিহারে পাল যুগের শান্ত বৌদ্ধ বিহারের ধ্বংসাবশেষ রয়েছে।"
+      },
+      "entryFeeBdt": {
+        "min": 20,
+        "max": 100
+      },
+      "openingHours": {
+        "en": "9:00 AM - 5:00 PM daily",
+        "bn": "প্রতিদিন সকাল ৯:০০টা - বিকাল ৫:০০টা"
+      },
+      "bestMonths": [11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/seed/bogura-vasubihar.svg",
+          "alt": {
+            "en": "Tranquil excavated monastic courtyard walls at Vasubihar in Bogura",
+            "bn": "সরিষা খেতের পাশে শান্ত ভাসু বিহার প্রত্নস্থল"
+          },
+          "credit": "64 Places Editorial Team",
+          "license": "own",
+          "width": 1600,
+          "height": 1067
+        }
+      ],
+      "updatedAt": "2026-12-15",
+      "searchAliases": ["vasubihar", "bhosu bihar", "ভাসু বিহার"]
+    }
+  ],
+  "foods": [
+    {
+      "slug": "bogurar-doi-sweet-yogurt",
+      "districtSlug": "bogura",
+      "name": {
+        "en": "Bogurar Doi (Clay-Pot Sweet Yogurt)",
+        "bn": "বগুড়ার দই"
+      },
+      "description": {
+        "en": "Slow-reduced milk caramelized to a pale amber tint and set overnight inside unglazed terracotta pots (sara) that absorb excess whey for dense velvety texture.",
+        "bn": "দুধ ধীর আঁচে ঘন করে ক্যারামেল রঙ এনে পোড়ামাটির হাঁড়িতে জমাট বাঁধানো বগুড়ার বিশ্বখ্যাত মিষ্টি দই।"
+      },
+      "priceRangeBdt": {
+        "min": 220,
+        "max": 450
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Akbaria Grand / Doi Ghar",
+            "bn": "আকবরিয়া গ্র্যান্ড ও দইঘর"
+          },
+          "area": {
+            "en": "Kabi Nazrul Islam Road, Satmatha",
+            "bn": "সাতমাথা, বগুড়া"
+          }
+        },
+        {
+          "name": {
+            "en": "Asia Sweetmeat & Moharram Ali",
+            "bn": "এশিয়া সুইটমিট ও মহরম আলী"
+          },
+          "area": {
+            "en": "Satmatha & Sherpur",
+            "bn": "সাতমাথা ও শেরপুর"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/seed/bogura-doi.svg",
+        "alt": {
+          "en": "Traditional unglazed terracotta pot holding rich golden caramelized Bogurar Doi",
+          "bn": "মাটির হাঁড়িতে জমানো সোনালি রঙের বগুড়ার দই"
+        },
+        "credit": "64 Places Editorial Team",
+        "license": "own",
+        "width": 1200,
+        "height": 900
+      },
+      "updatedAt": "2026-12-15",
+      "searchAliases": ["bogurar doi", "doi", "বগুড়ার দই", "akbaria", "asia sweetmeat"]
+    },
+    {
+      "slug": "kotkoti-mahasthangarh",
+      "districtSlug": "bogura",
+      "name": {
+        "en": "Mahasthangarh Kotkoti",
+        "bn": "মহাস্থানগড়ের কটকটি"
+      },
+      "description": {
+        "en": "Crunchy diamond-cut wheat pastries glazed in dark sugarcane molasses, ghee, and sesame—sold fresh right beside Mahasthangarh's gate.",
+        "bn": "আখের গুড়, ঘি ও তিলে মাখানো মচমচে কটকটি, যা মহাস্থানগড় ভ্রমণের অবিচ্ছেদ্য স্মৃতি।"
+      },
+      "priceRangeBdt": {
+        "min": 150,
+        "max": 320
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Mahasthangarh Gate Stalls",
+            "bn": "মহাস্থানগড় বাজার"
+          },
+          "area": {
+            "en": "Shibganj, Bogura",
+            "bn": "শিবগঞ্জ, বগুড়া"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/seed/bogura-kotkoti.svg",
+        "alt": {
+          "en": "Crispy molasses-glazed square kotkoti sweets stacked in brass tray",
+          "bn": "গুড়-তিলে ভাজা মহাস্থানগড়ের মচমচে কটকটি"
+        },
+        "credit": "64 Places Editorial Team",
+        "license": "own",
+        "width": 1200,
+        "height": 900
+      },
+      "updatedAt": "2026-12-15",
+      "searchAliases": ["kotkoti", "কটকটি", "mahasthangarh sweet"]
+    }
+  ],
+  "products": [
+    {
+      "slug": "bogurar-doi-gi",
+      "districtSlug": "bogura",
+      "name": {
+        "en": "Bogurar Doi (GI-Certified)",
+        "bn": "বগুড়ার দই (জিআই)"
+      },
+      "giCertified": true,
+      "giRegistrationNote": {
+        "en": "Certified by DPDT Bangladesh on June 25, 2023 as Geographical Indication (GI) product under the GI Products Act 2013.",
+        "bn": "২০২৩ সালের ২৫ জুন বাংলাদেশ ডিপিডিটি কর্তৃক ভৌগোলিক নির্দেশক (জিআই) পণ্য হিসেবে নিবন্ধিত।"
+      },
+      "craftStory": {
+        "en": "Over a century of dairy craft around Sherpur and Satmatha using slow wood-fired milk reduction and breathable clay pots.",
+        "bn": "শেরপুর ও সাতমাথার শতবর্ষী কারিগরদের হাতে মাটির হাঁড়িতে তৈরি ঐতিহ্যবাহী মিষ্টি দই।"
+      },
+      "whereToBuy": {
+        "en": "Asia Sweetmeat, Akbaria, Moharram Ali (Satmatha/Sherpur)",
+        "bn": "এশিয়া সুইটমিট, আকবরিয়া ও মহরম আলী (সাতমাথা/শেরপুর)"
+      },
+      "priceRangeBdt": {
+        "min": 250,
+        "max": 500
+      },
+      "media": {
+        "url": "/images/seed/bogura-doi-gi.svg",
+        "alt": {
+          "en": "Seal-wrapped terracotta sara pot of GI-certified Bogurar Doi",
+          "bn": "মাটির সরা ও হাঁড়িতে জিআই স্বীকৃত বগুড়ার দই"
+        },
+        "credit": "64 Places Editorial Team",
+        "license": "own",
+        "width": 1200,
+        "height": 900
+      },
+      "updatedAt": "2026-12-15",
+      "searchAliases": ["bogurar doi gi", "bogura yogurt", "বগুড়ার দই"]
+    }
+  ],
+  "routes": [
+    {
+      "id": "dhaka-to-bogura-bus",
+      "districtSlug": "bogura",
+      "origin": "dhaka",
+      "summaryMode": "bus",
+      "easiestBadge": true,
+      "totalDistanceKm": 197,
+      "totalDurationMin": {
+        "min": 270,
+        "max": 360
+      },
+      "totalFareBdt": {
+        "min": 550,
+        "max": 1400
+      },
+      "tips": {
+        "en": "Direct coaches run continuously from Gabtoli/Mohakhali across Jamuna Bridge to Banani/Satmatha in Bogura.",
+        "bn": "যমুনা সেতু হয়ে গাবতলী ও মহাখালী থেকে সরাসরি বাসে বগুড়ার সাতমাথায় পৌঁছানো যায়।"
+      },
+      "legs": [
+        {
+          "mode": "bus",
+          "fromHub": {
+            "en": "Gabtoli & Mohakhali Bus Terminal, Dhaka",
+            "bn": "গাবতলী ও মহাখালী বাস টার্মিনাল, ঢাকা"
+          },
+          "toHub": {
+            "en": "Banani / Satmatha, Bogura",
+            "bn": "বনানী / সাতমাথা, বগুড়া"
+          },
+          "operators": ["SR Travels", "Hanif Enterprise", "Shyamoli Paribahan", "TR Travels"],
+          "durationMin": {
+            "min": 270,
+            "max": 360
+          },
+          "fareBdt": {
+            "min": 550,
+            "max": 1400
+          }
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "searchAliases": ["dhaka bogura bus", "sr travels bogura", "বগুড়া বাস"]
+    },
+    {
+      "id": "dhaka-to-bogura-train",
+      "districtSlug": "bogura",
+      "origin": "dhaka",
+      "summaryMode": "train",
+      "easiestBadge": false,
+      "totalDistanceKm": 235,
+      "totalDurationMin": {
+        "min": 330,
+        "max": 390
+      },
+      "totalFareBdt": {
+        "min": 365,
+        "max": 1200
+      },
+      "bookingLinks": [
+        {
+          "label": {
+            "en": "Bangladesh Railway e-Ticket",
+            "bn": "বাংলাদেশ রেলওয়ে ই-টিকিট"
+          },
+          "url": "https://eticket.railway.gov.bd/"
+        }
+      ],
+      "legs": [
+        {
+          "mode": "train",
+          "fromHub": {
+            "en": "Kamalapur Railway Station, Dhaka",
+            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+          },
+          "toHub": {
+            "en": "Bogura Railway Station",
+            "bn": "বগুড়া রেলওয়ে স্টেশন"
+          },
+          "operators": ["Rangpur Express", "Lalmoni Express", "Kurigram Express"],
+          "durationMin": {
+            "min": 330,
+            "max": 390
+          },
+          "fareBdt": {
+            "min": 365,
+            "max": 1200
+          }
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "searchAliases": ["dhaka bogura train", "বগুড়া ট্রেন"]
+    }
+  ],
+  "stays": [
+    {
+      "id": "bogura-momo-inn",
+      "districtSlug": "bogura",
+      "name": {
+        "en": "Momo Inn Hotel & Resort",
+        "bn": "মম ইন হোটেল অ্যান্ড রিসোর্ট"
+      },
+      "tier": "luxury",
+      "area": {
+        "en": "Nawdapara, Rangpur Road",
+        "bn": "নওদাপাড়া, রংপুর রোড"
+      },
+      "priceBandBdt": {
+        "min": 8500,
+        "max": 19500
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-15",
+      "searchAliases": ["momo inn bogura"]
+    },
+    {
+      "id": "bogura-naz-garden",
+      "districtSlug": "bogura",
+      "name": {
+        "en": "Hotel Naz Garden",
+        "bn": "হোটেল নাজ গার্ডেন"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Silimpur, Bogura",
+        "bn": "ছিলিমপুর, বগুড়া"
+      },
+      "priceBandBdt": {
+        "min": 4500,
+        "max": 9800
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-15",
+      "searchAliases": ["naz garden bogura"]
+    }
+  ],
+  "itineraries": [
+    {
+      "slug": "bogura-2-day-citadel",
+      "districtSlug": "bogura",
+      "title": {
+        "en": "2-Day Bogura: Pundranagara & Doi Trail",
+        "bn": "বগুড়ায় ২ দিন: মহাস্থানগড় ও দইয়ের স্বাদ"
+      },
+      "durationDays": 2,
+      "summary": {
+        "en": "Walk ancient Maurya–Pala ruins and taste authentic GI-certified Bogurar Doi.",
+        "bn": "মহাস্থানগড়, গোকুল মেধ ও সাতমাথার ঐতিহ্যবাহী দই ভ্রমণের পরিকল্পনা।"
+      },
+      "days": [
+        {
+          "dayNumber": 1,
+          "title": {
+            "en": "Mahasthangarh & Kotkoti",
+            "bn": "মহাস্থানগড় ও কটকটি"
+          },
+          "placeSlugs": ["mahasthangarh", "gokul-medh"],
+          "summary": {
+            "en": "Explore museum artifacts, ramparts, Gokul Medh, and try kotkoti.",
+            "bn": "জাদুঘর, দুর্গপ্রাচীর ও গোকুল মেধ ঘুরে কটকটি খান।"
+          }
+        },
+        {
+          "dayNumber": 2,
+          "title": {
+            "en": "Vasubihar & Satmatha Doi",
+            "bn": "ভাসু বিহার ও দই"
+          },
+          "placeSlugs": ["vasubihar"],
+          "summary": {
+            "en": "Morning visit to Vasubihar before collecting clay-pot doi at Satmatha.",
+            "bn": "সকালে ভাসু বিহার ঘুরে সাতমাথা থেকে দই নিন।"
+          }
+        }
+      ],
+      "updatedAt": "2026-12-15",
+      "searchAliases": ["bogura 2 day"]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Naogaon Aromatic Rice (Jirashail/Chinigura)">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="hsl(40 38% 92%)"/>
+      <stop offset="100%" stop-color="hsl(16 32% 92%)"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <g stroke="hsl(16 58% 36%)" stroke-opacity="0.08" stroke-width="1.5" fill="none">
+    <path d="M0,180 Q420,108 840,216 T1200,162"/>
+    <path d="M0,306 Q360,243 780,342 T1200,288"/>
+  </g>
+  <g stroke="hsl(16 58% 36%)" stroke-width="2.5" opacity="0.22" fill="none">
+    <polygon points="863,135 1035,363 863,590 690,363"/>
+    <polygon points="863,202 975,363 863,523 750,363"/>
+    <polygon points="863,270 915,363 863,455 810,363"/>
+  </g>
+  <circle cx="863" cy="363" r="37" fill="hsl(40 76% 42%)" opacity="0.38"/>
+  <path d="M0,658 L1200,658 L1200,900 L0,900 Z" fill="hsl(188 64% 25%)" opacity="0.18"/>
+  <rect x="72" y="603" width="672" height="225" rx="14" fill="hsl(42 40% 99% / 0.92)" stroke="hsl(16 58% 36%)" stroke-opacity="0.18" stroke-width="2"/>
+  <rect x="100" y="629" width="48" height="4" rx="2" fill="hsl(40 76% 42%)"/>
+  <text x="100" y="662" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="600" letter-spacing="2.2" fill="hsl(16 58% 36%)">NAOGAON · REGIONAL CRAFT</text>
+  <text x="100" y="720" font-family="Georgia, serif" font-size="43" font-weight="700" fill="hsl(204 28% 14%)">Naogaon Aromatic Rice (Jirashail/Chinigura)</text>
+  <text x="100" y="767" font-family="system-ui, sans-serif" font-size="26" font-weight="500" fill="hsl(204 16% 36%)">নওগাঁর সুগন্ধি চাল ও জিরাশাইল</text>
+  <text x="100" y="806" font-family="ui-monospace, monospace" font-size="17" fill="hsl(16 58% 36%)">BDT 90–180</text>
+</svg>

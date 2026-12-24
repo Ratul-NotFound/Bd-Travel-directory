@@ -1,0 +1,74 @@
+{
+  "district": {
+    "slug": "khagrachari",
+    "name": {
+      "en": "Khagrachari",
+      "bn": "খাগড়াছড়ি"
+    },
+    "division": "chattogram",
+    "tier": "preview",
+    "tagline": {
+      "en": "Alutila mystery cave, Risang Waterfall, and scenic mountain road to Sajek",
+      "bn": "আলুটিলা গুহা, রিছাং ঝর্ণা ও সাজেক যাওয়ার পাহাড়ি প্রবেশদ্বার"
+    },
+    "knownFor": [
+      {
+        "en": "Alutila Cave & Suspension Bridge",
+        "bn": "আলুটিলা গুহা ও ঝুলন্ত সেতু"
+      },
+      {
+        "en": "Risang Waterfall",
+        "bn": "রিছাং ঝর্ণা"
+      },
+      {
+        "en": "Primary road gateway to Sajek Valley",
+        "bn": "সাজেক ভ্যালি যাওয়ার সড়কপথ"
+      }
+    ],
+    "distanceFromDhakaKm": 272,
+    "coordinates": {
+      "lat": 23.1193,
+      "lng": 91.9847
+    },
+    "heroMedia": {
+      "url": "/images/seed/khagrachari-hero.svg",
+      "alt": {
+        "en": "Editorial vector vista representing Khagrachari district in chattogram division",
+        "bn": "চট্টগ্রাম বিভাগের খাগড়াছড়ি জেলার দৃশ্যপট"
+      },
+      "credit": "64 Places Editorial Team",
+      "license": "own",
+      "width": 1600,
+      "height": 1067
+    },
+    "bestMonths": [9, 10, 11, 12, 1, 2],
+    "foreignVisitorInfo": {
+      "permitRequired": true,
+      "permitDetails": {
+        "en": "Foreign passport holders require prior CHT clearance / NOC from the Ministry of Home Affairs and Khagrachari DC Office (apply 7–10 days ahead with passport, visa copy, and itinerary). Army/BGB checkpoints verify clearance on routes toward Dighinala and Sajek Valley.",
+        "bn": "বিদেশি নাগরিকদের খাগড়াছড়ি ভ্রমণ এবং দীঘিনালা-সাজেক সড়ক ব্যবহারের জন্য স্বরাষ্ট্র মন্ত্রণালয় ও জেলা প্রশাসকের কার্যালয় থেকে ৭–১০ দিন আগে পূর্বানুমতি (এনওসি) নেওয়া বাধ্যতামূলক।"
+      },
+      "atmAndCashNote": {
+        "en": "ATMs operate in Khagrachari town (Shapla Chattar); withdraw BDT cash before leaving for Alutila or Sajek.",
+        "bn": "শাপলা চত্বরে এটিএম আছে; আলুটিলা বা সাজেক যাওয়ার আগে নগদ টাকা সাথে নিন।"
+      },
+      "networkCoverage": {
+        "en": "4G available in Khagrachari town; hill ridges drop intermittently (Robi/Teletalk strongest).",
+        "bn": "খাগড়াছড়ি শহরে ৪জি থাকে; পাহাড়ি পথে রবি/টেলিটক তুলনামূলক ভালো কাজ করে।"
+      },
+      "etiquetteAndSafety": {
+        "en": "Seek consent before photographing Tripura, Chakma, or Marma villagers. Carry torches and gripped sandals for Alutila Cave.",
+        "bn": "স্থানীয় জনগোষ্ঠীর ছবি তোলার আগে অনুমতি নিন এবং আলুটিলা গুহায় টর্চ ও গ্রিপযুক্ত জুতা ব্যবহার করুন।"
+      },
+      "touristPoliceContact": "+8801320222222 (Emergency: 999)"
+    },
+    "nearbyDistrictSlugs": ["rangamati", "chattogram", "feni"],
+    "updatedAt": "2026-12-15",
+    "searchAliases": ["khagrachari", "khagrachhari", "খাগড়াছড়ি", "alutila", "risang", "sajek"]
+  },
+  "places": [],
+  "foods": [],
+  "products": [],
+  "routes": [],
+  "stays": []
+}

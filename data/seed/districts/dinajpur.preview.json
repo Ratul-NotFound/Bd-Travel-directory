@@ -1,0 +1,93 @@
+{
+  "district": {
+    "slug": "dinajpur",
+    "name": {
+      "en": "Dinajpur",
+      "bn": "দিনাজপুর"
+    },
+    "division": "rangpur",
+    "tier": "preview",
+    "tagline": {
+      "en": "Intricate terracotta Kantajew Temple, Ramsagar lake, and GI Kataribhog rice",
+      "bn": "পোড়ামাটির কান্তজিউ মন্দির, রামসাগর দিঘি ও জিআই স্বীকৃত কাটারিভোগ চালের জেলা"
+    },
+    "knownFor": [
+      {
+        "en": "Kantajew Terracotta Temple",
+        "bn": "কান্তজিউ মন্দির"
+      },
+      {
+        "en": "Ramsagar National Park",
+        "bn": "রামসাগর দিঘি"
+      },
+      {
+        "en": "Dinajpur Kataribhog Rice (GI)",
+        "bn": "দিনাজপুরের কাটারিভোগ চাল (জিআই)"
+      }
+    ],
+    "distanceFromDhakaKm": 336,
+    "coordinates": {
+      "lat": 25.6217,
+      "lng": 88.6355
+    },
+    "heroMedia": {
+      "url": "/images/seed/dinajpur-hero.svg",
+      "alt": {
+        "en": "Editorial vector vista representing Dinajpur district in rangpur division",
+        "bn": "রংপুর বিভাগের দিনাজপুর জেলার দৃশ্যপট"
+      },
+      "credit": "64 Places Editorial Team",
+      "license": "own",
+      "width": 1600,
+      "height": 1067
+    },
+    "bestMonths": [10, 11, 12, 1, 2],
+    "nearbyDistrictSlugs": ["thakurgaon", "panchagarh", "nilphamari", "rangpur", "joypurhat"],
+    "updatedAt": "2026-12-15",
+    "searchAliases": ["dinajpur", "দিনাজপুর", "kantajew", "ramsagar", "kataribhog"]
+  },
+  "places": [],
+  "foods": [],
+  "products": [
+    {
+      "slug": "dinajpur-kataribhog-rice",
+      "districtSlug": "dinajpur",
+      "name": {
+        "en": "Dinajpur Kataribhog Rice",
+        "bn": "দিনাজপুরের কাটারিভোগ চাল"
+      },
+      "giCertified": true,
+      "giRegistrationNote": {
+        "en": "Certified by DPDT Bangladesh as a Geographical Indication (GI) aromatic rice.",
+        "bn": "বাংলাদেশ ডিপিডিটি কর্তৃক জিআই পণ্য হিসেবে নিবন্ধিত দিনাজপুরের কাটারিভোগ চাল।"
+      },
+      "craftStory": {
+        "en": "Slender, curved heirloom grain cultivated in Dinajpur famed for floral aroma in polao and payesh.",
+        "bn": "পোলাও ও পায়েসের জন্য বিখ্যাত সরু ও সুগন্ধি দিনাজপুরের ঐতিহ্যবাহী কাটারিভোগ চাল।"
+      },
+      "whereToBuy": {
+        "en": "Dinajpur Sadar & Chirirbandar Markets",
+        "bn": "দিনাজপুর সদর ও চিরিরবন্দর"
+      },
+      "priceRangeBdt": {
+        "min": 130,
+        "max": 220
+      },
+      "media": {
+        "url": "/images/seed/dinajpur-dinajpur-kataribhog-rice.svg",
+        "alt": {
+          "en": "Dinajpur Kataribhog Rice craft or specialty from dinajpur",
+          "bn": "দিনাজপুরের কাটারিভোগ চাল"
+        },
+        "credit": "64 Places Editorial Team",
+        "license": "own",
+        "width": 1200,
+        "height": 900
+      },
+      "updatedAt": "2026-12-15",
+      "searchAliases": ["kataribhog", "কাটারিভোগ"]
+    }
+  ],
+  "routes": [],
+  "stays": []
+}
