@@ -11,6 +11,7 @@ import {
 const DEFAULT_SEED_DIR = fileURLToPath(new URL("../data/seed/districts", import.meta.url));
 const DEFAULT_PUBLIC_DIR = fileURLToPath(new URL("../apps/web/public", import.meta.url));
 const MAX_SVG_BYTES = 5120;
+const MAX_RASTER_BYTES = 409_600;
 
 export const OFFICIAL_DIVISIONS: readonly Division[] = [
   "dhaka",
@@ -258,6 +259,10 @@ export async function validateAllSeedDistricts(
             } else if (url.endsWith(".svg") && fileStat.size >= MAX_SVG_BYTES) {
               errors.push(
                 `${fileName}: SVG media "${url}" is ${fileStat.size} bytes (must be < ${MAX_SVG_BYTES} bytes)`,
+              );
+            } else if (/\.(webp|jpg|jpeg|png)$/i.test(url) && fileStat.size >= MAX_RASTER_BYTES) {
+              errors.push(
+                `${fileName}: raster media "${url}" is ${fileStat.size} bytes (must be < ${MAX_RASTER_BYTES} bytes)`,
               );
             }
           } catch {

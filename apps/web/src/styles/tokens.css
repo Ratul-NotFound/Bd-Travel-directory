@@ -6,56 +6,57 @@
 :root {
   color-scheme: light;
 
-  /* Core semantic surfaces (Warm Muslin Cream) */
-  --bg-app: hsl(40 35% 96%);
-  --bg-card: hsl(42 44% 99%);
-  --bg-card-hover: hsl(40 28% 93%);
-  --bg-surface-muted: hsl(39 24% 91%);
-  --bg-glass: hsl(40 35% 96% / 0.86);
-  --bg-glass-fallback: hsl(40 35% 96%);
+  /* Core semantic surfaces (Warm Alabaster & Coastal Sand) */
+  --bg-app: hsl(36 33% 97%);
+  --bg-card: hsl(0 0% 100%);
+  --bg-card-hover: hsl(36 24% 94%);
+  --bg-surface-muted: hsl(38 25% 92%);
+  --bg-glass: hsl(36 33% 97% / 0.88);
+  --bg-glass-fallback: hsl(36 33% 97%);
 
-  /* Dark-Room Cartographer Atlas surface (used in both light & dark themes for high contrast) */
-  --bg-atlas: hsl(196 34% 8%);
-  --bg-atlas-card: hsl(196 28% 12%);
-  --border-atlas: hsl(196 20% 22%);
-  --text-atlas: hsl(42 36% 95%);
-  --text-atlas-muted: hsl(40 16% 74%);
+  /* Interactive Atlas surface (Warm Sand in light mode, Deep Slate in dark mode) */
+  --bg-atlas: hsl(38 25% 92%);
+  --bg-atlas-card: hsl(0 0% 100%);
+  --border-atlas: hsl(34 16% 83%);
+  --text-atlas: hsl(207 19% 10%);
+  --text-atlas-muted: hsl(209 13% 33%);
 
-  /* Ink & typography colors (Monsoon Ink) */
-  --text-primary: hsl(204 28% 14%);
-  --text-secondary: hsl(204 16% 34%);
-  --text-muted: hsl(204 14% 39%);
-  --text-on-accent: hsl(42 40% 99%);
+  /* Ink & typography colors (Deep Coastal Slate) */
+  --text-primary: hsl(207 19% 10%);
+  --text-secondary: hsl(209 13% 33%);
+  --text-muted: hsl(209 11% 42%);
+  --text-on-accent: hsl(0 0% 100%);
 
-  /* Delta Editorial accents */
-  --accent-river: hsl(188 64% 25%);
-  --accent-river-hover: hsl(188 66% 20%);
-  --accent-river-soft: hsl(188 45% 91%);
+  /* National Tourism accents (Bengal River Emerald & Terracotta Clay) */
+  --accent-river: hsl(178 73% 21%);
+  --accent-river-hover: hsl(178 76% 15%);
+  --accent-river-soft: hsl(176 42% 91%);
 
-  --accent-paddy: hsl(142 42% 24%);
-  --accent-paddy-soft: hsl(142 36% 91%);
+  --accent-paddy: hsl(146 48% 24%);
+  --accent-paddy-soft: hsl(144 36% 91%);
 
-  --accent-terracotta: hsl(16 58% 36%);
-  --accent-terracotta-hover: hsl(16 60% 30%);
-  --accent-terracotta-soft: hsl(16 52% 92%);
+  --accent-terracotta: hsl(16 66% 36%);
+  --accent-terracotta-hover: hsl(16 68% 30%);
+  --accent-terracotta-soft: hsl(16 55% 92%);
 
   --accent-brass: hsl(37 78% 28%);
   --accent-brass-fill: hsl(40 76% 42%);
   --accent-brass-soft: hsl(42 70% 90%);
 
   /* Borders & focus */
-  --border-subtle: hsl(38 18% 82%);
-  --border-strong: hsl(204 14% 62%);
-  --focus-ring: hsl(188 78% 30%);
+  --border-subtle: hsl(34 16% 86%);
+  --border-strong: hsl(209 13% 68%);
+  --focus-ring: hsl(178 73% 26%);
 
   /* Elevation */
-  --shadow-card: 0 2px 10px hsl(204 28% 14% / 0.06);
-  --shadow-card-hover: 0 10px 26px hsl(204 28% 14% / 0.11);
+  --shadow-card: 0 2px 12px hsl(207 19% 10% / 0.05);
+  --shadow-card-hover: 0 14px 32px hsl(207 19% 10% / 0.1);
 
-  /* Typography stacks (self-hosted WOFF2 hooks + zero-waterfall system fallbacks) */
-  --font-display: "Fraunces", "Newsreader", Georgia, "Times New Roman", serif;
-  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-bangla: "Hind Siliguri", "Noto Sans Bengali", "Nirmala UI", "Vrinda", sans-serif;
+  /* Typography stacks (bundled @fontsource WOFF2 fonts) */
+  --font-display: "Fraunces Variable", "Fraunces", Georgia, serif;
+  --font-sans:
+    "Plus Jakarta Sans Variable", "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-bangla: "Hind Siliguri", "Noto Sans Bengali", "Nirmala UI", sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 
   /* Fluid mobile-first type scale */
@@ -93,30 +94,37 @@
 [data-theme="dark"] {
   color-scheme: dark;
 
-  /* Core semantic surfaces (Warm Obsidian & Lantern Brass — never cold SaaS slate) */
-  --bg-app: hsl(30 14% 7%);
-  --bg-card: hsl(30 12% 11%);
-  --bg-card-hover: hsl(30 12% 15%);
-  --bg-surface-muted: hsl(30 11% 14%);
-  --bg-glass: hsl(30 14% 9% / 0.86);
-  --bg-glass-fallback: hsl(30 14% 9%);
+  /* Core semantic surfaces (Deep Coastal Slate) */
+  --bg-app: hsl(207 23% 8%);
+  --bg-card: hsl(208 22% 12%);
+  --bg-card-hover: hsl(208 21% 16%);
+  --bg-surface-muted: hsl(208 20% 14%);
+  --bg-glass: hsl(207 23% 9% / 0.88);
+  --bg-glass-fallback: hsl(207 23% 9%);
+
+  /* Interactive Atlas surface (Deep Slate in dark mode) */
+  --bg-atlas: hsl(205 22% 10%);
+  --bg-atlas-card: hsl(208 22% 14%);
+  --border-atlas: hsl(206 16% 22%);
+  --text-atlas: hsl(40 24% 95%);
+  --text-atlas-muted: hsl(206 14% 70%);
 
   /* Ink & typography colors */
-  --text-primary: hsl(42 34% 94%);
-  --text-secondary: hsl(38 16% 74%);
-  --text-muted: hsl(38 12% 62%);
-  --text-on-accent: hsl(30 16% 8%);
+  --text-primary: hsl(40 24% 95%);
+  --text-secondary: hsl(206 14% 72%);
+  --text-muted: hsl(206 12% 62%);
+  --text-on-accent: hsl(207 24% 8%);
 
-  /* Delta Editorial accents tuned for warm obsidian contrast */
-  --accent-river: hsl(178 58% 54%);
-  --accent-river-hover: hsl(178 62% 62%);
-  --accent-river-soft: hsl(180 34% 16%);
+  /* National Tourism accents tuned for dark slate contrast */
+  --accent-river: hsl(174 56% 52%);
+  --accent-river-hover: hsl(174 62% 60%);
+  --accent-river-soft: hsl(176 34% 16%);
 
-  --accent-paddy: hsl(142 46% 58%);
-  --accent-paddy-soft: hsl(142 30% 16%);
+  --accent-paddy: hsl(146 46% 56%);
+  --accent-paddy-soft: hsl(144 30% 16%);
 
-  --accent-terracotta: hsl(18 78% 66%);
-  --accent-terracotta-hover: hsl(18 82% 72%);
+  --accent-terracotta: hsl(16 78% 66%);
+  --accent-terracotta-hover: hsl(16 82% 72%);
   --accent-terracotta-soft: hsl(16 36% 18%);
 
   --accent-brass: hsl(42 84% 64%);
@@ -124,11 +132,11 @@
   --accent-brass-soft: hsl(40 38% 18%);
 
   /* Borders & focus */
-  --border-subtle: hsl(30 12% 20%);
-  --border-strong: hsl(32 14% 34%);
-  --focus-ring: hsl(42 84% 64%);
+  --border-subtle: hsl(206 16% 20%);
+  --border-strong: hsl(206 14% 34%);
+  --focus-ring: hsl(174 56% 56%);
 
   /* Elevation */
-  --shadow-card: 0 2px 14px hsl(30 30% 2% / 0.42);
-  --shadow-card-hover: 0 14px 32px hsl(30 30% 2% / 0.56);
+  --shadow-card: 0 2px 16px hsl(207 30% 3% / 0.45);
+  --shadow-card-hover: 0 16px 36px hsl(207 30% 3% / 0.6);
 }

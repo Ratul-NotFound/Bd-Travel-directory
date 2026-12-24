@@ -1,5 +1,10 @@
 ---
 import { BRAND_NAME, DEFAULT_LOCALE, SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
+import "@fontsource-variable/fraunces";
+import "@fontsource-variable/plus-jakarta-sans";
+import "@fontsource/hind-siliguri/400.css";
+import "@fontsource/hind-siliguri/600.css";
+import "@fontsource/hind-siliguri/700.css";
 import SiteFooter from "../components/layout/SiteFooter.astro";
 import SiteHeader from "../components/layout/SiteHeader.astro";
 import { switchLocalePath } from "../lib/i18n.js";
@@ -13,6 +18,7 @@ export interface Props {
   canonicalPath?: string;
   noindex?: boolean;
   ogImage?: string;
+  overlayHeader?: boolean;
 }
 
 const {
@@ -22,7 +28,8 @@ const {
   alternatePaths,
   canonicalPath,
   noindex = false,
-  ogImage = "/images/seed/dhaka-hero.svg",
+  ogImage = "/images/photos/dhaka.webp",
+  overlayHeader = false,
 } = Astro.props;
 
 const isBangla = lang === "bn";
@@ -96,7 +103,7 @@ const skipLabel = isBangla ? "মূল অংশে যান" : "Skip to main 
   <body class="flex min-h-dvh flex-col bg-app text-ink antialiased">
     <a href="#main-content" class="skip-link">{skipLabel}</a>
 
-    <SiteHeader lang={lang} />
+    <SiteHeader lang={lang} overlay={overlayHeader} />
 
     <main id="main-content" tabindex="-1" class="flex-1 focus:outline-none">
       <slot />

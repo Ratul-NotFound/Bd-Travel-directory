@@ -4,9 +4,10 @@ import { localizedPath, pickText, switchLocalePath } from "../../lib/i18n.js";
 
 export interface Props {
   lang?: SupportedLocale;
+  overlay?: boolean;
 }
 
-const { lang = DEFAULT_LOCALE } = Astro.props;
+const { lang = DEFAULT_LOCALE, overlay = false } = Astro.props;
 const isBangla = lang === "bn";
 const otherLang: SupportedLocale = lang === "en" ? "bn" : "en";
 
@@ -16,14 +17,13 @@ const searchHref = localizedPath(lang, "/search");
 
 const navItems = [
   { href: localizedPath(lang, "/districts"), label: { en: "Districts", bn: "জেলা" } },
+  { href: localizedPath(lang, "/food"), label: { en: "Food", bn: "খাবার" } },
   { href: localizedPath(lang, "/heritage"), label: { en: "Heritage", bn: "ঐতিহ্য" } },
-  { href: localizedPath(lang, "/gi-products"), label: { en: "GI Crafts", bn: "জিআই পণ্য" } },
-  { href: localizedPath(lang, "/food"), label: { en: "Cuisine", bn: "খাবার" } },
   {
     href: localizedPath(lang, "/bangladesh-essentials"),
     label: { en: "Essentials", bn: "প্রয়োজনীয়" },
   },
-  { href: localizedPath(lang, "/plan"), label: { en: "Itinerary", bn: "পরিকল্পনা" } },
+  { href: localizedPath(lang, "/plan"), label: { en: "Plan Trip", bn: "পরিকল্পনা" } },
 ] as const;
 
 const currentPath = Astro.url.pathname.replace(/\/+$/, "") || "/";
@@ -35,89 +35,72 @@ const isActivePath = (href: string): boolean => {
   return currentPath === normalized || currentPath.startsWith(`${normalized}/`);
 };
 
-const switchLabel = otherLang === "bn" ? "বাংলা" : "EN";
+const switchLabel = otherLang === "bn" ? "বাংলা" : "English";
 const switchAriaLabel =
   otherLang === "bn" ? "বাংলা সংস্করণে পরিবর্তন করুন" : "Switch to English version";
-const searchLabel = isBangla ? "খুঁজুন" : "Index";
-const searchAriaLabel = isBangla ? "জেলা, খাবার ও ঐতিহ্য খুঁজুন" : "Search districts, food, and heritage";
+const searchLabel = isBangla ? "খুঁজুন" : "Search";
+const searchAriaLabel = isBangla
+  ? "জেলা, খাবার ও ঐতিহ্য খুঁজুন"
+  : "Search districts, food, and heritage";
 const themeToggleLabel = isBangla
   ? "আলো ও অন্ধকার থিম পরিবর্তন করুন"
   : "Toggle light and dark theme";
 const menuToggleLabel = isBangla ? "নেভিগেশন মেনু খুলুন বা বন্ধ করুন" : "Toggle navigation menu";
 const primaryNavLabel = isBangla ? "প্রধান নেভিগেশন" : "Primary navigation";
 const utilityNavLabel = isBangla ? "ভাষা, অনুসন্ধান ও থিম" : "Search, language, and theme";
-const folioEdition = isBangla ? "ডেল্টা আর্কাইভ" : "DELTA ATLAS";
 ---
 
-<header class="glass-panel sticky top-0 z-40">
-  <div class="mx-auto flex max-w-[90rem] items-center justify-between gap-3 px-4 py-1.5 sm:px-6 lg:px-10">
-    <!-- Minimalist Architectural Folio Mark -->
+<header
+  data-overlay-header={overlay ? "true" : "false"}
+  data-scrolled="false"
+  class:list={[
+    "site-header z-40 transition-all duration-300",
+    overlay ? "fixed inset-x-0 top-0" : "sticky top-0 border-b border-border-subtle bg-glass backdrop-blur-md",
+  ]}
+>
+  <div class="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-2.5 sm:px-6 lg:px-8">
+    <!-- Clean Tourism Wordmark -->
     <a
       href={homeHref}
-      class="touch-target shrink-0 gap-3 px-1 text-ink no-underline transition-opacity hover:opacity-80"
+      class="header-brand touch-target shrink-0 gap-2.5 rounded-lg px-1.5 no-underline transition-opacity hover:opacity-85"
     >
       <span
         aria-hidden="true"
-        class="inline-flex h-9 w-9 items-center justify-center border border-ink/80 font-mono text-xs font-bold tracking-tighter text-ink"
+        class="brand-mark inline-flex h-9 w-9 items-center justify-center rounded-xl bg-river font-display text-sm font-bold text-on-accent shadow-sm"
       >
-        {isBangla ? "৬৪" : "64°"}
+        {isBangla ? "৬৪" : "64"}
       </span>
-      <span class="flex flex-col leading-none">
-        <span class="font-display text-base font-bold tracking-tight sm:text-lg">
-          {BRAND_NAME}
-        </span>
-        <span class="hidden font-mono text-[10px] font-semibold uppercase tracking-[0.2em] text-ink-muted sm:block">
-          {folioEdition}
-        </span>
+      <span class="font-display text-lg font-bold tracking-tight sm:text-xl">
+        {BRAND_NAME}
       </span>
     </a>
 
-    <!-- Hairline Editorial Index Links -->
-    <nav aria-label={primaryNavLabel} class="hidden items-center lg:flex">
+    <!-- Clean Centered Navigation -->
+    <nav aria-label={primaryNavLabel} class="hidden items-center gap-1 lg:flex">
       {
-        navItems.map((item, idx) => {
+        navItems.map((item) => {
           const active = isActivePath(item.href);
           return (
-            <div class="flex items-center">
-              {idx > 0 && (
-                <span aria-hidden="true" class="px-1 font-mono text-[11px] text-border-strong">
-                  /
-                </span>
-              )}
-              <a
-                href={item.href}
-                aria-current={active ? "page" : undefined}
-                class:list={[
-                  "editorial-nav-link touch-target relative px-2.5 text-xs font-semibold uppercase tracking-[0.12em] whitespace-nowrap no-underline transition-colors",
-                  active ? "text-river" : "text-ink-secondary hover:text-ink",
-                ]}
-                data-active={active ? "true" : "false"}
-              >
-                {active && (
-                  <span
-                    aria-hidden="true"
-                    class="mr-1.5 inline-block h-1.5 w-1.5 rounded-full bg-terracotta"
-                  />
-                )}
-                <span>{pickText(item.label, lang)}</span>
-              </a>
-            </div>
+            <a
+              href={item.href}
+              aria-current={active ? "page" : undefined}
+              data-active={active ? "true" : "false"}
+              class="header-nav-link touch-target rounded-full px-4 text-sm font-semibold whitespace-nowrap no-underline transition-colors"
+            >
+              {pickText(item.label, lang)}
+            </a>
           );
         })
       }
     </nav>
 
-    <!-- Unified Single-Pill Dock -->
-    <div
-      role="group"
-      aria-label={utilityNavLabel}
-      class="flex items-center divide-x divide-border-subtle overflow-hidden rounded-full border border-border-strong bg-card/90 shadow-sm"
-    >
+    <!-- Utility Controls -->
+    <div role="group" aria-label={utilityNavLabel} class="flex items-center gap-1.5 sm:gap-2">
       <a
         href={searchHref}
         data-search-trigger
         aria-label={searchAriaLabel}
-        class="touch-target gap-1.5 px-3.5 text-xs font-semibold uppercase tracking-wider text-ink no-underline transition-colors hover:bg-card-hover hover:text-river"
+        class="header-pill touch-target gap-1.5 rounded-full border px-3.5 text-sm font-medium no-underline transition-colors"
       >
         <svg
           aria-hidden="true"
@@ -125,7 +108,7 @@ const folioEdition = isBangla ? "ডেল্টা আর্কাইভ" : "DE
           fill="none"
           class="h-4 w-4 shrink-0"
           stroke="currentColor"
-          stroke-width="1.9"
+          stroke-width="2"
           stroke-linecap="round"
           stroke-linejoin="round"
         >
@@ -140,7 +123,7 @@ const folioEdition = isBangla ? "ডেল্টা আর্কাইভ" : "DE
         hreflang={otherLang}
         lang={otherLang}
         aria-label={switchAriaLabel}
-        class="touch-target px-3.5 font-mono text-xs font-bold tracking-wider text-ink no-underline transition-colors hover:bg-card-hover hover:text-terracotta"
+        class="header-pill touch-target rounded-full border px-3.5 text-sm font-semibold no-underline transition-colors"
       >
         {switchLabel}
       </a>
@@ -150,7 +133,7 @@ const folioEdition = isBangla ? "ডেল্টা আর্কাইভ" : "DE
         data-theme-toggle
         aria-label={themeToggleLabel}
         aria-pressed="false"
-        class="touch-target px-3 text-ink transition-colors hover:bg-card-hover"
+        class="header-pill touch-target rounded-full border px-2.5 transition-colors"
       >
         <svg
           aria-hidden="true"
@@ -159,7 +142,7 @@ const folioEdition = isBangla ? "ডেল্টা আর্কাইভ" : "DE
           fill="none"
           class="h-4 w-4"
           stroke="currentColor"
-          stroke-width="1.9"
+          stroke-width="2"
           stroke-linecap="round"
           stroke-linejoin="round"
         >
@@ -172,7 +155,7 @@ const folioEdition = isBangla ? "ডেল্টা আর্কাইভ" : "DE
           fill="none"
           class="h-4 w-4"
           stroke="currentColor"
-          stroke-width="1.9"
+          stroke-width="2"
           stroke-linecap="round"
           stroke-linejoin="round"
         >
@@ -187,16 +170,16 @@ const folioEdition = isBangla ? "ডেল্টা আর্কাইভ" : "DE
         aria-label={menuToggleLabel}
         aria-expanded="false"
         aria-controls="mobile-nav-drawer"
-        class="touch-target px-3 text-ink transition-colors hover:bg-card-hover lg:hidden"
+        class="header-pill touch-target rounded-full border px-2.5 transition-colors lg:hidden"
       >
         <svg
           aria-hidden="true"
           data-icon-menu
           viewBox="0 0 24 24"
           fill="none"
-          class="h-4 w-4"
+          class="h-5 w-5"
           stroke="currentColor"
-          stroke-width="1.9"
+          stroke-width="2"
           stroke-linecap="round"
           stroke-linejoin="round"
         >
@@ -207,9 +190,9 @@ const folioEdition = isBangla ? "ডেল্টা আর্কাইভ" : "DE
           data-icon-close
           viewBox="0 0 24 24"
           fill="none"
-          class="hidden h-4 w-4"
+          class="hidden h-5 w-5"
           stroke="currentColor"
-          stroke-width="1.9"
+          stroke-width="2"
           stroke-linecap="round"
           stroke-linejoin="round"
         >
@@ -219,16 +202,11 @@ const folioEdition = isBangla ? "ডেল্টা আর্কাইভ" : "DE
     </div>
   </div>
 
-  <!-- GPU-Composited Scroll Reading Progress Hairline -->
-  <div aria-hidden="true" class="header-scroll-rail relative h-[2px] w-full overflow-hidden bg-transparent">
-    <div class="header-scroll-bar h-full w-full origin-left bg-terracotta"></div>
-  </div>
-
-  <div id="mobile-nav-drawer" class="accordion-panel lg:hidden" data-open="false" inert>
+  <div id="mobile-nav-drawer" class="accordion-panel border-t border-border-subtle bg-card text-ink lg:hidden" data-open="false" inert>
     <div class="accordion-panel-inner">
       <nav
         aria-label={primaryNavLabel}
-        class="mx-auto grid max-w-[90rem] grid-cols-2 gap-1 border-t border-border-subtle px-4 py-3 sm:grid-cols-3 sm:px-6"
+        class="mx-auto grid max-w-7xl grid-cols-2 gap-1.5 px-4 py-3 sm:grid-cols-3 sm:px-6"
       >
         {
           navItems.map((item) => {
@@ -238,8 +216,10 @@ const folioEdition = isBangla ? "ডেল্টা আর্কাইভ" : "DE
                 href={item.href}
                 aria-current={active ? "page" : undefined}
                 class:list={[
-                  "touch-target justify-start border-b border-border-subtle/50 px-2 text-xs font-semibold uppercase tracking-wider no-underline",
-                  active ? "text-river" : "text-ink-secondary hover:text-ink",
+                  "touch-target justify-start rounded-lg px-3 text-sm font-semibold no-underline",
+                  active
+                    ? "bg-river-soft text-river"
+                    : "text-ink-secondary hover:bg-card-hover hover:text-ink",
                 ]}
               >
                 {pickText(item.label, lang)}
@@ -269,56 +249,72 @@ const folioEdition = isBangla ? "ডেল্টা আর্কাইভ" : "DE
     display: block;
   }
 
-  .editorial-nav-link::after {
-    content: "";
-    position: absolute;
-    left: 0.625rem;
-    right: 0.625rem;
-    bottom: 0.5rem;
-    height: 1.5px;
-    background-color: var(--accent-terracotta);
-    transform: scaleX(0);
-    transform-origin: left center;
-    transition: transform var(--duration-fast) var(--ease-snappy);
+  /* Default solid/glass header styles */
+  .site-header .header-brand {
+    color: var(--text-primary);
+  }
+  .site-header .header-nav-link {
+    color: var(--text-secondary);
+  }
+  .site-header .header-nav-link:hover {
+    background-color: var(--bg-card-hover);
+    color: var(--text-primary);
+  }
+  .site-header .header-nav-link[data-active="true"] {
+    background-color: var(--accent-river-soft);
+    color: var(--accent-river);
+  }
+  .site-header .header-pill {
+    border-color: var(--border-subtle);
+    background-color: var(--bg-card);
+    color: var(--text-primary);
+  }
+  .site-header .header-pill:hover {
+    border-color: var(--border-strong);
+    background-color: var(--bg-card-hover);
   }
 
-  .editorial-nav-link:hover::after,
-  .editorial-nav-link[data-active="true"]::after {
-    transform: scaleX(1);
+  /* Transparent overlay over hero photography */
+  .site-header[data-overlay-header="true"][data-scrolled="false"] {
+    background: linear-gradient(to bottom, rgba(10, 15, 19, 0.65), rgba(10, 15, 19, 0));
+  }
+  .site-header[data-overlay-header="true"][data-scrolled="false"] .header-brand,
+  .site-header[data-overlay-header="true"][data-scrolled="false"] .header-nav-link {
+    color: #ffffff;
+  }
+  .site-header[data-overlay-header="true"][data-scrolled="false"] .header-nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.14);
+    color: #ffffff;
+  }
+  .site-header[data-overlay-header="true"][data-scrolled="false"] .header-pill {
+    border-color: rgba(255, 255, 255, 0.28);
+    background-color: rgba(15, 20, 24, 0.36);
+    color: #ffffff;
+    backdrop-filter: blur(10px);
+  }
+  .site-header[data-overlay-header="true"][data-scrolled="false"] .header-pill:hover {
+    background-color: rgba(255, 255, 255, 0.22);
   }
 
-  .header-scroll-bar {
-    transform: scaleX(0);
-  }
-
-  @supports (animation-timeline: scroll()) {
-    @media (prefers-reduced-motion: no-preference) {
-      @keyframes headerScrollProgress {
-        from {
-          transform: scaleX(0);
-        }
-        to {
-          transform: scaleX(1);
-        }
-      }
-
-      .header-scroll-bar {
-        animation: headerScrollProgress linear both;
-        animation-timeline: scroll(root block);
-      }
-    }
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    .editorial-nav-link::after {
-      transition: none !important;
-    }
-    .header-scroll-bar {
-      animation: none !important;
-      transform: scaleX(0) !important;
-    }
+  /* Scrolled frosted glass state */
+  .site-header[data-overlay-header="true"][data-scrolled="true"] {
+    background-color: var(--bg-glass);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-bottom: 1px solid var(--border-subtle);
   }
 </style>
+
+<script>
+  const headerEl = document.querySelector<HTMLElement>(".site-header[data-overlay-header='true']");
+  if (headerEl) {
+    const updateScrollState = () => {
+      headerEl.setAttribute("data-scrolled", window.scrollY > 72 ? "true" : "false");
+    };
+    updateScrollState();
+    window.addEventListener("scroll", updateScrollState, { passive: true });
+  }
+</script>
 
 <script is:inline>
   (() => {

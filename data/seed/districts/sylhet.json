@@ -35,15 +35,15 @@
       "lng": 91.8687
     },
     "heroMedia": {
-      "url": "/images/seed/sylhet-hero.svg",
+      "url": "/images/photos/sylhet.webp",
       "alt": {
         "en": "Terraced green tea estates in Sylhet under morning mist",
         "bn": "ভোরের কুয়াশায় ঘেরা সিলেটের সবুজ চা বাগান"
       },
       "credit": "64 Places Editorial Team",
       "license": "own",
-      "width": 1600,
-      "height": 1067
+      "width": 1280,
+      "height": 720
     },
     "introStory": {
       "en": "Set along the Surma Valley in northeastern Bangladesh, Sylhet blends lush tea estates, monsoon-fed haor wetlands, and clear Himalayan-runoff rivers with centuries of Sufi heritage and Manipuri craft traditions.",
@@ -384,15 +384,15 @@
         "max": 4500
       },
       "media": {
-        "url": "/images/seed/sylhet-shital-pati.svg",
+        "url": "/images/photos/shital-pati.webp",
         "alt": {
           "en": "Handwoven geometric patterned Shital Pati mat from Sylhet",
           "bn": "সিলেটের হাতে বোনা নকশাদার শীতল পাটি"
         },
         "credit": "64 Places Editorial Team",
         "license": "own",
-        "width": 1200,
-        "height": 900
+        "width": 960,
+        "height": 720
       },
       "updatedAt": "2026-12-15",
       "searchAliases": ["shital pati", "শীতল পাটি", "murta cane", "sylhet craft"]

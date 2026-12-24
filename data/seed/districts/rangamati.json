@@ -35,15 +35,15 @@
       "lng": 92.1789
     },
     "heroMedia": {
-      "url": "/images/seed/rangamati-hero.svg",
+      "url": "/images/photos/rangamati.webp",
       "alt": {
         "en": "Wooden lake boat gliding across emerald waters of Kaptai Lake surrounded by forested hills",
         "bn": "সবুজ পাহাড়ঘেরা কাপ্তাই হ্রদের স্বচ্ছ জলে কাঠের নৌকা"
       },
       "credit": "64 Places Editorial Team",
       "license": "own",
-      "width": 1600,
-      "height": 1067
+      "width": 1280,
+      "height": 720
     },
     "introStory": {
       "en": "Spread across misty peninsulas on Kaptai Lake—Bangladesh's largest artificial reservoir—Rangamati invites unhurried wooden-boat journeys past Shuvolong cliffs, Buddhist monasteries, bamboo markets, and the iconic Chakma Rajbari.",

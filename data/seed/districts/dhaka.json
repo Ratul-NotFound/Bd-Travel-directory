@@ -35,15 +35,15 @@
       "lng": 90.4125
     },
     "heroMedia": {
-      "url": "/images/seed/dhaka-hero.svg",
+      "url": "/images/photos/dhaka.webp",
       "alt": {
         "en": "Sunset silhouettes of domes and riverboats along the Buriganga waterfront in Dhaka",
         "bn": "বুড়িগঙ্গার তীরে গোধূলির আলোয় ঢাকার ঐতিহাসিক গম্বুজ ও নৌকার সারি"
       },
       "credit": "64 Places Editorial Team",
       "license": "own",
-      "width": 1600,
-      "height": 1067
+      "width": 1280,
+      "height": 720
     },
     "introStory": {
       "en": "Bangladesh's capital bridges two rhythms: the monumental concrete geometry of Louis Kahn's Parliament and modern Gulshan–Banani avenues in the north, and the dense Mughal gateways, brass workshops, book bazaars, and morning biryani cauldrons of Old Dhaka beside the Buriganga River.",

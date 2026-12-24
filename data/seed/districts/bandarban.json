@@ -35,15 +35,15 @@
       "lng": 92.2184
     },
     "heroMedia": {
-      "url": "/images/seed/bandarban-hero.svg",
+      "url": "/images/photos/bandarban.webp",
       "alt": {
         "en": "Layered misty mountain ridges rising above clouds at dawn in Bandarban",
         "bn": "ভোরের মেঘ ভেদ করে জেগে ওঠা বান্দরবানের সবুজ পাহাড়ের স্তর"
       },
       "credit": "64 Places Editorial Team",
       "license": "own",
-      "width": 1600,
-      "height": 1067
+      "width": 1280,
+      "height": 720
     },
     "introStory": {
       "en": "Home to Bangladesh's highest peaks, Bandarban winds from the Sangu River town upward through bamboo ridges to Chimbuk, Nilgiri, and Boga Lake. Its hill bazaars and villages reflect the enduring textile, music, and farming traditions of Marma, Mro, Bawm, Chak, and Tripura communities.",

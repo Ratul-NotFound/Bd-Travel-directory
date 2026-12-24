@@ -35,7 +35,12 @@ function isNavigationRequest(request) {
 }
 
 function isStaticAssetPath(pathname) {
-  return pathname.startsWith("/_astro/") || pathname.startsWith("/images/seed/");
+  return (
+    pathname.startsWith("/_astro/") ||
+    pathname.startsWith("/images/seed/") ||
+    pathname.startsWith("/images/photos/") ||
+    pathname.startsWith("/icons/")
+  );
 }
 
 self.addEventListener("fetch", (event) => {
@@ -110,7 +115,16 @@ self.addEventListener("fetch", (event) => {
         }
 
         const fresh = await networkPromise;
-        return fresh || Response.error();
+        if (fresh) {
+          return fresh;
+        }
+        if (/\.(webp|svg|png|jpe?g|avif)$/i.test(url.pathname)) {
+          return new Response('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1 1"/>', {
+            status: 200,
+            headers: { "Content-Type": "image/svg+xml" },
+          });
+        }
+        return Response.error();
       }),
     );
   }

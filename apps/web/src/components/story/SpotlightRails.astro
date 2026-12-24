@@ -25,81 +25,75 @@ const districtLabel = (slug: string): string => {
   return entry ? pickText(entry, lang) : slug;
 };
 
-const formatIssueIndex = (idx: number): string => {
-  const raw = String(idx + 1).padStart(2, "0");
-  return isBangla ? toBanglaDigits(raw) : raw;
-};
-
 const copy = isBangla
   ? {
-      flagshipEyebrow: "০৩ / ফ্ল্যাগশিপ সূচি",
-      flagshipTitle: "শীর্ষ ১০ জেলার পূর্ণাঙ্গ অধ্যায়",
+      flagshipEyebrow: "শীর্ষ গন্তব্য",
+      flagshipTitle: "প্রধান ১০ জেলার পূর্ণাঙ্গ ভ্রমণ গাইড",
       flagshipNote:
-        "যে কোনো জেলার নামের ওপর মাউস রাখুন বা ফোকাস করুন প্রিভিউ দেখতে—ক্লিক করলেই বিস্তারিত ভ্রমণসূচি, রুট ও খাবার গাইড খুলবে।",
+        "ঢাকা থেকে ধাপে ধাপে যাতায়াত, সেরা দর্শনীয় স্থান, থাকার তথ্য ও ঐতিহ্যবাহী খাবারের সম্পূর্ণ নির্দেশিকা।",
       flagshipCta: "সব ৬৪ জেলা দেখুন",
-      previewPlateLabel: "নির্বাচিত অধ্যায়",
       distanceSuffix: "কিমি",
-      foodEyebrow: "০৪ / আঞ্চলিক রসনাতৃপ্তি",
-      foodTitle: "কোথায় কী খাবেন",
+      foodEyebrow: "আঞ্চলিক খাবার",
+      foodTitle: "বাংলাদেশের সেরা খাবার ও মিষ্টি",
       foodNote:
-        "প্রতিটি জেলার বিখ্যাত পদ ও আনুমানিক মূল্যসীমা—পাশে স্ক্রল করুন এবং «কোথায় পাবেন» বোতামে ট্যাপ করুন।",
-      foodCta: "সব খাবারের সূচি",
+        "প্রতিটি জেলার বিখ্যাত পদ ও আনুমানিক মূল্য—‘কোথায় পাবেন’ বোতামে ট্যাপ করে সেরা দোকানের ঠিকানা দেখুন।",
+      foodCta: "সব খাবার দেখুন",
       foodRailAria: "ঐতিহ্যবাহী আঞ্চলিক খাবারের সারি",
       foodRevealLabel: "কোথায় পাবেন",
       foodHideLabel: "বন্ধ করুন",
-      foodOpenLink: "পূর্ণ বিবরণ",
-      heritageEyebrow: "০৫ / বিশ্ব ঐতিহ্য ও জিআই কারুশিল্প",
-      heritageTitle: "ইউনেস্কো সাইট ও সরকারি জিআই পণ্য",
+      foodOpenLink: "বিস্তারিত",
+      heritageEyebrow: "বিশ্ব ঐতিহ্য ও কারুশিল্প",
+      heritageTitle: "ইউনেস্কো বিশ্ব ঐতিহ্য ও সরকারি জিআই পণ্য",
       heritageNote:
-        "বাংলাদেশের তিনটি ইউনেস্কো বিশ্ব ঐতিহ্য এবং ভৌগোলিক নির্দেশক (জিআই) স্বীকৃত কারুশিল্প।",
-      heritageCta: "ঐতিহ্য সূচি",
+        "বাংলাদেশের তিনটি ইউনেস্কো বিশ্ব ঐতিহ্যবাহী স্থান এবং ভৌগোলিক নির্দেশক (জিআই) স্বীকৃত কারুশিল্প।",
+      heritageCta: "ঐতিহ্য দেখুন",
       giCta: "সব জিআই পণ্য",
       unescoBadge: "ইউনেস্কো বিশ্ব ঐতিহ্য",
       giBadge: "জিআই স্বীকৃত",
-      giHeading: "স্বীকৃত জিআই পণ্য সংগ্রহশালা",
+      giHeading: "স্বীকৃত জিআই পণ্য ও হস্তশিল্প",
       giRailAria: "সরকারি জিআই পণ্যের সারি",
     }
   : {
-      flagshipEyebrow: "03 / FLAGSHIP ARCHIVE",
-      flagshipTitle: "Ten Cornerstone Chronicles",
+      flagshipEyebrow: "Start Here",
+      flagshipTitle: "Ten Essential Destinations Across Bangladesh",
       flagshipNote:
-        "Hover or focus any row to inspect the district plate; select a row to open full multi-leg Dhaka routes, seasonal windows, and stays.",
-      flagshipCta: "Browse All 64",
-      previewPlateLabel: "EXHIBITION PLATE",
+        "Deep-dive guides complete with multi-leg Dhaka routes, seasonal windows, stay options, and neighborhood food picks.",
+      flagshipCta: "View all 64 districts",
       distanceSuffix: "km",
-      foodEyebrow: "04 / REGIONAL KITCHEN",
-      foodTitle: "Heirloom Dishes & Sweet Shops",
+      foodEyebrow: "Culinary Journey",
+      foodTitle: "What to Eat Across Bangladesh",
       foodNote:
-        "Browse horizontally across regional plates and tap «Where to Try» for verified neighborhoods and honest BDT price bands.",
-      foodCta: "Full Dish Archive",
+        "Iconic regional dishes and heritage sweets with honest BDT price ranges—tap «Where to try» for verified local spots.",
+      foodCta: "Explore all food",
       foodRailAria: "Horizontal rail of iconic regional foods",
-      foodRevealLabel: "Where to Try",
-      foodHideLabel: "Hide Spot",
-      foodOpenLink: "Open Dish",
-      heritageEyebrow: "05 / HERITAGE & CRAFT",
-      heritageTitle: "UNESCO Landmarks & Official GI Weaves",
+      foodRevealLabel: "Where to try",
+      foodHideLabel: "Hide spot",
+      foodOpenLink: "Full guide",
+      heritageEyebrow: "Heritage & Craft",
+      heritageTitle: "UNESCO World Heritage & Certified GI Crafts",
       heritageNote:
-        "Bangladesh's three inscribed World Heritage properties paired with protected Geographical Indication traditions.",
+        "Bangladesh's three inscribed World Heritage landmarks alongside protected Geographical Indication textiles and flavors.",
       heritageCta: "Heritage Index",
-      giCta: "GI Archive",
+      giCta: "All GI Products",
       unescoBadge: "UNESCO World Heritage",
       giBadge: "GI Certified",
-      giHeading: "Registered GI Archive",
+      giHeading: "Registered GI Crafts & Delicacies",
       giRailAria: "Horizontal rail of official GI certified products",
     };
 
-const defaultFlagship = flagshipDistricts[0];
+const topTwo = flagshipDistricts.slice(0, 2);
+const restEight = flagshipDistricts.slice(2, 10);
 ---
 
-<div class="mx-auto flex w-full max-w-[90rem] flex-col gap-20 overflow-x-clip px-4 sm:gap-24 sm:px-6 lg:px-10">
-  <!-- 03: Interactive Typographic Index + Sticky Hover Preview Plate -->
+<div class="mx-auto flex w-full max-w-7xl flex-col gap-20 overflow-x-clip px-4 sm:gap-24 sm:px-6 lg:px-8">
+  <!-- 1. Photo-First Top 10 Flagships -->
   <section aria-labelledby="flagship-heading" class="flex flex-col gap-8">
-    <div class="flex flex-col justify-between gap-4 border-b border-border-subtle pb-6 sm:flex-row sm:items-end">
+    <div class="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
       <div class="flex max-w-2xl flex-col gap-2">
-        <span class="font-mono text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">
+        <span class="text-xs font-bold uppercase tracking-wider text-river">
           {copy.flagshipEyebrow}
         </span>
-        <h2 id="flagship-heading" class="m-0 font-display text-3xl font-bold text-ink sm:text-5xl">
+        <h2 id="flagship-heading" class="m-0 font-display text-3xl font-bold text-ink sm:text-4xl">
           {copy.flagshipTitle}
         </h2>
         <p class="m-0 text-sm leading-relaxed text-ink-secondary sm:text-base">
@@ -108,150 +102,116 @@ const defaultFlagship = flagshipDistricts[0];
       </div>
       <a
         href={localizedPath(lang, "/districts")}
-        class="touch-target shrink-0 border border-border-strong px-5 py-2.5 text-xs font-bold uppercase tracking-[0.14em] text-ink no-underline transition-colors hover:border-river hover:text-river"
+        class="touch-target shrink-0 rounded-full border border-border-strong bg-card px-5 py-2.5 text-sm font-semibold text-ink no-underline shadow-sm transition-colors hover:bg-card-hover"
       >
         {copy.flagshipCta} →
       </a>
     </div>
 
-    <flagship-index-stage
-      data-default-slug={defaultFlagship?.slug ?? "sylhet"}
-      class="grid items-start gap-8 lg:grid-cols-12 lg:gap-12"
-    >
-      <!-- Left: 10 Architectural Hairline Ledger Rows -->
-      <ol class="m-0 flex list-none flex-col divide-y divide-border-subtle border-b border-border-subtle p-0 lg:col-span-7">
-        {
-          flagshipDistricts.map((district, index) => {
-            const divMeta = DIVISION_META[district.division];
-            const issueNum = formatIssueIndex(index);
-            return (
-              <li>
-                <a
-                  href={localizedPath(lang, `/districts/${district.slug}`)}
-                  data-flagship-row={district.slug}
-                  data-active={index === 0 ? "true" : "false"}
-                  class="flagship-row touch-target group flex w-full items-center justify-between gap-4 px-2 py-4 text-left no-underline transition-colors hover:bg-card sm:py-5"
-                >
-                  <div class="flex min-w-0 items-center gap-4 sm:gap-6">
-                    <span class="font-mono text-xs font-bold tracking-widest text-terracotta sm:text-sm">
-                      {issueNum}
-                    </span>
-
-                    {district.heroMedia && (
-                      <img
-                        src={district.heroMedia.url}
-                        alt=""
-                        width="160"
-                        height="107"
-                        loading="lazy"
-                        decoding="async"
-                        class="h-12 w-16 shrink-0 border border-border-subtle object-cover lg:hidden"
-                      />
-                    )}
-
-                    <div class="flex min-w-0 flex-col gap-0.5">
-                      <span class="truncate font-display text-2xl font-bold text-ink transition-colors group-hover:text-terracotta sm:text-3xl">
-                        {pickText(district.name, lang)}
-                      </span>
-                      {district.tagline && (
-                        <span class="truncate text-xs text-ink-secondary sm:text-sm">
-                          {pickText(district.tagline, lang)}
-                        </span>
-                      )}
-                    </div>
-                  </div>
-
-                  <div class="flex shrink-0 items-center gap-3 sm:gap-5">
-                    <div class="hidden flex-col items-end text-right sm:flex">
-                      <span class="font-mono text-[11px] font-semibold uppercase tracking-wider text-ink-muted">
-                        {pickText(divMeta.name, lang)}
-                      </span>
-                      <span class="font-mono text-xs font-semibold text-river">
-                        {formatNum(district.distanceFromDhakaKm)} {copy.distanceSuffix}
-                      </span>
-                    </div>
-                    <span
-                      aria-hidden="true"
-                      class="font-mono text-lg text-ink-muted transition-transform duration-200 group-hover:translate-x-1 group-hover:-translate-y-0.5 group-hover:text-terracotta"
-                    >
-                      ↗
-                    </span>
-                  </div>
-                </a>
-              </li>
-            );
-          })
-        }
-      </ol>
-
-      <!-- Right: Sticky Exhibition Preview Plate (Desktop Only) -->
-      <aside class="hidden lg:sticky lg:top-24 lg:col-span-5 lg:block" aria-hidden="true">
-        {
-          flagshipDistricts.map((district, index) => {
-            const divMeta = DIVISION_META[district.division];
-            return (
+    <!-- Top 2 Feature Photo Cards -->
+    <div class="grid gap-6 md:grid-cols-2">
+      {
+        topTwo.map((district) => {
+          const divMeta = DIVISION_META[district.division];
+          return (
+            <a
+              href={localizedPath(lang, `/districts/${district.slug}`)}
+              class="reveal group relative flex aspect-[16/10] w-full flex-col justify-end overflow-hidden rounded-2xl bg-surface-muted p-6 text-white no-underline shadow-card transition-shadow hover:shadow-card-hover sm:p-8"
+            >
+              {district.heroMedia && (
+                <img
+                  src={district.heroMedia.url}
+                  alt={pickText(district.heroMedia.alt, lang)}
+                  width={district.heroMedia.width ?? 1280}
+                  height={district.heroMedia.height ?? 720}
+                  loading="lazy"
+                  decoding="async"
+                  class="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.04]"
+                />
+              )}
               <div
-                data-spotlight-plate={district.slug}
-                hidden={index !== 0}
-                class="flex flex-col border border-border-subtle bg-card"
-              >
-                <div class="flex items-center justify-between border-b border-border-subtle px-5 py-3 font-mono text-[11px] uppercase tracking-[0.18em] text-ink-muted">
-                  <span>{copy.previewPlateLabel} · {formatIssueIndex(index)}</span>
-                  <span>{pickText(divMeta.name, lang)}</span>
+                aria-hidden="true"
+                class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent"
+              />
+              <div class="relative z-10 flex flex-col gap-1.5">
+                <div class="flex items-center gap-2 text-xs font-medium text-white/85">
+                  <span class="rounded-full bg-white/20 px-2.5 py-0.5 backdrop-blur-sm">
+                    {pickText(divMeta.name, lang)}
+                  </span>
+                  <span>·</span>
+                  <span>
+                    {formatNum(district.distanceFromDhakaKm)} {copy.distanceSuffix}
+                  </span>
                 </div>
-
-                {district.heroMedia && (
-                  <div class="aspect-[4/3] w-full overflow-hidden bg-surface-muted">
-                    <img
-                      src={district.heroMedia.url}
-                      alt={pickText(district.heroMedia.alt, lang)}
-                      width={district.heroMedia.width ?? 1600}
-                      height={district.heroMedia.height ?? 1067}
-                      loading="lazy"
-                      decoding="async"
-                      class="block h-full w-full object-cover"
-                    />
-                  </div>
+                <h3 class="m-0 font-display text-2xl font-bold text-white sm:text-3xl">
+                  {pickText(district.name, lang)}
+                </h3>
+                {district.tagline && (
+                  <p class="m-0 line-clamp-2 max-w-lg text-sm text-white/85">
+                    {pickText(district.tagline, lang)}
+                  </p>
                 )}
-
-                <div class="flex flex-col gap-3 border-t border-border-subtle p-6">
-                  <div class="flex items-baseline justify-between gap-2">
-                    <h3 class="m-0 font-display text-2xl font-bold text-ink">
-                      {pickText(district.name, lang)}
-                    </h3>
-                    <span class="font-mono text-xs font-semibold text-river">
-                      {formatNum(district.distanceFromDhakaKm)} {copy.distanceSuffix}
-                    </span>
-                  </div>
-                  {district.tagline && (
-                    <p class="m-0 text-sm leading-relaxed text-ink-secondary">
-                      {pickText(district.tagline, lang)}
-                    </p>
-                  )}
-                  <div class="flex flex-wrap gap-1.5 pt-1">
-                    {district.knownFor.slice(0, 3).map((tag) => (
-                      <span class="border border-border-subtle bg-surface-muted px-2.5 py-1 font-mono text-[11px] text-ink-secondary">
-                        {pickText(tag, lang)}
-                      </span>
-                    ))}
-                  </div>
-                </div>
               </div>
-            );
-          })
-        }
-      </aside>
-    </flagship-index-stage>
+            </a>
+          );
+        })
+      }
+    </div>
+
+    <!-- Remaining 8 Portrait Photo-Overlay Cards -->
+    <div class="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4 lg:gap-6">
+      {
+        restEight.map((district) => {
+          const divMeta = DIVISION_META[district.division];
+          return (
+            <a
+              href={localizedPath(lang, `/districts/${district.slug}`)}
+              class="reveal group relative flex aspect-[4/5] w-full flex-col justify-end overflow-hidden rounded-2xl bg-surface-muted p-4 text-white no-underline shadow-card transition-shadow hover:shadow-card-hover sm:p-5"
+            >
+              {district.heroMedia && (
+                <img
+                  src={district.heroMedia.url}
+                  alt={pickText(district.heroMedia.alt, lang)}
+                  width={district.heroMedia.width ?? 1280}
+                  height={district.heroMedia.height ?? 720}
+                  loading="lazy"
+                  decoding="async"
+                  class="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.04]"
+                />
+              )}
+              <div
+                aria-hidden="true"
+                class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-transparent"
+              />
+              <div class="relative z-10 flex flex-col gap-1">
+                <span class="text-[11px] font-medium text-white/80">
+                  {pickText(divMeta.name, lang)} · {formatNum(district.distanceFromDhakaKm)}{" "}
+                  {copy.distanceSuffix}
+                </span>
+                <h3 class="m-0 font-display text-xl font-bold text-white sm:text-2xl">
+                  {pickText(district.name, lang)}
+                </h3>
+                {district.tagline && (
+                  <p class="m-0 line-clamp-2 text-xs text-white/80">
+                    {pickText(district.tagline, lang)}
+                  </p>
+                )}
+              </div>
+            </a>
+          );
+        })
+      }
+    </div>
   </section>
 
-  <!-- 04: Regional Kitchen — Asymmetrical Editorial Tasting Strip -->
-  <section aria-labelledby="food-rail-heading" class="flex flex-col gap-7 border-t border-border-subtle pt-12">
+  <!-- 2. Culinary Carousel -->
+  <section aria-labelledby="food-rail-heading" class="flex flex-col gap-6">
     <div class="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
       <div class="flex max-w-2xl flex-col gap-2">
-        <span class="font-mono text-xs font-semibold uppercase tracking-[0.2em] text-river">
+        <span class="text-xs font-bold uppercase tracking-wider text-terracotta">
           {copy.foodEyebrow}
         </span>
-        <h2 id="food-rail-heading" class="m-0 font-display text-3xl font-bold text-ink sm:text-5xl">
+        <h2 id="food-rail-heading" class="m-0 font-display text-3xl font-bold text-ink sm:text-4xl">
           {copy.foodTitle}
         </h2>
         <p class="m-0 text-sm leading-relaxed text-ink-secondary sm:text-base">
@@ -260,7 +220,7 @@ const defaultFlagship = flagshipDistricts[0];
       </div>
       <a
         href={localizedPath(lang, "/food")}
-        class="touch-target shrink-0 border border-border-strong px-5 py-2.5 text-xs font-bold uppercase tracking-[0.14em] text-ink no-underline transition-colors hover:border-river hover:text-river"
+        class="touch-target shrink-0 rounded-full border border-border-strong bg-card px-5 py-2.5 text-sm font-semibold text-ink no-underline shadow-sm transition-colors hover:bg-card-hover"
       >
         {copy.foodCta} →
       </a>
@@ -270,42 +230,35 @@ const defaultFlagship = flagshipDistricts[0];
       role="region"
       aria-label={copy.foodRailAria}
       tabindex="0"
-      class="snap-rail -mx-4 flex snap-x snap-mandatory gap-6 overflow-x-auto px-4 pb-8 pt-2 focus-visible:outline-none sm:mx-0 sm:px-0 md:gap-8"
+      class="snap-rail -mx-4 flex snap-x snap-mandatory gap-5 overflow-x-auto px-4 pb-6 focus-visible:outline-none sm:mx-0 sm:px-0"
     >
       {
-        foods.map((food, idx) => {
+        foods.map((food) => {
           const topSpot = food.whereToTry[0];
           const panelId = `food-spot-${food.slug}`;
-          const isStaggered = idx % 2 === 1;
           return (
-            <div
-              class:list={[
-                "w-[78vw] max-w-[20rem] shrink-0 snap-start sm:w-[19rem]",
-                isStaggered ? "md:mt-8" : "",
-              ]}
-            >
-              <article class="flex h-full flex-col border-t-2 border-ink/80 bg-app pt-3">
-                <div class="mb-2 flex items-center justify-between font-mono text-[11px] uppercase tracking-wider text-ink-muted">
-                  <span>PLATE {formatIssueIndex(idx)} · {districtLabel(food.districtSlug)}</span>
-                  <span class="font-bold text-river">
-                    {formatBdt(food.priceRangeBdt.min, lang)}–{formatBdt(food.priceRangeBdt.max, lang)}
-                  </span>
-                </div>
-
-                <div class="aspect-[4/3] w-full overflow-hidden border border-border-subtle bg-surface-muted">
+            <div class="w-[78vw] max-w-[19.5rem] shrink-0 snap-start sm:w-[19rem]">
+              <article class="flex h-full flex-col overflow-hidden rounded-2xl border border-border-subtle bg-card shadow-card transition-shadow hover:shadow-card-hover">
+                <div class="relative aspect-[4/3] w-full overflow-hidden bg-surface-muted">
                   <img
                     src={food.media.url}
                     alt={pickText(food.media.alt, lang)}
-                    width={food.media.width ?? 1200}
-                    height={food.media.height ?? 900}
+                    width={food.media.width ?? 960}
+                    height={food.media.height ?? 720}
                     loading="lazy"
                     decoding="async"
                     class="block h-full w-full object-cover"
                   />
+                  <span class="absolute right-3 top-3 rounded-full bg-black/70 px-2.5 py-1 text-xs font-semibold text-white backdrop-blur-sm">
+                    {formatBdt(food.priceRangeBdt.min, lang)}–{formatBdt(food.priceRangeBdt.max, lang)}
+                  </span>
                 </div>
 
-                <div class="flex flex-1 flex-col gap-2.5 pt-3">
-                  <h3 class="m-0 font-display text-xl font-bold text-ink">
+                <div class="flex flex-1 flex-col gap-2.5 p-5">
+                  <span class="text-xs font-semibold text-terracotta">
+                    {districtLabel(food.districtSlug)}
+                  </span>
+                  <h3 class="m-0 font-display text-lg font-bold text-ink">
                     {pickText(food.name, lang)}
                   </h3>
                   <p class="m-0 line-clamp-2 text-sm leading-relaxed text-ink-secondary">
@@ -315,7 +268,7 @@ const defaultFlagship = flagshipDistricts[0];
                   {topSpot && (
                     <div
                       id={panelId}
-                      class="accordion-panel border-l-2 border-terracotta bg-card"
+                      class="accordion-panel rounded-xl bg-surface-muted"
                       data-open="false"
                       inert
                     >
@@ -343,14 +296,14 @@ const defaultFlagship = flagshipDistricts[0];
                         data-label-hide={copy.foodHideLabel}
                         aria-expanded="false"
                         aria-controls={panelId}
-                        class="touch-target border border-border-strong bg-card px-3 font-mono text-[11px] font-semibold uppercase tracking-wider text-ink hover:bg-card-hover"
+                        class="touch-target rounded-full border border-border-strong bg-card px-3.5 text-xs font-semibold text-ink hover:bg-card-hover"
                       >
                         {copy.foodRevealLabel}
                       </button>
                     )}
                     <a
                       href={localizedPath(lang, `/food/${food.slug}`)}
-                      class="touch-target ml-auto px-1 font-mono text-[11px] font-bold uppercase tracking-wider text-river no-underline hover:underline"
+                      class="touch-target ml-auto px-2 text-xs font-semibold text-river no-underline hover:underline"
                     >
                       {copy.foodOpenLink} →
                     </a>
@@ -364,68 +317,70 @@ const defaultFlagship = flagshipDistricts[0];
     </div>
   </section>
 
-  <!-- 05: UNESCO Asymmetrical Triptych + GI Archive Strip -->
-  <section aria-labelledby="heritage-rail-heading" class="flex flex-col gap-10 border-t border-border-subtle pt-12">
+  <!-- 3. UNESCO World Heritage & GI Crafts -->
+  <section aria-labelledby="heritage-rail-heading" class="flex flex-col gap-8">
     <div class="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
       <div class="flex max-w-2xl flex-col gap-2">
-        <span class="font-mono text-xs font-semibold uppercase tracking-[0.2em] text-brass">
+        <span class="text-xs font-bold uppercase tracking-wider text-brass">
           {copy.heritageEyebrow}
         </span>
-        <h2 id="heritage-rail-heading" class="m-0 font-display text-3xl font-bold text-ink sm:text-5xl">
+        <h2 id="heritage-rail-heading" class="m-0 font-display text-3xl font-bold text-ink sm:text-4xl">
           {copy.heritageTitle}
         </h2>
         <p class="m-0 text-sm leading-relaxed text-ink-secondary sm:text-base">
           {copy.heritageNote}
         </p>
       </div>
-      <div class="flex flex-wrap gap-3">
+      <div class="flex flex-wrap gap-2">
         <a
           href={localizedPath(lang, "/heritage")}
-          class="touch-target border border-border-strong px-4 py-2.5 text-xs font-bold uppercase tracking-[0.14em] text-ink no-underline transition-colors hover:border-river hover:text-river"
+          class="touch-target rounded-full border border-border-strong bg-card px-5 py-2.5 text-sm font-semibold text-ink no-underline shadow-sm transition-colors hover:bg-card-hover"
         >
           {copy.heritageCta}
         </a>
         <a
           href={localizedPath(lang, "/gi-products")}
-          class="touch-target border border-transparent px-3 py-2.5 text-xs font-bold uppercase tracking-[0.14em] text-river no-underline hover:underline"
+          class="touch-target px-4 py-2.5 text-sm font-semibold text-river no-underline hover:underline"
         >
           {copy.giCta} →
         </a>
       </div>
     </div>
 
-    <!-- Asymmetric UNESCO Feature Spread (Wide Primary + 2 Stacked Companions) -->
-    <div class="grid gap-6 border-y border-border-subtle py-6 lg:grid-cols-12 lg:gap-8">
+    <!-- UNESCO Photo Showcase -->
+    <div class="grid gap-6 md:grid-cols-3">
       {
-        unescoPlaces.slice(0, 1).map((place) => {
+        unescoPlaces.map((place) => {
           const media = place.media[0];
           return (
             <a
               href={localizedPath(lang, `/districts/${place.districtSlug}#places`)}
-              class="reveal group flex flex-col justify-between gap-4 no-underline lg:col-span-7 lg:border-r lg:border-border-subtle lg:pr-8"
+              class="reveal group flex flex-col overflow-hidden rounded-2xl border border-border-subtle bg-card no-underline shadow-card transition-shadow hover:shadow-card-hover"
             >
               {media && (
-                <div class="aspect-[16/10] w-full overflow-hidden border border-border-subtle bg-surface-muted">
+                <div class="aspect-[16/10] w-full overflow-hidden bg-surface-muted">
                   <img
                     src={media.url}
                     alt={pickText(media.alt, lang)}
-                    width={media.width ?? 1600}
-                    height={media.height ?? 1067}
+                    width={media.width ?? 1280}
+                    height={media.height ?? 720}
                     loading="lazy"
                     decoding="async"
-                    class="block h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
+                    class="block h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.04]"
                   />
                 </div>
               )}
-              <div class="flex flex-col gap-2">
-                <div class="flex items-center justify-between font-mono text-xs uppercase tracking-wider text-terracotta">
-                  <span>{copy.unescoBadge}</span>
-                  <span class="text-ink-muted">{districtLabel(place.districtSlug)}</span>
+              <div class="flex flex-1 flex-col gap-2 p-5">
+                <div class="flex items-center justify-between text-xs">
+                  <span class="rounded-full bg-terracotta-soft px-2.5 py-0.5 font-semibold text-terracotta">
+                    {copy.unescoBadge}
+                  </span>
+                  <span class="font-medium text-ink-muted">{districtLabel(place.districtSlug)}</span>
                 </div>
-                <h3 class="m-0 font-display text-2xl font-bold text-ink group-hover:text-terracotta sm:text-3xl">
+                <h3 class="m-0 font-display text-xl font-bold text-ink group-hover:text-river">
                   {pickText(place.name, lang)}
                 </h3>
-                <p class="m-0 text-sm leading-relaxed text-ink-secondary">
+                <p class="m-0 line-clamp-3 text-sm leading-relaxed text-ink-secondary">
                   {pickText(place.story, lang)}
                 </p>
               </div>
@@ -433,97 +388,52 @@ const defaultFlagship = flagshipDistricts[0];
           );
         })
       }
-
-      <div class="flex flex-col justify-between gap-6 divide-y divide-border-subtle lg:col-span-5">
-        {
-          unescoPlaces.slice(1).map((place, idx) => {
-            const media = place.media[0];
-            return (
-              <a
-                href={localizedPath(lang, `/districts/${place.districtSlug}#places`)}
-                class:list={[
-                  "reveal group grid grid-cols-12 items-start gap-4 no-underline",
-                  idx > 0 ? "pt-6" : "",
-                ]}
-              >
-                {media && (
-                  <div class="col-span-5 aspect-[4/3] overflow-hidden border border-border-subtle bg-surface-muted">
-                    <img
-                      src={media.url}
-                      alt={pickText(media.alt, lang)}
-                      width={media.width ?? 1600}
-                      height={media.height ?? 1067}
-                      loading="lazy"
-                      decoding="async"
-                      class="block h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
-                    />
-                  </div>
-                )}
-                <div class="col-span-7 flex flex-col gap-1.5">
-                  <span class="font-mono text-[11px] uppercase tracking-wider text-terracotta">
-                    {districtLabel(place.districtSlug)}
-                  </span>
-                  <h3 class="m-0 font-display text-lg font-bold text-ink group-hover:text-terracotta sm:text-xl">
-                    {pickText(place.name, lang)}
-                  </h3>
-                  <p class="m-0 line-clamp-3 text-xs leading-relaxed text-ink-secondary sm:text-sm">
-                    {pickText(place.story, lang)}
-                  </p>
-                </div>
-              </a>
-            );
-          })
-        }
-      </div>
     </div>
 
-    <!-- Compact Numbered GI Products Archive Strip -->
+    <!-- GI Crafts Horizontal Strip -->
     <div class="flex flex-col gap-4">
-      <div class="flex items-center justify-between">
-        <h3 class="m-0 font-mono text-xs font-semibold uppercase tracking-[0.2em] text-ink-muted">
-          {copy.giHeading}
-        </h3>
-      </div>
+      <h3 class="m-0 font-display text-xl font-bold text-ink">{copy.giHeading}</h3>
       <div
         role="region"
         aria-label={copy.giRailAria}
         tabindex="0"
-        class="snap-rail -mx-4 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-4 focus-visible:outline-none sm:mx-0 sm:px-0"
+        class="snap-rail -mx-4 flex snap-x snap-mandatory gap-5 overflow-x-auto px-4 pb-4 focus-visible:outline-none sm:mx-0 sm:px-0"
       >
         {
-          giProducts.map((product, idx) => (
+          giProducts.map((product) => (
             <div class="w-[72vw] max-w-[17.5rem] shrink-0 snap-start sm:w-[17rem]">
               <a
                 href={localizedPath(lang, `/districts/${product.districtSlug}#products`)}
-                class="group flex h-full flex-col gap-2.5 border border-border-subtle bg-card p-3.5 no-underline transition-colors hover:border-border-strong hover:bg-card-hover"
+                class="group flex h-full flex-col overflow-hidden rounded-2xl border border-border-subtle bg-card no-underline shadow-card transition-shadow hover:shadow-card-hover"
               >
-                <div class="flex items-center justify-between font-mono text-[11px] uppercase tracking-wider text-ink-muted">
-                  <span class="font-bold text-paddy">GI-{formatIssueIndex(idx)}</span>
-                  <span>{districtLabel(product.districtSlug)}</span>
-                </div>
-
                 <div class="aspect-[4/3] w-full overflow-hidden bg-surface-muted">
                   <img
                     src={product.media.url}
                     alt={pickText(product.media.alt, lang)}
-                    width={product.media.width ?? 1200}
-                    height={product.media.height ?? 900}
+                    width={product.media.width ?? 960}
+                    height={product.media.height ?? 720}
                     loading="lazy"
                     decoding="async"
-                    class="block h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
+                    class="block h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.04]"
                   />
                 </div>
 
-                <h4 class="m-0 font-display text-base font-bold text-ink group-hover:text-river">
-                  {pickText(product.name, lang)}
-                </h4>
-                <p class="m-0 line-clamp-2 text-xs leading-relaxed text-ink-secondary">
-                  {pickText(product.craftStory, lang)}
-                </p>
-                <p class="m-0 mt-auto pt-1 font-mono text-xs font-semibold text-river">
-                  {formatBdt(product.priceRangeBdt.min, lang)}–
-                  {formatBdt(product.priceRangeBdt.max, lang)}
-                </p>
+                <div class="flex flex-1 flex-col gap-2 p-4">
+                  <div class="flex items-center justify-between text-xs">
+                    <span class="font-semibold text-paddy">{copy.giBadge}</span>
+                    <span class="text-ink-muted">{districtLabel(product.districtSlug)}</span>
+                  </div>
+                  <h4 class="m-0 font-display text-base font-bold text-ink group-hover:text-river">
+                    {pickText(product.name, lang)}
+                  </h4>
+                  <p class="m-0 line-clamp-2 text-xs leading-relaxed text-ink-secondary">
+                    {pickText(product.craftStory, lang)}
+                  </p>
+                  <p class="m-0 mt-auto pt-1 text-xs font-semibold text-river">
+                    {formatBdt(product.priceRangeBdt.min, lang)}–
+                    {formatBdt(product.priceRangeBdt.max, lang)}
+                  </p>
+                </div>
               </a>
             </div>
           ))
@@ -550,42 +460,11 @@ const defaultFlagship = flagshipDistricts[0];
 
   .snap-rail::-webkit-scrollbar-thumb {
     background-color: var(--border-strong);
-  }
-
-  .flagship-row[data-active="true"] {
-    background-color: var(--bg-card);
+    border-radius: 9999px;
   }
 </style>
 
 <script>
-  class FlagshipIndexStage extends HTMLElement {
-    connectedCallback(): void {
-      const rows = Array.from(this.querySelectorAll<HTMLAnchorElement>("[data-flagship-row]"));
-      const plates = Array.from(this.querySelectorAll<HTMLElement>("[data-spotlight-plate]"));
-      if (rows.length === 0 || plates.length === 0) return;
-
-      const activate = (slug: string) => {
-        for (const row of rows) {
-          row.setAttribute("data-active", row.dataset.flagshipRow === slug ? "true" : "false");
-        }
-        for (const plate of plates) {
-          plate.hidden = plate.dataset.spotlightPlate !== slug;
-        }
-      };
-
-      for (const row of rows) {
-        const slug = row.dataset.flagshipRow;
-        if (!slug) continue;
-        row.addEventListener("pointerenter", () => activate(slug));
-        row.addEventListener("focus", () => activate(slug));
-      }
-    }
-  }
-
-  if (!customElements.get("flagship-index-stage")) {
-    customElements.define("flagship-index-stage", FlagshipIndexStage);
-  }
-
   const flipButtons = Array.from(
     document.querySelectorAll<HTMLButtonElement>("[data-food-flip-btn]"),
   );
@@ -599,8 +478,8 @@ const defaultFlagship = flagshipDistricts[0];
       panel.inert = !nextOpen;
       btn.setAttribute("aria-expanded", nextOpen ? "true" : "false");
       btn.textContent = nextOpen
-        ? (btn.dataset.labelHide ?? "Hide")
-        : (btn.dataset.labelShow ?? "Where to Try");
+        ? (btn.dataset.labelHide ?? "Hide spot")
+        : (btn.dataset.labelShow ?? "Where to try");
     });
   }
 </script>

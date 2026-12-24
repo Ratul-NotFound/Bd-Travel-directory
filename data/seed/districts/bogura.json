@@ -35,15 +35,15 @@
       "lng": 89.373
     },
     "heroMedia": {
-      "url": "/images/seed/bogura-hero.svg",
+      "url": "/images/photos/bogura.webp",
       "alt": {
         "en": "Ancient brick citadel walls at Mahasthangarh in Bogura",
         "bn": "বগুড়ার মহাস্থানগড়ের প্রাচীন ইটের দুর্গপ্রাচীর"
       },
       "credit": "64 Places Editorial Team",
       "license": "own",
-      "width": 1600,
-      "height": 1067
+      "width": 1280,
+      "height": 720
     },
     "introStory": {
       "en": "Sitting on northern Bengal's historic highway, Bogura pairs Bangladesh's oldest excavated urban citadel—3rd-century BCE Pundranagara at Mahasthangarh—with clay pots of caramelized, cardamom-scented Bogurar Doi prized across the country.",

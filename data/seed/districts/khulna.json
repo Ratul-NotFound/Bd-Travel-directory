@@ -35,15 +35,15 @@
       "lng": 89.5403
     },
     "heroMedia": {
-      "url": "/images/seed/khulna-hero.svg",
+      "url": "/images/photos/khulna.webp",
       "alt": {
         "en": "Winding tidal creeks bordered by dense emerald Sundarbans mangroves in Khulna",
         "bn": "খুলনার সুন্দরবনে ঘন সবুজ ম্যানগ্রোভ বনের আঁকাবাঁকা খাল"
       },
       "credit": "64 Places Editorial Team",
       "license": "own",
-      "width": 1600,
-      "height": 1067
+      "width": 1280,
+      "height": 720
     },
     "introStory": {
       "en": "Anchored along the Rupsha and Bhairab rivers, Khulna is where river vessels stock up before slipping south into the world's largest mangrove forest—the Sundarbans, a UNESCO World Heritage refuge of Royal Bengal tigers, estuarine dolphins, and tidal sundari creeks. Back in town, peppery chui jhal vine curries define every memorable meal.",
@@ -111,15 +111,15 @@
       },
       "media": [
         {
-          "url": "/images/seed/khulna-sundarbans.svg",
+          "url": "/images/photos/khulna.webp",
           "alt": {
             "en": "Sunrise reflection through tangled aerial roots along a Sundarbans tidal channel",
             "bn": "সুন্দরবনের জোয়ারের খালে শ্বাসমূল ও সকালের প্রতিফলন"
           },
           "credit": "64 Places Editorial Team",
           "license": "own",
-          "width": 1600,
-          "height": 1067
+          "width": 1280,
+          "height": 720
         }
       ],
       "updatedAt": "2026-12-15",

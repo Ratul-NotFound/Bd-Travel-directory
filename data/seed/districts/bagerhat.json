@@ -35,15 +35,15 @@
       "lng": 89.7895
     },
     "heroMedia": {
-      "url": "/images/seed/bagerhat-hero.svg",
+      "url": "/images/photos/bagerhat.webp",
       "alt": {
         "en": "Long terracotta brick facade and rows of low domes at Sixty Dome Mosque in Bagerhat",
         "bn": "বাগেরহাটের ষাট গম্বুজ মসজিদের পোড়ামাটির খিলান ও বহু গম্বুজের সারি"
       },
       "credit": "64 Places Editorial Team",
       "license": "own",
-      "width": 1600,
-      "height": 1067
+      "width": 1280,
+      "height": 720
     },
     "introStory": {
       "en": "Founded in the 15th century by saint-general Khan Jahan Ali as Khalifatabad, Bagerhat holds one of South Asia's most remarkable ensembles of early Bengal Sultanate brick architecture. Just south via Mongla lies Karamjal, an accessible eastern doorway into the Sundarbans.",
@@ -115,15 +115,15 @@
       "unescoFlag": true,
       "media": [
         {
-          "url": "/images/seed/bagerhat-shat-gombuj.svg",
+          "url": "/images/photos/bagerhat.webp",
           "alt": {
             "en": "Iconic symmetrical arches and dozens of terracotta domes of Shat Gombuj Masjid",
             "bn": "ঘোড়াদিঘির পাড়ে ষাট গম্বুজ মসজিদের ঐতিহাসিক খিলান ও গম্বুজ"
           },
           "credit": "64 Places Editorial Team",
           "license": "own",
-          "width": 1600,
-          "height": 1067
+          "width": 1280,
+          "height": 720
         }
       ],
       "updatedAt": "2026-12-15",

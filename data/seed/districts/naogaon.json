@@ -35,15 +35,15 @@
       "lng": 88.9318
     },
     "heroMedia": {
-      "url": "/images/seed/naogaon-hero.svg",
+      "url": "/images/photos/naogaon.webp",
       "alt": {
         "en": "Central stepped terracotta pyramid of Somapura Mahavihara rising over green monastery lawns at Paharpur",
         "bn": "সবুজ চত্বরের মাঝে পাহাড়পুর সোমপুর মহাবিহারের কেন্দ্রীয় পোড়ামাটির স্তূপ"
       },
       "credit": "64 Places Editorial Team",
       "license": "own",
-      "width": 1600,
-      "height": 1067
+      "width": 1280,
+      "height": 720
     },
     "introStory": {
       "en": "Across the quiet red-soil Barind tract of northwestern Bangladesh, Naogaon preserves Somapura Mahavihara—an 8th-century Pala monastery inscribed as a UNESCO World Heritage Site—alongside the carved basalt arches of Kusumba Mosque and Rabindranath Tagore's estate at Patisar.",
@@ -107,15 +107,15 @@
       "unescoFlag": true,
       "media": [
         {
-          "url": "/images/seed/naogaon-paharpur.svg",
+          "url": "/images/photos/naogaon.webp",
           "alt": {
             "en": "Monumental cruciform brick shrine surrounded by 177 monastic cells at Paharpur",
             "bn": "পাহাড়পুর সোমপুর মহাবিহারের কেন্দ্রীয় স্তূপ ও ১৭৭টি কক্ষ"
           },
           "credit": "64 Places Editorial Team",
           "license": "own",
-          "width": 1600,
-          "height": 1067
+          "width": 1280,
+          "height": 720
         }
       ],
       "updatedAt": "2026-12-15",

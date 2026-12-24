@@ -7,7 +7,7 @@ import SpotlightRails from "../../components/story/SpotlightRails.astro";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import { DIVISION_CODES } from "../../data/bangladesh-map-paths.js";
 import { getContentSource } from "../../lib/content/index.js";
-import { isSupportedLocale, localizedPath, pickText, toBanglaDigits } from "../../lib/i18n.js";
+import { isSupportedLocale, localizedPath, pickText } from "../../lib/i18n.js";
 
 export function getStaticPaths() {
   return SUPPORTED_LOCALES.map((lang) => ({
@@ -50,68 +50,52 @@ const copy = isBangla
       title: `${BRAND_NAME} — বাংলাদেশের ৬৪ জেলার ভ্রমণ ও ঐতিহ্য নির্দেশিকা`,
       description:
         "বাংলাদেশের সব ৬৪ জেলার দর্শনীয় স্থান, ঐতিহ্যবাহী খাবার, জিআই পণ্য ও ঢাকা থেকে যাওয়ার সহজ পথনির্দেশিকা।",
-      pillarsEyebrow: "০৬ / মাঠপর্যায়ের মানদণ্ড",
-      pillarsTitle: "প্রতিটি জেলার জন্য সুস্পষ্ট তথ্য-কাঠামো",
-      pillarsLead:
-        "অতিরিক্ত শব্দের জট ছাড়াই ঢাকা থেকে সঠিক পথ, নির্ভরযোগ্য থাকার জায়গা, খাবারের স্বাদ ও অনুমতি সংক্রান্ত প্রস্তুতি একত্রে সাজানো।",
+      confidenceTitle: "ভ্রমণের আগে জেনে নিন",
       ctaEssentials: "ভ্রমণের প্রয়োজনীয় তথ্য",
-      closingEyebrow: "যাত্রা শুরু করুন",
-      closingTitle: "ব-দ্বীপের পথে বেরিয়ে পড়ুন",
+      closingTitle: "আপনার বাংলাদেশ ভ্রমণের রুট তৈরি করুন",
       closingBody:
-        "পার্বত্য চট্টগ্রাম ও সুন্দরবনের অনুমতি, এটিএম বাস্তবতা, মৌসুমি সতর্কতা ও ট্যুরিস্ট পুলিশ সহায়তা এক নজরে দেখে নিয়ে আপনার ভ্রমণসূচি তৈরি করুন।",
+        "পার্বত্য চট্টগ্রাম ও সুন্দরবনের অনুমতি, এটিএম বাস্তবতা, মৌসুমি সতর্কতা এবং দিনভিত্তিক ভ্রমণ পরিকল্পনা একসাথে সাজিয়ে নিন।",
       closingCta: "ট্রিপ প্ল্যানার খুলুন",
     }
   : {
       title: `${BRAND_NAME} — Bilingual Travel & Heritage Guide to All 64 Districts`,
       description:
         "Explore all 64 districts of Bangladesh with verified multi-leg Dhaka routes, iconic foods, GI products, and heritage stories.",
-      pillarsEyebrow: "06 / FIELD METHODOLOGY",
-      pillarsTitle: "Structured for First-Timers & Seasoned Travelers",
-      pillarsLead:
-        "No bloated fluff—every chapter organizes transport legs, authentic dining rooms, cultural context, and safety notes side by side.",
+      confidenceTitle: "Designed for Real Travel Across Bangladesh",
       ctaEssentials: "Bangladesh Essentials",
-      closingEyebrow: "DEPARTURE DISPATCH",
-      closingTitle: "Plan Your Crossing Across the Delta",
+      closingTitle: "Ready to Plan Your Route Across Bangladesh?",
       closingBody:
-        "Review Chittagong Hill Tracts and Sundarbans permit lead times, cash and ATM realities, seasonal flood windows, and multi-day routes before leaving Dhaka.",
+        "Check Chittagong Hill Tracts & Sundarbans permit rules, cash realities, seasonal windows, and multi-day itineraries before leaving Dhaka.",
       closingCta: "Open Trip Planner",
     };
 
-const pillars = [
+const features = [
   {
-    code: "01",
-    label: { en: "TRANSIT", bn: "যাতায়াত" },
-    title: { en: "Multi-Leg Dhaka Routes", bn: "ঢাকা থেকে বহু-ধাপের রুট" },
+    title: { en: "Step-by-Step Dhaka Routes", bn: "ঢাকা থেকে সহজ রুট" },
     body: {
-      en: "Honest step-by-step trains, buses, river launches, and CNG transfers with verified BDT fare ranges and seasonal alerts.",
-      bn: "রেল, বাস, লঞ্চ ও স্থানীয় যানবাহনের ধাপে ধাপে নির্দেশনা, সম্ভাব্য ভাড়া এবং মৌসুমি সতর্কতা।",
+      en: "Trains, highway coaches, river launches, and local transfers with verified BDT fares.",
+      bn: "ট্রেন, বাস, লঞ্চ ও স্থানীয় যাতায়াতের ধাপে ধাপে সময়সূচি ও ভাড়া।",
     },
   },
   {
-    code: "02",
-    label: { en: "HERITAGE", bn: "ঐতিহ্য" },
-    title: { en: "UNESCO & GI Crafts", bn: "ইউনেস্কো ও জিআই কারুশিল্প" },
+    title: { en: "Bilingual EN / বাংলা", bn: "সম্পূর্ণ দ্বিভাষিক" },
     body: {
-      en: "Stories behind Bangladesh's medieval mosques, terracotta monasteries, and certified Geographical Indication weaves.",
-      bn: "ঐতিহাসিক স্থাপনা, প্রত্নতাত্ত্বিক নিদর্শন এবং সরকারি স্বীকৃত জিআই পণ্যের পেছনের গল্প।",
+      en: "Switch seamlessly between English and Bangla on every single district and dish page.",
+      bn: "প্রতিটি জেলা ও খাবারের পাতায় ইংরেজি এবং বাংলায় সহজ নেভিগেশন।",
     },
   },
   {
-    code: "03",
-    label: { en: "CUISINE", bn: "খাবার" },
-    title: { en: "Iconic Regional Food", bn: "আঞ্চলিক ঐতিহ্যবাহী খাবার" },
+    title: { en: "Foreign Visitor Permits", bn: "বিদেশি ভ্রমণকারীদের অনুমতি" },
     body: {
-      en: "Signature dishes, neighborhood sweet shops, and transparent price bands in every corner of the country.",
-      bn: "প্রতিটি জেলার বিখ্যাত খাবার, জনপ্রিয় খাবারের জায়গা এবং টাকার পরিমাপে সম্ভাব্য মূল্য।",
+      en: "Clear advance lead times for CHT hill tracts, Sundarbans, and local SIM/ATM tips.",
+      bn: "পার্বত্য চট্টগ্রাম ও সুন্দরবনের অনুমতি, এটিএম ও নেটওয়ার্ক তথ্য।",
     },
   },
   {
-    code: "04",
-    label: { en: "PERMITS", bn: "সুরক্ষা" },
-    title: { en: "Foreign & Field Essentials", bn: "অনুমতি ও জরুরি তথ্য" },
+    title: { en: "Works Offline Anywhere", bn: "অফলাইনেও ব্যবহারযোগ্য" },
     body: {
-      en: "Upfront foreign-visitor clearances for CHT and Sundarbans, mobile network notes, and Tourist Police numbers.",
-      bn: "পার্বত্য চট্টগ্রাম ও সুন্দরবন ভ্রমণের অনুমতি, নেটওয়ার্ক সুবিধা এবং ট্যুরিস্ট পুলিশ সহায়তা।",
+      en: "Visited district guides and routes stay cached on your phone in remote areas.",
+      bn: "দেখে নেওয়া গাইড ও রুটগুলো দুর্গম এলাকায় অফলাইনেও খোলা যায়।",
     },
   },
 ] as const;
@@ -122,8 +106,9 @@ const pillars = [
   description={copy.description}
   lang={lang}
   alternatePaths={{ en: "/en/", bn: "/bn/" }}
+  overlayHeader={true}
 >
-  <div class="flex flex-col gap-20 sm:gap-24">
+  <div class="flex flex-col gap-16 pb-16 sm:gap-20 sm:pb-24">
     <HeroSection
       lang={lang}
       stats={stats}
@@ -142,71 +127,70 @@ const pillars = [
       districtNamesBySlug={districtNamesBySlug}
     />
 
-    <!-- 06: 2-Column Editorial Methodology Almanac (Replaces Generic 4-Card SaaS Grid) -->
+    <!-- Minimal Traveler Confidence Strip + Photographic Departure Banner -->
     <section
-      aria-labelledby="pillars-heading"
-      class="mx-auto flex w-full max-w-[90rem] flex-col gap-16 px-4 pb-16 sm:px-6 lg:px-10 lg:pb-24"
+      aria-labelledby="confidence-heading"
+      class="mx-auto flex w-full max-w-7xl flex-col gap-14 px-4 sm:px-6 lg:px-8"
     >
-      <div class="grid gap-10 border-t border-border-subtle pt-12 lg:grid-cols-12 lg:gap-12">
-        <div class="flex flex-col gap-3 lg:sticky lg:top-24 lg:col-span-4 lg:self-start">
-          <span class="font-mono text-xs font-semibold uppercase tracking-[0.2em] text-river">
-            {copy.pillarsEyebrow}
-          </span>
-          <h2 id="pillars-heading" class="m-0 font-display text-3xl font-bold leading-tight text-ink sm:text-4xl">
-            {copy.pillarsTitle}
-          </h2>
-          <p class="m-0 text-sm leading-relaxed text-ink-secondary sm:text-base">
-            {copy.pillarsLead}
-          </p>
-        </div>
-
-        <ol class="m-0 flex list-none flex-col divide-y divide-border-subtle border-y border-border-subtle p-0 lg:col-span-8">
+      <div class="flex flex-col gap-6 border-t border-border-subtle pt-12">
+        <h2 id="confidence-heading" class="m-0 font-display text-2xl font-bold text-ink sm:text-3xl">
+          {copy.confidenceTitle}
+        </h2>
+        <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
           {
-            pillars.map((pillar) => (
-              <li class="reveal grid gap-3 py-6 sm:grid-cols-12 sm:items-baseline sm:gap-6">
-                <div class="flex items-center gap-3 font-mono text-xs font-bold uppercase tracking-[0.16em] text-terracotta sm:col-span-3">
-                  <span>{isBangla ? toBanglaDigits(pillar.code) : pillar.code}</span>
-                  <span aria-hidden="true" class="text-border-strong">/</span>
-                  <span>{pickText(pillar.label, lang)}</span>
-                </div>
-                <h3 class="m-0 font-display text-xl font-bold text-ink sm:col-span-4 sm:text-2xl">
-                  {pickText(pillar.title, lang)}
+            features.map((item) => (
+              <div class="flex flex-col gap-1.5">
+                <h3 class="m-0 font-display text-lg font-bold text-ink">
+                  {pickText(item.title, lang)}
                 </h3>
-                <p class="m-0 text-sm leading-relaxed text-ink-secondary sm:col-span-5">
-                  {pickText(pillar.body, lang)}
+                <p class="m-0 text-sm leading-relaxed text-ink-secondary">
+                  {pickText(item.body, lang)}
                 </p>
-              </li>
+              </div>
             ))
           }
-        </ol>
+        </div>
       </div>
 
-      <!-- Open Sweeping Departure Dispatch (Zero SaaS Rounded Banner Box) -->
-      <div class="flex flex-col justify-between gap-8 border-t-2 border-ink/80 pt-10 lg:flex-row lg:items-end">
-        <div class="flex max-w-2xl flex-col gap-2">
-          <span class="font-mono text-xs font-semibold uppercase tracking-[0.2em] text-terracotta">
-            {copy.closingEyebrow}
-          </span>
-          <h3 class="m-0 font-display text-3xl font-bold text-ink sm:text-5xl">
-            {copy.closingTitle}
-          </h3>
-          <p class="m-0 pt-1 text-sm leading-relaxed text-ink-secondary sm:text-base">
-            {copy.closingBody}
-          </p>
-        </div>
-        <div class="flex shrink-0 flex-wrap gap-3">
-          <a
-            href={localizedPath(lang, "/plan")}
-            class="touch-target bg-ink px-6 py-3.5 text-xs font-bold uppercase tracking-[0.14em] text-app no-underline transition-opacity hover:opacity-85"
-          >
-            {copy.closingCta} →
-          </a>
-          <a
-            href={localizedPath(lang, "/bangladesh-essentials")}
-            class="touch-target border border-border-strong px-5 py-3.5 text-xs font-bold uppercase tracking-[0.14em] text-ink no-underline transition-colors hover:border-river hover:text-river"
-          >
-            {copy.ctaEssentials}
-          </a>
+      <!-- Full-Width Photographic Departure Banner -->
+      <div class="relative overflow-hidden rounded-3xl bg-[#0F1418] px-6 py-12 text-white shadow-card-hover sm:px-12 sm:py-16">
+        <img
+          src="/images/photos/coxs-bazar.webp"
+          alt=""
+          width="1280"
+          height="720"
+          loading="lazy"
+          decoding="async"
+          aria-hidden="true"
+          class="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-55"
+        />
+        <div
+          aria-hidden="true"
+          class="pointer-events-none absolute inset-0 bg-gradient-to-r from-black/85 via-black/60 to-black/30"
+        />
+        <div class="relative z-10 flex flex-col items-start justify-between gap-6 lg:flex-row lg:items-center">
+          <div class="flex max-w-2xl flex-col gap-2">
+            <h3 class="m-0 font-display text-2xl font-bold text-white sm:text-4xl">
+              {copy.closingTitle}
+            </h3>
+            <p class="m-0 text-sm leading-relaxed text-white/85 sm:text-base">
+              {copy.closingBody}
+            </p>
+          </div>
+          <div class="flex shrink-0 flex-wrap gap-3">
+            <a
+              href={localizedPath(lang, "/plan")}
+              class="touch-target rounded-full bg-white px-6 py-3 text-sm font-semibold text-[#14191D] no-underline shadow-sm transition-colors hover:bg-white/90"
+            >
+              {copy.closingCta} →
+            </a>
+            <a
+              href={localizedPath(lang, "/bangladesh-essentials")}
+              class="touch-target rounded-full border border-white/35 bg-white/10 px-5 py-3 text-sm font-semibold text-white no-underline backdrop-blur-sm transition-colors hover:bg-white/20"
+            >
+              {copy.ctaEssentials}
+            </a>
+          </div>
         </div>
       </div>
     </section>
