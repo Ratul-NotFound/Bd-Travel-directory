@@ -1,11 +1,13 @@
 ---
 import { BRAND_NAME, SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
 import type { District, DistrictBundle } from "@64places/schema";
+import JsonLd from "../../../components/seo/JsonLd.astro";
 import DistrictFlagshipView from "../../../components/story/DistrictFlagshipView.astro";
 import DistrictPreviewView from "../../../components/story/DistrictPreviewView.astro";
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import { getContentSource } from "../../../lib/content/index.js";
 import { isSupportedLocale, pickText } from "../../../lib/i18n.js";
+import { buildDistrictJsonLd } from "../../../lib/seo.js";
 
 export async function getStaticPaths() {
   const distanceSq = (a: District, b: District): number => {
@@ -104,6 +106,11 @@ const alternatePaths: Record<SupportedLocale, string> = {
   en: `/en/districts/${district.slug}`,
   bn: `/bn/districts/${district.slug}`,
 };
+
+const canonicalPath = `/${lang}/districts/${district.slug}`;
+const siteBase = Astro.site ?? Astro.url;
+const canonicalUrl = new URL(canonicalPath, siteBase).href;
+const jsonLd = buildDistrictJsonLd(bundle, lang, canonicalUrl);
 ---
 
 <BaseLayout
@@ -111,8 +118,9 @@ const alternatePaths: Record<SupportedLocale, string> = {
   description={description}
   lang={lang}
   alternatePaths={alternatePaths}
-  canonicalPath={`/${lang}/districts/${district.slug}`}
+  canonicalPath={canonicalPath}
 >
+  <JsonLd data={jsonLd} />
   {
     district.tier === "flagship" ? (
       <DistrictFlagshipView bundle={bundle} nearbyDistricts={nearbyDistricts} lang={lang} />

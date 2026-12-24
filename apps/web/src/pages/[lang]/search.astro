@@ -1,0 +1,550 @@
+---
+import { BRAND_NAME, SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
+import Badge from "../../components/ui/Badge.astro";
+import Breadcrumb from "../../components/ui/Breadcrumb.astro";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { isSupportedLocale, localizedPath } from "../../lib/i18n.js";
+
+export function getStaticPaths() {
+  return SUPPORTED_LOCALES.map((lang) => ({ params: { lang } }));
+}
+
+const langParam = Astro.params.lang ?? "en";
+const lang: SupportedLocale = isSupportedLocale(langParam) ? langParam : "en";
+const isBangla = lang === "bn";
+
+const copy = isBangla
+  ? {
+      title: `অনুসন্ধান — জেলা, খাবার, ঐতিহ্য ও জিআই পণ্য | ${BRAND_NAME}`,
+      description:
+        "বাংলা, ইংরেজি বা বাংলিশে বাংলাদেশের ৬৪ জেলা, দর্শনীয় স্থান, ঐতিহ্যবাহী খাবার ও জিআই পণ্য খুঁজুন।",
+      home: "হোম",
+      breadcrumbCurrent: "অনুসন্ধান",
+      eyebrow: "দ্বিভাষিক ও বাংলিশ অনুসন্ধান",
+      heading: "জেলা, স্থান, খাবার ও ঐতিহ্য খুঁজুন",
+      lead: "বাংলা, ইংরেজি বা বাংলিশে লিখুন — যেমন “বগুড়ার দই”, “bogurar doi”, “Sundarbans” বা “Sixty Dome”।",
+      inputLabel: "কী খুঁজতে চান?",
+      placeholder: "উদাহরণ: বগুড়ার দই, bogurar doi, Sundarbans, Sixty Dome…",
+      submitLabel: "খুঁজুন",
+      clearLabel: "মুছুন",
+      suggestionsLabel: "জনপ্রিয় অনুসন্ধান",
+      filterLabel: "ফলাফলের ধরন অনুযায়ী ফিল্টার",
+      filterAll: "সব",
+      filterDistrict: "জেলা",
+      filterPlace: "দর্শনীয় স্থান",
+      filterFood: "খাবার",
+      filterProduct: "জিআই পণ্য",
+      promptIdle: "অনুসন্ধান শুরু করতে একটি শব্দ লিখুন অথবা উপরের যেকোনো পরামর্শে ক্লিক করুন।",
+      loadingMsg: "খোঁজা হচ্ছে…",
+      emptyMsg: "কোনো ফলাফল পাওয়া যায়নি। অন্য বানান বা ইংরেজি/বাংলা নামে চেষ্টা করুন।",
+      unavailableMsg:
+        "সার্চ ইনডেক্স এখনো লোড হয়নি। প্রোডাকশন বিল্ডের পরে (pagefind) অনুসন্ধান চালু থাকবে।",
+      countTemplate: "{count}টি ফলাফল পাওয়া গেছে",
+      kindLabels: {
+        district: "জেলা",
+        place: "দর্শনীয় স্থান",
+        food: "খাবার",
+        product: "জিআই পণ্য",
+      },
+      viewResult: "বিস্তারিত দেখুন",
+    }
+  : {
+      title: `Search Districts, Places, Food & GI Products | ${BRAND_NAME}`,
+      description:
+        "Search all 64 districts of Bangladesh in English, Bangla, or Banglish (e.g., Sundarbans, Sixty Dome, bogurar doi, বগুড়ার দই).",
+      home: "Home",
+      breadcrumbCurrent: "Search",
+      eyebrow: "English · বাংলা · Banglish",
+      heading: "Search 64 Places",
+      lead: "Search districts, UNESCO landmarks, regional foods, and GI products in English, Bangla, or Banglish.",
+      inputLabel: "Search destinations, food, or heritage",
+      placeholder: "Try: Sundarbans, Sixty Dome, bogurar doi, বগুড়ার দই…",
+      submitLabel: "Search",
+      clearLabel: "Clear",
+      suggestionsLabel: "Popular searches",
+      filterLabel: "Filter results by type",
+      filterAll: "All",
+      filterDistrict: "Districts",
+      filterPlace: "Places",
+      filterFood: "Food",
+      filterProduct: "GI Products",
+      promptIdle: "Enter a keyword or pick a popular search above to explore the guide.",
+      loadingMsg: "Searching…",
+      emptyMsg: "No matching guides found. Try English, Bangla, or an alternate Banglish spelling.",
+      unavailableMsg:
+        "The search index is unavailable in this environment. Run a production build with Pagefind to enable search.",
+      countTemplate: "{count} result(s) found",
+      kindLabels: {
+        district: "District",
+        place: "Place",
+        food: "Food",
+        product: "GI Product",
+      },
+      viewResult: "Open guide",
+    };
+
+const suggestions = [
+  "Sundarbans",
+  "Sixty Dome",
+  "bogurar doi",
+  "বগুড়ার দই",
+  "Bandarban",
+  "সিলেট",
+];
+
+const kindFilters = [
+  { key: "all", label: copy.filterAll },
+  { key: "district", label: copy.filterDistrict },
+  { key: "place", label: copy.filterPlace },
+  { key: "food", label: copy.filterFood },
+  { key: "product", label: copy.filterProduct },
+] as const;
+---
+
+<BaseLayout
+  title={copy.title}
+  description={copy.description}
+  lang={lang}
+  noindex={true}
+  alternatePaths={{ en: "/en/search", bn: "/bn/search" }}
+  canonicalPath={`/${lang}/search`}
+>
+  <section
+    class="flex flex-col gap-8 pb-16"
+    data-search-root
+    data-lang={lang}
+    data-loading={copy.loadingMsg}
+    data-idle={copy.promptIdle}
+    data-empty={copy.emptyMsg}
+    data-unavailable={copy.unavailableMsg}
+    data-count-template={copy.countTemplate}
+    data-view-label={copy.viewResult}
+    data-kind-labels={JSON.stringify(copy.kindLabels)}
+  >
+    <header class="search-hero border-b border-border-subtle">
+      <div class="mx-auto flex max-w-4xl flex-col gap-5 px-4 py-8 sm:px-6 sm:py-12">
+        <Breadcrumb
+          lang={lang}
+          items={[
+            { label: copy.home, href: localizedPath(lang, "/") },
+            { label: copy.breadcrumbCurrent },
+          ]}
+        />
+        <Badge variant="river" class="w-fit">{copy.eyebrow}</Badge>
+        <h1 class="type-display m-0 font-bold text-ink">{copy.heading}</h1>
+        <p class="m-0 max-w-2xl text-base leading-relaxed text-ink-secondary sm:text-lg">
+          {copy.lead}
+        </p>
+
+        <form
+          role="search"
+          data-search-form
+          action={localizedPath(lang, "/search")}
+          method="get"
+          class="flex flex-col gap-3 pt-2 sm:flex-row sm:items-end"
+        >
+          <div class="flex flex-1 flex-col gap-1.5">
+            <label for="pagefind-search-input" class="text-sm font-bold text-ink">
+              {copy.inputLabel}
+            </label>
+            <input
+              id="pagefind-search-input"
+              name="q"
+              type="search"
+              data-search-input
+              autocomplete="off"
+              placeholder={copy.placeholder}
+              class="min-h-[48px] w-full rounded-md border border-border-strong bg-card px-4 text-base text-ink shadow-card placeholder:text-ink-muted focus:border-river"
+            />
+          </div>
+          <div class="flex items-center gap-2">
+            <button
+              type="submit"
+              class="touch-target rounded-md bg-river px-5 text-sm font-semibold text-on-accent hover:bg-river-hover"
+            >
+              {copy.submitLabel}
+            </button>
+            <button
+              type="button"
+              data-search-clear
+              class="touch-target rounded-md border border-border-subtle bg-card px-4 text-sm font-semibold text-ink hover:border-border-strong hover:bg-card-hover"
+            >
+              {copy.clearLabel}
+            </button>
+          </div>
+        </form>
+
+        <div class="flex flex-col gap-2 pt-1">
+          <p class="m-0 text-xs font-bold uppercase tracking-wide text-ink-muted">
+            {copy.suggestionsLabel}
+          </p>
+          <div class="flex flex-wrap gap-2">
+            {
+              suggestions.map((term) => (
+                <button
+                  type="button"
+                  data-search-suggestion={term}
+                  class="touch-target rounded-full border border-border-subtle bg-card px-3.5 text-sm font-medium text-ink-secondary hover:border-river hover:bg-river-soft hover:text-river"
+                >
+                  {term}
+                </button>
+              ))
+            }
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="mx-auto flex w-full max-w-4xl flex-col gap-6 px-4 sm:px-6">
+      <div
+        role="group"
+        aria-label={copy.filterLabel}
+        class="flex flex-wrap items-center gap-2"
+        data-kind-filter-group
+      >
+        {
+          kindFilters.map((filter) => (
+            <button
+              type="button"
+              data-kind-filter={filter.key}
+              aria-pressed={filter.key === "all" ? "true" : "false"}
+              class="filter-chip touch-target rounded-full border border-border-subtle bg-card px-4 text-sm font-semibold text-ink-secondary hover:border-border-strong hover:text-ink"
+            >
+              {filter.label}
+            </button>
+          ))
+        }
+      </div>
+
+      <p
+        data-search-status
+        aria-live="polite"
+        class="m-0 rounded-md border border-border-subtle bg-card px-4 py-3 text-sm font-medium text-ink-secondary"
+      >
+        {copy.promptIdle}
+      </p>
+
+      <ol data-search-results class="m-0 flex list-none flex-col gap-4 p-0"></ol>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .search-hero {
+    background-color: color-mix(in srgb, var(--bg-card) 68%, var(--bg-app));
+  }
+
+  .filter-chip[aria-pressed="true"] {
+    background-color: var(--accent-river-soft);
+    border-color: var(--accent-river);
+    color: var(--accent-river);
+  }
+
+  :global(.search-mark) {
+    background-color: var(--accent-brass-soft);
+    color: var(--text-primary);
+    border-radius: 0.25rem;
+    padding: 0 0.15rem;
+    font-weight: 700;
+  }
+
+  :global(.search-result-card) {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border-subtle);
+    background-color: var(--bg-card);
+    padding: 1.25rem;
+    text-decoration: none;
+    box-shadow: var(--shadow-card);
+    transition:
+      border-color var(--duration-fast) var(--ease-snappy),
+      transform var(--duration-fast) var(--ease-snappy);
+  }
+
+  :global(.search-result-card:hover) {
+    border-color: var(--accent-river);
+    transform: translate3d(0, -1px, 0);
+  }
+
+  :global(.search-kind-badge) {
+    display: inline-flex;
+    align-items: center;
+    border-radius: var(--radius-full);
+    padding: 0.2rem 0.65rem;
+    font-size: 0.75rem;
+    font-weight: 700;
+    background-color: var(--accent-river-soft);
+    color: var(--accent-river);
+  }
+</style>
+
+<script>
+  interface PagefindResultData {
+    url: string;
+    excerpt?: string;
+    meta?: {
+      title?: string;
+      kind?: string;
+      district?: string;
+    };
+  }
+
+  interface PagefindSearchHit {
+    id: string;
+    data: () => Promise<PagefindResultData>;
+  }
+
+  interface PagefindSearchResponse {
+    results: PagefindSearchHit[];
+  }
+
+  interface PagefindModule {
+    init?: () => Promise<void>;
+    search: (query: string) => Promise<PagefindSearchResponse>;
+  }
+
+  const BANGLA_DIGITS = ["০", "১", "২", "৩", "৪", "৫", "৬", "৭", "৮", "৯"];
+  const formatNum = (val: number, lang: "en" | "bn"): string => {
+    const str = String(val);
+    return lang === "bn" ? str.replace(/\d/g, (d) => BANGLA_DIGITS[Number(d)] ?? d) : str;
+  };
+
+  const decodeEntities = (text: string): string =>
+    text
+      .replace(/&amp;/g, "&")
+      .replace(/&lt;/g, "<")
+      .replace(/&gt;/g, ">")
+      .replace(/&quot;/g, '"')
+      .replace(/&#(?:x27|39);/g, "'")
+      .replace(/&nbsp;/g, " ");
+
+  const appendSafeExcerpt = (target: HTMLElement, excerpt: string) => {
+    const parts = excerpt.split(/(<mark>[\s\S]*?<\/mark>)/gi);
+    for (const part of parts) {
+      if (!part) continue;
+      const markMatch = /^<mark>([\s\S]*?)<\/mark>$/i.exec(part);
+      if (markMatch) {
+        const mark = document.createElement("mark");
+        mark.className = "search-mark";
+        mark.textContent = decodeEntities(markMatch[1] ?? "");
+        target.appendChild(mark);
+      } else {
+        target.appendChild(document.createTextNode(decodeEntities(part.replace(/<[^>]*>/g, ""))));
+      }
+    }
+  };
+
+  const inferKind = (data: PagefindResultData): string => {
+    const explicit = data.meta?.kind;
+    if (explicit) return explicit;
+    if (data.url.includes("/districts/")) return "district";
+    if (data.url.includes("/places/")) return "place";
+    if (data.url.includes("/food/")) return "food";
+    if (data.url.includes("/products/")) return "product";
+    return "district";
+  };
+
+  const root = document.querySelector<HTMLElement>("[data-search-root]");
+  if (root) {
+    const lang = root.dataset.lang === "bn" ? "bn" : "en";
+    const loadingMsg = root.dataset.loading ?? "Searching…";
+    const idleMsg = root.dataset.idle ?? "Enter a keyword.";
+    const emptyMsg = root.dataset.empty ?? "No results found.";
+    const unavailableMsg = root.dataset.unavailable ?? "Search index unavailable.";
+    const countTemplate = root.dataset.countTemplate ?? "{count} results";
+    const viewLabel = root.dataset.viewLabel ?? "Open guide";
+    const kindLabels: Record<string, string> = JSON.parse(root.dataset.kindLabels ?? "{}");
+
+    const form = root.querySelector<HTMLFormElement>("[data-search-form]");
+    const input = root.querySelector<HTMLInputElement>("[data-search-input]");
+    const clearBtn = root.querySelector<HTMLButtonElement>("[data-search-clear]");
+    const statusEl = root.querySelector<HTMLElement>("[data-search-status]");
+    const resultsEl = root.querySelector<HTMLOListElement>("[data-search-results]");
+    const suggestionBtns = Array.from(
+      root.querySelectorAll<HTMLButtonElement>("[data-search-suggestion]"),
+    );
+    const filterBtns = Array.from(root.querySelectorAll<HTMLButtonElement>("[data-kind-filter]"));
+
+    let pagefindPromise: Promise<PagefindModule> | null = null;
+    let activeKind = "all";
+    let loadedItems: PagefindResultData[] = [];
+    let searchSeq = 0;
+    let debounceTimer: number | undefined;
+
+    const loadPagefind = (): Promise<PagefindModule> => {
+      if (!pagefindPromise) {
+        const dynamicImport = new Function(
+          'return import("/pagefind/pagefind.js")',
+        ) as () => Promise<PagefindModule>;
+        pagefindPromise = dynamicImport().then(async (mod) => {
+          if (typeof mod.init === "function") {
+            await mod.init();
+          }
+          return mod;
+        });
+      }
+      return pagefindPromise;
+    };
+
+    const setStatus = (msg: string) => {
+      if (statusEl) {
+        statusEl.textContent = msg;
+      }
+    };
+
+    const syncUrlQuery = (query: string) => {
+      const nextUrl = new URL(window.location.href);
+      if (query) {
+        nextUrl.searchParams.set("q", query);
+      } else {
+        nextUrl.searchParams.delete("q");
+      }
+      window.history.replaceState(null, "", `${nextUrl.pathname}${nextUrl.search}${nextUrl.hash}`);
+    };
+
+    const renderResults = () => {
+      if (!resultsEl) return;
+      resultsEl.replaceChildren();
+
+      const query = input?.value.trim() ?? "";
+      if (!query) {
+        setStatus(idleMsg);
+        return;
+      }
+
+      const filtered =
+        activeKind === "all"
+          ? loadedItems
+          : loadedItems.filter((item) => inferKind(item) === activeKind);
+
+      if (filtered.length === 0) {
+        setStatus(emptyMsg);
+        return;
+      }
+
+      setStatus(countTemplate.replace("{count}", formatNum(filtered.length, lang)));
+
+      for (const item of filtered) {
+        const li = document.createElement("li");
+        const link = document.createElement("a");
+        link.className = "search-result-card";
+        link.href = item.url;
+
+        const metaRow = document.createElement("div");
+        metaRow.className = "flex flex-wrap items-center gap-2";
+
+        const kind = inferKind(item);
+        const badge = document.createElement("span");
+        badge.className = "search-kind-badge";
+        badge.textContent = kindLabels[kind] ?? kind;
+        metaRow.appendChild(badge);
+
+        if (item.meta?.district) {
+          const districtEl = document.createElement("span");
+          districtEl.className = "text-xs font-semibold text-ink-muted";
+          districtEl.textContent = item.meta.district;
+          metaRow.appendChild(districtEl);
+        }
+
+        const titleEl = document.createElement("h2");
+        titleEl.className = "m-0 text-xl font-bold text-ink";
+        titleEl.textContent = item.meta?.title ?? item.url;
+
+        link.appendChild(metaRow);
+        link.appendChild(titleEl);
+
+        if (item.excerpt) {
+          const excerptEl = document.createElement("p");
+          excerptEl.className = "m-0 text-sm leading-relaxed text-ink-secondary";
+          appendSafeExcerpt(excerptEl, item.excerpt);
+          link.appendChild(excerptEl);
+        }
+
+        const ctaEl = document.createElement("span");
+        ctaEl.className = "mt-1 text-xs font-bold text-river";
+        ctaEl.textContent = `${viewLabel} →`;
+        link.appendChild(ctaEl);
+
+        li.appendChild(link);
+        resultsEl.appendChild(li);
+      }
+    };
+
+    const runSearch = async (rawQuery: string) => {
+      const query = rawQuery.trim();
+      syncUrlQuery(query);
+      const currentSeq = (searchSeq += 1);
+
+      if (!query) {
+        loadedItems = [];
+        renderResults();
+        return;
+      }
+
+      setStatus(loadingMsg);
+      try {
+        const pf = await loadPagefind();
+        const response = await pf.search(query);
+        const items = await Promise.all(response.results.slice(0, 30).map((hit) => hit.data()));
+        if (currentSeq !== searchSeq) return;
+        loadedItems = items;
+        renderResults();
+      } catch {
+        if (currentSeq !== searchSeq) return;
+        loadedItems = [];
+        resultsEl?.replaceChildren();
+        setStatus(unavailableMsg);
+      }
+    };
+
+    for (const btn of filterBtns) {
+      btn.addEventListener("click", () => {
+        activeKind = btn.dataset.kindFilter ?? "all";
+        for (const other of filterBtns) {
+          other.setAttribute("aria-pressed", other === btn ? "true" : "false");
+        }
+        renderResults();
+      });
+    }
+
+    for (const btn of suggestionBtns) {
+      btn.addEventListener("click", () => {
+        const term = btn.dataset.searchSuggestion ?? "";
+        if (input) {
+          input.value = term;
+        }
+        void runSearch(term);
+      });
+    }
+
+    form?.addEventListener("submit", (event) => {
+      event.preventDefault();
+      window.clearTimeout(debounceTimer);
+      void runSearch(input?.value ?? "");
+    });
+
+    input?.addEventListener("input", () => {
+      window.clearTimeout(debounceTimer);
+      debounceTimer = window.setTimeout(() => {
+        void runSearch(input.value);
+      }, 180);
+    });
+
+    clearBtn?.addEventListener("click", () => {
+      window.clearTimeout(debounceTimer);
+      if (input) {
+        input.value = "";
+        input.focus();
+      }
+      void runSearch("");
+    });
+
+    const initialQuery = new URLSearchParams(window.location.search).get("q") ?? "";
+    if (initialQuery && input) {
+      input.value = initialQuery;
+      void runSearch(initialQuery);
+    }
+  }
+</script>

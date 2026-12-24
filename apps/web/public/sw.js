@@ -1,0 +1,105 @@
+const CACHE_PREFIX = "64places-";
+const CACHE_NAME = `${CACHE_PREFIX}v1`;
+const PRECACHE_URLS = ["/en/offline/", "/bn/offline/", "/manifest.webmanifest"];
+
+self.addEventListener("install", (event) => {
+  event.waitUntil(
+    caches
+      .open(CACHE_NAME)
+      .then((cache) => cache.addAll(PRECACHE_URLS))
+      .then(() => self.skipWaiting()),
+  );
+});
+
+self.addEventListener("activate", (event) => {
+  event.waitUntil(
+    caches
+      .keys()
+      .then((keys) =>
+        Promise.all(
+          keys
+            .filter((key) => key.startsWith(CACHE_PREFIX) && key !== CACHE_NAME)
+            .map((key) => caches.delete(key)),
+        ),
+      )
+      .then(() => self.clients.claim()),
+  );
+});
+
+function isNavigationRequest(request) {
+  if (request.mode === "navigate") {
+    return true;
+  }
+  const accept = request.headers.get("accept") || "";
+  return accept.includes("text/html");
+}
+
+function isStaticAssetPath(pathname) {
+  return pathname.startsWith("/_astro/") || pathname.startsWith("/images/seed/");
+}
+
+self.addEventListener("fetch", (event) => {
+  const { request } = event;
+  if (request.method !== "GET") {
+    return;
+  }
+
+  const url = new URL(request.url);
+  if (url.origin !== self.location.origin) {
+    return;
+  }
+
+  if (url.pathname.startsWith("/api/")) {
+    return;
+  }
+
+  if (isNavigationRequest(request)) {
+    event.respondWith(
+      fetch(request)
+        .then((response) => {
+          if (response.status === 200) {
+            const copy = response.clone();
+            caches
+              .open(CACHE_NAME)
+              .then((cache) => cache.put(request, copy))
+              .catch(() => {});
+          }
+          return response;
+        })
+        .catch(async () => {
+          const cached = await caches.match(request);
+          if (cached) {
+            return cached;
+          }
+          const fallbackUrl = url.pathname.startsWith("/bn") ? "/bn/offline/" : "/en/offline/";
+          const offlineResponse = await caches.match(fallbackUrl);
+          return offlineResponse || new Response("Offline", { status: 503, statusText: "Offline" });
+        }),
+    );
+    return;
+  }
+
+  if (isStaticAssetPath(url.pathname)) {
+    event.respondWith(
+      caches.open(CACHE_NAME).then(async (cache) => {
+        const cached = await cache.match(request);
+        const networkPromise = fetch(request)
+          .then((response) => {
+            if (response.status === 200) {
+              cache.put(request, response.clone()).catch(() => {});
+            }
+            return response;
+          })
+          .catch(() => null);
+
+        if (cached) {
+          event.waitUntil(networkPromise);
+          return cached;
+        }
+
+        const fresh = await networkPromise;
+        return fresh || Response.error();
+      }),
+    );
+  }
+});

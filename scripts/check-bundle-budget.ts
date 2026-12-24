@@ -4,6 +4,16 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 import { gzipSync } from "node:zlib";
 
 export const DEFAULT_MAX_JS_GZIP_BYTES = 150 * 1024;
+export const DEFAULT_MAX_INTERACTIVE_JS_GZIP_BYTES = 250 * 1024;
+
+const INTERACTIVE_ROUTES = new Set([
+  "/en/",
+  "/bn/",
+  "/en/search",
+  "/bn/search",
+  "/en/plan",
+  "/bn/plan",
+]);
 
 export interface JsBundleFile {
   path: string;
@@ -19,10 +29,98 @@ export interface BudgetEvaluation {
   message: string;
 }
 
+export interface RouteJsInput {
+  route: string;
+  scripts: JsBundleFile[];
+}
+
+export interface RouteJsEntry {
+  route: string;
+  scripts: JsBundleFile[];
+  totalGzipBytes: number;
+  maxBytes: number;
+  isInteractive: boolean;
+  ok: boolean;
+  offenders: JsBundleFile[];
+}
+
+export interface PerRouteBudgetOptions {
+  standardMaxBytes?: number;
+  interactiveMaxBytes?: number;
+}
+
+export interface PerRouteBudgetEvaluation {
+  ok: boolean;
+  standardMaxBytes: number;
+  interactiveMaxBytes: number;
+  routes: RouteJsEntry[];
+  failingRoutes: RouteJsEntry[];
+  maxStandardRoute: RouteJsEntry | null;
+  maxInteractiveRoute: RouteJsEntry | null;
+  message: string;
+}
+
 const DEFAULT_WEB_DIST_DIR = fileURLToPath(new URL("../apps/web/dist", import.meta.url));
+const SCRIPT_SRC_RE = /<script\b([^>]*?)\bsrc\s*=\s*(?:"([^"]+)"|'([^']+)'|([^\s>]+))[^>]*>/gi;
+const SCRIPT_TYPE_RE = /\btype\s*=\s*(?:"([^"]+)"|'([^']+)'|([^\s>]+))/i;
 
 function formatKb(bytes: number): string {
   return (bytes / 1024).toFixed(2);
+}
+
+function normalizeRoute(route: string): string {
+  const withLeadingSlash = route.startsWith("/") ? route : `/${route}`;
+  const withoutIndex = withLeadingSlash.replace(/\/index\.html$/i, "/");
+  if (withoutIndex === "/en" || withoutIndex === "/en/") {
+    return "/en/";
+  }
+  if (withoutIndex === "/bn" || withoutIndex === "/bn/") {
+    return "/bn/";
+  }
+  return withoutIndex.length > 1 ? withoutIndex.replace(/\/+$/, "") : withoutIndex;
+}
+
+/**
+ * Returns true for interactive/map routes permitted up to the 250 KB gzipped JS budget.
+ */
+export function isInteractiveRoute(route: string): boolean {
+  return INTERACTIVE_ROUTES.has(normalizeRoute(route));
+}
+
+/**
+ * Extracts deduplicated local `/_astro/*.js` script src paths from HTML markup,
+ * ignoring inline/JSON-LD scripts, external origins, and `/pagefind/` vendor search chunks.
+ */
+export function extractLocalAstroScriptSrcs(html: string): string[] {
+  const seen = new Set<string>();
+  SCRIPT_SRC_RE.lastIndex = 0;
+
+  let match: RegExpExecArray | null;
+  while ((match = SCRIPT_SRC_RE.exec(html)) !== null) {
+    const attrs = match[1] ?? "";
+    const typeMatch = SCRIPT_TYPE_RE.exec(attrs);
+    const scriptType = (typeMatch?.[1] ?? typeMatch?.[2] ?? typeMatch?.[3] ?? "").toLowerCase();
+    if (scriptType === "application/ld+json") {
+      continue;
+    }
+
+    const rawSrc = match[2] ?? match[3] ?? match[4] ?? "";
+    if (!rawSrc || rawSrc.startsWith("//") || /^https?:/i.test(rawSrc)) {
+      continue;
+    }
+
+    const cleanPath = rawSrc.split(/[?#]/, 1)[0] ?? "";
+    if (!cleanPath.startsWith("/_astro/")) {
+      continue;
+    }
+    if (cleanPath.startsWith("/pagefind/") || !/\.(?:m?js)$/i.test(cleanPath)) {
+      continue;
+    }
+
+    seen.add(cleanPath);
+  }
+
+  return Array.from(seen).sort((a, b) => a.localeCompare(b));
 }
 
 /**
@@ -68,6 +166,108 @@ export function evaluatePageJsBudget(
   };
 }
 
+/**
+ * Evaluates gzipped JS script budgets independently for each built HTML route.
+ */
+export function evaluatePerRouteJsBudgets(
+  routeInputs: readonly RouteJsInput[],
+  options: PerRouteBudgetOptions = {},
+): PerRouteBudgetEvaluation {
+  const standardMaxBytes = options.standardMaxBytes ?? DEFAULT_MAX_JS_GZIP_BYTES;
+  const interactiveMaxBytes = options.interactiveMaxBytes ?? DEFAULT_MAX_INTERACTIVE_JS_GZIP_BYTES;
+
+  if (!Number.isFinite(standardMaxBytes) || standardMaxBytes < 0) {
+    throw new Error(`Invalid standardMaxBytes budget: ${standardMaxBytes}`);
+  }
+  if (!Number.isFinite(interactiveMaxBytes) || interactiveMaxBytes < 0) {
+    throw new Error(`Invalid interactiveMaxBytes budget: ${interactiveMaxBytes}`);
+  }
+
+  const routes: RouteJsEntry[] = [...routeInputs]
+    .map((input) => {
+      const route = normalizeRoute(input.route);
+      const isInteractive = isInteractiveRoute(route);
+      const maxBytes = isInteractive ? interactiveMaxBytes : standardMaxBytes;
+      const evaluation = evaluatePageJsBudget(input.scripts, maxBytes);
+      return {
+        route,
+        scripts: evaluation.files,
+        totalGzipBytes: evaluation.totalGzipBytes,
+        maxBytes,
+        isInteractive,
+        ok: evaluation.ok,
+        offenders: evaluation.offenders,
+      };
+    })
+    .sort((a, b) => a.route.localeCompare(b.route));
+
+  const failingRoutes = routes.filter((entry) => !entry.ok);
+  const pickLargest = (items: RouteJsEntry[]): RouteJsEntry | null =>
+    items.reduce<RouteJsEntry | null>(
+      (best, current) => (!best || current.totalGzipBytes > best.totalGzipBytes ? current : best),
+      null,
+    );
+
+  const maxStandardRoute = pickLargest(routes.filter((r) => !r.isInteractive));
+  const maxInteractiveRoute = pickLargest(routes.filter((r) => r.isInteractive));
+
+  if (failingRoutes.length === 0) {
+    const stdSummary = maxStandardRoute
+      ? `max standard: ${maxStandardRoute.route} (${formatKb(maxStandardRoute.totalGzipBytes)} KB / ${formatKb(standardMaxBytes)} KB)`
+      : "no standard routes";
+    const intSummary = maxInteractiveRoute
+      ? `max interactive: ${maxInteractiveRoute.route} (${formatKb(maxInteractiveRoute.totalGzipBytes)} KB / ${formatKb(interactiveMaxBytes)} KB)`
+      : "no interactive routes";
+
+    return {
+      ok: true,
+      standardMaxBytes,
+      interactiveMaxBytes,
+      routes,
+      failingRoutes: [],
+      maxStandardRoute,
+      maxInteractiveRoute,
+      message: `Per-route JS bundle budgets OK across ${routes.length} HTML route(s) (${stdSummary}; ${intSummary}).`,
+    };
+  }
+
+  const details = failingRoutes
+    .map((entry) => {
+      const label = entry.isInteractive ? "interactive" : "standard";
+      const offenderList = entry.offenders
+        .map((file) => `${file.path} (${formatKb(file.gzipBytes)} KB)`)
+        .join(", ");
+      return `${entry.route} [${label}]: ${formatKb(entry.totalGzipBytes)} KB > ${formatKb(entry.maxBytes)} KB (${offenderList})`;
+    })
+    .join("; ");
+
+  return {
+    ok: false,
+    standardMaxBytes,
+    interactiveMaxBytes,
+    routes,
+    failingRoutes,
+    maxStandardRoute,
+    maxInteractiveRoute,
+    message: `Per-route JS bundle budget exceeded on ${failingRoutes.length} route(s): ${details}`,
+  };
+}
+
+async function assertDistDirectory(distDir: string): Promise<void> {
+  let distStats;
+  try {
+    distStats = await stat(distDir);
+  } catch {
+    throw new Error(
+      `Build output directory not found at "${distDir}". Run "pnpm --filter @64places/web build" first.`,
+    );
+  }
+
+  if (!distStats.isDirectory()) {
+    throw new Error(`Expected "${distDir}" to be a build output directory.`);
+  }
+}
+
 async function walkJsFiles(
   rootDir: string,
   currentDir: string,
@@ -89,24 +289,34 @@ async function walkJsFiles(
   }
 }
 
+async function walkHtmlFiles(
+  distDir: string,
+  currentDir: string,
+  results: string[],
+): Promise<void> {
+  const entries = await readdir(currentDir, { withFileTypes: true });
+  for (const entry of entries) {
+    const fullPath = path.join(currentDir, entry.name);
+    if (entry.isDirectory()) {
+      if (path.relative(distDir, fullPath).replace(/\\/g, "/") === "pagefind") {
+        continue;
+      }
+      await walkHtmlFiles(distDir, fullPath, results);
+      continue;
+    }
+    if (entry.isFile() && entry.name.endsWith(".html")) {
+      results.push(fullPath);
+    }
+  }
+}
+
 /**
  * Collects gzipped byte sizes for all `.js` bundles inside `<distDir>/_astro`.
  * Fails loudly if `<distDir>` itself is missing, while returning `[]` when `_astro`
  * contains zero JS files (static zero-JS pages).
  */
 export async function collectAstroJsBundles(distDir: string): Promise<JsBundleFile[]> {
-  let distStats;
-  try {
-    distStats = await stat(distDir);
-  } catch {
-    throw new Error(
-      `Build output directory not found at "${distDir}". Run "pnpm --filter @64places/web build" first.`,
-    );
-  }
-
-  if (!distStats.isDirectory()) {
-    throw new Error(`Expected "${distDir}" to be a build output directory.`);
-  }
+  await assertDistDirectory(distDir);
 
   const astroDir = path.join(distDir, "_astro");
   try {
@@ -127,6 +337,45 @@ export async function collectAstroJsBundles(distDir: string): Promise<JsBundleFi
   return bundles.sort((a, b) => a.path.localeCompare(b.path));
 }
 
+/**
+ * Scans every built HTML file in `<distDir>` (excluding `<distDir>/pagefind/`)
+ * and resolves the gzipped size of each referenced `/_astro/*.js` script.
+ */
+export async function collectPerRouteJsBudgets(distDir: string): Promise<RouteJsInput[]> {
+  await assertDistDirectory(distDir);
+
+  const htmlFiles: string[] = [];
+  await walkHtmlFiles(distDir, distDir, htmlFiles);
+  htmlFiles.sort((a, b) => a.localeCompare(b));
+
+  const gzipCache = new Map<string, number>();
+  const results: RouteJsInput[] = [];
+
+  for (const htmlFile of htmlFiles) {
+    const relHtml = path.relative(distDir, htmlFile).replace(/\\/g, "/");
+    const route = normalizeRoute(`/${relHtml}`);
+    const html = await readFile(htmlFile, "utf8");
+    const scriptSrcs = extractLocalAstroScriptSrcs(html);
+
+    const scripts: JsBundleFile[] = [];
+    for (const src of scriptSrcs) {
+      const relativeScriptPath = src.replace(/^\/+/, "");
+      let gzipBytes = gzipCache.get(relativeScriptPath);
+      if (gzipBytes === undefined) {
+        const scriptFullPath = path.join(distDir, relativeScriptPath);
+        const contents = await readFile(scriptFullPath);
+        gzipBytes = gzipSync(contents).byteLength;
+        gzipCache.set(relativeScriptPath, gzipBytes);
+      }
+      scripts.push({ path: relativeScriptPath, gzipBytes });
+    }
+
+    results.push({ route, scripts });
+  }
+
+  return results;
+}
+
 export async function checkBundleBudget(
   distDir: string = DEFAULT_WEB_DIST_DIR,
   maxBytes: number = DEFAULT_MAX_JS_GZIP_BYTES,
@@ -135,10 +384,30 @@ export async function checkBundleBudget(
   return evaluatePageJsBudget(files, maxBytes);
 }
 
+export async function checkPerRouteBundleBudget(
+  distDir: string = DEFAULT_WEB_DIST_DIR,
+  options: PerRouteBudgetOptions = {},
+): Promise<PerRouteBudgetEvaluation> {
+  const routeInputs = await collectPerRouteJsBudgets(distDir);
+  return evaluatePerRouteJsBudgets(routeInputs, options);
+}
+
 async function main(): Promise<void> {
-  const result = await checkBundleBudget();
-  for (const file of result.files) {
-    console.log(`  - ${file.path}: ${file.gzipBytes} bytes (${formatKb(file.gzipBytes)} KB gz)`);
+  const result = await checkPerRouteBundleBudget();
+  const nonZeroRoutes = result.routes
+    .filter((entry) => entry.totalGzipBytes > 0)
+    .sort((a, b) => b.totalGzipBytes - a.totalGzipBytes);
+
+  for (const entry of nonZeroRoutes.slice(0, 12)) {
+    const kind = entry.isInteractive ? "interactive" : "standard";
+    const status = entry.ok ? "OK" : "OVER";
+    console.log(
+      `  - [${status}] ${entry.route} (${kind}): ${entry.totalGzipBytes} bytes (${formatKb(entry.totalGzipBytes)} KB / ${formatKb(entry.maxBytes)} KB gz)`,
+    );
+  }
+
+  if (nonZeroRoutes.length > 12) {
+    console.log(`  ... plus ${nonZeroRoutes.length - 12} more route(s) with JS.`);
   }
 
   if (!result.ok) {

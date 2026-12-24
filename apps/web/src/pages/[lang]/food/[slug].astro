@@ -56,6 +56,9 @@ const { food, district, routes, relatedFoods } = Astro.props;
 
 const foodName = pickText(food.name, lang);
 const districtName = pickText(district.name, lang);
+const searchAliasText = Array.from(
+  new Set([food.name.en, food.name.bn, ...food.searchAliases]),
+).join(" ");
 
 const copy = isBangla
   ? {
@@ -93,10 +96,18 @@ const copy = isBangla
   alternatePaths={{ en: `/en/food/${food.slug}`, bn: `/bn/food/${food.slug}` }}
   canonicalPath={`/${lang}/food/${food.slug}`}
 >
-  <article class="flex flex-col gap-12 pb-16">
+  <article
+    data-pagefind-body
+    data-pagefind-meta="kind:food"
+    data-pagefind-filter="kind:food"
+    class="flex flex-col gap-12 pb-16"
+  >
+    <span class="sr-only" data-pagefind-meta={`district:${districtName}`}></span>
+    <p class="sr-only" data-pagefind-weight="10">{searchAliasText}</p>
     <header class="detail-hero border-b border-border-subtle">
       <div class="mx-auto flex max-w-5xl flex-col gap-6 px-4 py-8 sm:px-6 sm:py-12">
-        <Breadcrumb
+        <div data-pagefind-ignore>
+          <Breadcrumb
           lang={lang}
           items={[
             { label: copy.home, href: localizedPath(lang, "/") },
@@ -104,6 +115,7 @@ const copy = isBangla
             { label: foodName },
           ]}
         />
+        </div>
 
         <div class="grid items-center gap-8 lg:grid-cols-12">
           <div class="flex flex-col items-start gap-4 lg:col-span-6">
@@ -112,7 +124,7 @@ const copy = isBangla
               <Badge variant="river">{formatFareRange(food.priceRangeBdt, lang)}</Badge>
               <Badge variant="neutral">{districtName}</Badge>
             </div>
-            <h1 class="type-display m-0 font-bold text-ink">{foodName}</h1>
+            <h1 data-pagefind-meta="title" class="type-display m-0 font-bold text-ink">{foodName}</h1>
             <p class="m-0 text-base leading-relaxed text-ink-secondary sm:text-lg">
               {pickText(food.description, lang)}
             </p>
@@ -183,7 +195,11 @@ const copy = isBangla
 
       {
         relatedFoods.length > 0 && (
-          <section aria-labelledby="related-foods-heading" class="flex flex-col gap-5">
+          <section
+            data-pagefind-ignore
+            aria-labelledby="related-foods-heading"
+            class="flex flex-col gap-5"
+          >
             <div class="flex flex-wrap items-center justify-between gap-3">
               <h2 id="related-foods-heading" class="m-0 font-bold text-ink">{copy.relatedHeading}</h2>
               <Button href={localizedPath(lang, "/food")} variant="secondary">

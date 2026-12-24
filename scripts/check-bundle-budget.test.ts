@@ -3,10 +3,15 @@ import os from "node:os";
 import path from "node:path";
 import { afterEach, describe, expect, it } from "vitest";
 import {
+  DEFAULT_MAX_INTERACTIVE_JS_GZIP_BYTES,
   DEFAULT_MAX_JS_GZIP_BYTES,
   checkBundleBudget,
+  checkPerRouteBundleBudget,
   collectAstroJsBundles,
   evaluatePageJsBudget,
+  evaluatePerRouteJsBudgets,
+  extractLocalAstroScriptSrcs,
+  isInteractiveRoute,
 } from "./check-bundle-budget.js";
 
 const tempDirs: string[] = [];
@@ -105,5 +110,102 @@ describe("collectAstroJsBundles & checkBundleBudget", () => {
     expect(result.ok).toBe(true);
     expect(result.totalGzipBytes).toBe(0);
     expect(result.files).toEqual([]);
+  });
+});
+
+describe("isInteractiveRoute & extractLocalAstroScriptSrcs", () => {
+  it("classifies home, search, and plan routes in en/bn as interactive", () => {
+    expect(DEFAULT_MAX_INTERACTIVE_JS_GZIP_BYTES).toBe(250 * 1024);
+    expect(isInteractiveRoute("/en/")).toBe(true);
+    expect(isInteractiveRoute("/bn/")).toBe(true);
+    expect(isInteractiveRoute("/en/search")).toBe(true);
+    expect(isInteractiveRoute("/bn/search/")).toBe(true);
+    expect(isInteractiveRoute("/en/plan")).toBe(true);
+    expect(isInteractiveRoute("/bn/plan")).toBe(true);
+
+    expect(isInteractiveRoute("/en/districts/bogura")).toBe(false);
+    expect(isInteractiveRoute("/bn/places/sixty-dome-mosque")).toBe(false);
+    expect(isInteractiveRoute("/en/about")).toBe(false);
+  });
+
+  it("extracts deduplicated local /_astro/*.js script srcs and ignores external/pagefind/json-ld", () => {
+    const html = `
+      <script type="application/ld+json">{"@context":"https://schema.org"}</script>
+      <script type="module" src="/_astro/map.abc123.js"></script>
+      <script type="module" src="/_astro/map.abc123.js"></script>
+      <script src='/_astro/search.def456.js?v=1'></script>
+      <script src="/pagefind/pagefind.js"></script>
+      <script src="https://cdn.example.com/analytics.js"></script>
+    `;
+    expect(extractLocalAstroScriptSrcs(html)).toEqual([
+      "/_astro/map.abc123.js",
+      "/_astro/search.def456.js",
+    ]);
+  });
+});
+
+describe("evaluatePerRouteJsBudgets & checkPerRouteBundleBudget", () => {
+  it("rejects any standard route exceeding 150 KB while allowing interactive routes up to 250 KB", () => {
+    const result = evaluatePerRouteJsBudgets([
+      {
+        route: "/en/districts/bogura",
+        scripts: [{ path: "_astro/district.js", gzipBytes: 151 * 1024 }],
+      },
+      {
+        route: "/en/",
+        scripts: [{ path: "_astro/map.js", gzipBytes: 240 * 1024 }],
+      },
+      {
+        route: "/bn/plan",
+        scripts: [{ path: "_astro/plan.js", gzipBytes: 250 * 1024 }],
+      },
+    ]);
+
+    expect(result.ok).toBe(false);
+    expect(result.failingRoutes.map((r) => r.route)).toEqual(["/en/districts/bogura"]);
+    expect(result.message).toContain("/en/districts/bogura");
+    expect(result.message).toContain("_astro/district.js");
+  });
+
+  it("rejects an interactive route exceeding 250 KB", () => {
+    const result = evaluatePerRouteJsBudgets([
+      {
+        route: "/bn/search",
+        scripts: [{ path: "_astro/search.js", gzipBytes: 251 * 1024 }],
+      },
+    ]);
+
+    expect(result.ok).toBe(false);
+    expect(result.failingRoutes.map((r) => r.route)).toEqual(["/bn/search"]);
+    expect(result.message).toContain("/bn/search");
+  });
+
+  it("scans HTML files in distDir, skips dist/pagefind/, and enforces budgets per route", async () => {
+    const distDir = await makeTempDir("64places-per-route-");
+    await mkdir(path.join(distDir, "_astro"), { recursive: true });
+    await mkdir(path.join(distDir, "pagefind"), { recursive: true });
+    await mkdir(path.join(distDir, "en", "districts", "bogura"), { recursive: true });
+    await mkdir(path.join(distDir, "en", "search"), { recursive: true });
+
+    await writeFile(path.join(distDir, "_astro", "tiny.js"), "console.log('hi');", "utf8");
+    await writeFile(
+      path.join(distDir, "pagefind", "index.html"),
+      "<script src='/_astro/missing.js'></script>",
+      "utf8",
+    );
+    await writeFile(
+      path.join(distDir, "en", "districts", "bogura", "index.html"),
+      `<!doctype html><html><head><script type="module" src="/_astro/tiny.js"></script><script src="/pagefind/pagefind.js"></script></head><body></body></html>`,
+      "utf8",
+    );
+    await writeFile(
+      path.join(distDir, "en", "search", "index.html"),
+      `<!doctype html><html><head><script type="module" src="/_astro/tiny.js"></script></head><body></body></html>`,
+      "utf8",
+    );
+
+    const result = await checkPerRouteBundleBudget(distDir);
+    expect(result.ok).toBe(true);
+    expect(result.routes.map((r) => r.route)).toEqual(["/en/districts/bogura", "/en/search"]);
   });
 });

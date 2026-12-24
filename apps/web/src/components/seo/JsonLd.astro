@@ -1,0 +1,12 @@
+---
+import { serializeJsonLd } from "../../lib/seo.js";
+
+export interface Props {
+  data: object;
+}
+
+const { data } = Astro.props;
+const json = serializeJsonLd(data);
+---
+
+<script is:inline type="application/ld+json" set:html={json} />

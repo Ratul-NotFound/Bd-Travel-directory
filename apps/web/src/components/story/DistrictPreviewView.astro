@@ -29,6 +29,20 @@ const tipHref = `${localizedPath(lang, "/contact")}?topic=tip&district=${encodeU
 const formatNum = (value: number): string =>
   isBangla ? toBanglaDigits(value) : value.toLocaleString("en-US");
 
+const searchAliasText = Array.from(
+  new Set([
+    district.name.en,
+    district.name.bn,
+    ...district.searchAliases,
+    ...bundle.foods.flatMap((food) => [food.name.en, food.name.bn, ...food.searchAliases]),
+    ...bundle.products.flatMap((product) => [
+      product.name.en,
+      product.name.bn,
+      ...product.searchAliases,
+    ]),
+  ]),
+).join(" ");
+
 const copy = isBangla
   ? {
       breadcrumbHome: "হোম",
@@ -82,11 +96,21 @@ const copy = isBangla
     };
 ---
 
-<article class="flex flex-col gap-12 pb-16 sm:gap-14">
+<article
+  data-pagefind-body
+  data-pagefind-meta="kind:district"
+  data-pagefind-filter="kind:district"
+  class="flex flex-col gap-12 pb-16 sm:gap-14"
+>
+  <p class="sr-only" data-pagefind-weight="10">{searchAliasText}</p>
   <!-- Hero / Header -->
   <header class="preview-hero border-b border-border-subtle">
     <div class="mx-auto flex max-w-5xl flex-col gap-6 px-4 py-8 sm:px-6 sm:py-12">
-      <nav aria-label={isBangla ? "ব্রেডক্রাম্ব" : "Breadcrumb"} class="text-xs text-ink-muted">
+      <nav
+        data-pagefind-ignore
+        aria-label={isBangla ? "ব্রেডক্রাম্ব" : "Breadcrumb"}
+        class="text-xs text-ink-muted"
+      >
         <ol class="m-0 flex list-none flex-wrap items-center gap-1.5 p-0">
           <li>
             <a href={localizedPath(lang, "/")} class="text-ink-secondary no-underline hover:text-river">
@@ -116,7 +140,7 @@ const copy = isBangla
             <Badge variant="neutral">{copy.previewBadge}</Badge>
           </div>
 
-          <h1 class="type-display m-0 font-bold text-ink">{districtName}</h1>
+          <h1 data-pagefind-meta="title" class="type-display m-0 font-bold text-ink">{districtName}</h1>
 
           {
             district.tagline && (
@@ -275,7 +299,11 @@ const copy = isBangla
     <!-- Nearby Flagship Districts -->
     {
       nearbyFlagships.length > 0 && (
-        <section aria-labelledby="nearby-flagship-heading" class="flex flex-col gap-5">
+        <section
+          data-pagefind-ignore
+          aria-labelledby="nearby-flagship-heading"
+          class="flex flex-col gap-5"
+        >
           <div class="flex flex-col gap-2">
             <Badge variant="paddy" class="w-fit">{copy.nearbyFlagshipEyebrow}</Badge>
             <h2 id="nearby-flagship-heading" class="m-0 font-bold text-ink">
@@ -311,7 +339,11 @@ const copy = isBangla
     <!-- Other Neighboring Districts -->
     {
       nearbyDistricts.length > 0 && (
-        <section aria-labelledby="nearby-others-heading" class="flex flex-col gap-4">
+        <section
+          data-pagefind-ignore
+          aria-labelledby="nearby-others-heading"
+          class="flex flex-col gap-4"
+        >
           <h3 id="nearby-others-heading" class="m-0 text-lg font-bold text-ink">
             {copy.nearbyAllHeading}
           </h3>

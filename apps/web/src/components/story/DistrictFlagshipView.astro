@@ -171,13 +171,37 @@ const copy = isBangla
     };
 
 const districtName = pickText(district.name, lang);
+const searchAliasText = Array.from(
+  new Set([
+    district.name.en,
+    district.name.bn,
+    ...district.searchAliases,
+    ...bundle.places.flatMap((place) => [place.name.en, place.name.bn, ...place.searchAliases]),
+    ...bundle.foods.flatMap((food) => [food.name.en, food.name.bn, ...food.searchAliases]),
+    ...bundle.products.flatMap((product) => [
+      product.name.en,
+      product.name.bn,
+      ...product.searchAliases,
+    ]),
+  ]),
+).join(" ");
 ---
 
-<article class="flex flex-col gap-12 pb-16 sm:gap-16">
+<article
+  data-pagefind-body
+  data-pagefind-meta="kind:district"
+  data-pagefind-filter="kind:district"
+  class="flex flex-col gap-12 pb-16 sm:gap-16"
+>
+  <p class="sr-only" data-pagefind-weight="10">{searchAliasText}</p>
   <!-- 1. Hero -->
   <header class="district-hero border-b border-border-subtle">
     <div class="mx-auto flex max-w-6xl flex-col gap-6 px-4 py-8 sm:px-6 sm:py-12">
-      <nav aria-label={isBangla ? "ব্রেডক্রাম্ব" : "Breadcrumb"} class="text-xs text-ink-muted">
+      <nav
+        data-pagefind-ignore
+        aria-label={isBangla ? "ব্রেডক্রাম্ব" : "Breadcrumb"}
+        class="text-xs text-ink-muted"
+      >
         <ol class="m-0 flex list-none flex-wrap items-center gap-1.5 p-0">
           <li>
             <a href={localizedPath(lang, "/")} class="text-ink-secondary no-underline hover:text-river">
@@ -210,7 +234,7 @@ const districtName = pickText(district.name, lang);
             </span>
           </div>
 
-          <h1 class="type-display m-0 font-bold text-ink">{districtName}</h1>
+          <h1 data-pagefind-meta="title" class="type-display m-0 font-bold text-ink">{districtName}</h1>
 
           {
             district.tagline && (
@@ -712,7 +736,12 @@ const districtName = pickText(district.name, lang);
     <!-- 12. Nearby -->
     {
       nearbyDistricts.length > 0 && (
-        <section id="nearby" aria-labelledby="nearby-heading" class="flex flex-col gap-6">
+        <section
+          id="nearby"
+          data-pagefind-ignore
+          aria-labelledby="nearby-heading"
+          class="flex flex-col gap-6"
+        >
           <div class="flex flex-col gap-2">
             <Badge variant="neutral" class="w-fit">{copy.nearbyEyebrow}</Badge>
             <h2 id="nearby-heading" class="m-0 font-bold text-ink">{copy.nearbyHeading}</h2>

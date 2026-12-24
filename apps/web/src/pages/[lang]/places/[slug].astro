@@ -58,6 +58,9 @@ const primaryMedia = place.media[0];
 const isFree = place.entryFeeBdt && place.entryFeeBdt.min === 0 && place.entryFeeBdt.max === 0;
 const bestMonths = formatMonthsLabel(place.bestMonths, lang);
 const coordText = `${place.coordinates.lat.toFixed(4)}° N, ${place.coordinates.lng.toFixed(4)}° E`;
+const searchAliasText = Array.from(
+  new Set([place.name.en, place.name.bn, ...place.searchAliases]),
+).join(" ");
 
 const copy = isBangla
   ? {
@@ -97,10 +100,18 @@ const copy = isBangla
   alternatePaths={{ en: `/en/places/${place.slug}`, bn: `/bn/places/${place.slug}` }}
   canonicalPath={`/${lang}/places/${place.slug}`}
 >
-  <article class="flex flex-col gap-12 pb-16">
+  <article
+    data-pagefind-body
+    data-pagefind-meta={`kind:place`}
+    data-pagefind-filter="kind:place"
+    class="flex flex-col gap-12 pb-16"
+  >
+    <span class="sr-only" data-pagefind-meta={`district:${districtName}`}></span>
+    <p class="sr-only" data-pagefind-weight="10">{searchAliasText}</p>
     <header class="detail-hero border-b border-border-subtle">
       <div class="mx-auto flex max-w-5xl flex-col gap-6 px-4 py-8 sm:px-6 sm:py-12">
-        <Breadcrumb
+        <div data-pagefind-ignore>
+          <Breadcrumb
           lang={lang}
           items={[
             { label: copy.home, href: localizedPath(lang, "/") },
@@ -109,6 +120,7 @@ const copy = isBangla
             { label: placeName },
           ]}
         />
+        </div>
 
         <div class="grid items-center gap-8 lg:grid-cols-12">
           <div class:list={["flex flex-col items-start gap-4", primaryMedia ? "lg:col-span-6" : "lg:col-span-12"]}>
@@ -117,7 +129,7 @@ const copy = isBangla
               {place.unescoFlag && <Badge variant="terracotta">{copy.unesco}</Badge>}
               <Badge variant="neutral">{districtName}</Badge>
             </div>
-            <h1 class="type-display m-0 font-bold text-ink">{placeName}</h1>
+            <h1 data-pagefind-meta="title" class="type-display m-0 font-bold text-ink">{placeName}</h1>
             <p class="m-0 text-base leading-relaxed text-ink-secondary sm:text-lg">
               {pickText(place.story, lang)}
             </p>
@@ -207,7 +219,11 @@ const copy = isBangla
 
       {
         otherPlaces.length > 0 && (
-          <section aria-labelledby="more-places-heading" class="flex flex-col gap-5">
+          <section
+            data-pagefind-ignore
+            aria-labelledby="more-places-heading"
+            class="flex flex-col gap-5"
+          >
             <h2 id="more-places-heading" class="m-0 font-bold text-ink">{copy.moreHeading}</h2>
             <div class="grid gap-5 sm:grid-cols-2">
               {otherPlaces.map((other) => (
