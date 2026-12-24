@@ -1,0 +1,85 @@
+name: Weekly Maintenance
+
+on:
+  schedule:
+    # Mondays at 03:00 UTC (09:00 Asia/Dhaka)
+    - cron: "0 3 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  maintenance:
+    name: Stale Routes, Link Audit & Sanity Backup
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: "pnpm"
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Validate seed data
+        run: pnpm validate:seed
+
+      - name: Check stale routes (> 90 days)
+        run: |
+          pnpm exec tsx scripts/check-stale-routes.ts --max-days 90 > stale-routes-report.md
+          cat stale-routes-report.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload stale routes report
+        uses: actions/upload-artifact@v4
+        with:
+          name: stale-routes-report
+          path: stale-routes-report.md
+          retention-days: 30
+
+      - name: Build web app for link audit hook
+        run: pnpm --filter @64places/web build
+
+      - name: External link audit hook (optional)
+        if: vars.ENABLE_EXTERNAL_LINK_AUDIT == 'true'
+        continue-on-error: true
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --offline=false --max-concurrency 4 --no-progress 'apps/web/dist/**/*.html'
+
+      - name: Sanity dataset NDJSON backup hook
+        env:
+          SANITY_PROJECT_ID: ${{ secrets.SANITY_PROJECT_ID }}
+          SANITY_DATASET: ${{ secrets.SANITY_DATASET || 'production' }}
+          SANITY_READ_TOKEN: ${{ secrets.SANITY_READ_TOKEN }}
+        run: |
+          if [ -z "${SANITY_PROJECT_ID:-}" ] || [ -z "${SANITY_READ_TOKEN:-}" ]; then
+            echo "::notice::Skipping Sanity backup export because SANITY_PROJECT_ID or SANITY_READ_TOKEN is not configured."
+            exit 0
+          fi
+          mkdir -p backups
+          OUT_FILE="backups/sanity-${SANITY_DATASET}-$(date -u +%Y%m%d).ndjson"
+          SANITY_AUTH_TOKEN="${SANITY_READ_TOKEN}" \
+            pnpm --filter @64places/studio exec sanity dataset export "${SANITY_DATASET}" "../../${OUT_FILE}" --overwrite
+          echo "Exported Sanity dataset backup to ${OUT_FILE}" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload Sanity backup artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: sanity-dataset-backup
+          path: backups/*.ndjson
+          if-no-files-found: ignore
+          retention-days: 30

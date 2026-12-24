@@ -10,6 +10,7 @@ export default tseslint.config(
       "**/dist/**",
       "**/pagefind/**",
       "**/.astro/**",
+      "**/.sanity/**",
       "**/coverage/**",
       "**/.worktrees/**",
       "**/.superpowers/**",
