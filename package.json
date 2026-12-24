@@ -18,13 +18,14 @@
     "format": "prettier --write .",
     "build": "pnpm -r build",
     "validate:seed": "tsx scripts/validate-seed.ts",
-    "check:budget": "tsx scripts/check-bundle-budget.ts"
+    "check:budget": "tsx scripts/check-bundle-budget.ts",
+    "check:csp": "tsx scripts/check-csp-hashes.ts"
   },
   "dependencies": {
     "zod": "^3.24.2"
   },
   "devDependencies": {
-    "@axe-core/playwright": "^4.14.1",
+    "@axe-core/playwright": "4.10.2",
     "@eslint/js": "^9.18.0",
     "@playwright/test": "^1.66.1",
     "@types/node": "^20.17.19",

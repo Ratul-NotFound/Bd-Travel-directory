@@ -54,6 +54,9 @@ jobs:
       - name: Check JS bundle budget
         run: pnpm check:budget
 
+      - name: Verify CSP inline script hashes
+        run: pnpm check:csp
+
       - name: Install Playwright Chromium
         run: pnpm exec playwright install --with-deps chromium
 

@@ -52,14 +52,22 @@ async function enforceProductionHeaders(page: Page) {
       return;
     }
 
-    const response = await route.fetch();
-    await route.fulfill({
-      response,
-      headers: {
-        ...response.headers(),
-        ...GLOBAL_SECURITY_HEADERS,
-      },
-    });
+    try {
+      const response = await route.fetch();
+      await route.fulfill({
+        response,
+        headers: {
+          ...response.headers(),
+          ...GLOBAL_SECURITY_HEADERS,
+        },
+      });
+    } catch (error) {
+      const message = error instanceof Error ? error.message : String(error);
+      if (/disposed|closed|aborted/i.test(message)) {
+        return;
+      }
+      throw error;
+    }
   });
 }
 
