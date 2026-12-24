@@ -1,0 +1,108 @@
+---
+import { BRAND_NAME, SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
+import TrustPageLayout from "../../components/layout/TrustPageLayout.astro";
+import Button from "../../components/ui/Button.astro";
+import { isSupportedLocale, localizedPath } from "../../lib/i18n.js";
+
+export function getStaticPaths() {
+  return SUPPORTED_LOCALES.map((lang) => ({ params: { lang } }));
+}
+
+const langParam = Astro.params.lang ?? "en";
+const lang: SupportedLocale = isSupportedLocale(langParam) ? langParam : "en";
+const isBangla = lang === "bn";
+
+const sections = isBangla
+  ? [
+      {
+        title: "১. কোনো তৃতীয়-পক্ষ বিজ্ঞাপন ট্র্যাকার নেই",
+        body: "৬৪ প্লেসেস ভ্রমণ গাইড পড়ার জন্য কোনো অ্যাকাউন্ট চায় না এবং তৃতীয়-পক্ষ ক্রস-সাইট অ্যাড ট্র্যাকিং কুকি ব্যবহার করে না।",
+      },
+      {
+        title: "২. আপনার ব্রাউজারে সংরক্ষিত স্থানীয় তথ্য (localStorage)",
+        body: "শুধু দুটি পছন্দ আপনার নিজের ডিভাইসে সংরক্ষিত থাকে: থিম নির্বাচন (64places-theme) এবং সংরক্ষিত ভ্রমণ পরিকল্পনা (64places-saved-trip)। আপনি যেকোনো সময় ব্রাউজার সেটিংস বা ট্রিপ প্ল্যানারের ‘সব মুছুন’ বাটনে এটি মুছে ফেলতে পারেন।",
+      },
+      {
+        title: "৩. শেয়ারযোগ্য ভ্রমণ লিংক (?districts=)",
+        body: "আপনি যখন ভ্রমণ পরিকল্পনার লিংক শেয়ার করেন, তখন শুধু নির্বাচিত জেলার স্লাগগুলো URL-এ থাকে—কোনো ব্যক্তিগত পরিচয় বা ইমেইল লিংকে যুক্ত থাকে না।",
+      },
+      {
+        title: "৪. যোগাযোগ ও সংশোধন ফর্ম",
+        body: "যোগাযোগ বা ভুল তথ্য রিপোর্ট করার ফর্মে দেওয়া নাম, ইমেইল ও বার্তা কেবল আপনার অনুরোধের উত্তর ও তথ্য যাচাইয়ের জন্য ব্যবহার করা হয়। প্রোডাকশনে স্প্যাম প্রতিরোধে Cloudflare Turnstile ব্যবহৃত হবে।",
+      },
+      {
+        title: "৫. অফলাইন ব্যবহার ও তথ্য মুছে ফেলার অনুরোধ",
+        body: "অফলাইনে দ্রুত দেখার জন্য ব্রাউজার সাধারণ স্ট্যাটিক পাতা ক্যাশ করতে পারে। কোনো পাঠানো বার্তা মুছে ফেলতে চাইলে যোগাযোগ ফর্মে গোপনীয়তা (Privacy) বিষয় বেছে অনুরোধ জানান।",
+      },
+    ]
+  : [
+      {
+        title: "1. No Accounts & No Third-Party Ad Trackers",
+        body: "Reading 64 Places requires no login, and we do not deploy cross-site advertising cookies or invasive behavioral trackers.",
+      },
+      {
+        title: "2. Local Browser Storage Only",
+        body: "Only two preferences are stored locally in your browser via localStorage: your light/dark theme (64places-theme) and your saved districts (64places-saved-trip). Clear them anytime via browser settings or the Clear Plan button.",
+      },
+      {
+        title: "3. Shareable Trip URLs (?districts=)",
+        body: "When you copy a Trip Planner share link, only validated district slugs appear in the ?districts= query string—no names, emails, or device identifiers.",
+      },
+      {
+        title: "4. Contact & Outdated Info Submissions",
+        body: "Information submitted through Contact (name, email, message, optional district/route) is used solely to review corrections, answer inquiries, or coordinate requested partnerships. Production deployments enable Cloudflare Turnstile solely for spam protection.",
+      },
+      {
+        title: "5. Offline Caching & Data Deletion Requests",
+        body: "Your browser may cache static pages for offline travel reference. To request removal of any contact submission, message us with the Privacy topic selected.",
+      },
+    ];
+
+const copy = isBangla
+  ? {
+      title: `গোপনীয়তা নীতি`,
+      description: `${BRAND_NAME}-এ স্থানীয় স্টোরেজ, শেয়ারযোগ্য URL এবং যোগাযোগ ফর্মের তথ্য কীভাবে পরিচালিত হয়।`,
+      eyebrow: "গোপনীয়তা",
+      heading: "গোপনীয়তা নীতি",
+      lead: "সংক্ষিপ্ত, সহজবোধ্য এবং ভ্রমণকারী-বান্ধব: আপনার ভ্রমণ পরিকল্পনা আপনার নিজের ডিভাইসেই থাকে।",
+      updated: "সর্বশেষ হালনাগাদ: ডিসেম্বর ২০২৬",
+      privacyCta: "গোপনীয়তা সংক্রান্ত অনুরোধ পাঠান",
+    }
+  : {
+      title: `Privacy Policy`,
+      description: `How ${BRAND_NAME} handles local browser storage, shareable trip URLs, and contact/report submissions.`,
+      eyebrow: "Privacy",
+      heading: "Privacy Policy",
+      lead: "Clear, minimal, and traveler-first: your trip plans live inside your browser unless you choose to share a link.",
+      updated: "Last updated: December 2026",
+      privacyCta: "Submit a Privacy Request",
+    };
+---
+
+<TrustPageLayout
+  title={copy.title}
+  description={copy.description}
+  lang={lang}
+  slug="/privacy"
+  eyebrow={copy.eyebrow}
+  heading={copy.heading}
+  lead={copy.lead}
+  updatedLabel={copy.updated}
+>
+  <div class="grid gap-5">
+    {
+      sections.map((section) => (
+        <section class="flex flex-col gap-2 rounded-lg border border-border-subtle bg-card p-6 shadow-card">
+          <h2 class="m-0 text-xl font-bold text-ink">{section.title}</h2>
+          <p class="m-0 text-sm leading-relaxed text-ink-secondary sm:text-base">{section.body}</p>
+        </section>
+      ))
+    }
+  </div>
+
+  <div>
+    <Button href={`${localizedPath(lang, "/contact")}?topic=privacy`} variant="secondary">
+      {copy.privacyCta}
+    </Button>
+  </div>
+</TrustPageLayout>

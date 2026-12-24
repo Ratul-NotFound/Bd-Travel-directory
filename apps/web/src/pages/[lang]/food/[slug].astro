@@ -1,0 +1,223 @@
+---
+import { BRAND_NAME, SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
+import type { District, Food, Route } from "@64places/schema";
+import QuickRoutePreview from "../../../components/route/QuickRoutePreview.astro";
+import Badge from "../../../components/ui/Badge.astro";
+import Breadcrumb from "../../../components/ui/Breadcrumb.astro";
+import Button from "../../../components/ui/Button.astro";
+import Card from "../../../components/ui/Card.astro";
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import { getContentSource } from "../../../lib/content/index.js";
+import { isSupportedLocale, localizedPath, pickText, toBanglaDigits } from "../../../lib/i18n.js";
+import { formatFareRange } from "../../../lib/routes.js";
+
+export async function getStaticPaths() {
+  const source = getContentSource();
+  const [districts, foods] = await Promise.all([source.listDistricts(), source.listAllFoods()]);
+  const bundles = await Promise.all(districts.map((d) => source.getDistrictBundle(d.slug)));
+  const bundleBySlug = new Map(
+    bundles.filter((b): b is NonNullable<typeof b> => Boolean(b)).map((b) => [b.district.slug, b]),
+  );
+
+  return SUPPORTED_LOCALES.flatMap((lang) =>
+    foods.map((food) => {
+      const bundle = bundleBySlug.get(food.districtSlug);
+      if (!bundle) {
+        throw new Error(`Missing parent district "${food.districtSlug}" for food "${food.slug}"`);
+      }
+      const relatedFoods = [
+        ...bundle.foods.filter((item) => item.slug !== food.slug),
+        ...foods.filter((item) => item.districtSlug !== food.districtSlug),
+      ].slice(0, 3);
+      return {
+        params: { lang, slug: food.slug },
+        props: {
+          food,
+          district: bundle.district,
+          routes: bundle.routes,
+          relatedFoods,
+        },
+      };
+    }),
+  );
+}
+
+export interface Props {
+  food: Food;
+  district: District;
+  routes: Route[];
+  relatedFoods: Food[];
+}
+
+const langParam = Astro.params.lang ?? "en";
+const lang: SupportedLocale = isSupportedLocale(langParam) ? langParam : "en";
+const isBangla = lang === "bn";
+const { food, district, routes, relatedFoods } = Astro.props;
+
+const foodName = pickText(food.name, lang);
+const districtName = pickText(district.name, lang);
+
+const copy = isBangla
+  ? {
+      home: "হোম",
+      foodHub: "খাবার",
+      priceBadge: "সম্ভাব্য মূল্য",
+      seasonLabel: "মৌসুম:",
+      whereHeading: "কোথায় খাবেন",
+      whereEmpty: `${districtName}-এর স্থানীয় বাজার ও জনপ্রিয় রেস্তোরাঁয় খোঁজ নিন।`,
+      relatedHeading: "আরও আঞ্চলিক খাবার",
+      browseAllFoods: "সব খাবার দেখুন",
+      creditLabel: "ছবি:",
+      updatedLabel: "সর্বশেষ হালনাগাদ:",
+    }
+  : {
+      home: "Home",
+      foodHub: "Food",
+      priceBadge: "Typical Price",
+      seasonLabel: "Seasonality:",
+      whereHeading: "Where to Try It",
+      whereEmpty: `Ask locally in ${districtName} towns and established sweet shops or eateries.`,
+      relatedHeading: "More Regional Specialties",
+      browseAllFoods: "Browse All Foods",
+      creditLabel: "Photo:",
+      updatedLabel: "Updated:",
+    };
+---
+
+<BaseLayout
+  title={`${foodName} (${districtName}) — Regional Food Guide | ${BRAND_NAME}`}
+  description={pickText(food.description, lang).slice(0, 155)}
+  lang={lang}
+  alternatePaths={{ en: `/en/food/${food.slug}`, bn: `/bn/food/${food.slug}` }}
+  canonicalPath={`/${lang}/food/${food.slug}`}
+>
+  <article class="flex flex-col gap-12 pb-16">
+    <header class="detail-hero border-b border-border-subtle">
+      <div class="mx-auto flex max-w-5xl flex-col gap-6 px-4 py-8 sm:px-6 sm:py-12">
+        <Breadcrumb
+          lang={lang}
+          items={[
+            { label: copy.home, href: localizedPath(lang, "/") },
+            { label: copy.foodHub, href: localizedPath(lang, "/food") },
+            { label: foodName },
+          ]}
+        />
+
+        <div class="grid items-center gap-8 lg:grid-cols-12">
+          <div class="flex flex-col items-start gap-4 lg:col-span-6">
+            <div class="flex flex-wrap items-center gap-2">
+              <Badge variant="terracotta">{copy.foodHub}</Badge>
+              <Badge variant="river">{formatFareRange(food.priceRangeBdt, lang)}</Badge>
+              <Badge variant="neutral">{districtName}</Badge>
+            </div>
+            <h1 class="type-display m-0 font-bold text-ink">{foodName}</h1>
+            <p class="m-0 text-base leading-relaxed text-ink-secondary sm:text-lg">
+              {pickText(food.description, lang)}
+            </p>
+            {
+              food.seasonality && (
+                <p class="m-0 text-sm font-semibold text-ink">
+                  <span class="text-ink-muted">{copy.seasonLabel}</span>{" "}
+                  {pickText(food.seasonality, lang)}
+                </p>
+              )
+            }
+            <p class="type-caption m-0 text-ink-muted">
+              {copy.updatedLabel}{" "}
+              <time datetime={food.updatedAt}>
+                {isBangla ? toBanglaDigits(food.updatedAt) : food.updatedAt}
+              </time>
+            </p>
+          </div>
+
+          <figure class="m-0 overflow-hidden rounded-lg border border-border-subtle bg-surface-muted shadow-card lg:col-span-6">
+            <div class="aspect-[4/3] w-full overflow-hidden">
+              <img
+                src={food.media.url}
+                alt={pickText(food.media.alt, lang)}
+                width={food.media.width ?? 1200}
+                height={food.media.height ?? 900}
+                loading="eager"
+                decoding="async"
+                fetchpriority="high"
+                class="block h-full w-full object-cover"
+              />
+            </div>
+            <figcaption class="border-t border-border-subtle bg-card px-4 py-2 text-xs text-ink-muted">
+              {copy.creditLabel} {food.media.credit}
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </header>
+
+    <div class="mx-auto flex w-full max-w-5xl flex-col gap-10 px-4 sm:px-6">
+      <section aria-labelledby="where-to-try-heading" class="flex flex-col gap-4">
+        <h2 id="where-to-try-heading" class="m-0 font-bold text-ink">{copy.whereHeading}</h2>
+        {
+          food.whereToTry.length > 0 ? (
+            <div class="grid gap-4 sm:grid-cols-2">
+              {food.whereToTry.map((eatery) => (
+                <Card padding="md">
+                  <h3 class="m-0 text-lg font-bold text-ink">{pickText(eatery.name, lang)}</h3>
+                  {eatery.area && (
+                    <p class="m-0 text-sm font-semibold text-river">{pickText(eatery.area, lang)}</p>
+                  )}
+                  {eatery.note && (
+                    <p class="m-0 text-sm text-ink-secondary">{pickText(eatery.note, lang)}</p>
+                  )}
+                </Card>
+              ))}
+            </div>
+          ) : (
+            <p class="m-0 rounded-lg border border-border-subtle bg-card p-5 text-sm text-ink-secondary shadow-card">
+              {copy.whereEmpty}
+            </p>
+          )
+        }
+      </section>
+
+      <QuickRoutePreview district={district} routes={routes} lang={lang} />
+
+      {
+        relatedFoods.length > 0 && (
+          <section aria-labelledby="related-foods-heading" class="flex flex-col gap-5">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <h2 id="related-foods-heading" class="m-0 font-bold text-ink">{copy.relatedHeading}</h2>
+              <Button href={localizedPath(lang, "/food")} variant="secondary">
+                {copy.browseAllFoods}
+              </Button>
+            </div>
+            <div class="grid gap-5 sm:grid-cols-3">
+              {relatedFoods.map((item) => (
+                <Card href={localizedPath(lang, `/food/${item.slug}`)} padding="sm">
+                  <div slot="media" class="aspect-[4/3] w-full bg-surface-muted">
+                    <img
+                      src={item.media.url}
+                      alt={pickText(item.media.alt, lang)}
+                      width={item.media.width ?? 1200}
+                      height={item.media.height ?? 900}
+                      loading="lazy"
+                      decoding="async"
+                      class="block h-full w-full object-cover"
+                    />
+                  </div>
+                  <Badge variant="river" class="w-fit">
+                    {formatFareRange(item.priceRangeBdt, lang)}
+                  </Badge>
+                  <h3 class="m-0 text-base font-bold text-ink">{pickText(item.name, lang)}</h3>
+                </Card>
+              ))}
+            </div>
+          </section>
+        )
+      }
+    </div>
+  </article>
+</BaseLayout>
+
+<style>
+  .detail-hero {
+    background-color: color-mix(in srgb, var(--bg-card) 68%, var(--bg-app));
+  }
+</style>

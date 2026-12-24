@@ -1,0 +1,137 @@
+---
+import type { SupportedLocale } from "@64places/config";
+import type { District, Route } from "@64places/schema";
+import { DIVISION_META } from "../../data/bangladesh-map-paths.js";
+import { localizedPath, pickText } from "../../lib/i18n.js";
+import { TRANSPORT_MODE_LABELS, formatLocaleNumber } from "../../lib/labels.js";
+import {
+  formatDurationRange,
+  formatFareRange,
+  formatMonthsLabel,
+  sortDistrictRoutes,
+} from "../../lib/routes.js";
+import Badge from "../ui/Badge.astro";
+import Button from "../ui/Button.astro";
+import Card from "../ui/Card.astro";
+
+export interface Props {
+  district: District;
+  routes: readonly Route[];
+  lang: SupportedLocale;
+}
+
+const { district, routes, lang } = Astro.props;
+const isBangla = lang === "bn";
+const divMeta = DIVISION_META[district.division];
+const districtName = pickText(district.name, lang);
+const easiestRoute = sortDistrictRoutes(routes)[0];
+const bestMonths = district.bestMonths ? formatMonthsLabel(district.bestMonths, lang) : "";
+const districtHref = localizedPath(lang, `/districts/${district.slug}`);
+
+const copy = isBangla
+  ? {
+      eyebrow: "মূল জেলা ও রুট সংক্ষেপ",
+      heading: `${districtName} ভ্রমণের দ্রুত তথ্য`,
+      distanceLabel: "ঢাকা থেকে দূরত্ব",
+      distanceSuffix: "কিমি",
+      routeLabel: "সবচেয়ে সহজ রুট",
+      fareLabel: "সম্ভাব্য ভাড়া",
+      bestLabel: "ভ্রমণের সেরা সময়",
+      permitBadge: "পারমিট আবশ্যক",
+      previewNote: "এই জেলার বিস্তারিত রুট তৈরি হচ্ছে। প্রিভিউ গাইড দেখুন।",
+      openDistrict: `${districtName} গাইড দেখুন`,
+      openRoutes: "সব রুট দেখুন",
+    }
+  : {
+      eyebrow: "Parent District & Quick Route",
+      heading: `Getting There via ${districtName}`,
+      distanceLabel: "Distance from Dhaka",
+      distanceSuffix: "km",
+      routeLabel: "Easiest Dhaka Route",
+      fareLabel: "Est. Fare",
+      bestLabel: "Best Months",
+      permitBadge: "Permit Required",
+      previewNote: "Detailed multi-leg routes are in progress. Explore the preview guide for highlights.",
+      openDistrict: `Explore ${districtName} Guide`,
+      openRoutes: "View Full Routes",
+    };
+---
+
+<section aria-labelledby="parent-district-heading" class="flex flex-col gap-4">
+  <Card padding="md" class="quick-route-shell">
+    <div class="flex flex-wrap items-center gap-2">
+      <Badge variant={divMeta.badgeVariant}>{pickText(divMeta.name, lang)}</Badge>
+      <Badge variant={district.tier === "flagship" ? "paddy" : "neutral"}>
+        {district.tier === "flagship" ? (isBangla ? "ফ্ল্যাগশিপ" : "Flagship") : (isBangla ? "প্রিভিউ" : "Preview")}
+      </Badge>
+      {
+        district.foreignVisitorInfo?.permitRequired && (
+          <Badge variant="terracotta">{copy.permitBadge}</Badge>
+        )
+      }
+      <span class="type-caption font-semibold text-ink-muted">{copy.eyebrow}</span>
+    </div>
+
+    <div class="flex flex-col gap-1">
+      <h2 id="parent-district-heading" class="m-0 text-xl font-bold text-ink">{copy.heading}</h2>
+      {
+        district.tagline && (
+          <p class="m-0 text-sm text-ink-secondary">{pickText(district.tagline, lang)}</p>
+        )
+      }
+    </div>
+
+    <dl class="m-0 grid gap-3 sm:grid-cols-3">
+      <div class="rounded-md border border-border-subtle bg-surface-muted p-3">
+        <dt class="text-xs font-bold uppercase tracking-wide text-ink-muted">{copy.distanceLabel}</dt>
+        <dd class="m-0 mt-1 text-base font-bold text-ink">
+          {formatLocaleNumber(district.distanceFromDhakaKm, lang)} {copy.distanceSuffix}
+        </dd>
+      </div>
+
+      {
+        easiestRoute ? (
+          <>
+            <div class="rounded-md border border-border-subtle bg-surface-muted p-3">
+              <dt class="text-xs font-bold uppercase tracking-wide text-ink-muted">{copy.routeLabel}</dt>
+              <dd class="m-0 mt-1 text-base font-bold text-river">
+                {pickText(TRANSPORT_MODE_LABELS[easiestRoute.summaryMode], lang)} ·{" "}
+                {formatDurationRange(easiestRoute.totalDurationMin, lang)}
+              </dd>
+            </div>
+            <div class="rounded-md border border-border-subtle bg-surface-muted p-3">
+              <dt class="text-xs font-bold uppercase tracking-wide text-ink-muted">{copy.fareLabel}</dt>
+              <dd class="m-0 mt-1 text-base font-bold text-ink">
+                {formatFareRange(easiestRoute.totalFareBdt, lang)}
+              </dd>
+            </div>
+          </>
+        ) : (
+          <div class="rounded-md border border-border-subtle bg-surface-muted p-3 sm:col-span-2">
+            <dt class="text-xs font-bold uppercase tracking-wide text-ink-muted">{copy.bestLabel}</dt>
+            <dd class="m-0 mt-1 text-sm text-ink-secondary">
+              {bestMonths ? `${bestMonths} — ` : ""}{copy.previewNote}
+            </dd>
+          </div>
+        )
+      }
+    </dl>
+
+    <div class="flex flex-wrap gap-3 pt-1">
+      <Button href={districtHref} variant="primary">{copy.openDistrict}</Button>
+      {
+        easiestRoute && (
+          <Button href={`${districtHref}#routes`} variant="secondary">
+            {copy.openRoutes}
+          </Button>
+        )
+      }
+    </div>
+  </Card>
+</section>
+
+<style>
+  .quick-route-shell {
+    background-color: color-mix(in srgb, var(--accent-river-soft) 24%, var(--bg-card));
+  }
+</style>

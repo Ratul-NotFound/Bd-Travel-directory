@@ -1,0 +1,334 @@
+---
+import { BRAND_NAME, SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
+import type { District } from "@64places/schema";
+import Badge from "../../components/ui/Badge.astro";
+import Breadcrumb from "../../components/ui/Breadcrumb.astro";
+import Button from "../../components/ui/Button.astro";
+import Card from "../../components/ui/Card.astro";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { getContentSource } from "../../lib/content/index.js";
+import { isSupportedLocale, localizedPath, pickText } from "../../lib/i18n.js";
+
+export function getStaticPaths() {
+  return SUPPORTED_LOCALES.map((lang) => ({ params: { lang } }));
+}
+
+const langParam = Astro.params.lang ?? "en";
+const lang: SupportedLocale = isSupportedLocale(langParam) ? langParam : "en";
+const isBangla = lang === "bn";
+
+const source = getContentSource();
+const districts = await source.listDistricts();
+const districtBySlug = new Map<string, District>(districts.map((d) => [d.slug, d]));
+
+const chtSlugs = ["bandarban", "rangamati", "khagrachari"] as const;
+const sundarbansSlugs = ["khulna", "bagerhat", "satkhira"] as const;
+
+const getDistrict = (slug: string): District | undefined => districtBySlug.get(slug);
+
+const copy = isBangla
+  ? {
+      title: `বাংলাদেশ ভ্রমণের প্রয়োজনীয় তথ্য — ভিসা, সিম, টাকা ও পারমিট | ${BRAND_NAME}`,
+      description:
+        "বিদেশি ও প্রথমবার ভ্রমণকারীদের জন্য ভিসা-অন-অ্যারাইভাল, এয়ারপোর্ট সিম নিবন্ধন, এটিএম/বিকাশ/নগদ, পার্বত্য চট্টগ্রাম ও সুন্দরবন পারমিট এবং ৯৯৯ জরুরি সহায়তা।",
+      eyebrow: "ভ্রমণ প্রস্তুতি নির্দেশিকা",
+      heading: "বাংলাদেশ এসেনশিয়ালস",
+      lead: "প্রথমবার বাংলাদেশ ভ্রমণ বা ঢাকা থেকে দূরবর্তী জেলায় যাওয়ার আগে ভিসা, সিম কার্ড, নগদ টাকা, পারমিট ও জরুরি নম্বর সম্পর্কে নির্ভরযোগ্য তথ্য এক পাতায়।",
+      voaTitle: "১. ভিসা-অন-অ্যারাইভাল (VoA) ও প্রবেশ প্রস্তুতি",
+      simTitle: "২. এয়ারপোর্ট সিম নিবন্ধন ও নেটওয়ার্ক",
+      cashTitle: "৩. নগদ টাকা, এটিএম ও বিকাশ / নগদ",
+      permitsTitle: "৪. বিশেষ অনুমতি (পার্বত্য চট্টগ্রাম ও সুন্দরবন)",
+      chtHeading: "পার্বত্য চট্টগ্রাম (CHT) জেলাসমূহ",
+      sundarbansHeading: "সুন্দরবন ম্যানগ্রোভ প্রবেশ জেলাসমূহ",
+      emergencyTitle: "৫. জরুরি হেল্পলাইন ৯৯৯ ও ট্যুরিস্ট পুলিশ",
+      etiquetteTitle: "৬. স্থানীয় শিষ্টাচার, পোশাক ও দৈনন্দিন নিয়ম",
+      planCta: "ট্রিপ প্ল্যানার খুলুন",
+      contactCta: "সংশোধন বা প্রশ্ন পাঠান",
+      call999: "জরুরি কল: ৯৯৯",
+      viewPermitGuide: "পারমিট ও গাইড দেখুন",
+    }
+  : {
+      title: `Bangladesh Travel Essentials — Visa, SIM, Cash & Permits | ${BRAND_NAME}`,
+      description:
+        "Practical survival guide for foreign and first-time visitors to Bangladesh: Visa-on-Arrival, airport SIM registration, cash/ATMs/bKash, CHT and Sundarbans permits, and 999 emergency help.",
+      eyebrow: "Visitor Survival Guide",
+      heading: "Bangladesh Essentials",
+      lead: "Everything foreign and first-time travelers need before leaving Hazrat Shahjalal Airport: entry rules, biometric SIM registration, cash vs. bKash, restricted-area permits, and emergency numbers.",
+      voaTitle: "1. Visa-on-Arrival (VoA) & Entry Checklist",
+      simTitle: "2. Airport SIM Registration & Coverage",
+      cashTitle: "3. Cash, ATMs & bKash / Nagad",
+      permitsTitle: "4. Restricted Area & Forest Permits",
+      chtHeading: "Chattogram Hill Tracts (CHT) Permits",
+      sundarbansHeading: "Sundarbans Mangrove Permits",
+      emergencyTitle: "5. Emergency 999 & Tourist Police",
+      etiquetteTitle: "6. Culture, Dress & Practical Rhythm",
+      planCta: "Open Trip Planner",
+      contactCta: "Report Outdated Info",
+      call999: "Dial Emergency 999",
+      viewPermitGuide: "Open Permit & Guide",
+    };
+
+const voaItems = isBangla
+  ? [
+      "হযরত শাহজালাল আন্তর্জাতিক বিমানবন্দরে (DAC) যোগ্য দেশের পাসপোর্টধারীরা সাধারণত ৩০ দিন পর্যন্ত ভিসা-অন-অ্যারাইভাল পেতে পারেন—ভ্রমণের আগে বাংলাদেশ দূতাবাস বা ইমিগ্রেশনের সর্বশেষ তালিকা যাচাই করুন।",
+      "পাসপোর্টে কমপক্ষে ৬ মাসের মেয়াদ, রিটার্ন বা পরবর্তী গন্তব্যের টিকিট এবং হোটেল বুকিং বা স্থানীয় আমন্ত্রণপত্রের প্রিন্ট কপি সাথে রাখুন।",
+      "ভিসা ফি সাধারণত মার্কিন ডলারে (নতুন ও পরিষ্কার নোট) নগদ দিতে হয়; বিমানবন্দর ইমিগ্রেশনের বাইরে এটিএম থাকার ওপর নির্ভর করবেন না।",
+      "দীর্ঘ ভ্রমণ, সাংবাদিকতা বা সরকারি কাজে আগাম ভিসা নেওয়া বাধ্যতামূলক।",
+    ]
+  : [
+      "Eligible passport holders arriving at Hazrat Shahjalal International Airport (DAC) may receive a single-entry Visa-on-Arrival (typically up to 30 days). Always reconfirm current eligibility with your nearest Bangladesh embassy before flying.",
+      "Carry a passport valid for at least 6 months, proof of return or onward ticket, hotel confirmation or host invitation letter, and sufficient travel funds.",
+      "Bring crisp, newer USD banknotes for the visa fee—avoid relying solely on airport ATMs before clearing immigration.",
+      "Journalism, work, or extended stays require arranging a standard visa in advance rather than VoA.",
+    ];
+
+const simItems = isBangla
+  ? [
+      "ঢাকা বিমানবন্দরের অ্যারাইভাল হলে গ্রামীণফোন, রবি এবং বাংলালিংকের সরকারি কিয়স্ক থেকে বৈধ সিম নিতে পারবেন।",
+      "সিম নিবন্ধনের জন্য পাসপোর্ট, ভিসা/অ্যারাইভাল স্ট্যাম্প এবং বায়োমেট্রিক ফটো/ফিঙ্গারপ্রিন্ট প্রয়োজন হয়।",
+      "শহর ও মহাসড়কে ৪জি ভালো থাকে; তবে সুন্দরবনের গভীর খাল, সেন্ট মার্টিন এবং বান্দরবান-রাঙ্গামাটির দুর্গম পাহাড়ে নেটওয়ার্ক দুর্বল বা অনুপস্থিত থাকতে পারে।",
+      "ভ্রমণের আগে অফলাইন ম্যাপ এবং ৬৪ প্লেসেসের প্রয়োজনীয় জেলা গাইড ব্রাউজারে সেভ করে রাখুন।",
+    ]
+  : [
+      "Buy an official tourist SIM directly at arrival kiosks (Grameenphone, Robi, Banglalink) inside Dhaka Airport—avoid unlicensed street resellers.",
+      "Bring your passport, entry visa/stamp page, and complete mandatory biometric registration at the counter.",
+      "4G works well across cities and main highways, but expect weak or zero signal deep inside the Sundarbans, parts of Saint Martin's, and remote hill tracts.",
+      "Download offline maps and save key district pages before boarding overnight trains, launches, or hill buses.",
+    ];
+
+const cashItems = isBangla
+  ? [
+      "বাংলাদেশি টাকা (BDT / ৳) মূল মুদ্রা। বড় হোটেল ও ঢাকার রেস্তোরাঁ ছাড়া বেশিরভাগ জায়গায় নগদ টাকাই চলে।",
+      "আন্তর্জাতিক কার্ড (Visa/Mastercard) সব জেলা শহরের এটিএমে কাজ নাও করতে পারে; ঢাকা, চট্টগ্রাম, সিলেট বা খুলনার মতো বড় শহর থেকে পর্যাপ্ত নগদ তুলে নিন।",
+      "বিকাশ (bKash) ও নগদ (Nagad) দেশব্যাপী জনপ্রিয়—তবে বিদেশি পাসপোর্টে পূর্ণাঙ্গ অ্যাকাউন্ট খোলা সীমিত হতে পারে; তাই নগদ ১০০, ২০০ ও ৫০০ টাকার নোট সাথে রাখা নিরাপদ।",
+      "নৌকা, রিকশা, টং দোকান ও স্থানীয় বাজারে খুচরা টাকা থাকলে যাতায়াত অনেক সহজ হয়।",
+    ]
+  : [
+      "The Bangladeshi Taka (BDT / ৳) dominates outside upscale hotels and urban malls—plan to pay cash for local buses, boats, street food, and rural guesthouses.",
+      "Foreign Visa/Mastercard cards work inconsistently at smaller-town ATMs; withdraw your trip buffer inside major hubs like Dhaka, Chattogram, Sylhet, or Khulna.",
+      "Mobile wallets (bKash and Nagad) are widely used by locals, though onboarding with a foreign passport can be limited—always keep a cash reserve alongside digital backups.",
+      "Carry small notes (৳50, ৳100, ৳200, ৳500) for CNG auto-rickshaws, ferries, tea stalls, and entry tickets.",
+    ];
+
+const etiquetteItems = isBangla
+  ? [
+      "শুক্রবার ও শনিবার সরকারি সাপ্তাহিক ছুটি; মসজিদ, ঐতিহাসিক স্থাপনা ও গ্রামীণ বাজারে শালীন পোশাক পরুন এবং প্রবেশের আগে জুতা খুলে রাখুন।",
+      "সবসময় সিল করা বোতলজাত বা নিরাপদ ফিল্টারকৃত পানি পান করুন এবং রাস্তায় কাটা ফল খাওয়ার আগে সতর্ক থাকুন।",
+      "ছবি তোলার আগে বিশেষত পাহাড়ি জনগোষ্ঠী ও স্থানীয় বাসিন্দাদের অনুমতি নিন।",
+      "নভেম্বর থেকে ফেব্রুয়ারি সবচেয়ে আরামদায়ক ভ্রমণ মৌসুম; বর্ষায় (জুন–সেপ্টেম্বর) হাওর ও জলপ্রপাত সুন্দর হলেও যাতায়াতে বাড়তি সময় রাখুন।",
+    ]
+  : [
+      "Friday and Saturday are the standard weekend. Dress modestly around mosques, temples, rural towns, and shrines, and remove footwear before entering prayer halls.",
+      "Drink sealed bottled or verified filtered water, especially on long highway, train, or river journeys.",
+      "Always ask permission before photographing locals, especially inside indigenous communities across the Chattogram Hill Tracts.",
+      "Winter (Nov–Feb) offers the easiest travel weather; monsoon (Jun–Sep) transforms haors and waterfalls but requires extra buffer time for rain and river swells.",
+    ];
+---
+
+<BaseLayout
+  title={copy.title}
+  description={copy.description}
+  lang={lang}
+  alternatePaths={{ en: "/en/bangladesh-essentials", bn: "/bn/bangladesh-essentials" }}
+  canonicalPath={`/${lang}/bangladesh-essentials`}
+>
+  <article class="flex flex-col gap-12 pb-16">
+    <header class="hub-hero border-b border-border-subtle">
+      <div class="mx-auto flex max-w-5xl flex-col gap-5 px-4 py-8 sm:px-6 sm:py-12">
+        <Breadcrumb
+          lang={lang}
+          items={[
+            { label: isBangla ? "হোম" : "Home", href: localizedPath(lang, "/") },
+            { label: copy.heading },
+          ]}
+        />
+        <Badge variant="brass" class="w-fit">{copy.eyebrow}</Badge>
+        <h1 class="type-display m-0 font-bold text-ink">{copy.heading}</h1>
+        <p class="m-0 max-w-3xl text-base leading-relaxed text-ink-secondary sm:text-lg">
+          {copy.lead}
+        </p>
+        <div class="flex flex-wrap gap-2 pt-1">
+          <Button href="#permits" variant="primary">{isBangla ? "পারমিট নির্দেশিকা" : "Jump to Permits"}</Button>
+          <Button href="#emergency" variant="terracotta">{copy.call999}</Button>
+          <Button href={localizedPath(lang, "/plan")} variant="secondary">{copy.planCta}</Button>
+        </div>
+      </div>
+    </header>
+
+    <div class="mx-auto flex w-full max-w-5xl flex-col gap-10 px-4 sm:px-6">
+      <!-- Visa, SIM, Cash Grid -->
+      <section aria-labelledby="voa-heading" class="rounded-lg border border-border-subtle bg-card p-6 shadow-card">
+        <h2 id="voa-heading" class="m-0 mb-3 text-2xl font-bold text-ink">{copy.voaTitle}</h2>
+        <ul class="m-0 flex flex-col gap-2.5 pl-5 text-sm leading-relaxed text-ink-secondary sm:text-base">
+          {voaItems.map((item) => <li>{item}</li>)}
+        </ul>
+      </section>
+
+      <div class="grid gap-6 md:grid-cols-2">
+        <section aria-labelledby="sim-heading" class="rounded-lg border border-border-subtle bg-card p-6 shadow-card">
+          <h2 id="sim-heading" class="m-0 mb-3 text-xl font-bold text-ink">{copy.simTitle}</h2>
+          <ul class="m-0 flex flex-col gap-2.5 pl-5 text-sm leading-relaxed text-ink-secondary">
+            {simItems.map((item) => <li>{item}</li>)}
+          </ul>
+        </section>
+
+        <section aria-labelledby="cash-heading" class="rounded-lg border border-border-subtle bg-card p-6 shadow-card">
+          <h2 id="cash-heading" class="m-0 mb-3 text-xl font-bold text-ink">{copy.cashTitle}</h2>
+          <ul class="m-0 flex flex-col gap-2.5 pl-5 text-sm leading-relaxed text-ink-secondary">
+            {cashItems.map((item) => <li>{item}</li>)}
+          </ul>
+        </section>
+      </div>
+
+      <!-- CHT & Sundarbans Permits -->
+      <section id="permits" aria-labelledby="permits-heading" class="flex scroll-mt-24 flex-col gap-6">
+        <div class="flex flex-col gap-2">
+          <Badge variant="terracotta" class="w-fit">
+            {isBangla ? "আগাম অনুমতি আবশ্যক" : "Prior Clearance Required"}
+          </Badge>
+          <h2 id="permits-heading" class="m-0 font-bold text-ink">{copy.permitsTitle}</h2>
+          <p class="m-0 max-w-3xl text-sm leading-relaxed text-ink-secondary sm:text-base">
+            {
+              isBangla
+                ? "পার্বত্য চট্টগ্রামের তিনটি জেলায় বিদেশি ভ্রমণকারীদের জন্য জেলা প্রশাসকের কার্যালয়ের পূর্বানুমতি ও চেকপোস্ট নিবন্ধন এবং সুন্দরবনে বন বিভাগের প্রবেশ পাস ও সশস্ত্র প্রহরী প্রয়োজন। নিচের প্রতিটি জেলা গাইডে হালনাগাদ নিয়ম ও ট্যুরিস্ট পুলিশের নম্বর যুক্ত আছে।"
+                : "Foreign visitors need prior Deputy Commissioner clearance and checkpoint registration for the Chattogram Hill Tracts, and Forest Department permits plus armed guards for Sundarbans boat trips. Open each district below for specific permit notes and Tourist Police contacts."
+            }
+          </p>
+        </div>
+
+        <div class="flex flex-col gap-4">
+          <h3 class="m-0 text-lg font-bold text-ink">{copy.chtHeading}</h3>
+          <div class="grid gap-4 sm:grid-cols-3">
+            {
+              chtSlugs.map((slug) => {
+                const d = getDistrict(slug);
+                if (!d) return null;
+                return (
+                  <Card href={localizedPath(lang, `/districts/${slug}`)} padding="md">
+                    <Badge variant="terracotta" class="w-fit">
+                      {isBangla ? "পার্বত্য পারমিট" : "CHT Permit"}
+                    </Badge>
+                    <h4 class="m-0 font-display text-xl font-bold text-ink">
+                      {pickText(d.name, lang)}
+                    </h4>
+                    {d.foreignVisitorInfo?.permitDetails && (
+                      <p class="m-0 line-clamp-3 text-xs text-ink-secondary">
+                        {pickText(d.foreignVisitorInfo.permitDetails, lang)}
+                      </p>
+                    )}
+                    <span slot="footer" class="text-xs font-semibold text-river">
+                      {copy.viewPermitGuide}
+                    </span>
+                  </Card>
+                );
+              })
+            }
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-4">
+          <h3 class="m-0 text-lg font-bold text-ink">{copy.sundarbansHeading}</h3>
+          <div class="grid gap-4 sm:grid-cols-3">
+            {
+              sundarbansSlugs.map((slug) => {
+                const d = getDistrict(slug);
+                if (!d) return null;
+                return (
+                  <Card href={localizedPath(lang, `/districts/${slug}`)} padding="md">
+                    <Badge variant="paddy" class="w-fit">
+                      {isBangla ? "বন বিভাগ পাস" : "Forest Permit"}
+                    </Badge>
+                    <h4 class="m-0 font-display text-xl font-bold text-ink">
+                      {pickText(d.name, lang)}
+                    </h4>
+                    {d.foreignVisitorInfo?.permitDetails && (
+                      <p class="m-0 line-clamp-3 text-xs text-ink-secondary">
+                        {pickText(d.foreignVisitorInfo.permitDetails, lang)}
+                      </p>
+                    )}
+                    <span slot="footer" class="text-xs font-semibold text-river">
+                      {copy.viewPermitGuide}
+                    </span>
+                  </Card>
+                );
+              })
+            }
+          </div>
+        </div>
+      </section>
+
+      <!-- Emergency Numbers -->
+      <section
+        id="emergency"
+        aria-labelledby="emergency-heading"
+        class="emergency-panel flex scroll-mt-24 flex-col gap-5 rounded-lg border-2 border-terracotta p-6"
+      >
+        <h2 id="emergency-heading" class="m-0 text-2xl font-bold text-terracotta">
+          {copy.emergencyTitle}
+        </h2>
+        <div class="grid gap-4 sm:grid-cols-2">
+          <div class="flex flex-col gap-2 rounded-md border border-border-subtle bg-card p-4">
+            <p class="m-0 text-xs font-bold uppercase tracking-wide text-ink-muted">
+              {isBangla ? "পুলিশ, ফায়ার সার্ভিস ও অ্যাম্বুলেন্স" : "Police, Fire & Ambulance"}
+            </p>
+            <p class="m-0 font-display text-3xl font-bold text-ink">999</p>
+            <a
+              href="tel:999"
+              class="touch-target w-fit rounded-md bg-terracotta px-4 text-sm font-semibold text-on-accent no-underline hover:opacity-95"
+            >
+              {copy.call999}
+            </a>
+          </div>
+          <div class="flex flex-col gap-2 rounded-md border border-border-subtle bg-card p-4">
+            <p class="m-0 text-xs font-bold uppercase tracking-wide text-ink-muted">
+              {isBangla ? "ট্যুরিস্ট পুলিশ সহায়তা" : "Tourist Police Hotline"}
+            </p>
+            <p class="m-0 font-mono text-lg font-bold text-ink">+880 1320-222222</p>
+            <a
+              href="tel:+8801320222222"
+              class="touch-target w-fit rounded-md border border-border-strong bg-card px-4 text-sm font-semibold text-river no-underline hover:bg-river-soft"
+            >
+              {isBangla ? "ট্যুরিস্ট পুলিশে কল করুন" : "Call Tourist Police"}
+            </a>
+          </div>
+        </div>
+        <p class="m-0 text-xs text-ink-secondary">
+          {
+            isBangla
+              ? "জরুরি প্রয়োজনে যেকোনো সিম থেকে ৯৯৯ নম্বরে টোল-ফ্রি কল করা যায়। আঞ্চলিক ট্যুরিস্ট পুলিশের নম্বর সংশ্লিষ্ট জেলা পাতায় দেওয়া আছে।"
+              : "999 is toll-free from any Bangladeshi mobile network for immediate police, fire, or medical assistance. District-specific Tourist Police contacts appear on each district page."
+          }
+        </p>
+      </section>
+
+      <!-- Etiquette -->
+      <section aria-labelledby="etiquette-heading" class="rounded-lg border border-border-subtle bg-card p-6 shadow-card">
+        <h2 id="etiquette-heading" class="m-0 mb-3 text-xl font-bold text-ink">
+          {copy.etiquetteTitle}
+        </h2>
+        <ul class="m-0 flex flex-col gap-2.5 pl-5 text-sm leading-relaxed text-ink-secondary sm:text-base">
+          {etiquetteItems.map((item) => <li>{item}</li>)}
+        </ul>
+      </section>
+
+      <div class="flex flex-wrap gap-3">
+        <Button href={localizedPath(lang, "/contact?topic=outdated")} variant="secondary">
+          {copy.contactCta}
+        </Button>
+        <Button href={localizedPath(lang, "/districts")} variant="primary">
+          {isBangla ? "সব ৬৪ জেলা দেখুন" : "Browse All 64 Districts"}
+        </Button>
+      </div>
+    </div>
+  </article>
+</BaseLayout>
+
+<style>
+  .hub-hero {
+    background-color: color-mix(in srgb, var(--bg-card) 68%, var(--bg-app));
+  }
+
+  .emergency-panel {
+    background-color: color-mix(in srgb, var(--accent-terracotta-soft) 45%, var(--bg-card));
+  }
+</style>

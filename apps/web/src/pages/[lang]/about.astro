@@ -1,0 +1,124 @@
+---
+import { BRAND_NAME, SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
+import TrustPageLayout from "../../components/layout/TrustPageLayout.astro";
+import Button from "../../components/ui/Button.astro";
+import Card from "../../components/ui/Card.astro";
+import { getContentSource } from "../../lib/content/index.js";
+import { isSupportedLocale, localizedPath } from "../../lib/i18n.js";
+import { formatLocaleNumber } from "../../lib/labels.js";
+
+export function getStaticPaths() {
+  return SUPPORTED_LOCALES.map((lang) => ({ params: { lang } }));
+}
+
+const langParam = Astro.params.lang ?? "en";
+const lang: SupportedLocale = isSupportedLocale(langParam) ? langParam : "en";
+const isBangla = lang === "bn";
+
+const source = getContentSource();
+const [districts, places, foods, products] = await Promise.all([
+  source.listDistricts(),
+  source.listAllPlaces(),
+  source.listAllFoods(),
+  source.listAllProducts(),
+]);
+const flagships = districts.filter((d) => d.tier === "flagship").length;
+const giCount = products.filter((p) => p.giCertified).length;
+
+const stats = [
+  { label: isBangla ? "জেলা কভারেজ" : "Districts Covered", value: formatLocaleNumber(districts.length, lang) },
+  { label: isBangla ? "ফ্ল্যাগশিপ গাইড" : "Flagship Guides", value: formatLocaleNumber(flagships, lang) },
+  { label: isBangla ? "দর্শনীয় স্থান" : "Seeded Places", value: formatLocaleNumber(places.length, lang) },
+  { label: isBangla ? "খাবার ও জিআই পণ্য" : "Foods & GI Products", value: `${formatLocaleNumber(foods.length, lang)} / ${formatLocaleNumber(giCount, lang)}` },
+];
+
+const copy = isBangla
+  ? {
+      title: `৬৪ প্লেসেস সম্পর্কে`,
+      description: `${BRAND_NAME}-এর লক্ষ্য, দ্বিভাষিক যাচাই প্রক্রিয়া এবং বাংলাদেশের ৬৪ জেলা তুলে ধরার সম্পাদকীয় নীতি।`,
+      eyebrow: "আমাদের সম্পর্কে",
+      heading: `${BRAND_NAME} সম্পর্কে`,
+      lead: "বাংলাদেশের প্রতিটি জেলার ইতিহাস, ঐতিহ্যবাহী খাবার, জিআই পণ্য ও বাস্তবসম্মত ঢাকা-ভিত্তিক ভ্রমণপথ ইংরেজি ও বাংলায় এক সাথে সাজিয়ে তোলার একটি স্বাধীন উদ্যোগ।",
+      missionTitle: "আমাদের লক্ষ্য",
+      missionBody:
+        "ভ্রমণকারীরা প্রায়ই অসম্পূর্ণ ব্লগ, মেয়াদোত্তীর্ণ ভাড়ার তথ্য বা বিভ্রান্তিকর রুট নির্দেশনার মুখোমুখি হন। ৬৪ প্লেসেস প্রতিটি তথ্য যাচাইয়ের তারিখসহ, সরকারি উৎসের সাথে মিলিয়ে এবং পারমিট ও এটিএম বাস্তবতা সামনে রেখে প্রকাশ করে।",
+      methodTitle: "কীভাবে তথ্য যাচাই করা হয়",
+      methodPoints: [
+        "সকল রুট, সম্ভাব্য ভাড়া ও সময়সীমা অফিসিয়াল অপারেটর, বাংলাদেশ রেলওয়ে ও স্থানীয় ভ্রমণ অভিজ্ঞতার ভিত্তিতে যাচাই করে সর্বশেষ যাচাইয়ের তারিখ যুক্ত করা হয়।",
+        "ডিপিডিটি জিআই নিবন্ধন এবং ইউনেস্কো বিশ্ব ঐতিহ্যের তথ্য আলাদাভাবে চিহ্নিত করা হয়।",
+        "প্রতিটি ছবি ও তথ্যের লাইসেন্স ও ক্রেডিট স্পষ্টভাবে সংরক্ষণ করা হয়।",
+        "পাঠকদের সংশোধন অনুরোধ যোগাযোগ ও সংশোধন পাতার মাধ্যমে সরাসরি সম্পাদকীয় ডেস্কে পৌঁছায়।",
+      ],
+      roadmapTitle: "১০ ফ্ল্যাগশিপ থেকে ৬৪ পূর্ণাঙ্গ গাইড",
+      roadmapBody:
+        "প্রথম ধাপে বাংলাদেশের ১০টি প্রধান গন্তব্য পূর্ণাঙ্গ ফ্ল্যাগশিপ গাইড হিসেবে এবং বাকি ৫৪টি জেলা দ্রুত প্রিভিউ হিসেবে প্রকাশিত হয়েছে। স্থানীয় পরামর্শ ও মাঠপর্যায়ের যাচাইয়ের মাধ্যমে প্রতিটি প্রিভিউ ধাপে ধাপে ফ্ল্যাগশিপ মানে উন্নীত হবে।",
+      contactBtn: "যোগাযোগ ও পরামর্শ পাঠান",
+      policyBtn: "স্পন্সর নীতিমালা পড়ুন",
+    }
+  : {
+      title: `About ${BRAND_NAME}`,
+      description: `Learn about ${BRAND_NAME}, our bilingual Bangladesh travel mission, editorial verification standards, and 64-district roadmap.`,
+      eyebrow: "Editorial Mission",
+      heading: `About ${BRAND_NAME}`,
+      lead: "An independent, bilingual travel and heritage platform mapping all 64 districts of Bangladesh—from multi-leg Dhaka routes and regional cuisines to DPDT GI crafts and UNESCO landmarks.",
+      missionTitle: "Why We Built This",
+      missionBody:
+        "Travelers planning trips across Bangladesh often sift through scattered social posts and outdated fare tables. 64 Places pairs editorial storytelling with honest practicalities: transparent BDT price bands, seasonal closures, cash/ATM realities, and upfront permit requirements for foreign visitors.",
+      methodTitle: "How We Verify Information",
+      methodPoints: [
+        "Every flagship route tracks a last-verified date across bus, train, air, and river launch legs so stale schedules are flagged openly.",
+        "UNESCO World Heritage sites and DPDT Geographical Indication products are labeled distinctly from general attractions and regional crafts.",
+        "Media credits and open licenses are documented across every photo slot.",
+        "Readers can flag fare changes, closures, or local corrections directly through our Report Outdated flow.",
+      ],
+      roadmapTitle: "From 10 Flagships to 64 Full Guides",
+      roadmapBody:
+        "Phase 1 ships 10 deep-dive flagship guides alongside 54 interactive district previews covering the entire map of Bangladesh. Every preview is upgraded iteratively as routes, eateries, and stays are field-verified.",
+      contactBtn: "Contact & Share a Tip",
+      policyBtn: "Read Sponsored Policy",
+    };
+---
+
+<TrustPageLayout
+  title={copy.title}
+  description={copy.description}
+  lang={lang}
+  slug="/about"
+  eyebrow={copy.eyebrow}
+  heading={copy.heading}
+  lead={copy.lead}
+>
+  <section class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+    {
+      stats.map((stat) => (
+        <Card padding="md">
+          <p class="m-0 font-display text-3xl font-bold text-river">{stat.value}</p>
+          <p class="m-0 text-xs font-bold uppercase tracking-wide text-ink-muted">{stat.label}</p>
+        </Card>
+      ))
+    }
+  </section>
+
+  <section class="flex flex-col gap-3 rounded-lg border border-border-subtle bg-card p-6 shadow-card">
+    <h2 class="m-0 text-2xl font-bold text-ink">{copy.missionTitle}</h2>
+    <p class="m-0 text-base leading-relaxed text-ink-secondary">{copy.missionBody}</p>
+  </section>
+
+  <section class="flex flex-col gap-3 rounded-lg border border-border-subtle bg-card p-6 shadow-card">
+    <h2 class="m-0 text-2xl font-bold text-ink">{copy.methodTitle}</h2>
+    <ul class="m-0 flex flex-col gap-2.5 pl-5 text-sm leading-relaxed text-ink-secondary sm:text-base">
+      {copy.methodPoints.map((point) => <li>{point}</li>)}
+    </ul>
+  </section>
+
+  <section class="flex flex-col gap-3 rounded-lg border border-border-subtle bg-card p-6 shadow-card">
+    <h2 class="m-0 text-2xl font-bold text-ink">{copy.roadmapTitle}</h2>
+    <p class="m-0 text-base leading-relaxed text-ink-secondary">{copy.roadmapBody}</p>
+    <div class="flex flex-wrap gap-3 pt-2">
+      <Button href={localizedPath(lang, "/contact")} variant="primary">{copy.contactBtn}</Button>
+      <Button href={localizedPath(lang, "/sponsored-policy")} variant="secondary">
+        {copy.policyBtn}
+      </Button>
+    </div>
+  </section>
+</TrustPageLayout>

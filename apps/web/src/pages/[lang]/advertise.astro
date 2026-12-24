@@ -1,0 +1,114 @@
+---
+import { BRAND_NAME, SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
+import TrustPageLayout from "../../components/layout/TrustPageLayout.astro";
+import Button from "../../components/ui/Button.astro";
+import Card from "../../components/ui/Card.astro";
+import DisclosureBadge from "../../components/ui/DisclosureBadge.astro";
+import { isSupportedLocale, localizedPath } from "../../lib/i18n.js";
+
+export function getStaticPaths() {
+  return SUPPORTED_LOCALES.map((lang) => ({ params: { lang } }));
+}
+
+const langParam = Astro.params.lang ?? "en";
+const lang: SupportedLocale = isSupportedLocale(langParam) ? langParam : "en";
+const isBangla = lang === "bn";
+
+const placements = isBangla
+  ? [
+      {
+        title: "থাকার জায়গা ও ইকো-রিসোর্ট (stay-slot)",
+        body: "জেলা গাইডের থাকা বিভাগে নির্ধারিত স্পন্সর কার্ড—যা কখনো সম্পাদকীয় সুপারিশ বা ভাড়ার সীমা বদলায় না।",
+      },
+      {
+        title: "আঞ্চলিক খাবার ও রেস্তোরাঁ (food-slot)",
+        body: "স্থানীয় ঐতিহ্যবাহী খাবারের সাথে সামঞ্জস্যপূর্ণ যাচাইকৃত প্রতিষ্ঠান ও খাবারের অভিজ্ঞতা।",
+      },
+      {
+        title: "জিআই কারুশিল্প ও তাঁতি (gi-artisan)",
+        body: "নিবন্ধিত জিআই পণ্য ও ঐতিহ্যবাহী কারুশিল্প সমবায়গুলোর স্বচ্ছ প্রচার।",
+      },
+    ]
+  : [
+      {
+        title: "Stays & Eco-Resorts (stay-slot)",
+        body: "Dedicated, clearly labeled partner cards inside district stay sections without displacing editorial listings.",
+      },
+      {
+        title: "Regional Eateries (food-slot)",
+        body: "Verified local dining spots featured beside relevant regional cuisine stories.",
+      },
+      {
+        title: "GI Artisans & Craft Co-ops (gi-artisan)",
+        body: "Direct discovery slots helping travelers buy authentic Geographical Indication crafts from origin districts.",
+      },
+    ];
+
+const copy = isBangla
+  ? {
+      title: `বিজ্ঞাপন ও অংশীদারিত্ব`,
+      description: `${BRAND_NAME}-এ স্বচ্ছ ও নীতিসম্মত স্পন্সরশিপ এবং স্থানীয় ভ্রমণ অংশীদারিত্বের সুযোগ।`,
+      eyebrow: "অংশীদারিত্ব",
+      heading: "বিজ্ঞাপন ও ভ্রমণ অংশীদারিত্ব",
+      lead: "বাংলাদেশের স্থানীয় হোটেল, ইকো-রিসোর্ট, জিআই কারুশিল্পী ও দায়িত্বশীল ট্যুর অপারেটরদের সাথে স্বচ্ছভাবে কাজ করি—প্রতিটি পেইড প্লেসমেন্টে স্পষ্ট লেবেলসহ।",
+      formatsHeading: "উপলব্ধ প্লেসমেন্ট",
+      firewallHeading: "সম্পাদকীয় স্বাধীনতার নিশ্চয়তা",
+      firewallBody:
+        "সব প্রচারিত অংশ নিচে দেখানো ব্যাজের মাধ্যমে আলাদাভাবে চিহ্নিত থাকে এবং এতে rel=\"sponsored noopener noreferrer\" যুক্ত থাকে। কোনো অর্থপ্রদান রুট সাজানো, নিরাপত্তা সতর্কতা বা পারমিট নির্দেশনা পরিবর্তন করতে পারে না।",
+      ctaBtn: "অংশীদারিত্বের প্রস্তাব পাঠান",
+      policyBtn: "পূর্ণাঙ্গ স্পন্সর নীতিমালা",
+    }
+  : {
+      title: `Advertise & Partner With Us`,
+      description: `Transparent, clearly disclosed sponsorship placements for stays, eateries, and GI artisans on ${BRAND_NAME}.`,
+      eyebrow: "Partnerships",
+      heading: `Advertise & Partner With ${BRAND_NAME}`,
+      lead: "Connect with bilingual local and international travelers planning trips across Bangladesh—through clearly labeled, context-relevant slots that respect editorial trust.",
+      formatsHeading: "Available Placement Formats",
+      firewallHeading: "How Disclosures Appear",
+      firewallBody:
+        "Every paid card carries the badge below in both languages and uses rel=\"sponsored noopener noreferrer\". Payments never alter route sorting, safety notes, or permit warnings.",
+      ctaBtn: "Discuss a Partnership",
+      policyBtn: "Read Sponsored Policy",
+    };
+---
+
+<TrustPageLayout
+  title={copy.title}
+  description={copy.description}
+  lang={lang}
+  slug="/advertise"
+  eyebrow={copy.eyebrow}
+  heading={copy.heading}
+  lead={copy.lead}
+>
+  <section class="flex flex-col gap-4">
+    <h2 class="m-0 text-2xl font-bold text-ink">{copy.formatsHeading}</h2>
+    <div class="grid gap-5 md:grid-cols-3">
+      {
+        placements.map((item) => (
+          <Card padding="md">
+            <h3 class="m-0 text-lg font-bold text-ink">{item.title}</h3>
+            <p class="m-0 text-sm leading-relaxed text-ink-secondary">{item.body}</p>
+          </Card>
+        ))
+      }
+    </div>
+  </section>
+
+  <section class="flex flex-col gap-4 rounded-lg border border-border-subtle bg-card p-6 shadow-card">
+    <div class="flex flex-wrap items-center gap-3">
+      <h2 class="m-0 text-2xl font-bold text-ink">{copy.firewallHeading}</h2>
+      <DisclosureBadge lang={lang} />
+    </div>
+    <p class="m-0 text-base leading-relaxed text-ink-secondary">{copy.firewallBody}</p>
+    <div class="flex flex-wrap gap-3 pt-2">
+      <Button href={`${localizedPath(lang, "/contact")}?topic=partnership`} variant="primary">
+        {copy.ctaBtn}
+      </Button>
+      <Button href={localizedPath(lang, "/sponsored-policy")} variant="secondary">
+        {copy.policyBtn}
+      </Button>
+    </div>
+  </section>
+</TrustPageLayout>

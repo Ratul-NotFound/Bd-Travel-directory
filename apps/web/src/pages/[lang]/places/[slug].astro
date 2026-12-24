@@ -1,0 +1,244 @@
+---
+import { BRAND_NAME, SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
+import type { District, Place, Route } from "@64places/schema";
+import ForeignEssentialsBox from "../../../components/route/ForeignEssentialsBox.astro";
+import QuickRoutePreview from "../../../components/route/QuickRoutePreview.astro";
+import Badge from "../../../components/ui/Badge.astro";
+import Breadcrumb from "../../../components/ui/Breadcrumb.astro";
+import Card from "../../../components/ui/Card.astro";
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import { getContentSource } from "../../../lib/content/index.js";
+import { isSupportedLocale, localizedPath, pickText, toBanglaDigits } from "../../../lib/i18n.js";
+import { PLACE_CATEGORY_LABELS } from "../../../lib/labels.js";
+import { formatFareRange, formatMonthsLabel } from "../../../lib/routes.js";
+
+export async function getStaticPaths() {
+  const source = getContentSource();
+  const [districts, places] = await Promise.all([source.listDistricts(), source.listAllPlaces()]);
+  const bundles = await Promise.all(districts.map((d) => source.getDistrictBundle(d.slug)));
+  const bundleBySlug = new Map(
+    bundles.filter((b): b is NonNullable<typeof b> => Boolean(b)).map((b) => [b.district.slug, b]),
+  );
+
+  return SUPPORTED_LOCALES.flatMap((lang) =>
+    places.map((place) => {
+      const bundle = bundleBySlug.get(place.districtSlug);
+      if (!bundle) {
+        throw new Error(`Missing parent district "${place.districtSlug}" for place "${place.slug}"`);
+      }
+      const otherPlaces = bundle.places.filter((item) => item.slug !== place.slug);
+      return {
+        params: { lang, slug: place.slug },
+        props: {
+          place,
+          district: bundle.district,
+          routes: bundle.routes,
+          otherPlaces,
+        },
+      };
+    }),
+  );
+}
+
+export interface Props {
+  place: Place;
+  district: District;
+  routes: Route[];
+  otherPlaces: Place[];
+}
+
+const langParam = Astro.params.lang ?? "en";
+const lang: SupportedLocale = isSupportedLocale(langParam) ? langParam : "en";
+const isBangla = lang === "bn";
+const { place, district, routes, otherPlaces } = Astro.props;
+
+const placeName = pickText(place.name, lang);
+const districtName = pickText(district.name, lang);
+const primaryMedia = place.media[0];
+const isFree = place.entryFeeBdt && place.entryFeeBdt.min === 0 && place.entryFeeBdt.max === 0;
+const bestMonths = formatMonthsLabel(place.bestMonths, lang);
+const coordText = `${place.coordinates.lat.toFixed(4)}° N, ${place.coordinates.lng.toFixed(4)}° E`;
+
+const copy = isBangla
+  ? {
+      home: "হোম",
+      heritage: "ঐতিহ্য",
+      unesco: "ইউনেস্কো বিশ্ব ঐতিহ্য",
+      entryLabel: "প্রবেশ ফি",
+      free: "বিনামূল্যে",
+      hoursLabel: "খোলার সময়",
+      bestLabel: "সেরা সময়",
+      coordsLabel: "অবস্থান (GPS)",
+      safetyPrefix: "নিরাপত্তা ও সতর্কতা:",
+      moreHeading: `${districtName}-এর অন্যান্য দর্শনীয় স্থান`,
+      creditLabel: "ছবি:",
+      updatedLabel: "সর্বশেষ হালনাগাদ:",
+    }
+  : {
+      home: "Home",
+      heritage: "Heritage",
+      unesco: "UNESCO World Heritage",
+      entryLabel: "Entry Fee",
+      free: "Free entry",
+      hoursLabel: "Opening Hours",
+      bestLabel: "Best Months",
+      coordsLabel: "Coordinates",
+      safetyPrefix: "Safety note:",
+      moreHeading: `More Places in ${districtName}`,
+      creditLabel: "Photo:",
+      updatedLabel: "Updated:",
+    };
+---
+
+<BaseLayout
+  title={`${placeName}, ${districtName} | ${BRAND_NAME}`}
+  description={pickText(place.story, lang).slice(0, 155)}
+  lang={lang}
+  alternatePaths={{ en: `/en/places/${place.slug}`, bn: `/bn/places/${place.slug}` }}
+  canonicalPath={`/${lang}/places/${place.slug}`}
+>
+  <article class="flex flex-col gap-12 pb-16">
+    <header class="detail-hero border-b border-border-subtle">
+      <div class="mx-auto flex max-w-5xl flex-col gap-6 px-4 py-8 sm:px-6 sm:py-12">
+        <Breadcrumb
+          lang={lang}
+          items={[
+            { label: copy.home, href: localizedPath(lang, "/") },
+            { label: copy.heritage, href: localizedPath(lang, "/heritage") },
+            { label: districtName, href: localizedPath(lang, `/districts/${district.slug}`) },
+            { label: placeName },
+          ]}
+        />
+
+        <div class="grid items-center gap-8 lg:grid-cols-12">
+          <div class:list={["flex flex-col items-start gap-4", primaryMedia ? "lg:col-span-6" : "lg:col-span-12"]}>
+            <div class="flex flex-wrap items-center gap-2">
+              <Badge variant="paddy">{pickText(PLACE_CATEGORY_LABELS[place.category], lang)}</Badge>
+              {place.unescoFlag && <Badge variant="terracotta">{copy.unesco}</Badge>}
+              <Badge variant="neutral">{districtName}</Badge>
+            </div>
+            <h1 class="type-display m-0 font-bold text-ink">{placeName}</h1>
+            <p class="m-0 text-base leading-relaxed text-ink-secondary sm:text-lg">
+              {pickText(place.story, lang)}
+            </p>
+            <p class="type-caption m-0 text-ink-muted">
+              {copy.updatedLabel}{" "}
+              <time datetime={place.updatedAt}>
+                {isBangla ? toBanglaDigits(place.updatedAt) : place.updatedAt}
+              </time>
+            </p>
+          </div>
+
+          {
+            primaryMedia && (
+              <figure class="m-0 overflow-hidden rounded-lg border border-border-subtle bg-surface-muted shadow-card lg:col-span-6">
+                <div class="aspect-[3/2] w-full overflow-hidden">
+                  <img
+                    src={primaryMedia.url}
+                    alt={pickText(primaryMedia.alt, lang)}
+                    width={primaryMedia.width ?? 1600}
+                    height={primaryMedia.height ?? 1067}
+                    loading="eager"
+                    decoding="async"
+                    fetchpriority="high"
+                    class="block h-full w-full object-cover"
+                  />
+                </div>
+                <figcaption class="border-t border-border-subtle bg-card px-4 py-2 text-xs text-ink-muted">
+                  {copy.creditLabel} {primaryMedia.credit}
+                </figcaption>
+              </figure>
+            )
+          }
+        </div>
+      </div>
+    </header>
+
+    <div class="mx-auto flex w-full max-w-5xl flex-col gap-10 px-4 sm:px-6">
+      <dl class="m-0 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        {
+          place.entryFeeBdt && (
+            <div class="rounded-lg border border-border-subtle bg-card p-4 shadow-card">
+              <dt class="text-xs font-bold uppercase tracking-wide text-ink-muted">{copy.entryLabel}</dt>
+              <dd class="m-0 mt-1 text-base font-bold text-ink">
+                {isFree ? copy.free : formatFareRange(place.entryFeeBdt, lang)}
+              </dd>
+            </div>
+          )
+        }
+        {
+          place.openingHours && (
+            <div class="rounded-lg border border-border-subtle bg-card p-4 shadow-card">
+              <dt class="text-xs font-bold uppercase tracking-wide text-ink-muted">{copy.hoursLabel}</dt>
+              <dd class="m-0 mt-1 text-sm font-semibold text-ink">{pickText(place.openingHours, lang)}</dd>
+            </div>
+          )
+        }
+        {
+          bestMonths && (
+            <div class="rounded-lg border border-border-subtle bg-card p-4 shadow-card">
+              <dt class="text-xs font-bold uppercase tracking-wide text-ink-muted">{copy.bestLabel}</dt>
+              <dd class="m-0 mt-1 text-base font-bold text-river">{bestMonths}</dd>
+            </div>
+          )
+        }
+        <div class="rounded-lg border border-border-subtle bg-card p-4 shadow-card">
+          <dt class="text-xs font-bold uppercase tracking-wide text-ink-muted">{copy.coordsLabel}</dt>
+          <dd class="m-0 mt-1 font-mono text-sm font-semibold text-ink">{coordText}</dd>
+        </div>
+      </dl>
+
+      {
+        place.safetyNote && (
+          <div role="note" class="safety-box rounded-lg border p-5 text-sm text-ink">
+            <strong class="text-terracotta">{copy.safetyPrefix}</strong>{" "}
+            {pickText(place.safetyNote, lang)}
+          </div>
+        )
+      }
+
+      {
+        place.foreignVisitorInfo && (
+          <ForeignEssentialsBox info={place.foreignVisitorInfo} lang={lang} />
+        )
+      }
+
+      <QuickRoutePreview district={district} routes={routes} lang={lang} />
+
+      {
+        otherPlaces.length > 0 && (
+          <section aria-labelledby="more-places-heading" class="flex flex-col gap-5">
+            <h2 id="more-places-heading" class="m-0 font-bold text-ink">{copy.moreHeading}</h2>
+            <div class="grid gap-5 sm:grid-cols-2">
+              {otherPlaces.map((other) => (
+                <Card href={localizedPath(lang, `/places/${other.slug}`)} padding="md">
+                  <div class="flex flex-wrap items-center gap-2">
+                    <Badge variant="paddy">
+                      {pickText(PLACE_CATEGORY_LABELS[other.category], lang)}
+                    </Badge>
+                    {other.unescoFlag && <Badge variant="terracotta">{copy.unesco}</Badge>}
+                  </div>
+                  <h3 class="m-0 text-lg font-bold text-ink">{pickText(other.name, lang)}</h3>
+                  <p class="m-0 line-clamp-2 text-sm text-ink-secondary">
+                    {pickText(other.story, lang)}
+                  </p>
+                </Card>
+              ))}
+            </div>
+          </section>
+        )
+      }
+    </div>
+  </article>
+</BaseLayout>
+
+<style>
+  .detail-hero {
+    background-color: color-mix(in srgb, var(--bg-card) 68%, var(--bg-app));
+  }
+
+  .safety-box {
+    background-color: color-mix(in srgb, var(--accent-terracotta-soft) 55%, var(--bg-card));
+    border-color: color-mix(in srgb, var(--accent-terracotta) 42%, transparent);
+  }
+</style>

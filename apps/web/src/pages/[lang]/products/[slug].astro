@@ -1,0 +1,229 @@
+---
+import { BRAND_NAME, SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
+import type { District, Product, Route } from "@64places/schema";
+import QuickRoutePreview from "../../../components/route/QuickRoutePreview.astro";
+import Badge from "../../../components/ui/Badge.astro";
+import Breadcrumb from "../../../components/ui/Breadcrumb.astro";
+import Button from "../../../components/ui/Button.astro";
+import Card from "../../../components/ui/Card.astro";
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import { getContentSource } from "../../../lib/content/index.js";
+import { isSupportedLocale, localizedPath, pickText, toBanglaDigits } from "../../../lib/i18n.js";
+import { formatFareRange } from "../../../lib/routes.js";
+
+export async function getStaticPaths() {
+  const source = getContentSource();
+  const [districts, products] = await Promise.all([
+    source.listDistricts(),
+    source.listAllProducts(),
+  ]);
+  const bundles = await Promise.all(districts.map((d) => source.getDistrictBundle(d.slug)));
+  const bundleBySlug = new Map(
+    bundles.filter((b): b is NonNullable<typeof b> => Boolean(b)).map((b) => [b.district.slug, b]),
+  );
+
+  return SUPPORTED_LOCALES.flatMap((lang) =>
+    products.map((product) => {
+      const bundle = bundleBySlug.get(product.districtSlug);
+      if (!bundle) {
+        throw new Error(
+          `Missing parent district "${product.districtSlug}" for product "${product.slug}"`,
+        );
+      }
+      const relatedProducts = [
+        ...bundle.products.filter((item) => item.slug !== product.slug),
+        ...products.filter((item) => item.districtSlug !== product.districtSlug),
+      ].slice(0, 3);
+      return {
+        params: { lang, slug: product.slug },
+        props: {
+          product,
+          district: bundle.district,
+          routes: bundle.routes,
+          relatedProducts,
+        },
+      };
+    }),
+  );
+}
+
+export interface Props {
+  product: Product;
+  district: District;
+  routes: Route[];
+  relatedProducts: Product[];
+}
+
+const langParam = Astro.params.lang ?? "en";
+const lang: SupportedLocale = isSupportedLocale(langParam) ? langParam : "en";
+const isBangla = lang === "bn";
+const { product, district, routes, relatedProducts } = Astro.props;
+
+const productName = pickText(product.name, lang);
+const districtName = pickText(district.name, lang);
+
+const copy = isBangla
+  ? {
+      home: "হোম",
+      giHub: "জিআই পণ্য",
+      giBadge: "ডিপিডিটি জিআই স্বীকৃত",
+      craftBadge: "আঞ্চলিক কারুশিল্প",
+      giNoteHeading: "জিআই নিবন্ধন তথ্য",
+      storyHeading: "কারুশিল্প ও ঐতিহ্যের গল্প",
+      whereToBuyHeading: "কোথায় কিনবেন",
+      relatedHeading: "আরও জিআই ও আঞ্চলিক পণ্য",
+      browseAllProducts: "সব জিআই পণ্য দেখুন",
+      creditLabel: "ছবি:",
+      updatedLabel: "সর্বশেষ হালনাগাদ:",
+    }
+  : {
+      home: "Home",
+      giHub: "GI Products",
+      giBadge: "DPDT GI Certified",
+      craftBadge: "Regional Craft",
+      giNoteHeading: "GI Registration Note",
+      storyHeading: "Craft & Heritage Story",
+      whereToBuyHeading: "Where to Buy",
+      relatedHeading: "More GI Products & Crafts",
+      browseAllProducts: "Browse All GI Products",
+      creditLabel: "Photo:",
+      updatedLabel: "Updated:",
+    };
+---
+
+<BaseLayout
+  title={`${productName} (${districtName}) | ${BRAND_NAME}`}
+  description={pickText(product.craftStory, lang).slice(0, 155)}
+  lang={lang}
+  alternatePaths={{ en: `/en/products/${product.slug}`, bn: `/bn/products/${product.slug}` }}
+  canonicalPath={`/${lang}/products/${product.slug}`}
+>
+  <article class="flex flex-col gap-12 pb-16">
+    <header class="detail-hero border-b border-border-subtle">
+      <div class="mx-auto flex max-w-5xl flex-col gap-6 px-4 py-8 sm:px-6 sm:py-12">
+        <Breadcrumb
+          lang={lang}
+          items={[
+            { label: copy.home, href: localizedPath(lang, "/") },
+            { label: copy.giHub, href: localizedPath(lang, "/gi-products") },
+            { label: productName },
+          ]}
+        />
+
+        <div class="grid items-center gap-8 lg:grid-cols-12">
+          <div class="flex flex-col items-start gap-4 lg:col-span-6">
+            <div class="flex flex-wrap items-center gap-2">
+              <Badge variant={product.giCertified ? "paddy" : "brass"}>
+                {product.giCertified ? copy.giBadge : copy.craftBadge}
+              </Badge>
+              <Badge variant="river">{formatFareRange(product.priceRangeBdt, lang)}</Badge>
+              <Badge variant="neutral">{districtName}</Badge>
+            </div>
+            <h1 class="type-display m-0 font-bold text-ink">{productName}</h1>
+            <p class="m-0 text-base leading-relaxed text-ink-secondary sm:text-lg">
+              {pickText(product.craftStory, lang)}
+            </p>
+            <p class="type-caption m-0 text-ink-muted">
+              {copy.updatedLabel}{" "}
+              <time datetime={product.updatedAt}>
+                {isBangla ? toBanglaDigits(product.updatedAt) : product.updatedAt}
+              </time>
+            </p>
+          </div>
+
+          <figure class="m-0 overflow-hidden rounded-lg border border-border-subtle bg-surface-muted shadow-card lg:col-span-6">
+            <div class="aspect-[4/3] w-full overflow-hidden">
+              <img
+                src={product.media.url}
+                alt={pickText(product.media.alt, lang)}
+                width={product.media.width ?? 1200}
+                height={product.media.height ?? 900}
+                loading="eager"
+                decoding="async"
+                fetchpriority="high"
+                class="block h-full w-full object-cover"
+              />
+            </div>
+            <figcaption class="border-t border-border-subtle bg-card px-4 py-2 text-xs text-ink-muted">
+              {copy.creditLabel} {product.media.credit}
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </header>
+
+    <div class="mx-auto flex w-full max-w-5xl flex-col gap-10 px-4 sm:px-6">
+      <div class="grid gap-5 md:grid-cols-2">
+        {
+          product.giRegistrationNote && (
+            <section class="gi-box flex flex-col gap-2 rounded-lg border border-border-subtle p-5 shadow-card">
+              <h2 class="m-0 text-lg font-bold text-paddy">{copy.giNoteHeading}</h2>
+              <p class="m-0 text-sm leading-relaxed text-ink">
+                {pickText(product.giRegistrationNote, lang)}
+              </p>
+            </section>
+          )
+        }
+        <section
+          class:list={[
+            "flex flex-col gap-2 rounded-lg border border-border-subtle bg-card p-5 shadow-card",
+            !product.giRegistrationNote ? "md:col-span-2" : "",
+          ]}
+        >
+          <h2 class="m-0 text-lg font-bold text-ink">{copy.whereToBuyHeading}</h2>
+          <p class="m-0 text-sm leading-relaxed text-ink-secondary">
+            {pickText(product.whereToBuy, lang)}
+          </p>
+        </section>
+      </div>
+
+      <QuickRoutePreview district={district} routes={routes} lang={lang} />
+
+      {
+        relatedProducts.length > 0 && (
+          <section aria-labelledby="related-products-heading" class="flex flex-col gap-5">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <h2 id="related-products-heading" class="m-0 font-bold text-ink">
+                {copy.relatedHeading}
+              </h2>
+              <Button href={localizedPath(lang, "/gi-products")} variant="secondary">
+                {copy.browseAllProducts}
+              </Button>
+            </div>
+            <div class="grid gap-5 sm:grid-cols-3">
+              {relatedProducts.map((item) => (
+                <Card href={localizedPath(lang, `/products/${item.slug}`)} padding="sm">
+                  <div slot="media" class="aspect-[4/3] w-full bg-surface-muted">
+                    <img
+                      src={item.media.url}
+                      alt={pickText(item.media.alt, lang)}
+                      width={item.media.width ?? 1200}
+                      height={item.media.height ?? 900}
+                      loading="lazy"
+                      decoding="async"
+                      class="block h-full w-full object-cover"
+                    />
+                  </div>
+                  <Badge variant={item.giCertified ? "paddy" : "brass"} class="w-fit">
+                    {item.giCertified ? (isBangla ? "জিআই" : "GI Certified") : copy.craftBadge}
+                  </Badge>
+                  <h3 class="m-0 text-base font-bold text-ink">{pickText(item.name, lang)}</h3>
+                </Card>
+              ))}
+            </div>
+          </section>
+        )
+      }
+    </div>
+  </article>
+</BaseLayout>
+
+<style>
+  .detail-hero {
+    background-color: color-mix(in srgb, var(--bg-card) 68%, var(--bg-app));
+  }
+
+  .gi-box {
+    background-color: color-mix(in srgb, var(--accent-paddy-soft) 55%, var(--bg-card));
+  }
+</style>

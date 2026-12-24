@@ -1,0 +1,586 @@
+---
+import { BRAND_NAME, SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
+import type { District } from "@64places/schema";
+import Badge from "../../components/ui/Badge.astro";
+import Breadcrumb from "../../components/ui/Breadcrumb.astro";
+import Button from "../../components/ui/Button.astro";
+import Card from "../../components/ui/Card.astro";
+import { DIVISION_CODES, DIVISION_META } from "../../data/bangladesh-map-paths.js";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { getContentSource } from "../../lib/content/index.js";
+import { isSupportedLocale, localizedPath, pickText } from "../../lib/i18n.js";
+import { formatLocaleNumber } from "../../lib/labels.js";
+import { formatMonthsLabel } from "../../lib/routes.js";
+import { DEFAULT_MAX_TRIP_ITEMS } from "../../lib/trip-plan.js";
+
+export function getStaticPaths() {
+  return SUPPORTED_LOCALES.map((lang) => ({ params: { lang } }));
+}
+
+const langParam = Astro.params.lang ?? "en";
+const lang: SupportedLocale = isSupportedLocale(langParam) ? langParam : "en";
+const isBangla = lang === "bn";
+
+const source = getContentSource();
+const districts = await source.listDistricts();
+const flagships = districts.filter((d) => d.tier === "flagship");
+
+const byDivision = new Map<string, District[]>();
+for (const code of DIVISION_CODES) {
+  byDivision.set(
+    code,
+    districts.filter((d) => d.division === code),
+  );
+}
+
+const districtMetaJson = JSON.stringify(
+  districts.map((d) => ({
+    slug: d.slug,
+    distance: d.distanceFromDhakaKm,
+    tier: d.tier,
+    permit: Boolean(d.foreignVisitorInfo?.permitRequired),
+  })),
+);
+
+const copy = isBangla
+  ? {
+      title: `বাংলাদেশ ভ্রমণ পরিকল্পনা ও শেয়ারযোগ্য ট্রিপ বিল্ডার | ${BRAND_NAME}`,
+      description:
+        "সর্বোচ্চ ১২টি জেলা সংরক্ষণ করুন, মোট দূরত্ব দেখুন এবং লিংক শেয়ার করে নিজের বাংলাদেশ ভ্রমণ পরিকল্পনা তৈরি করুন।",
+      eyebrow: "ব্যক্তিগত ট্রিপ বিল্ডার",
+      heading: "আপনার বাংলাদেশ ভ্রমণ পরিকল্পনা",
+      lead: "পছন্দের জেলাগুলো সংরক্ষণ করুন (সর্বোচ্চ ১২টি), পারমিট সতর্কতা দেখুন এবং যেকোনো সময় বন্ধুদের সাথে শেয়ারযোগ্য লিংক কপি করুন।",
+      savedLabel: "সংরক্ষিত জেলা",
+      totalDistLabel: "মোট ঢাকা-ভিত্তিক দূরত্ব",
+      distSuffix: "কিমি",
+      distNote: "প্রতিটি জেলার ঢাকা থেকে দূরত্বের যোগফল",
+      flagshipCountLabel: "ফ্ল্যাগশিপ গাইড",
+      permitAlertTitle: "পারমিট সতর্কতা",
+      permitAlertBody:
+        "আপনার সংরক্ষিত তালিকায় এমন জেলা রয়েছে যেখানে পূর্বানুমতি বা বন বিভাগের পাস প্রয়োজন। ভ্রমণের আগে বাংলাদেশ এসেনশিয়ালস দেখুন।",
+      permitLink: "পারমিট নির্দেশিকা দেখুন",
+      addHeading: "জেলা যুক্ত করুন",
+      selectLabel: "তালিকা থেকে জেলা বাছাই করুন",
+      selectPlaceholder: "একটি জেলা বেছে নিন…",
+      addButton: "তালিকায় যোগ করুন",
+      quickAddLabel: "জনপ্রিয় ফ্ল্যাগশিপ জেলা দ্রুত যুক্ত করুন",
+      emptyTitle: "এখনো কোনো জেলা সংরক্ষিত হয়নি",
+      emptyBody: "উপরের ড্রপডাউন বা নিচের ফ্ল্যাগশিপ বাটন থেকে জেলা যুক্ত করুন অথবা সব ৬৪ জেলা ঘুরে দেখুন।",
+      browseDistricts: "সব ৬৪ জেলা দেখুন",
+      removeLabel: "বাদ দিন",
+      openGuide: "গাইড খুলুন",
+      copyShare: "শেয়ার লিংক কপি করুন",
+      copiedMsg: "শেয়ার লিংক কপি হয়েছে!",
+      copyFallback: "নিচের লিংকটি নির্বাচন করে কপি করুন।",
+      clearAll: "সব মুছুন",
+      shareUrlLabel: "শেয়ারযোগ্য প্ল্যান লিংক",
+      capNotice: "একটি পরিকল্পনায় সর্বোচ্চ ১২টি জেলা রাখা যায়।",
+      loadedFromShare: "শেয়ার করা লিংক থেকে ভ্রমণ পরিকল্পনাটি খোলা হয়েছে এবং আপনার ব্রাউজারে সংরক্ষিত হয়েছে।",
+      permitBadge: "পারমিট আবশ্যক",
+    }
+  : {
+      title: `Trip Planner & Saved Bangladesh Itinerary | ${BRAND_NAME}`,
+      description:
+        "Save up to 12 Bangladesh districts, track combined distance and permit alerts, and share your custom plan with a single URL.",
+      eyebrow: "Interactive Trip Builder",
+      heading: "Build Your Bangladesh Trip Plan",
+      lead: "Save up to 12 districts locally in your browser—no account required. Check permit alerts, review total Dhaka-baseline distances, and copy a shareable trip link.",
+      savedLabel: "Saved Districts",
+      totalDistLabel: "Combined Dhaka Distance",
+      distSuffix: "km",
+      distNote: "Sum of each saved district's distance from Dhaka",
+      flagshipCountLabel: "Flagship Guides",
+      permitAlertTitle: "Permit Advisory",
+      permitAlertBody:
+        "One or more districts in your plan require prior clearance (CHT or Sundarbans). Review requirements before finalizing transport.",
+      permitLink: "Read Permit Essentials",
+      addHeading: "Add Districts to Your Plan",
+      selectLabel: "Choose from all 64 districts",
+      selectPlaceholder: "Select a district…",
+      addButton: "Add District",
+      quickAddLabel: "Quick-add flagship destinations",
+      emptyTitle: "Your trip plan is empty",
+      emptyBody: "Pick a district above, quick-add a flagship guide below, or browse the full 64-district directory.",
+      browseDistricts: "Browse All 64 Districts",
+      removeLabel: "Remove",
+      openGuide: "Open Guide",
+      copyShare: "Copy Share Link",
+      copiedMsg: "Share link copied to clipboard!",
+      copyFallback: "Select and copy the URL below.",
+      clearAll: "Clear Plan",
+      shareUrlLabel: "Shareable trip link",
+      capNotice: "Trip plans support up to 12 saved districts.",
+      loadedFromShare: "Loaded from a shared link and synced to your browser.",
+      permitBadge: "Permit Required",
+    };
+---
+
+<BaseLayout
+  title={copy.title}
+  description={copy.description}
+  lang={lang}
+  alternatePaths={{ en: "/en/plan", bn: "/bn/plan" }}
+  canonicalPath={`/${lang}/plan`}
+>
+  <div
+    class="flex flex-col gap-10 pb-16"
+    data-trip-planner
+    data-lang={lang}
+    data-meta={districtMetaJson}
+    data-max={String(DEFAULT_MAX_TRIP_ITEMS)}
+    data-copied={copy.copiedMsg}
+    data-copy-fallback={copy.copyFallback}
+    data-cap-notice={copy.capNotice}
+    data-shared-notice={copy.loadedFromShare}
+  >
+    <header class="hub-hero border-b border-border-subtle">
+      <div class="mx-auto flex max-w-6xl flex-col gap-5 px-4 py-8 sm:px-6 sm:py-12">
+        <Breadcrumb
+          lang={lang}
+          items={[
+            { label: isBangla ? "হোম" : "Home", href: localizedPath(lang, "/") },
+            { label: isBangla ? "ভ্রমণ পরিকল্পনা" : "Trip Plan" },
+          ]}
+        />
+        <Badge variant="river" class="w-fit">{copy.eyebrow}</Badge>
+        <h1 class="type-display m-0 font-bold text-ink">{copy.heading}</h1>
+        <p class="m-0 max-w-3xl text-base leading-relaxed text-ink-secondary sm:text-lg">
+          {copy.lead}
+        </p>
+      </div>
+    </header>
+
+    <div class="mx-auto flex w-full max-w-6xl flex-col gap-8 px-4 sm:px-6">
+      <!-- Live Notice -->
+      <p
+        data-planner-status
+        aria-live="polite"
+        hidden
+        class="m-0 rounded-md border border-river bg-river-soft px-4 py-3 text-sm font-semibold text-river"
+      ></p>
+
+      <!-- Summary Metrics -->
+      <section aria-label={isBangla ? "পরিকল্পনার সারসংক্ষেপ" : "Trip summary"} class="grid gap-4 sm:grid-cols-3">
+        <div class="rounded-lg border border-border-subtle bg-card p-5 shadow-card">
+          <p class="m-0 text-xs font-bold uppercase tracking-wide text-ink-muted">{copy.savedLabel}</p>
+          <p class="m-0 mt-1 font-display text-3xl font-bold text-ink">
+            <span data-stat-count>{formatLocaleNumber(0, lang)}</span> / {formatLocaleNumber(DEFAULT_MAX_TRIP_ITEMS, lang)}
+          </p>
+        </div>
+        <div class="rounded-lg border border-border-subtle bg-card p-5 shadow-card">
+          <p class="m-0 text-xs font-bold uppercase tracking-wide text-ink-muted">{copy.totalDistLabel}</p>
+          <p class="m-0 mt-1 font-display text-3xl font-bold text-river">
+            <span data-stat-distance>{formatLocaleNumber(0, lang)}</span> {copy.distSuffix}
+          </p>
+          <p class="m-0 mt-1 text-xs text-ink-muted">{copy.distNote}</p>
+        </div>
+        <div class="rounded-lg border border-border-subtle bg-card p-5 shadow-card">
+          <p class="m-0 text-xs font-bold uppercase tracking-wide text-ink-muted">{copy.flagshipCountLabel}</p>
+          <p class="m-0 mt-1 font-display text-3xl font-bold text-paddy" data-stat-flagships>
+            {formatLocaleNumber(0, lang)}
+          </p>
+        </div>
+      </section>
+
+      <!-- Permit Warning (shown dynamically when saved plan contains a permit district) -->
+      <div
+        role="alert"
+        data-permit-banner
+        hidden
+        class="flex flex-col items-start justify-between gap-4 rounded-lg border-2 border-terracotta bg-terracotta-soft p-5 sm:flex-row sm:items-center"
+      >
+        <div class="flex flex-col gap-1">
+          <p class="m-0 text-sm font-bold text-terracotta">{copy.permitAlertTitle}</p>
+          <p class="m-0 text-sm text-ink">{copy.permitAlertBody}</p>
+        </div>
+        <Button href={`${localizedPath(lang, "/bangladesh-essentials")}#permits`} variant="terracotta">
+          {copy.permitLink}
+        </Button>
+      </div>
+
+      <!-- Controls: Add & Share -->
+      <section class="flex flex-col gap-5 rounded-lg border border-border-subtle bg-card p-5 shadow-card sm:p-6">
+        <div class="flex flex-col gap-3 md:flex-row md:items-end">
+          <div class="flex flex-1 flex-col gap-1.5">
+            <label for="planner-add-select" class="text-sm font-bold text-ink">
+              {copy.addHeading}
+            </label>
+            <select
+              id="planner-add-select"
+              data-add-select
+              class="min-h-[44px] w-full rounded-md border border-border-strong bg-card px-3 text-sm font-medium text-ink"
+            >
+              <option value="">{copy.selectPlaceholder}</option>
+              {
+                DIVISION_CODES.map((code) => (
+                  <optgroup label={pickText(DIVISION_META[code].name, lang)}>
+                    {(byDivision.get(code) ?? []).map((d) => (
+                      <option value={d.slug}>
+                        {pickText(d.name, lang)} ({formatLocaleNumber(d.distanceFromDhakaKm, lang)}{" "}
+                        {copy.distSuffix})
+                      </option>
+                    ))}
+                  </optgroup>
+                ))
+              }
+            </select>
+          </div>
+          <button
+            type="button"
+            data-add-btn
+            class="touch-target rounded-md bg-river px-5 text-sm font-semibold text-on-accent hover:bg-river-hover"
+          >
+            {copy.addButton}
+          </button>
+        </div>
+
+        <div class="flex flex-col gap-2">
+          <p class="m-0 text-xs font-bold uppercase tracking-wide text-ink-muted">
+            {copy.quickAddLabel}
+          </p>
+          <div class="flex flex-wrap gap-2">
+            {
+              flagships.map((d) => (
+                <button
+                  type="button"
+                  data-quick-add={d.slug}
+                  aria-pressed="false"
+                  class="quick-chip touch-target rounded-full border border-border-subtle bg-card px-3.5 text-sm font-semibold text-ink-secondary hover:border-border-strong hover:text-ink"
+                >
+                  + {pickText(d.name, lang)}
+                </button>
+              ))
+            }
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-3 border-t border-border-subtle pt-4 md:flex-row md:items-end">
+          <div class="flex flex-1 flex-col gap-1.5">
+            <label for="share-url-input" class="text-xs font-bold uppercase tracking-wide text-ink-muted">
+              {copy.shareUrlLabel}
+            </label>
+            <input
+              id="share-url-input"
+              data-share-input
+              type="text"
+              readonly
+              value=""
+              class="min-h-[44px] w-full rounded-md border border-border-strong bg-surface-muted px-3 font-mono text-xs text-ink"
+            />
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <button
+              type="button"
+              data-copy-share
+              class="touch-target rounded-md bg-paddy px-4 text-sm font-semibold text-on-accent hover:opacity-95"
+            >
+              {copy.copyShare}
+            </button>
+            <button
+              type="button"
+              data-clear-trip
+              class="touch-target rounded-md border border-border-strong bg-card px-4 text-sm font-semibold text-terracotta hover:bg-terracotta-soft"
+            >
+              {copy.clearAll}
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Empty State -->
+      <section
+        data-empty-plan
+        class="flex flex-col items-start gap-4 rounded-lg border border-border-subtle bg-card p-8 shadow-card"
+      >
+        <h2 class="m-0 text-xl font-bold text-ink">{copy.emptyTitle}</h2>
+        <p class="m-0 max-w-2xl text-sm text-ink-secondary">{copy.emptyBody}</p>
+        <Button href={localizedPath(lang, "/districts")} variant="primary">
+          {copy.browseDistricts}
+        </Button>
+      </section>
+
+      <!-- Saved District Cards (pre-rendered statically for XSS safety & zero runtime templating) -->
+      <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3" data-saved-list>
+        {
+          districts.map((d) => {
+            const divMeta = DIVISION_META[d.division];
+            const name = pickText(d.name, lang);
+            const best = d.bestMonths ? formatMonthsLabel(d.bestMonths, lang) : "";
+            return (
+              <div data-trip-card={d.slug} hidden class="flex">
+                <Card as="article" padding="md" class="flex-1" interactive={false}>
+                  <div class="flex flex-wrap items-center gap-2">
+                    <Badge variant={divMeta.badgeVariant}>{pickText(divMeta.name, lang)}</Badge>
+                    <Badge variant={d.tier === "flagship" ? "paddy" : "neutral"}>
+                      {d.tier === "flagship"
+                        ? isBangla
+                          ? "ফ্ল্যাগশিপ"
+                          : "Flagship"
+                        : isBangla
+                          ? "প্রিভিউ"
+                          : "Preview"}
+                    </Badge>
+                    {d.foreignVisitorInfo?.permitRequired && (
+                      <Badge variant="terracotta">{copy.permitBadge}</Badge>
+                    )}
+                  </div>
+                  <div class="flex items-baseline justify-between gap-2">
+                    <h3 class="m-0 text-xl font-bold text-ink">
+                      <a
+                        href={localizedPath(lang, `/districts/${d.slug}`)}
+                        class="text-ink no-underline hover:text-river"
+                      >
+                        {name}
+                      </a>
+                    </h3>
+                    <span class="type-caption shrink-0 font-semibold text-ink-muted">
+                      {formatLocaleNumber(d.distanceFromDhakaKm, lang)} {copy.distSuffix}
+                    </span>
+                  </div>
+                  {d.tagline && (
+                    <p class="m-0 line-clamp-2 text-sm text-ink-secondary">
+                      {pickText(d.tagline, lang)}
+                    </p>
+                  )}
+                  {best && (
+                    <p class="type-caption m-0 font-medium text-river">{best}</p>
+                  )}
+                  <div slot="footer" class="flex items-center justify-between gap-2">
+                    <a
+                      href={localizedPath(lang, `/districts/${d.slug}`)}
+                      class="touch-target rounded-md px-2 text-sm font-semibold text-river no-underline hover:underline"
+                    >
+                      {copy.openGuide}
+                    </a>
+                    <button
+                      type="button"
+                      data-remove-slug={d.slug}
+                      aria-label={`${copy.removeLabel}: ${name}`}
+                      class="touch-target rounded-md border border-border-subtle bg-card px-3 text-xs font-semibold text-terracotta hover:border-terracotta hover:bg-terracotta-soft"
+                    >
+                      {copy.removeLabel}
+                    </button>
+                  </div>
+                </Card>
+              </div>
+            );
+          })
+        }
+      </div>
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .hub-hero {
+    background-color: color-mix(in srgb, var(--bg-card) 68%, var(--bg-app));
+  }
+
+  .quick-chip[aria-pressed="true"] {
+    background-color: var(--accent-paddy-soft);
+    border-color: var(--accent-paddy);
+    color: var(--accent-paddy);
+  }
+</style>
+
+<script>
+  import {
+    DEFAULT_MAX_TRIP_ITEMS,
+    SAVED_TRIP_STORAGE_KEY,
+    parseSavedTrip,
+    serializeSavedTrip,
+  } from "../../lib/trip-plan.js";
+
+  interface DistrictMeta {
+    slug: string;
+    distance: number;
+    tier: "flagship" | "preview";
+    permit: boolean;
+  }
+
+  const BANGLA_DIGITS = ["০", "১", "২", "৩", "৪", "৫", "৬", "৭", "৮", "৯"];
+  const fmt = (val: number, lang: "en" | "bn"): string => {
+    const str = val.toLocaleString("en-US");
+    return lang === "bn" ? str.replace(/\d/g, (d) => BANGLA_DIGITS[Number(d)] ?? d) : str;
+  };
+
+  const root = document.querySelector<HTMLElement>("[data-trip-planner]");
+  if (root) {
+    const lang = root.dataset.lang === "bn" ? "bn" : "en";
+    const maxItems = Number(root.dataset.max ?? String(DEFAULT_MAX_TRIP_ITEMS));
+    const copiedMsg = root.dataset.copied ?? "Copied!";
+    const copyFallback = root.dataset.copyFallback ?? "Copy the URL below.";
+    const capNotice = root.dataset.capNotice ?? "Limit reached.";
+    const sharedNotice = root.dataset.sharedNotice ?? "Loaded from shared link.";
+
+    const metaList: DistrictMeta[] = JSON.parse(root.dataset.meta ?? "[]");
+    const metaBySlug = new Map(metaList.map((item) => [item.slug, item]));
+    const validSlugs = new Set(metaList.map((item) => item.slug));
+
+    const statusEl = root.querySelector<HTMLElement>("[data-planner-status]");
+    const countEl = root.querySelector<HTMLElement>("[data-stat-count]");
+    const distEl = root.querySelector<HTMLElement>("[data-stat-distance]");
+    const flagshipEl = root.querySelector<HTMLElement>("[data-stat-flagships]");
+    const permitBanner = root.querySelector<HTMLElement>("[data-permit-banner]");
+    const emptyPlan = root.querySelector<HTMLElement>("[data-empty-plan]");
+    const listContainer = root.querySelector<HTMLElement>("[data-saved-list]");
+    const addSelect = root.querySelector<HTMLSelectElement>("[data-add-select]");
+    const addBtn = root.querySelector<HTMLButtonElement>("[data-add-btn]");
+    const shareInput = root.querySelector<HTMLInputElement>("[data-share-input]");
+    const copyBtn = root.querySelector<HTMLButtonElement>("[data-copy-share]");
+    const clearBtn = root.querySelector<HTMLButtonElement>("[data-clear-trip]");
+    const quickButtons = Array.from(root.querySelectorAll<HTMLButtonElement>("[data-quick-add]"));
+    const removeButtons = Array.from(root.querySelectorAll<HTMLButtonElement>("[data-remove-slug]"));
+    const cardBySlug = new Map<string, HTMLElement>();
+    for (const el of Array.from(root.querySelectorAll<HTMLElement>("[data-trip-card]"))) {
+      const slug = el.dataset.tripCard;
+      if (slug) cardBySlug.set(slug, el);
+    }
+
+    const showStatus = (msg: string) => {
+      if (!statusEl) return;
+      statusEl.textContent = msg;
+      statusEl.hidden = false;
+    };
+
+    const readStorage = (): string[] => {
+      try {
+        return parseSavedTrip(window.localStorage.getItem(SAVED_TRIP_STORAGE_KEY), validSlugs, maxItems);
+      } catch {
+        return [];
+      }
+    };
+
+    const writeStorage = (slugs: string[]) => {
+      try {
+        window.localStorage.setItem(SAVED_TRIP_STORAGE_KEY, serializeSavedTrip(slugs, maxItems));
+      } catch {
+        // Ignore storage restrictions.
+      }
+    };
+
+    const params = new URLSearchParams(window.location.search);
+    const queryRaw = params.get("districts");
+    const fromQuery = parseSavedTrip(queryRaw, validSlugs, maxItems);
+    let savedSlugs: string[] = fromQuery.length > 0 ? fromQuery : readStorage();
+
+    if (fromQuery.length > 0) {
+      writeStorage(savedSlugs);
+      showStatus(sharedNotice);
+    }
+
+    const render = () => {
+      const serialized = serializeSavedTrip(savedSlugs, maxItems);
+      const nextUrl = new URL(window.location.href);
+      if (serialized) {
+        nextUrl.searchParams.set("districts", serialized);
+      } else {
+        nextUrl.searchParams.delete("districts");
+      }
+      const relativeUrl = `${nextUrl.pathname}${nextUrl.search}${nextUrl.hash}`;
+      window.history.replaceState(null, "", relativeUrl);
+      if (shareInput) {
+        shareInput.value = nextUrl.href;
+      }
+
+      const savedSet = new Set(savedSlugs);
+      let totalDistance = 0;
+      let flagshipsCount = 0;
+      let needsPermit = false;
+
+      for (const [slug, card] of cardBySlug.entries()) {
+        card.hidden = !savedSet.has(slug);
+      }
+      if (listContainer) {
+        for (const slug of savedSlugs) {
+          const card = cardBySlug.get(slug);
+          if (card) {
+            card.hidden = false;
+            listContainer.appendChild(card);
+          }
+          const meta = metaBySlug.get(slug);
+          if (meta) {
+            totalDistance += meta.distance;
+            if (meta.tier === "flagship") flagshipsCount += 1;
+            if (meta.permit) needsPermit = true;
+          }
+        }
+      }
+
+      if (countEl) countEl.textContent = fmt(savedSlugs.length, lang);
+      if (distEl) distEl.textContent = fmt(Math.round(totalDistance), lang);
+      if (flagshipEl) flagshipEl.textContent = fmt(flagshipsCount, lang);
+      if (permitBanner) permitBanner.hidden = !needsPermit;
+      if (emptyPlan) emptyPlan.hidden = savedSlugs.length > 0;
+      if (clearBtn) clearBtn.disabled = savedSlugs.length === 0;
+
+      for (const btn of quickButtons) {
+        const slug = btn.dataset.quickAdd ?? "";
+        btn.setAttribute("aria-pressed", savedSet.has(slug) ? "true" : "false");
+      }
+    };
+
+    const addSlug = (slug: string) => {
+      if (!validSlugs.has(slug)) return;
+      if (savedSlugs.includes(slug)) return;
+      if (savedSlugs.length >= maxItems) {
+        showStatus(capNotice);
+        return;
+      }
+      savedSlugs = [...savedSlugs, slug];
+      writeStorage(savedSlugs);
+      render();
+    };
+
+    const removeSlug = (slug: string) => {
+      savedSlugs = savedSlugs.filter((item) => item !== slug);
+      writeStorage(savedSlugs);
+      render();
+    };
+
+    addBtn?.addEventListener("click", () => {
+      const selected = addSelect?.value ?? "";
+      if (selected) {
+        addSlug(selected);
+        if (addSelect) addSelect.value = "";
+      }
+    });
+
+    for (const btn of quickButtons) {
+      btn.addEventListener("click", () => {
+        const slug = btn.dataset.quickAdd ?? "";
+        if (savedSlugs.includes(slug)) {
+          removeSlug(slug);
+        } else {
+          addSlug(slug);
+        }
+      });
+    }
+
+    for (const btn of removeButtons) {
+      btn.addEventListener("click", () => {
+        removeSlug(btn.dataset.removeSlug ?? "");
+      });
+    }
+
+    clearBtn?.addEventListener("click", () => {
+      savedSlugs = [];
+      writeStorage(savedSlugs);
+      render();
+    });
+
+    copyBtn?.addEventListener("click", async () => {
+      const urlToCopy = shareInput?.value || window.location.href;
+      try {
+        await navigator.clipboard.writeText(urlToCopy);
+        showStatus(copiedMsg);
+      } catch {
+        shareInput?.focus();
+        shareInput?.select();
+        showStatus(copyFallback);
+      }
+    });
+
+    render();
+  }
+</script>

@@ -1,0 +1,210 @@
+---
+import { BRAND_NAME, SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
+import type { District } from "@64places/schema";
+import Badge from "../../../components/ui/Badge.astro";
+import Breadcrumb from "../../../components/ui/Breadcrumb.astro";
+import Card from "../../../components/ui/Card.astro";
+import { DIVISION_CODES, DIVISION_META } from "../../../data/bangladesh-map-paths.js";
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import { getContentSource } from "../../../lib/content/index.js";
+import { isSupportedLocale, localizedPath, pickText } from "../../../lib/i18n.js";
+import { formatLocaleNumber } from "../../../lib/labels.js";
+import { formatFareRange } from "../../../lib/routes.js";
+
+export function getStaticPaths() {
+  return SUPPORTED_LOCALES.map((lang) => ({ params: { lang } }));
+}
+
+const langParam = Astro.params.lang ?? "en";
+const lang: SupportedLocale = isSupportedLocale(langParam) ? langParam : "en";
+const isBangla = lang === "bn";
+
+const source = getContentSource();
+const [districts, foods] = await Promise.all([source.listDistricts(), source.listAllFoods()]);
+const districtBySlug = new Map<string, District>(districts.map((d) => [d.slug, d]));
+
+const copy = isBangla
+  ? {
+      title: `বাংলাদেশের আঞ্চলিক ও ঐতিহ্যবাহী খাবার | ${BRAND_NAME}`,
+      description:
+        "বগুড়ার দই, ঢাকার কাচ্চি বিরিয়ানি, খুলনার চুইঝালসহ বাংলাদেশের বিভিন্ন জেলার ঐতিহ্যবাহী খাবারের তালিকা ও সম্ভাব্য মূল্য।",
+      eyebrow: "আঞ্চলিক রসনাতৃপ্তি",
+      heading: "বাংলাদেশের ঐতিহ্যবাহী ও জনপ্রিয় খাবার",
+      lead: "প্রতিটি জেলার নিজস্ব স্বাদ, মৌসুম, বিশ্বস্ত খাবারের ঠিকানা এবং টাকার পরিমাপে সম্ভাব্য মূল্যসীমা ঘুরে দেখুন।",
+      allLabel: "সব বিভাগ",
+      countTemplate: "{count}টি খাবার দেখানো হচ্ছে",
+      spotsSuffix: "টি ঠিকানা",
+    }
+  : {
+      title: `Iconic Regional Foods of Bangladesh | ${BRAND_NAME}`,
+      description:
+        "Explore signature dishes, sweets, and street-food traditions across Bangladesh with district origins, seasonality, and honest BDT price bands.",
+      eyebrow: "Regional Kitchen",
+      heading: "Iconic Bangladeshi Cuisine & District Specialties",
+      lead: "From slow-cooked kacchi and chuijhal curries to heritage clay-pot yogurt and river fish—browse dishes by division with transparent price bands.",
+      allLabel: "All Divisions",
+      countTemplate: "Showing {count} dishes",
+      spotsSuffix: "eateries",
+    };
+---
+
+<BaseLayout
+  title={copy.title}
+  description={copy.description}
+  lang={lang}
+  alternatePaths={{ en: "/en/food", bn: "/bn/food" }}
+  canonicalPath={`/${lang}/food`}
+>
+  <div class="flex flex-col gap-10 pb-16">
+    <header class="hub-hero border-b border-border-subtle">
+      <div class="mx-auto flex max-w-6xl flex-col gap-5 px-4 py-8 sm:px-6 sm:py-12">
+        <Breadcrumb
+          lang={lang}
+          items={[
+            { label: isBangla ? "হোম" : "Home", href: localizedPath(lang, "/") },
+            { label: isBangla ? "খাবার" : "Food" },
+          ]}
+        />
+        <Badge variant="terracotta" class="w-fit">{copy.eyebrow}</Badge>
+        <h1 class="type-display m-0 font-bold text-ink">{copy.heading}</h1>
+        <p class="m-0 max-w-3xl text-base leading-relaxed text-ink-secondary sm:text-lg">
+          {copy.lead}
+        </p>
+      </div>
+    </header>
+
+    <div
+      class="mx-auto flex w-full max-w-6xl flex-col gap-6 px-4 sm:px-6"
+      data-food-filter-root
+      data-lang={lang}
+    >
+      <section
+        aria-label={isBangla ? "বিভাগ অনুযায়ী খাবার ফিল্টার" : "Filter foods by division"}
+        class="flex flex-col gap-4 rounded-lg border border-border-subtle bg-card p-5 shadow-card"
+      >
+        <div class="flex flex-wrap gap-2" role="group" aria-label={copy.eyebrow}>
+          <button
+            type="button"
+            data-food-division="all"
+            aria-pressed="true"
+            class="filter-chip touch-target rounded-full border border-border-subtle bg-card px-3.5 text-sm font-semibold text-ink-secondary hover:border-border-strong"
+          >
+            {copy.allLabel} ({formatLocaleNumber(foods.length, lang)})
+          </button>
+          {
+            DIVISION_CODES.map((code) => (
+              <button
+                type="button"
+                data-food-division={code}
+                aria-pressed="false"
+                class="filter-chip touch-target rounded-full border border-border-subtle bg-card px-3.5 text-sm font-semibold text-ink-secondary hover:border-border-strong"
+              >
+                {pickText(DIVISION_META[code].name, lang)}
+              </button>
+            ))
+          }
+        </div>
+        <p data-food-count aria-live="polite" class="m-0 text-sm font-semibold text-ink-muted">
+          {copy.countTemplate.replace("{count}", formatLocaleNumber(foods.length, lang))}
+        </p>
+      </section>
+
+      <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        {
+          foods.map((food) => {
+            const district = districtBySlug.get(food.districtSlug);
+            const division = district?.division ?? "dhaka";
+            const divMeta = DIVISION_META[division];
+            return (
+              <div data-food-item data-division={division} class="flex">
+                <Card href={localizedPath(lang, `/food/${food.slug}`)} padding="md" class="flex-1">
+                  <div slot="media" class="aspect-[4/3] w-full bg-surface-muted">
+                    <img
+                      src={food.media.url}
+                      alt={pickText(food.media.alt, lang)}
+                      width={food.media.width ?? 1200}
+                      height={food.media.height ?? 900}
+                      loading="lazy"
+                      decoding="async"
+                      class="block h-full w-full object-cover"
+                    />
+                  </div>
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <Badge variant={divMeta.badgeVariant}>{pickText(divMeta.name, lang)}</Badge>
+                    <span class="type-caption font-semibold text-river">
+                      {formatFareRange(food.priceRangeBdt, lang)}
+                    </span>
+                  </div>
+                  <h2 class="m-0 text-xl font-bold text-ink">{pickText(food.name, lang)}</h2>
+                  <p class="m-0 line-clamp-3 text-sm text-ink-secondary">
+                    {pickText(food.description, lang)}
+                  </p>
+                  {food.seasonality && (
+                    <p class="type-caption m-0 font-medium text-ink-muted">
+                      {pickText(food.seasonality, lang)}
+                    </p>
+                  )}
+                  <div slot="footer" class="flex items-center justify-between gap-2 text-xs text-ink-muted">
+                    <strong class="text-ink">
+                      {district ? pickText(district.name, lang) : food.districtSlug}
+                    </strong>
+                    {food.whereToTry.length > 0 && (
+                      <span>
+                        {formatLocaleNumber(food.whereToTry.length, lang)} {copy.spotsSuffix}
+                      </span>
+                    )}
+                  </div>
+                </Card>
+              </div>
+            );
+          })
+        }
+      </div>
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .hub-hero {
+    background-color: color-mix(in srgb, var(--bg-card) 68%, var(--bg-app));
+  }
+
+  .filter-chip[aria-pressed="true"] {
+    background-color: var(--accent-terracotta-soft);
+    border-color: var(--accent-terracotta);
+    color: var(--accent-terracotta);
+  }
+</style>
+
+<script>
+  const BANGLA_DIGITS = ["০", "১", "২", "৩", "৪", "৫", "৬", "৭", "৮", "৯"];
+  const toBn = (val: number): string =>
+    String(val).replace(/\d/g, (digit) => BANGLA_DIGITS[Number(digit)] ?? digit);
+
+  const root = document.querySelector<HTMLElement>("[data-food-filter-root]");
+  if (root) {
+    const lang = root.dataset.lang === "bn" ? "bn" : "en";
+    const buttons = Array.from(root.querySelectorAll<HTMLButtonElement>("[data-food-division]"));
+    const items = Array.from(root.querySelectorAll<HTMLElement>("[data-food-item]"));
+    const countEl = root.querySelector<HTMLElement>("[data-food-count]");
+
+    for (const btn of buttons) {
+      btn.addEventListener("click", () => {
+        const value = btn.dataset.foodDivision ?? "all";
+        for (const other of buttons) {
+          other.setAttribute("aria-pressed", other === btn ? "true" : "false");
+        }
+        let shown = 0;
+        for (const item of items) {
+          const visible = value === "all" || item.dataset.division === value;
+          item.hidden = !visible;
+          if (visible) shown += 1;
+        }
+        if (countEl) {
+          countEl.textContent =
+            lang === "bn" ? `${toBn(shown)}টি খাবার দেখানো হচ্ছে` : `Showing ${shown} dishes`;
+        }
+      });
+    }
+  }
+</script>

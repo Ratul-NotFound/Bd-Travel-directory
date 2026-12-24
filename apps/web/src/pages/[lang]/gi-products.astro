@@ -1,0 +1,270 @@
+---
+import { BRAND_NAME, SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
+import type { District } from "@64places/schema";
+import Badge from "../../components/ui/Badge.astro";
+import Breadcrumb from "../../components/ui/Breadcrumb.astro";
+import Card from "../../components/ui/Card.astro";
+import { DIVISION_CODES, DIVISION_META } from "../../data/bangladesh-map-paths.js";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { getContentSource } from "../../lib/content/index.js";
+import { isSupportedLocale, localizedPath, pickText } from "../../lib/i18n.js";
+import { formatLocaleNumber } from "../../lib/labels.js";
+import { formatFareRange } from "../../lib/routes.js";
+
+export function getStaticPaths() {
+  return SUPPORTED_LOCALES.map((lang) => ({ params: { lang } }));
+}
+
+const langParam = Astro.params.lang ?? "en";
+const lang: SupportedLocale = isSupportedLocale(langParam) ? langParam : "en";
+const isBangla = lang === "bn";
+
+const source = getContentSource();
+const [districts, products] = await Promise.all([
+  source.listDistricts(),
+  source.listAllProducts(),
+]);
+const districtBySlug = new Map<string, District>(districts.map((d) => [d.slug, d]));
+
+const giCount = products.filter((p) => p.giCertified).length;
+const craftCount = products.length - giCount;
+
+const copy = isBangla
+  ? {
+      title: `বাংলাদেশের ডিপিডিটি জিআই পণ্য ও আঞ্চলিক কারুশিল্প | ${BRAND_NAME}`,
+      description:
+        "জামদানি, ইলিশ, ফজলি আম, শতরঞ্জিসহ বাংলাদেশের সরকারি ভৌগোলিক নির্দেশক (জিআই) স্বীকৃত পণ্য ও ঐতিহ্যবাহী কারুশিল্পের তালিকা।",
+      eyebrow: "ডিপিডিটি জিআই ও হস্তশিল্প",
+      heading: "বাংলাদেশের জিআই পণ্য ও আঞ্চলিক কারুশিল্প",
+      lead: `${formatLocaleNumber(giCount, lang)}টি সরকারি জিআই স্বীকৃত পণ্য এবং ${formatLocaleNumber(craftCount, lang)}টি ঐতিহ্যবাহী আঞ্চলিক কারুশিল্পের গল্প, মূল্যসীমা ও কেনার নির্ভরযোগ্য উৎস।`,
+      allLabel: "সব পণ্য",
+      giFilterLabel: "জিআই স্বীকৃত",
+      craftFilterLabel: "আঞ্চলিক কারুশিল্প",
+      divisionLabel: "বিভাগ অনুযায়ী ফিল্টার",
+      allDivisions: "সব বিভাগ",
+      giBadge: "ডিপিডিটি জিআই",
+      craftBadge: "কারুশিল্প",
+      countTemplate: "{count}টি পণ্য দেখানো হচ্ছে",
+      whereLabel: "উৎস:",
+    }
+  : {
+      title: `DPDT GI Certified Products & Regional Crafts of Bangladesh | ${BRAND_NAME}`,
+      description:
+        "Browse Bangladesh's DPDT-registered Geographical Indication (GI) products and heritage crafts with origin districts, stories, and price guides.",
+      eyebrow: "DPDT GI & Craft Index",
+      heading: "Bangladesh GI Products & Regional Crafts",
+      lead: `Explore ${formatLocaleNumber(giCount, lang)} DPDT-certified Geographical Indication products alongside ${formatLocaleNumber(craftCount, lang)} iconic regional crafts, complete with fair local price ranges and buying tips.`,
+      allLabel: "All Items",
+      giFilterLabel: "DPDT GI Certified",
+      craftFilterLabel: "Regional Crafts",
+      divisionLabel: "Filter by Division",
+      allDivisions: "All divisions",
+      giBadge: "DPDT GI Certified",
+      craftBadge: "Regional Craft",
+      countTemplate: "Showing {count} products & crafts",
+      whereLabel: "Where to buy:",
+    };
+---
+
+<BaseLayout
+  title={copy.title}
+  description={copy.description}
+  lang={lang}
+  alternatePaths={{ en: "/en/gi-products", bn: "/bn/gi-products" }}
+  canonicalPath={`/${lang}/gi-products`}
+>
+  <div class="flex flex-col gap-10 pb-16">
+    <header class="hub-hero border-b border-border-subtle">
+      <div class="mx-auto flex max-w-6xl flex-col gap-5 px-4 py-8 sm:px-6 sm:py-12">
+        <Breadcrumb
+          lang={lang}
+          items={[
+            { label: isBangla ? "হোম" : "Home", href: localizedPath(lang, "/") },
+            { label: isBangla ? "জিআই পণ্য" : "GI Products" },
+          ]}
+        />
+        <Badge variant="paddy" class="w-fit">{copy.eyebrow}</Badge>
+        <h1 class="type-display m-0 font-bold text-ink">{copy.heading}</h1>
+        <p class="m-0 max-w-3xl text-base leading-relaxed text-ink-secondary sm:text-lg">
+          {copy.lead}
+        </p>
+      </div>
+    </header>
+
+    <div
+      class="mx-auto flex w-full max-w-6xl flex-col gap-6 px-4 sm:px-6"
+      data-gi-filter-root
+      data-lang={lang}
+    >
+      <section
+        aria-label={isBangla ? "জিআই পণ্য ফিল্টার" : "Filter GI products"}
+        class="flex flex-col gap-4 rounded-lg border border-border-subtle bg-card p-5 shadow-card sm:flex-row sm:items-end sm:justify-between"
+      >
+        <div class="flex flex-wrap gap-2" role="group" aria-label={copy.eyebrow}>
+          <button
+            type="button"
+            data-gi-filter="all"
+            aria-pressed="true"
+            class="filter-chip touch-target rounded-full border border-border-subtle bg-card px-4 text-sm font-semibold text-ink-secondary hover:border-border-strong"
+          >
+            {copy.allLabel} ({formatLocaleNumber(products.length, lang)})
+          </button>
+          <button
+            type="button"
+            data-gi-filter="gi"
+            aria-pressed="false"
+            class="filter-chip touch-target rounded-full border border-border-subtle bg-card px-4 text-sm font-semibold text-ink-secondary hover:border-border-strong"
+          >
+            {copy.giFilterLabel} ({formatLocaleNumber(giCount, lang)})
+          </button>
+          <button
+            type="button"
+            data-gi-filter="craft"
+            aria-pressed="false"
+            class="filter-chip touch-target rounded-full border border-border-subtle bg-card px-4 text-sm font-semibold text-ink-secondary hover:border-border-strong"
+          >
+            {copy.craftFilterLabel} ({formatLocaleNumber(craftCount, lang)})
+          </button>
+        </div>
+
+        <div class="flex flex-col gap-1.5 sm:w-56">
+          <label for="gi-division-select" class="text-xs font-bold uppercase tracking-wide text-ink-muted">
+            {copy.divisionLabel}
+          </label>
+          <select
+            id="gi-division-select"
+            data-gi-division
+            class="min-h-[44px] w-full rounded-md border border-border-strong bg-card px-3 text-sm font-medium text-ink"
+          >
+            <option value="all">{copy.allDivisions}</option>
+            {
+              DIVISION_CODES.map((code) => (
+                <option value={code}>{pickText(DIVISION_META[code].name, lang)}</option>
+              ))
+            }
+          </select>
+        </div>
+      </section>
+
+      <p data-gi-count aria-live="polite" class="m-0 text-sm font-semibold text-ink-muted">
+        {copy.countTemplate.replace("{count}", formatLocaleNumber(products.length, lang))}
+      </p>
+
+      <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        {
+          products.map((product) => {
+            const district = districtBySlug.get(product.districtSlug);
+            const division = district?.division ?? "dhaka";
+            return (
+              <div
+                data-gi-item
+                data-certified={product.giCertified ? "gi" : "craft"}
+                data-division={division}
+                class="flex"
+              >
+                <Card href={localizedPath(lang, `/products/${product.slug}`)} padding="md" class="flex-1">
+                  <div slot="media" class="aspect-[4/3] w-full bg-surface-muted">
+                    <img
+                      src={product.media.url}
+                      alt={pickText(product.media.alt, lang)}
+                      width={product.media.width ?? 1200}
+                      height={product.media.height ?? 900}
+                      loading="lazy"
+                      decoding="async"
+                      class="block h-full w-full object-cover"
+                    />
+                  </div>
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <Badge variant={product.giCertified ? "paddy" : "brass"}>
+                      {product.giCertified ? copy.giBadge : copy.craftBadge}
+                    </Badge>
+                    <span class="type-caption font-semibold text-river">
+                      {formatFareRange(product.priceRangeBdt, lang)}
+                    </span>
+                  </div>
+                  <h2 class="m-0 text-xl font-bold text-ink">{pickText(product.name, lang)}</h2>
+                  <p class="m-0 line-clamp-3 text-sm text-ink-secondary">
+                    {pickText(product.craftStory, lang)}
+                  </p>
+                  {product.giRegistrationNote && (
+                    <p class="m-0 rounded-sm bg-paddy-soft px-3 py-1.5 text-xs font-medium text-paddy">
+                      {pickText(product.giRegistrationNote, lang)}
+                    </p>
+                  )}
+                  <div slot="footer" class="text-xs text-ink-muted">
+                    <strong class="text-ink">
+                      {district ? pickText(district.name, lang) : product.districtSlug}
+                    </strong>{" "}
+                    · {copy.whereLabel} {pickText(product.whereToBuy, lang)}
+                  </div>
+                </Card>
+              </div>
+            );
+          })
+        }
+      </div>
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .hub-hero {
+    background-color: color-mix(in srgb, var(--bg-card) 68%, var(--bg-app));
+  }
+
+  .filter-chip[aria-pressed="true"] {
+    background-color: var(--accent-paddy-soft);
+    border-color: var(--accent-paddy);
+    color: var(--accent-paddy);
+  }
+</style>
+
+<script>
+  const BANGLA_DIGITS = ["০", "১", "২", "৩", "৪", "৫", "৬", "৭", "৮", "৯"];
+  const toBn = (val: number): string =>
+    String(val).replace(/\d/g, (digit) => BANGLA_DIGITS[Number(digit)] ?? digit);
+
+  const root = document.querySelector<HTMLElement>("[data-gi-filter-root]");
+  if (root) {
+    const lang = root.dataset.lang === "bn" ? "bn" : "en";
+    const buttons = Array.from(root.querySelectorAll<HTMLButtonElement>("[data-gi-filter]"));
+    const divisionSelect = root.querySelector<HTMLSelectElement>("[data-gi-division]");
+    const items = Array.from(root.querySelectorAll<HTMLElement>("[data-gi-item]"));
+    const countEl = root.querySelector<HTMLElement>("[data-gi-count]");
+
+    let certFilter = "all";
+    let divFilter = "all";
+
+    const applyFilter = () => {
+      let shown = 0;
+      for (const item of items) {
+        const matchCert = certFilter === "all" || item.dataset.certified === certFilter;
+        const matchDiv = divFilter === "all" || item.dataset.division === divFilter;
+        const visible = matchCert && matchDiv;
+        item.hidden = !visible;
+        if (visible) shown += 1;
+      }
+      if (countEl) {
+        countEl.textContent =
+          lang === "bn"
+            ? `${toBn(shown)}টি পণ্য দেখানো হচ্ছে`
+            : `Showing ${shown} products & crafts`;
+      }
+    };
+
+    for (const btn of buttons) {
+      btn.addEventListener("click", () => {
+        certFilter = btn.dataset.giFilter ?? "all";
+        for (const other of buttons) {
+          other.setAttribute("aria-pressed", other === btn ? "true" : "false");
+        }
+        applyFilter();
+      });
+    }
+
+    divisionSelect?.addEventListener("change", () => {
+      divFilter = divisionSelect.value || "all";
+      applyFilter();
+    });
+  }
+</script>

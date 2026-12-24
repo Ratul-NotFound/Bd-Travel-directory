@@ -1,0 +1,394 @@
+---
+import { BRAND_NAME, SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
+import TrustPageLayout from "../../components/layout/TrustPageLayout.astro";
+import { getContentSource } from "../../lib/content/index.js";
+import { isSupportedLocale, pickText } from "../../lib/i18n.js";
+
+export function getStaticPaths() {
+  return SUPPORTED_LOCALES.map((lang) => ({ params: { lang } }));
+}
+
+const langParam = Astro.params.lang ?? "en";
+const lang: SupportedLocale = isSupportedLocale(langParam) ? langParam : "en";
+const isBangla = lang === "bn";
+
+const source = getContentSource();
+const districts = await source.listDistricts();
+const validDistrictSlugsJson = JSON.stringify(districts.map((d) => d.slug));
+
+const topics = [
+  { value: "general", label: isBangla ? "সাধারণ প্রশ্ন" : "General Question" },
+  { value: "outdated", label: isBangla ? "পুরোনো বা ভুল তথ্য জানান" : "Report Outdated Info" },
+  { value: "tip", label: isBangla ? "স্থানীয় ভ্রমণ পরামর্শ দিন" : "Suggest a Local Tip" },
+  { value: "partnership", label: isBangla ? "বিজ্ঞাপন ও অংশীদারিত্ব" : "Advertising & Partnership" },
+  { value: "privacy", label: isBangla ? "গোপনীয়তা বা তথ্য মুছে ফেলার অনুরোধ" : "Privacy & Data Request" },
+  { value: "press", label: isBangla ? "সংবাদ ও মিডিয়া" : "Press & Media" },
+];
+
+const copy = isBangla
+  ? {
+      title: `যোগাযোগ ও তথ্য সংশোধন`,
+      description: `ভুল রুট বা ভাড়ার তথ্য জানান, স্থানীয় পরামর্শ পাঠান অথবা ${BRAND_NAME}-এর সাথে অংশীদারিত্বের জন্য যোগাযোগ করুন।`,
+      eyebrow: "যোগাযোগ ও সংশোধন",
+      heading: "যোগাযোগ করুন বা তথ্য সংশোধন জানান",
+      lead: "রুট, ভাড়া বা পারমিটের নিয়ম বদলেছে? নিচের ফর্মে জানান। জেলা বা রুট পাতা থেকে এলে বিষয়, জেলা ও রুট আইডি স্বয়ংক্রিয়ভাবে পূরণ হয়।",
+      topicLabel: "বিষয়",
+      districtLabel: "সংশ্লিষ্ট জেলা (ঐচ্ছিক)",
+      districtNone: "নির্দিষ্ট জেলা নেই",
+      routeLabel: "রুট আইডি (ঐচ্ছিক)",
+      routePlaceholder: "যেমন: dhaka-to-sylhet-train",
+      nameLabel: "আপনার নাম",
+      emailLabel: "ইমেইল ঠিকানা",
+      messageLabel: "বার্তা বা সংশোধনের বিবরণ",
+      messagePlaceholder: "যেমন: নতুন ভাড়া, অপারেটর, সময়সূচি বা সূত্রের তথ্য লিখুন…",
+      submitGeneral: "বার্তা পাঠান",
+      submitReport: "সংশোধন রিপোর্ট পাঠান",
+      turnstileNote: "স্প্যাম সুরক্ষার জন্য প্রোডাকশন পরিবেশে Cloudflare Turnstile যাচাইকরণ এখানে সক্রিয় হবে।",
+      successMsg: "ধন্যবাদ! আপনার বার্তাটি আমাদের সম্পাদকীয় ডেস্কে জমা হয়েছে।",
+      staticFallback:
+        "প্রিভিউ মোডে সার্ভার এন্ডপয়েন্ট সংযুক্ত নেই। নিচের আপনার বার্তার সারাংশ কপি করে রাখতে পারেন এবং লাইভ ডিপ্লয়মেন্টের পর আবার পাঠান।",
+      validationError: "অনুগ্রহ করে নাম, বৈধ ইমেইল এবং অন্তত ১০ অক্ষরের বার্তা লিখুন।",
+      outdatedBanner: "আপনি একটি পুরোনো বা পরিবর্তিত তথ্য রিপোর্ট করছেন—এই ফর্মটি /api/report-এ জমা হবে।",
+      endpointLabel: "জমা দেওয়ার ঠিকানা:",
+    }
+  : {
+      title: `Contact & Report Outdated Info`,
+      description: `Reach ${BRAND_NAME} to report outdated routes or fares, suggest a local tip, request privacy assistance, or discuss partnerships.`,
+      eyebrow: "Editorial Desk",
+      heading: "Contact & Corrections",
+      lead: "Spotted a fare change, closed eatery, or permit update? Links from district and route cards automatically pre-fill the topic, district, and route ID below.",
+      topicLabel: "Topic",
+      districtLabel: "District (optional)",
+      districtNone: "Not district-specific",
+      routeLabel: "Route ID (optional)",
+      routePlaceholder: "e.g., dhaka-to-sylhet-train",
+      nameLabel: "Your Name",
+      emailLabel: "Email Address",
+      messageLabel: "Message or Correction Details",
+      messagePlaceholder: "Share the updated fare, operator, schedule, or source link…",
+      submitGeneral: "Send Message",
+      submitReport: "Submit Outdated Report",
+      turnstileNote: "Cloudflare Turnstile bot protection mounts inside this container in production.",
+      successMsg: "Thank you — your submission has been recorded for our editorial desk.",
+      staticFallback:
+        "The live API endpoint is offline in this static preview build. Your form validated cleanly; copy the summary below to save it until production endpoints are enabled.",
+      validationError: "Please enter your name, a valid email address, and a message of at least 10 characters.",
+      outdatedBanner: "Reporting outdated information — this submission routes to /api/report.",
+      endpointLabel: "Submission endpoint:",
+    };
+---
+
+<TrustPageLayout
+  title={copy.title}
+  description={copy.description}
+  lang={lang}
+  slug="/contact"
+  eyebrow={copy.eyebrow}
+  heading={copy.heading}
+  lead={copy.lead}
+>
+  <section
+    class="rounded-lg border border-border-subtle bg-card p-6 shadow-card sm:p-8"
+    data-contact-root
+    data-valid-slugs={validDistrictSlugsJson}
+    data-submit-general={copy.submitGeneral}
+    data-submit-report={copy.submitReport}
+    data-success={copy.successMsg}
+    data-fallback={copy.staticFallback}
+    data-validation={copy.validationError}
+    data-outdated-banner={copy.outdatedBanner}
+  >
+    <p
+      data-outdated-notice
+      hidden
+      class="m-0 mb-5 rounded-md border border-terracotta bg-terracotta-soft px-4 py-3 text-sm font-semibold text-terracotta"
+    >
+      {copy.outdatedBanner}
+    </p>
+
+    <form
+      action="/api/contact"
+      method="POST"
+      data-contact-form
+      novalidate
+      class="flex flex-col gap-5"
+    >
+      <!-- Honeypot spam trap -->
+      <div class="hp-field" aria-hidden="true">
+        <label for="contact-website">Leave this field empty</label>
+        <input
+          id="contact-website"
+          name="website"
+          type="text"
+          tabindex="-1"
+          autocomplete="off"
+        />
+      </div>
+
+      <div class="grid gap-5 sm:grid-cols-2">
+        <div class="flex flex-col gap-1.5">
+          <label for="contact-topic" class="text-sm font-bold text-ink">{copy.topicLabel}</label>
+          <select
+            id="contact-topic"
+            name="topic"
+            class="min-h-[44px] w-full rounded-md border border-border-strong bg-card px-3 text-sm font-medium text-ink"
+          >
+            {topics.map((t) => <option value={t.value}>{t.label}</option>)}
+          </select>
+        </div>
+
+        <div class="flex flex-col gap-1.5">
+          <label for="contact-district" class="text-sm font-bold text-ink">{copy.districtLabel}</label>
+          <select
+            id="contact-district"
+            name="district"
+            class="min-h-[44px] w-full rounded-md border border-border-strong bg-card px-3 text-sm font-medium text-ink"
+          >
+            <option value="">{copy.districtNone}</option>
+            {districts.map((d) => <option value={d.slug}>{pickText(d.name, lang)}</option>)}
+          </select>
+        </div>
+      </div>
+
+      <div class="flex flex-col gap-1.5">
+        <label for="contact-route" class="text-sm font-bold text-ink">{copy.routeLabel}</label>
+        <input
+          id="contact-route"
+          name="route"
+          type="text"
+          placeholder={copy.routePlaceholder}
+          maxlength="120"
+          class="min-h-[44px] w-full rounded-md border border-border-strong bg-card px-3 font-mono text-sm text-ink"
+        />
+      </div>
+
+      <div class="grid gap-5 sm:grid-cols-2">
+        <div class="flex flex-col gap-1.5">
+          <label for="contact-name" class="text-sm font-bold text-ink">{copy.nameLabel}</label>
+          <input
+            id="contact-name"
+            name="name"
+            type="text"
+            required
+            autocomplete="name"
+            maxlength="120"
+            class="min-h-[44px] w-full rounded-md border border-border-strong bg-card px-3 text-sm text-ink"
+          />
+        </div>
+
+        <div class="flex flex-col gap-1.5">
+          <label for="contact-email" class="text-sm font-bold text-ink">{copy.emailLabel}</label>
+          <input
+            id="contact-email"
+            name="email"
+            type="email"
+            required
+            autocomplete="email"
+            maxlength="160"
+            class="min-h-[44px] w-full rounded-md border border-border-strong bg-card px-3 text-sm text-ink"
+          />
+        </div>
+      </div>
+
+      <div class="flex flex-col gap-1.5">
+        <label for="contact-message" class="text-sm font-bold text-ink">{copy.messageLabel}</label>
+        <textarea
+          id="contact-message"
+          name="message"
+          required
+          minlength="10"
+          maxlength="2000"
+          rows="5"
+          placeholder={copy.messagePlaceholder}
+          class="w-full rounded-md border border-border-strong bg-card p-3 text-sm leading-relaxed text-ink"
+        ></textarea>
+      </div>
+
+      <!-- Turnstile integration placeholder hook -->
+      <div
+        data-turnstile-container
+        data-sitekey=""
+        class="rounded-md border border-dashed border-border-strong bg-surface-muted p-4 text-xs text-ink-muted"
+      >
+        {copy.turnstileNote}
+      </div>
+
+      <div class="flex flex-wrap items-center justify-between gap-4 pt-1">
+        <button
+          type="submit"
+          data-submit-btn
+          class="touch-target rounded-md bg-river px-6 py-3 text-sm font-semibold text-on-accent shadow-card hover:bg-river-hover"
+        >
+          {copy.submitGeneral}
+        </button>
+        <p class="type-caption m-0 text-ink-muted">
+          {copy.endpointLabel}{" "}
+          <code data-endpoint-label class="rounded-sm bg-surface-muted px-2 py-0.5 font-mono text-xs text-ink">
+            /api/contact
+          </code>
+        </p>
+      </div>
+    </form>
+
+    <div
+      data-form-feedback
+      role="status"
+      aria-live="polite"
+      hidden
+      class="mt-6 rounded-md border p-4 text-sm"
+    >
+      <p data-feedback-text class="m-0 font-semibold"></p>
+      <pre
+        data-feedback-summary
+        hidden
+        class="m-0 mt-3 overflow-x-auto rounded-sm bg-surface-muted p-3 font-mono text-xs text-ink"
+      ></pre>
+    </div>
+  </section>
+</TrustPageLayout>
+
+<style>
+  .hp-field {
+    position: absolute;
+    left: -9999px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+</style>
+
+<script>
+  const root = document.querySelector<HTMLElement>("[data-contact-root]");
+  if (root) {
+    const form = root.querySelector<HTMLFormElement>("[data-contact-form]");
+    const topicSelect = root.querySelector<HTMLSelectElement>("#contact-topic");
+    const districtSelect = root.querySelector<HTMLSelectElement>("#contact-district");
+    const routeInput = root.querySelector<HTMLInputElement>("#contact-route");
+    const submitBtn = root.querySelector<HTMLButtonElement>("[data-submit-btn]");
+    const endpointLabel = root.querySelector<HTMLElement>("[data-endpoint-label]");
+    const outdatedNotice = root.querySelector<HTMLElement>("[data-outdated-notice]");
+    const feedbackBox = root.querySelector<HTMLElement>("[data-form-feedback]");
+    const feedbackText = root.querySelector<HTMLElement>("[data-feedback-text]");
+    const feedbackSummary = root.querySelector<HTMLElement>("[data-feedback-summary]");
+    const validSlugs = new Set<string>(JSON.parse(root.dataset.validSlugs ?? "[]"));
+
+    const allowedTopics = new Set(["general", "outdated", "tip", "partnership", "privacy", "press"]);
+    const submitGeneral = root.dataset.submitGeneral ?? "Send Message";
+    const submitReport = root.dataset.submitReport ?? "Submit Outdated Report";
+    const successMsg = root.dataset.success ?? "Submitted.";
+    const fallbackMsg = root.dataset.fallback ?? "API unavailable in static preview.";
+    const validationMsg = root.dataset.validation ?? "Please check your inputs.";
+
+    const syncEndpoint = () => {
+      if (!form || !topicSelect) return;
+      const isReport = topicSelect.value === "outdated";
+      const endpoint = isReport ? "/api/report" : "/api/contact";
+      form.action = endpoint;
+      if (endpointLabel) endpointLabel.textContent = endpoint;
+      if (submitBtn) submitBtn.textContent = isReport ? submitReport : submitGeneral;
+      if (outdatedNotice) outdatedNotice.hidden = !isReport;
+    };
+
+    const params = new URLSearchParams(window.location.search);
+    const qTopic = params.get("topic")?.toLowerCase() ?? "";
+    const qDistrict = params.get("district")?.toLowerCase() ?? "";
+    const qRoute = params.get("route") ?? "";
+
+    if (topicSelect && allowedTopics.has(qTopic)) {
+      topicSelect.value = qTopic;
+    }
+    if (districtSelect && validSlugs.has(qDistrict)) {
+      districtSelect.value = qDistrict;
+    }
+    if (routeInput && qRoute) {
+      routeInput.value = qRoute.slice(0, 120);
+    }
+
+    topicSelect?.addEventListener("change", syncEndpoint);
+    syncEndpoint();
+
+    const showFeedback = (tone: "ok" | "warn" | "error", text: string, summary?: string) => {
+      if (!feedbackBox || !feedbackText || !feedbackSummary) return;
+      feedbackBox.hidden = false;
+      feedbackBox.className = "mt-6 rounded-md border p-4 text-sm ";
+      if (tone === "ok") {
+        feedbackBox.className += "border-paddy bg-paddy-soft text-paddy";
+      } else if (tone === "warn") {
+        feedbackBox.className += "border-brass bg-brass-soft text-ink";
+      } else {
+        feedbackBox.className += "border-terracotta bg-terracotta-soft text-terracotta";
+      }
+      feedbackText.textContent = text;
+      if (summary) {
+        feedbackSummary.textContent = summary;
+        feedbackSummary.hidden = false;
+      } else {
+        feedbackSummary.hidden = true;
+      }
+    };
+
+    form?.addEventListener("submit", async (event) => {
+      event.preventDefault();
+      const data = new FormData(form);
+      if (String(data.get("website") ?? "").trim() !== "") {
+        showFeedback("ok", successMsg);
+        form.reset();
+        return;
+      }
+
+      const name = String(data.get("name") ?? "").trim();
+      const email = String(data.get("email") ?? "").trim();
+      const message = String(data.get("message") ?? "").trim();
+      const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+
+      if (!name || !emailOk || message.length < 10) {
+        showFeedback("error", validationMsg);
+        return;
+      }
+
+      const payload = {
+        topic: String(data.get("topic") ?? "general"),
+        district: String(data.get("district") ?? ""),
+        route: String(data.get("route") ?? ""),
+        name,
+        email,
+        message,
+        turnstileToken: String(data.get("cf-turnstile-response") ?? ""),
+      };
+
+      const summary = JSON.stringify(
+        {
+          endpoint: form.action,
+          topic: payload.topic,
+          district: payload.district || undefined,
+          route: payload.route || undefined,
+          name: payload.name,
+          email: payload.email,
+          message: payload.message,
+        },
+        null,
+        2,
+      );
+
+      if (submitBtn) submitBtn.disabled = true;
+      try {
+        const res = await fetch(form.action, {
+          method: "POST",
+          headers: { "Content-Type": "application/json", Accept: "application/json" },
+          body: JSON.stringify(payload),
+        });
+        if (res.ok) {
+          showFeedback("ok", successMsg);
+          form.reset();
+          syncEndpoint();
+        } else {
+          showFeedback("warn", fallbackMsg, summary);
+        }
+      } catch {
+        showFeedback("warn", fallbackMsg, summary);
+      } finally {
+        if (submitBtn) submitBtn.disabled = false;
+      }
+    });
+  }
+</script>

@@ -1,0 +1,614 @@
+---
+import { BRAND_NAME, SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
+import type { District, RouteSummaryMode } from "@64places/schema";
+import Badge from "../../../components/ui/Badge.astro";
+import Breadcrumb from "../../../components/ui/Breadcrumb.astro";
+import Button from "../../../components/ui/Button.astro";
+import Card from "../../../components/ui/Card.astro";
+import { DIVISION_CODES, DIVISION_META } from "../../../data/bangladesh-map-paths.js";
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import { getContentSource } from "../../../lib/content/index.js";
+import { isSupportedLocale, localizedPath, pickText } from "../../../lib/i18n.js";
+import { TRANSPORT_MODE_LABELS, MONTH_OPTIONS, formatLocaleNumber } from "../../../lib/labels.js";
+import { formatMonthsLabel } from "../../../lib/routes.js";
+
+export function getStaticPaths() {
+  return SUPPORTED_LOCALES.map((lang) => ({
+    params: { lang },
+  }));
+}
+
+const langParam = Astro.params.lang ?? "en";
+const lang: SupportedLocale = isSupportedLocale(langParam) ? langParam : "en";
+const isBangla = lang === "bn";
+
+const source = getContentSource();
+const districts = await source.listDistricts();
+const bundles = await Promise.all(districts.map((d) => source.getDistrictBundle(d.slug)));
+
+interface DirectoryRow {
+  district: District;
+  modes: RouteSummaryMode[];
+  routeCount: number;
+  bestMonthsLabel: string;
+}
+
+const rows: DirectoryRow[] = districts.map((district, idx) => {
+  const bundle = bundles[idx];
+  const modeSet = new Set<RouteSummaryMode>();
+  for (const route of bundle?.routes ?? []) {
+    modeSet.add(route.summaryMode);
+    for (const leg of route.legs) {
+      modeSet.add(leg.mode);
+    }
+  }
+  return {
+    district,
+    modes: Array.from(modeSet),
+    routeCount: bundle?.routes.length ?? 0,
+    bestMonthsLabel: district.bestMonths ? formatMonthsLabel(district.bestMonths, lang) : "",
+  };
+});
+
+const flagshipCount = rows.filter((r) => r.district.tier === "flagship").length;
+const transportOptions: RouteSummaryMode[] = ["bus", "train", "air", "launch", "multi"];
+const allValidSlugsJson = JSON.stringify(districts.map((d) => d.slug));
+
+const copy = isBangla
+  ? {
+      title: `বাংলাদেশের সব ৬৪ জেলা — বিভাগ, মাস ও যাতায়াত ফিল্টার | ${BRAND_NAME}`,
+      description:
+        "বিভাগ, ফ্ল্যাগশিপ বা প্রিভিউ ধরন, ভ্রমণের সেরা মাস এবং বাস, ট্রেন, বিমান বা লঞ্চ অনুযায়ী বাংলাদেশের ৬৪টি জেলা খুঁজুন।",
+      eyebrow: "সম্পূর্ণ ডিরেক্টরি",
+      heading: "বাংলাদেশের সব ৬৪ জেলা",
+      lead: `${formatLocaleNumber(districts.length, lang)}টি জেলার মধ্যে ${formatLocaleNumber(flagshipCount, lang)}টি পূর্ণাঙ্গ ফ্ল্যাগশিপ গাইড এবং বাকিগুলো দ্রুত পরিচিতিমূলক প্রিভিউ—প্রতিটি বিভাগ, সেরা মাস ও যাতায়াতের মাধ্যম অনুযায়ী ছেঁকে দেখুন।`,
+      filterDivision: "বিভাগ",
+      filterTier: "গাইডের ধরন",
+      filterMonth: "সেরা ভ্রমণ মাস",
+      filterMode: "যাতায়াতের মাধ্যম",
+      allLabel: "সব",
+      allMonths: "সব মাস",
+      allModes: "সব মাধ্যম",
+      flagshipLabel: "ফ্ল্যাগশিপ",
+      previewLabel: "প্রিভিউ",
+      permitBadge: "পারমিট আবশ্যক",
+      resetFilters: "ফিল্টার রিসেট করুন",
+      openGuide: "গাইড দেখুন",
+      saveTrip: "পরিকল্পনায় রাখুন",
+      savedTrip: "সংরক্ষিত",
+      openPlanner: "ট্রিপ প্ল্যানার খুলুন",
+      distanceSuffix: "কিমি",
+      bestLabel: "সেরা সময়:",
+      routesSoon: "রুট তৈরি হচ্ছে",
+      emptyTitle: "এই ফিল্টারে কোনো জেলা পাওয়া যায়নি",
+      emptyBody: "অন্য বিভাগ, মাস বা যাতায়াতের মাধ্যম বেছে নিন অথবা ফিল্টার রিসেট করুন।",
+      countTemplate: "৬৪টি জেলার মধ্যে {count}টি দেখানো হচ্ছে",
+      capNotice: "একটি ভ্রমণ পরিকল্পনায় সর্বোচ্চ ১২টি জেলা সংরক্ষণ করা যায়।",
+    }
+  : {
+      title: `All 64 Districts of Bangladesh — Directory & Filters | ${BRAND_NAME}`,
+      description:
+        "Browse and filter all 64 districts of Bangladesh by division, flagship or preview tier, best travel month, and Dhaka transport mode.",
+      eyebrow: "Complete Directory",
+      heading: "All 64 Districts of Bangladesh",
+      lead: `Explore ${formatLocaleNumber(flagshipCount, lang)} deep-dive flagship guides and ${formatLocaleNumber(districts.length - flagshipCount, lang)} interactive district previews. Filter by division, tier, best month, and transport mode from Dhaka.`,
+      filterDivision: "Division",
+      filterTier: "Guide Tier",
+      filterMonth: "Best Month",
+      filterMode: "Transport Mode",
+      allLabel: "All",
+      allMonths: "All months",
+      allModes: "All modes",
+      flagshipLabel: "Flagship",
+      previewLabel: "Preview",
+      permitBadge: "Permit Required",
+      resetFilters: "Reset Filters",
+      openGuide: "Open Guide",
+      saveTrip: "Save",
+      savedTrip: "Saved",
+      openPlanner: "Open Trip Planner",
+      distanceSuffix: "km",
+      bestLabel: "Best:",
+      routesSoon: "Routes in progress",
+      emptyTitle: "No districts match these filters",
+      emptyBody: "Try clearing one of the filters to browse more of Bangladesh.",
+      countTemplate: "Showing {count} of 64 districts",
+      capNotice: "You can save up to 12 districts in a trip plan.",
+    };
+---
+
+<BaseLayout
+  title={copy.title}
+  description={copy.description}
+  lang={lang}
+  alternatePaths={{ en: "/en/districts", bn: "/bn/districts" }}
+  canonicalPath={`/${lang}/districts`}
+>
+  <div class="flex flex-col gap-10 pb-16">
+    <header class="directory-hero border-b border-border-subtle">
+      <div class="mx-auto flex max-w-6xl flex-col gap-5 px-4 py-8 sm:px-6 sm:py-12">
+        <Breadcrumb
+          lang={lang}
+          items={[
+            { label: isBangla ? "হোম" : "Home", href: localizedPath(lang, "/") },
+            { label: isBangla ? "জেলাসমূহ" : "Districts" },
+          ]}
+        />
+        <div class="flex flex-wrap items-end justify-between gap-4">
+          <div class="flex max-w-3xl flex-col gap-3">
+            <Badge variant="paddy" class="w-fit">{copy.eyebrow}</Badge>
+            <h1 class="type-display m-0 font-bold text-ink">{copy.heading}</h1>
+            <p class="m-0 text-base leading-relaxed text-ink-secondary sm:text-lg">{copy.lead}</p>
+          </div>
+          <Button href={localizedPath(lang, "/plan")} variant="secondary">
+            <span>{copy.openPlanner}</span>
+            <span
+              data-saved-count-pill
+              class="rounded-full bg-river-soft px-2 py-0.5 text-xs font-bold text-river"
+              hidden
+            >
+              0
+            </span>
+          </Button>
+        </div>
+      </div>
+    </header>
+
+    <div class="mx-auto flex w-full max-w-6xl flex-col gap-6 px-4 sm:px-6">
+      <!-- Progressive Filter Bar -->
+      <section
+        aria-label={isBangla ? "জেলা ফিল্টার" : "Filter districts"}
+        class="flex flex-col gap-5 rounded-lg border border-border-subtle bg-card p-5 shadow-card"
+        data-district-filters
+        data-valid-slugs={allValidSlugsJson}
+        data-lang={lang}
+        data-total={String(rows.length)}
+        data-save-label={copy.saveTrip}
+        data-saved-label={copy.savedTrip}
+        data-cap-notice={copy.capNotice}
+      >
+        <div class="flex flex-col gap-2">
+          <span class="text-xs font-bold uppercase tracking-wide text-ink-muted">
+            {copy.filterDivision}
+          </span>
+          <div class="flex flex-wrap gap-2" role="group" aria-label={copy.filterDivision}>
+            <button
+              type="button"
+              data-filter-division="all"
+              aria-pressed="true"
+              class="filter-chip touch-target rounded-full border border-border-strong bg-river-soft px-3.5 text-sm font-semibold text-river"
+            >
+              {copy.allLabel}
+            </button>
+            {
+              DIVISION_CODES.map((code) => (
+                <button
+                  type="button"
+                  data-filter-division={code}
+                  aria-pressed="false"
+                  class="filter-chip touch-target rounded-full border border-border-subtle bg-card px-3.5 text-sm font-semibold text-ink-secondary hover:border-border-strong hover:text-ink"
+                >
+                  {pickText(DIVISION_META[code].name, lang)}
+                </button>
+              ))
+            }
+          </div>
+        </div>
+
+        <div class="grid gap-4 md:grid-cols-12">
+          <div class="flex flex-col gap-2 md:col-span-5">
+            <span class="text-xs font-bold uppercase tracking-wide text-ink-muted">
+              {copy.filterTier}
+            </span>
+            <div class="flex flex-wrap gap-2" role="group" aria-label={copy.filterTier}>
+              <button
+                type="button"
+                data-filter-tier="all"
+                aria-pressed="true"
+                class="filter-chip touch-target rounded-full border border-border-strong bg-river-soft px-3.5 text-sm font-semibold text-river"
+              >
+                {copy.allLabel}
+              </button>
+              <button
+                type="button"
+                data-filter-tier="flagship"
+                aria-pressed="false"
+                class="filter-chip touch-target rounded-full border border-border-subtle bg-card px-3.5 text-sm font-semibold text-ink-secondary hover:border-border-strong hover:text-ink"
+              >
+                {copy.flagshipLabel} ({formatLocaleNumber(flagshipCount, lang)})
+              </button>
+              <button
+                type="button"
+                data-filter-tier="preview"
+                aria-pressed="false"
+                class="filter-chip touch-target rounded-full border border-border-subtle bg-card px-3.5 text-sm font-semibold text-ink-secondary hover:border-border-strong hover:text-ink"
+              >
+                {copy.previewLabel} ({formatLocaleNumber(rows.length - flagshipCount, lang)})
+              </button>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-2 md:col-span-3">
+            <label
+              for="filter-month"
+              class="text-xs font-bold uppercase tracking-wide text-ink-muted"
+            >
+              {copy.filterMonth}
+            </label>
+            <select
+              id="filter-month"
+              data-filter-month
+              class="min-h-[44px] w-full rounded-md border border-border-strong bg-card px-3 text-sm font-medium text-ink"
+            >
+              <option value="all">{copy.allMonths}</option>
+              {
+                MONTH_OPTIONS.map((month) => (
+                  <option value={String(month.value)}>{pickText(month.full, lang)}</option>
+                ))
+              }
+            </select>
+          </div>
+
+          <div class="flex flex-col gap-2 md:col-span-4">
+            <label
+              for="filter-mode"
+              class="text-xs font-bold uppercase tracking-wide text-ink-muted"
+            >
+              {copy.filterMode}
+            </label>
+            <select
+              id="filter-mode"
+              data-filter-mode
+              class="min-h-[44px] w-full rounded-md border border-border-strong bg-card px-3 text-sm font-medium text-ink"
+            >
+              <option value="all">{copy.allModes}</option>
+              {
+                transportOptions.map((mode) => (
+                  <option value={mode}>{pickText(TRANSPORT_MODE_LABELS[mode], lang)}</option>
+                ))
+              }
+            </select>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-between gap-3 border-t border-border-subtle pt-4">
+          <p
+            data-filter-status
+            aria-live="polite"
+            class="m-0 text-sm font-semibold text-ink"
+          >
+            {copy.countTemplate.replace("{count}", formatLocaleNumber(rows.length, lang))}
+          </p>
+          <button
+            type="button"
+            data-filter-reset
+            class="touch-target rounded-md border border-border-strong bg-card px-4 text-sm font-semibold text-river hover:bg-river-soft"
+          >
+            {copy.resetFilters}
+          </button>
+        </div>
+        <p data-trip-feedback aria-live="polite" class="m-0 text-xs font-semibold text-terracotta" hidden></p>
+      </section>
+
+      <!-- Empty State -->
+      <section
+        data-empty-state
+        hidden
+        class="flex flex-col items-start gap-3 rounded-lg border border-border-subtle bg-card p-8 text-left shadow-card"
+      >
+        <h2 class="m-0 text-xl font-bold text-ink">{copy.emptyTitle}</h2>
+        <p class="m-0 text-sm text-ink-secondary">{copy.emptyBody}</p>
+        <button
+          type="button"
+          data-filter-reset-empty
+          class="touch-target rounded-md bg-river px-4 text-sm font-semibold text-on-accent hover:bg-river-hover"
+        >
+          {copy.resetFilters}
+        </button>
+      </section>
+
+      <!-- 64-District Directory Grid -->
+      <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3" data-district-grid>
+        {
+          rows.map(({ district, modes, bestMonthsLabel }) => {
+            const divMeta = DIVISION_META[district.division];
+            const districtName = pickText(district.name, lang);
+            const href = localizedPath(lang, `/districts/${district.slug}`);
+            const monthsAttr = (district.bestMonths ?? []).join(",");
+            const modesAttr = modes.join(",");
+            return (
+              <div
+                data-district-card
+                data-division={district.division}
+                data-tier={district.tier}
+                data-months={monthsAttr}
+                data-modes={modesAttr}
+                class="flex"
+              >
+                <Card as="article" padding="md" class="flex-1" interactive={false}>
+                  {district.heroMedia && (
+                    <div slot="media" class="aspect-[3/2] w-full bg-surface-muted">
+                      <img
+                        src={district.heroMedia.url}
+                        alt={pickText(district.heroMedia.alt, lang)}
+                        width={district.heroMedia.width ?? 1600}
+                        height={district.heroMedia.height ?? 1067}
+                        loading="lazy"
+                        decoding="async"
+                        class="block h-full w-full object-cover"
+                      />
+                    </div>
+                  )}
+
+                  <div class="flex flex-wrap items-center gap-2">
+                    <Badge variant={divMeta.badgeVariant}>{pickText(divMeta.name, lang)}</Badge>
+                    <Badge variant={district.tier === "flagship" ? "paddy" : "neutral"}>
+                      {district.tier === "flagship" ? copy.flagshipLabel : copy.previewLabel}
+                    </Badge>
+                    {district.foreignVisitorInfo?.permitRequired && (
+                      <Badge variant="terracotta">{copy.permitBadge}</Badge>
+                    )}
+                  </div>
+
+                  <div class="flex items-baseline justify-between gap-2">
+                    <h2 class="m-0 text-xl font-bold text-ink">
+                      <a href={href} class="text-ink no-underline hover:text-river">
+                        {districtName}
+                      </a>
+                    </h2>
+                    <span class="type-caption shrink-0 font-semibold text-ink-muted">
+                      {formatLocaleNumber(district.distanceFromDhakaKm, lang)} {copy.distanceSuffix}
+                    </span>
+                  </div>
+
+                  <p class="m-0 line-clamp-2 text-sm text-ink-secondary">
+                    {district.tagline
+                      ? pickText(district.tagline, lang)
+                      : district.knownFor.map((k) => pickText(k, lang)).join(" · ")}
+                  </p>
+
+                  <div class="mt-auto flex flex-wrap items-center gap-2 pt-1 text-xs text-ink-muted">
+                    {bestMonthsLabel && (
+                      <span>
+                        <strong class="text-ink">{copy.bestLabel}</strong> {bestMonthsLabel}
+                      </span>
+                    )}
+                  </div>
+
+                  {modes.length > 0 ? (
+                    <div class="flex flex-wrap gap-1.5">
+                      {modes.map((mode) => (
+                        <span class="rounded-sm border border-border-subtle bg-surface-muted px-2 py-0.5 text-xs font-medium text-ink-secondary">
+                          {pickText(TRANSPORT_MODE_LABELS[mode], lang)}
+                        </span>
+                      ))}
+                    </div>
+                  ) : (
+                    <span class="text-xs text-ink-muted">{copy.routesSoon}</span>
+                  )}
+
+                  <div slot="footer" class="flex flex-wrap items-center justify-between gap-2">
+                    <a
+                      href={href}
+                      class="touch-target rounded-md px-2 text-sm font-semibold text-river no-underline hover:underline"
+                    >
+                      {copy.openGuide}
+                    </a>
+                    <button
+                      type="button"
+                      data-save-trip={district.slug}
+                      aria-pressed="false"
+                      aria-label={`${copy.saveTrip}: ${districtName}`}
+                      class="save-trip-btn touch-target rounded-md border border-border-subtle bg-card px-3 text-xs font-semibold text-ink hover:border-border-strong hover:bg-card-hover"
+                    >
+                      {copy.saveTrip}
+                    </button>
+                  </div>
+                </Card>
+              </div>
+            );
+          })
+        }
+      </div>
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .directory-hero {
+    background-color: color-mix(in srgb, var(--bg-card) 68%, var(--bg-app));
+  }
+
+  .filter-chip[aria-pressed="true"] {
+    background-color: var(--accent-river-soft);
+    border-color: var(--accent-river);
+    color: var(--accent-river);
+  }
+
+  .save-trip-btn[aria-pressed="true"] {
+    background-color: var(--accent-paddy-soft);
+    border-color: var(--accent-paddy);
+    color: var(--accent-paddy);
+  }
+</style>
+
+<script>
+  import {
+    DEFAULT_MAX_TRIP_ITEMS,
+    SAVED_TRIP_STORAGE_KEY,
+    parseSavedTrip,
+    serializeSavedTrip,
+  } from "../../../lib/trip-plan.js";
+
+  const BANGLA_DIGITS = ["০", "১", "২", "৩", "৪", "৫", "৬", "৭", "৮", "৯"];
+  const toBn = (val: number): string =>
+    String(val).replace(/\d/g, (digit) => BANGLA_DIGITS[Number(digit)] ?? digit);
+
+  const filterRoot = document.querySelector<HTMLElement>("[data-district-filters]");
+  if (filterRoot) {
+    const lang = filterRoot.dataset.lang === "bn" ? "bn" : "en";
+    const total = Number(filterRoot.dataset.total ?? "64");
+    const saveLabel = filterRoot.dataset.saveLabel ?? "Save";
+    const savedLabel = filterRoot.dataset.savedLabel ?? "Saved";
+    const capNotice = filterRoot.dataset.capNotice ?? "Maximum 12 districts.";
+    const validSlugs = new Set<string>(JSON.parse(filterRoot.dataset.validSlugs ?? "[]"));
+
+    const divButtons = Array.from(
+      filterRoot.querySelectorAll<HTMLButtonElement>("[data-filter-division]"),
+    );
+    const tierButtons = Array.from(
+      filterRoot.querySelectorAll<HTMLButtonElement>("[data-filter-tier]"),
+    );
+    const monthSelect = filterRoot.querySelector<HTMLSelectElement>("[data-filter-month]");
+    const modeSelect = filterRoot.querySelector<HTMLSelectElement>("[data-filter-mode]");
+    const statusEl = filterRoot.querySelector<HTMLElement>("[data-filter-status]");
+    const feedbackEl = filterRoot.querySelector<HTMLElement>("[data-trip-feedback]");
+    const resetButtons = [
+      filterRoot.querySelector<HTMLButtonElement>("[data-filter-reset]"),
+      document.querySelector<HTMLButtonElement>("[data-filter-reset-empty]"),
+    ].filter((btn): btn is HTMLButtonElement => Boolean(btn));
+    const emptyState = document.querySelector<HTMLElement>("[data-empty-state]");
+    const grid = document.querySelector<HTMLElement>("[data-district-grid]");
+    const cards = Array.from(document.querySelectorAll<HTMLElement>("[data-district-card]"));
+    const countPill = document.querySelector<HTMLElement>("[data-saved-count-pill]");
+
+    const params = new URLSearchParams(window.location.search);
+    const state = {
+      division: params.get("division") || "all",
+      tier: params.get("tier") || "all",
+      month: params.get("month") || "all",
+      mode: params.get("mode") || "all",
+    };
+
+    const syncUiAndFilter = () => {
+      for (const btn of divButtons) {
+        btn.setAttribute("aria-pressed", btn.dataset.filterDivision === state.division ? "true" : "false");
+      }
+      for (const btn of tierButtons) {
+        btn.setAttribute("aria-pressed", btn.dataset.filterTier === state.tier ? "true" : "false");
+      }
+      if (monthSelect) monthSelect.value = state.month;
+      if (modeSelect) modeSelect.value = state.mode;
+
+      let shown = 0;
+      for (const card of cards) {
+        const matchDiv = state.division === "all" || card.dataset.division === state.division;
+        const matchTier = state.tier === "all" || card.dataset.tier === state.tier;
+        const months = (card.dataset.months ?? "").split(",").filter(Boolean);
+        const matchMonth = state.month === "all" || months.includes(state.month);
+        const modes = (card.dataset.modes ?? "").split(",").filter(Boolean);
+        const matchMode = state.mode === "all" || modes.includes(state.mode);
+        const visible = matchDiv && matchTier && matchMonth && matchMode;
+        card.hidden = !visible;
+        if (visible) shown += 1;
+      }
+
+      if (statusEl) {
+        statusEl.textContent =
+          lang === "bn"
+            ? `${toBn(total)}টি জেলার মধ্যে ${toBn(shown)}টি দেখানো হচ্ছে`
+            : `Showing ${shown} of ${total} districts`;
+      }
+      if (emptyState) emptyState.hidden = shown > 0;
+      if (grid) grid.hidden = shown === 0;
+
+      const nextParams = new URLSearchParams();
+      if (state.division !== "all") nextParams.set("division", state.division);
+      if (state.tier !== "all") nextParams.set("tier", state.tier);
+      if (state.month !== "all") nextParams.set("month", state.month);
+      if (state.mode !== "all") nextParams.set("mode", state.mode);
+      const nextUrl = `${window.location.pathname}${nextParams.toString() ? `?${nextParams.toString()}` : ""}${window.location.hash}`;
+      window.history.replaceState(null, "", nextUrl);
+    };
+
+    for (const btn of divButtons) {
+      btn.addEventListener("click", () => {
+        state.division = btn.dataset.filterDivision ?? "all";
+        syncUiAndFilter();
+      });
+    }
+    for (const btn of tierButtons) {
+      btn.addEventListener("click", () => {
+        state.tier = btn.dataset.filterTier ?? "all";
+        syncUiAndFilter();
+      });
+    }
+    monthSelect?.addEventListener("change", () => {
+      state.month = monthSelect.value || "all";
+      syncUiAndFilter();
+    });
+    modeSelect?.addEventListener("change", () => {
+      state.mode = modeSelect.value || "all";
+      syncUiAndFilter();
+    });
+    for (const btn of resetButtons) {
+      btn.addEventListener("click", () => {
+        state.division = "all";
+        state.tier = "all";
+        state.month = "all";
+        state.mode = "all";
+        syncUiAndFilter();
+      });
+    }
+
+    syncUiAndFilter();
+
+    // Trip saver buttons backed by localStorage
+    const loadSaved = (): string[] => {
+      try {
+        return parseSavedTrip(window.localStorage.getItem(SAVED_TRIP_STORAGE_KEY), validSlugs);
+      } catch {
+        return [];
+      }
+    };
+
+    const persistSaved = (slugs: string[]) => {
+      try {
+        window.localStorage.setItem(SAVED_TRIP_STORAGE_KEY, serializeSavedTrip(slugs));
+      } catch {
+        // Storage unavailable; keep button state for current view.
+      }
+    };
+
+    let savedSlugs = loadSaved();
+    const saveButtons = Array.from(document.querySelectorAll<HTMLButtonElement>("[data-save-trip]"));
+
+    const syncSavedUi = () => {
+      const savedSet = new Set(savedSlugs);
+      for (const btn of saveButtons) {
+        const slug = btn.dataset.saveTrip ?? "";
+        const isSaved = savedSet.has(slug);
+        btn.setAttribute("aria-pressed", isSaved ? "true" : "false");
+        btn.textContent = isSaved ? savedLabel : saveLabel;
+      }
+      if (countPill) {
+        countPill.hidden = savedSlugs.length === 0;
+        countPill.textContent = lang === "bn" ? toBn(savedSlugs.length) : String(savedSlugs.length);
+      }
+    };
+
+    for (const btn of saveButtons) {
+      btn.addEventListener("click", () => {
+        const slug = btn.dataset.saveTrip ?? "";
+        if (!validSlugs.has(slug)) return;
+        if (feedbackEl) feedbackEl.hidden = true;
+
+        if (savedSlugs.includes(slug)) {
+          savedSlugs = savedSlugs.filter((item) => item !== slug);
+        } else if (savedSlugs.length >= DEFAULT_MAX_TRIP_ITEMS) {
+          if (feedbackEl) {
+            feedbackEl.textContent = capNotice;
+            feedbackEl.hidden = false;
+          }
+          return;
+        } else {
+          savedSlugs = [...savedSlugs, slug];
+        }
+        persistSaved(savedSlugs);
+        syncSavedUi();
+      });
+    }
+
+    syncSavedUi();
+  }
+</script>
