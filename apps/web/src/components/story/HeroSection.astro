@@ -268,7 +268,7 @@ const statItems = [
                 hidden={idx !== 0}
                 class="mood-panel group relative"
               >
-                <div class="relative aspect-[16/9] w-full overflow-hidden bg-surface-muted lg:aspect-[24/9] lg:max-h-[340px]">
+                <div class="relative aspect-[16/9] w-full overflow-hidden bg-surface-muted lg:aspect-[24/9] lg:max-h-[300px]">
                   {item.district.heroMedia && (
                     <img
                       src={item.district.heroMedia.url}
@@ -313,7 +313,7 @@ const statItems = [
                 </div>
 
                 <!-- Overlapping Curatorial Inset Plate (Breaks Rectangular Container Grid) -->
-                <div class="relative z-10 flex flex-col justify-between gap-6 border-t-2 border-terracotta bg-app pt-5 pb-8 lg:-mt-16 lg:mr-12 lg:max-w-3xl lg:flex-row lg:items-end lg:border lg:border-border-subtle lg:border-t-2 lg:border-t-terracotta lg:px-7 lg:py-6">
+                <div class="relative z-10 flex flex-col justify-between gap-5 border-t-2 border-terracotta bg-app pt-4 pb-6 lg:-mt-14 lg:mr-12 lg:max-w-3xl lg:flex-row lg:items-end lg:border lg:border-border-subtle lg:border-t-2 lg:border-t-terracotta lg:px-6 lg:py-5">
                   <div class="flex flex-col gap-2">
                     <p class="m-0 text-sm leading-relaxed text-ink-secondary sm:text-base">
                       {copy.intro}

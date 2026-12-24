@@ -242,7 +242,11 @@ const routeArcs = dhakaShape
   aria-labelledby="bd-map-heading"
   class="w-full border-y border-border-atlas bg-atlas py-14 text-atlas-ink sm:py-20 lg:py-24"
 >
-  <div class="mx-auto flex w-full max-w-[90rem] flex-col gap-10 px-4 sm:px-6 lg:px-10">
+  <bangladesh-district-map
+    data-default-slug={defaultShape.slug}
+    data-cta-prefix={copy.ctaPrefix}
+    class="mx-auto flex w-full max-w-[90rem] flex-col gap-10 px-4 sm:px-6 lg:px-10"
+  >
     <!-- Full-Width Dark-Room Header Strip -->
     <div class="flex flex-col justify-between gap-6 border-b border-border-atlas pb-8 lg:flex-row lg:items-end">
       <div class="flex max-w-2xl flex-col gap-3">
@@ -317,13 +321,8 @@ const routeArcs = dhakaShape
       </div>
     </div>
 
-    <bangladesh-district-map
-      data-default-slug={defaultShape.slug}
-      data-cta-prefix={copy.ctaPrefix}
-      class="flex flex-col gap-10"
-    >
-      <!-- Sticky Atlas Stage (Left 7 Cols) + Scrollytelling Dispatches & Dossier (Right 5 Cols) -->
-      <div class="grid gap-8 lg:grid-cols-12 lg:items-start lg:gap-10">
+    <!-- Sticky Atlas Stage (Left 7 Cols) + Scrollytelling Dispatches & Dossier (Right 5 Cols) -->
+    <div class="grid gap-8 lg:grid-cols-12 lg:items-start lg:gap-10">
         <!-- Sticky Pinned SVG Atlas Table -->
         <div class="relative flex flex-col gap-4 lg:sticky lg:top-20 lg:col-span-7">
           <div class="flex items-center justify-between font-mono text-[10px] uppercase tracking-[0.2em] text-atlas-muted">
@@ -749,8 +748,7 @@ const routeArcs = dhakaShape
         data-district-payload
         set:html={JSON.stringify(clientPayload).replace(/</g, "\\u003c")}
       />
-    </bangladesh-district-map>
-  </div>
+  </bangladesh-district-map>
 </section>
 
 <script>
