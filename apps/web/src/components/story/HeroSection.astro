@@ -90,7 +90,7 @@ const copy = isBangla
       kicker: `বাংলাদেশ ভ্রমণ নির্দেশিকা · ${formatNum(stats.districts)} জেলা`,
       heading: "নদী, পাহাড়, ঐতিহ্য ও স্বাদের দেশ",
       intro:
-        "ঢাকা থেকে ধাপে ধাপে যাতায়াত, আঞ্চলিক খাবার, জিআই পণ্য ও ভ্রমণ প্রস্তুতি—সব তথ্য এক জায়গায়।",
+        "ঢাকা থেকে রুট, আঞ্চলিক খাবার ও ঐতিহ্য—সব ৬৪ জেলা এক মানচিত্রে।",
       searchPlaceholder: "জেলা, খাবার বা দর্শনীয় স্থান খুঁজুন (যেমন: সিলেট, কাচ্চি)...",
       searchButton: "খুঁজুন",
       searchLabel: "বাংলাদেশের জেলা বা খাবার খুঁজুন",
@@ -104,7 +104,7 @@ const copy = isBangla
       kicker: `Discover Bangladesh · ${formatNum(stats.districts)} Districts`,
       heading: "Where Rivers Meet Hills, Heritage & Flavor",
       intro:
-        "Verified multi-leg routes from Dhaka, regional kitchens, GI crafts, and practical visitor guides across every corner of the delta.",
+        "Verified routes from Dhaka, regional dishes, and heritage across all 64 districts.",
       searchPlaceholder: "Search districts, dishes, or landmarks...",
       searchButton: "Explore",
       searchLabel: "Search Bangladesh districts, foods, or heritage",
@@ -118,8 +118,8 @@ const copy = isBangla
 
 <section aria-labelledby="hero-heading" class="relative flex min-h-[88dvh] w-full items-end overflow-hidden bg-[#0F1418] text-white">
   <hero-cinematic-stage class="relative flex min-h-[88dvh] w-full flex-col justify-end">
-    <!-- Full-Bleed Crossfading Photography Backdrops -->
-    <div aria-hidden="true" class="pointer-events-none absolute inset-0">
+    <!-- Full-Bleed Crossfading Photography Backdrops with Scroll Parallax -->
+    <div aria-hidden="true" class="hero-backdrop-layer pointer-events-none absolute inset-0">
       {
         activeScenes.map((scene, idx) => (
           <img
@@ -339,9 +339,30 @@ const copy = isBangla
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
   }
 
+  @supports (animation-timeline: scroll()) {
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes heroScrollDepth {
+        from {
+          transform: translate3d(0, 0, 0);
+        }
+        to {
+          transform: translate3d(0, 12%, 0);
+        }
+      }
+
+      .hero-backdrop-layer {
+        animation: heroScrollDepth linear both;
+        animation-timeline: scroll(root block);
+        animation-range: 0px 850px;
+      }
+    }
+  }
+
   @media (prefers-reduced-motion: reduce) {
     .hero-backdrop-img,
+    .hero-backdrop-layer,
     .scene-thumb {
+      animation: none !important;
       transition: none !important;
       transform: none !important;
     }
