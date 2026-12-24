@@ -6,6 +6,11 @@ export default {
     extend: {
       colors: {
         app: "var(--bg-app)",
+        atlas: "var(--bg-atlas)",
+        "atlas-card": "var(--bg-atlas-card)",
+        "atlas-ink": "var(--text-atlas)",
+        "atlas-muted": "var(--text-atlas-muted)",
+        "border-atlas": "var(--border-atlas)",
         card: "var(--bg-card)",
         "card-hover": "var(--bg-card-hover)",
         "surface-muted": "var(--bg-surface-muted)",

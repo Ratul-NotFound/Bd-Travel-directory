@@ -34,86 +34,126 @@ const trustLinks = [
   { href: localizedPath(lang, "/styleguide"), label: { en: "Design Styleguide", bn: "ডিজাইন স্টাইলগাইড" } },
 ] as const;
 
-const footerTagline = isBangla
-  ? "বাংলাদেশের ৬৪ জেলার দ্বিভাষিক ভ্রমণ, ঐতিহ্য, জিআই পণ্য ও পথনির্দেশিকা।"
-  : "A bilingual travel and heritage platform covering all 64 districts of Bangladesh.";
+const colophonLead = isBangla
+  ? "বাংলাদেশের সব ৬৪ জেলার ইতিহাস, নদ-নদী, রুট, আঞ্চলিক খাবার ও কারুশিল্পের দ্বিভাষিক প্রামাণ্য আর্কাইভ।"
+  : "Bilingual cartography and living cultural archive across all 64 districts of Bangladesh.";
 
 const editorialNote = isBangla
-  ? "রুট ও ভাড়া নিয়মিত যাচাই করা হয়; জরুরি সহায়তার জন্য জাতীয় হেল্পলাইন ৯৯৯।"
-  : "Routes and fares are verified against official sources; dial 999 for emergency help in Bangladesh.";
+  ? "রুট ও ভাড়া সরকারি ও স্থানীয় সূত্রের সাথে মিলিয়ে যাচাই করা হয়।"
+  : "Routes, fares, and permits verified against official field sources.";
+
+const emergencyLabel = isBangla ? "জরুরি সহায়তা" : "NATIONAL EMERGENCY";
+const emergencyNumber = isBangla ? "৯৯৯" : "999";
+const coordinatesText = isBangla
+  ? "২০°৩৪′উ–২৬°৩৮′উ · ৮৮°০১′পূ–৯২°৪১′পূ"
+  : "20°34′N–26°38′N · 88°01′E–92°41′E";
+const headlineMain = isBangla ? "ব-দ্বীপের ৬৪টি অধ্যায়" : "SIXTY-FOUR CHAPTERS";
+const currentYear = new Date().getFullYear();
 ---
 
-<footer class="mt-16 border-t border-border-subtle bg-card">
-  <div class="mx-auto grid max-w-6xl gap-10 px-4 py-12 sm:px-6 lg:grid-cols-12">
-    <div class="flex flex-col gap-3 lg:col-span-5">
-      <a
-        href={localizedPath(lang, "/")}
-        class="touch-target w-fit justify-start gap-2 rounded-md px-1 text-ink no-underline hover:text-river"
-      >
-        <span
-          aria-hidden="true"
-          class="inline-flex h-8 w-8 items-center justify-center rounded-md bg-river text-xs font-extrabold tracking-tight text-on-accent"
-        >
-          64
-        </span>
-        <span class="font-display text-lg font-bold tracking-tight">{BRAND_NAME}</span>
-      </a>
-      <p class="m-0 max-w-md text-sm text-ink-secondary">{footerTagline}</p>
-      <p class="m-0 max-w-md text-xs text-ink-muted">{editorialNote}</p>
-    </div>
-
-    <div class="flex flex-col gap-2 lg:col-span-3">
-      <h2 class="m-0 px-2 text-sm font-bold uppercase tracking-wider text-ink">
-        {isBangla ? "ঘুরে দেখুন" : "Explore"}
-      </h2>
-      <ul class="m-0 grid list-none gap-0.5 p-0">
-        {
-          exploreLinks.map((item) => (
-            <li>
-              <a
-                href={item.href}
-                class="touch-target w-full justify-start rounded-md px-2 text-sm text-ink-secondary no-underline hover:bg-card-hover hover:text-river"
-              >
-                {pickText(item.label, lang)}
-              </a>
-            </li>
-          ))
-        }
-      </ul>
-    </div>
-
-    <div class="flex flex-col gap-2 lg:col-span-4">
-      <h2 class="m-0 px-2 text-sm font-bold uppercase tracking-wider text-ink">
-        {isBangla ? "স্বচ্ছতা ও সহায়তা" : "Trust & Info"}
-      </h2>
-      <ul class="m-0 grid list-none grid-cols-1 gap-0.5 p-0 sm:grid-cols-2 lg:grid-cols-1">
-        {
-          trustLinks.map((item) => (
-            <li>
-              <a
-                href={item.href}
-                class="touch-target w-full justify-start rounded-md px-2 text-sm text-ink-secondary no-underline hover:bg-card-hover hover:text-river"
-              >
-                {pickText(item.label, lang)}
-              </a>
-            </li>
-          ))
-        }
-      </ul>
-    </div>
-  </div>
-
-  <div class="border-t border-border-subtle bg-surface-muted">
+<footer
+  class="border-t bg-atlas text-[var(--text-atlas)]"
+  style="border-color: var(--border-atlas);"
+>
+  <div class="mx-auto flex max-w-[90rem] flex-col gap-10 px-4 py-14 sm:px-6 lg:px-10 lg:py-20">
+    <!-- Oversized Monumental Editorial Title Band -->
     <div
-      class="mx-auto flex max-w-6xl flex-col gap-2 px-4 py-4 text-xs text-ink-secondary sm:flex-row sm:items-center sm:justify-between sm:px-6"
+      class="flex flex-col gap-6 border-b pb-10"
+      style="border-color: var(--border-atlas);"
     >
-      <p class="m-0">
-        <strong class="font-semibold text-ink">{BRAND_NAME}</strong> —{" "}
-        {isBangla ? "সর্বস্বত্ব সংরক্ষিত" : "Bilingual Bangladesh Heritage & Travel Guide"}
-      </p>
-      <p class="m-0 text-ink-muted">
-        {isBangla ? "ইংরেজি ও বাংলা সংস্করণ" : "English & বাংলা Editions"}
-      </p>
+      <div class="flex flex-wrap items-center justify-between gap-4 font-mono text-xs uppercase tracking-[0.2em]" style="color: var(--text-atlas-muted);">
+        <span>{BRAND_NAME} · COLOPHON</span>
+        <span>{coordinatesText}</span>
+      </div>
+
+      <div class="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
+        <p class="m-0 font-display text-4xl font-bold leading-[0.95] tracking-tight sm:text-6xl lg:text-7xl">
+          {headlineMain}
+        </p>
+        <p class="m-0 max-w-md text-sm leading-relaxed sm:text-base" style="color: var(--text-atlas-muted);">
+          {colophonLead}
+        </p>
+      </div>
+    </div>
+
+    <!-- Asymmetric Two-Ledger Architectural Index -->
+    <div class="grid gap-10 lg:grid-cols-12">
+      <div class="flex flex-col gap-3 lg:col-span-6">
+        <h2
+          class="m-0 font-mono text-xs font-semibold uppercase tracking-[0.2em]"
+          style="color: var(--text-atlas-muted);"
+        >
+          {isBangla ? "০১ / মানচিত্র ও অধ্যায়সমূহ" : "01 / ATLAS & CHAPTERS"}
+        </h2>
+        <ul
+          class="m-0 grid list-none grid-cols-1 divide-y border-t border-b p-0 sm:grid-cols-2 sm:gap-x-6"
+          style="border-color: var(--border-atlas); --tw-divide-opacity: 1;"
+        >
+          {
+            exploreLinks.map((item) => (
+              <li style="border-color: var(--border-atlas);">
+                <a
+                  href={item.href}
+                  class="touch-target w-full justify-between px-1 text-sm font-medium text-[var(--text-atlas)] no-underline transition-opacity hover:opacity-75"
+                >
+                  <span>{pickText(item.label, lang)}</span>
+                  <span aria-hidden="true" class="font-mono text-xs opacity-60">
+                    ↗
+                  </span>
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+
+      <div class="flex flex-col gap-3 lg:col-span-6">
+        <h2
+          class="m-0 font-mono text-xs font-semibold uppercase tracking-[0.2em]"
+          style="color: var(--text-atlas-muted);"
+        >
+          {isBangla ? "০২ / স্বচ্ছতা ও নীতিনির্দেশিকা" : "02 / EDITORIAL & TRUST"}
+        </h2>
+        <ul
+          class="m-0 grid list-none grid-cols-1 divide-y border-t border-b p-0 sm:grid-cols-2 sm:gap-x-6"
+          style="border-color: var(--border-atlas);"
+        >
+          {
+            trustLinks.map((item) => (
+              <li style="border-color: var(--border-atlas);">
+                <a
+                  href={item.href}
+                  class="touch-target w-full justify-between px-1 text-sm font-medium text-[var(--text-atlas)] no-underline transition-opacity hover:opacity-75"
+                >
+                  <span>{pickText(item.label, lang)}</span>
+                  <span aria-hidden="true" class="font-mono text-xs opacity-60">
+                    ↗
+                  </span>
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+    </div>
+
+    <!-- Bottom Colophon Line -->
+    <div
+      class="flex flex-wrap items-center justify-between gap-4 border-t pt-6 text-xs"
+      style="border-color: var(--border-atlas); color: var(--text-atlas-muted);"
+    >
+      <div class="flex flex-wrap items-center gap-3">
+        <span>© {currentYear} {BRAND_NAME}</span>
+        <span aria-hidden="true">·</span>
+        <span>{editorialNote}</span>
+      </div>
+      <div
+        class="inline-flex items-center gap-2 rounded-full border px-3 py-1.5 font-mono text-xs font-semibold text-[var(--text-atlas)]"
+        style="border-color: var(--border-atlas); background-color: var(--bg-atlas-card);"
+      >
+        <span style="color: var(--text-atlas-muted);">{emergencyLabel}</span>
+        <span class="text-sm font-bold text-white">{emergencyNumber}</span>
+      </div>
     </div>
   </div>
 </footer>
