@@ -300,9 +300,13 @@ const kindFilters = [
     results: PagefindSearchHit[];
   }
 
+  interface PagefindSearchOptions {
+    filters?: Record<string, string | string[]>;
+  }
+
   interface PagefindModule {
     init?: () => Promise<void>;
-    search: (query: string) => Promise<PagefindSearchResponse>;
+    search: (query: string, options?: PagefindSearchOptions) => Promise<PagefindSearchResponse>;
   }
 
   const BANGLA_DIGITS = ["০", "১", "২", "৩", "৪", "৫", "৬", "৭", "৮", "৯"];
@@ -414,19 +418,14 @@ const kindFilters = [
         return;
       }
 
-      const filtered =
-        activeKind === "all"
-          ? loadedItems
-          : loadedItems.filter((item) => inferKind(item) === activeKind);
-
-      if (filtered.length === 0) {
+      if (loadedItems.length === 0) {
         setStatus(emptyMsg);
         return;
       }
 
-      setStatus(countTemplate.replace("{count}", formatNum(filtered.length, lang)));
+      setStatus(countTemplate.replace("{count}", formatNum(loadedItems.length, lang)));
 
-      for (const item of filtered) {
+      for (const item of loadedItems) {
         const li = document.createElement("li");
         const link = document.createElement("a");
         link.className = "search-result-card";
@@ -486,7 +485,8 @@ const kindFilters = [
       setStatus(loadingMsg);
       try {
         const pf = await loadPagefind();
-        const response = await pf.search(query);
+        const options = activeKind !== "all" ? { filters: { kind: activeKind } } : undefined;
+        const response = await pf.search(query, options);
         const items = await Promise.all(response.results.slice(0, 30).map((hit) => hit.data()));
         if (currentSeq !== searchSeq) return;
         loadedItems = items;
@@ -505,7 +505,7 @@ const kindFilters = [
         for (const other of filterBtns) {
           other.setAttribute("aria-pressed", other === btn ? "true" : "false");
         }
-        renderResults();
+        void runSearch(input?.value ?? "");
       });
     }
 

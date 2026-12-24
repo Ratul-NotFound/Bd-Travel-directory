@@ -71,7 +71,19 @@ self.addEventListener("fetch", (event) => {
           if (cached) {
             return cached;
           }
-          const fallbackUrl = url.pathname.startsWith("/bn") ? "/bn/offline/" : "/en/offline/";
+          if (url.pathname !== "/") {
+            const altPathname = url.pathname.endsWith("/")
+              ? url.pathname.slice(0, -1)
+              : `${url.pathname}/`;
+            const altUrl = new URL(request.url);
+            altUrl.pathname = altPathname;
+            const cachedAlt = await caches.match(altUrl.href);
+            if (cachedAlt) {
+              return cachedAlt;
+            }
+          }
+          const isBangla = url.pathname === "/bn" || url.pathname.startsWith("/bn/");
+          const fallbackUrl = isBangla ? "/bn/offline/" : "/en/offline/";
           const offlineResponse = await caches.match(fallbackUrl);
           return offlineResponse || new Response("Offline", { status: 503, statusText: "Offline" });
         }),
