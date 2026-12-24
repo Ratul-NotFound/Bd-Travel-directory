@@ -7,12 +7,19 @@
   color-scheme: light;
 
   /* Core semantic surfaces (Warm Muslin Cream) */
-  --bg-app: hsl(40 33% 96%);
-  --bg-card: hsl(42 40% 99%);
+  --bg-app: hsl(40 35% 96%);
+  --bg-card: hsl(42 44% 99%);
   --bg-card-hover: hsl(40 28% 93%);
   --bg-surface-muted: hsl(39 24% 91%);
-  --bg-glass: hsl(40 33% 96% / 0.84);
-  --bg-glass-fallback: hsl(40 33% 96%);
+  --bg-glass: hsl(40 35% 96% / 0.86);
+  --bg-glass-fallback: hsl(40 35% 96%);
+
+  /* Dark-Room Cartographer Atlas surface (used in both light & dark themes for high contrast) */
+  --bg-atlas: hsl(196 34% 8%);
+  --bg-atlas-card: hsl(196 28% 12%);
+  --border-atlas: hsl(196 20% 22%);
+  --text-atlas: hsl(42 36% 95%);
+  --text-atlas-muted: hsl(40 16% 74%);
 
   /* Ink & typography colors (Monsoon Ink) */
   --text-primary: hsl(204 28% 14%);
@@ -86,42 +93,42 @@
 [data-theme="dark"] {
   color-scheme: dark;
 
-  /* Core semantic surfaces (Deep Monsoon Ink — never pure #000) */
-  --bg-app: hsl(204 26% 8%);
-  --bg-card: hsl(204 24% 12%);
-  --bg-card-hover: hsl(204 22% 16%);
-  --bg-surface-muted: hsl(204 22% 15%);
-  --bg-glass: hsl(204 26% 10% / 0.84);
-  --bg-glass-fallback: hsl(204 26% 10%);
+  /* Core semantic surfaces (Warm Obsidian & Lantern Brass — never cold SaaS slate) */
+  --bg-app: hsl(30 14% 7%);
+  --bg-card: hsl(30 12% 11%);
+  --bg-card-hover: hsl(30 12% 15%);
+  --bg-surface-muted: hsl(30 11% 14%);
+  --bg-glass: hsl(30 14% 9% / 0.86);
+  --bg-glass-fallback: hsl(30 14% 9%);
 
   /* Ink & typography colors */
-  --text-primary: hsl(42 32% 94%);
+  --text-primary: hsl(42 34% 94%);
   --text-secondary: hsl(38 16% 74%);
   --text-muted: hsl(38 12% 62%);
-  --text-on-accent: hsl(204 28% 10%);
+  --text-on-accent: hsl(30 16% 8%);
 
-  /* Delta Editorial accents tuned for dark elevation contrast */
-  --accent-river: hsl(185 62% 58%);
-  --accent-river-hover: hsl(185 66% 66%);
-  --accent-river-soft: hsl(188 42% 18%);
+  /* Delta Editorial accents tuned for warm obsidian contrast */
+  --accent-river: hsl(178 58% 54%);
+  --accent-river-hover: hsl(178 62% 62%);
+  --accent-river-soft: hsl(180 34% 16%);
 
   --accent-paddy: hsl(142 46% 58%);
-  --accent-paddy-soft: hsl(142 32% 18%);
+  --accent-paddy-soft: hsl(142 30% 16%);
 
-  --accent-terracotta: hsl(18 76% 66%);
-  --accent-terracotta-hover: hsl(18 80% 72%);
-  --accent-terracotta-soft: hsl(16 40% 20%);
+  --accent-terracotta: hsl(18 78% 66%);
+  --accent-terracotta-hover: hsl(18 82% 72%);
+  --accent-terracotta-soft: hsl(16 36% 18%);
 
-  --accent-brass: hsl(42 82% 64%);
-  --accent-brass-fill: hsl(42 78% 58%);
-  --accent-brass-soft: hsl(40 42% 20%);
+  --accent-brass: hsl(42 84% 64%);
+  --accent-brass-fill: hsl(42 80% 58%);
+  --accent-brass-soft: hsl(40 38% 18%);
 
   /* Borders & focus */
-  --border-subtle: hsl(204 18% 22%);
-  --border-strong: hsl(204 16% 36%);
-  --focus-ring: hsl(185 78% 64%);
+  --border-subtle: hsl(30 12% 20%);
+  --border-strong: hsl(32 14% 34%);
+  --focus-ring: hsl(42 84% 64%);
 
   /* Elevation */
-  --shadow-card: 0 2px 12px hsl(204 40% 2% / 0.36);
-  --shadow-card-hover: 0 12px 28px hsl(204 40% 2% / 0.5);
+  --shadow-card: 0 2px 14px hsl(30 30% 2% / 0.42);
+  --shadow-card-hover: 0 14px 32px hsl(30 30% 2% / 0.56);
 }

@@ -84,9 +84,8 @@ const skipLabel = isBangla ? "মূল অংশে যান" : "Skip to main 
       (() => {
         try {
           const saved = window.localStorage.getItem("64places-theme");
-          const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-          const theme =
-            saved === "dark" || saved === "light" ? saved : prefersDark ? "dark" : "light";
+          // Default to Warm Muslin Editorial light mode unless user explicitly toggled dark.
+          const theme = saved === "dark" ? "dark" : "light";
           document.documentElement.dataset.theme = theme;
         } catch {
           // Storage may be blocked in strict privacy modes; keep light default.

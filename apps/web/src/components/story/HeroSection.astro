@@ -1,6 +1,7 @@
 ---
 import type { SupportedLocale } from "@64places/config";
-import type { District } from "@64places/schema";
+import type { District, Product } from "@64places/schema";
+import { DIVISION_META } from "../../data/bangladesh-map-paths.js";
 import { localizedPath, pickText, toBanglaDigits } from "../../lib/i18n.js";
 import Badge from "../ui/Badge.astro";
 import Button from "../ui/Button.astro";
@@ -18,46 +19,137 @@ export interface Props {
   lang: SupportedLocale;
   stats: HeroStats;
   showcaseDistricts: District[];
+  giProducts?: Product[];
 }
 
-const { lang, stats, showcaseDistricts } = Astro.props;
+const { lang, stats, showcaseDistricts, giProducts = [] } = Astro.props;
 const isBangla = lang === "bn";
 
 const formatNum = (value: number): string =>
   isBangla ? toBanglaDigits(value) : value.toLocaleString("en-US");
 
+const formatCoords = (lat: number, lng: number): string => {
+  const latStr = lat.toFixed(2);
+  const lngStr = lng.toFixed(2);
+  return isBangla
+    ? `${toBanglaDigits(latStr)}°উ · ${toBanglaDigits(lngStr)}°পূ`
+    : `${latStr}°N · ${lngStr}°E`;
+};
+
+interface MoodDef {
+  slug: string;
+  code: string;
+  moodLabel: { en: string; bn: string };
+  terrainNote: { en: string; bn: string };
+}
+
+const MOOD_DEFS: MoodDef[] = [
+  {
+    slug: "sylhet",
+    code: "01",
+    moodLabel: { en: "Haor & Tea", bn: "হাওর ও চা" },
+    terrainNote: { en: "Swamp forests & terraced valleys", bn: "জলারবন ও সবুজ চা বাগান" },
+  },
+  {
+    slug: "coxs-bazar",
+    code: "02",
+    moodLabel: { en: "Sea & Coral", bn: "সমুদ্র ও প্রবাল" },
+    terrainNote: { en: "120 km coastline & island ferry", bn: "দীর্ঘতম সৈকত ও প্রবাল দ্বীপ" },
+  },
+  {
+    slug: "bandarban",
+    code: "03",
+    moodLabel: { en: "Misty Hills", bn: "মেঘলা পাহাড়" },
+    terrainNote: { en: "Cloud peaks & indigenous trails", bn: "নীলগিরি চূড়া ও পাহাড়ি পথ" },
+  },
+  {
+    slug: "bogura",
+    code: "04",
+    moodLabel: { en: "Terracotta", bn: "প্রাচীন পোড়ামাটি" },
+    terrainNote: { en: "3rd-century citadel & GI sweets", bn: "মহাস্থানগড় ও বিখ্যাত দই" },
+  },
+  {
+    slug: "khulna",
+    code: "05",
+    moodLabel: { en: "Mangrove Wild", bn: "সুন্দরবন" },
+    terrainNote: { en: "UNESCO tidal waterways", bn: "ইউনেস্কো ম্যানগ্রোভ ও জলপথ" },
+  },
+];
+
+const bySlug = new Map(showcaseDistricts.map((d) => [d.slug, d]));
+const moodCards = MOOD_DEFS.map((m) => {
+  const district = bySlug.get(m.slug);
+  return district ? { ...m, district } : null;
+}).filter((item): item is MoodDef & { district: District } => Boolean(item));
+
+const activeMoodCards =
+  moodCards.length > 0
+    ? moodCards
+    : showcaseDistricts.slice(0, 5).map((district, idx) => ({
+        slug: district.slug,
+        code: `0${idx + 1}`,
+        moodLabel: district.name,
+        terrainNote: district.tagline ?? district.name,
+        district,
+      }));
+
+const defaultMarqueeItems = [
+  { label: isBangla ? "ঢাকাই জামদানি" : "Dhakai Jamdani", slug: "dhaka" },
+  { label: isBangla ? "বগুড়ার দই" : "Bogurar Doi", slug: "bogura" },
+  { label: isBangla ? "সিলেটের শীতলপাটি" : "Sylhet Shital Pati", slug: "sylhet" },
+  { label: isBangla ? "সুন্দরবনের মধু" : "Sundarbans Honey", slug: "khulna" },
+  { label: isBangla ? "চাঁদপুরের ইলিশ" : "Chandpur Hilsa", slug: "chandpur" },
+  { label: isBangla ? "টাঙ্গাইল তাঁত" : "Tangail Tant Saree", slug: "tangail" },
+  { label: isBangla ? "কুমিল্লার রসমালাই" : "Cumilla Rasmalai", slug: "comilla" },
+  { label: isBangla ? "ফজলি আম" : "Rajshahi Mango", slug: "rajshahi" },
+];
+
+const marqueeItems =
+  giProducts.length >= 4
+    ? giProducts.slice(0, 10).map((p) => ({
+        label: pickText(p.name, lang),
+        slug: p.districtSlug,
+      }))
+    : defaultMarqueeItems;
+
 const copy = isBangla
   ? {
-      eyebrow: "বাংলাদেশ · ৬৪ জেলা · দ্বিভাষিক নির্দেশিকা",
-      heading: "নদীমাতৃক বাংলার ৬৪ জেলার গল্প",
+      edition: "মনোগ্রাফ সংস্করণ ০১ · বাংলাদেশ ৬৪ জেলা",
+      headingLead: "ব-দ্বীপের",
+      headingAccent: "৬৪টি গল্প",
       intro:
-        "বাংলা ও ইংরেজিতে বাংলাদেশের প্রতিটি জেলার যাচাইকৃত বহু-ধাপের রুট, ঐতিহ্যবাহী খাবার, সরকারি জিআই কারুশিল্প ও ঐতিহাসিক স্থাপনা—দ্রুত মোবাইল পাঠের জন্য নির্মিত।",
-      ctaMap: "মানচিত্রে ৬৪ জেলা দেখুন",
-      ctaDistricts: "সব জেলার তালিকা",
+        "ঢাকা থেকে ধাপে ধাপে যাতায়াত, আঞ্চলিক খাবার, সরকারি জিআই কারুশিল্প ও ঐতিহ্য—দেশি ও বিদেশি ভ্রমণকারীদের জন্য দ্বিভাষিক জীবন্ত মানচিত্র।",
+      ctaAtlas: "মানচিত্র খুলুন",
+      ctaDistricts: "সব ৬৪ জেলা",
       ctaPlan: "ভ্রমণ পরিকল্পনা",
+      moodPrompt: "আপনার ভ্রমণের মেজাজ বেছে নিন",
+      openGuide: "পূর্ণ গাইড পড়ুন",
+      fromDhaka: "ঢাকা থেকে",
+      km: "কিমি",
       statDistricts: "টি জেলা",
       statDivisions: "টি বিভাগ",
-      statGi: "টি জিআই পণ্য",
-      statUnesco: "টি ইউনেস্কো সাইট",
-      flagshipLabel: "ফ্ল্যাগশিপ গাইড",
-      distanceSuffix: "কিমি",
-      showcaseAria: "বাংলাদেশের নির্বাচিত ফ্ল্যাগশিপ জেলাসমূহ",
+      statGi: "টি জিআই স্বাদ",
+      statUnesco: "টি ইউনেস্কো",
+      marqueeLabel: "স্বীকৃত জিআই ও ঐতিহ্যবাহী সম্ভার",
     }
   : {
-      eyebrow: "Bangladesh · 64 Districts · Bilingual Atlas",
-      heading: "Sixty-Four Stories of the Delta",
+      edition: "MONOGRAPH ISSUE 01 · BANGLADESH ATLAS",
+      headingLead: "Sixty-Four",
+      headingAccent: "Living Chronicles",
       intro:
-        "Verified multi-leg routes from Dhaka, iconic regional foods, official GI crafts, and heritage stories across every district of Bangladesh—crafted in English and Bangla for fast mobile reading.",
-      ctaMap: "Explore Interactive Map",
-      ctaDistricts: "All 64 Districts",
-      ctaPlan: "Plan Your Trip",
+        "A living cultural atlas of Bangladesh—verified multi-leg journeys from Dhaka, heirloom kitchens, GI crafts, and heritage landmarks across all 64 districts.",
+      ctaAtlas: "Open Living Atlas",
+      ctaDistricts: "Browse 64 Districts",
+      ctaPlan: "Trip Planner",
+      moodPrompt: "Choose a landscape mood",
+      openGuide: "Open Full Chronicle",
+      fromDhaka: "from Dhaka",
+      km: "km",
       statDistricts: "Districts",
       statDivisions: "Divisions",
-      statGi: "GI Crafts & Flavors",
-      statUnesco: "UNESCO Sites",
-      flagshipLabel: "Flagship Guide",
-      distanceSuffix: "km",
-      showcaseAria: "Featured flagship districts of Bangladesh",
+      statGi: "GI Crafts",
+      statUnesco: "UNESCO",
+      marqueeLabel: "Geographical Indication Crafts & Flavors",
     };
 
 const statItems = [
@@ -66,196 +158,296 @@ const statItems = [
   { value: formatNum(stats.giProducts), label: copy.statGi },
   { value: formatNum(stats.unescoSites), label: copy.statUnesco },
 ];
-
-const [lead, second, third] = showcaseDistricts;
 ---
 
 <section
   aria-labelledby="hero-heading"
-  class="hero-shell relative overflow-x-clip border-b border-border-subtle"
+  class="hero-monograph paper-grid relative overflow-x-clip border-b border-border-subtle"
 >
+  <!-- Monumental architectural Bengali numeral watermark -->
+  <div
+    aria-hidden="true"
+    class="pointer-events-none absolute -top-6 right-0 select-none font-bangla text-[14rem] font-extrabold leading-none tracking-tighter text-ink opacity-[0.04] sm:right-8 sm:text-[20rem] lg:text-[26rem]"
+  >
+    ৬৪
+  </div>
+
+  <!-- Subtle flowing Padma-Jamuna-Meghna river contours -->
   <svg
     aria-hidden="true"
     class="hero-contours pointer-events-none absolute inset-0 h-full w-full"
-    viewBox="0 0 1440 720"
+    viewBox="0 0 1440 760"
     preserveAspectRatio="xMidYMid slice"
     fill="none"
   >
     <path
-      d="M-60 510 C220 390, 470 610, 780 480 C1060 365, 1280 510, 1500 420"
+      d="M-80 540 C220 410, 480 650, 820 500 C1100 380, 1290 540, 1520 440"
       stroke="var(--accent-river)"
-      stroke-opacity="0.09"
+      stroke-opacity="0.14"
       stroke-width="2"
     ></path>
     <path
-      d="M-80 570 C240 460, 500 660, 820 535 C1090 430, 1290 560, 1520 480"
+      d="M-60 595 C250 475, 510 695, 860 555 C1130 445, 1300 590, 1520 505"
       stroke="var(--accent-terracotta)"
-      stroke-opacity="0.08"
+      stroke-opacity="0.11"
       stroke-width="1.5"
     ></path>
     <path
-      d="M-40 160 C260 60, 540 230, 860 120 C1120 30, 1300 180, 1500 110"
-      stroke="var(--accent-paddy)"
-      stroke-opacity="0.08"
+      d="M-40 155 C260 60, 560 225, 890 115 C1150 30, 1320 175, 1510 105"
+      stroke="var(--accent-brass)"
+      stroke-opacity="0.12"
       stroke-width="1.5"
     ></path>
   </svg>
 
-  <div
-    class="relative mx-auto grid max-w-6xl items-center gap-10 px-4 py-12 sm:px-6 sm:py-16 lg:grid-cols-12 lg:gap-12 lg:py-20"
-  >
-    <div class="flex flex-col items-start gap-5 lg:col-span-7">
-      <div class="hero-arrive" style="--stagger: 0;">
-        <Badge variant="river" size="md">{copy.eyebrow}</Badge>
-      </div>
-
-      <h1 id="hero-heading" class="type-display hero-arrive m-0 max-w-3xl font-bold text-ink" style="--stagger: 1;">
-        {copy.heading}
-      </h1>
-
-      <p class="hero-arrive m-0 max-w-2xl text-lg text-ink-secondary" style="--stagger: 2;">
-        {copy.intro}
-      </p>
-
-      <div class="hero-arrive flex flex-wrap gap-3 pt-1" style="--stagger: 3;">
-        <Button href="#interactive-map" variant="primary" size="lg">
-          {copy.ctaMap}
-        </Button>
-        <Button href={localizedPath(lang, "/districts")} variant="secondary" size="lg">
-          {copy.ctaDistricts}
-        </Button>
-        <Button href={localizedPath(lang, "/plan")} variant="ghost" size="lg">
-          {copy.ctaPlan}
-        </Button>
-      </div>
-
-      <dl
-        class="hero-arrive m-0 mt-3 grid w-full max-w-2xl grid-cols-2 gap-4 border-t border-border-subtle pt-5 sm:grid-cols-4"
-        style="--stagger: 4;"
-      >
+  <div class="relative mx-auto flex max-w-6xl flex-col gap-10 px-4 pb-10 pt-10 sm:px-6 sm:pt-14 lg:pb-14 lg:pt-16">
+    <!-- Top Masthead Rule -->
+    <div
+      class="hero-arrive flex flex-wrap items-center justify-between gap-3 border-b border-border-subtle pb-4"
+      style="--stagger: 0;"
+    >
+      <span class="font-mono text-xs font-semibold uppercase tracking-widest text-river">
+        {copy.edition}
+      </span>
+      <div class="flex flex-wrap items-center gap-4 text-xs font-semibold text-ink-muted">
         {
           statItems.map((item) => (
-            <div class="flex flex-col gap-0.5">
-              <dt class="order-2 text-xs font-semibold uppercase tracking-wide text-ink-muted">
-                {item.label}
-              </dt>
-              <dd class="order-1 m-0 font-display text-2xl font-bold text-ink sm:text-3xl">
-                {item.value}
-              </dd>
-            </div>
+            <span class="inline-flex items-baseline gap-1.5">
+              <strong class="font-display text-sm font-bold text-ink">{item.value}</strong>
+              <span>{item.label}</span>
+            </span>
           ))
         }
-      </dl>
+      </div>
     </div>
 
-    <div
-      aria-label={copy.showcaseAria}
-      class="hero-collage relative grid grid-cols-2 gap-3 sm:gap-4 lg:col-span-5"
-    >
-      {
-        lead && (
-          <a
-            href={localizedPath(lang, `/districts/${lead.slug}`)}
-            class="hero-card hero-card-lead hero-arrive interactive-lift col-span-2 block overflow-hidden rounded-lg border border-border-subtle bg-card no-underline shadow-card hover:border-border-strong hover:shadow-card-hover"
-            style="--stagger: 2;"
-          >
-            <div class="aspect-[3/2] w-full overflow-hidden bg-surface-muted">
-              {lead.heroMedia && (
-                <img
-                  src={lead.heroMedia.url}
-                  alt={pickText(lead.heroMedia.alt, lang)}
-                  width={lead.heroMedia.width ?? 1600}
-                  height={lead.heroMedia.height ?? 1067}
-                  loading="eager"
-                  decoding="async"
-                  fetchpriority="high"
-                  class="block h-full w-full object-cover"
-                />
-              )}
-            </div>
-            <div class="flex items-center justify-between gap-2 px-4 py-3">
-              <div>
-                <p class="m-0 text-xs font-semibold text-paddy">{copy.flagshipLabel}</p>
-                <p class="m-0 font-display text-lg font-bold text-ink">{pickText(lead.name, lang)}</p>
-              </div>
-              <span class="type-caption shrink-0 text-ink-muted">
-                {formatNum(lead.distanceFromDhakaKm)} {copy.distanceSuffix}
-              </span>
-            </div>
-          </a>
-        )
-      }
+    <!-- Asymmetric Editorial Masthead + Interactive Exhibition Stage -->
+    <hero-mood-stage class="grid items-stretch gap-8 lg:grid-cols-12 lg:gap-10">
+      <div class="flex flex-col justify-between gap-6 lg:col-span-6">
+        <div class="flex flex-col gap-5">
+          <h1 id="hero-heading" class="hero-arrive m-0 font-bold tracking-tight text-ink" style="--stagger: 1;">
+            <span class="block text-4xl leading-[1.06] sm:text-5xl lg:text-6xl">
+              {copy.headingLead}
+            </span>
+            <span class="mt-1 block text-4xl italic leading-[1.08] text-terracotta sm:text-5xl lg:text-6xl">
+              {copy.headingAccent}
+            </span>
+          </h1>
 
-      {
-        second && (
-          <a
-            href={localizedPath(lang, `/districts/${second.slug}`)}
-            class="hero-card hero-card-sub-a hero-arrive interactive-lift block overflow-hidden rounded-lg border border-border-subtle bg-card no-underline shadow-card hover:border-border-strong hover:shadow-card-hover"
-            style="--stagger: 3;"
-          >
-            <div class="aspect-[3/2] w-full overflow-hidden bg-surface-muted">
-              {second.heroMedia && (
-                <img
-                  src={second.heroMedia.url}
-                  alt={pickText(second.heroMedia.alt, lang)}
-                  width={second.heroMedia.width ?? 1600}
-                  height={second.heroMedia.height ?? 1067}
-                  loading="eager"
-                  decoding="async"
-                  class="block h-full w-full object-cover"
-                />
-              )}
-            </div>
-            <div class="px-3 py-2.5">
-              <p class="m-0 font-display text-sm font-bold text-ink">{pickText(second.name, lang)}</p>
-              <p class="m-0 text-xs text-ink-muted">
-                {formatNum(second.distanceFromDhakaKm)} {copy.distanceSuffix}
-              </p>
-            </div>
-          </a>
-        )
-      }
+          <p class="hero-arrive m-0 max-w-xl text-base leading-relaxed text-ink-secondary sm:text-lg" style="--stagger: 2;">
+            {copy.intro}
+          </p>
 
-      {
-        third && (
-          <a
-            href={localizedPath(lang, `/districts/${third.slug}`)}
-            class="hero-card hero-card-sub-b hero-arrive interactive-lift block overflow-hidden rounded-lg border border-border-subtle bg-card no-underline shadow-card hover:border-border-strong hover:shadow-card-hover"
-            style="--stagger: 4;"
-          >
-            <div class="aspect-[3/2] w-full overflow-hidden bg-surface-muted">
-              {third.heroMedia && (
-                <img
-                  src={third.heroMedia.url}
-                  alt={pickText(third.heroMedia.alt, lang)}
-                  width={third.heroMedia.width ?? 1600}
-                  height={third.heroMedia.height ?? 1067}
-                  loading="eager"
-                  decoding="async"
-                  class="block h-full w-full object-cover"
-                />
-              )}
-            </div>
-            <div class="px-3 py-2.5">
-              <p class="m-0 font-display text-sm font-bold text-ink">{pickText(third.name, lang)}</p>
-              <p class="m-0 text-xs text-ink-muted">
-                {formatNum(third.distanceFromDhakaKm)} {copy.distanceSuffix}
-              </p>
-            </div>
-          </a>
-        )
-      }
+          <div class="hero-arrive flex flex-wrap items-center gap-3 pt-1" style="--stagger: 3;">
+            <Button href="#interactive-map" variant="primary" size="lg">
+              {copy.ctaAtlas}
+            </Button>
+            <Button href={localizedPath(lang, "/districts")} variant="secondary" size="lg">
+              {copy.ctaDistricts}
+            </Button>
+            <Button href={localizedPath(lang, "/plan")} variant="ghost" size="lg">
+              {copy.ctaPlan}
+            </Button>
+          </div>
+        </div>
+
+        <!-- Interactive Landscape Mood Switcher -->
+        <div class="hero-arrive flex flex-col gap-2.5 border-t border-border-subtle pt-5" style="--stagger: 4;">
+          <p class="m-0 font-mono text-xs font-semibold uppercase tracking-wider text-ink-muted">
+            {copy.moodPrompt}
+          </p>
+          <div role="group" aria-label={copy.moodPrompt} class="flex flex-wrap gap-2">
+            {
+              activeMoodCards.map((item, idx) => (
+                <button
+                  type="button"
+                  data-mood-btn={item.slug}
+                  aria-pressed={idx === 0 ? "true" : "false"}
+                  class="mood-pill touch-target gap-2 rounded-full border border-border-subtle bg-card px-3.5 py-2 text-xs font-semibold text-ink-secondary"
+                >
+                  <span class="font-mono text-[11px] text-terracotta">{item.code}</span>
+                  <span>{pickText(item.moodLabel, lang)}</span>
+                </button>
+              ))
+            }
+          </div>
+        </div>
+      </div>
+
+      <!-- Exhibition Frame Stage -->
+      <div class="hero-arrive relative flex flex-col lg:col-span-6" style="--stagger: 2;">
+        {
+          activeMoodCards.map((item, idx) => {
+            const divMeta = DIVISION_META[item.district.division];
+            return (
+              <article
+                data-mood-panel={item.slug}
+                hidden={idx !== 0}
+                class="mood-panel group relative flex flex-1 flex-col overflow-hidden rounded-xl border border-border-strong bg-card shadow-card-hover"
+              >
+                <div class="relative aspect-[16/10] w-full overflow-hidden bg-surface-muted">
+                  {item.district.heroMedia && (
+                    <img
+                      src={item.district.heroMedia.url}
+                      alt={pickText(item.district.heroMedia.alt, lang)}
+                      width={item.district.heroMedia.width ?? 1600}
+                      height={item.district.heroMedia.height ?? 1067}
+                      loading={idx === 0 ? "eager" : "lazy"}
+                      decoding="async"
+                      fetchpriority={idx === 0 ? "high" : "auto"}
+                      class="mood-img block h-full w-full object-cover"
+                    />
+                  )}
+                  <div
+                    aria-hidden="true"
+                    class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent"
+                  ></div>
+                  <div class="pointer-events-none absolute inset-x-4 top-4 flex items-center justify-between gap-2">
+                    <span class="rounded-full bg-black/60 px-3 py-1 font-mono text-[11px] font-semibold text-white backdrop-blur-sm">
+                      {item.code} / {pickText(divMeta.name, lang).toUpperCase()}
+                    </span>
+                    {
+                      item.district.coordinates && (
+                        <span class="rounded-full bg-black/60 px-3 py-1 font-mono text-[11px] text-white/95 backdrop-blur-sm">
+                          {formatCoords(item.district.coordinates.lat, item.district.coordinates.lng)}
+                        </span>
+                      )
+                    }
+                  </div>
+                  <div class="absolute inset-x-5 bottom-4 flex items-end justify-between gap-3">
+                    <div>
+                      <p class="m-0 text-xs font-semibold uppercase tracking-wider text-amber-200">
+                        {pickText(item.terrainNote, lang)}
+                      </p>
+                      <h2 class="m-0 font-display text-2xl font-bold text-white sm:text-3xl">
+                        {pickText(item.district.name, lang)}
+                      </h2>
+                    </div>
+                    <span class="shrink-0 rounded-md border border-white/25 bg-black/50 px-2.5 py-1 font-mono text-xs font-semibold text-white backdrop-blur-sm">
+                      {formatNum(item.district.distanceFromDhakaKm)} {copy.km} {copy.fromDhaka}
+                    </span>
+                  </div>
+                </div>
+
+                <div class="flex flex-1 flex-col justify-between gap-4 p-5 sm:p-6">
+                  {item.district.tagline && (
+                    <p class="m-0 text-sm leading-relaxed text-ink-secondary sm:text-base">
+                      {pickText(item.district.tagline, lang)}
+                    </p>
+                  )}
+                  <div class="flex flex-wrap items-center justify-between gap-3 border-t border-border-subtle pt-4">
+                    <div class="flex flex-wrap gap-1.5">
+                      {item.district.knownFor.slice(0, 3).map((tag) => (
+                        <Badge variant="neutral" size="sm">{pickText(tag, lang)}</Badge>
+                      ))}
+                    </div>
+                    <a
+                      href={localizedPath(lang, `/districts/${item.district.slug}`)}
+                      class="touch-target shrink-0 gap-1.5 rounded-md bg-river px-4 py-2 text-sm font-semibold text-on-accent no-underline hover:bg-river-hover"
+                    >
+                      <span>{copy.openGuide}</span>
+                      <span aria-hidden="true">→</span>
+                    </a>
+                  </div>
+                </div>
+              </article>
+            );
+          })
+        }
+      </div>
+    </hero-mood-stage>
+  </div>
+
+  <!-- Infinite Pure-CSS GI Crafts & Flavors Marquee -->
+  <div aria-label={copy.marqueeLabel} class="border-t border-border-subtle bg-card py-3">
+    <div class="marquee-shell">
+      <div class="marquee-track">
+        {
+          marqueeItems.map((item) => (
+            <a
+              href={localizedPath(lang, `/districts/${item.slug}`)}
+              class="inline-flex shrink-0 items-center gap-2 text-xs font-semibold tracking-wide text-ink-secondary no-underline hover:text-river"
+            >
+              <span aria-hidden="true" class="h-1.5 w-1.5 rounded-full bg-terracotta"></span>
+              <span>{item.label}</span>
+            </a>
+          ))
+        }
+      </div>
+      <div class="marquee-track" aria-hidden="true">
+        {
+          marqueeItems.map((item) => (
+            <span class="inline-flex shrink-0 items-center gap-2 text-xs font-semibold tracking-wide text-ink-secondary">
+              <span class="h-1.5 w-1.5 rounded-full bg-terracotta"></span>
+              <span>{item.label}</span>
+            </span>
+          ))
+        }
+      </div>
     </div>
   </div>
 </section>
 
+<script>
+  class HeroMoodStage extends HTMLElement {
+    connectedCallback() {
+      const buttons = Array.from(this.querySelectorAll<HTMLButtonElement>("[data-mood-btn]"));
+      const panels = Array.from(this.querySelectorAll<HTMLElement>("[data-mood-panel]"));
+
+      const activate = (slug: string) => {
+        for (const btn of buttons) {
+          btn.setAttribute("aria-pressed", btn.dataset.moodBtn === slug ? "true" : "false");
+        }
+        for (const panel of panels) {
+          panel.hidden = panel.dataset.moodPanel !== slug;
+        }
+      };
+
+      for (const btn of buttons) {
+        btn.addEventListener("click", () => {
+          const slug = btn.dataset.moodBtn;
+          if (slug) activate(slug);
+        });
+      }
+    }
+  }
+
+  if (!customElements.get("hero-mood-stage")) {
+    customElements.define("hero-mood-stage", HeroMoodStage);
+  }
+</script>
+
 <style>
-  .hero-shell {
-    background: linear-gradient(
-      180deg,
-      color-mix(in srgb, var(--accent-river-soft) 36%, var(--bg-app)) 0%,
-      var(--bg-app) 100%
-    );
+  .hero-monograph {
+    background-color: var(--bg-app);
+  }
+
+  .mood-pill {
+    transition:
+      transform var(--duration-fast) var(--ease-snappy),
+      opacity var(--duration-fast) var(--ease-snappy);
+  }
+
+  .mood-pill[aria-pressed="true"] {
+    background-color: var(--accent-river);
+    border-color: transparent;
+    color: var(--text-on-accent);
+  }
+
+  .mood-pill[aria-pressed="true"] span:first-child {
+    color: var(--text-on-accent);
+  }
+
+  .mood-pill:hover {
+    transform: translate3d(0, -1px, 0);
+  }
+
+  .mood-img {
+    transition: transform var(--duration-slow) var(--ease-editorial);
+  }
+
+  .mood-panel:hover .mood-img {
+    transform: scale(1.03);
   }
 
   @keyframes heroFadeLift {
@@ -273,42 +465,24 @@ const [lead, second, third] = showcaseDistricts;
     opacity: 0;
     transform: translate3d(0, 18px, 0);
     animation: heroFadeLift var(--duration-slow) var(--ease-editorial) forwards;
-    animation-delay: calc(var(--stagger, 0) * 70ms);
+    animation-delay: calc(var(--stagger, 0) * 65ms);
   }
 
   @supports (animation-timeline: scroll()) {
     @media (prefers-reduced-motion: no-preference) {
-      @keyframes heroParallaxUp {
-        from {
-          transform: translate3d(0, 0, 0);
-        }
-        to {
-          transform: translate3d(0, -18px, 0);
-        }
-      }
-
       @keyframes heroParallaxDown {
         from {
           transform: translate3d(0, 0, 0);
         }
         to {
-          transform: translate3d(0, 14px, 0);
+          transform: translate3d(0, 16px, 0);
         }
       }
 
       .hero-contours {
         animation: heroParallaxDown linear both;
         animation-timeline: scroll(root block);
-        animation-range: 0px 720px;
-      }
-
-      .hero-card-lead {
-        animation:
-          heroFadeLift var(--duration-slow) var(--ease-editorial) forwards,
-          heroParallaxUp linear both;
-        animation-delay: calc(var(--stagger, 0) * 70ms), 0ms;
-        animation-timeline: auto, scroll(root block);
-        animation-range: normal, 0px 720px;
+        animation-range: 0px 760px;
       }
     }
   }
@@ -324,10 +498,12 @@ const [lead, second, third] = showcaseDistricts;
   @media (prefers-reduced-motion: reduce) {
     .hero-arrive,
     .hero-contours,
-    .hero-card-lead {
+    .mood-pill,
+    .mood-img {
       opacity: 1;
       transform: none;
       animation: none !important;
+      transition: none !important;
     }
   }
 </style>

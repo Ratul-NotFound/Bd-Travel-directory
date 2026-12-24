@@ -43,6 +43,9 @@ const copy = isBangla
         "জেলাভিত্তিক বিখ্যাত খাবার, ঐতিহ্যবাহী মিষ্টি ও আনুমানিক মূল্যসীমা—পাশে স্ক্রল করে ঘুরে দেখুন।",
       foodCta: "সব খাবারের তালিকা",
       foodRailAria: "ঐতিহ্যবাহী আঞ্চলিক খাবারের সারি",
+      foodRevealLabel: "কোথায় পাবেন",
+      foodHideLabel: "বন্ধ করুন",
+      foodOpenLink: "বিস্তারিত দেখুন",
       heritageEyebrow: "বিশ্ব ঐতিহ্য ও কারুশিল্প",
       heritageTitle: "ইউনেস্কো সাইট ও সরকারি জিআই পণ্য",
       heritageNote:
@@ -59,15 +62,18 @@ const copy = isBangla
       flagshipTitle: "Deep-Dive District Spotlights",
       flagshipNote:
         "Ten cornerstone destinations complete with multi-leg Dhaka routes, stay options, seasonal notes, and local food maps.",
-      flagshipCta: "Browse All 64 Districts",
+      flagshipCta: "All 64 Districts",
       tierFlagship: "Flagship",
       distanceSuffix: "km",
       foodEyebrow: "Regional Kitchen",
       foodTitle: "What to Eat Across Bangladesh",
       foodNote:
-        "Signature dishes, heritage sweets, and honest BDT price ranges—scroll sideways to taste the delta.",
+        "Signature dishes, heritage sweets, and honest BDT price ranges—tap any tasting card to reveal where to try it.",
       foodCta: "Explore Food Index",
       foodRailAria: "Horizontal rail of iconic regional foods",
+      foodRevealLabel: "Where to Try",
+      foodHideLabel: "Hide Spot",
+      foodOpenLink: "Full Dish Guide",
       heritageEyebrow: "UNESCO & GI Heritage",
       heritageTitle: "World Heritage Sites & Official GI Crafts",
       heritageNote:
@@ -100,15 +106,17 @@ const copy = isBangla
         flagshipDistricts.map((district, index) => {
           const isWide = index < 2;
           const divMeta = DIVISION_META[district.division];
+          const issueNum = String(index + 1).padStart(2, "0");
+          const formattedNum = isBangla ? toBanglaDigits(issueNum) : issueNum;
           return (
             <div class:list={["reveal flex", isWide ? "lg:col-span-6" : "lg:col-span-3"]}>
               <Card
                 href={localizedPath(lang, `/districts/${district.slug}`)}
                 padding={isWide ? "md" : "sm"}
-                class="flex-1"
+                class="group flex-1"
               >
                 {district.heroMedia && (
-                  <div slot="media" class="aspect-[3/2] w-full bg-surface-muted">
+                  <div slot="media" class="relative aspect-[3/2] w-full overflow-hidden bg-surface-muted">
                     <img
                       src={district.heroMedia.url}
                       alt={pickText(district.heroMedia.alt, lang)}
@@ -116,14 +124,17 @@ const copy = isBangla
                       height={district.heroMedia.height ?? 1067}
                       loading="lazy"
                       decoding="async"
-                      class="block h-full w-full object-cover"
+                      class="block h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
                     />
+                    <span class="pointer-events-none absolute left-3 top-3 rounded-full bg-black/60 px-2.5 py-0.5 font-mono text-[11px] font-bold text-white backdrop-blur-sm">
+                      {formattedNum}
+                    </span>
                   </div>
                 )}
 
                 <div class="flex flex-wrap items-center justify-between gap-2">
                   <Badge variant={divMeta.badgeVariant}>{pickText(divMeta.name, lang)}</Badge>
-                  <span class="type-caption text-ink-muted">
+                  <span class="type-caption font-mono text-ink-muted">
                     {formatNum(district.distanceFromDhakaKm)} {copy.distanceSuffix}
                   </span>
                 </div>
@@ -170,39 +181,85 @@ const copy = isBangla
       class="snap-rail -mx-4 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-4 focus-visible:rounded-md sm:mx-0 sm:px-0"
     >
       {
-        foods.map((food) => (
-          <div class="w-[78vw] max-w-[18.5rem] shrink-0 snap-start sm:w-[18rem]">
-            <Card
-              href={localizedPath(lang, `/districts/${food.districtSlug}#food`)}
-              padding="sm"
-              class="h-full"
-            >
-              <div slot="media" class="aspect-[4/3] w-full bg-surface-muted">
-                <img
-                  src={food.media.url}
-                  alt={pickText(food.media.alt, lang)}
-                  width={food.media.width ?? 1200}
-                  height={food.media.height ?? 900}
-                  loading="lazy"
-                  decoding="async"
-                  class="block h-full w-full object-cover"
-                />
-              </div>
+        foods.map((food) => {
+          const topSpot = food.whereToTry[0];
+          const panelId = `food-spot-${food.slug}`;
+          return (
+            <div class="w-[78vw] max-w-[19rem] shrink-0 snap-start sm:w-[18.5rem]">
+              <article class="flex h-full flex-col overflow-hidden rounded-lg border border-border-subtle bg-card shadow-card">
+                <div class="aspect-[4/3] w-full overflow-hidden border-b border-border-subtle bg-surface-muted">
+                  <img
+                    src={food.media.url}
+                    alt={pickText(food.media.alt, lang)}
+                    width={food.media.width ?? 1200}
+                    height={food.media.height ?? 900}
+                    loading="lazy"
+                    decoding="async"
+                    class="block h-full w-full object-cover"
+                  />
+                </div>
 
-              <div class="flex items-center justify-between gap-2">
-                <Badge variant="neutral">{districtLabel(food.districtSlug)}</Badge>
-                <span class="type-caption shrink-0 font-semibold text-river">
-                  {formatBdt(food.priceRangeBdt.min, lang)}–{formatBdt(food.priceRangeBdt.max, lang)}
-                </span>
-              </div>
+                <div class="flex flex-1 flex-col gap-2.5 p-4">
+                  <div class="flex items-center justify-between gap-2">
+                    <Badge variant="neutral">{districtLabel(food.districtSlug)}</Badge>
+                    <span class="type-caption shrink-0 font-mono font-semibold text-river">
+                      {formatBdt(food.priceRangeBdt.min, lang)}–{formatBdt(food.priceRangeBdt.max, lang)}
+                    </span>
+                  </div>
 
-              <h3 class="m-0 text-base font-bold text-ink">{pickText(food.name, lang)}</h3>
-              <p class="m-0 line-clamp-2 text-sm text-ink-secondary">
-                {pickText(food.description, lang)}
-              </p>
-            </Card>
-          </div>
-        ))
+                  <h3 class="m-0 text-base font-bold text-ink">{pickText(food.name, lang)}</h3>
+                  <p class="m-0 line-clamp-2 text-sm text-ink-secondary">
+                    {pickText(food.description, lang)}
+                  </p>
+
+                  {topSpot && (
+                    <div
+                      id={panelId}
+                      class="accordion-panel rounded-md bg-surface-muted"
+                      data-open="false"
+                      inert
+                    >
+                      <div class="accordion-panel-inner">
+                        <div class="flex flex-col gap-1 p-3 text-xs">
+                          <span class="font-bold text-terracotta">{topSpot.name}</span>
+                          {topSpot.area && (
+                            <span class="text-ink-secondary">{pickText(topSpot.area, lang)}</span>
+                          )}
+                          {topSpot.note && (
+                            <span class="text-ink-muted">{pickText(topSpot.note, lang)}</span>
+                          )}
+                        </div>
+                      </div>
+                    </div>
+                  )}
+
+                  <div class="mt-auto flex flex-wrap items-center justify-between gap-2 border-t border-border-subtle pt-2.5">
+                    {topSpot && (
+                      <button
+                        type="button"
+                        data-food-flip-btn
+                        data-target={panelId}
+                        data-label-show={copy.foodRevealLabel}
+                        data-label-hide={copy.foodHideLabel}
+                        aria-expanded="false"
+                        aria-controls={panelId}
+                        class="touch-target rounded-md border border-border-strong bg-card px-2.5 text-xs font-semibold text-ink hover:bg-card-hover"
+                      >
+                        {copy.foodRevealLabel}
+                      </button>
+                    )}
+                    <a
+                      href={localizedPath(lang, `/food/${food.slug}`)}
+                      class="touch-target ml-auto px-2 text-xs font-semibold text-river no-underline hover:underline"
+                    >
+                      {copy.foodOpenLink} →
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+          );
+        })
       }
     </div>
   </section>
@@ -342,3 +399,23 @@ const copy = isBangla
     border-radius: 9999px;
   }
 </style>
+
+<script>
+  const flipButtons = Array.from(
+    document.querySelectorAll<HTMLButtonElement>("[data-food-flip-btn]"),
+  );
+  for (const btn of flipButtons) {
+    btn.addEventListener("click", () => {
+      const targetId = btn.dataset.target;
+      const panel = targetId ? document.getElementById(targetId) : null;
+      if (!panel) return;
+      const nextOpen = panel.dataset.open !== "true";
+      panel.dataset.open = nextOpen ? "true" : "false";
+      panel.inert = !nextOpen;
+      btn.setAttribute("aria-expanded", nextOpen ? "true" : "false");
+      btn.textContent = nextOpen
+        ? (btn.dataset.labelHide ?? "Hide")
+        : (btn.dataset.labelShow ?? "Where to Try");
+    });
+  }
+</script>

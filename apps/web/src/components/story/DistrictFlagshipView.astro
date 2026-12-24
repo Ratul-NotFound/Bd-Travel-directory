@@ -226,7 +226,7 @@ const searchAliasText = Array.from(
         <div class="flex flex-col items-start gap-4 lg:col-span-6">
           <div class="flex flex-wrap items-center gap-2">
             <Badge variant={divMeta.badgeVariant}>
-              {pickText(divMeta.name, lang)} {copy.divisionSuffix}
+              {`${pickText(divMeta.name, lang)} ${copy.divisionSuffix}`}
             </Badge>
             <Badge variant="paddy">{copy.flagshipBadge}</Badge>
             <span class="type-caption font-semibold text-ink-muted">
@@ -278,6 +278,58 @@ const searchAliasText = Array.from(
       </div>
     </div>
   </header>
+
+  <!-- Chapter Navigation Spine -->
+  <nav
+    data-pagefind-ignore
+    aria-label={isBangla ? "অধ্যায় সূচি" : "District story chapters"}
+    class="border-b border-border-subtle bg-card/90"
+  >
+    <div class="mx-auto flex max-w-6xl gap-1.5 overflow-x-auto px-4 py-2 sm:px-6">
+      {district.foreignVisitorInfo && (
+        <a
+          href="#essentials"
+          class="touch-target shrink-0 rounded-full px-3 text-xs font-semibold text-ink-secondary no-underline hover:bg-card-hover hover:text-river"
+        >
+          01 · {copy.jumpEssentials}
+        </a>
+      )}
+      <a
+        href="#places"
+        class="touch-target shrink-0 rounded-full px-3 text-xs font-semibold text-ink-secondary no-underline hover:bg-card-hover hover:text-river"
+      >
+        02 · {copy.jumpPlaces}
+      </a>
+      <a
+        href="#food"
+        class="touch-target shrink-0 rounded-full px-3 text-xs font-semibold text-ink-secondary no-underline hover:bg-card-hover hover:text-river"
+      >
+        03 · {copy.jumpFood}
+      </a>
+      {(heritages.length > 0 || bundle.products.length > 0) && (
+        <a
+          href="#products"
+          class="touch-target shrink-0 rounded-full px-3 text-xs font-semibold text-ink-secondary no-underline hover:bg-card-hover hover:text-river"
+        >
+          04 · {copy.jumpProducts}
+        </a>
+      )}
+      {(bundle.stays.length > 0 || activeStayPromos.length > 0) && (
+        <a
+          href="#stay"
+          class="touch-target shrink-0 rounded-full px-3 text-xs font-semibold text-ink-secondary no-underline hover:bg-card-hover hover:text-river"
+        >
+          05 · {copy.jumpStay}
+        </a>
+      )}
+      <a
+        href="#routes"
+        class="touch-target shrink-0 rounded-full bg-river-soft px-3 text-xs font-semibold text-river no-underline hover:bg-river hover:text-on-accent"
+      >
+        06 · {copy.jumpRoutes}
+      </a>
+    </div>
+  </nav>
 
   <div class="mx-auto flex w-full max-w-6xl flex-col gap-14 px-4 sm:gap-16 sm:px-6">
     <!-- 2. Live Weather / Season Slot -->

@@ -1,6 +1,6 @@
 ---
 import { BRAND_NAME, SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
-import type { District, LocalizedText } from "@64places/schema";
+import type { LocalizedText } from "@64places/schema";
 import BangladeshMap from "../../components/map/BangladeshMap.astro";
 import HeroSection from "../../components/story/HeroSection.astro";
 import SpotlightRails from "../../components/story/SpotlightRails.astro";
@@ -34,23 +34,9 @@ const flagshipDistricts = districts.filter((d) => d.tier === "flagship");
 const unescoPlaces = allPlaces.filter((p) => p.unescoFlag);
 const giProducts = allProducts.filter((p) => p.giCertified);
 
-const districtBySlug = new Map(districts.map((d) => [d.slug, d]));
 const districtNamesBySlug: Record<string, LocalizedText> = {};
 for (const district of districts) {
   districtNamesBySlug[district.slug] = district.name;
-}
-
-const showcaseSlugs = ["khulna", "bagerhat", "bandarban"];
-const showcaseDistricts: District[] = showcaseSlugs
-  .map((slug) => districtBySlug.get(slug))
-  .filter((d): d is District => Boolean(d));
-if (showcaseDistricts.length < 3) {
-  for (const fallback of flagshipDistricts) {
-    if (!showcaseDistricts.some((s) => s.slug === fallback.slug)) {
-      showcaseDistricts.push(fallback);
-    }
-    if (showcaseDistricts.length === 3) break;
-  }
 }
 
 const stats = {
@@ -133,7 +119,12 @@ const pillars = [
   alternatePaths={{ en: "/en/", bn: "/bn/" }}
 >
   <div class="flex flex-col gap-16 pb-12 sm:gap-20 sm:pb-16">
-    <HeroSection lang={lang} stats={stats} showcaseDistricts={showcaseDistricts} />
+    <HeroSection
+      lang={lang}
+      stats={stats}
+      showcaseDistricts={flagshipDistricts}
+      giProducts={giProducts}
+    />
 
     <BangladeshMap lang={lang} districts={districts} />
 
