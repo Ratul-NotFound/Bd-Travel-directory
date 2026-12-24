@@ -61,6 +61,15 @@ describe("/api/live", () => {
     const body = (await res.json()) as { available: boolean; district: string };
     expect(body.available).toBe(false);
     expect(body.district).toBe("atlantis");
+
+    const protoRes = await liveOnRequest({
+      request: new Request("https://64places.example/api/live?district=constructor"),
+      env: {},
+    });
+    expect(protoRes.status).toBe(404);
+    const protoBody = (await protoRes.json()) as { available: boolean; district: string };
+    expect(protoBody.available).toBe(false);
+    expect(protoBody.district).toBe("constructor");
   });
 
   it("returns fresh KV cache hit without calling upstream APIs", async () => {
@@ -368,6 +377,30 @@ describe("/api/contact & /api/report", () => {
     expect(saved.route).toBe("dhaka-to-sylhet-train");
     expect(saved.turnstileToken).toBeUndefined();
     expect(saved.website).toBeUndefined();
+  });
+
+  it("returns 503 when SUBMISSIONS_KV is bound and put rejects", async () => {
+    const failingKv: KVNamespaceLike = {
+      async get() {
+        return null;
+      },
+      async put() {
+        throw new Error("KV write timeout");
+      },
+    };
+
+    const res = await contactOnRequest({
+      request: new Request("https://64places.example/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(validContact),
+      }),
+      env: { SUBMISSIONS_KV: failingKv },
+    });
+
+    expect(res.status).toBe(503);
+    const body = (await res.json()) as { ok: boolean; error: string };
+    expect(body).toEqual({ ok: false, error: "Storage unavailable" });
   });
 
   it("enforces KV rate limiting with 429 when limit is exceeded", async () => {

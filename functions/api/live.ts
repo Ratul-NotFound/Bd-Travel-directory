@@ -271,7 +271,9 @@ export async function onRequest(context: PagesContext<WorkerEnvBase>): Promise<R
     return jsonResponse({ available: false, error: "Invalid or missing district slug" }, 400);
   }
 
-  const coords = DISTRICT_COORDINATES[district];
+  const coords = Object.hasOwn(DISTRICT_COORDINATES, district)
+    ? DISTRICT_COORDINATES[district]
+    : undefined;
   if (!coords) {
     return jsonResponse({ available: false, district, error: "Unknown district" }, 404);
   }

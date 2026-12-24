@@ -345,7 +345,7 @@ export async function handleSubmission(
       );
       stored = true;
     } catch {
-      stored = false;
+      return jsonResponse({ ok: false, error: "Storage unavailable" }, 503);
     }
   }
 
