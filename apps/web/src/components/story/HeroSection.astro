@@ -105,7 +105,7 @@ const copy = isBangla
       heading: "Where Rivers Meet Hills, Heritage & Flavor",
       intro:
         "Verified multi-leg routes from Dhaka, regional kitchens, GI crafts, and practical visitor guides across every corner of the delta.",
-      searchPlaceholder: "Search a district, dish, or landmark (e.g. Sylhet, Kacchi)...",
+      searchPlaceholder: "Search districts, dishes, or landmarks...",
       searchButton: "Explore",
       searchLabel: "Search Bangladesh districts, foods, or heritage",
       quickLabel: "Popular:",
@@ -257,7 +257,7 @@ const copy = isBangla
           )
         }
 
-        <div role="group" aria-label={copy.kicker} class="flex flex-wrap gap-2">
+        <div role="group" aria-label={copy.kicker} class="grid grid-cols-5 gap-2">
           {
             activeScenes.map((scene, idx) => (
               <button
@@ -273,7 +273,7 @@ const copy = isBangla
                   height="100"
                   loading="lazy"
                   decoding="async"
-                  class="block h-14 w-20 object-cover sm:h-16 sm:w-24"
+                  class="block h-14 w-16 object-cover sm:h-16 sm:w-20"
                 />
                 <span class="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 to-transparent px-1.5 py-1 text-[10px] font-semibold text-white">
                   {pickText(scene.label, lang)}
