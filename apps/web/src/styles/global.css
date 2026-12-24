@@ -196,6 +196,11 @@
   }
 }
 
+/* Ensure HTML hidden always overrides Tailwind display utilities (.flex, .grid, etc.) */
+[hidden] {
+  display: none !important;
+}
+
 @media (scripting: none) {
   .reveal {
     opacity: 1;

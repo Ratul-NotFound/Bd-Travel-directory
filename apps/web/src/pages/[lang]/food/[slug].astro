@@ -61,6 +61,7 @@ const copy = isBangla
   ? {
       home: "হোম",
       foodHub: "খাবার",
+      titleSuffix: "আঞ্চলিক খাবার গাইড",
       priceBadge: "সম্ভাব্য মূল্য",
       seasonLabel: "মৌসুম:",
       whereHeading: "কোথায় খাবেন",
@@ -73,6 +74,7 @@ const copy = isBangla
   : {
       home: "Home",
       foodHub: "Food",
+      titleSuffix: "Regional Food Guide",
       priceBadge: "Typical Price",
       seasonLabel: "Seasonality:",
       whereHeading: "Where to Try It",
@@ -85,7 +87,7 @@ const copy = isBangla
 ---
 
 <BaseLayout
-  title={`${foodName} (${districtName}) — Regional Food Guide | ${BRAND_NAME}`}
+  title={`${foodName} (${districtName}) — ${copy.titleSuffix} | ${BRAND_NAME}`}
   description={pickText(food.description, lang).slice(0, 155)}
   lang={lang}
   alternatePaths={{ en: `/en/food/${food.slug}`, bn: `/bn/food/${food.slug}` }}

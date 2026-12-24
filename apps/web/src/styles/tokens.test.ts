@@ -140,4 +140,16 @@ describe("Delta Editorial design tokens and global styles", () => {
     );
     expect(openBlock).toMatch(/visibility\s*:\s*visible/i);
   });
+
+  it("enforces [hidden] { display: none !important; } outside @layer so utilities never override it", async () => {
+    const globalCss = await readFile(GLOBAL_CSS_PATH, "utf8");
+
+    const hiddenBlock = extractBlock(globalCss, /\[hidden\]\s*\{([\s\S]*?)\}/);
+    expect(hiddenBlock).toMatch(/display\s*:\s*none\s*!important/i);
+
+    const hiddenIndex = globalCss.search(/\[hidden\]\s*\{/);
+    const utilitiesIndex = globalCss.indexOf("@tailwind utilities;");
+    expect(utilitiesIndex).toBeGreaterThanOrEqual(0);
+    expect(hiddenIndex).toBeGreaterThan(utilitiesIndex);
+  });
 });
