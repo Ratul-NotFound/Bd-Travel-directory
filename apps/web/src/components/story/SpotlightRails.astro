@@ -1,0 +1,344 @@
+---
+import type { SupportedLocale } from "@64places/config";
+import type { District, Food, LocalizedText, Place, Product } from "@64places/schema";
+import { DIVISION_META } from "../../data/bangladesh-map-paths.js";
+import { formatBdt, localizedPath, pickText, toBanglaDigits } from "../../lib/i18n.js";
+import Badge from "../ui/Badge.astro";
+import Button from "../ui/Button.astro";
+import Card from "../ui/Card.astro";
+
+export interface Props {
+  lang: SupportedLocale;
+  flagshipDistricts: District[];
+  foods: Food[];
+  unescoPlaces: Place[];
+  giProducts: Product[];
+  districtNamesBySlug: Record<string, LocalizedText>;
+}
+
+const { lang, flagshipDistricts, foods, unescoPlaces, giProducts, districtNamesBySlug } =
+  Astro.props;
+const isBangla = lang === "bn";
+
+const formatNum = (value: number): string =>
+  isBangla ? toBanglaDigits(value) : value.toLocaleString("en-US");
+
+const districtLabel = (slug: string): string => {
+  const entry = districtNamesBySlug[slug];
+  return entry ? pickText(entry, lang) : slug;
+};
+
+const copy = isBangla
+  ? {
+      flagshipEyebrow: "শীর্ষ ১০ গাইড",
+      flagshipTitle: "ফ্ল্যাগশিপ জেলা স্পটলাইট",
+      flagshipNote:
+        "বিস্তারিত ভ্রমণসূচি, যাচাইকৃত রুট, থাকার তথ্য ও ঐতিহ্যবাহী খাবারসহ বাংলাদেশের ১০টি প্রধান গন্তব্য।",
+      flagshipCta: "সব ৬৪ জেলা দেখুন",
+      tierFlagship: "ফ্ল্যাগশিপ",
+      distanceSuffix: "কিমি",
+      foodEyebrow: "রসনাতৃপ্তি",
+      foodTitle: "কোথায় কী খাবেন",
+      foodNote:
+        "জেলাভিত্তিক বিখ্যাত খাবার, ঐতিহ্যবাহী মিষ্টি ও আনুমানিক মূল্যসীমা—পাশে স্ক্রল করে ঘুরে দেখুন।",
+      foodCta: "সব খাবারের তালিকা",
+      foodRailAria: "ঐতিহ্যবাহী আঞ্চলিক খাবারের সারি",
+      heritageEyebrow: "বিশ্ব ঐতিহ্য ও কারুশিল্প",
+      heritageTitle: "ইউনেস্কো সাইট ও সরকারি জিআই পণ্য",
+      heritageNote:
+        "বাংলাদেশের তিনটি ইউনেস্কো বিশ্ব ঐতিহ্য এবং ভৌগোলিক নির্দেশক (জিআই) স্বীকৃত কারুশিল্প ও স্বাদ।",
+      heritageCta: "ঐতিহ্য ও ইউনেস্কো",
+      giCta: "সব জিআই পণ্য",
+      unescoBadge: "ইউনেস্কো বিশ্ব ঐতিহ্য",
+      giBadge: "জিআই স্বীকৃত",
+      giHeading: "জিআই পণ্য ও হস্তশিল্প",
+      giRailAria: "সরকারি জিআই পণ্যের সারি",
+    }
+  : {
+      flagshipEyebrow: "Flagship 10",
+      flagshipTitle: "Deep-Dive District Spotlights",
+      flagshipNote:
+        "Ten cornerstone destinations complete with multi-leg Dhaka routes, stay options, seasonal notes, and local food maps.",
+      flagshipCta: "Browse All 64 Districts",
+      tierFlagship: "Flagship",
+      distanceSuffix: "km",
+      foodEyebrow: "Regional Kitchen",
+      foodTitle: "What to Eat Across Bangladesh",
+      foodNote:
+        "Signature dishes, heritage sweets, and honest BDT price ranges—scroll sideways to taste the delta.",
+      foodCta: "Explore Food Index",
+      foodRailAria: "Horizontal rail of iconic regional foods",
+      heritageEyebrow: "UNESCO & GI Heritage",
+      heritageTitle: "World Heritage Sites & Official GI Crafts",
+      heritageNote:
+        "Bangladesh's three UNESCO World Heritage landmarks paired with certified Geographical Indication weaves, rice, sweets, and crafts.",
+      heritageCta: "Heritage Index",
+      giCta: "All GI Products",
+      unescoBadge: "UNESCO World Heritage",
+      giBadge: "GI Certified",
+      giHeading: "Official GI Products & Crafts",
+      giRailAria: "Horizontal rail of official GI certified products",
+    };
+---
+
+<div class="mx-auto flex max-w-6xl flex-col gap-16 px-4 sm:px-6">
+  <!-- Flagship 10 Spotlight Bento Grid -->
+  <section aria-labelledby="flagship-heading" class="flex flex-col gap-6">
+    <div class="flex flex-wrap items-end justify-between gap-4">
+      <div class="flex flex-col gap-2">
+        <Badge variant="paddy" class="w-fit">{copy.flagshipEyebrow}</Badge>
+        <h2 id="flagship-heading" class="m-0 font-bold text-ink">{copy.flagshipTitle}</h2>
+        <p class="m-0 max-w-2xl text-ink-secondary">{copy.flagshipNote}</p>
+      </div>
+      <Button href={localizedPath(lang, "/districts")} variant="secondary">
+        {copy.flagshipCta}
+      </Button>
+    </div>
+
+    <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-12">
+      {
+        flagshipDistricts.map((district, index) => {
+          const isWide = index < 2;
+          const divMeta = DIVISION_META[district.division];
+          return (
+            <div class:list={["reveal flex", isWide ? "lg:col-span-6" : "lg:col-span-3"]}>
+              <Card
+                href={localizedPath(lang, `/districts/${district.slug}`)}
+                padding={isWide ? "md" : "sm"}
+                class="flex-1"
+              >
+                {district.heroMedia && (
+                  <div slot="media" class="aspect-[3/2] w-full bg-surface-muted">
+                    <img
+                      src={district.heroMedia.url}
+                      alt={pickText(district.heroMedia.alt, lang)}
+                      width={district.heroMedia.width ?? 1600}
+                      height={district.heroMedia.height ?? 1067}
+                      loading="lazy"
+                      decoding="async"
+                      class="block h-full w-full object-cover"
+                    />
+                  </div>
+                )}
+
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <Badge variant={divMeta.badgeVariant}>{pickText(divMeta.name, lang)}</Badge>
+                  <span class="type-caption text-ink-muted">
+                    {formatNum(district.distanceFromDhakaKm)} {copy.distanceSuffix}
+                  </span>
+                </div>
+
+                <h3
+                  class:list={[
+                    "m-0 font-bold text-ink",
+                    isWide ? "text-xl sm:text-2xl" : "text-lg",
+                  ]}
+                >
+                  {pickText(district.name, lang)}
+                </h3>
+
+                {district.tagline && (
+                  <p class:list={["m-0 text-sm text-ink-secondary", isWide ? "" : "line-clamp-2"]}>
+                    {pickText(district.tagline, lang)}
+                  </p>
+                )}
+              </Card>
+            </div>
+          );
+        })
+      }
+    </div>
+  </section>
+
+  <!-- What to Eat Horizontal Scroll Rail -->
+  <section aria-labelledby="food-rail-heading" class="flex flex-col gap-5">
+    <div class="flex flex-wrap items-end justify-between gap-4">
+      <div class="flex flex-col gap-2">
+        <Badge variant="terracotta" class="w-fit">{copy.foodEyebrow}</Badge>
+        <h2 id="food-rail-heading" class="m-0 font-bold text-ink">{copy.foodTitle}</h2>
+        <p class="m-0 max-w-2xl text-ink-secondary">{copy.foodNote}</p>
+      </div>
+      <Button href={localizedPath(lang, "/food")} variant="secondary">
+        {copy.foodCta}
+      </Button>
+    </div>
+
+    <div
+      role="region"
+      aria-label={copy.foodRailAria}
+      tabindex="0"
+      class="snap-rail -mx-4 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-4 focus-visible:rounded-md sm:mx-0 sm:px-0"
+    >
+      {
+        foods.map((food) => (
+          <div class="w-[78vw] max-w-[18.5rem] shrink-0 snap-start sm:w-[18rem]">
+            <Card
+              href={localizedPath(lang, `/districts/${food.districtSlug}#food`)}
+              padding="sm"
+              class="h-full"
+            >
+              <div slot="media" class="aspect-[4/3] w-full bg-surface-muted">
+                <img
+                  src={food.media.url}
+                  alt={pickText(food.media.alt, lang)}
+                  width={food.media.width ?? 1200}
+                  height={food.media.height ?? 900}
+                  loading="lazy"
+                  decoding="async"
+                  class="block h-full w-full object-cover"
+                />
+              </div>
+
+              <div class="flex items-center justify-between gap-2">
+                <Badge variant="neutral">{districtLabel(food.districtSlug)}</Badge>
+                <span class="type-caption shrink-0 font-semibold text-river">
+                  {formatBdt(food.priceRangeBdt.min, lang)}–{formatBdt(food.priceRangeBdt.max, lang)}
+                </span>
+              </div>
+
+              <h3 class="m-0 text-base font-bold text-ink">{pickText(food.name, lang)}</h3>
+              <p class="m-0 line-clamp-2 text-sm text-ink-secondary">
+                {pickText(food.description, lang)}
+              </p>
+            </Card>
+          </div>
+        ))
+      }
+    </div>
+  </section>
+
+  <!-- UNESCO & GI Heritage Rail -->
+  <section aria-labelledby="heritage-rail-heading" class="flex flex-col gap-8">
+    <div class="flex flex-wrap items-end justify-between gap-4">
+      <div class="flex flex-col gap-2">
+        <Badge variant="brass" class="w-fit">{copy.heritageEyebrow}</Badge>
+        <h2 id="heritage-rail-heading" class="m-0 font-bold text-ink">{copy.heritageTitle}</h2>
+        <p class="m-0 max-w-2xl text-ink-secondary">{copy.heritageNote}</p>
+      </div>
+      <div class="flex flex-wrap gap-2">
+        <Button href={localizedPath(lang, "/heritage")} variant="secondary">
+          {copy.heritageCta}
+        </Button>
+        <Button href={localizedPath(lang, "/gi-products")} variant="ghost">
+          {copy.giCta}
+        </Button>
+      </div>
+    </div>
+
+    <div class="grid gap-6 md:grid-cols-3">
+      {
+        unescoPlaces.map((place) => {
+          const media = place.media[0];
+          return (
+            <div class="reveal flex">
+              <Card
+                href={localizedPath(lang, `/districts/${place.districtSlug}#places`)}
+                padding="md"
+                class="flex-1"
+              >
+                {media && (
+                  <div slot="media" class="aspect-[3/2] w-full bg-surface-muted">
+                    <img
+                      src={media.url}
+                      alt={pickText(media.alt, lang)}
+                      width={media.width ?? 1600}
+                      height={media.height ?? 1067}
+                      loading="lazy"
+                      decoding="async"
+                      class="block h-full w-full object-cover"
+                    />
+                  </div>
+                )}
+
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <Badge variant="terracotta">{copy.unescoBadge}</Badge>
+                  <span class="type-caption text-ink-muted">
+                    {districtLabel(place.districtSlug)}
+                  </span>
+                </div>
+
+                <h3 class="m-0 text-lg font-bold text-ink">{pickText(place.name, lang)}</h3>
+                <p class="m-0 line-clamp-3 text-sm text-ink-secondary">
+                  {pickText(place.story, lang)}
+                </p>
+              </Card>
+            </div>
+          );
+        })
+      }
+    </div>
+
+    <div class="flex flex-col gap-4">
+      <h3 class="m-0 text-xl font-bold text-ink">{copy.giHeading}</h3>
+      <div
+        role="region"
+        aria-label={copy.giRailAria}
+        tabindex="0"
+        class="snap-rail -mx-4 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-4 focus-visible:rounded-md sm:mx-0 sm:px-0"
+      >
+        {
+          giProducts.map((product) => (
+            <div class="w-[78vw] max-w-[18.5rem] shrink-0 snap-start sm:w-[17.5rem]">
+              <Card
+                href={localizedPath(lang, `/districts/${product.districtSlug}#products`)}
+                padding="sm"
+                class="h-full"
+              >
+                <div slot="media" class="aspect-[4/3] w-full bg-surface-muted">
+                  <img
+                    src={product.media.url}
+                    alt={pickText(product.media.alt, lang)}
+                    width={product.media.width ?? 1200}
+                    height={product.media.height ?? 900}
+                    loading="lazy"
+                    decoding="async"
+                    class="block h-full w-full object-cover"
+                  />
+                </div>
+
+                <div class="flex items-center justify-between gap-2">
+                  <Badge variant="paddy">{copy.giBadge}</Badge>
+                  <span class="type-caption shrink-0 text-ink-muted">
+                    {districtLabel(product.districtSlug)}
+                  </span>
+                </div>
+
+                <h4 class="m-0 font-display text-base font-bold text-ink">
+                  {pickText(product.name, lang)}
+                </h4>
+                <p class="m-0 line-clamp-2 text-sm text-ink-secondary">
+                  {pickText(product.craftStory, lang)}
+                </p>
+                <p class="m-0 mt-auto pt-1 text-xs font-semibold text-river">
+                  {formatBdt(product.priceRangeBdt.min, lang)}–
+                  {formatBdt(product.priceRangeBdt.max, lang)}
+                </p>
+              </Card>
+            </div>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+</div>
+
+<style>
+  .snap-rail {
+    scrollbar-width: thin;
+    scrollbar-color: var(--border-strong) transparent;
+    overscroll-behavior-x: contain;
+  }
+
+  .snap-rail::-webkit-scrollbar {
+    height: 8px;
+  }
+
+  .snap-rail::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .snap-rail::-webkit-scrollbar-thumb {
+    background-color: var(--border-strong);
+    border-radius: 9999px;
+  }
+</style>

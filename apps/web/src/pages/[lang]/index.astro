@@ -1,11 +1,16 @@
 ---
 import { BRAND_NAME, SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
+import type { District, LocalizedText } from "@64places/schema";
+import BangladeshMap from "../../components/map/BangladeshMap.astro";
+import HeroSection from "../../components/story/HeroSection.astro";
+import SpotlightRails from "../../components/story/SpotlightRails.astro";
 import Badge from "../../components/ui/Badge.astro";
 import Button from "../../components/ui/Button.astro";
 import Card from "../../components/ui/Card.astro";
 import BaseLayout from "../../layouts/BaseLayout.astro";
+import { DIVISION_CODES } from "../../data/bangladesh-map-paths.js";
 import { getContentSource } from "../../lib/content/index.js";
-import { isSupportedLocale, localizedPath, pickText, toBanglaDigits } from "../../lib/i18n.js";
+import { isSupportedLocale, localizedPath, pickText } from "../../lib/i18n.js";
 
 export function getStaticPaths() {
   return SUPPORTED_LOCALES.map((lang) => ({
@@ -18,48 +23,69 @@ const lang: SupportedLocale = isSupportedLocale(langParam) ? langParam : "en";
 const isBangla = lang === "bn";
 
 const source = getContentSource();
-const districts = await source.listDistricts();
+const [districts, allPlaces, allFoods, allProducts] = await Promise.all([
+  source.listDistricts(),
+  source.listAllPlaces(),
+  source.listAllFoods(),
+  source.listAllProducts(),
+]);
+
+const flagshipDistricts = districts.filter((d) => d.tier === "flagship");
+const unescoPlaces = allPlaces.filter((p) => p.unescoFlag);
+const giProducts = allProducts.filter((p) => p.giCertified);
+
+const districtBySlug = new Map(districts.map((d) => [d.slug, d]));
+const districtNamesBySlug: Record<string, LocalizedText> = {};
+for (const district of districts) {
+  districtNamesBySlug[district.slug] = district.name;
+}
+
+const showcaseSlugs = ["khulna", "bagerhat", "bandarban"];
+const showcaseDistricts: District[] = showcaseSlugs
+  .map((slug) => districtBySlug.get(slug))
+  .filter((d): d is District => Boolean(d));
+if (showcaseDistricts.length < 3) {
+  for (const fallback of flagshipDistricts) {
+    if (!showcaseDistricts.some((s) => s.slug === fallback.slug)) {
+      showcaseDistricts.push(fallback);
+    }
+    if (showcaseDistricts.length === 3) break;
+  }
+}
+
+const stats = {
+  districts: districts.length,
+  divisions: DIVISION_CODES.length,
+  flagship: flagshipDistricts.length,
+  foods: allFoods.length,
+  giProducts: giProducts.length,
+  unescoSites: unescoPlaces.length,
+};
 
 const copy = isBangla
   ? {
       title: `${BRAND_NAME} — বাংলাদেশের ৬৪ জেলার ভ্রমণ ও ঐতিহ্য নির্দেশিকা`,
       description:
         "বাংলাদেশের সব ৬৪ জেলার দর্শনীয় স্থান, ঐতিহ্যবাহী খাবার, জিআই পণ্য ও ঢাকা থেকে যাওয়ার সহজ পথনির্দেশিকা।",
-      eyebrow: "বাংলাদেশ · ৬৪ জেলা",
-      heading: "নদীমাতৃক বাংলার ৬৪ জেলার গল্প",
-      intro:
-        "বাংলা ও ইংরেজি ভাষায় বাংলাদেশের প্রতিটি জেলার ঐতিহ্য, খাবার, জিআই কারুশিল্প ও ঢাকা থেকে যাওয়ার যাচাইকৃত পথনির্দেশনা—মোবাইল ও কম নেটওয়ার্কের জন্য উপযোগী।",
-      ctaDistricts: "৬৪ জেলা ঘুরে দেখুন",
-      ctaPlan: "ভ্রমণ পরিকল্পনা করুন",
-      ctaEssentials: "ভ্রমণের প্রয়োজনীয় তথ্য",
       pillarsTitle: "প্রতিটি জেলায় যা পাচ্ছেন",
-      seededTitle: "প্রাথমিক জেলা নমুনা",
-      seededNote:
-        "ভ্রমণ গাইড, খাদ্যতালিকা ও যাচাইকৃত রুট কাঠামোসহ প্রাথমিক পর্যায়ের কয়েকটি জেলার তথ্য।",
-      tierFlagship: "ফ্ল্যাগশিপ",
-      tierPreview: "প্রিভিউ",
-      distanceSuffix: "কিমি (ঢাকা থেকে)",
-      styleguideLink: "ডেল্টা এডিটোরিয়াল স্টাইলগাইড দেখুন",
+      ctaEssentials: "ভ্রমণের প্রয়োজনীয় তথ্য",
+      styleguideLink: "ডেল্টা এডিটোরিয়াল স্টাইলগাইড",
+      closingTitle: "বাংলাদেশ ভ্রমণের প্রস্তুতি নিন",
+      closingBody:
+        "বিদেশি ও দেশীয় ভ্রমণকারীদের জন্য পারমিট, এটিএম বাস্তবতা, মোবাইল নেটওয়ার্ক, ভ্রমণ ক্যালেন্ডার ও জরুরি যোগাযোগ এক পাতায়।",
+      closingCta: "ট্রিপ প্ল্যানার খুলুন",
     }
   : {
       title: `${BRAND_NAME} — Bilingual Travel & Heritage Guide to All 64 Districts`,
       description:
         "Explore all 64 districts of Bangladesh with verified multi-leg Dhaka routes, iconic foods, GI products, and heritage stories.",
-      eyebrow: "Bangladesh · 64 Districts",
-      heading: "Sixty-Four Stories of the Delta",
-      intro:
-        "Verified multi-leg routes from Dhaka, iconic local foods, official GI crafts, and heritage stories across every district of Bangladesh—crafted in English and Bangla for fast mobile reading.",
-      ctaDistricts: "Explore 64 Districts",
-      ctaPlan: "Plan Your Trip",
-      ctaEssentials: "Bangladesh Essentials",
       pillarsTitle: "What Every Guide Covers",
-      seededTitle: "Featured Seed Districts",
-      seededNote:
-        "Early preview cards powered directly by our verified bilingual content schema and local seed fixtures.",
-      tierFlagship: "Flagship",
-      tierPreview: "Preview",
-      distanceSuffix: "km from Dhaka",
-      styleguideLink: "Inspect Delta Editorial Styleguide",
+      ctaEssentials: "Bangladesh Essentials",
+      styleguideLink: "Delta Editorial Styleguide",
+      closingTitle: "Travel Prepared Across the Delta",
+      closingBody:
+        "Check CHT & Sundarbans permits, cash/ATM realities, seasonal closures, Tourist Police contacts, and multi-day itineraries before leaving Dhaka.",
+      closingCta: "Open Trip Planner",
     };
 
 const pillars = [
@@ -108,89 +134,55 @@ const pillars = [
   lang={lang}
   alternatePaths={{ en: "/en/", bn: "/bn/" }}
 >
-  <div class="mx-auto flex max-w-6xl flex-col gap-16 px-4 py-12 sm:px-6 sm:py-16">
-    <section class="flex flex-col items-start gap-5 border-b border-border-subtle pb-12">
-      <Badge variant="river" size="md">{copy.eyebrow}</Badge>
-      <h1 class="type-display m-0 max-w-4xl font-bold text-ink">{copy.heading}</h1>
-      <p class="m-0 max-w-3xl text-lg text-ink-secondary">{copy.intro}</p>
-      <div class="flex flex-wrap gap-3 pt-2">
-        <Button href={localizedPath(lang, "/districts")} variant="primary" size="lg">
-          {copy.ctaDistricts}
-        </Button>
-        <Button href={localizedPath(lang, "/plan")} variant="secondary" size="lg">
-          {copy.ctaPlan}
-        </Button>
-        <Button href={localizedPath(lang, "/bangladesh-essentials")} variant="ghost" size="lg">
-          {copy.ctaEssentials}
-        </Button>
-      </div>
-    </section>
+  <div class="flex flex-col gap-16 pb-12 sm:gap-20 sm:pb-16">
+    <HeroSection lang={lang} stats={stats} showcaseDistricts={showcaseDistricts} />
 
-    <section aria-labelledby="pillars-heading" class="flex flex-col gap-6">
-      <h2 id="pillars-heading" class="m-0 font-bold text-ink">{copy.pillarsTitle}</h2>
-      <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-        {
-          pillars.map((pillar) => (
-            <Card padding="md">
-              <Badge variant={pillar.variant}>{pickText(pillar.badge, lang)}</Badge>
-              <h3 class="m-0 text-lg font-bold text-ink">{pickText(pillar.title, lang)}</h3>
-              <p class="m-0 text-sm text-ink-secondary">{pickText(pillar.body, lang)}</p>
-            </Card>
-          ))
-        }
-      </div>
-    </section>
+    <BangladeshMap lang={lang} districts={districts} />
 
-    <section aria-labelledby="seeded-heading" class="flex flex-col gap-6">
+    <SpotlightRails
+      lang={lang}
+      flagshipDistricts={flagshipDistricts}
+      foods={allFoods}
+      unescoPlaces={unescoPlaces}
+      giProducts={giProducts}
+      districtNamesBySlug={districtNamesBySlug}
+    />
+
+    <section aria-labelledby="pillars-heading" class="mx-auto flex w-full max-w-6xl flex-col gap-6 px-4 sm:px-6">
       <div class="flex flex-wrap items-end justify-between gap-4">
-        <div>
-          <h2 id="seeded-heading" class="m-0 font-bold text-ink">{copy.seededTitle}</h2>
-          <p class="mt-2 max-w-2xl text-ink-secondary">{copy.seededNote}</p>
-        </div>
-        <Button href={localizedPath(lang, "/styleguide")} variant="secondary">
+        <h2 id="pillars-heading" class="m-0 font-bold text-ink">{copy.pillarsTitle}</h2>
+        <Button href={localizedPath(lang, "/styleguide")} variant="ghost">
           {copy.styleguideLink}
         </Button>
       </div>
 
-      <div class="grid gap-6 md:grid-cols-3">
+      <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
         {
-          districts.map((district) => {
-            const distanceText = isBangla
-              ? toBanglaDigits(district.distanceFromDhakaKm)
-              : district.distanceFromDhakaKm.toLocaleString("en-US");
-            return (
-              <div class="reveal flex">
-                <Card padding="md" class="flex-1">
-                  <div class="flex flex-wrap items-center justify-between gap-2">
-                    <Badge variant={district.tier === "flagship" ? "paddy" : "neutral"}>
-                      {district.tier === "flagship" ? copy.tierFlagship : copy.tierPreview}
-                    </Badge>
-                    <span class="type-caption text-ink-muted">
-                      {distanceText} {copy.distanceSuffix}
-                    </span>
-                  </div>
-
-                  <h3 class="m-0 text-xl font-bold text-ink">{pickText(district.name, lang)}</h3>
-                  {
-                    district.tagline && (
-                      <p class="m-0 text-sm text-ink-secondary">
-                        {pickText(district.tagline, lang)}
-                      </p>
-                    )
-                  }
-
-                  <ul class="m-0 flex list-none flex-wrap gap-1.5 p-0 pt-1">
-                    {district.knownFor.slice(0, 3).map((item) => (
-                      <li class="rounded-sm bg-surface-muted px-2 py-1 text-xs text-ink-secondary">
-                        {pickText(item, lang)}
-                      </li>
-                    ))}
-                  </ul>
-                </Card>
-              </div>
-            );
-          })
+          pillars.map((pillar) => (
+            <div class="reveal flex">
+              <Card padding="md" class="flex-1">
+                <Badge variant={pillar.variant} class="w-fit">{pickText(pillar.badge, lang)}</Badge>
+                <h3 class="m-0 text-lg font-bold text-ink">{pickText(pillar.title, lang)}</h3>
+                <p class="m-0 text-sm text-ink-secondary">{pickText(pillar.body, lang)}</p>
+              </Card>
+            </div>
+          ))
         }
+      </div>
+
+      <div class="mt-4 flex flex-col items-start justify-between gap-5 rounded-lg border border-border-subtle bg-card p-6 shadow-card sm:flex-row sm:items-center sm:p-8">
+        <div class="flex flex-col gap-1.5">
+          <h3 class="m-0 font-display text-2xl font-bold text-ink">{copy.closingTitle}</h3>
+          <p class="m-0 max-w-2xl text-sm text-ink-secondary">{copy.closingBody}</p>
+        </div>
+        <div class="flex shrink-0 flex-wrap gap-3">
+          <Button href={localizedPath(lang, "/plan")} variant="primary">
+            {copy.closingCta}
+          </Button>
+          <Button href={localizedPath(lang, "/bangladesh-essentials")} variant="secondary">
+            {copy.ctaEssentials}
+          </Button>
+        </div>
       </div>
     </section>
   </div>
