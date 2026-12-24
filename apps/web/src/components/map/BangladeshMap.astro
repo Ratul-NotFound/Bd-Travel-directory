@@ -92,9 +92,16 @@ const divisionStats = DIVISION_CODES.map((code) => {
   const spanW = Math.max(maxX - minX + 135, 190);
   const spanH = Math.max(maxY - minY + 135, 220);
   const scale = Math.min(1.8, Math.max(1.18, Math.min(MAP_VIEWBOX.width / spanW, MAP_VIEWBOX.height / spanH) * 0.78));
-  // Translate percentage around transform-origin: center center (50%, 50%)
-  const txPct = Math.max(-28, Math.min(28, ((MAP_VIEWBOX.width / 2 - cx) / MAP_VIEWBOX.width) * 100 * scale));
-  const tyPct = Math.max(-28, Math.min(28, ((MAP_VIEWBOX.height / 2 - cy) / MAP_VIEWBOX.height) * 100 * scale));
+  // Clamp translate percentage around transform-origin: center center so zoomed SVG never clips outer edges or leaves empty gaps
+  const maxTranslate = 50 * (scale - 1);
+  const txPct = Math.max(
+    -maxTranslate,
+    Math.min(maxTranslate, ((MAP_VIEWBOX.width / 2 - cx) / MAP_VIEWBOX.width) * 100 * scale),
+  );
+  const tyPct = Math.max(
+    -maxTranslate,
+    Math.min(maxTranslate, ((MAP_VIEWBOX.height / 2 - cy) / MAP_VIEWBOX.height) * 100 * scale),
+  );
   return {
     code,
     count: members.length,
@@ -185,22 +192,20 @@ const flagshipLabels = BANGLADESH_MAP_DISTRICTS.filter(
     data-cta-prefix={copy.ctaPrefix}
     class="flex flex-col gap-6"
   >
-    <!-- Division Filter Tabs -->
+    <!-- Division Filter Buttons -->
     <div class="flex flex-wrap items-center gap-2">
       <div
-        role="tablist"
+        role="group"
         aria-label={copy.tabsLabel}
         class="flex flex-wrap items-center gap-2"
       >
         <button
           type="button"
-          role="tab"
           data-division-tab="all"
           data-zoom-scale="1"
           data-zoom-tx="0"
           data-zoom-ty="0"
-          aria-selected="true"
-          tabindex="0"
+          aria-pressed="true"
           class="touch-target div-tab rounded-full border border-border-subtle px-3.5 text-sm font-semibold"
         >
           <span>{copy.allLabel}</span>
@@ -213,13 +218,11 @@ const flagshipLabels = BANGLADESH_MAP_DISTRICTS.filter(
             return (
               <button
                 type="button"
-                role="tab"
                 data-division-tab={stat.code}
                 data-zoom-scale={stat.scale}
                 data-zoom-tx={stat.txPct}
                 data-zoom-ty={stat.tyPct}
-                aria-selected="false"
-                tabindex="-1"
+                aria-pressed="false"
                 class="touch-target div-tab rounded-full border border-border-subtle px-3.5 text-sm font-semibold"
               >
                 <span
@@ -700,8 +703,7 @@ const flagshipLabels = BANGLADESH_MAP_DISTRICTS.filter(
 
         for (const tab of tabs) {
           const isSelected = tab.dataset.divisionTab === division;
-          tab.setAttribute("aria-selected", isSelected ? "true" : "false");
-          tab.setAttribute("tabindex", isSelected ? "0" : "-1");
+          tab.setAttribute("aria-pressed", isSelected ? "true" : "false");
         }
 
         if (resetBtn) {
@@ -709,11 +711,17 @@ const flagshipLabels = BANGLADESH_MAP_DISTRICTS.filter(
         }
 
         if (svgEl && selectedTab) {
-          const scale = selectedTab.dataset.zoomScale ?? "1";
-          const tx = selectedTab.dataset.zoomTx ?? "0";
-          const ty = selectedTab.dataset.zoomTy ?? "0";
+          const rawScale = Number.parseFloat(selectedTab.dataset.zoomScale ?? "1");
+          const scale = Number.isFinite(rawScale) && rawScale >= 1 ? rawScale : 1;
+          const maxTranslate = 50 * (scale - 1);
+          const rawTx = Number.parseFloat(selectedTab.dataset.zoomTx ?? "0");
+          const rawTy = Number.parseFloat(selectedTab.dataset.zoomTy ?? "0");
+          const tx = Math.max(-maxTranslate, Math.min(maxTranslate, Number.isFinite(rawTx) ? rawTx : 0));
+          const ty = Math.max(-maxTranslate, Math.min(maxTranslate, Number.isFinite(rawTy) ? rawTy : 0));
           svgEl.style.transform =
-            division === "all" ? "translate3d(0, 0, 0) scale(1)" : `translate3d(${tx}%, ${ty}%, 0) scale(${scale})`;
+            division === "all"
+              ? "translate3d(0, 0, 0) scale(1)"
+              : `translate3d(${tx}%, ${ty}%, 0) scale(${scale})`;
         }
 
         this.dataset.activeDivision = division;
@@ -736,24 +744,6 @@ const flagshipLabels = BANGLADESH_MAP_DISTRICTS.filter(
       for (const tab of tabs) {
         tab.addEventListener("click", () => {
           applyDivisionFilter(tab.dataset.divisionTab ?? "all", tab);
-        });
-
-        tab.addEventListener("keydown", (event: KeyboardEvent) => {
-          const idx = tabs.indexOf(tab);
-          let nextIdx = -1;
-          if (event.key === "ArrowRight") nextIdx = (idx + 1) % tabs.length;
-          else if (event.key === "ArrowLeft") nextIdx = (idx - 1 + tabs.length) % tabs.length;
-          else if (event.key === "Home") nextIdx = 0;
-          else if (event.key === "End") nextIdx = tabs.length - 1;
-
-          if (nextIdx >= 0) {
-            event.preventDefault();
-            const target = tabs[nextIdx];
-            if (target) {
-              target.focus();
-              applyDivisionFilter(target.dataset.divisionTab ?? "all", target);
-            }
-          }
         });
       }
 
@@ -885,18 +875,18 @@ const flagshipLabels = BANGLADESH_MAP_DISTRICTS.filter(
       opacity var(--duration-fast) var(--ease-snappy);
   }
 
-  .div-tab[aria-selected="false"]:hover {
+  .div-tab[aria-pressed="false"]:hover {
     background-color: var(--bg-card-hover);
     border-color: var(--border-strong);
   }
 
-  .div-tab[aria-selected="true"] {
+  .div-tab[aria-pressed="true"] {
     background-color: var(--accent-river);
     border-color: transparent;
     color: var(--text-on-accent);
   }
 
-  .div-tab[aria-selected="true"]:hover {
+  .div-tab[aria-pressed="true"]:hover {
     background-color: var(--accent-river-hover);
   }
 
