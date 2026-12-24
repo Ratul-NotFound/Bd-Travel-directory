@@ -25,6 +25,7 @@ export interface WorkerEnvBase {
   CACHE_KV?: KVNamespaceLike;
   RATE_LIMIT_KV?: KVNamespaceLike;
   SUBMISSIONS_KV?: KVNamespaceLike;
+  ALLOW_UNBOUND_SUBMISSIONS?: string;
   TURNSTILE_SECRET_KEY?: string;
   OPEN_METEO_API_URL?: string;
   FX_API_URL?: string;
@@ -264,10 +265,35 @@ export async function handleSubmission(
   }
 
   let rawBody: unknown;
-  try {
-    rawBody = await request.json();
-  } catch {
-    return jsonResponse({ ok: false, error: "Invalid JSON body" }, 400);
+  const contentType = (request.headers.get("content-type") ?? "").toLowerCase();
+  if (
+    contentType.includes("application/x-www-form-urlencoded") ||
+    contentType.includes("multipart/form-data")
+  ) {
+    try {
+      const formData = await request.formData();
+      const formRecord: Record<string, unknown> = {};
+      for (const [key, value] of formData.entries()) {
+        if (typeof value === "string") {
+          formRecord[key] = value;
+        }
+      }
+      if (
+        formRecord.turnstileToken === undefined &&
+        typeof formRecord["cf-turnstile-response"] === "string"
+      ) {
+        formRecord.turnstileToken = formRecord["cf-turnstile-response"];
+      }
+      rawBody = formRecord;
+    } catch {
+      return jsonResponse({ ok: false, error: "Invalid form body" }, 400);
+    }
+  } else {
+    try {
+      rawBody = await request.json();
+    } catch {
+      return jsonResponse({ ok: false, error: "Invalid JSON body" }, 400);
+    }
   }
 
   if (typeof rawBody !== "object" || rawBody === null || Array.isArray(rawBody)) {
@@ -347,6 +373,8 @@ export async function handleSubmission(
     } catch {
       return jsonResponse({ ok: false, error: "Storage unavailable" }, 503);
     }
+  } else if (env.ALLOW_UNBOUND_SUBMISSIONS !== "true") {
+    return jsonResponse({ ok: false, error: "Submissions storage unavailable" }, 503);
   }
 
   return jsonResponse(

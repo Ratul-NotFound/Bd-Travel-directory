@@ -69,7 +69,6 @@ const copy = isBangla
         "বাংলাদেশের সব ৬৪ জেলার দর্শনীয় স্থান, ঐতিহ্যবাহী খাবার, জিআই পণ্য ও ঢাকা থেকে যাওয়ার সহজ পথনির্দেশিকা।",
       pillarsTitle: "প্রতিটি জেলায় যা পাচ্ছেন",
       ctaEssentials: "ভ্রমণের প্রয়োজনীয় তথ্য",
-      styleguideLink: "ডেল্টা এডিটোরিয়াল স্টাইলগাইড",
       closingTitle: "বাংলাদেশ ভ্রমণের প্রস্তুতি নিন",
       closingBody:
         "বিদেশি ও দেশীয় ভ্রমণকারীদের জন্য পারমিট, এটিএম বাস্তবতা, মোবাইল নেটওয়ার্ক, ভ্রমণ ক্যালেন্ডার ও জরুরি যোগাযোগ এক পাতায়।",
@@ -81,7 +80,6 @@ const copy = isBangla
         "Explore all 64 districts of Bangladesh with verified multi-leg Dhaka routes, iconic foods, GI products, and heritage stories.",
       pillarsTitle: "What Every Guide Covers",
       ctaEssentials: "Bangladesh Essentials",
-      styleguideLink: "Delta Editorial Styleguide",
       closingTitle: "Travel Prepared Across the Delta",
       closingBody:
         "Check CHT & Sundarbans permits, cash/ATM realities, seasonal closures, Tourist Police contacts, and multi-day itineraries before leaving Dhaka.",
@@ -149,12 +147,7 @@ const pillars = [
     />
 
     <section aria-labelledby="pillars-heading" class="mx-auto flex w-full max-w-6xl flex-col gap-6 px-4 sm:px-6">
-      <div class="flex flex-wrap items-end justify-between gap-4">
-        <h2 id="pillars-heading" class="m-0 font-bold text-ink">{copy.pillarsTitle}</h2>
-        <Button href={localizedPath(lang, "/styleguide")} variant="ghost">
-          {copy.styleguideLink}
-        </Button>
-      </div>
+      <h2 id="pillars-heading" class="m-0 font-bold text-ink">{copy.pillarsTitle}</h2>
 
       <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
         {

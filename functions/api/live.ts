@@ -19,7 +19,9 @@ const DEFAULT_FX_API_URL = "https://open.er-api.com/v6/latest/BDT";
 
 export interface WeatherPayload {
   tempC: number;
+  weatherCode: number;
   condition: string;
+  conditionBn: string;
   stale: boolean;
 }
 
@@ -35,7 +37,9 @@ export interface FxPayload {
 
 interface CachedWeatherRecord {
   tempC: number;
+  weatherCode: number;
   condition: string;
+  conditionBn: string;
   fetchedAt: number;
 }
 
@@ -49,11 +53,84 @@ interface CachedFxRecord {
   fetchedAt: number;
 }
 
+export const WMO_CONDITIONS: Readonly<Record<number, string>> = {
+  0: "Clear",
+  1: "Partly cloudy",
+  2: "Partly cloudy",
+  3: "Cloudy",
+  45: "Foggy",
+  48: "Foggy",
+  51: "Drizzle",
+  53: "Drizzle",
+  55: "Drizzle",
+  56: "Drizzle",
+  57: "Drizzle",
+  61: "Rain",
+  63: "Rain",
+  65: "Rain",
+  66: "Rain",
+  67: "Rain",
+  71: "Snow",
+  73: "Snow",
+  75: "Snow",
+  77: "Snow",
+  80: "Rain showers",
+  81: "Rain showers",
+  82: "Rain showers",
+  85: "Snow showers",
+  86: "Snow showers",
+  95: "Thunderstorm",
+  96: "Thunderstorm",
+  99: "Thunderstorm",
+};
+
+export const WMO_CONDITIONS_BN: Readonly<Record<number, string>> = {
+  0: "পরিষ্কার আকাশ",
+  1: "আংশিক মেঘলা",
+  2: "আংশিক মেঘলা",
+  3: "মেঘলা",
+  45: "কুয়াশাচ্ছন্ন",
+  48: "কুয়াশাচ্ছন্ন",
+  51: "গুঁড়ি গুঁড়ি বৃষ্টি",
+  53: "গুঁড়ি গুঁড়ি বৃষ্টি",
+  55: "গুঁড়ি গুঁড়ি বৃষ্টি",
+  56: "গুঁড়ি গুঁড়ি বৃষ্টি",
+  57: "গুঁড়ি গুঁড়ি বৃষ্টি",
+  61: "বৃষ্টি",
+  63: "বৃষ্টি",
+  65: "বৃষ্টি",
+  66: "বৃষ্টি",
+  67: "বৃষ্টি",
+  71: "তুষারপাত",
+  73: "তুষারপাত",
+  75: "তুষারপাত",
+  77: "তুষারপাত",
+  80: "বৃষ্টির ঝলক",
+  81: "বৃষ্টির ঝলক",
+  82: "বৃষ্টির ঝলক",
+  85: "তুষার ঝড়",
+  86: "তুষার ঝড়",
+  95: "বজ্রবৃষ্টি",
+  96: "বজ্রবৃষ্টি",
+  99: "বজ্রবৃষ্টি",
+};
+
+const CONDITION_EN_TO_BN: Readonly<Record<string, string>> = {
+  clear: "পরিষ্কার আকাশ",
+  "partly cloudy": "আংশিক মেঘলা",
+  cloudy: "মেঘলা",
+  foggy: "কুয়াশাচ্ছন্ন",
+  drizzle: "গুঁড়ি গুঁড়ি বৃষ্টি",
+  rain: "বৃষ্টি",
+  snow: "তুষারপাত",
+  "rain showers": "বৃষ্টির ঝলক",
+  "snow showers": "তুষার ঝড়",
+  thunderstorm: "বজ্রবৃষ্টি",
+  variable: "পরিবর্তনশীল",
+};
+
 function wmoCodeToCondition(code: number): string {
-  if (code === 0) return "Clear";
-  if (code === 1 || code === 2) return "Partly cloudy";
-  if (code === 3) return "Cloudy";
-  if (code === 45 || code === 48) return "Foggy";
+  if (Object.hasOwn(WMO_CONDITIONS, code)) return WMO_CONDITIONS[code]!;
   if (code >= 51 && code <= 57) return "Drizzle";
   if (code >= 61 && code <= 67) return "Rain";
   if (code >= 71 && code <= 77) return "Snow";
@@ -61,6 +138,28 @@ function wmoCodeToCondition(code: number): string {
   if (code >= 85 && code <= 86) return "Snow showers";
   if (code >= 95 && code <= 99) return "Thunderstorm";
   return "Variable";
+}
+
+function wmoCodeToConditionBn(code: number): string {
+  if (Object.hasOwn(WMO_CONDITIONS_BN, code)) return WMO_CONDITIONS_BN[code]!;
+  if (code >= 51 && code <= 57) return "গুঁড়ি গুঁড়ি বৃষ্টি";
+  if (code >= 61 && code <= 67) return "বৃষ্টি";
+  if (code >= 71 && code <= 77) return "তুষারপাত";
+  if (code >= 80 && code <= 82) return "বৃষ্টির ঝলক";
+  if (code >= 85 && code <= 86) return "তুষার ঝড়";
+  if (code >= 95 && code <= 99) return "বজ্রবৃষ্টি";
+  return "পরিবর্তনশীল";
+}
+
+function conditionToBnFallback(condition: string, weatherCode: number): string {
+  if (weatherCode >= 0) {
+    return wmoCodeToConditionBn(weatherCode);
+  }
+  const normalized = condition.trim().toLowerCase();
+  if (Object.hasOwn(CONDITION_EN_TO_BN, normalized)) {
+    return CONDITION_EN_TO_BN[normalized]!;
+  }
+  return "পরিবর্তনশীল";
 }
 
 function parseCachedWeather(raw: string | null): CachedWeatherRecord | null {
@@ -77,9 +176,23 @@ function parseCachedWeather(raw: string | null): CachedWeatherRecord | null {
     ) {
       return null;
     }
+    const weatherCode =
+      typeof obj.weatherCode === "number" && Number.isFinite(obj.weatherCode)
+        ? obj.weatherCode
+        : -1;
+    const conditionBn =
+      typeof obj.conditionBn === "string" && obj.conditionBn.trim() !== ""
+        ? obj.conditionBn.trim()
+        : conditionToBnFallback(obj.condition, weatherCode);
     const fetchedAt =
       typeof obj.fetchedAt === "number" && Number.isFinite(obj.fetchedAt) ? obj.fetchedAt : 0;
-    return { tempC: obj.tempC, condition: obj.condition, fetchedAt };
+    return {
+      tempC: obj.tempC,
+      weatherCode,
+      condition: obj.condition,
+      conditionBn,
+      fetchedAt,
+    };
   } catch {
     return null;
   }
@@ -150,7 +263,13 @@ async function resolveWeather(
   const cached = parseCachedWeather(await readKvSafe(env.CACHE_KV, key));
 
   if (cached && cached.fetchedAt > 0 && nowMs - cached.fetchedAt < WEATHER_TTL_SECONDS * 1000) {
-    return { tempC: cached.tempC, condition: cached.condition, stale: false };
+    return {
+      tempC: cached.tempC,
+      weatherCode: cached.weatherCode,
+      condition: cached.condition,
+      conditionBn: cached.conditionBn,
+      stale: false,
+    };
   }
 
   const baseUrl = env.OPEN_METEO_API_URL?.trim() || DEFAULT_OPEN_METEO_API_URL;
@@ -175,13 +294,20 @@ async function resolveWeather(
           const code = typeof rec.weather_code === "number" ? rec.weather_code : -1;
           if (typeof tempC === "number" && Number.isFinite(tempC)) {
             const condition = wmoCodeToCondition(code);
+            const conditionBn = wmoCodeToConditionBn(code);
             await writeKvSafe(
               env.CACHE_KV,
               key,
-              { tempC, condition, fetchedAt: nowMs } satisfies CachedWeatherRecord,
+              {
+                tempC,
+                weatherCode: code,
+                condition,
+                conditionBn,
+                fetchedAt: nowMs,
+              } satisfies CachedWeatherRecord,
               STALE_BACKUP_TTL_SECONDS,
             );
-            return { tempC, condition, stale: false };
+            return { tempC, weatherCode: code, condition, conditionBn, stale: false };
           }
         }
       }
@@ -191,7 +317,13 @@ async function resolveWeather(
   }
 
   if (cached) {
-    return { tempC: cached.tempC, condition: cached.condition, stale: true };
+    return {
+      tempC: cached.tempC,
+      weatherCode: cached.weatherCode,
+      condition: cached.condition,
+      conditionBn: cached.conditionBn,
+      stale: true,
+    };
   }
   return null;
 }
@@ -265,7 +397,7 @@ export async function onRequest(context: PagesContext<WorkerEnvBase>): Promise<R
   }
 
   const url = new URL(request.url);
-  const district = url.searchParams.get("district")?.trim() ?? "";
+  const district = url.searchParams.get("district")?.trim().toLowerCase() ?? "";
 
   if (!district || !SAFE_SLUG_RE.test(district)) {
     return jsonResponse({ available: false, error: "Invalid or missing district slug" }, 400);

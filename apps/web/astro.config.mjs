@@ -21,7 +21,7 @@ export default defineConfig({
       filter: (page) => {
         try {
           const { pathname } = new URL(page);
-          return !/\/(?:offline|search)(?:\/|$)/.test(pathname);
+          return !/\/(?:offline|search|styleguide)(?:\/|$)/.test(pathname);
         } catch {
           return true;
         }

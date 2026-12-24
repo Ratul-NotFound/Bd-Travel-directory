@@ -113,6 +113,7 @@ test.describe("64 Places Phase 1 MVP Release Gate", () => {
     expect(raw).toMatch(
       /\/images\/seed\/\*\s+Cache-Control:\s*public,\s*max-age=31536000,\s*immutable/,
     );
+    expect(raw).toMatch(/\/sw\.js\s+Cache-Control:\s*public,\s*max-age=0,\s*must-revalidate/);
   });
 
   test("landing map clicks navigate to flagship (Sylhet) and preview (Tangail) guides with zero errors", async ({
@@ -148,6 +149,11 @@ test.describe("64 Places Phase 1 MVP Release Gate", () => {
     await page.waitForURL(/\/bn\/districts\/sylhet\/?$/);
     await expect(page.locator("html")).toHaveAttribute("lang", "bn");
     await expect(page.locator("h1")).toContainText("সিলেট");
+
+    await page.locator('header a[hreflang="en"]').first().click();
+    await page.waitForURL(/\/en\/districts\/sylhet\/?$/);
+    await expect(page.locator("html")).toHaveAttribute("lang", "en");
+    await expect(page.locator("h1")).toContainText(/Sylhet/i);
 
     expect(pageErrors).toEqual([]);
     expect(consoleErrors).toEqual([]);
@@ -219,15 +225,20 @@ test.describe("64 Places Phase 1 MVP Release Gate", () => {
     expect(consoleErrors).toEqual([]);
   });
 
-  test("404 renders cleanly and /districts filter chips hide non-matching cards", async ({
-    page,
-  }) => {
+  test("404 renders cleanly with expected status and message", async ({ page }) => {
     const { pageErrors } = trackConsoleAndPageErrors(page);
     await enforceProductionHeaders(page);
 
     const notFoundResp = await page.goto("/en/nonexistent-qa-route/");
     expect(notFoundResp?.status()).toBe(404);
     await expect(page.locator("h1")).toContainText("This route doesn't exist on the map");
+
+    expect(pageErrors).toEqual([]);
+  });
+
+  test("/districts filter chips hide non-matching cards with zero errors", async ({ page }) => {
+    const { pageErrors, consoleErrors } = trackConsoleAndPageErrors(page);
+    await enforceProductionHeaders(page);
 
     await page.goto("/en/districts/");
     const allCards = page.locator("[data-district-card]");
@@ -243,6 +254,7 @@ test.describe("64 Places Phase 1 MVP Release Gate", () => {
     await expect(page.locator("[data-filter-status]")).toContainText("Showing 4 of 64 districts");
 
     expect(pageErrors).toEqual([]);
+    expect(consoleErrors).toEqual([]);
   });
 
   test("service worker caches visited routes and serves offline fallback when disconnected", async ({
@@ -265,8 +277,12 @@ test.describe("64 Places Phase 1 MVP Release Gate", () => {
     const hasController = await page.evaluate(() => Boolean(navigator.serviceWorker.controller));
     expect(hasController).toBe(true);
 
-    // Wait briefly for navigation cache write triggered by the SW fetch handler
-    await page.waitForTimeout(300);
+    // Wait for navigation cache write triggered by the SW fetch handler
+    await expect
+      .poll(async () => page.evaluate(async () => Boolean(await caches.match("/en/"))), {
+        timeout: 10_000,
+      })
+      .toBe(true);
 
     await context.setOffline(true);
     try {

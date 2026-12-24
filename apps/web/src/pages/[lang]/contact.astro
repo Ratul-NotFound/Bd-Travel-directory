@@ -15,6 +15,7 @@ const isBangla = lang === "bn";
 const source = getContentSource();
 const districts = await source.listDistricts();
 const validDistrictSlugsJson = JSON.stringify(districts.map((d) => d.slug));
+const turnstileSiteKey = String(import.meta.env.PUBLIC_TURNSTILE_SITE_KEY ?? "").trim();
 
 const topics = [
   { value: "general", label: isBangla ? "সাধারণ প্রশ্ন" : "General Question" },
@@ -48,6 +49,8 @@ const copy = isBangla
       staticFallback:
         "প্রিভিউ মোডে সার্ভার এন্ডপয়েন্ট সংযুক্ত নেই। নিচের আপনার বার্তার সারাংশ কপি করে রাখতে পারেন এবং লাইভ ডিপ্লয়মেন্টের পর আবার পাঠান।",
       validationError: "অনুগ্রহ করে নাম, বৈধ ইমেইল এবং অন্তত ১০ অক্ষরের বার্তা লিখুন।",
+      serverError: "আপনার অনুরোধটি জমা দেওয়া যায়নি। তথ্য যাচাই করে আবার চেষ্টা করুন।",
+      retryHint: "অনুগ্রহ করে কিছুক্ষণ পর আবার চেষ্টা করুন।",
       outdatedBanner: "আপনি একটি পুরোনো বা পরিবর্তিত তথ্য রিপোর্ট করছেন—এই ফর্মটি /api/report-এ জমা হবে।",
       endpointLabel: "জমা দেওয়ার ঠিকানা:",
     }
@@ -73,6 +76,8 @@ const copy = isBangla
       staticFallback:
         "The live API endpoint is offline in this static preview build. Your form validated cleanly; copy the summary below to save it until production endpoints are enabled.",
       validationError: "Please enter your name, a valid email address, and a message of at least 10 characters.",
+      serverError: "Could not submit your request. Please check your details and try again.",
+      retryHint: "Please try again in a moment.",
       outdatedBanner: "Reporting outdated information — this submission routes to /api/report.",
       endpointLabel: "Submission endpoint:",
     };
@@ -96,6 +101,8 @@ const copy = isBangla
     data-success={copy.successMsg}
     data-fallback={copy.staticFallback}
     data-validation={copy.validationError}
+    data-server-error={copy.serverError}
+    data-retry-hint={copy.retryHint}
     data-outdated-banner={copy.outdatedBanner}
   >
     <p
@@ -204,13 +211,17 @@ const copy = isBangla
         ></textarea>
       </div>
 
-      <!-- Turnstile integration placeholder hook -->
+      <!-- Turnstile integration hook -->
       <div
         data-turnstile-container
-        data-sitekey=""
-        class="rounded-md border border-dashed border-border-strong bg-surface-muted p-4 text-xs text-ink-muted"
+        data-sitekey={turnstileSiteKey}
+        class={
+          turnstileSiteKey
+            ? "cf-turnstile min-h-[65px]"
+            : "rounded-md border border-dashed border-border-strong bg-surface-muted p-4 text-xs text-ink-muted"
+        }
       >
-        {copy.turnstileNote}
+        {!turnstileSiteKey && copy.turnstileNote}
       </div>
 
       <div class="flex flex-wrap items-center justify-between gap-4 pt-1">
@@ -278,6 +289,21 @@ const copy = isBangla
     const successMsg = root.dataset.success ?? "Submitted.";
     const fallbackMsg = root.dataset.fallback ?? "API unavailable in static preview.";
     const validationMsg = root.dataset.validation ?? "Please check your inputs.";
+    const serverErrorMsg = root.dataset.serverError ?? "Submission failed.";
+    const retryHintMsg = root.dataset.retryHint ?? "Please try again in a moment.";
+
+    const turnstileContainer = root.querySelector<HTMLElement>("[data-turnstile-container]");
+    const turnstileSiteKey = (turnstileContainer?.dataset.sitekey ?? "").trim();
+    if (turnstileSiteKey) {
+      const turnstileScriptSrc = "https://challenges.cloudflare.com/turnstile/v0/api.js";
+      if (!document.querySelector(`script[src="${turnstileScriptSrc}"]`)) {
+        const script = document.createElement("script");
+        script.src = turnstileScriptSrc;
+        script.async = true;
+        script.defer = true;
+        document.head.appendChild(script);
+      }
+    }
 
     const syncEndpoint = () => {
       if (!form || !topicSelect) return;
@@ -381,8 +407,19 @@ const copy = isBangla
           showFeedback("ok", successMsg);
           form.reset();
           syncEndpoint();
-        } else {
+        } else if (res.status === 404) {
           showFeedback("warn", fallbackMsg, summary);
+        } else {
+          const errBody = (await res.json().catch(() => null)) as { error?: unknown } | null;
+          const serverDetail =
+            errBody && typeof errBody.error === "string" && errBody.error.trim() !== ""
+              ? errBody.error.trim()
+              : `HTTP ${res.status}`;
+          const shouldRetry = res.status === 429 || res.status >= 500;
+          const message = shouldRetry
+            ? `${serverErrorMsg} (${serverDetail}) — ${retryHintMsg}`
+            : `${serverErrorMsg} (${serverDetail})`;
+          showFeedback("error", message);
         }
       } catch {
         showFeedback("warn", fallbackMsg, summary);

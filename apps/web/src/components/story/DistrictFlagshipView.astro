@@ -804,6 +804,32 @@ const searchAliasText = Array.from(
   const BANGLA_DIGITS = ["০", "১", "২", "৩", "৪", "৫", "৬", "৭", "৮", "৯"];
   const toBn = (value: string): string =>
     value.replace(/\d/g, (digit) => BANGLA_DIGITS[Number(digit)] ?? digit);
+  const wmoCodeToBn = (code: number): string => {
+    if (code === 0) return "পরিষ্কার আকাশ";
+    if (code === 1 || code === 2) return "আংশিক মেঘলা";
+    if (code === 3) return "মেঘলা";
+    if (code === 45 || code === 48) return "কুয়াশাচ্ছন্ন";
+    if (code >= 51 && code <= 57) return "গুঁড়ি গুঁড়ি বৃষ্টি";
+    if (code >= 61 && code <= 67) return "বৃষ্টি";
+    if (code >= 71 && code <= 77) return "তুষারপাত";
+    if (code >= 80 && code <= 82) return "বৃষ্টির ঝলক";
+    if (code >= 85 && code <= 86) return "তুষার ঝড়";
+    if (code >= 95 && code <= 99) return "বজ্রবৃষ্টি";
+    return "";
+  };
+  const CONDITION_EN_TO_BN: Record<string, string> = {
+    clear: "পরিষ্কার আকাশ",
+    "partly cloudy": "আংশিক মেঘলা",
+    cloudy: "মেঘলা",
+    foggy: "কুয়াশাচ্ছন্ন",
+    drizzle: "গুঁড়ি গুঁড়ি বৃষ্টি",
+    rain: "বৃষ্টি",
+    snow: "তুষারপাত",
+    "rain showers": "বৃষ্টির ঝলক",
+    "snow showers": "তুষার ঝড়",
+    thunderstorm: "বজ্রবৃষ্টি",
+    variable: "পরিবর্তনশীল",
+  };
 
   const pill = document.querySelector<HTMLElement>("[data-weather-pill]");
   if (pill) {
@@ -839,8 +865,23 @@ const searchAliasText = Array.from(
           }
           const rounded = String(Math.round(rawTemp));
           const tempLabel = `${lang === "bn" ? toBn(rounded) : rounded}°C`;
-          const condition =
+          const conditionEn =
             typeof weather.condition === "string" ? weather.condition.trim() : "";
+          const conditionBn =
+            typeof weather.conditionBn === "string" ? weather.conditionBn.trim() : "";
+          const weatherCode =
+            typeof weather.weatherCode === "number" && Number.isFinite(weather.weatherCode)
+              ? weather.weatherCode
+              : -1;
+          const condition =
+            lang === "bn"
+              ? conditionBn ||
+                wmoCodeToBn(weatherCode) ||
+                (Object.hasOwn(CONDITION_EN_TO_BN, conditionEn.toLowerCase())
+                  ? CONDITION_EN_TO_BN[conditionEn.toLowerCase()]
+                  : "") ||
+                conditionEn
+              : conditionEn;
           liveEl.textContent = condition
             ? `${prefix} ${tempLabel} · ${condition}`
             : `${prefix} ${tempLabel}`;

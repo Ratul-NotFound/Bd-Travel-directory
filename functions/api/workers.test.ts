@@ -44,12 +44,47 @@ describe("/api/live", () => {
       env,
     });
     expect(invalidRes.status).toBe(400);
+  });
 
-    const upperRes = await liveOnRequest({
-      request: new Request("https://64places.example/api/live?district=Sylhet"),
-      env,
+  it("normalizes mixed-case district query (?district=Sylhet) and returns bilingual weather", async () => {
+    const { kv, store } = createMockKv();
+    const now = Date.now();
+    store.set("weather:sylhet", {
+      value: JSON.stringify({
+        tempC: 26.8,
+        weatherCode: 2,
+        condition: "Partly cloudy",
+        conditionBn: "আংশিক মেঘলা",
+        fetchedAt: now,
+      }),
     });
-    expect(upperRes.status).toBe(400);
+
+    const res = await liveOnRequest({
+      request: new Request("https://64places.example/api/live?district=Sylhet"),
+      env: { CACHE_KV: kv },
+    });
+
+    expect(res.status).toBe(200);
+    const body = (await res.json()) as {
+      available: boolean;
+      district: string;
+      weather: {
+        tempC: number;
+        weatherCode: number;
+        condition: string;
+        conditionBn: string;
+        stale: boolean;
+      };
+    };
+    expect(body.available).toBe(true);
+    expect(body.district).toBe("sylhet");
+    expect(body.weather).toEqual({
+      tempC: 26.8,
+      weatherCode: 2,
+      condition: "Partly cloudy",
+      conditionBn: "আংশিক মেঘলা",
+      stale: false,
+    });
   });
 
   it("returns 404 for syntactically valid unknown district", async () => {
@@ -76,7 +111,13 @@ describe("/api/live", () => {
     const { kv, store } = createMockKv();
     const now = Date.now();
     store.set("weather:sylhet", {
-      value: JSON.stringify({ tempC: 27.4, condition: "Partly cloudy", fetchedAt: now }),
+      value: JSON.stringify({
+        tempC: 27.4,
+        weatherCode: 2,
+        condition: "Partly cloudy",
+        conditionBn: "আংশিক মেঘলা",
+        fetchedAt: now,
+      }),
     });
     store.set("fx:BDT", {
       value: JSON.stringify({
@@ -100,13 +141,25 @@ describe("/api/live", () => {
     const body = (await res.json()) as {
       available: boolean;
       district: string;
-      weather: { tempC: number; condition: string; stale: boolean };
+      weather: {
+        tempC: number;
+        weatherCode: number;
+        condition: string;
+        conditionBn: string;
+        stale: boolean;
+      };
       fx: { base: string; rates: { USD: number; EUR: number; GBP: number }; stale: boolean };
     };
     expect(body).toEqual({
       available: true,
       district: "sylhet",
-      weather: { tempC: 27.4, condition: "Partly cloudy", stale: false },
+      weather: {
+        tempC: 27.4,
+        weatherCode: 2,
+        condition: "Partly cloudy",
+        conditionBn: "আংশিক মেঘলা",
+        stale: false,
+      },
       fx: {
         base: "BDT",
         rates: { USD: 0.0083, EUR: 0.0076, GBP: 0.0065 },
@@ -146,12 +199,24 @@ describe("/api/live", () => {
     const body = (await res.json()) as {
       available: boolean;
       district: string;
-      weather: { tempC: number; condition: string; stale: boolean };
+      weather: {
+        tempC: number;
+        weatherCode: number;
+        condition: string;
+        conditionBn: string;
+        stale: boolean;
+      };
       fx: { base: string; rates: { USD: number; EUR: number; GBP: number }; stale: boolean };
     };
     expect(body.available).toBe(true);
     expect(body.district).toBe("sylhet");
-    expect(body.weather).toEqual({ tempC: 31.2, condition: "Clear", stale: false });
+    expect(body.weather).toEqual({
+      tempC: 31.2,
+      weatherCode: 0,
+      condition: "Clear",
+      conditionBn: "পরিষ্কার আকাশ",
+      stale: false,
+    });
     expect(body.fx).toEqual({
       base: "BDT",
       rates: { USD: 0.0084, EUR: 0.0077, GBP: 0.0066 },
@@ -204,13 +269,25 @@ describe("/api/live", () => {
     const body = (await res.json()) as {
       available: boolean;
       district: string;
-      weather: { tempC: number; condition: string; stale: boolean };
+      weather: {
+        tempC: number;
+        weatherCode: number;
+        condition: string;
+        conditionBn: string;
+        stale: boolean;
+      };
       fx: { base: string; rates: { USD: number; EUR: number; GBP: number }; stale: boolean };
     };
     expect(body).toEqual({
       available: true,
       district: "coxs-bazar",
-      weather: { tempC: 29.0, condition: "Rain showers", stale: true },
+      weather: {
+        tempC: 29.0,
+        weatherCode: -1,
+        condition: "Rain showers",
+        conditionBn: "বৃষ্টির ঝলক",
+        stale: true,
+      },
       fx: {
         base: "BDT",
         rates: { USD: 0.0082, EUR: 0.0075, GBP: 0.0064 },
@@ -403,11 +480,86 @@ describe("/api/contact & /api/report", () => {
     expect(body).toEqual({ ok: false, error: "Storage unavailable" });
   });
 
+  it("returns 503 when SUBMISSIONS_KV is unbound by default", async () => {
+    const res = await contactOnRequest({
+      request: new Request("https://64places.example/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(validContact),
+      }),
+      env: {},
+    });
+
+    expect(res.status).toBe(503);
+    const body = (await res.json()) as { ok: boolean; error: string };
+    expect(body).toEqual({ ok: false, error: "Submissions storage unavailable" });
+  });
+
+  it("allows unbound SUBMISSIONS_KV when ALLOW_UNBOUND_SUBMISSIONS is true", async () => {
+    const res = await contactOnRequest({
+      request: new Request("https://64places.example/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(validContact),
+      }),
+      env: { ALLOW_UNBOUND_SUBMISSIONS: "true" },
+    });
+
+    expect(res.status).toBe(201);
+    const body = (await res.json()) as { ok: boolean; kind: string; stored: boolean };
+    expect(body.ok).toBe(true);
+    expect(body.kind).toBe("contact");
+    expect(body.stored).toBe(false);
+  });
+
+  it("accepts application/x-www-form-urlencoded POST body and maps cf-turnstile-response", async () => {
+    const { kv: submissionsKv, store: submissionsStore } = createMockKv();
+    const fetchSpy = vi.fn(async () => makeJsonResponse({ success: true }));
+    vi.stubGlobal("fetch", fetchSpy);
+
+    const formBody = new URLSearchParams({
+      topic: "outdated",
+      district: "sylhet",
+      route: "dhaka-to-sylhet-train",
+      name: "Tariq Hasan",
+      email: "tariq@example.com",
+      message: "Train fare increased by BDT 40 on Parabat Express.",
+      "cf-turnstile-response": "form-token",
+      website: "",
+    });
+
+    const res = await reportOnRequest({
+      request: new Request("https://64places.example/api/report", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8",
+          "cf-connecting-ip": "203.0.113.20",
+        },
+        body: formBody.toString(),
+      }),
+      env: {
+        TURNSTILE_SECRET_KEY: "test-secret",
+        SUBMISSIONS_KV: submissionsKv,
+      },
+    });
+
+    expect(res.status).toBe(201);
+    const body = (await res.json()) as { ok: boolean; kind: string; stored: boolean };
+    expect(body.ok).toBe(true);
+    expect(body.kind).toBe("report");
+    expect(body.stored).toBe(true);
+    expect(submissionsStore.size).toBe(1);
+    expect(fetchSpy).toHaveBeenCalledTimes(1);
+  });
+
   it("enforces KV rate limiting with 429 when limit is exceeded", async () => {
     const { kv: rateLimitKv } = createMockKv();
-    const env: WorkerEnvBase = { RATE_LIMIT_KV: rateLimitKv };
+    const env: WorkerEnvBase = {
+      RATE_LIMIT_KV: rateLimitKv,
+      ALLOW_UNBOUND_SUBMISSIONS: "true",
+    };
 
-    let lastStatus = 0;
+    const statuses: number[] = [];
     for (let i = 0; i < 11; i += 1) {
       const res = await contactOnRequest({
         request: new Request("https://64places.example/api/contact", {
@@ -420,9 +572,10 @@ describe("/api/contact & /api/report", () => {
         }),
         env,
       });
-      lastStatus = res.status;
+      statuses.push(res.status);
     }
 
-    expect(lastStatus).toBe(429);
+    expect(statuses.slice(0, 10)).toEqual(Array(10).fill(201));
+    expect(statuses[10]).toBe(429);
   });
 });

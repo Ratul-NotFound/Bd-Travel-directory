@@ -1,5 +1,5 @@
 ---
-import { DEFAULT_LOCALE, SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
+import { BRAND_NAME, DEFAULT_LOCALE, SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
 import SiteFooter from "../components/layout/SiteFooter.astro";
 import SiteHeader from "../components/layout/SiteHeader.astro";
 import { switchLocalePath } from "../lib/i18n.js";
@@ -12,6 +12,7 @@ export interface Props {
   alternatePaths?: Partial<Record<SupportedLocale, string>>;
   canonicalPath?: string;
   noindex?: boolean;
+  ogImage?: string;
 }
 
 const {
@@ -21,6 +22,7 @@ const {
   alternatePaths,
   canonicalPath,
   noindex = false,
+  ogImage = "/images/seed/dhaka-hero.svg",
 } = Astro.props;
 
 const isBangla = lang === "bn";
@@ -32,6 +34,8 @@ const resolvedDescription =
 
 const siteBase = Astro.site ?? Astro.url;
 const canonicalUrl = new URL(canonicalPath ?? Astro.url.pathname, siteBase).href;
+const ogImageUrl = new URL(ogImage, siteBase).href;
+const ogLocale = isBangla ? "bn_BD" : "en_US";
 
 const resolvedAlternates: Partial<Record<SupportedLocale, string>> = alternatePaths ?? {
   en: switchLocalePath(Astro.url.pathname, "en"),
@@ -56,6 +60,17 @@ const skipLabel = isBangla ? "মূল অংশে যান" : "Skip to main 
     <link rel="icon" type="image/svg+xml" href="/icons/icon-192.svg" />
     {noindex && <meta name="robots" content="noindex, follow" />}
     <link rel="canonical" href={canonicalUrl} />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={BRAND_NAME} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={resolvedDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:locale" content={ogLocale} />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={resolvedDescription} />
+    <meta name="twitter:image" content={ogImageUrl} />
     {
       SUPPORTED_LOCALES.map((locale) => {
         const href = resolvedAlternates[locale];

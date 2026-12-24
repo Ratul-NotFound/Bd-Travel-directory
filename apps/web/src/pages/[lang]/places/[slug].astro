@@ -99,6 +99,7 @@ const copy = isBangla
   lang={lang}
   alternatePaths={{ en: `/en/places/${place.slug}`, bn: `/bn/places/${place.slug}` }}
   canonicalPath={`/${lang}/places/${place.slug}`}
+  ogImage={primaryMedia?.url ?? district.heroMedia?.url}
 >
   <article
     data-pagefind-body

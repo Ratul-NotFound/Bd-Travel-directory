@@ -119,6 +119,7 @@ const jsonLd = buildDistrictJsonLd(bundle, lang, canonicalUrl);
   lang={lang}
   alternatePaths={alternatePaths}
   canonicalPath={canonicalPath}
+  ogImage={district.heroMedia?.url}
 >
   <JsonLd data={jsonLd} />
   {
