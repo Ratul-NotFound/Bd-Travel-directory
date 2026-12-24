@@ -14,10 +14,4 @@
   <path d="M0,640 C280,560 580,700 900,610 S1360,690 1600,580 L1600,1067 L0,1067 Z" fill="hsl(142 42% 24%)" opacity="0.24"/>
   <path d="M0,730 C340,660 680,780 1020,690 S1380,770 1600,690 L1600,1067 L0,1067 Z" fill="hsl(120 26% 38%)" opacity="0.3"/>
   <path d="M0,825 C360,780 760,860 1120,790 S1440,855 1600,810 L1600,1067 L0,1067 Z" fill="hsl(142 42% 24%)" opacity="0.45"/>
-  <rect x="96" y="704" width="896" height="267" rx="19" fill="hsl(42 40% 99% / 0.92)" stroke="hsl(142 42% 24%)" stroke-opacity="0.18" stroke-width="2"/>
-  <rect x="124" y="730" width="64" height="4" rx="2" fill="hsl(37 78% 32%)"/>
-  <text x="124" y="773" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="600" letter-spacing="2.2" fill="hsl(142 42% 24%)">RANGPUR DIVISION · DISTRICT PREVIEW</text>
-  <text x="124" y="843" font-family="Georgia, serif" font-size="58" font-weight="700" fill="hsl(204 28% 14%)">Panchagarh</text>
-  <text x="124" y="899" font-family="system-ui, sans-serif" font-size="35" font-weight="500" fill="hsl(204 16% 36%)">পঞ্চগড়</text>
-  <text x="124" y="944" font-family="ui-monospace, monospace" font-size="22" fill="hsl(142 42% 24%)">26.3411° N, 88.5542° E · 435 km from Dhaka</text>
 </svg>

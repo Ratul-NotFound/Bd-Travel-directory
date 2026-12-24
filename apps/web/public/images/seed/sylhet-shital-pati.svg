@@ -17,10 +17,4 @@
   </g>
   <circle cx="863" cy="363" r="37" fill="hsl(40 76% 42%)" opacity="0.38"/>
   <path d="M0,658 L1200,658 L1200,900 L0,900 Z" fill="hsl(188 64% 25%)" opacity="0.18"/>
-  <rect x="72" y="603" width="672" height="225" rx="14" fill="hsl(42 40% 99% / 0.92)" stroke="hsl(16 58% 36%)" stroke-opacity="0.18" stroke-width="2"/>
-  <rect x="100" y="629" width="48" height="4" rx="2" fill="hsl(40 76% 42%)"/>
-  <text x="100" y="662" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="600" letter-spacing="2.2" fill="hsl(16 58% 36%)">SYLHET · DPDT GI CERTIFIED</text>
-  <text x="100" y="720" font-family="Georgia, serif" font-size="43" font-weight="700" fill="hsl(204 28% 14%)">Sylhet Shital Pati (Cool Cane Mat)</text>
-  <text x="100" y="767" font-family="system-ui, sans-serif" font-size="26" font-weight="500" fill="hsl(204 16% 36%)">সিলেটের শীতল পাটি</text>
-  <text x="100" y="806" font-family="ui-monospace, monospace" font-size="17" fill="hsl(16 58% 36%)">BDT 800–4500</text>
 </svg>

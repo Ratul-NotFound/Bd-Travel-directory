@@ -16,10 +16,4 @@
   <rect x="980" y="560" width="56" height="180" rx="28" fill="hsl(16 58% 36%)" opacity="0.34"/>
   <rect x="1192" y="510" width="74" height="230" rx="37" fill="hsl(16 58% 36%)" opacity="0.34"/>
   <rect x="1408" y="560" width="56" height="180" rx="28" fill="hsl(16 58% 36%)" opacity="0.34"/>
-  <rect x="96" y="704" width="896" height="267" rx="19" fill="hsl(42 40% 99% / 0.92)" stroke="hsl(16 58% 36%)" stroke-opacity="0.18" stroke-width="2"/>
-  <rect x="124" y="730" width="64" height="4" rx="2" fill="hsl(188 64% 25%)"/>
-  <text x="124" y="773" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="600" letter-spacing="2.2" fill="hsl(16 58% 36%)">NAOGAON · HERITAGE</text>
-  <text x="124" y="843" font-family="Georgia, serif" font-size="58" font-weight="700" fill="hsl(204 28% 14%)">Kusumba Mosque</text>
-  <text x="124" y="899" font-family="system-ui, sans-serif" font-size="35" font-weight="500" fill="hsl(204 16% 36%)">কুসুম্বা মসজিদ</text>
-  <text x="124" y="944" font-family="ui-monospace, monospace" font-size="22" fill="hsl(16 58% 36%)">24.7547° N, 88.6852° E</text>
 </svg>

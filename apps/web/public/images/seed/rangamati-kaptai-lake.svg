@@ -14,10 +14,4 @@
   <path d="M0,610 Q340,560 680,620 T1360,595 L1600,610 L1600,1067 L0,1067 Z" fill="hsl(142 36% 30%)" opacity="0.22"/>
   <path d="M0,715 Q400,660 800,730 T1600,695 L1600,1067 L0,1067 Z" fill="hsl(188 64% 25%)" opacity="0.32"/>
   <path d="M0,835 Q380,790 760,845 T1600,820 L1600,1067 L0,1067 Z" fill="hsl(188 64% 25%)" opacity="0.48"/>
-  <rect x="96" y="704" width="896" height="267" rx="19" fill="hsl(42 40% 99% / 0.92)" stroke="hsl(188 64% 25%)" stroke-opacity="0.18" stroke-width="2"/>
-  <rect x="124" y="730" width="64" height="4" rx="2" fill="hsl(40 76% 42%)"/>
-  <text x="124" y="773" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="600" letter-spacing="2.2" fill="hsl(188 64% 25%)">RANGAMATI · NATURE</text>
-  <text x="124" y="843" font-family="Georgia, serif" font-size="58" font-weight="700" fill="hsl(204 28% 14%)">Kaptai Lake</text>
-  <text x="124" y="899" font-family="system-ui, sans-serif" font-size="35" font-weight="500" fill="hsl(204 16% 36%)">কাপ্তাই হ্রদ</text>
-  <text x="124" y="944" font-family="ui-monospace, monospace" font-size="22" fill="hsl(188 64% 25%)">22.6333° N, 92.2167° E</text>
 </svg>

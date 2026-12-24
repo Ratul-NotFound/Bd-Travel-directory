@@ -223,7 +223,7 @@ const statItems = [
 
     <!-- Asymmetric Editorial Masthead + Interactive Exhibition Stage -->
     <hero-mood-stage class="grid items-stretch gap-8 lg:grid-cols-12 lg:gap-10">
-      <div class="flex flex-col justify-between gap-6 lg:col-span-6">
+      <div class="flex min-w-0 flex-col justify-between gap-6 lg:col-span-6">
         <div class="flex flex-col gap-5">
           <h1 id="hero-heading" class="hero-arrive m-0 font-bold tracking-tight text-ink" style="--stagger: 1;">
             <span class="block text-4xl leading-[1.06] sm:text-5xl lg:text-6xl">
@@ -275,7 +275,7 @@ const statItems = [
       </div>
 
       <!-- Exhibition Frame Stage -->
-      <div class="hero-arrive relative flex flex-col lg:col-span-6" style="--stagger: 2;">
+      <div class="hero-arrive relative flex min-w-0 flex-col lg:col-span-6" style="--stagger: 2;">
         {
           activeMoodCards.map((item, idx) => {
             const divMeta = DIVISION_META[item.district.division];
