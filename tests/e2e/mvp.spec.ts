@@ -63,7 +63,7 @@ async function enforceProductionHeaders(page: Page) {
       });
     } catch (error) {
       const message = error instanceof Error ? error.message : String(error);
-      if (/disposed|closed|aborted|ended/i.test(message)) {
+      if (/disposed|closed|aborted/i.test(message)) {
         return;
       }
       throw error;
@@ -89,9 +89,6 @@ function trackConsoleAndPageErrors(page: Page) {
 }
 
 test.describe("64 Places Phase 1 MVP Release Gate", () => {
-  test.afterEach(async ({ page }) => {
-    await page.unrouteAll({ behavior: "ignoreErrors" });
-  });
   test("production _headers defines strict CSP, security headers, and immutable asset caching", () => {
     const raw = fs.readFileSync(HEADERS_FILE, "utf8");
     const csp = GLOBAL_SECURITY_HEADERS["Content-Security-Policy"] ?? "";
@@ -179,10 +176,7 @@ test.describe("64 Places Phase 1 MVP Release Gate", () => {
     await expect(page.locator("[data-search-results]")).toContainText(/bogura|বগুড়া|doi|দই/i);
 
     await page.locator('button[data-kind-filter="product"]').click();
-    await expect(page.locator("[data-search-results] .search-kind-badge").first()).toHaveText(
-      "GI Product",
-      { timeout: 15_000 },
-    );
+    await expect(enResults.first()).toBeVisible({ timeout: 15_000 });
     const badgeTexts = await page
       .locator("[data-search-results] .search-kind-badge")
       .allTextContents();

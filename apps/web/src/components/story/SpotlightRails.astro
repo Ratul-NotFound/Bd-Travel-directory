@@ -1,274 +1,116 @@
 ---
 import type { SupportedLocale } from "@64places/config";
-import type { District, Food, LocalizedText, Place, Product } from "@64places/schema";
-import { DIVISION_META } from "../../data/bangladesh-map-paths.js";
-import { formatBdt, localizedPath, pickText, toBanglaDigits } from "../../lib/i18n.js";
+import type { Food, LocalizedText, Place, Product } from "@64places/schema";
+import { formatBdt, localizedPath, pickText } from "../../lib/i18n.js";
 
 export interface Props {
   lang: SupportedLocale;
-  flagshipDistricts: District[];
   foods: Food[];
   unescoPlaces: Place[];
   giProducts: Product[];
   districtNamesBySlug: Record<string, LocalizedText>;
 }
 
-const { lang, flagshipDistricts, foods, unescoPlaces, giProducts, districtNamesBySlug } =
-  Astro.props;
+const { lang, foods, unescoPlaces, giProducts, districtNamesBySlug } = Astro.props;
 const isBangla = lang === "bn";
-
-const formatNum = (value: number): string =>
-  isBangla ? toBanglaDigits(value) : value.toLocaleString("en-US");
 
 const districtLabel = (slug: string): string => {
   const entry = districtNamesBySlug[slug];
   return entry ? pickText(entry, lang) : slug;
 };
 
-// Lock exact visual order so tall hero tiles land on our best 2-row landscapes
-const PREFERRED_ORDER = [
-  "sylhet",
-  "coxs-bazar",
-  "bandarban",
-  "khulna",
-  "bagerhat",
-  "dhaka",
-  "rangamati",
-  "bogura",
-  "naogaon",
-  "patuakhali",
-];
-
-const TERRAIN_BY_SLUG: Record<string, "hills" | "coast" | "heritage" | "rivers"> = {
-  sylhet: "hills",
-  bandarban: "hills",
-  rangamati: "hills",
-  "coxs-bazar": "coast",
-  patuakhali: "coast",
-  bagerhat: "heritage",
-  bogura: "heritage",
-  naogaon: "heritage",
-  khulna: "rivers",
-  dhaka: "rivers",
-};
-
-const orderedFlagships = [...flagshipDistricts].sort((a, b) => {
-  const idxA = PREFERRED_ORDER.indexOf(a.slug);
-  const idxB = PREFERRED_ORDER.indexOf(b.slug);
-  return (idxA === -1 ? 99 : idxA) - (idxB === -1 ? 99 : idxB);
-});
-
-const BENTO_SPANS = [
-  "md:col-span-6 lg:col-span-6 lg:row-span-2", // 0: Sylhet (6x2)
-  "md:col-span-6 lg:col-span-6 lg:row-span-1", // 1: Cox's Bazar (6x1)
-  "md:col-span-3 lg:col-span-3 lg:row-span-1", // 2: Bandarban (3x1)
-  "md:col-span-3 lg:col-span-3 lg:row-span-1", // 3: Khulna (3x1)
-  "md:col-span-3 lg:col-span-4 lg:row-span-2", // 4: Bagerhat (4x2)
-  "md:col-span-3 lg:col-span-4 lg:row-span-1", // 5: Dhaka (4x1)
-  "md:col-span-3 lg:col-span-4 lg:row-span-1", // 6: Rangamati (4x1)
-  "md:col-span-3 lg:col-span-3 lg:row-span-1", // 7: Bogura (3x1)
-  "md:col-span-3 lg:col-span-3 lg:row-span-1", // 8: Naogaon (3x1)
-  "md:col-span-3 lg:col-span-2 lg:row-span-1", // 9: Patuakhali (2x1)
-];
-
-const terrainFilters = [
-  { id: "all", label: { en: "All 10", bn: "সব ১০টি" } },
-  { id: "hills", label: { en: "Hills & Tea", bn: "পাহাড় ও চা" } },
-  { id: "coast", label: { en: "Coast & Sea", bn: "সমুদ্র ও উপকূল" } },
-  { id: "heritage", label: { en: "Heritage", bn: "ঐতিহ্য" } },
-  { id: "rivers", label: { en: "Rivers & Delta", bn: "নদী ও সুন্দরবন" } },
-] as const;
-
 const copy = isBangla
   ? {
-      flagshipEyebrow: "শীর্ষ গন্তব্য",
-      flagshipTitle: "প্রধান ১০ জেলা",
-      flagshipCta: "সব ৬৪ জেলা",
-      filterAria: "ভূপ্রকৃতি অনুযায়ী ফিল্টার",
-      distanceSuffix: "কিমি",
-      foodEyebrow: "আঞ্চলিক স্বাদ",
-      foodTitle: "কোথায় কী খাবেন",
+      foodTitle: "বাংলাদেশের সেরা খাবার",
       foodCta: "সব খাবার",
       foodRailAria: "ঐতিহ্যবাহী আঞ্চলিক খাবারের সারি",
       foodRevealLabel: "কোথায় পাবেন",
       foodHideLabel: "বন্ধ করুন",
-      foodOpenLink: "বিস্তারিত",
-      heritageEyebrow: "ঐতিহ্য ও কারুশিল্প",
-      heritageTitle: "ইউনেস্কো সাইট ও জিআই পণ্য",
+      foodOpenLink: "গাইড",
+      unescoTitle: "ইউনেস্কো ও জিআই ঐতিহ্য",
       heritageCta: "ঐতিহ্য",
       giCta: "সব জিআই পণ্য",
       unescoBadge: "ইউনেস্কো",
-      giBadge: "জিআই স্বীকৃত",
-      giHeading: "স্বীকৃত জিআই পণ্য",
+      giBadge: "জিআই",
+      giHeading: "স্বীকৃত জিআই কারুশিল্প ও স্বাদ",
       giRailAria: "সরকারি জিআই পণ্যের সারি",
+      prevAria: "বামে সরান",
+      nextAria: "ডানে সরান",
     }
   : {
-      flagshipEyebrow: "Destinations",
-      flagshipTitle: "Ten Essential Places",
-      flagshipCta: "All 64 districts",
-      filterAria: "Filter destinations by landscape",
-      distanceSuffix: "km",
-      foodEyebrow: "Cuisine",
       foodTitle: "What to Eat",
       foodCta: "All food",
       foodRailAria: "Horizontal rail of iconic regional foods",
       foodRevealLabel: "Where to try",
-      foodHideLabel: "Hide spot",
+      foodHideLabel: "Hide",
       foodOpenLink: "Guide",
-      heritageEyebrow: "Heritage & Craft",
-      heritageTitle: "UNESCO & GI Highlights",
+      unescoTitle: "UNESCO & GI Heritage",
       heritageCta: "Heritage",
       giCta: "All GI crafts",
       unescoBadge: "UNESCO",
-      giBadge: "GI Certified",
-      giHeading: "Registered GI Crafts",
+      giBadge: "GI Craft",
+      giHeading: "Registered GI Crafts & Flavors",
       giRailAria: "Horizontal rail of official GI certified products",
+      prevAria: "Scroll left",
+      nextAria: "Scroll right",
     };
+
+const primaryUnesco = unescoPlaces[0];
+const secondaryUnesco = unescoPlaces.slice(1, 3);
 ---
 
-<div class="mx-auto flex w-full max-w-7xl flex-col gap-16 overflow-x-clip px-4 sm:gap-20 sm:px-6 lg:px-8">
-  <!-- 1. Interactive 12-Col Asymmetric Bento Mosaic (Clean, Minimal Text) -->
-  <section aria-labelledby="flagship-heading" class="flex flex-col gap-6">
-    <bento-showcase-grid data-filtered="false" class="flex flex-col gap-6">
-      <div class="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
-        <div class="flex flex-col gap-1.5">
-          <span class="text-xs font-bold uppercase tracking-wider text-river">
-            {copy.flagshipEyebrow}
-          </span>
-          <h2 id="flagship-heading" class="m-0 font-display text-3xl font-bold text-ink sm:text-4xl">
-            {copy.flagshipTitle}
-          </h2>
-        </div>
+<div class="mx-auto flex w-full max-w-7xl flex-col gap-20 overflow-x-clip px-4 sm:px-6 lg:px-8">
+  <!-- 1. Minimal Drag-to-Scroll Culinary Carousel -->
+  <section aria-labelledby="food-rail-heading" class="flex flex-col gap-6">
+    <div class="flex flex-wrap items-center justify-between gap-4">
+      <h2 id="food-rail-heading" class="m-0 font-display text-3xl font-bold text-ink sm:text-4xl">
+        {copy.foodTitle}
+      </h2>
 
-        <!-- Interactive Terrain Filter Pills + All 64 Link -->
-        <div class="flex flex-wrap items-center gap-2">
-          <div role="group" aria-label={copy.filterAria} class="flex flex-wrap gap-1.5">
-            {
-              terrainFilters.map((f, idx) => (
-                <button
-                  type="button"
-                  data-bento-filter={f.id}
-                  aria-pressed={idx === 0 ? "true" : "false"}
-                  class="bento-filter-btn touch-target rounded-full border border-border-subtle bg-card px-3.5 text-xs font-semibold text-ink-secondary transition-colors hover:bg-card-hover hover:text-ink"
-                >
-                  {pickText(f.label, lang)}
-                </button>
-              ))
-            }
-          </div>
-          <a
-            href={localizedPath(lang, "/districts")}
-            class="touch-target rounded-full bg-river px-4 text-xs font-semibold text-on-accent no-underline transition-colors hover:bg-river-hover"
-          >
-            {copy.flagshipCta} →
-          </a>
-        </div>
+      <div class="flex items-center gap-2">
+        <button
+          type="button"
+          data-rail-prev="food-rail"
+          aria-label={copy.prevAria}
+          class="touch-target hidden h-10 w-10 rounded-full border border-border-subtle bg-card text-sm font-bold text-ink hover:bg-card-hover sm:inline-flex"
+        >
+          ←
+        </button>
+        <button
+          type="button"
+          data-rail-next="food-rail"
+          aria-label={copy.nextAria}
+          class="touch-target hidden h-10 w-10 rounded-full border border-border-subtle bg-card text-sm font-bold text-ink hover:bg-card-hover sm:inline-flex"
+        >
+          →
+        </button>
+        <a
+          href={localizedPath(lang, "/food")}
+          class="touch-target rounded-full border border-border-strong bg-card px-4 text-xs font-semibold text-ink no-underline transition-colors hover:bg-card-hover"
+        >
+          {copy.foodCta} →
+        </a>
       </div>
-
-      <!-- Locked 12-Column Asymmetric Mosaic -->
-      <div class="bento-grid grid auto-rows-[215px] grid-cols-1 gap-4 sm:grid-cols-6 lg:grid-cols-12">
-        {
-          orderedFlagships.map((district, index) => {
-            const divMeta = DIVISION_META[district.division];
-            const terrain = TERRAIN_BY_SLUG[district.slug] ?? "rivers";
-            const spanClass = BENTO_SPANS[index] ?? "md:col-span-3 lg:col-span-4";
-            return (
-              <a
-                href={localizedPath(lang, `/districts/${district.slug}`)}
-                data-bento-tile
-                data-terrain={terrain}
-                style={`--stagger: ${index};`}
-                class:list={[
-                  "bento-tile reveal group relative flex flex-col justify-between overflow-hidden rounded-2xl bg-surface-muted p-5 text-white no-underline shadow-card hover:-translate-y-1 hover:shadow-card-hover",
-                  spanClass,
-                ]}
-              >
-                {district.heroMedia && (
-                  <img
-                    src={district.heroMedia.url}
-                    alt={pickText(district.heroMedia.alt, lang)}
-                    width={district.heroMedia.width ?? 1280}
-                    height={district.heroMedia.height ?? 720}
-                    loading="lazy"
-                    decoding="async"
-                    class="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.05]"
-                  />
-                )}
-                <!-- Subtle dark vignette + mouse-tracking spotlight overlay -->
-                <div
-                  aria-hidden="true"
-                  class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-black/25"
-                />
-                <div
-                  aria-hidden="true"
-                  class="bento-spotlight pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-300 group-hover:opacity-100"
-                />
-
-                <!-- Essential Top Meta Only -->
-                <div class="relative z-10 flex items-center justify-between gap-2 text-xs font-medium text-white/90">
-                  <span class="rounded-full bg-black/40 px-2.5 py-1 backdrop-blur-sm">
-                    {pickText(divMeta.name, lang)} · {formatNum(district.distanceFromDhakaKm)}{" "}
-                    {copy.distanceSuffix}
-                  </span>
-                </div>
-
-                <!-- Essential Bottom Title + Hover Arrow -->
-                <div class="relative z-10 flex items-end justify-between gap-2">
-                  <h3
-                    class:list={[
-                      "m-0 font-display font-bold text-white",
-                      index === 0 ? "text-2xl sm:text-4xl" : index === 1 || index === 4 ? "text-2xl sm:text-3xl" : "text-xl sm:text-2xl",
-                    ]}
-                  >
-                    {pickText(district.name, lang)}
-                  </h3>
-                  <span
-                    aria-hidden="true"
-                    class="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-white/20 text-sm text-white backdrop-blur-sm transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:bg-white group-hover:text-[#14191D]"
-                  >
-                    ↗
-                  </span>
-                </div>
-              </a>
-            );
-          })
-        }
-      </div>
-    </bento-showcase-grid>
-  </section>
-
-  <!-- 2. Clean Minimal Culinary Carousel (Zero Multi-Line Paragraphs) -->
-  <section aria-labelledby="food-rail-heading" class="flex flex-col gap-5">
-    <div class="flex flex-wrap items-end justify-between gap-4">
-      <div class="flex flex-col gap-1">
-        <span class="text-xs font-bold uppercase tracking-wider text-terracotta">
-          {copy.foodEyebrow}
-        </span>
-        <h2 id="food-rail-heading" class="m-0 font-display text-3xl font-bold text-ink sm:text-4xl">
-          {copy.foodTitle}
-        </h2>
-      </div>
-      <a
-        href={localizedPath(lang, "/food")}
-        class="touch-target shrink-0 rounded-full border border-border-strong bg-card px-4 py-2 text-xs font-semibold text-ink no-underline shadow-sm transition-colors hover:bg-card-hover"
-      >
-        {copy.foodCta} →
-      </a>
     </div>
 
     <div
+      id="food-rail"
+      data-drag-rail
       role="region"
       aria-label={copy.foodRailAria}
       tabindex="0"
-      class="snap-rail -mx-4 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-5 focus-visible:outline-none sm:mx-0 sm:px-0"
+      class="snap-rail -mx-4 flex cursor-grab snap-x snap-mandatory gap-5 overflow-x-auto px-4 pb-4 focus-visible:outline-none sm:mx-0 sm:px-0"
     >
       {
-        foods.map((food) => {
+        foods.map((food, idx) => {
           const topSpot = food.whereToTry[0];
           const panelId = `food-spot-${food.slug}`;
           return (
-            <div class="w-[74vw] max-w-[17.5rem] shrink-0 snap-start sm:w-[17rem]">
-              <article class="group flex h-full flex-col overflow-hidden rounded-2xl border border-border-subtle bg-card shadow-card transition-all duration-300 hover:-translate-y-1 hover:shadow-card-hover">
+            <div
+              style={`--stagger: ${Math.min(idx, 5)};`}
+              class="reveal w-[74vw] max-w-[18.5rem] shrink-0 snap-start sm:w-[17.5rem]"
+            >
+              <article class="flex h-full flex-col overflow-hidden rounded-2xl border border-border-subtle bg-card shadow-card transition-shadow hover:shadow-card-hover">
                 <div class="relative aspect-[4/3] w-full overflow-hidden bg-surface-muted">
                   <img
                     src={food.media.url}
@@ -277,9 +119,10 @@ const copy = isBangla
                     height={food.media.height ?? 720}
                     loading="lazy"
                     decoding="async"
-                    class="block h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.04]"
+                    draggable="false"
+                    class="block h-full w-full object-cover"
                   />
-                  <span class="absolute right-2.5 top-2.5 rounded-full bg-black/70 px-2.5 py-1 text-xs font-semibold text-white backdrop-blur-sm">
+                  <span class="absolute right-3 top-3 rounded-full bg-black/70 px-2.5 py-1 text-xs font-semibold text-white backdrop-blur-sm">
                     {formatBdt(food.priceRangeBdt.min, lang)}–{formatBdt(food.priceRangeBdt.max, lang)}
                   </span>
                 </div>
@@ -288,7 +131,7 @@ const copy = isBangla
                   <span class="text-xs font-semibold text-terracotta">
                     {districtLabel(food.districtSlug)}
                   </span>
-                  <h3 class="m-0 font-display text-lg font-bold leading-snug text-ink">
+                  <h3 class="m-0 font-display text-lg font-bold text-ink">
                     {pickText(food.name, lang)}
                   </h3>
 
@@ -300,7 +143,7 @@ const copy = isBangla
                       inert
                     >
                       <div class="accordion-panel-inner">
-                        <div class="flex flex-col gap-0.5 p-2.5 text-xs">
+                        <div class="flex flex-col gap-0.5 p-3 text-xs">
                           <span class="font-bold text-terracotta">{pickText(topSpot.name, lang)}</span>
                           {topSpot.area && (
                             <span class="text-ink-secondary">{pickText(topSpot.area, lang)}</span>
@@ -320,14 +163,14 @@ const copy = isBangla
                         data-label-hide={copy.foodHideLabel}
                         aria-expanded="false"
                         aria-controls={panelId}
-                        class="touch-target rounded-full border border-border-strong bg-card px-3 text-xs font-semibold text-ink hover:bg-card-hover"
+                        class="touch-target rounded-full border border-border-strong bg-card px-3.5 text-xs font-semibold text-ink hover:bg-card-hover"
                       >
                         {copy.foodRevealLabel}
                       </button>
                     )}
                     <a
                       href={localizedPath(lang, `/food/${food.slug}`)}
-                      class="touch-target ml-auto px-1.5 text-xs font-semibold text-river no-underline hover:underline"
+                      class="touch-target ml-auto px-2 text-xs font-semibold text-river no-underline hover:underline"
                     >
                       {copy.foodOpenLink} →
                     </a>
@@ -341,91 +184,142 @@ const copy = isBangla
     </div>
   </section>
 
-  <!-- 3. Clean Minimal UNESCO & GI Showcase -->
-  <section aria-labelledby="heritage-rail-heading" class="flex flex-col gap-6">
-    <div class="flex flex-wrap items-end justify-between gap-4">
-      <div class="flex flex-col gap-1">
-        <span class="text-xs font-bold uppercase tracking-wider text-brass">
-          {copy.heritageEyebrow}
-        </span>
-        <h2 id="heritage-rail-heading" class="m-0 font-display text-3xl font-bold text-ink sm:text-4xl">
-          {copy.heritageTitle}
-        </h2>
-      </div>
+  <!-- 2. Asymmetric UNESCO World Heritage (7:5) & GI Drag Rail -->
+  <section aria-labelledby="heritage-rail-heading" class="flex flex-col gap-8">
+    <div class="flex flex-wrap items-center justify-between gap-4">
+      <h2 id="heritage-rail-heading" class="m-0 font-display text-3xl font-bold text-ink sm:text-4xl">
+        {copy.unescoTitle}
+      </h2>
       <div class="flex flex-wrap gap-2">
         <a
           href={localizedPath(lang, "/heritage")}
-          class="touch-target rounded-full border border-border-strong bg-card px-4 py-2 text-xs font-semibold text-ink no-underline shadow-sm transition-colors hover:bg-card-hover"
+          class="touch-target rounded-full border border-border-strong bg-card px-4 text-xs font-semibold text-ink no-underline transition-colors hover:bg-card-hover"
         >
           {copy.heritageCta}
         </a>
         <a
           href={localizedPath(lang, "/gi-products")}
-          class="touch-target px-3 py-2 text-xs font-semibold text-river no-underline hover:underline"
+          class="touch-target px-3 text-xs font-semibold text-river no-underline hover:underline"
         >
           {copy.giCta} →
         </a>
       </div>
     </div>
 
-    <!-- 3 Photo-Overlay UNESCO Tiles -->
-    <div class="grid gap-4 md:grid-cols-3">
-      {
-        unescoPlaces.map((place, idx) => {
-          const media = place.media[0];
-          return (
-            <a
-              href={localizedPath(lang, `/districts/${place.districtSlug}#places`)}
-              style={`--stagger: ${idx};`}
-              class="reveal group relative flex aspect-[16/10] w-full flex-col justify-between overflow-hidden rounded-2xl bg-surface-muted p-5 text-white no-underline shadow-card transition-all duration-300 hover:-translate-y-1 hover:shadow-card-hover"
-            >
-              {media && (
-                <img
-                  src={media.url}
-                  alt={pickText(media.alt, lang)}
-                  width={media.width ?? 1280}
-                  height={media.height ?? 720}
-                  loading="lazy"
-                  decoding="async"
-                  class="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.04]"
-                />
-              )}
-              <div
-                aria-hidden="true"
-                class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-black/25"
+    <!-- Asymmetric 7:5 UNESCO Photo Spread (Zero Long Stories on Cards) -->
+    {
+      primaryUnesco && (
+        <div class="grid gap-5 lg:grid-cols-12">
+          <a
+            href={localizedPath(lang, `/districts/${primaryUnesco.districtSlug}#places`)}
+            class="reveal group relative flex min-h-[280px] flex-col justify-end overflow-hidden rounded-2xl bg-[#0F1418] p-6 text-white no-underline shadow-card hover:shadow-card-hover sm:min-h-[360px] lg:col-span-7"
+          >
+            {primaryUnesco.media[0] && (
+              <img
+                src={primaryUnesco.media[0].url}
+                alt={pickText(primaryUnesco.media[0].alt, lang)}
+                width={primaryUnesco.media[0].width ?? 1280}
+                height={primaryUnesco.media[0].height ?? 720}
+                loading="lazy"
+                decoding="async"
+                class="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.04]"
               />
-              <div class="relative z-10 flex items-center justify-between text-xs">
-                <span class="rounded-full bg-terracotta px-2.5 py-0.5 font-semibold text-white">
+            )}
+            <div
+              aria-hidden="true"
+              class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-transparent"
+            />
+            <div class="relative z-10 flex flex-col gap-1.5">
+              <div class="flex items-center gap-2 text-xs">
+                <span class="rounded-full bg-white/20 px-2.5 py-0.5 font-semibold backdrop-blur-sm">
                   {copy.unescoBadge}
                 </span>
-                <span class="rounded-full bg-black/45 px-2.5 py-0.5 font-medium text-white backdrop-blur-sm">
-                  {districtLabel(place.districtSlug)}
-                </span>
+                <span class="text-white/80">{districtLabel(primaryUnesco.districtSlug)}</span>
               </div>
-              <h3 class="relative z-10 m-0 font-display text-xl font-bold text-white sm:text-2xl">
-                {pickText(place.name, lang)}
+              <h3 class="m-0 font-display text-2xl font-bold text-white sm:text-3xl">
+                {pickText(primaryUnesco.name, lang)}
               </h3>
-            </a>
-          );
-        })
-      }
-    </div>
+            </div>
+          </a>
 
-    <!-- Clean Minimal GI Craft Strip -->
-    <div class="flex flex-col gap-3">
-      <h3 class="m-0 font-display text-lg font-bold text-ink">{copy.giHeading}</h3>
+          <div class="grid gap-5 sm:grid-cols-2 lg:col-span-5 lg:grid-cols-1">
+            {secondaryUnesco.map((place, idx) => (
+              <a
+                href={localizedPath(lang, `/districts/${place.districtSlug}#places`)}
+                style={`--stagger: ${idx + 1};`}
+                class="reveal group relative flex min-h-[170px] flex-col justify-end overflow-hidden rounded-2xl bg-[#0F1418] p-5 text-white no-underline shadow-card hover:shadow-card-hover"
+              >
+                {place.media[0] && (
+                  <img
+                    src={place.media[0].url}
+                    alt={pickText(place.media[0].alt, lang)}
+                    width={place.media[0].width ?? 1280}
+                    height={place.media[0].height ?? 720}
+                    loading="lazy"
+                    decoding="async"
+                    class="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.04]"
+                  />
+                )}
+                <div
+                  aria-hidden="true"
+                  class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-transparent"
+                />
+                <div class="relative z-10 flex flex-col gap-1">
+                  <div class="flex items-center gap-2 text-xs">
+                    <span class="rounded-full bg-white/20 px-2.5 py-0.5 font-semibold backdrop-blur-sm">
+                      {copy.unescoBadge}
+                    </span>
+                    <span class="text-white/80">{districtLabel(place.districtSlug)}</span>
+                  </div>
+                  <h3 class="m-0 font-display text-xl font-bold text-white">
+                    {pickText(place.name, lang)}
+                  </h3>
+                </div>
+              </a>
+            ))}
+          </div>
+        </div>
+      )
+    }
+
+    <!-- GI Crafts Drag-to-Scroll Strip -->
+    <div class="flex flex-col gap-4">
+      <div class="flex items-center justify-between gap-3">
+        <h3 class="m-0 font-display text-xl font-bold text-ink">{copy.giHeading}</h3>
+        <div class="hidden items-center gap-2 sm:flex">
+          <button
+            type="button"
+            data-rail-prev="gi-rail"
+            aria-label={copy.prevAria}
+            class="touch-target h-9 w-9 rounded-full border border-border-subtle bg-card text-xs font-bold text-ink hover:bg-card-hover"
+          >
+            ←
+          </button>
+          <button
+            type="button"
+            data-rail-next="gi-rail"
+            aria-label={copy.nextAria}
+            class="touch-target h-9 w-9 rounded-full border border-border-subtle bg-card text-xs font-bold text-ink hover:bg-card-hover"
+          >
+            →
+          </button>
+        </div>
+      </div>
+
       <div
+        id="gi-rail"
+        data-drag-rail
         role="region"
         aria-label={copy.giRailAria}
         tabindex="0"
-        class="snap-rail -mx-4 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-4 focus-visible:outline-none sm:mx-0 sm:px-0"
+        class="snap-rail -mx-4 flex cursor-grab snap-x snap-mandatory gap-5 overflow-x-auto px-4 pb-4 focus-visible:outline-none sm:mx-0 sm:px-0"
       >
         {
           giProducts.map((product) => (
-            <div class="w-[68vw] max-w-[16rem] shrink-0 snap-start sm:w-[15.5rem]">
+            <div class="w-[68vw] max-w-[16.5rem] shrink-0 snap-start sm:w-[16rem]">
               <a
                 href={localizedPath(lang, `/districts/${product.districtSlug}#products`)}
-                class="group flex h-full flex-col overflow-hidden rounded-2xl border border-border-subtle bg-card no-underline shadow-card transition-all duration-300 hover:-translate-y-1 hover:shadow-card-hover"
+                class="group flex h-full flex-col overflow-hidden rounded-2xl border border-border-subtle bg-card no-underline shadow-card transition-shadow hover:shadow-card-hover"
               >
                 <div class="aspect-[4/3] w-full overflow-hidden bg-surface-muted">
                   <img
@@ -435,6 +329,7 @@ const copy = isBangla
                     height={product.media.height ?? 720}
                     loading="lazy"
                     decoding="async"
+                    draggable="false"
                     class="block h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.04]"
                   />
                 </div>
@@ -468,6 +363,12 @@ const copy = isBangla
     overscroll-behavior-x: contain;
   }
 
+  .snap-rail[data-dragging="true"] {
+    cursor: grabbing;
+    scroll-snap-type: none;
+    user-select: none;
+  }
+
   .snap-rail::-webkit-scrollbar {
     height: 6px;
   }
@@ -480,78 +381,10 @@ const copy = isBangla
     background-color: var(--border-strong);
     border-radius: 9999px;
   }
-
-  .bento-filter-btn[aria-pressed="true"] {
-    background-color: var(--accent-river);
-    border-color: transparent;
-    color: var(--text-on-accent);
-  }
-
-  .bento-spotlight {
-    background: radial-gradient(
-      260px circle at var(--mx, 50%) var(--my, 50%),
-      rgba(255, 255, 255, 0.2),
-      transparent 70%
-    );
-  }
-
-  @media (min-width: 640px) {
-    bento-showcase-grid[data-filtered="true"] [data-bento-tile]:not([hidden]) {
-      grid-column: span 3 / span 3;
-      grid-row: span 1 / span 1;
-    }
-  }
-
-  @media (min-width: 1024px) {
-    bento-showcase-grid[data-filtered="true"] [data-bento-tile]:not([hidden]) {
-      grid-column: span 4 / span 4;
-      grid-row: span 1 / span 1;
-    }
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    .bento-tile,
-    .bento-spotlight {
-      transition: none !important;
-      transform: none !important;
-    }
-  }
 </style>
 
 <script>
-  class BentoShowcaseGrid extends HTMLElement {
-    connectedCallback(): void {
-      const filters = Array.from(this.querySelectorAll<HTMLButtonElement>("[data-bento-filter]"));
-      const tiles = Array.from(this.querySelectorAll<HTMLAnchorElement>("[data-bento-tile]"));
-
-      for (const btn of filters) {
-        btn.addEventListener("click", () => {
-          const target = btn.dataset.bentoFilter ?? "all";
-          for (const b of filters) {
-            b.setAttribute("aria-pressed", b === btn ? "true" : "false");
-          }
-          this.dataset.filtered = target === "all" ? "false" : "true";
-          for (const tile of tiles) {
-            const match = target === "all" || tile.dataset.terrain === target;
-            tile.hidden = !match;
-          }
-        });
-      }
-
-      for (const tile of tiles) {
-        tile.addEventListener("pointermove", (event) => {
-          const rect = tile.getBoundingClientRect();
-          tile.style.setProperty("--mx", `${event.clientX - rect.left}px`);
-          tile.style.setProperty("--my", `${event.clientY - rect.top}px`);
-        });
-      }
-    }
-  }
-
-  if (!customElements.get("bento-showcase-grid")) {
-    customElements.define("bento-showcase-grid", BentoShowcaseGrid);
-  }
-
+  // Food "Where to try" toggles
   const flipButtons = Array.from(
     document.querySelectorAll<HTMLButtonElement>("[data-food-flip-btn]"),
   );
@@ -565,8 +398,69 @@ const copy = isBangla
       panel.inert = !nextOpen;
       btn.setAttribute("aria-expanded", nextOpen ? "true" : "false");
       btn.textContent = nextOpen
-        ? (btn.dataset.labelHide ?? "Hide spot")
+        ? (btn.dataset.labelHide ?? "Hide")
         : (btn.dataset.labelShow ?? "Where to try");
+    });
+  }
+
+  // Click-and-drag scrubbing + arrow buttons for horizontal rails
+  const rails = Array.from(document.querySelectorAll<HTMLElement>("[data-drag-rail]"));
+  for (const rail of rails) {
+    let isDown = false;
+    let startX = 0;
+    let scrollLeft = 0;
+    let moved = false;
+
+    rail.addEventListener("pointerdown", (event) => {
+      if (event.button !== 0 || (event.target instanceof Element && event.target.closest("button"))) {
+        return;
+      }
+      isDown = true;
+      moved = false;
+      startX = event.clientX;
+      scrollLeft = rail.scrollLeft;
+      rail.dataset.dragging = "true";
+    });
+
+    window.addEventListener("pointermove", (event) => {
+      if (!isDown) return;
+      const dx = event.clientX - startX;
+      if (Math.abs(dx) > 6) moved = true;
+      rail.scrollLeft = scrollLeft - dx;
+    });
+
+    const endDrag = () => {
+      if (!isDown) return;
+      isDown = false;
+      delete rail.dataset.dragging;
+    };
+
+    window.addEventListener("pointerup", endDrag);
+    window.addEventListener("pointercancel", endDrag);
+
+    rail.addEventListener(
+      "click",
+      (event) => {
+        if (moved) {
+          event.preventDefault();
+          moved = false;
+        }
+      },
+      true,
+    );
+  }
+
+  for (const prevBtn of Array.from(document.querySelectorAll<HTMLButtonElement>("[data-rail-prev]"))) {
+    prevBtn.addEventListener("click", () => {
+      const target = prevBtn.dataset.railPrev ? document.getElementById(prevBtn.dataset.railPrev) : null;
+      target?.scrollBy({ left: -340, behavior: "smooth" });
+    });
+  }
+
+  for (const nextBtn of Array.from(document.querySelectorAll<HTMLButtonElement>("[data-rail-next]"))) {
+    nextBtn.addEventListener("click", () => {
+      const target = nextBtn.dataset.railNext ? document.getElementById(nextBtn.dataset.railNext) : null;
+      target?.scrollBy({ left: 340, behavior: "smooth" });
     });
   }
 </script>

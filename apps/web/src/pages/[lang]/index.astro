@@ -3,11 +3,12 @@ import { BRAND_NAME, SUPPORTED_LOCALES, type SupportedLocale } from "@64places/c
 import type { LocalizedText } from "@64places/schema";
 import BangladeshMap from "../../components/map/BangladeshMap.astro";
 import HeroSection from "../../components/story/HeroSection.astro";
+import InteractiveBento from "../../components/story/InteractiveBento.astro";
 import SpotlightRails from "../../components/story/SpotlightRails.astro";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import { DIVISION_CODES } from "../../data/bangladesh-map-paths.js";
 import { getContentSource } from "../../lib/content/index.js";
-import { isSupportedLocale, localizedPath, pickText } from "../../lib/i18n.js";
+import { isSupportedLocale, localizedPath } from "../../lib/i18n.js";
 
 export function getStaticPaths() {
   return SUPPORTED_LOCALES.map((lang) => ({
@@ -50,55 +51,20 @@ const copy = isBangla
       title: `${BRAND_NAME} — বাংলাদেশের ৬৪ জেলার ভ্রমণ ও ঐতিহ্য নির্দেশিকা`,
       description:
         "বাংলাদেশের সব ৬৪ জেলার দর্শনীয় স্থান, ঐতিহ্যবাহী খাবার, জিআই পণ্য ও ঢাকা থেকে যাওয়ার সহজ পথনির্দেশিকা।",
-      confidenceTitle: "ভ্রমণের আগে জেনে নিন",
       ctaEssentials: "ভ্রমণের প্রয়োজনীয় তথ্য",
       closingTitle: "আপনার বাংলাদেশ ভ্রমণের রুট তৈরি করুন",
-      closingBody:
-        "পার্বত্য চট্টগ্রাম ও সুন্দরবনের অনুমতি, এটিএম বাস্তবতা, মৌসুমি সতর্কতা এবং দিনভিত্তিক ভ্রমণ পরিকল্পনা একসাথে সাজিয়ে নিন।",
-      closingCta: "ট্রিপ প্ল্যানার খুলুন",
+      closingCta: "ট্রিপ প্ল্যানার",
+      metrics: ["৬৪ জেলা", "ঢাকা থেকে রুট", "দ্বিভাষিক EN / বাংলা", "অফলাইন সাপোর্ট"],
     }
   : {
       title: `${BRAND_NAME} — Bilingual Travel & Heritage Guide to All 64 Districts`,
       description:
         "Explore all 64 districts of Bangladesh with verified multi-leg Dhaka routes, iconic foods, GI products, and heritage stories.",
-      confidenceTitle: "Designed for Real Travel Across Bangladesh",
-      ctaEssentials: "Bangladesh Essentials",
-      closingTitle: "Ready to Plan Your Route Across Bangladesh?",
-      closingBody:
-        "Check Chittagong Hill Tracts & Sundarbans permit rules, cash realities, seasonal windows, and multi-day itineraries before leaving Dhaka.",
+      ctaEssentials: "Travel Essentials",
+      closingTitle: "Plan Your Route Across Bangladesh",
       closingCta: "Open Trip Planner",
+      metrics: ["64 Districts", "Verified Dhaka Routes", "EN / বাংলা", "Works Offline"],
     };
-
-const features = [
-  {
-    title: { en: "Dhaka Route Legs", bn: "ঢাকা থেকে রুট" },
-    body: {
-      en: "Trains, buses & launches with fares.",
-      bn: "ট্রেন, বাস ও লঞ্চের ভাড়া ও সময়।",
-    },
-  },
-  {
-    title: { en: "EN / বাংলা Switch", bn: "দ্বিভাষিক গাইড" },
-    body: {
-      en: "Every district & dish in two languages.",
-      bn: "সব জেলা ও খাবার দুই ভাষায়।",
-    },
-  },
-  {
-    title: { en: "Visitor Permits", bn: "পারমিট ও এটিএম" },
-    body: {
-      en: "CHT & Sundarbans clearances upfront.",
-      bn: "পার্বত্য চট্টগ্রাম ও সুন্দরবনের অনুমতি।",
-    },
-  },
-  {
-    title: { en: "Offline Ready", bn: "অফলাইন সাপোর্ট" },
-    body: {
-      en: "Cached guides in low-signal areas.",
-      bn: "দুর্গম এলাকায় অফলাইনে ব্যবহারযোগ্য।",
-    },
-  },
-] as const;
 ---
 
 <BaseLayout
@@ -116,43 +82,33 @@ const features = [
       giProducts={giProducts}
     />
 
+    <!-- Interactive 12-Col Asymmetric Bento Grid right below Hero -->
+    <InteractiveBento lang={lang} flagshipDistricts={flagshipDistricts} />
+
+    <!-- Warm Interactive 64-District Map Explorer -->
     <BangladeshMap lang={lang} districts={districts} />
 
+    <!-- Culinary Carousel + Asymmetric UNESCO & GI Crafts -->
     <SpotlightRails
       lang={lang}
-      flagshipDistricts={flagshipDistricts}
       foods={allFoods}
       unescoPlaces={unescoPlaces}
       giProducts={giProducts}
       districtNamesBySlug={districtNamesBySlug}
     />
 
-    <!-- Minimal Traveler Confidence Strip + Photographic Departure Banner -->
-    <section
-      aria-labelledby="confidence-heading"
-      class="mx-auto flex w-full max-w-7xl flex-col gap-14 px-4 sm:px-6 lg:px-8"
-    >
-      <div class="flex flex-col gap-6 border-t border-border-subtle pt-12">
-        <h2 id="confidence-heading" class="m-0 font-display text-2xl font-bold text-ink sm:text-3xl">
-          {copy.confidenceTitle}
-        </h2>
-        <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
-          {
-            features.map((item) => (
-              <div class="flex flex-col gap-1.5">
-                <h3 class="m-0 font-display text-lg font-bold text-ink">
-                  {pickText(item.title, lang)}
-                </h3>
-                <p class="m-0 text-sm leading-relaxed text-ink-secondary">
-                  {pickText(item.body, lang)}
-                </p>
-              </div>
-            ))
-          }
-        </div>
-      </div>
+    <!-- Sleek Confidence Pill Strip + Photographic Departure Banner -->
+    <section class="mx-auto flex w-full max-w-7xl flex-col gap-10 px-4 sm:px-6 lg:px-8">
+      <ul class="m-0 flex list-none flex-wrap items-center justify-center gap-3 border-t border-border-subtle pt-10 p-0">
+        {
+          copy.metrics.map((metric) => (
+            <li class="rounded-full border border-border-subtle bg-card px-4 py-2 text-xs font-semibold text-ink shadow-sm">
+              {metric}
+            </li>
+          ))
+        }
+      </ul>
 
-      <!-- Full-Width Photographic Departure Banner -->
       <div class="relative overflow-hidden rounded-3xl bg-[#0F1418] px-6 py-12 text-white shadow-card-hover sm:px-12 sm:py-16">
         <img
           src="/images/photos/coxs-bazar.webp"
@@ -166,17 +122,12 @@ const features = [
         />
         <div
           aria-hidden="true"
-          class="pointer-events-none absolute inset-0 bg-gradient-to-r from-black/85 via-black/60 to-black/30"
+          class="pointer-events-none absolute inset-0 bg-gradient-to-r from-black/85 via-black/55 to-black/25"
         />
         <div class="relative z-10 flex flex-col items-start justify-between gap-6 lg:flex-row lg:items-center">
-          <div class="flex max-w-2xl flex-col gap-2">
-            <h3 class="m-0 font-display text-2xl font-bold text-white sm:text-4xl">
-              {copy.closingTitle}
-            </h3>
-            <p class="m-0 text-sm leading-relaxed text-white/85 sm:text-base">
-              {copy.closingBody}
-            </p>
-          </div>
+          <h2 class="m-0 font-display text-2xl font-bold text-white sm:text-4xl">
+            {copy.closingTitle}
+          </h2>
           <div class="flex shrink-0 flex-wrap gap-3">
             <a
               href={localizedPath(lang, "/plan")}

@@ -133,7 +133,7 @@
   /* GPU compositor-only motion primitives */
   .reveal {
     opacity: 0;
-    transform: translate3d(0, 18px, 0);
+    transform: translate3d(0, 24px, 0) scale(0.975);
     transition:
       transform var(--duration-slow) var(--ease-editorial),
       opacity var(--duration-slow) var(--ease-editorial);
@@ -142,18 +142,7 @@
 
   .reveal.is-visible {
     opacity: 1;
-    transform: translate3d(0, 0, 0);
-  }
-
-  .bento-tile {
-    transition:
-      transform var(--duration-normal) var(--ease-editorial),
-      opacity var(--duration-normal) var(--ease-editorial),
-      box-shadow var(--duration-normal) var(--ease-editorial);
-  }
-
-  .bento-grid:has(.bento-tile:hover) .bento-tile:not(:hover) {
-    opacity: 0.76;
+    transform: translate3d(0, 0, 0) scale(1);
   }
 
   .interactive-lift {

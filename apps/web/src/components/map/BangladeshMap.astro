@@ -32,7 +32,7 @@ const copy = isBangla
       eyebrow: "ইন্টারেক্টিভ মানচিত্র",
       heading: "মানচিত্রে বাংলাদেশের ৬৪ জেলা",
       intro:
-        "যেকোনো জেলায় মাউস রাখুন প্রিভিউ দেখতে · ক্লিক করে পূর্ণ গাইড খুলুন।",
+        "যেকোনো বিভাগ বেছে নিন বা জেলার ওপর মাউস রাখুন—ঢাকা থেকে দূরত্ব, পরিচিতি ও পূর্ণ ভ্রমণ গাইড তাৎক্ষণিক দেখতে পাবেন।",
       tabsLabel: "বিভাগ অনুযায়ী ফিল্টার",
       allLabel: "সব জেলা",
       resetZoom: "পুরো বাংলাদেশ",
@@ -58,7 +58,7 @@ const copy = isBangla
       eyebrow: "Interactive Explorer",
       heading: "Explore All 64 Districts on the Map",
       intro:
-        "Filter by division or hover any district for live distance and quick preview.",
+        "Filter by any of the 8 divisions or hover over a district to preview distances from Dhaka, local highlights, and full travel guides.",
       tabsLabel: "Filter map by division",
       allLabel: "All",
       resetZoom: "Reset View",
@@ -195,7 +195,7 @@ const routeArcs = dhakaShape
   >
     <!-- Header & Division Filter Pills -->
     <div class="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
-      <div class="flex max-w-2xl flex-col gap-2.5">
+      <div class="flex max-w-xl flex-col gap-1.5">
         <span class="text-xs font-bold uppercase tracking-wider text-river">
           {copy.eyebrow}
         </span>
@@ -205,9 +205,6 @@ const routeArcs = dhakaShape
         >
           {copy.heading}
         </h2>
-        <p class="m-0 text-sm leading-relaxed text-atlas-muted sm:text-base">
-          {copy.intro}
-        </p>
       </div>
 
       <div class="flex flex-col items-start gap-2 lg:items-end">
@@ -272,11 +269,11 @@ const routeArcs = dhakaShape
           style={`aspect-ratio: ${MAP_VIEWBOX.width} / ${MAP_VIEWBOX.height}; max-width: 580px;`}
         >
           <div
-            data-map-cursor-pill
+            data-map-tooltip
             hidden
             aria-hidden="true"
-            class="pointer-events-none absolute left-0 top-0 z-20 whitespace-nowrap rounded-full bg-[#14191D]/90 px-3 py-1 text-xs font-semibold text-white shadow-md backdrop-blur-sm"
-          />
+            class="pointer-events-none absolute left-0 top-0 z-20 rounded-full bg-[#14191D]/92 px-3 py-1 text-xs font-semibold whitespace-nowrap text-white shadow-lg backdrop-blur-sm"
+          ></div>
           <svg
             data-map-svg
             viewBox={`0 0 ${MAP_VIEWBOX.width} ${MAP_VIEWBOX.height}`}
@@ -492,64 +489,36 @@ const routeArcs = dhakaShape
         </div>
 
         <div class="flex flex-col gap-4 p-6">
-          <div class="flex flex-wrap items-center justify-between gap-2">
-            <span
-              data-inspector-division
-              class="inline-flex items-center rounded-full bg-surface-muted px-3 py-1 text-xs font-semibold text-ink-secondary"
-            >
-              {`${pickText(defaultDivisionMeta.name, lang)} ${copy.divisionSuffix}`}
-            </span>
-            <span
-              data-inspector-tier
-              class:list={[
-                "inline-flex items-center rounded-full px-3 py-1 text-xs font-semibold",
-                defaultDistrict?.tier === "flagship"
-                  ? "bg-paddy-soft text-paddy"
-                  : "bg-surface-muted text-ink-secondary",
-              ]}
-            >
-              {defaultDistrict?.tier === "flagship" ? copy.tierFlagship : copy.tierPreview}
-            </span>
-          </div>
-
           <div class="flex flex-col gap-1">
-            <div class="flex flex-wrap items-baseline gap-x-2.5">
-              <h3 data-inspector-name class="m-0 font-display text-2xl font-bold text-atlas-ink sm:text-3xl">
-                {defaultDistrict ? pickText(defaultDistrict.name, lang) : pickText(defaultShape.name, lang)}
-              </h3>
-              <span data-inspector-alt class="text-sm font-medium text-atlas-muted">
-                {defaultDistrict
-                  ? pickText(defaultDistrict.name, otherLang)
-                  : pickText(defaultShape.name, otherLang)}
+            <div class="flex flex-wrap items-baseline justify-between gap-2">
+              <div class="flex flex-wrap items-baseline gap-x-2">
+                <h3 data-inspector-name class="m-0 font-display text-2xl font-bold text-atlas-ink sm:text-3xl">
+                  {defaultDistrict ? pickText(defaultDistrict.name, lang) : pickText(defaultShape.name, lang)}
+                </h3>
+                <span data-inspector-alt class="text-sm font-medium text-atlas-muted">
+                  {defaultDistrict
+                    ? pickText(defaultDistrict.name, otherLang)
+                    : pickText(defaultShape.name, otherLang)}
+                </span>
+              </div>
+              <span data-inspector-distance class="text-xs font-semibold text-river">
+                {copy.distanceLabel(defaultDistrict?.distanceFromDhakaKm ?? 0)}
               </span>
             </div>
-            <p data-inspector-distance class="m-0 text-sm font-semibold text-river">
-              {copy.distanceLabel(defaultDistrict?.distanceFromDhakaKm ?? 0)}
-            </p>
-          </div>
-
-          <p
-            data-inspector-tagline
-            class="m-0 text-sm leading-relaxed text-atlas-muted"
-            hidden={!defaultDistrict?.tagline}
-          >
-            {defaultDistrict?.tagline ? pickText(defaultDistrict.tagline, lang) : ""}
-          </p>
-
-          <div class="flex flex-col gap-1.5">
-            <span class="text-xs font-semibold uppercase tracking-wide text-atlas-muted">
-              {copy.knownForLabel}
+            <span data-inspector-division class="text-xs font-medium text-atlas-muted">
+              {`${pickText(defaultDivisionMeta.name, lang)} ${copy.divisionSuffix}`}
             </span>
-            <ul data-inspector-known class="m-0 flex list-none flex-wrap gap-1.5 p-0">
-              {
-                (defaultDistrict?.knownFor ?? []).slice(0, 3).map((item) => (
-                  <li class="rounded-full bg-surface-muted px-3 py-1 text-xs font-medium text-ink-secondary">
-                    {pickText(item, lang)}
-                  </li>
-                ))
-              }
-            </ul>
           </div>
+
+          <ul data-inspector-known class="m-0 flex list-none flex-wrap gap-1.5 p-0">
+            {
+              (defaultDistrict?.knownFor ?? []).slice(0, 2).map((item) => (
+                <li class="rounded-full bg-surface-muted px-3 py-1 text-xs font-medium text-ink-secondary">
+                  {pickText(item, lang)}
+                </li>
+              ))
+            }
+          </ul>
 
           <a
             data-inspector-cta
@@ -667,21 +636,19 @@ const routeArcs = dhakaShape
       const ctaPrefix = this.dataset.ctaPrefix ?? "Explore";
 
       const svgEl = this.querySelector<SVGElement>("[data-map-svg]");
-      const viewportEl = this.querySelector<HTMLElement>("[data-map-viewport]");
-      const cursorPill = this.querySelector<HTMLElement>("[data-map-cursor-pill]");
       const activeRing = this.querySelector<SVGCircleElement>("[data-active-ring]");
       const tabs = Array.from(this.querySelectorAll<HTMLButtonElement>("[data-division-tab]"));
       const resetBtn = this.querySelector<HTMLButtonElement>("[data-reset-map]");
       const districtLinks = Array.from(this.querySelectorAll<Element>("[data-district-slug]"));
       const listItems = Array.from(this.querySelectorAll<HTMLElement>("[data-list-item]"));
 
+      const viewportEl = this.querySelector<HTMLElement>("[data-map-viewport]");
+      const tooltipEl = this.querySelector<HTMLElement>("[data-map-tooltip]");
       const imgEl = this.querySelector<HTMLImageElement>("[data-inspector-img]");
       const divEl = this.querySelector<HTMLElement>("[data-inspector-division]");
-      const tierEl = this.querySelector<HTMLElement>("[data-inspector-tier]");
       const nameEl = this.querySelector<HTMLElement>("[data-inspector-name]");
       const altEl = this.querySelector<HTMLElement>("[data-inspector-alt]");
       const distEl = this.querySelector<HTMLElement>("[data-inspector-distance]");
-      const taglineEl = this.querySelector<HTMLElement>("[data-inspector-tagline]");
       const knownEl = this.querySelector<HTMLUListElement>("[data-inspector-known]");
       const ctaEl = this.querySelector<HTMLAnchorElement>("[data-inspector-cta]");
 
@@ -707,23 +674,12 @@ const routeArcs = dhakaShape
           imgEl.alt = data.heroAlt;
         }
         if (divEl) divEl.textContent = data.divisionLabel;
-        if (tierEl) {
-          tierEl.textContent = data.tierLabel;
-          tierEl.className =
-            data.tier === "flagship"
-              ? "inline-flex items-center rounded-full px-3 py-1 text-xs font-semibold bg-paddy-soft text-paddy"
-              : "inline-flex items-center rounded-full px-3 py-1 text-xs font-semibold bg-surface-muted text-ink-secondary";
-        }
         if (nameEl) nameEl.textContent = data.name;
         if (altEl) altEl.textContent = data.altName;
         if (distEl) distEl.textContent = data.distanceText;
-        if (taglineEl) {
-          taglineEl.textContent = data.tagline;
-          taglineEl.hidden = data.tagline.length === 0;
-        }
         if (knownEl) {
           knownEl.replaceChildren(
-            ...data.knownFor.map((label) => {
+            ...data.knownFor.slice(0, 2).map((label) => {
               const li = document.createElement("li");
               li.className =
                 "rounded-full bg-surface-muted px-3 py-1 text-xs font-medium text-ink-secondary";
@@ -796,25 +752,41 @@ const routeArcs = dhakaShape
       for (const el of districtLinks) {
         const slug = el.getAttribute("data-district-slug");
         if (!slug) continue;
-        el.addEventListener("pointerenter", () => {
-          updateInspector(slug);
-          if (cursorPill && payload[slug]) {
-            cursorPill.textContent = `${payload[slug].name} · ${payload[slug].distanceText}`;
-            cursorPill.hidden = false;
-          }
-        });
+        el.addEventListener("pointerenter", () => updateInspector(slug));
         el.addEventListener("focus", () => updateInspector(slug));
       }
 
-      if (viewportEl && cursorPill) {
-        viewportEl.addEventListener("pointermove", (event) => {
+      if (viewportEl && tooltipEl && svgEl) {
+        let rafId = 0;
+        let tx = 0;
+        let ty = 0;
+        const paintTooltip = () => {
+          rafId = 0;
+          tooltipEl.style.transform = `translate3d(${tx}px, ${ty}px, 0)`;
+        };
+
+        svgEl.addEventListener("pointermove", (event) => {
+          const target = event.target instanceof Element ? event.target.closest("[data-district-slug]") : null;
+          const slug = target?.getAttribute("data-district-slug");
+          const data = slug ? payload[slug] : undefined;
+          if (!data) {
+            tooltipEl.hidden = true;
+            return;
+          }
           const rect = viewportEl.getBoundingClientRect();
-          const x = Math.min(rect.width - 140, Math.max(8, event.clientX - rect.left + 14));
-          const y = Math.max(8, event.clientY - rect.top - 32);
-          cursorPill.style.transform = `translate3d(${x}px, ${y}px, 0)`;
+          tx = Math.min(Math.max(8, Math.round(event.clientX - rect.left + 12)), Math.max(8, rect.width - 140));
+          ty = Math.min(Math.max(8, Math.round(event.clientY - rect.top - 34)), Math.max(8, rect.height - 36));
+          tooltipEl.textContent = `${data.name} · ${data.distanceText}`;
+          tooltipEl.hidden = false;
+          if (!rafId) rafId = window.requestAnimationFrame(paintTooltip);
         });
-        viewportEl.addEventListener("pointerleave", () => {
-          cursorPill.hidden = true;
+
+        svgEl.addEventListener("pointerleave", () => {
+          if (rafId) {
+            window.cancelAnimationFrame(rafId);
+            rafId = 0;
+          }
+          tooltipEl.hidden = true;
         });
       }
 

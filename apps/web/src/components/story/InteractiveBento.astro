@@ -1,0 +1,387 @@
+---
+import type { SupportedLocale } from "@64places/config";
+import type { District } from "@64places/schema";
+import { localizedPath, pickText, toBanglaDigits } from "../../lib/i18n.js";
+
+export interface Props {
+  lang: SupportedLocale;
+  flagshipDistricts: District[];
+}
+
+const { lang, flagshipDistricts } = Astro.props;
+const isBangla = lang === "bn";
+
+const formatNum = (value: number): string =>
+  isBangla ? toBanglaDigits(value) : value.toLocaleString("en-US");
+
+type BentoCategory = "hills" | "coast" | "heritage" | "wild";
+
+interface BentoMeta {
+  spanClass: string;
+  category: BentoCategory;
+  vibe: { en: string; bn: string };
+}
+
+const BENTO_CONFIG: Record<string, BentoMeta> = {
+  sylhet: {
+    spanClass: "lg:col-span-6 lg:row-span-2",
+    category: "hills",
+    vibe: { en: "Tea & Haor", bn: "চা ও হাওর" },
+  },
+  "coxs-bazar": {
+    spanClass: "lg:col-span-6 lg:row-span-1",
+    category: "coast",
+    vibe: { en: "Endless Shore", bn: "দীর্ঘতম সৈকত" },
+  },
+  bandarban: {
+    spanClass: "lg:col-span-3 lg:row-span-1",
+    category: "hills",
+    vibe: { en: "Cloud Peaks", bn: "মেঘের পাহাড়" },
+  },
+  khulna: {
+    spanClass: "lg:col-span-3 lg:row-span-1",
+    category: "wild",
+    vibe: { en: "Mangrove Creeks", bn: "সুন্দরবন জলপথ" },
+  },
+  bagerhat: {
+    spanClass: "lg:col-span-3 lg:row-span-1",
+    category: "heritage",
+    vibe: { en: "Sultanate Domes", bn: "সুলতানি গম্বুজ" },
+  },
+  dhaka: {
+    spanClass: "lg:col-span-6 lg:row-span-1",
+    category: "heritage",
+    vibe: { en: "River Capital", bn: "বুড়িগঙ্গা ও ঐতিহ্য" },
+  },
+  rangamati: {
+    spanClass: "lg:col-span-3 lg:row-span-1",
+    category: "hills",
+    vibe: { en: "Emerald Lake", bn: "কাপ্তাই হ্রদ" },
+  },
+  bogura: {
+    spanClass: "lg:col-span-3 lg:row-span-1",
+    category: "heritage",
+    vibe: { en: "Ancient Citadel", bn: "মহাস্থানগড়" },
+  },
+  naogaon: {
+    spanClass: "lg:col-span-3 lg:row-span-1",
+    category: "heritage",
+    vibe: { en: "Monastery Ruins", bn: "পাহাড়পুর বিহার" },
+  },
+  patuakhali: {
+    spanClass: "lg:col-span-6 lg:row-span-1",
+    category: "coast",
+    vibe: { en: "Sunrise Coast", bn: "সূর্যোদয়ের সাগর" },
+  },
+};
+
+const orderedSlugs = [
+  "sylhet",
+  "coxs-bazar",
+  "bandarban",
+  "khulna",
+  "bagerhat",
+  "dhaka",
+  "rangamati",
+  "bogura",
+  "naogaon",
+  "patuakhali",
+];
+
+const bySlug = new Map(flagshipDistricts.map((d) => [d.slug, d]));
+const orderedDistricts = [
+  ...orderedSlugs.map((slug) => bySlug.get(slug)).filter((d): d is District => Boolean(d)),
+  ...flagshipDistricts.filter((d) => !orderedSlugs.includes(d.slug)),
+];
+
+const categories: Array<{ id: "all" | BentoCategory; label: { en: string; bn: string } }> = [
+  { id: "all", label: { en: "All (10)", bn: "সব (১০)" } },
+  { id: "hills", label: { en: "Hills & Tea", bn: "পাহাড় ও চা" } },
+  { id: "coast", label: { en: "Coast & Sea", bn: "সমুদ্রসৈকত" } },
+  { id: "heritage", label: { en: "Heritage", bn: "ঐতিহ্য" } },
+  { id: "wild", label: { en: "Rivers & Wild", bn: "নদী ও বন" } },
+];
+
+const copy = isBangla
+  ? {
+      heading: "শীর্ষ গন্তব্য",
+      viewAll: "সব ৬৪ জেলা",
+      distanceSuffix: "কিমি",
+      explore: "দেখুন",
+      filterAria: "গন্তব্যের ধরন অনুযায়ী ফিল্টার",
+    }
+  : {
+      heading: "Top Destinations",
+      viewAll: "All 64",
+      distanceSuffix: "km",
+      explore: "Explore",
+      filterAria: "Filter top destinations by terrain",
+    };
+---
+
+<section aria-labelledby="bento-heading" class="mx-auto flex w-full max-w-7xl flex-col gap-6 px-4 sm:px-6 lg:px-8">
+  <interactive-bento-grid class="flex flex-col gap-6">
+    <!-- Compact Interactive Filter Header (No Text Clutter) -->
+    <div class="flex flex-wrap items-center justify-between gap-4">
+      <h2 id="bento-heading" class="m-0 font-display text-3xl font-bold text-ink sm:text-4xl">
+        {copy.heading}
+      </h2>
+
+      <div class="flex flex-wrap items-center gap-2">
+        <div role="group" aria-label={copy.filterAria} class="flex flex-wrap items-center gap-1.5">
+          {
+            categories.map((cat, idx) => (
+              <button
+                type="button"
+                data-bento-filter={cat.id}
+                aria-pressed={idx === 0 ? "true" : "false"}
+                class="bento-pill touch-target rounded-full border border-border-subtle bg-card px-4 text-xs font-semibold text-ink-secondary transition-colors hover:bg-card-hover hover:text-ink"
+              >
+                {pickText(cat.label, lang)}
+              </button>
+            ))
+          }
+        </div>
+
+        <a
+          href={localizedPath(lang, "/districts")}
+          class="touch-target rounded-full border border-border-strong bg-card px-4 text-xs font-semibold text-ink no-underline transition-colors hover:bg-card-hover"
+        >
+          {copy.viewAll} →
+        </a>
+      </div>
+    </div>
+
+    <!-- Asymmetric 12-Column Interactive Bento Grid -->
+    <div
+      data-bento-grid
+      data-filtered="false"
+      class="bento-grid grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-12 lg:auto-rows-[235px] sm:gap-5"
+    >
+      {
+        orderedDistricts.map((district, index) => {
+          const meta = BENTO_CONFIG[district.slug] ?? {
+            spanClass: "lg:col-span-4 lg:row-span-1",
+            category: "heritage" as const,
+            vibe: district.tagline ?? district.name,
+          };
+          return (
+            <a
+              href={localizedPath(lang, `/districts/${district.slug}`)}
+              data-bento-card
+              data-bento-cat={meta.category}
+              style={`--stagger: ${Math.min(index, 6)};`}
+              class:list={[
+                "bento-card reveal group relative flex min-h-[220px] flex-col justify-between overflow-hidden rounded-2xl bg-[#0F1418] p-5 text-white no-underline shadow-card sm:p-6 lg:min-h-0",
+                meta.spanClass,
+              ]}
+            >
+              {district.heroMedia && (
+                <img
+                  src={district.heroMedia.url}
+                  alt={pickText(district.heroMedia.alt, lang)}
+                  width={district.heroMedia.width ?? 1280}
+                  height={district.heroMedia.height ?? 720}
+                  loading="lazy"
+                  decoding="async"
+                  class="bento-img pointer-events-none absolute -inset-2 h-[calc(100%+1rem)] w-[calc(100%+1rem)] object-cover"
+                />
+              )}
+
+              <!-- Dark Bottom Vignette + Cursor Specular Glow -->
+              <div
+                aria-hidden="true"
+                class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-black/15"
+              />
+              <div aria-hidden="true" class="bento-spotlight pointer-events-none absolute inset-0" />
+
+              <!-- Top Row: Distance Pill Only -->
+              <div class="relative z-10 flex justify-end">
+                <span class="rounded-full bg-black/45 px-3 py-1 text-xs font-semibold text-white/95 backdrop-blur-md">
+                  {formatNum(district.distanceFromDhakaKm)} {copy.distanceSuffix}
+                </span>
+              </div>
+
+              <!-- Bottom Row: District Name + 2-Word Vibe + Hover CTA -->
+              <div class="relative z-10 flex items-end justify-between gap-3">
+                <div class="flex flex-col gap-0.5">
+                  <span class="text-xs font-medium text-white/80">
+                    {pickText(meta.vibe, lang)}
+                  </span>
+                  <h3 class="m-0 font-display text-2xl font-bold text-white sm:text-[1.65rem]">
+                    {pickText(district.name, lang)}
+                  </h3>
+                </div>
+
+                <span
+                  aria-hidden="true"
+                  class="bento-cta inline-flex shrink-0 items-center rounded-full bg-white px-3.5 py-1.5 text-xs font-semibold text-[#14191D] shadow-sm"
+                >
+                  {copy.explore} →
+                </span>
+              </div>
+            </a>
+          );
+        })
+      }
+    </div>
+  </interactive-bento-grid>
+</section>
+
+<script>
+  class InteractiveBentoGrid extends HTMLElement {
+    connectedCallback(): void {
+      const grid = this.querySelector<HTMLElement>("[data-bento-grid]");
+      const filterBtns = Array.from(this.querySelectorAll<HTMLButtonElement>("[data-bento-filter]"));
+      const cards = Array.from(this.querySelectorAll<HTMLAnchorElement>("[data-bento-card]"));
+      if (!grid || cards.length === 0) return;
+
+      for (const btn of filterBtns) {
+        btn.addEventListener("click", () => {
+          const cat = btn.dataset.bentoFilter ?? "all";
+          for (const b of filterBtns) {
+            b.setAttribute("aria-pressed", b === btn ? "true" : "false");
+          }
+          grid.setAttribute("data-filtered", cat === "all" ? "false" : "true");
+          for (const card of cards) {
+            card.hidden = cat !== "all" && card.dataset.bentoCat !== cat;
+          }
+        });
+      }
+
+      // 60-120fps compositor pointer tilt + specular glow on fine-pointer desktops
+      const finePointer = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+      const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (!finePointer || reduceMotion) return;
+
+      for (const card of cards) {
+        let rafId = 0;
+        let rx = 0;
+        let ry = 0;
+        let px = "50%";
+        let py = "50%";
+        let imgX = 0;
+        let imgY = 0;
+        const img = card.querySelector<HTMLElement>(".bento-img");
+
+        const commit = () => {
+          rafId = 0;
+          card.style.setProperty("--mx", px);
+          card.style.setProperty("--my", py);
+          card.style.transform = `perspective(950px) rotateX(${rx}deg) rotateY(${ry}deg) scale3d(1.015, 1.015, 1)`;
+          if (img) {
+            img.style.transform = `translate3d(${imgX}px, ${imgY}px, 0) scale(1.05)`;
+          }
+        };
+
+        card.addEventListener("pointermove", (event) => {
+          const rect = card.getBoundingClientRect();
+          const x = event.clientX - rect.left;
+          const y = event.clientY - rect.top;
+          const nx = x / rect.width - 0.5;
+          const ny = y / rect.height - 0.5;
+          rx = Number((-ny * 5.2).toFixed(2));
+          ry = Number((nx * 5.2).toFixed(2));
+          imgX = Number((-nx * 10).toFixed(2));
+          imgY = Number((-ny * 10).toFixed(2));
+          px = `${Math.round(x)}px`;
+          py = `${Math.round(y)}px`;
+          if (!rafId) rafId = window.requestAnimationFrame(commit);
+        });
+
+        card.addEventListener("pointerleave", () => {
+          if (rafId) {
+            window.cancelAnimationFrame(rafId);
+            rafId = 0;
+          }
+          card.style.transform = "";
+          if (img) img.style.transform = "";
+        });
+      }
+    }
+  }
+
+  if (!customElements.get("interactive-bento-grid")) {
+    customElements.define("interactive-bento-grid", InteractiveBentoGrid);
+  }
+</script>
+
+<style>
+  .bento-pill[aria-pressed="true"] {
+    background-color: var(--accent-river);
+    border-color: transparent;
+    color: var(--text-on-accent);
+  }
+
+  [data-bento-grid][data-filtered="true"] .bento-card {
+    grid-column: span 4 / span 4;
+    grid-row: span 1 / span 1;
+  }
+
+  @media (max-width: 1023px) {
+    [data-bento-grid][data-filtered="true"] .bento-card {
+      grid-column: span 1 / span 1;
+    }
+  }
+
+  .bento-card {
+    --mx: 50%;
+    --my: 50%;
+    transform-style: preserve-3d;
+    transition:
+      transform 260ms var(--ease-editorial),
+      opacity 260ms var(--ease-editorial),
+      box-shadow 260ms var(--ease-editorial);
+  }
+
+  .bento-img {
+    transition: transform 380ms var(--ease-editorial);
+  }
+
+  .bento-spotlight {
+    opacity: 0;
+    background: radial-gradient(420px circle at var(--mx) var(--my), rgba(255, 255, 255, 0.22), transparent 60%);
+    transition: opacity 220ms var(--ease-snappy);
+  }
+
+  .bento-cta {
+    opacity: 0;
+    transform: translate3d(0, 8px, 0);
+    transition:
+      opacity 200ms var(--ease-snappy),
+      transform 220ms var(--ease-editorial);
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .bento-grid:has(.bento-card:hover) .bento-card:not(:hover) {
+      opacity: 0.8;
+    }
+
+    .bento-card:hover .bento-spotlight {
+      opacity: 1;
+    }
+
+    .bento-card:hover .bento-cta,
+    .bento-card:focus-visible .bento-cta {
+      opacity: 1;
+      transform: translate3d(0, 0, 0);
+    }
+  }
+
+  @media (hover: none) {
+    .bento-cta {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .bento-card,
+    .bento-img,
+    .bento-spotlight,
+    .bento-cta {
+      transition: none !important;
+      transform: none !important;
+    }
+  }
+</style>
