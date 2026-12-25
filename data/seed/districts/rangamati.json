@@ -589,6 +589,54 @@
         "কাপ্তাই বাঁধ",
         "রাঙামাটির ইতিহাস"
       ]
+    },
+    {
+      "slug": "rangamati-karpas-mahal-kaptai-lake",
+      "title": {
+        "en": "From Karpas Mahal to Kaptai Lake's Submerged Palace",
+        "bn": "কার্পাস মহল থেকে কাপ্তাই হ্রদে নিমজ্জিত চাকমা রাজবাড়ি"
+      },
+      "summary": {
+        "en": "How the 1960s Kaptai dam transformed Rangamati's valleys into a vast emerald archipelago.",
+        "bn": "১৯৬০-এর দশকে কাপ্তাই বাঁধ নির্মাণের ফলে কীভাবে রাঙামাটির উপত্যকা বিশাল সবুজ হ্রদে পরিণত হয়।"
+      },
+      "body": {
+        "en": "Historically called Karpas Mahal for its hill cotton trade under Chakma rajas, Rangamati saw its old palace submerged beneath the Karnaphuli reservoir in the early 1960s, leaving hilltop islands like Rajban Vihara and Shuvolong.",
+        "bn": "কার্পাস তুলার জন্য খ্যাত চাকমা রাজবংশের প্রাচীন রাজধানী ১৯৬০-এর দশকে কাপ্তাই বাঁধের জলে তলিয়ে গেলে পাহাড়ের চূড়াগুলো দ্বীপে পরিণত হয়।"
+      },
+      "districtSlug": "rangamati",
+      "updatedAt": "2026-12-26",
+      "searchAliases": [
+        "rangamati",
+        "rangamati karpas mahal kaptai lake",
+        "from karpas mahal to kaptai lake's submerged palace",
+        "কার্পাস মহল থেকে কাপ্তাই হ্রদে নিমজ্জিত চাকমা রাজবাড়ি"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "slug": "rangamati-annual-festival",
+      "districtSlug": "rangamati",
+      "name": {
+        "en": "Biju–Sangrai–Baisabi (Boisabi) Festival",
+        "bn": "বিজু-সাংগ্রাই-বৈসাবি (বৈসাবি) উৎসব"
+      },
+      "description": {
+        "en": "Three-day hill New Year celebration featuring river flower offerings (Phul Biju), traditional games, and pazon feasts.",
+        "bn": "নদীতে ফুল ভাসানো (ফুল বিজু), ঐতিহ্যবাহী খেলাধুলা ও পাচন ভোজের তিন দিনব্যাপী পাহাড়ি নববর্ষ।"
+      },
+      "months": [4],
+      "banglaCalendarNote": {
+        "en": "29 Chaitra – 1 Boishakh",
+        "bn": "২৯ চৈত্র – ১ বৈশাখ"
+      },
+      "location": {
+        "en": "Kaptai Lake & Rajban Vihara",
+        "bn": "কাপ্তাই হ্রদ ও রাজবন বিহার"
+      },
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["rangamati", "festival", "mela", "rangamati"]
     }
   ]
 }

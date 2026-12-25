@@ -636,6 +636,54 @@
         "জাহাঙ্গীরনগর",
         "ঢাকার ইতিহাস"
       ]
+    },
+    {
+      "slug": "dhaka-1952-1971-liberation-heritage",
+      "title": {
+        "en": "1952 Language Movement to 1971 Liberation",
+        "bn": "১৯৫২-এর ভাষা আন্দোলন থেকে ১৯৭১-এর মুক্তিযুদ্ধ"
+      },
+      "summary": {
+        "en": "How Dhaka University, Shaheed Minar, and Suhrawardy Udyan shaped the birth of Bangladesh.",
+        "bn": "ঢাকা বিশ্ববিদ্যালয়, কেন্দ্রীয় শহীদ মিনার ও সোহরাওয়ার্দী উদ্যান কীভাবে বাংলাদেশের জন্মের ইতিহাস রচনা করেছে।"
+      },
+      "body": {
+        "en": "Beyond Mughal forts and colonial palaces, Dhaka's modern soul was forged on 21 February 1952 at the Language Movement protests (commemorated today as UNESCO International Mother Language Day) and on 7 March 1971 at Racecourse Maidan, culminating in independence.",
+        "bn": "মুঘল দুর্গ ও নবাবী প্রাসাদের পাশাপাশি ঢাকার আধুনিক ইতিহাস রচিত হয়েছে ১৯৫২ সালের একুশে ফেব্রুয়ারির ভাষা আন্দোলন (আজকের আন্তর্জাতিক মাতৃভাষা দিবস) এবং ১৯৭১ সালের ৭ মার্চ ও ১৬ ডিসেম্বরের মুক্তিযুদ্ধের মধ্য দিয়ে।"
+      },
+      "districtSlug": "dhaka",
+      "updatedAt": "2026-12-26",
+      "searchAliases": [
+        "dhaka",
+        "dhaka 1952 1971 liberation heritage",
+        "1952 language movement to 1971 liberation",
+        "১৯৫২-এর ভাষা আন্দোলন থেকে ১৯৭১-এর মুক্তিযুদ্ধ"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "slug": "dhaka-annual-festival",
+      "districtSlug": "dhaka",
+      "name": {
+        "en": "Pohela Boishakh & Ekushey Book Fair",
+        "bn": "পহেলা বৈশাখ ও অমর একুশে বইমেলা"
+      },
+      "description": {
+        "en": "Mongol Shobhajatra procession at Charukala and month-long Ekushey Book Fair at Bangla Academy.",
+        "bn": "চারুকলার মঙ্গল শোভাযাত্রা এবং বাংলা একাডেমি প্রাঙ্গণে মাসব্যাপী অমর একুশে বইমেলা।"
+      },
+      "months": [2, 4],
+      "banglaCalendarNote": {
+        "en": "Falgun & 1st Boishakh",
+        "bn": "ফাল্গুন ও ১লা বৈশাখ"
+      },
+      "location": {
+        "en": "Shahbagh & Ramna, Dhaka",
+        "bn": "শাহবাগ ও রমনা, ঢাকা"
+      },
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["dhaka", "festival", "mela", "dhaka"]
     }
   ]
 }

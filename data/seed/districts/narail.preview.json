@@ -184,6 +184,48 @@
         "narail pera sandesh & chitra river fish",
         "নড়াইলের প্যারা সন্দেশ ও চিত্রা নদীর মাছ"
       ]
+    },
+    {
+      "slug": "narail-signature-specialty",
+      "districtSlug": "narail",
+      "name": {
+        "en": "Chui Jhal Beef & Golda Chingri",
+        "bn": "চুইঝাল গরুর মাংস ও গলদা চিংড়ি"
+      },
+      "description": {
+        "en": "Southwestern specialty spiced with aromatic piper chaba stems (chui jhal) and creamy prawn curry.",
+        "bn": "দক্ষিণ-পশ্চিমাঞ্চলের বিখ্যাত চুইঝাল গরুর মাংস ও নারিকেল দুধে গলদা চিংড়ি।"
+      },
+      "priceRangeBdt": {
+        "min": 260,
+        "max": 650
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Narail Central Bazaar & Heritage Hotels",
+            "bn": "নড়াইল কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+          },
+          "area": {
+            "en": "Narail Sadar",
+            "bn": "নড়াইল সদর"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/golda-chingri-malai.webp",
+        "alt": {
+          "en": "Chui Jhal Beef & Golda Chingri",
+          "bn": "চুইঝাল গরুর মাংস ও গলদা চিংড়ি"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["narail", "chui jhal beef & golda chingri", "চুইঝাল গরুর মাংস ও গলদা চিংড়ি"]
     }
   ],
   "products": [],
@@ -236,6 +278,55 @@
       "lastVerified": "2026-12-25",
       "updatedAt": "2026-12-25",
       "searchAliases": ["narail", "dhaka", "bus", "dhaka to narail"]
+    },
+    {
+      "id": "dhaka-narail-train-alt",
+      "districtSlug": "narail",
+      "origin": "dhaka",
+      "summaryMode": "train",
+      "easiestBadge": false,
+      "totalDistanceKm": 165,
+      "totalDurationMin": {
+        "min": 178,
+        "max": 238
+      },
+      "totalFareBdt": {
+        "min": 231,
+        "max": 743
+      },
+      "tips": {
+        "en": "Intercity rail services connect Kamalapur/Airport stations toward the Narail corridor; verify seat availability on eticket.railway.gov.bd.",
+        "bn": "কমলাপুর ও বিমানবন্দর স্টেশন থেকে এই রুটে আন্তঃনগর ট্রেন চলাচল করে; ভ্রমণের আগে বাংলাদেশ রেলওয়ে ই-টিকিটে আসন যাচাই করুন।"
+      },
+      "legs": [
+        {
+          "mode": "train",
+          "fromHub": {
+            "en": "Kamalapur Railway Station, Dhaka",
+            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+          },
+          "toHub": {
+            "en": "Narail Railway Corridor",
+            "bn": "নড়াইল রেলওয়ে করিডোর"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 178,
+            "max": 238
+          },
+          "fareBdt": {
+            "min": 231,
+            "max": 743
+          },
+          "note": {
+            "en": "Comfortable rail option; take a local CNG from the nearest junction station if required.",
+            "bn": "আরামদায়ক রেল রুট; প্রয়োজনে নিকটবর্তী জংশন স্টেশন থেকে সিএনজিতে সদরে যাওয়া যায়।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-26",
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["narail", "dhaka", "train", "dhaka to narail"]
     }
   ],
   "stays": [
@@ -304,6 +395,74 @@
         "sm sultan's chitra & classical arts of narail",
         "এস এম সুলতানের চিত্রা পাড় ও সংস্কৃতির নড়াইল"
       ]
+    }
+  ],
+  "events": [
+    {
+      "slug": "narail-annual-festival",
+      "districtSlug": "narail",
+      "name": {
+        "en": "Sultan Mela & Chitra Boat Race",
+        "bn": "সুলতান মেলা ও চিত্রা নৌকা বাইচ"
+      },
+      "description": {
+        "en": "Ten-day art, craft, and folk festival honoring painter SM Sultan beside the Chitra River.",
+        "bn": "চিত্রা নদীর পাড়ে শিল্পী এস এম সুলতানের স্মরণে দশ দিনব্যাপী সুলতান মেলা ও নৌকা বাইচ।"
+      },
+      "months": [1, 9],
+      "banglaCalendarNote": {
+        "en": "Poush–Magh",
+        "bn": "পৌষ-মাঘ"
+      },
+      "location": {
+        "en": "Victoria College Ground & Chitra",
+        "bn": "ভিক্টোরিয়া কলেজ মাঠ ও চিত্রা পাড়"
+      },
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["narail", "festival", "mela", "narail"]
+    }
+  ],
+  "itineraries": [
+    {
+      "slug": "narail-weekend-itinerary",
+      "districtSlug": "narail",
+      "title": {
+        "en": "2-Day Narail Explorer Plan",
+        "bn": "নড়াইল ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+      },
+      "durationDays": 2,
+      "summary": {
+        "en": "A balanced two-day route from Dhaka covering SM Sultan Complex & Chitra Riverfront, signature local dishes, and cultural landmarks.",
+        "bn": "ঢাকা থেকে যাতায়াতসহ এস এম সুলতান স্মৃতি সংগ্রহশালা ও চিত্রা নদী, স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+      },
+      "days": [
+        {
+          "dayNumber": 1,
+          "title": {
+            "en": "Arrival & SM Sultan Complex & Chitra Riverfront",
+            "bn": "আগমন ও এস এম সুলতান স্মৃতি সংগ্রহশালা ও চিত্রা নদী"
+          },
+          "placeSlugs": ["sm-sultan-complex-chitra"],
+          "summary": {
+            "en": "Arrive from Dhaka, check into your local stay, explore SM Sultan Complex & Chitra Riverfront, and enjoy Narail Pera Sandesh & Chitra River Fish for dinner.",
+            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে এস এম সুলতান স্মৃতি সংগ্রহশালা ও চিত্রা নদী ঘুরে দেখুন এবং রাতে নড়াইলের প্যারা সন্দেশ ও চিত্রা নদীর মাছ উপভোগ করুন।"
+          }
+        },
+        {
+          "dayNumber": 2,
+          "title": {
+            "en": "Arunima Resort Golf Club & Niribili Picnic Spot & Return to Dhaka",
+            "bn": "অরুণিমা রিসোর্ট ও নিরিবিলি পিকনিক স্পট ও ঢাকায় ফেরা"
+          },
+          "placeSlugs": ["arunima-eco-golf-resort-chitra"],
+          "summary": {
+            "en": "Morning visit to Arunima Resort Golf Club & Niribili Picnic Spot, pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
+            "bn": "সকালে অরুণিমা রিসোর্ট ও নিরিবিলি পিকনিক স্পট ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+          }
+        }
+      ],
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["narail", "itinerary", "2 day plan", "narail"]
     }
   ]
 }

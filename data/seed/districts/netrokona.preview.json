@@ -184,6 +184,52 @@
         "netrokona giant balish misti (pillow sweet)",
         "নেত্রকোনার বিখ্যাত বালিশ মিষ্টি"
       ]
+    },
+    {
+      "slug": "netrokona-signature-specialty",
+      "districtSlug": "netrokona",
+      "name": {
+        "en": "Muktagachha Monda & River Pabda",
+        "bn": "মুক্তাগাছার মণ্ডা ও ব্রহ্মপুত্রের পাবদা"
+      },
+      "description": {
+        "en": "Melt-in-the-mouth traditional chhana monda sweets alongside fresh Old Brahmaputra pabda curry.",
+        "bn": "শতবর্ষী ঐতিহ্যবাহী ছানার মণ্ডা ও পুরাতন ব্রহ্মপুত্রের তাজা পাবদা মাছের ঝোল।"
+      },
+      "priceRangeBdt": {
+        "min": 160,
+        "max": 420
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Netrokona Central Bazaar & Heritage Hotels",
+            "bn": "নেত্রকোনা কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+          },
+          "area": {
+            "en": "Netrokona Sadar",
+            "bn": "নেত্রকোনা সদর"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/mymensingh-monda-sweets.webp",
+        "alt": {
+          "en": "Muktagachha Monda & River Pabda",
+          "bn": "মুক্তাগাছার মণ্ডা ও ব্রহ্মপুত্রের পাবদা"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-26",
+      "searchAliases": [
+        "netrokona",
+        "muktagachha monda & river pabda",
+        "মুক্তাগাছার মণ্ডা ও ব্রহ্মপুত্রের পাবদা"
+      ]
     }
   ],
   "products": [],
@@ -236,6 +282,55 @@
       "lastVerified": "2026-12-25",
       "updatedAt": "2026-12-25",
       "searchAliases": ["netrokona", "dhaka", "train", "dhaka to netrokona"]
+    },
+    {
+      "id": "dhaka-netrokona-bus-alt",
+      "districtSlug": "netrokona",
+      "origin": "dhaka",
+      "summaryMode": "bus",
+      "easiestBadge": false,
+      "totalDistanceKm": 160,
+      "totalDurationMin": {
+        "min": 192,
+        "max": 256
+      },
+      "totalFareBdt": {
+        "min": 352,
+        "max": 672
+      },
+      "tips": {
+        "en": "Frequent AC and non-AC coaches depart Gabtoli, Mohakhali, or Sayedabad for Netrokona throughout the day.",
+        "bn": "ঢাকার গাবতলী, মহাখালী বা সায়েদাবাদ থেকে সারা দিন নেত্রকোনা-গামী এসি ও নন-এসি বাস পাওয়া যায়।"
+      },
+      "legs": [
+        {
+          "mode": "bus",
+          "fromHub": {
+            "en": "Gabtoli / Sayedabad / Mohakhali Terminal, Dhaka",
+            "bn": "গাবতলী / সায়েদাবাদ / মহাখালী টার্মিনাল, ঢাকা"
+          },
+          "toHub": {
+            "en": "Netrokona Bus Stand",
+            "bn": "নেত্রকোনা বাস স্ট্যান্ড"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 192,
+            "max": 256
+          },
+          "fareBdt": {
+            "min": 352,
+            "max": 672
+          },
+          "note": {
+            "en": "Direct highway coach option with flexible departure times.",
+            "bn": "সরাসরি মহাসড়ক বাস রুট; সুবিধাজনক সময়ে ছাড়ে।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-26",
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["netrokona", "dhaka", "bus", "dhaka to netrokona"]
     }
   ],
   "stays": [
@@ -304,6 +399,74 @@
         "tanka movement, susang rajas & balish misti",
         "টংক আন্দোলন, সুসং রাজবাড়ি ও বালিশ মিষ্টি"
       ]
+    }
+  ],
+  "events": [
+    {
+      "slug": "netrokona-annual-festival",
+      "districtSlug": "netrokona",
+      "name": {
+        "en": "Netrokona Baishakhi & Winter Folk Fair",
+        "bn": "নেত্রকোনা বৈশাখী ও শীতকালীন লোকমেলা"
+      },
+      "description": {
+        "en": "Seasonal cultural fair in Netrokona featuring local artisans, pitha stalls, folk music, and riverside gatherings.",
+        "bn": "নেত্রকোনা জেলার ঐতিহ্যবাহী হস্তশিল্প, পিঠা উৎসব ও লোকসংগীতের বার্ষিক মেলা।"
+      },
+      "months": [4, 11, 12],
+      "banglaCalendarNote": {
+        "en": "1st Boishakh & Agrahayan",
+        "bn": "১লা বৈশাখ ও অগ্রহায়ণ"
+      },
+      "location": {
+        "en": "Netrokona Sadar Town",
+        "bn": "নেত্রকোনা সদর"
+      },
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["netrokona", "festival", "mela", "netrokona"]
+    }
+  ],
+  "itineraries": [
+    {
+      "slug": "netrokona-weekend-itinerary",
+      "districtSlug": "netrokona",
+      "title": {
+        "en": "2-Day Netrokona Explorer Plan",
+        "bn": "নেত্রকোনা ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+      },
+      "durationDays": 2,
+      "summary": {
+        "en": "A balanced two-day route from Dhaka covering Birisiri China Clay Hills & Someshwari River, signature local dishes, and cultural landmarks.",
+        "bn": "ঢাকা থেকে যাতায়াতসহ বিরিশিরি চিনামাটির পাহাড় ও সোমেশ্বরী নদী, স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+      },
+      "days": [
+        {
+          "dayNumber": 1,
+          "title": {
+            "en": "Arrival & Birisiri China Clay Hills & Someshwari River",
+            "bn": "আগমন ও বিরিশিরি চিনামাটির পাহাড় ও সোমেশ্বরী নদী"
+          },
+          "placeSlugs": ["birisiri-china-clay-hills"],
+          "summary": {
+            "en": "Arrive from Dhaka, check into your local stay, explore Birisiri China Clay Hills & Someshwari River, and enjoy Netrokona Giant Balish Misti (Pillow Sweet) for dinner.",
+            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে বিরিশিরি চিনামাটির পাহাড় ও সোমেশ্বরী নদী ঘুরে দেখুন এবং রাতে নেত্রকোনার বিখ্যাত বালিশ মিষ্টি উপভোগ করুন।"
+          }
+        },
+        {
+          "dayNumber": 2,
+          "title": {
+            "en": "Ranikhong Church & Susang Durgapur Rajbari & Return to Dhaka",
+            "bn": "রানীখং মিশন ও সুসং দুর্গাপুর রাজবাড়ি ও ঢাকায় ফেরা"
+          },
+          "placeSlugs": ["ranikhong-mission-susang-durgapur"],
+          "summary": {
+            "en": "Morning visit to Ranikhong Church & Susang Durgapur Rajbari, pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
+            "bn": "সকালে রানীখং মিশন ও সুসং দুর্গাপুর রাজবাড়ি ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+          }
+        }
+      ],
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["netrokona", "itinerary", "2 day plan", "netrokona"]
     }
   ]
 }

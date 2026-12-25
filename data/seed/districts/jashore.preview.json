@@ -184,6 +184,48 @@
         "jamtola sada chomchom & jashore nolen gur",
         "জামতলার সাদেক গোল্লা ও যশোরের নলেন গুড়"
       ]
+    },
+    {
+      "slug": "jashore-signature-specialty",
+      "districtSlug": "jashore",
+      "name": {
+        "en": "Chui Jhal Beef & Golda Chingri",
+        "bn": "চুইঝাল গরুর মাংস ও গলদা চিংড়ি"
+      },
+      "description": {
+        "en": "Southwestern specialty spiced with aromatic piper chaba stems (chui jhal) and creamy prawn curry.",
+        "bn": "দক্ষিণ-পশ্চিমাঞ্চলের বিখ্যাত চুইঝাল গরুর মাংস ও নারিকেল দুধে গলদা চিংড়ি।"
+      },
+      "priceRangeBdt": {
+        "min": 260,
+        "max": 650
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Jashore Central Bazaar & Heritage Hotels",
+            "bn": "যশোর কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+          },
+          "area": {
+            "en": "Jashore Sadar",
+            "bn": "যশোর সদর"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/golda-chingri-malai.webp",
+        "alt": {
+          "en": "Chui Jhal Beef & Golda Chingri",
+          "bn": "চুইঝাল গরুর মাংস ও গলদা চিংড়ি"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["jashore", "chui jhal beef & golda chingri", "চুইঝাল গরুর মাংস ও গলদা চিংড়ি"]
     }
   ],
   "products": [],
@@ -236,6 +278,55 @@
       "lastVerified": "2026-12-25",
       "updatedAt": "2026-12-25",
       "searchAliases": ["jashore", "dhaka", "air", "dhaka to jashore"]
+    },
+    {
+      "id": "dhaka-jashore-bus-alt",
+      "districtSlug": "jashore",
+      "origin": "dhaka",
+      "summaryMode": "bus",
+      "easiestBadge": false,
+      "totalDistanceKm": 192,
+      "totalDurationMin": {
+        "min": 230,
+        "max": 307
+      },
+      "totalFareBdt": {
+        "min": 422,
+        "max": 806
+      },
+      "tips": {
+        "en": "Frequent AC and non-AC coaches depart Gabtoli, Mohakhali, or Sayedabad for Jashore throughout the day.",
+        "bn": "ঢাকার গাবতলী, মহাখালী বা সায়েদাবাদ থেকে সারা দিন যশোর-গামী এসি ও নন-এসি বাস পাওয়া যায়।"
+      },
+      "legs": [
+        {
+          "mode": "bus",
+          "fromHub": {
+            "en": "Gabtoli / Sayedabad / Mohakhali Terminal, Dhaka",
+            "bn": "গাবতলী / সায়েদাবাদ / মহাখালী টার্মিনাল, ঢাকা"
+          },
+          "toHub": {
+            "en": "Jashore Bus Stand",
+            "bn": "যশোর বাস স্ট্যান্ড"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 230,
+            "max": 307
+          },
+          "fareBdt": {
+            "min": 422,
+            "max": 806
+          },
+          "note": {
+            "en": "Direct highway coach option with flexible departure times.",
+            "bn": "সরাসরি মহাসড়ক বাস রুট; সুবিধাজনক সময়ে ছাড়ে।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-26",
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["jashore", "dhaka", "bus", "dhaka to jashore"]
     }
   ],
   "stays": [
@@ -304,6 +395,74 @@
         "kopotakkho's poet & bengal's flower capital",
         "কপোতাক্ষের কবি মধুসূদন ও ফুলের রাজধানী যশোর"
       ]
+    }
+  ],
+  "events": [
+    {
+      "slug": "jashore-annual-festival",
+      "districtSlug": "jashore",
+      "name": {
+        "en": "Sagardari Madhu Mela",
+        "bn": "সাগরদাঁড়ির মধুমেলা"
+      },
+      "description": {
+        "en": "Week-long January literary fair honoring Michael Madhusudan Dutt along the Kopotakkho River.",
+        "bn": "মহাকবি মাইকেল মধুসূদন দত্তের জন্মবার্ষিকী উপলক্ষে কপোতাক্ষ তীরে সপ্তাহব্যাপী মধুমেলা।"
+      },
+      "months": [1],
+      "banglaCalendarNote": {
+        "en": "Magh",
+        "bn": "মাঘ"
+      },
+      "location": {
+        "en": "Sagardari, Keshabpur",
+        "bn": "সাগরদাঁড়ি, কেশবপুর"
+      },
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["jashore", "festival", "mela", "jashore"]
+    }
+  ],
+  "itineraries": [
+    {
+      "slug": "jashore-weekend-itinerary",
+      "districtSlug": "jashore",
+      "title": {
+        "en": "2-Day Jashore Explorer Plan",
+        "bn": "যশোর ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+      },
+      "durationDays": 2,
+      "summary": {
+        "en": "A balanced two-day route from Dhaka covering Sagardari (Michael Madhusudan Dutt's Home), signature local dishes, and cultural landmarks.",
+        "bn": "ঢাকা থেকে যাতায়াতসহ সাগরদাঁড়ি (মাইকেল মধুসূদন দত্তের বাড়ি), স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+      },
+      "days": [
+        {
+          "dayNumber": 1,
+          "title": {
+            "en": "Arrival & Sagardari (Michael Madhusudan Dutt's Home)",
+            "bn": "আগমন ও সাগরদাঁড়ি (মাইকেল মধুসূদন দত্তের বাড়ি)"
+          },
+          "placeSlugs": ["sagardari-madhusudan-dutt-home"],
+          "summary": {
+            "en": "Arrive from Dhaka, check into your local stay, explore Sagardari (Michael Madhusudan Dutt's Home), and enjoy Jamtola Sada Chomchom & Jashore Nolen Gur for dinner.",
+            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে সাগরদাঁড়ি (মাইকেল মধুসূদন দত্তের বাড়ি) ঘুরে দেখুন এবং রাতে জামতলার সাদেক গোল্লা ও যশোরের নলেন গুড় উপভোগ করুন।"
+          }
+        },
+        {
+          "dayNumber": 2,
+          "title": {
+            "en": "Gadkhali Flower Gardens & Eleven-Shiva Temple & Return to Dhaka",
+            "bn": "গদখালী ফুলের রাজ্য ও এগারো শিবমন্দির ও ঢাকায় ফেরা"
+          },
+          "placeSlugs": ["goddakhali-flower-fields-chachra"],
+          "summary": {
+            "en": "Morning visit to Gadkhali Flower Gardens & Eleven-Shiva Temple, pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
+            "bn": "সকালে গদখালী ফুলের রাজ্য ও এগারো শিবমন্দির ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+          }
+        }
+      ],
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["jashore", "itinerary", "2 day plan", "jashore"]
     }
   ]
 }

@@ -184,6 +184,52 @@
         "shahjadpur ghee, chhana & baghabari curd",
         "বাঘাবাড়ীর ঘি, ছানা ও দই"
       ]
+    },
+    {
+      "slug": "sirajganj-signature-specialty",
+      "districtSlug": "sirajganj",
+      "name": {
+        "en": "Barind Duck Curry & Puffed Rice",
+        "bn": "বরেন্দ্র অঞ্চলের হাঁসের মাংস ও মুড়ি"
+      },
+      "description": {
+        "en": "Winter village delicacy of spicy slow-cooked duck curry paired with crisp rice flatbread or muri.",
+        "bn": "শীতের সন্ধ্যায় ঝাল হাঁসের মাংস ভুনা, চালের রুটি ও মচমচে মুড়ি।"
+      },
+      "priceRangeBdt": {
+        "min": 200,
+        "max": 450
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Sirajganj Central Bazaar & Heritage Hotels",
+            "bn": "সিরাজগঞ্জ কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+          },
+          "area": {
+            "en": "Sirajganj Sadar",
+            "bn": "সিরাজগঞ্জ সদর"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/barind-duck-curry.webp",
+        "alt": {
+          "en": "Barind Duck Curry & Puffed Rice",
+          "bn": "বরেন্দ্র অঞ্চলের হাঁসের মাংস ও মুড়ি"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-26",
+      "searchAliases": [
+        "sirajganj",
+        "barind duck curry & puffed rice",
+        "বরেন্দ্র অঞ্চলের হাঁসের মাংস ও মুড়ি"
+      ]
     }
   ],
   "products": [],
@@ -236,6 +282,55 @@
       "lastVerified": "2026-12-25",
       "updatedAt": "2026-12-25",
       "searchAliases": ["sirajganj", "dhaka", "bus", "dhaka to sirajganj"]
+    },
+    {
+      "id": "dhaka-sirajganj-train-alt",
+      "districtSlug": "sirajganj",
+      "origin": "dhaka",
+      "summaryMode": "train",
+      "easiestBadge": false,
+      "totalDistanceKm": 135,
+      "totalDurationMin": {
+        "min": 146,
+        "max": 194
+      },
+      "totalFareBdt": {
+        "min": 189,
+        "max": 608
+      },
+      "tips": {
+        "en": "Intercity rail services connect Kamalapur/Airport stations toward the Sirajganj corridor; verify seat availability on eticket.railway.gov.bd.",
+        "bn": "কমলাপুর ও বিমানবন্দর স্টেশন থেকে এই রুটে আন্তঃনগর ট্রেন চলাচল করে; ভ্রমণের আগে বাংলাদেশ রেলওয়ে ই-টিকিটে আসন যাচাই করুন।"
+      },
+      "legs": [
+        {
+          "mode": "train",
+          "fromHub": {
+            "en": "Kamalapur Railway Station, Dhaka",
+            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+          },
+          "toHub": {
+            "en": "Sirajganj Railway Corridor",
+            "bn": "সিরাজগঞ্জ রেলওয়ে করিডোর"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 146,
+            "max": 194
+          },
+          "fareBdt": {
+            "min": 189,
+            "max": 608
+          },
+          "note": {
+            "en": "Comfortable rail option; take a local CNG from the nearest junction station if required.",
+            "bn": "আরামদায়ক রেল রুট; প্রয়োজনে নিকটবর্তী জংশন স্টেশন থেকে সিএনজিতে সদরে যাওয়া যায়।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-26",
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["sirajganj", "dhaka", "train", "dhaka to sirajganj"]
     }
   ],
   "stays": [
@@ -304,6 +399,74 @@
         "tagore on the padma–jamuna & weaver towns",
         "শাহজাদপুরে রবীন্দ্রনাথ ও তাঁতশিল্পের সিরাজগঞ্জ"
       ]
+    }
+  ],
+  "events": [
+    {
+      "slug": "sirajganj-annual-festival",
+      "districtSlug": "sirajganj",
+      "name": {
+        "en": "Sirajganj Baishakhi & Winter Folk Fair",
+        "bn": "সিরাজগঞ্জ বৈশাখী ও শীতকালীন লোকমেলা"
+      },
+      "description": {
+        "en": "Seasonal cultural fair in Sirajganj featuring local artisans, pitha stalls, folk music, and riverside gatherings.",
+        "bn": "সিরাজগঞ্জ জেলার ঐতিহ্যবাহী হস্তশিল্প, পিঠা উৎসব ও লোকসংগীতের বার্ষিক মেলা।"
+      },
+      "months": [4, 11, 12],
+      "banglaCalendarNote": {
+        "en": "1st Boishakh & Agrahayan",
+        "bn": "১লা বৈশাখ ও অগ্রহায়ণ"
+      },
+      "location": {
+        "en": "Sirajganj Sadar Town",
+        "bn": "সিরাজগঞ্জ সদর"
+      },
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["sirajganj", "festival", "mela", "sirajganj"]
+    }
+  ],
+  "itineraries": [
+    {
+      "slug": "sirajganj-weekend-itinerary",
+      "districtSlug": "sirajganj",
+      "title": {
+        "en": "2-Day Sirajganj Explorer Plan",
+        "bn": "সিরাজগঞ্জ ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+      },
+      "durationDays": 2,
+      "summary": {
+        "en": "A balanced two-day route from Dhaka covering Rabindra Kachari Bari (Shahjadpur), signature local dishes, and cultural landmarks.",
+        "bn": "ঢাকা থেকে যাতায়াতসহ রবীন্দ্র কাছারিবাড়ি (শাহজাদপুর), স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+      },
+      "days": [
+        {
+          "dayNumber": 1,
+          "title": {
+            "en": "Arrival & Rabindra Kachari Bari (Shahjadpur)",
+            "bn": "আগমন ও রবীন্দ্র কাছারিবাড়ি (শাহজাদপুর)"
+          },
+          "placeSlugs": ["rabindra-kachari-bari-shahjadpur"],
+          "summary": {
+            "en": "Arrive from Dhaka, check into your local stay, explore Rabindra Kachari Bari (Shahjadpur), and enjoy Shahjadpur Ghee, Chhana & Baghabari Curd for dinner.",
+            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে রবীন্দ্র কাছারিবাড়ি (শাহজাদপুর) ঘুরে দেখুন এবং রাতে বাঘাবাড়ীর ঘি, ছানা ও দই উপভোগ করুন।"
+          }
+        },
+        {
+          "dayNumber": 2,
+          "title": {
+            "en": "Jamuna Bridge Eco Park & Hatikumrul Navaratna Temple & Return to Dhaka",
+            "bn": "যমুনা সেতু ইকো পার্ক ও হাটিকুমরুল নবরত্ন মন্দির ও ঢাকায় ফেরা"
+          },
+          "placeSlugs": ["jamuna-bridge-eco-park-navaratna"],
+          "summary": {
+            "en": "Morning visit to Jamuna Bridge Eco Park & Hatikumrul Navaratna Temple, pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
+            "bn": "সকালে যমুনা সেতু ইকো পার্ক ও হাটিকুমরুল নবরত্ন মন্দির ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+          }
+        }
+      ],
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["sirajganj", "itinerary", "2 day plan", "sirajganj"]
     }
   ]
 }

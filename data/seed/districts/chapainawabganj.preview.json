@@ -184,6 +184,52 @@
         "gi khirsapat & fazli mango + kalai ruti",
         "চাঁপাইনবাবগঞ্জের আম ও কালাই রুটি"
       ]
+    },
+    {
+      "slug": "chapainawabganj-signature-specialty",
+      "districtSlug": "chapainawabganj",
+      "name": {
+        "en": "Barind Duck Curry & Puffed Rice",
+        "bn": "বরেন্দ্র অঞ্চলের হাঁসের মাংস ও মুড়ি"
+      },
+      "description": {
+        "en": "Winter village delicacy of spicy slow-cooked duck curry paired with crisp rice flatbread or muri.",
+        "bn": "শীতের সন্ধ্যায় ঝাল হাঁসের মাংস ভুনা, চালের রুটি ও মচমচে মুড়ি।"
+      },
+      "priceRangeBdt": {
+        "min": 200,
+        "max": 450
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Chapainawabganj Central Bazaar & Heritage Hotels",
+            "bn": "চাঁপাইনবাবগঞ্জ কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+          },
+          "area": {
+            "en": "Chapainawabganj Sadar",
+            "bn": "চাঁপাইনবাবগঞ্জ সদর"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/barind-duck-curry.webp",
+        "alt": {
+          "en": "Barind Duck Curry & Puffed Rice",
+          "bn": "বরেন্দ্র অঞ্চলের হাঁসের মাংস ও মুড়ি"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-26",
+      "searchAliases": [
+        "chapainawabganj",
+        "barind duck curry & puffed rice",
+        "বরেন্দ্র অঞ্চলের হাঁসের মাংস ও মুড়ি"
+      ]
     }
   ],
   "products": [
@@ -276,6 +322,55 @@
       "lastVerified": "2026-12-25",
       "updatedAt": "2026-12-25",
       "searchAliases": ["chapainawabganj", "dhaka", "train", "dhaka to chapainawabganj"]
+    },
+    {
+      "id": "dhaka-chapainawabganj-bus-alt",
+      "districtSlug": "chapainawabganj",
+      "origin": "dhaka",
+      "summaryMode": "bus",
+      "easiestBadge": false,
+      "totalDistanceKm": 302,
+      "totalDurationMin": {
+        "min": 363,
+        "max": 484
+      },
+      "totalFareBdt": {
+        "min": 664,
+        "max": 1268
+      },
+      "tips": {
+        "en": "Frequent AC and non-AC coaches depart Gabtoli, Mohakhali, or Sayedabad for Chapainawabganj throughout the day.",
+        "bn": "ঢাকার গাবতলী, মহাখালী বা সায়েদাবাদ থেকে সারা দিন চাঁপাইনবাবগঞ্জ-গামী এসি ও নন-এসি বাস পাওয়া যায়।"
+      },
+      "legs": [
+        {
+          "mode": "bus",
+          "fromHub": {
+            "en": "Gabtoli / Sayedabad / Mohakhali Terminal, Dhaka",
+            "bn": "গাবতলী / সায়েদাবাদ / মহাখালী টার্মিনাল, ঢাকা"
+          },
+          "toHub": {
+            "en": "Chapainawabganj Bus Stand",
+            "bn": "চাঁপাইনবাবগঞ্জ বাস স্ট্যান্ড"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 363,
+            "max": 484
+          },
+          "fareBdt": {
+            "min": 664,
+            "max": 1268
+          },
+          "note": {
+            "en": "Direct highway coach option with flexible departure times.",
+            "bn": "সরাসরি মহাসড়ক বাস রুট; সুবিধাজনক সময়ে ছাড়ে।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-26",
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["chapainawabganj", "dhaka", "bus", "dhaka to chapainawabganj"]
     }
   ],
   "stays": [
@@ -344,6 +439,74 @@
         "gaur: medieval sultanate capital of bengal",
         "গৌড়: মধ্যযুগীয় বাংলার সুলতানি রাজধানী"
       ]
+    }
+  ],
+  "events": [
+    {
+      "slug": "chapainawabganj-annual-festival",
+      "districtSlug": "chapainawabganj",
+      "name": {
+        "en": "Kansat Mango Harvest & Gambhira Festival",
+        "bn": "কানসাটের আম উৎসব ও গম্ভীরা আসর"
+      },
+      "description": {
+        "en": "Asia's largest seasonal mango market in Kansat paired with witty evening Gambhira folk theatre.",
+        "bn": "কানসাটের বিশাল আম বাজার ও সন্ধ্যায় ঐতিহ্যবাহী গম্ভীরা পালাগান।"
+      },
+      "months": [5, 6],
+      "banglaCalendarNote": {
+        "en": "Joishtho–Asharh",
+        "bn": "জ্যৈষ্ঠ-আষাঢ়"
+      },
+      "location": {
+        "en": "Kansat & Chapai Town",
+        "bn": "কানসাট ও চাঁপাইনবাবগঞ্জ"
+      },
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["chapainawabganj", "festival", "mela", "chapainawabganj"]
+    }
+  ],
+  "itineraries": [
+    {
+      "slug": "chapainawabganj-weekend-itinerary",
+      "districtSlug": "chapainawabganj",
+      "title": {
+        "en": "2-Day Chapainawabganj Explorer Plan",
+        "bn": "চাঁপাইনবাবগঞ্জ ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+      },
+      "durationDays": 2,
+      "summary": {
+        "en": "A balanced two-day route from Dhaka covering Choto Sona Mosque & Darasbari Mosque, signature local dishes, and cultural landmarks.",
+        "bn": "ঢাকা থেকে যাতায়াতসহ ছোট সোনা মসজিদ ও দারাসবাড়ি মসজিদ, স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+      },
+      "days": [
+        {
+          "dayNumber": 1,
+          "title": {
+            "en": "Arrival & Choto Sona Mosque & Darasbari Mosque",
+            "bn": "আগমন ও ছোট সোনা মসজিদ ও দারাসবাড়ি মসজিদ"
+          },
+          "placeSlugs": ["choto-sona-mosque-gaur"],
+          "summary": {
+            "en": "Arrive from Dhaka, check into your local stay, explore Choto Sona Mosque & Darasbari Mosque, and enjoy GI Khirsapat & Fazli Mango + Kalai Ruti for dinner.",
+            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে ছোট সোনা মসজিদ ও দারাসবাড়ি মসজিদ ঘুরে দেখুন এবং রাতে চাঁপাইনবাবগঞ্জের আম ও কালাই রুটি উপভোগ করুন।"
+          }
+        },
+        {
+          "dayNumber": 2,
+          "title": {
+            "en": "Tahkhana Mughal Palace & Shah Niamatullah Mosque & Return to Dhaka",
+            "bn": "তাহখানা প্রাসাদ ও শাহ নেয়ামতউল্লাহ মসজিদ ও ঢাকায় ফেরা"
+          },
+          "placeSlugs": ["tahkhana-complex-toha-khana"],
+          "summary": {
+            "en": "Morning visit to Tahkhana Mughal Palace & Shah Niamatullah Mosque, pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
+            "bn": "সকালে তাহখানা প্রাসাদ ও শাহ নেয়ামতউল্লাহ মসজিদ ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+          }
+        }
+      ],
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["chapainawabganj", "itinerary", "2 day plan", "chapainawabganj"]
     }
   ]
 }

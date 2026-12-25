@@ -192,6 +192,48 @@
         "kataribhog polao & dinajpur lichu",
         "কাটারিভোগ চালের পোলাও ও দিনাজপুরের লিচু"
       ]
+    },
+    {
+      "slug": "dinajpur-signature-specialty",
+      "districtSlug": "dinajpur",
+      "name": {
+        "en": "Shidal Bhorta & Fragrant Polao",
+        "bn": "উত্তরাঞ্চলের সিঁদল ভর্তা ও ভাত"
+      },
+      "description": {
+        "en": "Savory roasted shidal paste tempered with garlic, mustard oil, and green chilies over steaming rice.",
+        "bn": "সরিষার তেল, রসুন ও কাঁচামরিচে মাখানো ঐতিহ্যবাহী সিঁদল ভর্তা ও গরম ভাত।"
+      },
+      "priceRangeBdt": {
+        "min": 80,
+        "max": 220
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Dinajpur Central Bazaar & Heritage Hotels",
+            "bn": "দিনাজপুর কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+          },
+          "area": {
+            "en": "Dinajpur Sadar",
+            "bn": "দিনাজপুর সদর"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/shutki-bhorta.webp",
+        "alt": {
+          "en": "Shidal Bhorta & Fragrant Polao",
+          "bn": "উত্তরাঞ্চলের সিঁদল ভর্তা ও ভাত"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["dinajpur", "shidal bhorta & fragrant polao", "উত্তরাঞ্চলের সিঁদল ভর্তা ও ভাত"]
     }
   ],
   "products": [
@@ -284,6 +326,55 @@
       "lastVerified": "2026-12-25",
       "updatedAt": "2026-12-25",
       "searchAliases": ["dinajpur", "dhaka", "train", "dhaka to dinajpur"]
+    },
+    {
+      "id": "dhaka-dinajpur-bus-alt",
+      "districtSlug": "dinajpur",
+      "origin": "dhaka",
+      "summaryMode": "bus",
+      "easiestBadge": false,
+      "totalDistanceKm": 336,
+      "totalDurationMin": {
+        "min": 403,
+        "max": 538
+      },
+      "totalFareBdt": {
+        "min": 739,
+        "max": 1411
+      },
+      "tips": {
+        "en": "Frequent AC and non-AC coaches depart Gabtoli, Mohakhali, or Sayedabad for Dinajpur throughout the day.",
+        "bn": "ঢাকার গাবতলী, মহাখালী বা সায়েদাবাদ থেকে সারা দিন দিনাজপুর-গামী এসি ও নন-এসি বাস পাওয়া যায়।"
+      },
+      "legs": [
+        {
+          "mode": "bus",
+          "fromHub": {
+            "en": "Gabtoli / Sayedabad / Mohakhali Terminal, Dhaka",
+            "bn": "গাবতলী / সায়েদাবাদ / মহাখালী টার্মিনাল, ঢাকা"
+          },
+          "toHub": {
+            "en": "Dinajpur Bus Stand",
+            "bn": "দিনাজপুর বাস স্ট্যান্ড"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 403,
+            "max": 538
+          },
+          "fareBdt": {
+            "min": 739,
+            "max": 1411
+          },
+          "note": {
+            "en": "Direct highway coach option with flexible departure times.",
+            "bn": "সরাসরি মহাসড়ক বাস রুট; সুবিধাজনক সময়ে ছাড়ে।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-26",
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["dinajpur", "dhaka", "bus", "dhaka to dinajpur"]
     }
   ],
   "stays": [
@@ -352,6 +443,74 @@
         "the terracotta kingdom of kantanagar",
         "কান্তনগর ও দিনাজপুর রাজবাড়ির ইতিহাস"
       ]
+    }
+  ],
+  "events": [
+    {
+      "slug": "dinajpur-annual-festival",
+      "districtSlug": "dinajpur",
+      "name": {
+        "en": "Kantajew Rash Mela",
+        "bn": "কান্তজীউ রাস মেলা"
+      },
+      "description": {
+        "en": "Month-long historic winter fair around the terracotta Kantajew Temple with folk theatre and crafts.",
+        "bn": "কান্তজীউ মন্দির প্রাঙ্গণে মাসব্যাপী ঐতিহাসিক রাস মেলা, যাত্রাপালা ও লোকশিল্প।"
+      },
+      "months": [11, 12],
+      "banglaCalendarNote": {
+        "en": "Kartik–Agrahayan",
+        "bn": "কার্তিক-অগ্রহায়ণ"
+      },
+      "location": {
+        "en": "Kantanagar, Kaharole",
+        "bn": "কান্তনগর, কাহারোল"
+      },
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["dinajpur", "festival", "mela", "dinajpur"]
+    }
+  ],
+  "itineraries": [
+    {
+      "slug": "dinajpur-weekend-itinerary",
+      "districtSlug": "dinajpur",
+      "title": {
+        "en": "2-Day Dinajpur Explorer Plan",
+        "bn": "দিনাজপুর ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+      },
+      "durationDays": 2,
+      "summary": {
+        "en": "A balanced two-day route from Dhaka covering Kantajew Terracotta Temple, signature local dishes, and cultural landmarks.",
+        "bn": "ঢাকা থেকে যাতায়াতসহ কান্তজিউ টেরাকোটা মন্দির, স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+      },
+      "days": [
+        {
+          "dayNumber": 1,
+          "title": {
+            "en": "Arrival & Kantajew Terracotta Temple",
+            "bn": "আগমন ও কান্তজিউ টেরাকোটা মন্দির"
+          },
+          "placeSlugs": ["kantajew-temple"],
+          "summary": {
+            "en": "Arrive from Dhaka, check into your local stay, explore Kantajew Terracotta Temple, and enjoy Kataribhog Polao & Dinajpur Lichu for dinner.",
+            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে কান্তজিউ টেরাকোটা মন্দির ঘুরে দেখুন এবং রাতে কাটারিভোগ চালের পোলাও ও দিনাজপুরের লিচু উপভোগ করুন।"
+          }
+        },
+        {
+          "dayNumber": 2,
+          "title": {
+            "en": "Ramsagar Dighi & National Park & Return to Dhaka",
+            "bn": "রামসাগর দিঘি ও জাতীয় উদ্যান ও ঢাকায় ফেরা"
+          },
+          "placeSlugs": ["ramsagar-national-park"],
+          "summary": {
+            "en": "Morning visit to Ramsagar Dighi & National Park, pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
+            "bn": "সকালে রামসাগর দিঘি ও জাতীয় উদ্যান ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+          }
+        }
+      ],
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["dinajpur", "itinerary", "2 day plan", "dinajpur"]
     }
   ]
 }

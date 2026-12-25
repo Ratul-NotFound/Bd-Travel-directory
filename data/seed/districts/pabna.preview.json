@@ -184,6 +184,52 @@
         "pabna shahi ghee & chhana sweets",
         "পাবনার খাঁটি ঘি ও প্যারাডাইসের মিষ্টি"
       ]
+    },
+    {
+      "slug": "pabna-signature-specialty",
+      "districtSlug": "pabna",
+      "name": {
+        "en": "Barind Duck Curry & Puffed Rice",
+        "bn": "বরেন্দ্র অঞ্চলের হাঁসের মাংস ও মুড়ি"
+      },
+      "description": {
+        "en": "Winter village delicacy of spicy slow-cooked duck curry paired with crisp rice flatbread or muri.",
+        "bn": "শীতের সন্ধ্যায় ঝাল হাঁসের মাংস ভুনা, চালের রুটি ও মচমচে মুড়ি।"
+      },
+      "priceRangeBdt": {
+        "min": 200,
+        "max": 450
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Pabna Central Bazaar & Heritage Hotels",
+            "bn": "পাবনা কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+          },
+          "area": {
+            "en": "Pabna Sadar",
+            "bn": "পাবনা সদর"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/barind-duck-curry.webp",
+        "alt": {
+          "en": "Barind Duck Curry & Puffed Rice",
+          "bn": "বরেন্দ্র অঞ্চলের হাঁসের মাংস ও মুড়ি"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-26",
+      "searchAliases": [
+        "pabna",
+        "barind duck curry & puffed rice",
+        "বরেন্দ্র অঞ্চলের হাঁসের মাংস ও মুড়ি"
+      ]
     }
   ],
   "products": [],
@@ -236,6 +282,55 @@
       "lastVerified": "2026-12-25",
       "updatedAt": "2026-12-25",
       "searchAliases": ["pabna", "dhaka", "bus", "dhaka to pabna"]
+    },
+    {
+      "id": "dhaka-pabna-train-alt",
+      "districtSlug": "pabna",
+      "origin": "dhaka",
+      "summaryMode": "train",
+      "easiestBadge": false,
+      "totalDistanceKm": 158,
+      "totalDurationMin": {
+        "min": 171,
+        "max": 228
+      },
+      "totalFareBdt": {
+        "min": 221,
+        "max": 711
+      },
+      "tips": {
+        "en": "Intercity rail services connect Kamalapur/Airport stations toward the Pabna corridor; verify seat availability on eticket.railway.gov.bd.",
+        "bn": "কমলাপুর ও বিমানবন্দর স্টেশন থেকে এই রুটে আন্তঃনগর ট্রেন চলাচল করে; ভ্রমণের আগে বাংলাদেশ রেলওয়ে ই-টিকিটে আসন যাচাই করুন।"
+      },
+      "legs": [
+        {
+          "mode": "train",
+          "fromHub": {
+            "en": "Kamalapur Railway Station, Dhaka",
+            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+          },
+          "toHub": {
+            "en": "Pabna Railway Corridor",
+            "bn": "পাবনা রেলওয়ে করিডোর"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 171,
+            "max": 228
+          },
+          "fareBdt": {
+            "min": 221,
+            "max": 711
+          },
+          "note": {
+            "en": "Comfortable rail option; take a local CNG from the nearest junction station if required.",
+            "bn": "আরামদায়ক রেল রুট; প্রয়োজনে নিকটবর্তী জংশন স্টেশন থেকে সিএনজিতে সদরে যাওয়া যায়।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-26",
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["pabna", "dhaka", "train", "dhaka to pabna"]
     }
   ],
   "stays": [
@@ -300,6 +395,74 @@
         "paksey railway bridge & suchitra sen's childhood home",
         "পাকশী হার্ডিঞ্জ ব্রিজ ও সুচিত্রা সেনের পাবনা"
       ]
+    }
+  ],
+  "events": [
+    {
+      "slug": "pabna-annual-festival",
+      "districtSlug": "pabna",
+      "name": {
+        "en": "Pabna Baishakhi & Winter Folk Fair",
+        "bn": "পাবনা বৈশাখী ও শীতকালীন লোকমেলা"
+      },
+      "description": {
+        "en": "Seasonal cultural fair in Pabna featuring local artisans, pitha stalls, folk music, and riverside gatherings.",
+        "bn": "পাবনা জেলার ঐতিহ্যবাহী হস্তশিল্প, পিঠা উৎসব ও লোকসংগীতের বার্ষিক মেলা।"
+      },
+      "months": [4, 11, 12],
+      "banglaCalendarNote": {
+        "en": "1st Boishakh & Agrahayan",
+        "bn": "১লা বৈশাখ ও অগ্রহায়ণ"
+      },
+      "location": {
+        "en": "Pabna Sadar Town",
+        "bn": "পাবনা সদর"
+      },
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["pabna", "festival", "mela", "pabna"]
+    }
+  ],
+  "itineraries": [
+    {
+      "slug": "pabna-weekend-itinerary",
+      "districtSlug": "pabna",
+      "title": {
+        "en": "2-Day Pabna Explorer Plan",
+        "bn": "পাবনা ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+      },
+      "durationDays": 2,
+      "summary": {
+        "en": "A balanced two-day route from Dhaka covering Hardinge Bridge & Lalon Shah Bridge (Paksey), signature local dishes, and cultural landmarks.",
+        "bn": "ঢাকা থেকে যাতায়াতসহ হার্ডিঞ্জ ব্রিজ ও লালন শাহ সেতু, স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+      },
+      "days": [
+        {
+          "dayNumber": 1,
+          "title": {
+            "en": "Arrival & Hardinge Bridge & Lalon Shah Bridge (Paksey)",
+            "bn": "আগমন ও হার্ডিঞ্জ ব্রিজ ও লালন শাহ সেতু"
+          },
+          "placeSlugs": ["hardinge-bridge-paksey"],
+          "summary": {
+            "en": "Arrive from Dhaka, check into your local stay, explore Hardinge Bridge & Lalon Shah Bridge (Paksey), and enjoy Pabna Shahi Ghee & Chhana Sweets for dinner.",
+            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে হার্ডিঞ্জ ব্রিজ ও লালন শাহ সেতু ঘুরে দেখুন এবং রাতে পাবনার খাঁটি ঘি ও প্যারাডাইসের মিষ্টি উপভোগ করুন।"
+          }
+        },
+        {
+          "dayNumber": 2,
+          "title": {
+            "en": "Jor Bangla Temple & Tarash Rajbari & Return to Dhaka",
+            "bn": "জোড় বাংলা মন্দির ও তাড়াশ রাজবাড়ি ও ঢাকায় ফেরা"
+          },
+          "placeSlugs": ["jor-bangla-temple-pabna"],
+          "summary": {
+            "en": "Morning visit to Jor Bangla Temple & Tarash Rajbari, pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
+            "bn": "সকালে জোড় বাংলা মন্দির ও তাড়াশ রাজবাড়ি ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+          }
+        }
+      ],
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["pabna", "itinerary", "2 day plan", "pabna"]
     }
   ]
 }

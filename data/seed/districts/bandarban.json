@@ -597,6 +597,54 @@
         "বোমাং",
         "বান্দরবানের ইতিহাস"
       ]
+    },
+    {
+      "slug": "bandarban-bohmong-circle-heritage",
+      "title": {
+        "en": "Bohmong Circle Chiefs & Eleven Indigenous Communities",
+        "bn": "বোমাং সার্কেল ও ১১টি ক্ষুদ্র নৃগোষ্ঠীর সংস্কৃতি"
+      },
+      "summary": {
+        "en": "Centuries of Sangu valley history, Buddhist viharas, and the royal Rajpunyah winter tribute festival.",
+        "bn": "সাঙ্গু উপত্যকার শতবর্ষী ইতিহাস, বৌদ্ধ বিহার ও ঐতিহাসিক রাজপুন্যাহ উৎসব।"
+      },
+      "body": {
+        "en": "Anchored along the Sangu River, Bandarban is home to the historic Bohmong Circle chieftainship and eleven hill communities—including Marma, Mro, Bawm, Chak, and Khumi—each preserving distinct languages, textiles, and bamboo-stilt architecture.",
+        "bn": "সাঙ্গু নদীর তীরে অবস্থিত বান্দরবান ঐতিহাসিক বোমাং সার্কেল এবং মারমা, ম্রো, বম, চাক ও খুমি সহ ১১টি ক্ষুদ্র নৃগোষ্ঠীর বৈচিত্র্যময় ভাষা ও সংস্কৃতির আবাসস্থল।"
+      },
+      "districtSlug": "bandarban",
+      "updatedAt": "2026-12-26",
+      "searchAliases": [
+        "bandarban",
+        "bandarban bohmong circle heritage",
+        "bohmong circle chiefs & eleven indigenous communities",
+        "বোমাং সার্কেল ও ১১টি ক্ষুদ্র নৃগোষ্ঠীর সংস্কৃতি"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "slug": "bandarban-annual-festival",
+      "districtSlug": "bandarban",
+      "name": {
+        "en": "Sangrai Water Festival & Rajpunyah",
+        "bn": "সাংগ্রাই জলকেলি ও রাজপুন্যাহ"
+      },
+      "description": {
+        "en": "Marma New Year water blessings in April and the Bohmong Circle royal Rajpunyah gathering.",
+        "bn": "এপ্রিলে মারমা সম্প্রদায়ের সাংগ্রাই জলকেলি উৎসব এবং বোমাং রাজার ঐতিহাসিক রাজপুন্যাহ।"
+      },
+      "months": [4, 12],
+      "banglaCalendarNote": {
+        "en": "Chaitra–Boishakh",
+        "bn": "চৈত্র-বৈশাখ"
+      },
+      "location": {
+        "en": "Rajbari Maidan, Bandarban",
+        "bn": "রাজবাড়ি মাঠ, বান্দরবান"
+      },
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["bandarban", "festival", "mela", "bandarban"]
     }
   ]
 }

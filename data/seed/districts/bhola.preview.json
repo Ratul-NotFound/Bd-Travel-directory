@@ -184,6 +184,52 @@
         "bhola buffalo curd (mahish dahi) & meghna ilish",
         "ভোলার মহিষের কাঁচা দই ও মেঘনার ইলিশ"
       ]
+    },
+    {
+      "slug": "bhola-signature-specialty",
+      "districtSlug": "bhola",
+      "name": {
+        "en": "Coconut Pitha & Estuary Crab Bhuna",
+        "bn": "নারিকেলের দুধ-পিঠা ও কাঁকড়া ভুনা"
+      },
+      "description": {
+        "en": "Steamed coconut-filled pitha soaked in sweet date milk alongside spiced coastal crab bhuna.",
+        "bn": "রসে ভেজানো নারিকেলের পিঠা ও উপকূলীয় মসলাদার কাঁকড়া ভুনা।"
+      },
+      "priceRangeBdt": {
+        "min": 180,
+        "max": 480
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Bhola Central Bazaar & Heritage Hotels",
+            "bn": "ভোলা কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+          },
+          "area": {
+            "en": "Bhola Sadar",
+            "bn": "ভোলা সদর"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/coconut-pitha-bagerhat.webp",
+        "alt": {
+          "en": "Coconut Pitha & Estuary Crab Bhuna",
+          "bn": "নারিকেলের দুধ-পিঠা ও কাঁকড়া ভুনা"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-26",
+      "searchAliases": [
+        "bhola",
+        "coconut pitha & estuary crab bhuna",
+        "নারিকেলের দুধ-পিঠা ও কাঁকড়া ভুনা"
+      ]
     }
   ],
   "products": [],
@@ -236,6 +282,55 @@
       "lastVerified": "2026-12-25",
       "updatedAt": "2026-12-25",
       "searchAliases": ["bhola", "dhaka", "launch", "dhaka to bhola"]
+    },
+    {
+      "id": "dhaka-bhola-bus-alt",
+      "districtSlug": "bhola",
+      "origin": "dhaka",
+      "summaryMode": "bus",
+      "easiestBadge": false,
+      "totalDistanceKm": 195,
+      "totalDurationMin": {
+        "min": 234,
+        "max": 312
+      },
+      "totalFareBdt": {
+        "min": 429,
+        "max": 819
+      },
+      "tips": {
+        "en": "Frequent AC and non-AC coaches depart Gabtoli, Mohakhali, or Sayedabad for Bhola throughout the day.",
+        "bn": "ঢাকার গাবতলী, মহাখালী বা সায়েদাবাদ থেকে সারা দিন ভোলা-গামী এসি ও নন-এসি বাস পাওয়া যায়।"
+      },
+      "legs": [
+        {
+          "mode": "bus",
+          "fromHub": {
+            "en": "Gabtoli / Sayedabad / Mohakhali Terminal, Dhaka",
+            "bn": "গাবতলী / সায়েদাবাদ / মহাখালী টার্মিনাল, ঢাকা"
+          },
+          "toHub": {
+            "en": "Bhola Bus Stand",
+            "bn": "ভোলা বাস স্ট্যান্ড"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 234,
+            "max": 312
+          },
+          "fareBdt": {
+            "min": 429,
+            "max": 819
+          },
+          "note": {
+            "en": "Direct highway coach option with flexible departure times.",
+            "bn": "সরাসরি মহাসড়ক বাস রুট; সুবিধাজনক সময়ে ছাড়ে।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-26",
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["bhola", "dhaka", "bus", "dhaka to bhola"]
     }
   ],
   "stays": [
@@ -300,6 +395,74 @@
         "bangladesh's largest island: dakhin shahbazpur",
         "দেশের বৃহত্তম দ্বীপ জেলা দক্ষিণ শাহবাজপুর (ভোলা)"
       ]
+    }
+  ],
+  "events": [
+    {
+      "slug": "bhola-annual-festival",
+      "districtSlug": "bhola",
+      "name": {
+        "en": "Bhola Baishakhi & Winter Folk Fair",
+        "bn": "ভোলা বৈশাখী ও শীতকালীন লোকমেলা"
+      },
+      "description": {
+        "en": "Seasonal cultural fair in Bhola featuring local artisans, pitha stalls, folk music, and riverside gatherings.",
+        "bn": "ভোলা জেলার ঐতিহ্যবাহী হস্তশিল্প, পিঠা উৎসব ও লোকসংগীতের বার্ষিক মেলা।"
+      },
+      "months": [4, 11, 12],
+      "banglaCalendarNote": {
+        "en": "1st Boishakh & Agrahayan",
+        "bn": "১লা বৈশাখ ও অগ্রহায়ণ"
+      },
+      "location": {
+        "en": "Bhola Sadar Town",
+        "bn": "ভোলা সদর"
+      },
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["bhola", "festival", "mela", "bhola"]
+    }
+  ],
+  "itineraries": [
+    {
+      "slug": "bhola-weekend-itinerary",
+      "districtSlug": "bhola",
+      "title": {
+        "en": "2-Day Bhola Explorer Plan",
+        "bn": "ভোলা ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+      },
+      "durationDays": 2,
+      "summary": {
+        "en": "A balanced two-day route from Dhaka covering Monpura Island & Char Kukri Mukri, signature local dishes, and cultural landmarks.",
+        "bn": "ঢাকা থেকে যাতায়াতসহ মনপুরা দ্বীপ ও চর কুকরি মুকরি, স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+      },
+      "days": [
+        {
+          "dayNumber": 1,
+          "title": {
+            "en": "Arrival & Monpura Island & Char Kukri Mukri",
+            "bn": "আগমন ও মনপুরা দ্বীপ ও চর কুকরি মুকরি"
+          },
+          "placeSlugs": ["monpura-island-char-kukri-mukri"],
+          "summary": {
+            "en": "Arrive from Dhaka, check into your local stay, explore Monpura Island & Char Kukri Mukri, and enjoy Bhola Buffalo Curd (Mahish Dahi) & Meghna Ilish for dinner.",
+            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে মনপুরা দ্বীপ ও চর কুকরি মুকরি ঘুরে দেখুন এবং রাতে ভোলার মহিষের কাঁচা দই ও মেঘনার ইলিশ উপভোগ করুন।"
+          }
+        },
+        {
+          "dayNumber": 2,
+          "title": {
+            "en": "Jacob Watchtower (Charfasson) & Dhal Char & Return to Dhaka",
+            "bn": "জ্যাকব টাওয়ার (চরফ্যাশন) ও ঢাল চর ও ঢাকায় ফেরা"
+          },
+          "placeSlugs": ["jacob-tower-charfasson"],
+          "summary": {
+            "en": "Morning visit to Jacob Watchtower (Charfasson) & Dhal Char, pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
+            "bn": "সকালে জ্যাকব টাওয়ার (চরফ্যাশন) ও ঢাল চর ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+          }
+        }
+      ],
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["bhola", "itinerary", "2 day plan", "bhola"]
     }
   ]
 }

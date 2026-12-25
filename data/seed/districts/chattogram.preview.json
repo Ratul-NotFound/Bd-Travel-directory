@@ -187,6 +187,52 @@
         "mezbani beef & kala bhuna",
         "চট্টগ্রামের ঐতিহ্যবাহী মেজবানি ও কালাভুনা"
       ]
+    },
+    {
+      "slug": "chattogram-signature-specialty",
+      "districtSlug": "chattogram",
+      "name": {
+        "en": "Mezban Beef & Kala Bhuna Platter",
+        "bn": "চট্টগ্রামের মেজবানি মাংস ও কালা ভুনা"
+      },
+      "description": {
+        "en": "Rich, slow-spiced beef bhuna simmered in traditional coastal spice blends with plain rice.",
+        "bn": "ঐতিহ্যবাহী মসলায় দীর্ঘক্ষণ কষানো ঘন কালচে মাংস ভুনা ও সাদা ভাত।"
+      },
+      "priceRangeBdt": {
+        "min": 220,
+        "max": 520
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Chattogram Central Bazaar & Heritage Hotels",
+            "bn": "চট্টগ্রাম কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+          },
+          "area": {
+            "en": "Chattogram Sadar",
+            "bn": "চট্টগ্রাম সদর"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/khulna-chui-jhal-beef.webp",
+        "alt": {
+          "en": "Mezban Beef & Kala Bhuna Platter",
+          "bn": "চট্টগ্রামের মেজবানি মাংস ও কালা ভুনা"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-26",
+      "searchAliases": [
+        "chattogram",
+        "mezban beef & kala bhuna platter",
+        "চট্টগ্রামের মেজবানি মাংস ও কালা ভুনা"
+      ]
     }
   ],
   "products": [],
@@ -239,6 +285,55 @@
       "lastVerified": "2026-12-25",
       "updatedAt": "2026-12-25",
       "searchAliases": ["chattogram", "dhaka", "train", "dhaka to chattogram"]
+    },
+    {
+      "id": "dhaka-chattogram-bus-alt",
+      "districtSlug": "chattogram",
+      "origin": "dhaka",
+      "summaryMode": "bus",
+      "easiestBadge": false,
+      "totalDistanceKm": 248,
+      "totalDurationMin": {
+        "min": 298,
+        "max": 397
+      },
+      "totalFareBdt": {
+        "min": 546,
+        "max": 1042
+      },
+      "tips": {
+        "en": "Frequent AC and non-AC coaches depart Gabtoli, Mohakhali, or Sayedabad for Chattogram throughout the day.",
+        "bn": "ঢাকার গাবতলী, মহাখালী বা সায়েদাবাদ থেকে সারা দিন চট্টগ্রাম-গামী এসি ও নন-এসি বাস পাওয়া যায়।"
+      },
+      "legs": [
+        {
+          "mode": "bus",
+          "fromHub": {
+            "en": "Gabtoli / Sayedabad / Mohakhali Terminal, Dhaka",
+            "bn": "গাবতলী / সায়েদাবাদ / মহাখালী টার্মিনাল, ঢাকা"
+          },
+          "toHub": {
+            "en": "Chattogram Bus Stand",
+            "bn": "চট্টগ্রাম বাস স্ট্যান্ড"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 298,
+            "max": 397
+          },
+          "fareBdt": {
+            "min": 546,
+            "max": 1042
+          },
+          "note": {
+            "en": "Direct highway coach option with flexible departure times.",
+            "bn": "সরাসরি মহাসড়ক বাস রুট; সুবিধাজনক সময়ে ছাড়ে।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-26",
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["chattogram", "dhaka", "bus", "dhaka to chattogram"]
     }
   ],
   "stays": [
@@ -328,6 +423,74 @@
         "porto grande: ancient maritime gateway of bengal",
         "পোর্তো গ্রান্ডে: বাংলার প্রাচীন সমুদ্রবন্দরের ইতিহাস"
       ]
+    }
+  ],
+  "events": [
+    {
+      "slug": "chattogram-annual-festival",
+      "districtSlug": "chattogram",
+      "name": {
+        "en": "Chattogram Baishakhi & Winter Folk Fair",
+        "bn": "চট্টগ্রাম বৈশাখী ও শীতকালীন লোকমেলা"
+      },
+      "description": {
+        "en": "Seasonal cultural fair in Chattogram featuring local artisans, pitha stalls, folk music, and riverside gatherings.",
+        "bn": "চট্টগ্রাম জেলার ঐতিহ্যবাহী হস্তশিল্প, পিঠা উৎসব ও লোকসংগীতের বার্ষিক মেলা।"
+      },
+      "months": [4, 11, 12],
+      "banglaCalendarNote": {
+        "en": "1st Boishakh & Agrahayan",
+        "bn": "১লা বৈশাখ ও অগ্রহায়ণ"
+      },
+      "location": {
+        "en": "Chattogram Sadar Town",
+        "bn": "চট্টগ্রাম সদর"
+      },
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["chattogram", "festival", "mela", "chattogram"]
+    }
+  ],
+  "itineraries": [
+    {
+      "slug": "chattogram-weekend-itinerary",
+      "districtSlug": "chattogram",
+      "title": {
+        "en": "2-Day Chattogram Explorer Plan",
+        "bn": "চট্টগ্রাম ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+      },
+      "durationDays": 2,
+      "summary": {
+        "en": "A balanced two-day route from Dhaka covering Patenga Sea Beach, signature local dishes, and cultural landmarks.",
+        "bn": "ঢাকা থেকে যাতায়াতসহ পতেঙ্গা সমুদ্রসৈকত, স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+      },
+      "days": [
+        {
+          "dayNumber": 1,
+          "title": {
+            "en": "Arrival & Patenga Sea Beach",
+            "bn": "আগমন ও পতেঙ্গা সমুদ্রসৈকত"
+          },
+          "placeSlugs": ["patenga-sea-beach"],
+          "summary": {
+            "en": "Arrive from Dhaka, check into your local stay, explore Patenga Sea Beach, and enjoy Mezbani Beef & Kala Bhuna for dinner.",
+            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে পতেঙ্গা সমুদ্রসৈকত ঘুরে দেখুন এবং রাতে চট্টগ্রামের ঐতিহ্যবাহী মেজবানি ও কালাভুনা উপভোগ করুন।"
+          }
+        },
+        {
+          "dayNumber": 2,
+          "title": {
+            "en": "Foy's Lake & Batali Hill & Return to Dhaka",
+            "bn": "ফয়েজ লেক ও বাটালি হিল ও ঢাকায় ফেরা"
+          },
+          "placeSlugs": ["foys-lake-chattogram"],
+          "summary": {
+            "en": "Morning visit to Foy's Lake & Batali Hill, pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
+            "bn": "সকালে ফয়েজ লেক ও বাটালি হিল ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+          }
+        }
+      ],
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["chattogram", "itinerary", "2 day plan", "chattogram"]
     }
   ]
 }

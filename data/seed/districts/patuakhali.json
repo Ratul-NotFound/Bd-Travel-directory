@@ -597,6 +597,54 @@
         "কুয়াকাটার ইতিহাস",
         "সাগরকন্যা"
       ]
+    },
+    {
+      "slug": "patuakhali-sundarbans-east-to-payra",
+      "title": {
+        "en": "From Galachipa Sunderbans to Payra Deep-Sea Coast",
+        "bn": "গলাচিপার উপকূল থেকে কুয়াকাটা ও পায়রা বন্দর"
+      },
+      "summary": {
+        "en": "How southern river settlements opened into Bangladesh's sunrise-sunset beach and deep-sea gateway.",
+        "bn": "দক্ষিণ উপকূলের নদীমাতৃক জনপদ থেকে সূর্যোদয়-সূর্যাস্তের কুয়াকাটা ও পায়রা বন্দরে রূপান্তর।"
+      },
+      "body": {
+        "en": "Once accessible only by overnight river launches from Dhaka, Patuakhali's southern coast—including Kuakata, Fatrar Char, and the Payra corridor—is now connected by the Padma and Payra bridges.",
+        "bn": "একসময় কেবল সদরঘাট থেকে লঞ্চে যাতায়াতযোগ্য পটুয়াখালী ও কুয়াকাটা আজ পদ্মা ও পায়রা সেতুর মাধ্যমে দেশের সড়ক নেটওয়ার্কে সরাসরি যুক্ত।"
+      },
+      "districtSlug": "patuakhali",
+      "updatedAt": "2026-12-26",
+      "searchAliases": [
+        "patuakhali",
+        "patuakhali sundarbans east to payra",
+        "from galachipa sunderbans to payra deep-sea coast",
+        "গলাচিপার উপকূল থেকে কুয়াকাটা ও পায়রা বন্দর"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "slug": "patuakhali-annual-festival",
+      "districtSlug": "patuakhali",
+      "name": {
+        "en": "Kuakata Rash Purnima Fair",
+        "bn": "কুয়াকাটার ঐতিহাসিক রাস পূর্ণিমা মেলা"
+      },
+      "description": {
+        "en": "Coastal full-moon bathing ritual and five-day fair drawing pilgrims to Kuakata Beach.",
+        "bn": "কার্তিকের রাস পূর্ণিমায় কুয়াকাটা সৈকতে পুণ্যস্নান ও পাঁচ দিনব্যাপী মেলা।"
+      },
+      "months": [11],
+      "banglaCalendarNote": {
+        "en": "Kartik Purnima",
+        "bn": "কার্তিক পূর্ণিমা"
+      },
+      "location": {
+        "en": "Kuakata Sea Beach",
+        "bn": "কুয়াকাটা সমুদ্র সৈকত"
+      },
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["patuakhali", "festival", "mela", "patuakhali"]
     }
   ]
 }

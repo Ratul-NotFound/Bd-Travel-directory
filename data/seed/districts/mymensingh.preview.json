@@ -187,6 +187,52 @@
         "muktagachhar original monda",
         "মুক্তাগাছার আসল মণ্ডা"
       ]
+    },
+    {
+      "slug": "mymensingh-signature-specialty",
+      "districtSlug": "mymensingh",
+      "name": {
+        "en": "Muktagachha Monda & River Pabda",
+        "bn": "মুক্তাগাছার মণ্ডা ও ব্রহ্মপুত্রের পাবদা"
+      },
+      "description": {
+        "en": "Melt-in-the-mouth traditional chhana monda sweets alongside fresh Old Brahmaputra pabda curry.",
+        "bn": "শতবর্ষী ঐতিহ্যবাহী ছানার মণ্ডা ও পুরাতন ব্রহ্মপুত্রের তাজা পাবদা মাছের ঝোল।"
+      },
+      "priceRangeBdt": {
+        "min": 160,
+        "max": 420
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Mymensingh Central Bazaar & Heritage Hotels",
+            "bn": "ময়মনসিংহ কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+          },
+          "area": {
+            "en": "Mymensingh Sadar",
+            "bn": "ময়মনসিংহ সদর"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/mymensingh-monda-sweets.webp",
+        "alt": {
+          "en": "Muktagachha Monda & River Pabda",
+          "bn": "মুক্তাগাছার মণ্ডা ও ব্রহ্মপুত্রের পাবদা"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-26",
+      "searchAliases": [
+        "mymensingh",
+        "muktagachha monda & river pabda",
+        "মুক্তাগাছার মণ্ডা ও ব্রহ্মপুত্রের পাবদা"
+      ]
     }
   ],
   "products": [],
@@ -239,6 +285,55 @@
       "lastVerified": "2026-12-25",
       "updatedAt": "2026-12-25",
       "searchAliases": ["mymensingh", "dhaka", "train", "dhaka to mymensingh"]
+    },
+    {
+      "id": "dhaka-mymensingh-bus-alt",
+      "districtSlug": "mymensingh",
+      "origin": "dhaka",
+      "summaryMode": "bus",
+      "easiestBadge": false,
+      "totalDistanceKm": 120,
+      "totalDurationMin": {
+        "min": 144,
+        "max": 192
+      },
+      "totalFareBdt": {
+        "min": 264,
+        "max": 504
+      },
+      "tips": {
+        "en": "Frequent AC and non-AC coaches depart Gabtoli, Mohakhali, or Sayedabad for Mymensingh throughout the day.",
+        "bn": "ঢাকার গাবতলী, মহাখালী বা সায়েদাবাদ থেকে সারা দিন ময়মনসিংহ-গামী এসি ও নন-এসি বাস পাওয়া যায়।"
+      },
+      "legs": [
+        {
+          "mode": "bus",
+          "fromHub": {
+            "en": "Gabtoli / Sayedabad / Mohakhali Terminal, Dhaka",
+            "bn": "গাবতলী / সায়েদাবাদ / মহাখালী টার্মিনাল, ঢাকা"
+          },
+          "toHub": {
+            "en": "Mymensingh Bus Stand",
+            "bn": "ময়মনসিংহ বাস স্ট্যান্ড"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 144,
+            "max": 192
+          },
+          "fareBdt": {
+            "min": 264,
+            "max": 504
+          },
+          "note": {
+            "en": "Direct highway coach option with flexible departure times.",
+            "bn": "সরাসরি মহাসড়ক বাস রুট; সুবিধাজনক সময়ে ছাড়ে।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-26",
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["mymensingh", "dhaka", "bus", "dhaka to mymensingh"]
     }
   ],
   "stays": [
@@ -307,6 +402,74 @@
         "nasirabad, shashi lodge & maimansingha gitika",
         "নাসিরাবাদ, শশীলজ ও মৈমনসিংহ গীতিকার ইতিহাস"
       ]
+    }
+  ],
+  "events": [
+    {
+      "slug": "mymensingh-annual-festival",
+      "districtSlug": "mymensingh",
+      "name": {
+        "en": "Mymensingh Baishakhi & Winter Folk Fair",
+        "bn": "ময়মনসিংহ বৈশাখী ও শীতকালীন লোকমেলা"
+      },
+      "description": {
+        "en": "Seasonal cultural fair in Mymensingh featuring local artisans, pitha stalls, folk music, and riverside gatherings.",
+        "bn": "ময়মনসিংহ জেলার ঐতিহ্যবাহী হস্তশিল্প, পিঠা উৎসব ও লোকসংগীতের বার্ষিক মেলা।"
+      },
+      "months": [4, 11, 12],
+      "banglaCalendarNote": {
+        "en": "1st Boishakh & Agrahayan",
+        "bn": "১লা বৈশাখ ও অগ্রহায়ণ"
+      },
+      "location": {
+        "en": "Mymensingh Sadar Town",
+        "bn": "ময়মনসিংহ সদর"
+      },
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["mymensingh", "festival", "mela", "mymensingh"]
+    }
+  ],
+  "itineraries": [
+    {
+      "slug": "mymensingh-weekend-itinerary",
+      "districtSlug": "mymensingh",
+      "title": {
+        "en": "2-Day Mymensingh Explorer Plan",
+        "bn": "ময়মনসিংহ ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+      },
+      "durationDays": 2,
+      "summary": {
+        "en": "A balanced two-day route from Dhaka covering Shashi Lodge (Alexandria Castle), signature local dishes, and cultural landmarks.",
+        "bn": "ঢাকা থেকে যাতায়াতসহ শশীলজ, স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+      },
+      "days": [
+        {
+          "dayNumber": 1,
+          "title": {
+            "en": "Arrival & Shashi Lodge (Alexandria Castle)",
+            "bn": "আগমন ও শশীলজ"
+          },
+          "placeSlugs": ["shashi-lodge"],
+          "summary": {
+            "en": "Arrive from Dhaka, check into your local stay, explore Shashi Lodge (Alexandria Castle), and enjoy Muktagachhar Original Monda for dinner.",
+            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে শশীলজ ঘুরে দেখুন এবং রাতে মুক্তাগাছার আসল মণ্ডা উপভোগ করুন।"
+          }
+        },
+        {
+          "dayNumber": 2,
+          "title": {
+            "en": "Zainul Abedin Sangrahashala & Brahmaputra Bank & Return to Dhaka",
+            "bn": "শিল্পাচার্য জয়নুল আবেদিন সংগ্রহশালা ও ব্রহ্মপুত্র পাড় ও ঢাকায় ফেরা"
+          },
+          "placeSlugs": ["zainul-abedin-museum"],
+          "summary": {
+            "en": "Morning visit to Zainul Abedin Sangrahashala & Brahmaputra Bank, pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
+            "bn": "সকালে শিল্পাচার্য জয়নুল আবেদিন সংগ্রহশালা ও ব্রহ্মপুত্র পাড় ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+          }
+        }
+      ],
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["mymensingh", "itinerary", "2 day plan", "mymensingh"]
     }
   ]
 }

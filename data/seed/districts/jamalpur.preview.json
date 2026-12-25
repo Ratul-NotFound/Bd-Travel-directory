@@ -184,6 +184,52 @@
         "jamalpur millee & chhana sweets",
         "জামালপুরের ঐতিহ্যবাহী মিল্লী ও ছানার পায়েস"
       ]
+    },
+    {
+      "slug": "jamalpur-signature-specialty",
+      "districtSlug": "jamalpur",
+      "name": {
+        "en": "Muktagachha Monda & River Pabda",
+        "bn": "মুক্তাগাছার মণ্ডা ও ব্রহ্মপুত্রের পাবদা"
+      },
+      "description": {
+        "en": "Melt-in-the-mouth traditional chhana monda sweets alongside fresh Old Brahmaputra pabda curry.",
+        "bn": "শতবর্ষী ঐতিহ্যবাহী ছানার মণ্ডা ও পুরাতন ব্রহ্মপুত্রের তাজা পাবদা মাছের ঝোল।"
+      },
+      "priceRangeBdt": {
+        "min": 160,
+        "max": 420
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Jamalpur Central Bazaar & Heritage Hotels",
+            "bn": "জামালপুর কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+          },
+          "area": {
+            "en": "Jamalpur Sadar",
+            "bn": "জামালপুর সদর"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/mymensingh-monda-sweets.webp",
+        "alt": {
+          "en": "Muktagachha Monda & River Pabda",
+          "bn": "মুক্তাগাছার মণ্ডা ও ব্রহ্মপুত্রের পাবদা"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-26",
+      "searchAliases": [
+        "jamalpur",
+        "muktagachha monda & river pabda",
+        "মুক্তাগাছার মণ্ডা ও ব্রহ্মপুত্রের পাবদা"
+      ]
     }
   ],
   "products": [
@@ -276,6 +322,55 @@
       "lastVerified": "2026-12-25",
       "updatedAt": "2026-12-25",
       "searchAliases": ["jamalpur", "dhaka", "train", "dhaka to jamalpur"]
+    },
+    {
+      "id": "dhaka-jamalpur-bus-alt",
+      "districtSlug": "jamalpur",
+      "origin": "dhaka",
+      "summaryMode": "bus",
+      "easiestBadge": false,
+      "totalDistanceKm": 178,
+      "totalDurationMin": {
+        "min": 213,
+        "max": 284
+      },
+      "totalFareBdt": {
+        "min": 392,
+        "max": 748
+      },
+      "tips": {
+        "en": "Frequent AC and non-AC coaches depart Gabtoli, Mohakhali, or Sayedabad for Jamalpur throughout the day.",
+        "bn": "ঢাকার গাবতলী, মহাখালী বা সায়েদাবাদ থেকে সারা দিন জামালপুর-গামী এসি ও নন-এসি বাস পাওয়া যায়।"
+      },
+      "legs": [
+        {
+          "mode": "bus",
+          "fromHub": {
+            "en": "Gabtoli / Sayedabad / Mohakhali Terminal, Dhaka",
+            "bn": "গাবতলী / সায়েদাবাদ / মহাখালী টার্মিনাল, ঢাকা"
+          },
+          "toHub": {
+            "en": "Jamalpur Bus Stand",
+            "bn": "জামালপুর বাস স্ট্যান্ড"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 213,
+            "max": 284
+          },
+          "fareBdt": {
+            "min": 392,
+            "max": 748
+          },
+          "note": {
+            "en": "Direct highway coach option with flexible departure times.",
+            "bn": "সরাসরি মহাসড়ক বাস রুট; সুবিধাজনক সময়ে ছাড়ে।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-26",
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["jamalpur", "dhaka", "bus", "dhaka to jamalpur"]
     }
   ],
   "stays": [
@@ -340,6 +435,74 @@
         "capital of nakshi kantha & old brahmaputra plains",
         "নকশীকাঁথার রাজধানী জামালপুর"
       ]
+    }
+  ],
+  "events": [
+    {
+      "slug": "jamalpur-annual-festival",
+      "districtSlug": "jamalpur",
+      "name": {
+        "en": "Jamalpur Baishakhi & Winter Folk Fair",
+        "bn": "জামালপুর বৈশাখী ও শীতকালীন লোকমেলা"
+      },
+      "description": {
+        "en": "Seasonal cultural fair in Jamalpur featuring local artisans, pitha stalls, folk music, and riverside gatherings.",
+        "bn": "জামালপুর জেলার ঐতিহ্যবাহী হস্তশিল্প, পিঠা উৎসব ও লোকসংগীতের বার্ষিক মেলা।"
+      },
+      "months": [4, 11, 12],
+      "banglaCalendarNote": {
+        "en": "1st Boishakh & Agrahayan",
+        "bn": "১লা বৈশাখ ও অগ্রহায়ণ"
+      },
+      "location": {
+        "en": "Jamalpur Sadar Town",
+        "bn": "জামালপুর সদর"
+      },
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["jamalpur", "festival", "mela", "jamalpur"]
+    }
+  ],
+  "itineraries": [
+    {
+      "slug": "jamalpur-weekend-itinerary",
+      "districtSlug": "jamalpur",
+      "title": {
+        "en": "2-Day Jamalpur Explorer Plan",
+        "bn": "জামালপুর ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+      },
+      "durationDays": 2,
+      "summary": {
+        "en": "A balanced two-day route from Dhaka covering Lauchapra Hill Picnic Spot & Gandhi Ashram, signature local dishes, and cultural landmarks.",
+        "bn": "ঢাকা থেকে যাতায়াতসহ লাউচাপড়া পাহাড় ও গান্ধী আশ্রম, স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+      },
+      "days": [
+        {
+          "dayNumber": 1,
+          "title": {
+            "en": "Arrival & Lauchapra Hill Picnic Spot & Gandhi Ashram",
+            "bn": "আগমন ও লাউচাপড়া পাহাড় ও গান্ধী আশ্রম"
+          },
+          "placeSlugs": ["lauchapra-gandhi-ashram-jamuna"],
+          "summary": {
+            "en": "Arrive from Dhaka, check into your local stay, explore Lauchapra Hill Picnic Spot & Gandhi Ashram, and enjoy Jamalpur Millee & Chhana Sweets for dinner.",
+            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে লাউচাপড়া পাহাড় ও গান্ধী আশ্রম ঘুরে দেখুন এবং রাতে জামালপুরের ঐতিহ্যবাহী মিল্লী ও ছানার পায়েস উপভোগ করুন।"
+          }
+        },
+        {
+          "dayNumber": 2,
+          "title": {
+            "en": "Dayamoyee Temple & Jamuna Jetty & Return to Dhaka",
+            "bn": "দয়াময়ী মন্দির ও যমুনা সার কারখানা ও ঢাকায় ফেরা"
+          },
+          "placeSlugs": ["dayamoyee-temple-jamuna-fertilizer"],
+          "summary": {
+            "en": "Morning visit to Dayamoyee Temple & Jamuna Jetty, pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
+            "bn": "সকালে দয়াময়ী মন্দির ও যমুনা সার কারখানা ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+          }
+        }
+      ],
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["jamalpur", "itinerary", "2 day plan", "jamalpur"]
     }
   ]
 }

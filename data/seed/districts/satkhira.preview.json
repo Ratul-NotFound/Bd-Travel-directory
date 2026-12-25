@@ -204,6 +204,48 @@
         "satkhira ghosh dairy sandesh & sundarbans honey",
         "সাতক্ষীরার ঘোষের সন্দেশ ও সুন্দরবনের মধু"
       ]
+    },
+    {
+      "slug": "satkhira-signature-specialty",
+      "districtSlug": "satkhira",
+      "name": {
+        "en": "Chui Jhal Beef & Golda Chingri",
+        "bn": "চুইঝাল গরুর মাংস ও গলদা চিংড়ি"
+      },
+      "description": {
+        "en": "Southwestern specialty spiced with aromatic piper chaba stems (chui jhal) and creamy prawn curry.",
+        "bn": "দক্ষিণ-পশ্চিমাঞ্চলের বিখ্যাত চুইঝাল গরুর মাংস ও নারিকেল দুধে গলদা চিংড়ি।"
+      },
+      "priceRangeBdt": {
+        "min": 260,
+        "max": 650
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Satkhira Central Bazaar & Heritage Hotels",
+            "bn": "সাতক্ষীরা কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+          },
+          "area": {
+            "en": "Satkhira Sadar",
+            "bn": "সাতক্ষীরা সদর"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/golda-chingri-malai.webp",
+        "alt": {
+          "en": "Chui Jhal Beef & Golda Chingri",
+          "bn": "চুইঝাল গরুর মাংস ও গলদা চিংড়ি"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["satkhira", "chui jhal beef & golda chingri", "চুইঝাল গরুর মাংস ও গলদা চিংড়ি"]
     }
   ],
   "products": [],
@@ -256,6 +298,55 @@
       "lastVerified": "2026-12-25",
       "updatedAt": "2026-12-25",
       "searchAliases": ["satkhira", "dhaka", "bus", "dhaka to satkhira"]
+    },
+    {
+      "id": "dhaka-satkhira-train-alt",
+      "districtSlug": "satkhira",
+      "origin": "dhaka",
+      "summaryMode": "train",
+      "easiestBadge": false,
+      "totalDistanceKm": 262,
+      "totalDurationMin": {
+        "min": 283,
+        "max": 377
+      },
+      "totalFareBdt": {
+        "min": 367,
+        "max": 1179
+      },
+      "tips": {
+        "en": "Intercity rail services connect Kamalapur/Airport stations toward the Satkhira corridor; verify seat availability on eticket.railway.gov.bd.",
+        "bn": "কমলাপুর ও বিমানবন্দর স্টেশন থেকে এই রুটে আন্তঃনগর ট্রেন চলাচল করে; ভ্রমণের আগে বাংলাদেশ রেলওয়ে ই-টিকিটে আসন যাচাই করুন।"
+      },
+      "legs": [
+        {
+          "mode": "train",
+          "fromHub": {
+            "en": "Kamalapur Railway Station, Dhaka",
+            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+          },
+          "toHub": {
+            "en": "Satkhira Railway Corridor",
+            "bn": "সাতক্ষীরা রেলওয়ে করিডোর"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 283,
+            "max": 377
+          },
+          "fareBdt": {
+            "min": 367,
+            "max": 1179
+          },
+          "note": {
+            "en": "Comfortable rail option; take a local CNG from the nearest junction station if required.",
+            "bn": "আরামদায়ক রেল রুট; প্রয়োজনে নিকটবর্তী জংশন স্টেশন থেকে সিএনজিতে সদরে যাওয়া যায়।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-26",
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["satkhira", "dhaka", "train", "dhaka to satkhira"]
     }
   ],
   "stays": [
@@ -324,6 +415,74 @@
         "pratapaditya's jessoreswari & sundarbans frontier",
         "প্রতাপাদিত্যের যশোরেশ্বরী ও সুন্দরবনের পশ্চিম দুয়ার"
       ]
+    }
+  ],
+  "events": [
+    {
+      "slug": "satkhira-annual-festival",
+      "districtSlug": "satkhira",
+      "name": {
+        "en": "Satkhira Baishakhi & Winter Folk Fair",
+        "bn": "সাতক্ষীরা বৈশাখী ও শীতকালীন লোকমেলা"
+      },
+      "description": {
+        "en": "Seasonal cultural fair in Satkhira featuring local artisans, pitha stalls, folk music, and riverside gatherings.",
+        "bn": "সাতক্ষীরা জেলার ঐতিহ্যবাহী হস্তশিল্প, পিঠা উৎসব ও লোকসংগীতের বার্ষিক মেলা।"
+      },
+      "months": [4, 11, 12],
+      "banglaCalendarNote": {
+        "en": "1st Boishakh & Agrahayan",
+        "bn": "১লা বৈশাখ ও অগ্রহায়ণ"
+      },
+      "location": {
+        "en": "Satkhira Sadar Town",
+        "bn": "সাতক্ষীরা সদর"
+      },
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["satkhira", "festival", "mela", "satkhira"]
+    }
+  ],
+  "itineraries": [
+    {
+      "slug": "satkhira-weekend-itinerary",
+      "districtSlug": "satkhira",
+      "title": {
+        "en": "2-Day Satkhira Explorer Plan",
+        "bn": "সাতক্ষীরা ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+      },
+      "durationDays": 2,
+      "summary": {
+        "en": "A balanced two-day route from Dhaka covering Tetulia Shahi Mosque (Tala) & Prabajpur Mosque, signature local dishes, and cultural landmarks.",
+        "bn": "ঢাকা থেকে যাতায়াতসহ তেঁতুলিয়া শাহী মসজিদ ও প্রবাজপুর মসজিদ, স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+      },
+      "days": [
+        {
+          "dayNumber": 1,
+          "title": {
+            "en": "Arrival & Tetulia Shahi Mosque (Tala) & Prabajpur Mosque",
+            "bn": "আগমন ও তেঁতুলিয়া শাহী মসজিদ ও প্রবাজপুর মসজিদ"
+          },
+          "placeSlugs": ["kaliganj-tetulia-shahi-mosque"],
+          "summary": {
+            "en": "Arrive from Dhaka, check into your local stay, explore Tetulia Shahi Mosque (Tala) & Prabajpur Mosque, and enjoy Satkhira Ghosh Dairy Sandesh & Sundarbans Honey for dinner.",
+            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে তেঁতুলিয়া শাহী মসজিদ ও প্রবাজপুর মসজিদ ঘুরে দেখুন এবং রাতে সাতক্ষীরার ঘোষের সন্দেশ ও সুন্দরবনের মধু উপভোগ করুন।"
+          }
+        },
+        {
+          "dayNumber": 2,
+          "title": {
+            "en": "Kalagachia Eco-Tourism Centre (Sundarbans West) & Return to Dhaka",
+            "bn": "কলাগাছিয়া ইকো-ট্যুরিজম (পশ্চিম সুন্দরবন) ও ঢাকায় ফেরা"
+          },
+          "placeSlugs": ["munshiganj-kalagachia-sundarbans"],
+          "summary": {
+            "en": "Morning visit to Kalagachia Eco-Tourism Centre (Sundarbans West), pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
+            "bn": "সকালে কলাগাছিয়া ইকো-ট্যুরিজম (পশ্চিম সুন্দরবন) ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+          }
+        }
+      ],
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["satkhira", "itinerary", "2 day plan", "satkhira"]
     }
   ]
 }

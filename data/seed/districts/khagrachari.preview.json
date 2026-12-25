@@ -207,6 +207,52 @@
         "bamboo shoot pork/chicken & chakma hebang",
         "বাঁশকোড়ল ও পাহাড়ি হেবাং"
       ]
+    },
+    {
+      "slug": "khagrachari-signature-specialty",
+      "districtSlug": "khagrachari",
+      "name": {
+        "en": "Mezban Beef & Kala Bhuna Platter",
+        "bn": "চট্টগ্রামের মেজবানি মাংস ও কালা ভুনা"
+      },
+      "description": {
+        "en": "Rich, slow-spiced beef bhuna simmered in traditional coastal spice blends with plain rice.",
+        "bn": "ঐতিহ্যবাহী মসলায় দীর্ঘক্ষণ কষানো ঘন কালচে মাংস ভুনা ও সাদা ভাত।"
+      },
+      "priceRangeBdt": {
+        "min": 220,
+        "max": 520
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Khagrachari Central Bazaar & Heritage Hotels",
+            "bn": "খাগড়াছড়ি কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+          },
+          "area": {
+            "en": "Khagrachari Sadar",
+            "bn": "খাগড়াছড়ি সদর"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/khulna-chui-jhal-beef.webp",
+        "alt": {
+          "en": "Mezban Beef & Kala Bhuna Platter",
+          "bn": "চট্টগ্রামের মেজবানি মাংস ও কালা ভুনা"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-26",
+      "searchAliases": [
+        "khagrachari",
+        "mezban beef & kala bhuna platter",
+        "চট্টগ্রামের মেজবানি মাংস ও কালা ভুনা"
+      ]
     }
   ],
   "products": [],
@@ -259,6 +305,55 @@
       "lastVerified": "2026-12-25",
       "updatedAt": "2026-12-25",
       "searchAliases": ["khagrachari", "dhaka", "bus", "dhaka to khagrachari"]
+    },
+    {
+      "id": "dhaka-khagrachari-train-alt",
+      "districtSlug": "khagrachari",
+      "origin": "dhaka",
+      "summaryMode": "train",
+      "easiestBadge": false,
+      "totalDistanceKm": 272,
+      "totalDurationMin": {
+        "min": 293,
+        "max": 391
+      },
+      "totalFareBdt": {
+        "min": 381,
+        "max": 1224
+      },
+      "tips": {
+        "en": "Intercity rail services connect Kamalapur/Airport stations toward the Khagrachari corridor; verify seat availability on eticket.railway.gov.bd.",
+        "bn": "কমলাপুর ও বিমানবন্দর স্টেশন থেকে এই রুটে আন্তঃনগর ট্রেন চলাচল করে; ভ্রমণের আগে বাংলাদেশ রেলওয়ে ই-টিকিটে আসন যাচাই করুন।"
+      },
+      "legs": [
+        {
+          "mode": "train",
+          "fromHub": {
+            "en": "Kamalapur Railway Station, Dhaka",
+            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+          },
+          "toHub": {
+            "en": "Khagrachari Railway Corridor",
+            "bn": "খাগড়াছড়ি রেলওয়ে করিডোর"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 293,
+            "max": 391
+          },
+          "fareBdt": {
+            "min": 381,
+            "max": 1224
+          },
+          "note": {
+            "en": "Comfortable rail option; take a local CNG from the nearest junction station if required.",
+            "bn": "আরামদায়ক রেল রুট; প্রয়োজনে নিকটবর্তী জংশন স্টেশন থেকে সিএনজিতে সদরে যাওয়া যায়।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-26",
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["khagrachari", "dhaka", "train", "dhaka to khagrachari"]
     }
   ],
   "stays": [
@@ -327,6 +422,74 @@
         "the chengi river valley gateway",
         "চেঙ্গী উপত্যকার ইতিহাস"
       ]
+    }
+  ],
+  "events": [
+    {
+      "slug": "khagrachari-annual-festival",
+      "districtSlug": "khagrachari",
+      "name": {
+        "en": "Boisabi Hill New Year Festival",
+        "bn": "খাগড়াছড়ি বৈসাবি উৎসব"
+      },
+      "description": {
+        "en": "Tripura Baisu, Marma Sangrai, and Chakma Biju festivities along the Chengi River.",
+        "bn": "চেঙ্গী নদীর তীরে ত্রিপুরা, মারমা ও চাকমা সম্প্রদায়ের বর্ণিল বৈসাবি উৎসব।"
+      },
+      "months": [4],
+      "banglaCalendarNote": {
+        "en": "Mid-April",
+        "bn": "মধ্য এপ্রিল"
+      },
+      "location": {
+        "en": "Chengi River & Khagrachari Town",
+        "bn": "চেঙ্গী নদী ও খাগড়াছড়ি শহর"
+      },
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["khagrachari", "festival", "mela", "khagrachari"]
+    }
+  ],
+  "itineraries": [
+    {
+      "slug": "khagrachari-weekend-itinerary",
+      "districtSlug": "khagrachari",
+      "title": {
+        "en": "2-Day Khagrachari Explorer Plan",
+        "bn": "খাগড়াছড়ি ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+      },
+      "durationDays": 2,
+      "summary": {
+        "en": "A balanced two-day route from Dhaka covering Alutila Mysterious Cave, signature local dishes, and cultural landmarks.",
+        "bn": "ঢাকা থেকে যাতায়াতসহ আলুটিলা রহস্যময় সুড়ঙ্গ গুহা, স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+      },
+      "days": [
+        {
+          "dayNumber": 1,
+          "title": {
+            "en": "Arrival & Alutila Mysterious Cave",
+            "bn": "আগমন ও আলুটিলা রহস্যময় সুড়ঙ্গ গুহা"
+          },
+          "placeSlugs": ["alutila-cave"],
+          "summary": {
+            "en": "Arrive from Dhaka, check into your local stay, explore Alutila Mysterious Cave, and enjoy Bamboo Shoot Pork/Chicken & Chakma Hebang for dinner.",
+            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে আলুটিলা রহস্যময় সুড়ঙ্গ গুহা ঘুরে দেখুন এবং রাতে বাঁশকোড়ল ও পাহাড়ি হেবাং উপভোগ করুন।"
+          }
+        },
+        {
+          "dayNumber": 2,
+          "title": {
+            "en": "Risang Waterfall & Return to Dhaka",
+            "bn": "রিসাং ঝরনা ও ঢাকায় ফেরা"
+          },
+          "placeSlugs": ["richang-waterfall"],
+          "summary": {
+            "en": "Morning visit to Risang Waterfall, pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
+            "bn": "সকালে রিসাং ঝরনা ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+          }
+        }
+      ],
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["khagrachari", "itinerary", "2 day plan", "khagrachari"]
     }
   ]
 }

@@ -582,6 +582,54 @@
       },
       "updatedAt": "2026-12-25",
       "searchAliases": ["pundranagara", "xuanzang", "bogura history", "পুণ্ড্রনগর", "বগুড়ার ইতিহাস"]
+    },
+    {
+      "slug": "bogura-behlula-lakshmindar-legend",
+      "title": {
+        "en": "Behula–Lakshmindar & the Karatoya River Civilization",
+        "bn": "বেহুলা-লখিন্দরের বাসরঘর ও করতোয়া সভ্যতা"
+      },
+      "summary": {
+        "en": "Legends of Gokul Medh, Mahasthan inscriptions, and Bogura's transformation into North Bengal's crossroads.",
+        "bn": "গোকুল মেধের কিংবদন্তি, মহাস্থানের শিলালিপি ও উত্তরবঙ্গের প্রাণকেন্দ্র বগুড়া।"
+      },
+      "body": {
+        "en": "At Gokul Medh near Mahasthangarh stands a cellular 6th-century brick stupa base linked in Bengali folklore to Behula and Lakshmindar's iron bridal chamber, reminding visitors that Bogura's Karatoya valley blends 2,300 years of archaeology and myth.",
+        "bn": "মহাস্থানগড়ের অদূরে গোকুল মেধে ৬ষ্ঠ শতকের ইটের স্তূপটি বাংলার লোককথায় বেহুলা-লখিন্দরের বাসরঘর হিসেবে খ্যাত, যা ২৩০০ বছরের ইতিহাস ও কিংবদন্তির সেতুবন্ধন।"
+      },
+      "districtSlug": "bogura",
+      "updatedAt": "2026-12-26",
+      "searchAliases": [
+        "bogura",
+        "bogura behlula lakshmindar legend",
+        "behula–lakshmindar & the karatoya river civilization",
+        "বেহুলা-লখিন্দরের বাসরঘর ও করতোয়া সভ্যতা"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "slug": "bogura-annual-festival",
+      "districtSlug": "bogura",
+      "name": {
+        "en": "Mahasthangarh Baishakhi & Poush Fair",
+        "bn": "মহাস্থানগড় বৈশাখী ও পৌষ মেলা"
+      },
+      "description": {
+        "en": "Ancient citadel fairs celebrating Karatoya heritage, clay crafts, and Bogurar Doi.",
+        "bn": "করতোয়া তীরে প্রাচীন মহাস্থানগড়ের ঐতিহ্যবাহী বৈশাখী ও পৌষ মেলা।"
+      },
+      "months": [4, 1],
+      "banglaCalendarNote": {
+        "en": "Boishakh & Poush",
+        "bn": "বৈশাখ ও পৌষ"
+      },
+      "location": {
+        "en": "Mahasthangarh, Bogura",
+        "bn": "মহাস্থানগড়, বগুড়া"
+      },
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["bogura", "festival", "mela", "bogura"]
     }
   ]
 }

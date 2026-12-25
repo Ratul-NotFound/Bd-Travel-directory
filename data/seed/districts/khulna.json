@@ -617,6 +617,54 @@
       },
       "updatedAt": "2026-12-25",
       "searchAliases": ["bhairab", "rupsha", "khulna history", "খুলনার ইতিহাস", "ভৈরব নদী"]
+    },
+    {
+      "slug": "khulna-sundarbans-indigo-shipyards",
+      "title": {
+        "en": "Rupsha Shipyards, Indigo Resistance & Tagore's Dakshinadihi",
+        "bn": "রূপসার বন্দর, নীল বিদ্রোহ ও রবীন্দ্রনাথের দক্ষিণডিহি"
+      },
+      "summary": {
+        "en": "How the gateway to the Sundarbans shaped river trade, Bengali literature, and southern shipbuilding.",
+        "bn": "সুন্দরবনের দুয়ার হিসেবে রূপসা নদীর বাণিজ্য, সাহিত্য ও জাহাজ নির্মাণ ঐতিহ্য।"
+      },
+      "body": {
+        "en": "Standing where the Rupsha and Bhairab rivers meet, Khulna served as a major steamer and jute port since the 1880s while Phultala's Dakshinadihi preserves the ancestral home of Rabindranath Tagore's mother and wife.",
+        "bn": "রূপসা ও ভৈরবের মোহনায় অবস্থিত খুলনা ১৮৮০-এর দশক থেকেই পাট ও নৌবাণিজ্যের কেন্দ্র; পাশাপাশি ফুলতলার দক্ষিণডিহিতে রয়েছে রবীন্দ্রনাথ ঠাকুরের শ্বশুরবাড়ি ও মামাবাড়ির স্মৃতি।"
+      },
+      "districtSlug": "khulna",
+      "updatedAt": "2026-12-26",
+      "searchAliases": [
+        "khulna",
+        "khulna sundarbans indigo shipyards",
+        "rupsha shipyards, indigo resistance & tagore's dakshinadihi",
+        "রূপসার বন্দর, নীল বিদ্রোহ ও রবীন্দ্রনাথের দক্ষিণডিহি"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "slug": "khulna-annual-festival",
+      "districtSlug": "khulna",
+      "name": {
+        "en": "Sundarbans Day & Rupsha Boat Race",
+        "bn": "সুন্দরবন দিবস ও রূপসা নৌকা বাইচ"
+      },
+      "description": {
+        "en": "Vibrant mangrove conservation celebrations and autumn 100-oar wooden boat races on the Rupsha River.",
+        "bn": "১৪ ফেব্রুয়ারি সুন্দরবন দিবস ও শরতে রূপসা নদীতে ঐতিহ্যবাহী নৌকা বাইচ।"
+      },
+      "months": [2, 10],
+      "banglaCalendarNote": {
+        "en": "Falgun & Ashwin",
+        "bn": "ফাল্গুন ও আশ্বিন"
+      },
+      "location": {
+        "en": "Rupsha Riverfront, Khulna",
+        "bn": "রূপসা নদীর তীর, খুলনা"
+      },
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["khulna", "festival", "mela", "khulna"]
     }
   ]
 }

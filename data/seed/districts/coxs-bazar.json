@@ -678,6 +678,54 @@
         "পালংকি",
         "কক্সবাজারের ইতিহাস"
       ]
+    },
+    {
+      "slug": "coxs-bazar-palongkee-to-sea-capital",
+      "title": {
+        "en": "From Ancient Palongkee to Captain Hiram Cox's Bazaar",
+        "bn": "প্রাচীন পালংকি থেকে ক্যাপ্টেন হিরাম কক্সের কক্সবাজার"
+      },
+      "summary": {
+        "en": "How an 18th-century frontier trading post grew along the world's longest unbroken sandy coastline.",
+        "bn": "অষ্টাদশ শতকের পালংকি বাণিজ্য কেন্দ্র থেকে বিশ্বের দীর্ঘতম সমুদ্র সৈকতের শহর হয়ে ওঠার গল্প।"
+      },
+      "body": {
+        "en": "Known historically as Palongkee (Yellow Flower), the coastal settlement was renamed after British East India Company officer Captain Hiram Cox, who established a rehabilitation market there in 1799 before passing away the same year.",
+        "bn": "প্রাচীনকালে 'পালংকি' নামে পরিচিত এ উপকূলীয় জনপদটি ১৭৯৯ সালে ব্রিটিশ কর্মকর্তা ক্যাপ্টেন হিরাম কক্সের প্রতিষ্ঠিত বাজার ও পুনর্বাসন কেন্দ্রের নামানুসারে কক্সবাজার নামে পরিচিত হয়।"
+      },
+      "districtSlug": "coxs-bazar",
+      "updatedAt": "2026-12-26",
+      "searchAliases": [
+        "coxs-bazar",
+        "coxs bazar palongkee to sea capital",
+        "from ancient palongkee to captain hiram cox's bazaar",
+        "প্রাচীন পালংকি থেকে ক্যাপ্টেন হিরাম কক্সের কক্সবাজার"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "slug": "coxs-bazar-annual-festival",
+      "districtSlug": "coxs-bazar",
+      "name": {
+        "en": "Rakhaine Sangrai & Beach Winter Carnival",
+        "bn": "রাখাইন সাংগ্রাই ও শীতকালীন সৈকত উৎসব"
+      },
+      "description": {
+        "en": "Vibrant Rakhaine New Year water festival along Teknaf–Cox's Bazar alongside winter beach concerts.",
+        "bn": "রাখাইনদের ঐতিহ্যবাহী জলকেলি সাংগ্রাই উৎসব ও শীতকালীন সমুদ্র সৈকত মেলা।"
+      },
+      "months": [4, 12, 1],
+      "banglaCalendarNote": {
+        "en": "Chaitra Sankranti",
+        "bn": "চৈত্র সংক্রান্তি"
+      },
+      "location": {
+        "en": "Laboni Point & Ramu",
+        "bn": "লাবণী পয়েন্ট ও রামু"
+      },
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["coxs-bazar", "festival", "mela", "cox's bazar"]
     }
   ]
 }

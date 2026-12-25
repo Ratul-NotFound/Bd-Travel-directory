@@ -840,6 +840,54 @@
       },
       "updatedAt": "2026-12-25",
       "searchAliases": ["srihatta", "shah jalal", "malnicherra", "শ্রীহট্ট", "সিলেটের ইতিহাস"]
+    },
+    {
+      "slug": "sylhet-hazrat-shah-jalal-and-tea",
+      "title": {
+        "en": "1303 Arrival of Hazrat Shah Jalal & 1854 Tea Estates",
+        "bn": "১৩০৩ সালে হযরত শাহজালালের আগমন ও ১৮৫৪ সালের চা-শিল্প"
+      },
+      "summary": {
+        "en": "From the 14th-century Sufi spiritual awakening to South Asia's oldest commercial tea garden at Malnicherra.",
+        "bn": "চতুর্দশ শতকের আধ্যাত্মিক বিপ্লব থেকে মালনিছড়ায় উপমহাদেশের প্রথম বাণিজ্যিক চা বাগান।"
+      },
+      "body": {
+        "en": "In 1303 CE, Hazrat Shah Jalal and his 360 companions transformed Sylhet (ancient Srihatta) into a center of Sufi learning. Five centuries later, in 1854, Malnicherra Tea Estate launched commercial tea cultivation across Bangladesh's northeastern hills.",
+        "bn": "১৩০৩ সালে হযরত শাহজালাল (রহ.) ও ৩৬০ আউলিয়ার আগমনে শ্রীহট্টে আধ্যাত্মিক নবজাগরণ ঘটে। এর পাঁচ শতাব্দী পর ১৮৫৪ সালে মালনিছড়া চা বাগানের মাধ্যমে বাংলাদেশে বাণিজ্যিক চা চাষ শুরু হয়।"
+      },
+      "districtSlug": "sylhet",
+      "updatedAt": "2026-12-26",
+      "searchAliases": [
+        "sylhet",
+        "sylhet hazrat shah jalal and tea",
+        "1303 arrival of hazrat shah jalal & 1854 tea estates",
+        "১৩০৩ সালে হযরত শাহজালালের আগমন ও ১৮৫৪ সালের চা-শিল্প"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "slug": "sylhet-annual-festival",
+      "districtSlug": "sylhet",
+      "name": {
+        "en": "Hazrat Shah Jalal Annual Urs",
+        "bn": "হযরত শাহজালাল (রহ.) বার্ষিক ওরস"
+      },
+      "description": {
+        "en": "Hundreds of thousands gather at Dargah Sharif for spiritual qawwali, zikr, and langar feasts.",
+        "bn": "হযরত শাহজালাল (রহ.) মাজার শরীফে বার্ষিক ওরস ও আধ্যাত্মিক মিলনমেলা।"
+      },
+      "months": [5, 6],
+      "banglaCalendarNote": {
+        "en": "19–20 Zilhaj",
+        "bn": "১৯–২০ জিলহজ"
+      },
+      "location": {
+        "en": "Dargah Gate, Sylhet",
+        "bn": "দরগাহ গেট, সিলেট"
+      },
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["sylhet", "festival", "mela", "sylhet"]
     }
   ]
 }

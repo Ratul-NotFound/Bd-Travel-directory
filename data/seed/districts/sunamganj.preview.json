@@ -187,6 +187,52 @@
         "fresh haor boal/aair fish & duck curry",
         "হাওরের তাজা বোয়াল-আইড় মাছ ও হাঁসের মাংস"
       ]
+    },
+    {
+      "slug": "sunamganj-signature-specialty",
+      "districtSlug": "sunamganj",
+      "name": {
+        "en": "Akhni Polao & Seven-Layer Tea",
+        "bn": "সিলেটি আখনি পোলাও ও সাত রঙের চা"
+      },
+      "description": {
+        "en": "Fragrant spiced rice cooked with tender beef and aromatic bay leaves, followed by layered tea.",
+        "bn": "সুগন্ধি চাল ও গরুর মাংসের আখনি পোলাও এবং ঐতিহ্যবাহী সাত স্তরের চা।"
+      },
+      "priceRangeBdt": {
+        "min": 180,
+        "max": 420
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Sunamganj Central Bazaar & Heritage Hotels",
+            "bn": "সুনামগঞ্জ কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+          },
+          "area": {
+            "en": "Sunamganj Sadar",
+            "bn": "সুনামগঞ্জ সদর"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/seven-layer-tea.webp",
+        "alt": {
+          "en": "Akhni Polao & Seven-Layer Tea",
+          "bn": "সিলেটি আখনি পোলাও ও সাত রঙের চা"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-26",
+      "searchAliases": [
+        "sunamganj",
+        "akhni polao & seven-layer tea",
+        "সিলেটি আখনি পোলাও ও সাত রঙের চা"
+      ]
     }
   ],
   "products": [],
@@ -263,6 +309,55 @@
       "lastVerified": "2026-12-25",
       "updatedAt": "2026-12-25",
       "searchAliases": ["sunamganj", "dhaka", "bus", "dhaka to sunamganj"]
+    },
+    {
+      "id": "dhaka-sunamganj-train-alt",
+      "districtSlug": "sunamganj",
+      "origin": "dhaka",
+      "summaryMode": "train",
+      "easiestBadge": false,
+      "totalDistanceKm": 312,
+      "totalDurationMin": {
+        "min": 337,
+        "max": 449
+      },
+      "totalFareBdt": {
+        "min": 437,
+        "max": 1404
+      },
+      "tips": {
+        "en": "Intercity rail services connect Kamalapur/Airport stations toward the Sunamganj corridor; verify seat availability on eticket.railway.gov.bd.",
+        "bn": "কমলাপুর ও বিমানবন্দর স্টেশন থেকে এই রুটে আন্তঃনগর ট্রেন চলাচল করে; ভ্রমণের আগে বাংলাদেশ রেলওয়ে ই-টিকিটে আসন যাচাই করুন।"
+      },
+      "legs": [
+        {
+          "mode": "train",
+          "fromHub": {
+            "en": "Kamalapur Railway Station, Dhaka",
+            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+          },
+          "toHub": {
+            "en": "Sunamganj Railway Corridor",
+            "bn": "সুনামগঞ্জ রেলওয়ে করিডোর"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 337,
+            "max": 449
+          },
+          "fareBdt": {
+            "min": 437,
+            "max": 1404
+          },
+          "note": {
+            "en": "Comfortable rail option; take a local CNG from the nearest junction station if required.",
+            "bn": "আরামদায়ক রেল রুট; প্রয়োজনে নিকটবর্তী জংশন স্টেশন থেকে সিএনজিতে সদরে যাওয়া যায়।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-26",
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["sunamganj", "dhaka", "train", "dhaka to sunamganj"]
     }
   ],
   "stays": [
@@ -352,6 +447,74 @@
         "where the haor meets meghalaya",
         "হাওর ও মেঘালয় পাহাড়ের মিলনস্থল সুনামগঞ্জ"
       ]
+    }
+  ],
+  "events": [
+    {
+      "slug": "sunamganj-annual-festival",
+      "districtSlug": "sunamganj",
+      "name": {
+        "en": "Monsoon Haor Boat Festival & Hason Raja Fair",
+        "bn": "বর্ষার হাওর নৌ-উৎসব ও হাসন রাজা মেলা"
+      },
+      "description": {
+        "en": "Monsoon houseboat gatherings on Tanguar Haor and mystic Baul concerts honoring Hason Raja.",
+        "bn": "বর্ষায় টাঙ্গুয়ার হাওরে নৌ-ভ্রমণ ও হাসন রাজার স্মরণে লোকসংগীত উৎসব।"
+      },
+      "months": [7, 8, 9],
+      "banglaCalendarNote": {
+        "en": "Shraban–Bhadra",
+        "bn": "শ্রাবণ-ভাদ্র"
+      },
+      "location": {
+        "en": "Tanguar Haor & Teghoria",
+        "bn": "টাঙ্গুয়ার হাওর ও তেঘরিয়া"
+      },
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["sunamganj", "festival", "mela", "sunamganj"]
+    }
+  ],
+  "itineraries": [
+    {
+      "slug": "sunamganj-weekend-itinerary",
+      "districtSlug": "sunamganj",
+      "title": {
+        "en": "2-Day Sunamganj Explorer Plan",
+        "bn": "সুনামগঞ্জ ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+      },
+      "durationDays": 2,
+      "summary": {
+        "en": "A balanced two-day route from Dhaka covering Tanguar Haor Ramsar Wetland, signature local dishes, and cultural landmarks.",
+        "bn": "ঢাকা থেকে যাতায়াতসহ টাঙ্গুয়ার হাওর, স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+      },
+      "days": [
+        {
+          "dayNumber": 1,
+          "title": {
+            "en": "Arrival & Tanguar Haor Ramsar Wetland",
+            "bn": "আগমন ও টাঙ্গুয়ার হাওর"
+          },
+          "placeSlugs": ["tanguar-haor"],
+          "summary": {
+            "en": "Arrive from Dhaka, check into your local stay, explore Tanguar Haor Ramsar Wetland, and enjoy Fresh Haor Boal/Aair Fish & Duck Curry for dinner.",
+            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে টাঙ্গুয়ার হাওর ঘুরে দেখুন এবং রাতে হাওরের তাজা বোয়াল-আইড় মাছ ও হাঁসের মাংস উপভোগ করুন।"
+          }
+        },
+        {
+          "dayNumber": 2,
+          "title": {
+            "en": "Niladri Lake (Shaheed Siraj Lake) & Return to Dhaka",
+            "bn": "নীলাদ্রি লেক (শহীদ সিরাজ লেক) ও ঢাকায় ফেরা"
+          },
+          "placeSlugs": ["niladri-lake-sunamganj"],
+          "summary": {
+            "en": "Morning visit to Niladri Lake (Shaheed Siraj Lake), pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
+            "bn": "সকালে নীলাদ্রি লেক (শহীদ সিরাজ লেক) ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+          }
+        }
+      ],
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["sunamganj", "itinerary", "2 day plan", "sunamganj"]
     }
   ]
 }

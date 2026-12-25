@@ -184,6 +184,52 @@
         "chuadanga khejur gur & black bengal goat roast",
         "চুয়াডাঙ্গার খেজুর গুড় ও খাসির মাংস"
       ]
+    },
+    {
+      "slug": "chuadanga-signature-specialty",
+      "districtSlug": "chuadanga",
+      "name": {
+        "en": "Chui Jhal Beef & Golda Chingri",
+        "bn": "চুইঝাল গরুর মাংস ও গলদা চিংড়ি"
+      },
+      "description": {
+        "en": "Southwestern specialty spiced with aromatic piper chaba stems (chui jhal) and creamy prawn curry.",
+        "bn": "দক্ষিণ-পশ্চিমাঞ্চলের বিখ্যাত চুইঝাল গরুর মাংস ও নারিকেল দুধে গলদা চিংড়ি।"
+      },
+      "priceRangeBdt": {
+        "min": 260,
+        "max": 650
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Chuadanga Central Bazaar & Heritage Hotels",
+            "bn": "চুয়াডাঙ্গা কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+          },
+          "area": {
+            "en": "Chuadanga Sadar",
+            "bn": "চুয়াডাঙ্গা সদর"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/golda-chingri-malai.webp",
+        "alt": {
+          "en": "Chui Jhal Beef & Golda Chingri",
+          "bn": "চুইঝাল গরুর মাংস ও গলদা চিংড়ি"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-26",
+      "searchAliases": [
+        "chuadanga",
+        "chui jhal beef & golda chingri",
+        "চুইঝাল গরুর মাংস ও গলদা চিংড়ি"
+      ]
     }
   ],
   "products": [],
@@ -236,6 +282,55 @@
       "lastVerified": "2026-12-25",
       "updatedAt": "2026-12-25",
       "searchAliases": ["chuadanga", "dhaka", "train", "dhaka to chuadanga"]
+    },
+    {
+      "id": "dhaka-chuadanga-bus-alt",
+      "districtSlug": "chuadanga",
+      "origin": "dhaka",
+      "summaryMode": "bus",
+      "easiestBadge": false,
+      "totalDistanceKm": 215,
+      "totalDurationMin": {
+        "min": 258,
+        "max": 344
+      },
+      "totalFareBdt": {
+        "min": 473,
+        "max": 903
+      },
+      "tips": {
+        "en": "Frequent AC and non-AC coaches depart Gabtoli, Mohakhali, or Sayedabad for Chuadanga throughout the day.",
+        "bn": "ঢাকার গাবতলী, মহাখালী বা সায়েদাবাদ থেকে সারা দিন চুয়াডাঙ্গা-গামী এসি ও নন-এসি বাস পাওয়া যায়।"
+      },
+      "legs": [
+        {
+          "mode": "bus",
+          "fromHub": {
+            "en": "Gabtoli / Sayedabad / Mohakhali Terminal, Dhaka",
+            "bn": "গাবতলী / সায়েদাবাদ / মহাখালী টার্মিনাল, ঢাকা"
+          },
+          "toHub": {
+            "en": "Chuadanga Bus Stand",
+            "bn": "চুয়াডাঙ্গা বাস স্ট্যান্ড"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 258,
+            "max": 344
+          },
+          "fareBdt": {
+            "min": 473,
+            "max": 903
+          },
+          "note": {
+            "en": "Direct highway coach option with flexible departure times.",
+            "bn": "সরাসরি মহাসড়ক বাস রুট; সুবিধাজনক সময়ে ছাড়ে।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-26",
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["chuadanga", "dhaka", "bus", "dhaka to chuadanga"]
     }
   ],
   "stays": [
@@ -304,6 +399,74 @@
         "1862 eastern bengal railway & first provisional capital link",
         "১৮৬২ সালের রেলপথ ও মুক্তিযুদ্ধের স্মৃতিবিজড়িত চুয়াডাঙ্গা"
       ]
+    }
+  ],
+  "events": [
+    {
+      "slug": "chuadanga-annual-festival",
+      "districtSlug": "chuadanga",
+      "name": {
+        "en": "Chuadanga Baishakhi & Winter Folk Fair",
+        "bn": "চুয়াডাঙ্গা বৈশাখী ও শীতকালীন লোকমেলা"
+      },
+      "description": {
+        "en": "Seasonal cultural fair in Chuadanga featuring local artisans, pitha stalls, folk music, and riverside gatherings.",
+        "bn": "চুয়াডাঙ্গা জেলার ঐতিহ্যবাহী হস্তশিল্প, পিঠা উৎসব ও লোকসংগীতের বার্ষিক মেলা।"
+      },
+      "months": [4, 11, 12],
+      "banglaCalendarNote": {
+        "en": "1st Boishakh & Agrahayan",
+        "bn": "১লা বৈশাখ ও অগ্রহায়ণ"
+      },
+      "location": {
+        "en": "Chuadanga Sadar Town",
+        "bn": "চুয়াডাঙ্গা সদর"
+      },
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["chuadanga", "festival", "mela", "chuadanga"]
+    }
+  ],
+  "itineraries": [
+    {
+      "slug": "chuadanga-weekend-itinerary",
+      "districtSlug": "chuadanga",
+      "title": {
+        "en": "2-Day Chuadanga Explorer Plan",
+        "bn": "চুয়াডাঙ্গা ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+      },
+      "durationDays": 2,
+      "summary": {
+        "en": "A balanced two-day route from Dhaka covering Carew & Co. Heritage Complex & Ghuldari Mosque, signature local dishes, and cultural landmarks.",
+        "bn": "ঢাকা থেকে যাতায়াতসহ দর্শনা কেরু অ্যান্ড কোং ও ঘোলদাড়ি মসজিদ, স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+      },
+      "days": [
+        {
+          "dayNumber": 1,
+          "title": {
+            "en": "Arrival & Carew & Co. Heritage Complex & Ghuldari Mosque",
+            "bn": "আগমন ও দর্শনা কেরু অ্যান্ড কোং ও ঘোলদাড়ি মসজিদ"
+          },
+          "placeSlugs": ["carew-co-heritage-darshana"],
+          "summary": {
+            "en": "Arrive from Dhaka, check into your local stay, explore Carew & Co. Heritage Complex & Ghuldari Mosque, and enjoy Chuadanga Khejur Gur & Black Bengal Goat Roast for dinner.",
+            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে দর্শনা কেরু অ্যান্ড কোং ও ঘোলদাড়ি মসজিদ ঘুরে দেখুন এবং রাতে চুয়াডাঙ্গার খেজুর গুড় ও খাসির মাংস উপভোগ করুন।"
+          }
+        },
+        {
+          "dayNumber": 2,
+          "title": {
+            "en": "Mathabhanga Riverfront & Dhatri Bazar & Return to Dhaka",
+            "bn": "মাথাভাঙ্গা নদীর পাড় ও আলমডাঙ্গা ও ঢাকায় ফেরা"
+          },
+          "placeSlugs": ["mathabhanga-river-karimpur-park"],
+          "summary": {
+            "en": "Morning visit to Mathabhanga Riverfront & Dhatri Bazar, pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
+            "bn": "সকালে মাথাভাঙ্গা নদীর পাড় ও আলমডাঙ্গা ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+          }
+        }
+      ],
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["chuadanga", "itinerary", "2 day plan", "chuadanga"]
     }
   ]
 }

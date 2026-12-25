@@ -622,6 +622,54 @@
         "খলিফাতাবাদ",
         "বাগেরহাটের ইতিহাস"
       ]
+    },
+    {
+      "slug": "bagerhat-khalifatabad-water-engineering",
+      "title": {
+        "en": "Khalifatabad: 15th-Century Islamic Urban Planning",
+        "bn": "খলিফাতাবাদ: ১৫শ শতকের নগর পরিকল্পনা ও পানি ব্যবস্থাপনা"
+      },
+      "summary": {
+        "en": "How Khan Jahan Ali engineered brick highways, sweet-water dighis, and 360 mosques in mangrove wetlands.",
+        "bn": "সুন্দরবনের লোনা জলের পাশে খান জাহান আলীর মিঠাপানির দিঘি ও পাকা সড়ক নির্মাণের বিস্ময়।"
+      },
+      "body": {
+        "en": "To build Khalifatabad in saline deltaic marshland in the 1440s, Khan Jahan Ali excavated vast freshwater reservoirs like Ghoradighi, laid raised brick roads, and constructed terracotta-ornamented mosques resistant to coastal humidity.",
+        "bn": "১৪৪০-এর দশকে লোনা জলাভূমির মাঝে শহর গড়তে খান জাহান আলী ঘোড়াদিঘির মতো বিশাল মিঠাপানির দিঘি খনন ও উঁচু ইটের সড়ক নির্মাণ করেন।"
+      },
+      "districtSlug": "bagerhat",
+      "updatedAt": "2026-12-26",
+      "searchAliases": [
+        "bagerhat",
+        "bagerhat khalifatabad water engineering",
+        "khalifatabad: 15th-century islamic urban planning",
+        "খলিফাতাবাদ: ১৫শ শতকের নগর পরিকল্পনা ও পানি ব্যবস্থাপনা"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "slug": "bagerhat-annual-festival",
+      "districtSlug": "bagerhat",
+      "name": {
+        "en": "Khan Jahan Ali Urs & Winter Dighi Fair",
+        "bn": "খান জাহান আলীর ওরস ও মেলা"
+      },
+      "description": {
+        "en": "Annual spiritual gathering beside the Sixty Dome Mosque and Thakur Dighi.",
+        "bn": "ষাট গম্বুজ মসজিদ ও ঠাকুর দিঘির পাড়ে বার্ষিক ওরস ও লোকজ মেলা।"
+      },
+      "months": [12, 3],
+      "banglaCalendarNote": {
+        "en": "Agrahayan–Chaitra",
+        "bn": "অগ্রহায়ণ-চৈত্র"
+      },
+      "location": {
+        "en": "Thakur Dighi, Bagerhat",
+        "bn": "ঠাকুর দিঘি, বাগেরহাট"
+      },
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["bagerhat", "festival", "mela", "bagerhat"]
     }
   ]
 }

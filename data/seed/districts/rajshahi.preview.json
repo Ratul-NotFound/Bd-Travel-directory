@@ -192,6 +192,52 @@
         "kalai ruti & rajshahi fazli mangoes",
         "কালাই রুটি ও রাজশাহীর ফজলি আম"
       ]
+    },
+    {
+      "slug": "rajshahi-signature-specialty",
+      "districtSlug": "rajshahi",
+      "name": {
+        "en": "Barind Duck Curry & Puffed Rice",
+        "bn": "বরেন্দ্র অঞ্চলের হাঁসের মাংস ও মুড়ি"
+      },
+      "description": {
+        "en": "Winter village delicacy of spicy slow-cooked duck curry paired with crisp rice flatbread or muri.",
+        "bn": "শীতের সন্ধ্যায় ঝাল হাঁসের মাংস ভুনা, চালের রুটি ও মচমচে মুড়ি।"
+      },
+      "priceRangeBdt": {
+        "min": 200,
+        "max": 450
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Rajshahi Central Bazaar & Heritage Hotels",
+            "bn": "রাজশাহী কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+          },
+          "area": {
+            "en": "Rajshahi Sadar",
+            "bn": "রাজশাহী সদর"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/barind-duck-curry.webp",
+        "alt": {
+          "en": "Barind Duck Curry & Puffed Rice",
+          "bn": "বরেন্দ্র অঞ্চলের হাঁসের মাংস ও মুড়ি"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-26",
+      "searchAliases": [
+        "rajshahi",
+        "barind duck curry & puffed rice",
+        "বরেন্দ্র অঞ্চলের হাঁসের মাংস ও মুড়ি"
+      ]
     }
   ],
   "products": [
@@ -284,6 +330,55 @@
       "lastVerified": "2026-12-25",
       "updatedAt": "2026-12-25",
       "searchAliases": ["rajshahi", "dhaka", "train", "dhaka to rajshahi"]
+    },
+    {
+      "id": "dhaka-rajshahi-bus-alt",
+      "districtSlug": "rajshahi",
+      "origin": "dhaka",
+      "summaryMode": "bus",
+      "easiestBadge": false,
+      "totalDistanceKm": 256,
+      "totalDurationMin": {
+        "min": 307,
+        "max": 409
+      },
+      "totalFareBdt": {
+        "min": 563,
+        "max": 1075
+      },
+      "tips": {
+        "en": "Frequent AC and non-AC coaches depart Gabtoli, Mohakhali, or Sayedabad for Rajshahi throughout the day.",
+        "bn": "ঢাকার গাবতলী, মহাখালী বা সায়েদাবাদ থেকে সারা দিন রাজশাহী-গামী এসি ও নন-এসি বাস পাওয়া যায়।"
+      },
+      "legs": [
+        {
+          "mode": "bus",
+          "fromHub": {
+            "en": "Gabtoli / Sayedabad / Mohakhali Terminal, Dhaka",
+            "bn": "গাবতলী / সায়েদাবাদ / মহাখালী টার্মিনাল, ঢাকা"
+          },
+          "toHub": {
+            "en": "Rajshahi Bus Stand",
+            "bn": "রাজশাহী বাস স্ট্যান্ড"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 307,
+            "max": 409
+          },
+          "fareBdt": {
+            "min": 563,
+            "max": 1075
+          },
+          "note": {
+            "en": "Direct highway coach option with flexible departure times.",
+            "bn": "সরাসরি মহাসড়ক বাস রুট; সুবিধাজনক সময়ে ছাড়ে।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-26",
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["rajshahi", "dhaka", "bus", "dhaka to rajshahi"]
     }
   ],
   "stays": [
@@ -352,6 +447,74 @@
         "silk city & center of varendra scholarship",
         "সিল্ক সিটি ও বরেন্দ্র বিদ্যাচর্চার ইতিহাস"
       ]
+    }
+  ],
+  "events": [
+    {
+      "slug": "rajshahi-annual-festival",
+      "districtSlug": "rajshahi",
+      "name": {
+        "en": "Rajshahi Mango Festival & Puthia Rath Yatra",
+        "bn": "রাজশাহীর আম উৎসব ও পুঠিয়া রথযাত্রা"
+      },
+      "description": {
+        "en": "Summer mango markets bursting with Fazli, Himsagar, and Langra alongside Puthia's temple festival.",
+        "bn": "জ্যৈষ্ঠ-আষাঢ়ে রাজশাহীর আমের উৎসব এবং পুঠিয়া রাজবাড়ির ঐতিহ্যবাহী রথযাত্রা।"
+      },
+      "months": [5, 6, 7],
+      "banglaCalendarNote": {
+        "en": "Joishtho–Asharh",
+        "bn": "জ্যৈষ্ঠ-আষাঢ়"
+      },
+      "location": {
+        "en": "Puthia & Shaheb Bazar",
+        "bn": "পুঠিয়া ও সাহেব বাজার"
+      },
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["rajshahi", "festival", "mela", "rajshahi"]
+    }
+  ],
+  "itineraries": [
+    {
+      "slug": "rajshahi-weekend-itinerary",
+      "districtSlug": "rajshahi",
+      "title": {
+        "en": "2-Day Rajshahi Explorer Plan",
+        "bn": "রাজশাহী ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+      },
+      "durationDays": 2,
+      "summary": {
+        "en": "A balanced two-day route from Dhaka covering Puthia Royal Temple Complex, signature local dishes, and cultural landmarks.",
+        "bn": "ঢাকা থেকে যাতায়াতসহ পুঠিয়া রাজবাড়ী ও মন্দির চত্বর, স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+      },
+      "days": [
+        {
+          "dayNumber": 1,
+          "title": {
+            "en": "Arrival & Puthia Royal Temple Complex",
+            "bn": "আগমন ও পুঠিয়া রাজবাড়ী ও মন্দির চত্বর"
+          },
+          "placeSlugs": ["puthia-temple-complex"],
+          "summary": {
+            "en": "Arrive from Dhaka, check into your local stay, explore Puthia Royal Temple Complex, and enjoy Kalai Ruti & Rajshahi Fazli Mangoes for dinner.",
+            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে পুঠিয়া রাজবাড়ী ও মন্দির চত্বর ঘুরে দেখুন এবং রাতে কালাই রুটি ও রাজশাহীর ফজলি আম উপভোগ করুন।"
+          }
+        },
+        {
+          "dayNumber": 2,
+          "title": {
+            "en": "Varendra Research Museum & Padma T-Groin & Return to Dhaka",
+            "bn": "বরেন্দ্র গবেষণা জাদুঘর ও পদ্মার টি-বাঁধ ও ঢাকায় ফেরা"
+          },
+          "placeSlugs": ["varendra-research-museum"],
+          "summary": {
+            "en": "Morning visit to Varendra Research Museum & Padma T-Groin, pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
+            "bn": "সকালে বরেন্দ্র গবেষণা জাদুঘর ও পদ্মার টি-বাঁধ ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+          }
+        }
+      ],
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["rajshahi", "itinerary", "2 day plan", "rajshahi"]
     }
   ]
 }

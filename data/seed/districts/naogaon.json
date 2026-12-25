@@ -614,6 +614,54 @@
       },
       "updatedAt": "2026-12-25",
       "searchAliases": ["dharmapala", "atisa", "paharpur history", "ধর্মপাল", "নওগাঁর ইতিহাস"]
+    },
+    {
+      "slug": "naogaon-dibor-dighi-kaivarta-revolt",
+      "title": {
+        "en": "Dibor Dighi Victory Pillar & the 11th-Century Kaivarta Revolt",
+        "bn": "দিবর দিঘির বিজয়স্তম্ভ ও একাদশ শতকের কৈবর্ত বিদ্রোহ"
+      },
+      "summary": {
+        "en": "How local leader Divya led an independent Varendra kingdom commemorated in stone in Patnitala.",
+        "bn": "পত্নীতলার দিবর দিঘির মাঝখানে থাকা স্তম্ভ ও বরেন্দ্র অঞ্চলের ঐতিহাসিক কৈবর্ত বিদ্রোহ।"
+      },
+      "body": {
+        "en": "Rising above the waters of Dibor Dighi in Patnitala stands a nine-cornered monolithic granite pillar linked to King Divya, who led the famous 11th-century Kaivarta uprising in Varendra.",
+        "bn": "পত্নীতলার দিবর দিঘির জলে মাথা তুলে থাকা গ্রানাইট পাথরের স্তম্ভটি একাদশ শতকের বরেন্দ্র বিদ্রোহের নেতা রাজা দিব্যের স্মৃতি বহন করে।"
+      },
+      "districtSlug": "naogaon",
+      "updatedAt": "2026-12-26",
+      "searchAliases": [
+        "naogaon",
+        "naogaon dibor dighi kaivarta revolt",
+        "dibor dighi victory pillar & the 11th-century kaivarta revolt",
+        "দিবর দিঘির বিজয়স্তম্ভ ও একাদশ শতকের কৈবর্ত বিদ্রোহ"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "slug": "naogaon-annual-festival",
+      "districtSlug": "naogaon",
+      "name": {
+        "en": "Paharpur Winter Heritage & Nabanna Fair",
+        "bn": "পাহাড়পুর শীতকালীন ঐতিহ্য ও নবান্ন মেলা"
+      },
+      "description": {
+        "en": "Post-harvest rice-flour pitha festivals and folk fairs near Somapura Mahavihara.",
+        "bn": "সোমপুর মহাবিহারের পাশে নতুন ধানের নবান্ন ও শীতকালীন লোকমেলা।"
+      },
+      "months": [11, 12],
+      "banglaCalendarNote": {
+        "en": "Agrahayan",
+        "bn": "অগ্রহায়ণ"
+      },
+      "location": {
+        "en": "Paharpur, Badalgachhi",
+        "bn": "পাহাড়পুর, বদলগাছী"
+      },
+      "updatedAt": "2026-12-26",
+      "searchAliases": ["naogaon", "festival", "mela", "naogaon"]
     }
   ]
 }
