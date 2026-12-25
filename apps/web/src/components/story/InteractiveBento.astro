@@ -291,7 +291,11 @@ const copy = isBangla
           flipAnimateFilter(cards, () => {
             grid.setAttribute("data-filtered", cat === "all" ? "false" : "true");
             for (const card of cards) {
-              card.hidden = cat !== "all" && card.dataset.bentoCat !== cat;
+              const show = cat === "all" || card.dataset.bentoCat === cat;
+              card.hidden = !show;
+              if (show) {
+                card.classList.add("is-visible");
+              }
             }
           });
         });
@@ -348,7 +352,7 @@ const copy = isBangla
       grid.addEventListener(
         "pointermove",
         (event) => {
-          if (event.pointerType !== "mouse") return;
+          if (event.pointerType === "touch") return;
           for (const s of states) {
             if (s.card.hidden) continue;
             const rect = s.card.getBoundingClientRect();

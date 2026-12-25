@@ -823,17 +823,27 @@ const routeArcs = dhakaShape
             tooltipEl.hidden = true;
             return;
           }
+          tooltipEl.textContent = `${data.name} · ${data.distanceText}`;
+          const wasHidden = tooltipEl.hidden;
+          if (wasHidden) {
+            tooltipEl.hidden = false;
+          }
           const rect = viewportEl.getBoundingClientRect();
-          const nextX = Math.min(Math.max(8, Math.round(clientX - rect.left + 12)), Math.max(8, rect.width - 170));
-          const nextY = Math.min(Math.max(8, Math.round(clientY - rect.top - 34)), Math.max(8, rect.height - 36));
-          if (tooltipEl.hidden) {
+          const tw = tooltipEl.offsetWidth || 215;
+          const nextX = Math.min(
+            Math.max(8, Math.round(clientX - rect.left - tw / 2)),
+            Math.max(8, Math.round(rect.width - tw - 10)),
+          );
+          const nextY = Math.min(
+            Math.max(8, Math.round(clientY - rect.top - 38)),
+            Math.max(8, Math.round(rect.height - 38)),
+          );
+          if (wasHidden) {
             cx = nextX;
             cy = nextY;
-            tooltipEl.hidden = false;
           }
           tx = nextX;
           ty = nextY;
-          tooltipEl.textContent = `${data.name} · ${data.distanceText}`;
           if (!rafId) rafId = window.requestAnimationFrame(paintTooltip);
         };
 

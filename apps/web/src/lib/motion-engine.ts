@@ -65,7 +65,7 @@ export function initMorphingCursor(): void {
   window.addEventListener(
     "pointermove",
     (event) => {
-      if (event.pointerType !== "mouse") return;
+      if (event.pointerType === "touch") return;
       if (!visible) {
         visible = true;
         curX = event.clientX;
@@ -138,7 +138,7 @@ export function initMagneticElements(root: ParentNode = document): void {
     };
 
     el.addEventListener("pointermove", (event) => {
-      if (event.pointerType !== "mouse") return;
+      if (event.pointerType === "touch") return;
       const rect = el.getBoundingClientRect();
       const rawX = (event.clientX - (rect.left + rect.width / 2)) * strength;
       const rawY = (event.clientY - (rect.top + rect.height / 2)) * strength;
