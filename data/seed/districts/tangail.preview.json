@@ -74,15 +74,16 @@
         "max": 12000
       },
       "media": {
-        "url": "/images/seed/tangail-tangail-tant-saree.svg",
+        "url": "/images/photos/tangail-tant-saree.webp",
         "alt": {
           "en": "Tangail Tant Saree craft or specialty from tangail",
           "bn": "টাঙ্গাইল তাঁতের শাড়ি"
         },
-        "credit": "64 Places Editorial Team",
-        "license": "own",
-        "width": 1200,
-        "height": 900
+        "credit": "P.K.Niyogi (Wikimedia Commons)",
+        "license": "cc0",
+        "width": 960,
+        "height": 720,
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:BD_Tangail_3.JPG"
       },
       "updatedAt": "2026-12-15",
       "searchAliases": ["tangail saree", "pathrail", "টাঙ্গাইল শাড়ি"]

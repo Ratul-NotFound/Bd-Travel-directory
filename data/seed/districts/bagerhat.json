@@ -157,15 +157,16 @@
       "unescoFlag": false,
       "media": [
         {
-          "url": "/images/seed/bagerhat-khan-jahan.svg",
+          "url": "/images/photos/khan-jahan-ali-shrine.webp",
           "alt": {
             "en": "Brick domed shrine reflected beside calm water tank and palms in Bagerhat",
             "bn": "ঠাকুর দিঘির শান্ত জলে প্রতিফলিত খানজাহান আলীর মাজার"
           },
-          "credit": "64 Places Editorial Team",
-          "license": "own",
-          "width": 1600,
-          "height": 1067
+          "credit": "কুপি বাতি (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "width": 1280,
+          "height": 720,
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Khan_Jahan_Ali_Majar_Gate.jpg"
         }
       ],
       "updatedAt": "2026-12-15",
@@ -199,15 +200,16 @@
       "unescoFlag": false,
       "media": [
         {
-          "url": "/images/seed/bagerhat-karamjal.svg",
+          "url": "/images/photos/karamjal-eco-center.webp",
           "alt": {
             "en": "Elevated wooden walkway winding beneath lush mangrove canopy at Karamjal",
             "bn": "করমজলে ম্যানগ্রোভ বনের ভেতর কাঠের হাঁটা পথ"
           },
-          "credit": "64 Places Editorial Team",
-          "license": "own",
-          "width": 1600,
-          "height": 1067
+          "credit": "Tayon Siddique (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "width": 1280,
+          "height": 720,
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wildlife_Breeding_Center,_Karamjal,_Sundarban.jpg"
         }
       ],
       "updatedAt": "2026-12-15",
@@ -243,15 +245,16 @@
         }
       ],
       "media": {
-        "url": "/images/seed/bagerhat-bagda.svg",
+        "url": "/images/photos/bagerhat-bagda-chingri.webp",
         "alt": {
           "en": "Brackish-water tiger prawns glazed in golden onion spice masala",
           "bn": "পেঁয়াজ-মশলায় ভুনা বাগেরহাটের বাগদা চিংড়ি"
         },
-        "credit": "64 Places Editorial Team",
-        "license": "own",
-        "width": 1200,
-        "height": 900
+        "credit": "DreamyFlutura11 (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "width": 960,
+        "height": 720,
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prawn_and_okra_curry.jpg"
       },
       "updatedAt": "2026-12-15",
       "searchAliases": ["bagda chingri", "বাগদা চিংড়ি"]
@@ -288,15 +291,16 @@
         }
       ],
       "media": {
-        "url": "/images/seed/bagerhat-pitha.svg",
+        "url": "/images/photos/coconut-pitha-bagerhat.webp",
         "alt": {
           "en": "Steamed rice cakes drizzled with dark palm jaggery and grated white coconut",
           "bn": "নারিকেল ও খেজুর গুড়ে সাজানো শীতের পিঠা"
         },
-        "credit": "64 Places Editorial Team",
-        "license": "own",
-        "width": 1200,
-        "height": 900
+        "credit": "Mmrsafy (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "width": 960,
+        "height": 720,
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Khejur_pitha_(1_type).jpg"
       },
       "updatedAt": "2026-12-15",
       "searchAliases": ["narikel pitha", "নারিকেল পিঠা"]
@@ -328,15 +332,16 @@
         "max": 1600
       },
       "media": {
-        "url": "/images/seed/bagerhat-bagda-product.svg",
+        "url": "/images/photos/bagerhat-bagda-shrimp-gi.webp",
         "alt": {
           "en": "Freshly harvested coastal tiger shrimp arranged on crushed ice",
           "bn": "বরফে রাখা বাগেরহাটের তাজা জিআই বাগদা চিংড়ি"
         },
-        "credit": "64 Places Editorial Team",
-        "license": "own",
-        "width": 1200,
-        "height": 900
+        "credit": "self (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "width": 960,
+        "height": 720,
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Penaeus_monodon.jpg"
       },
       "updatedAt": "2026-12-15",
       "searchAliases": ["bagda gi", "bagerhat shrimp", "বাগদা চিংড়ি"]
@@ -553,6 +558,44 @@
       ],
       "updatedAt": "2026-12-15",
       "searchAliases": ["bagerhat 2 day"]
+    }
+  ],
+  "traditions": [
+    {
+      "slug": "khan-jahan-ali-urs-fair",
+      "districtSlug": "bagerhat",
+      "name": {
+        "en": "Khan Jahan Ali Urs & Historic Dighi Culture",
+        "bn": "খান জাহান আলীর ওরস ও প্রাচীন দিঘি সংস্কৃতি"
+      },
+      "description": {
+        "en": "Founded in the 15th century by saint-general Ulugh Khan Jahan Ali as Khalifatabad, Bagerhat preserves over 360 historic freshwater dighis (tanks) and hosts an annual winter Urs fair drawing pilgrims and folk musicians from across southern Bengal.",
+        "bn": "পঞ্চদশ শতকে উলুঘ খান জাহান আলীর প্রতিষ্ঠিত খলিফাতাবাদে ঐতিহাসিক দিঘি সংস্কৃতি এবং শীতকালীন বার্ষিক ওরস ও লোকজ মেলা আজও জীবন্ত।"
+      },
+      "seasonality": {
+        "en": "Annual Urs in Agrahayan / December",
+        "bn": "অগ্রহায়ণ / ডিসেম্বর মাসে বার্ষিক ওরস"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["khan jahan ali", "urs", "khalifatabad", "খান জাহান আলী", "ওরস"]
+    },
+    {
+      "slug": "sultanate-terracotta-architecture",
+      "districtSlug": "bagerhat",
+      "name": {
+        "en": "Bengal Sultanate Terracotta Craftsmanship",
+        "bn": "বাংলার সুলতানি টেরাকোটা স্থাপত্যধারা"
+      },
+      "description": {
+        "en": "Bagerhat's mosques showcase the distinctive curved chala cornice inspired by Bengali thatched huts, combined with intricate floral terracotta brick plaques fired from local alluvial clay.",
+        "bn": "বাংলার দোচালা কুঁড়েঘরের আদলে বাঁকানো কার্নিশ এবং পলিমাটির পোড়ামাটির ফুল-লতার নকশা বাগেরহাটের সুলতানি স্থাপত্যের অনন্য পরিচয়।"
+      },
+      "seasonality": {
+        "en": "Visible year-round at Shat Gombuj & Nine Dome Mosques",
+        "bn": "ষাটগম্বুজ ও নয়গম্বুজ মসজিদে সারা বছর দর্শনীয়"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["terracotta", "sultanate", "chala roof", "টেরাকোটা", "সুলতানি স্থাপত্য"]
     }
   ]
 }

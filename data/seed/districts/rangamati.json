@@ -107,15 +107,16 @@
       "unescoFlag": false,
       "media": [
         {
-          "url": "/images/seed/rangamati-kaptai-lake.svg",
+          "url": "/images/photos/kaptai-lake.webp",
           "alt": {
             "en": "Calm emerald surface of Kaptai Lake curving beneath misty hill silhouettes",
             "bn": "কুয়াশাচ্ছন্ন পাহাড়ের নিচে শান্ত কাপ্তাই হ্রদের সবুজ জল"
           },
-          "credit": "64 Places Editorial Team",
-          "license": "own",
-          "width": 1600,
-          "height": 1067
+          "credit": "Ferdous (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "width": 1280,
+          "height": 720,
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boat_in_kaptai_lake,_rangamati.jpg"
         }
       ],
       "updatedAt": "2026-12-15",
@@ -149,15 +150,16 @@
       "unescoFlag": false,
       "media": [
         {
-          "url": "/images/seed/rangamati-shuvolong.svg",
+          "url": "/images/photos/shuvolong-waterfall.webp",
           "alt": {
             "en": "Tall waterfall cascading down dark slate cliffs surrounded by forest in Shuvolong",
             "bn": "শুভলংয়ের সবুজ পাহাড় বেয়ে নামা উঁচু ঝর্ণা"
           },
-          "credit": "64 Places Editorial Team",
-          "license": "own",
-          "width": 1600,
-          "height": 1067
+          "credit": "Salim_Khandoker (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "width": 1280,
+          "height": 720,
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shuvolong_waterfall,_Rangamati_.jpg"
         }
       ],
       "updatedAt": "2026-12-15",
@@ -195,15 +197,16 @@
       },
       "media": [
         {
-          "url": "/images/seed/rangamati-sajek.svg",
+          "url": "/images/photos/sajek-valley.webp",
           "alt": {
             "en": "Timber cottages lining a ridge above drifting morning clouds at Sajek Valley",
             "bn": "মেঘের ওপরে রুইলুই পাড়ার কাঠের কটেজ ও পাহাড়ি পথ"
           },
-          "credit": "64 Places Editorial Team",
-          "license": "own",
-          "width": 1600,
-          "height": 1067
+          "credit": "Ahnaf010 (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "width": 1280,
+          "height": 720,
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sajek_Valley_00.jpg"
         }
       ],
       "updatedAt": "2026-12-15",
@@ -239,15 +242,16 @@
         }
       ],
       "media": {
-        "url": "/images/seed/rangamati-banshkoral.svg",
+        "url": "/images/photos/bamboo-shot-curry.webp",
         "alt": {
           "en": "Clay plate of tender bamboo shoot curry garnished with green chilies",
           "bn": "মাটির থালায় পরিবেশিত পাহাড়ি বাঁশকোড়ল ভাজি ও তরকারি"
         },
-        "credit": "64 Places Editorial Team",
-        "license": "own",
-        "width": 1200,
-        "height": 900
+        "credit": "Takeaway (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "width": 960,
+        "height": 720,
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phat_no_mai_sai_khai.jpg"
       },
       "updatedAt": "2026-12-15",
       "searchAliases": ["banshkoral", "bamboo shoot", "বাঁশকোড়ল", "peda ting ting"]
@@ -280,15 +284,16 @@
         }
       ],
       "media": {
-        "url": "/images/seed/rangamati-kaptai-fish.svg",
+        "url": "/images/photos/kaptai-freshwater-fish.webp",
         "alt": {
           "en": "Fresh grilled lake fish seasoned with aromatic herbs and citrus",
           "bn": "সাবারাং ও লেবুপাতা দিয়ে রান্না কাপ্তাই হ্রদের মাছ"
         },
-        "credit": "64 Places Editorial Team",
-        "license": "own",
-        "width": 1200,
-        "height": 900
+        "credit": "goanfishcurryrice2 (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "width": 960,
+        "height": 720,
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Goan_Mackerel_Fish_Curry_Plate.jpg"
       },
       "updatedAt": "2026-12-15",
       "searchAliases": ["kaptai fish", "sabarrang", "কাপ্তাই মাছ"]
@@ -316,15 +321,16 @@
         "max": 6500
       },
       "media": {
-        "url": "/images/seed/rangamati-pinon-hadi.svg",
+        "url": "/images/photos/chakma-pinon-hadi.webp",
         "alt": {
           "en": "Geometric patterned Chakma handwoven pinon textile in deep indigo and terracotta",
           "bn": "জ্যামিতিক নকশায় বোনা চাকমা পিনন ও হাদি"
         },
-        "credit": "64 Places Editorial Team",
-        "license": "own",
-        "width": 1200,
-        "height": 900
+        "credit": "Creator:Harrison Forman (Wikimedia Commons)",
+        "license": "cc0",
+        "width": 960,
+        "height": 720,
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chakma_woman_weaving_textiles,_Bangladesh.jpg"
       },
       "updatedAt": "2026-12-15",
       "searchAliases": ["pinon hadi", "চাকমা পিনন", "rangamati handloom"]
@@ -519,6 +525,44 @@
       ],
       "updatedAt": "2026-12-15",
       "searchAliases": ["rangamati 2 day"]
+    }
+  ],
+  "traditions": [
+    {
+      "slug": "chakma-bizu-new-year-festival",
+      "districtSlug": "rangamati",
+      "name": {
+        "en": "Chakma Bizu New Year Festival",
+        "bn": "চাকমা সম্প্রদায়ের বিজু উৎসব"
+      },
+      "description": {
+        "en": "Rangamati's biggest three-day spring celebration begins with Phul Bizu—floating marigolds and wild hill blossoms on Kaptai Lake at dawn—followed by Mul Bizu hospitality serving Panchon vegetable stew to every visitor.",
+        "bn": "কাপ্তাই হ্রদে ভোরবেলা ফুল ভাসিয়ে ফুল বিজু দিয়ে শুরু হওয়া তিন দিনের বিজু উৎসবে প্রতিটি ঘরে ঐতিহ্যবাহী পাজন রান্না ও অতিথি আপ্যায়ন চলে।"
+      },
+      "seasonality": {
+        "en": "April 12–14 (Chaitra Sankranti to Bengali New Year)",
+        "bn": "১২–১৪ এপ্রিল (চৈত্র সংক্রান্তি থেকে পহেলা বৈশাখ)"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["bizu", "phul bizu", "chakma", "panchon", "বিজু", "ফুল বিজু"]
+    },
+    {
+      "slug": "chakma-pinon-hadi-loom-tradition",
+      "districtSlug": "rangamati",
+      "name": {
+        "en": "Pinon-Hadi Backstrap Textile Tradition",
+        "bn": "পিনন-হাদি কোমর-তাঁত বস্ত্র ঐতিহ্য"
+      },
+      "description": {
+        "en": "Chakma women preserve intricate traditional motif books (Alam) to hand-weave crimson, indigo, and black Pinon wrap skirts and Hadi breast cloths on wooden backstrap looms overlooking Kaptai Lake.",
+        "bn": "ঐতিহ্যবাহী নকশার খাতা 'আলম' অনুসরণ করে চাকমা নারীরা কোমর-তাঁতে লাল, নীল ও কালো রঙের দৃষ্টিনন্দন পিনন ও হাদি বুনন করেন।"
+      },
+      "seasonality": {
+        "en": "Year-round across Rajban Vihara & Tabalchari markets",
+        "bn": "সারা বছর রাজবন বিহার ও তবলছড়ি বাজারে দেখা যায়"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["pinon hadi", "alam", "chakma weaving", "পিনন হাদি", "আলম"]
     }
   ]
 }

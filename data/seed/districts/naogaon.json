@@ -149,15 +149,16 @@
       "unescoFlag": false,
       "media": [
         {
-          "url": "/images/seed/naogaon-kusumba.svg",
+          "url": "/images/photos/kusumba-mosque.webp",
           "alt": {
             "en": "Dark basalt carved arches of 16th-century Kusumba Mosque beside reflective tank",
             "bn": "দিঘির পাড়ে কালো পাথরে নির্মিত কুসুম্বা মসজিদ"
           },
-          "credit": "64 Places Editorial Team",
-          "license": "own",
-          "width": 1600,
-          "height": 1067
+          "credit": "David Stanley from Nanaimo, Canada (Wikimedia Commons)",
+          "license": "cc-by",
+          "width": 1280,
+          "height": 720,
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kusumba_Mosque_2.jpg"
         }
       ],
       "updatedAt": "2026-12-15",
@@ -191,15 +192,16 @@
       "unescoFlag": false,
       "media": [
         {
-          "url": "/images/seed/naogaon-patisar.svg",
+          "url": "/images/photos/patisar-rabindra-kachari.webp",
           "alt": {
             "en": "Whitewashed estate manor courtyard shaded by riverside trees at Patisar",
             "bn": "নাগর নদীর তীরে পতিসর রবীন্দ্র কাচারি বাড়ি"
           },
-          "credit": "64 Places Editorial Team",
-          "license": "own",
-          "width": 1600,
-          "height": 1067
+          "credit": "Press Information Department (Wikimedia Commons)",
+          "license": "cc0",
+          "width": 1280,
+          "height": 720,
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2017-05-08_Md_Abdul_Hamid_addresses_156th_Rabindranath_Tagore_birth_anniversary_ceremony_at_Rabindra_Kachari_Bari_Patisar_Naogaon_(PID-0049402).jpg"
         }
       ],
       "updatedAt": "2026-12-15",
@@ -235,15 +237,16 @@
         }
       ],
       "media": {
-        "url": "/images/seed/naogaon-pera-sondesh.svg",
+        "url": "/images/photos/naogaon-pera-sondesh.webp",
         "alt": {
           "en": "Neat rows of amber milk-fudge pera sondesh sweets on banana leaf",
           "bn": "কলাপাতায় সাজানো নওগাঁর ঐতিহ্যবাহী প্যারা সন্দেশ"
         },
-        "credit": "64 Places Editorial Team",
-        "license": "own",
-        "width": 1200,
-        "height": 900
+        "credit": "Drmray (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "width": 960,
+        "height": 720,
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bengali_Sweet_dish_(Sandesh).JPG"
       },
       "updatedAt": "2026-12-15",
       "searchAliases": ["pera sondesh", "প্যারা সন্দেশ"]
@@ -276,15 +279,16 @@
         }
       ],
       "media": {
-        "url": "/images/seed/naogaon-duck-curry.svg",
+        "url": "/images/photos/barind-duck-curry.webp",
         "alt": {
           "en": "Dark spiced Bengal duck curry served beside steaming rice",
           "bn": "গরম ভাতের সাথে ঝাল হাঁসের মাংস ভুনা"
         },
-        "credit": "64 Places Editorial Team",
-        "license": "own",
-        "width": 1200,
-        "height": 900
+        "credit": "Ferdous (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "width": 960,
+        "height": 720,
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meat_with_chuijhal.jpg"
       },
       "updatedAt": "2026-12-15",
       "searchAliases": ["hasher mangsho", "হাঁসের মাংস"]
@@ -312,15 +316,16 @@
         "max": 180
       },
       "media": {
-        "url": "/images/seed/naogaon-rice.svg",
+        "url": "/images/photos/naogaon-katari-rice.webp",
         "alt": {
           "en": "Woven basket displaying slender pearly grains of Naogaon paddy rice",
           "bn": "বেতের ডালায় সাজানো নওগাঁর সুগন্ধি চাল"
         },
-        "credit": "64 Places Editorial Team",
-        "license": "own",
-        "width": 1200,
-        "height": 900
+        "credit": "VinhNguyen.1257 (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "width": 960,
+        "height": 720,
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Uncooked_ST25_rice_on_bamboo_surface.jpg"
       },
       "updatedAt": "2026-12-15",
       "searchAliases": ["naogaon rice", "jirashail", "জিরাশাইল"]
@@ -551,6 +556,44 @@
       ],
       "updatedAt": "2026-12-15",
       "searchAliases": ["naogaon 2 day"]
+    }
+  ],
+  "traditions": [
+    {
+      "slug": "pala-monastic-terracotta-heritage",
+      "districtSlug": "naogaon",
+      "name": {
+        "en": "Pala Dynasty Monastic & Terracotta Heritage",
+        "bn": "পাল আমলের বৌদ্ধ বিহার ও টেরাকোটা ঐতিহ্য"
+      },
+      "description": {
+        "en": "Naogaon's Paharpur Somapura Mahavihara preserves over 2,000 surviving 8th-century terracotta plaques depicting everyday Bengali flora, river boats, musicians, and Buddhist lore from the golden age of the Pala Empire.",
+        "bn": "নওগাঁর পাহাড়পুর সোমপুর মহাবিহারের দেওয়ালে অষ্টম শতকের দুই হাজারের বেশি পোড়ামাটির ফলকে প্রাচীন বাংলার প্রকৃতি, নৌকা ও জনজীবন ফুটে উঠেছে।"
+      },
+      "seasonality": {
+        "en": "Best explored November–February",
+        "bn": "নভেম্বর থেকে ফেব্রুয়ারি ভ্রমণের সেরা সময়"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["pala dynasty", "somapura", "terracotta plaques", "পাল আমল", "পাহাড়পুর"]
+    },
+    {
+      "slug": "barind-nabanna-harvest-festival",
+      "districtSlug": "naogaon",
+      "name": {
+        "en": "Barind Tract Nabanna Rice Harvest Festival",
+        "bn": "বরেন্দ্র অঞ্চলের নবান্ন উৎসব"
+      },
+      "description": {
+        "en": "Known as Bangladesh's rice granary, Naogaon celebrates the autumn Aman paddy harvest with Nabanna feasts of newly milled aromatic rice, steamed pitha, duck curry, and village folk music.",
+        "bn": "বাংলাদেশের শস্যভাণ্ডার খ্যাত নওগাঁয় হেমন্তের নতুন আমন ধান কাটার পর নতুন চালের পিঠা, হাঁসের মাংস ও লোকসংগীতের মাধ্যমে নবান্ন উদযাপিত হয়।"
+      },
+      "seasonality": {
+        "en": "Mid-November (1st Agrahayan)",
+        "bn": "নভেম্বরের মাঝামাঝি (১লা অগ্রহায়ণ)"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["nabanna", "rice harvest", "barind", "নবান্ন", "বরেন্দ্র"]
     }
   ]
 }

@@ -74,15 +74,16 @@
         "max": 15000
       },
       "media": {
-        "url": "/images/seed/moulvibazar-barlekha-agar-attar.svg",
+        "url": "/images/photos/barlekha-agar-attar.webp",
         "alt": {
           "en": "Moulvibazar Agar & Attar craft or specialty from moulvibazar",
           "bn": "মৌলভীবাজারের আগর ও আতর"
         },
-        "credit": "64 Places Editorial Team",
-        "license": "own",
-        "width": 1200,
-        "height": 900
+        "credit": "David Prasad (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "width": 960,
+        "height": 720,
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Camel_skin_Perfume_Bottles_from_Kannauj.jpg"
       },
       "updatedAt": "2026-12-15",
       "searchAliases": ["agar", "attar", "আগর আতর", "barlekha"]

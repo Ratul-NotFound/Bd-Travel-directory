@@ -74,15 +74,16 @@
         "max": 8500
       },
       "media": {
-        "url": "/images/seed/rangpur-rangpur-shataranji.svg",
+        "url": "/images/photos/rangpur-shataranji.webp",
         "alt": {
           "en": "Rangpur Shataranji craft or specialty from rangpur",
           "bn": "রংপুরের শতরঞ্জি"
         },
-        "credit": "64 Places Editorial Team",
-        "license": "own",
-        "width": 1200,
-        "height": 900
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc0",
+        "width": 960,
+        "height": 720,
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carpet_MET_DP344715.jpg"
       },
       "updatedAt": "2026-12-15",
       "searchAliases": ["shataranji", "শতরঞ্জি", "nishbetganj"]

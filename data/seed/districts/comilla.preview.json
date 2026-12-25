@@ -74,15 +74,16 @@
         "max": 480
       },
       "media": {
-        "url": "/images/seed/comilla-cumilla-rasmalai.svg",
+        "url": "/images/photos/cumilla-rasmalai.webp",
         "alt": {
           "en": "Cumilla Rasmalai craft or specialty from comilla",
           "bn": "কুমিল্লার রসমালাই"
         },
-        "credit": "64 Places Editorial Team",
-        "license": "own",
-        "width": 1200,
-        "height": 900
+        "credit": "Vkatiyar (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "width": 960,
+        "height": 720,
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indian_sweet_delight.jpg"
       },
       "updatedAt": "2026-12-15",
       "searchAliases": ["rasmalai", "রসমালাই", "matri bhandar"]

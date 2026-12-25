@@ -74,15 +74,16 @@
         "max": 850
       },
       "media": {
-        "url": "/images/seed/natore-natore-kachagolla.svg",
+        "url": "/images/photos/natore-kachagolla.webp",
         "alt": {
           "en": "Natore Kachagolla craft or specialty from natore",
           "bn": "নাটোরের কাঁচাগোল্লা"
         },
-        "credit": "64 Places Editorial Team",
-        "license": "own",
-        "width": 1200,
-        "height": 900
+        "credit": "Drmray (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "width": 960,
+        "height": 720,
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bengali_Sweet_dish_(Sandesh).JPG"
       },
       "updatedAt": "2026-12-15",
       "searchAliases": ["kachagolla", "কাঁচাগোল্লা"]

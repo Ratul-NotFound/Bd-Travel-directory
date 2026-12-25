@@ -118,15 +118,16 @@
       },
       "media": [
         {
-          "url": "/images/seed/coxs-bazar-inani.svg",
+          "url": "/images/photos/inani-beach.webp",
           "alt": {
             "en": "Volcanic coral stones meeting turquoise waves along Inani Beach at low tide",
             "bn": "ভাটার সময় ইনানী সৈকতে প্রবাল পাথর ও নীল ঢেউয়ের মিতালি"
           },
-          "credit": "64 Places Editorial Team",
-          "license": "own",
-          "width": 1600,
-          "height": 1067
+          "credit": "Mp3moment (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "width": 1280,
+          "height": 720,
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rocky_beach,_Inani,_cox%27s_bazaar.jpg"
         }
       ],
       "updatedAt": "2026-12-15",
@@ -164,15 +165,15 @@
       },
       "media": [
         {
-          "url": "/images/seed/coxs-bazar-saint-martin.svg",
+          "url": "/images/photos/coxs-bazar.webp",
           "alt": {
             "en": "Turquoise coral lagoon and coconut palms at Saint Martin's Island",
             "bn": "নারিকেল গাছের সারি ও নীল প্রবাল জলের সেন্ট মার্টিন দ্বীপ"
           },
           "credit": "64 Places Editorial Team",
           "license": "own",
-          "width": 1600,
-          "height": 1067
+          "width": 1280,
+          "height": 720
         }
       ],
       "updatedAt": "2026-12-15",
@@ -206,15 +207,16 @@
       "unescoFlag": false,
       "media": [
         {
-          "url": "/images/seed/coxs-bazar-himchari.svg",
+          "url": "/images/photos/himchari-national-park.webp",
           "alt": {
             "en": "Forested coastal ridge overlooking the Bay of Bengal at Himchari",
             "bn": "হিমছড়ির সবুজ পাহাড়চূড়া থেকে বঙ্গোপসাগরের বিস্তৃত দৃশ্য"
           },
-          "credit": "64 Places Editorial Team",
-          "license": "own",
-          "width": 1600,
-          "height": 1067
+          "credit": "Rrose00 (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "width": 1280,
+          "height": 720,
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Himchari_waterfall.jpg"
         }
       ],
       "updatedAt": "2026-12-15",
@@ -254,15 +256,16 @@
         }
       ],
       "media": {
-        "url": "/images/seed/coxs-bazar-loitta-fry.svg",
+        "url": "/images/photos/loitta-fry-seafood.webp",
         "alt": {
           "en": "Plate of golden crispy loitta fish fry served with lime and green chilies",
           "bn": "লেবু ও কাঁচামরিচসহ সোনালি মচমচে লইট্টা ফ্রাই"
         },
-        "credit": "64 Places Editorial Team",
-        "license": "own",
-        "width": 1200,
-        "height": 900
+        "credit": "AjayDas (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "width": 960,
+        "height": 720,
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lunch_platter-_plain_rice,_chana_dal,_mixed_vegetable_fry,_mashed_potato_fry,_brinjal_fried_in_besan_batter,_crispy_fish_fry,_Assamese-style_pork_curry,_cabbage_beetroot_salad,_and_green_chutney.jpg"
       },
       "updatedAt": "2026-12-15",
       "searchAliases": ["loitta fry", "rupchanda", "লইট্টা ফ্রাই", "seafood cox"]
@@ -295,15 +298,16 @@
         }
       ],
       "media": {
-        "url": "/images/seed/coxs-bazar-shutki-bhorta.svg",
+        "url": "/images/photos/shutki-bhorta.webp",
         "alt": {
           "en": "Traditional clay bowl of spicy coastal shutki bhorta with steamed rice",
           "bn": "গরম ভাতের সাথে ঝাল সামুদ্রিক শুঁটকি ভর্তা"
         },
-        "credit": "64 Places Editorial Team",
-        "license": "own",
-        "width": 1200,
-        "height": 900
+        "credit": "Davidvraju (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "width": 960,
+        "height": 720,
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Bengali_platter_in_Sundarbans_Tiger_Reserve,_India_by_David_Raju_(3).jpg"
       },
       "updatedAt": "2026-12-15",
       "searchAliases": ["shutki", "শুঁটকি ভর্তা", "nazirartek"]
@@ -331,15 +335,16 @@
         "max": 2400
       },
       "media": {
-        "url": "/images/seed/coxs-bazar-rakhine-weave.svg",
+        "url": "/images/photos/rakhine-handloom-stole.webp",
         "alt": {
           "en": "Brightly striped Rakhine handloom cotton textile folded neatly",
           "bn": "রঙিন ডোরাকাটা রাখাইন তাঁতের কাপড়"
         },
-        "credit": "64 Places Editorial Team",
-        "license": "own",
-        "width": 1200,
-        "height": 900
+        "credit": "Ranieljosecastaneda (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "width": 960,
+        "height": 720,
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tinalak_Festival_of_South_Cotabato.jpg"
       },
       "updatedAt": "2026-12-15",
       "searchAliases": ["rakhine", "burmese market", "রাখাইন তাঁত"]
@@ -609,6 +614,44 @@
       ],
       "updatedAt": "2026-12-15",
       "searchAliases": ["coxs bazar 3 day"]
+    }
+  ],
+  "traditions": [
+    {
+      "slug": "rakhine-sangrai-water-festival",
+      "districtSlug": "coxs-bazar",
+      "name": {
+        "en": "Rakhine Sangrai Water Festival",
+        "bn": "রাখাইন সাংগ্রাই জলকেলি উৎসব"
+      },
+      "description": {
+        "en": "Every April, Rakhine neighborhoods in Cox's Bazar and Ramu celebrate their New Year with vibrant wooden pandals, traditional Burmese-influenced music, and joyful water-splashing blessings symbolizing renewal.",
+        "bn": "প্রতি বছর এপ্রিল মাসে কক্সবাজার ও রামুর রাখাইন পল্লীতে নতুন বছর বরণে ঐতিহ্যবাহী সংগীত ও জলকেলি উৎসবের আয়োজন করা হয়।"
+      },
+      "seasonality": {
+        "en": "Mid-April (3–4 days following Bengali New Year)",
+        "bn": "এপ্রিলের মাঝামাঝি (বৈশাখের প্রথম সপ্তাহ)"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["sangrai", "rakhine", "water festival", "সাংগ্রাই", "রাখাইন"]
+    },
+    {
+      "slug": "sampan-wooden-boat-craft",
+      "districtSlug": "coxs-bazar",
+      "name": {
+        "en": "Traditional Coastal Sampan Boatbuilding",
+        "bn": "উপকূলীয় সাম্পান নৌকা নির্মাণ ঐতিহ্য"
+      },
+      "description": {
+        "en": "Along Teknaf, Inani, and Moheshkhali creeks, master boatwrights hand-build curved-prow wooden sampans painted in bright indigo, crimson, and marigold—built to ride the Bay of Bengal's surf.",
+        "bn": "টেকনাফ, ইনানী ও মহেশখালীর উপকূলে দক্ষ কারিগররা বঙ্গোপসাগরের ঢেউ সামলানোর উপযোগী রঙিন কাঠের সাম্পান নৌকা তৈরি করেন।"
+      },
+      "seasonality": {
+        "en": "Most active October–March fishing season",
+        "bn": "অক্টোবর থেকে মার্চ মাছ ধরার মৌসুমে সবচেয়ে বেশি দেখা যায়"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["sampan", "boatbuilding", "coastal", "সাম্পান", "নৌকা"]
     }
   ]
 }

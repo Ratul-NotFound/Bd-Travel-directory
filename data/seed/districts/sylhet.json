@@ -111,15 +111,16 @@
       },
       "media": [
         {
-          "url": "/images/seed/sylhet-ratargul.svg",
+          "url": "/images/photos/ratargul-swamp-forest.webp",
           "alt": {
             "en": "Wooden boat drifting between flooded trees in Ratargul Swamp Forest",
             "bn": "রাতারগুল জলাবনের পানিতে ভাসা গাছের সারির ভেতর কাঠের নৌকা"
           },
-          "credit": "64 Places Editorial Team",
-          "license": "own",
-          "width": 1600,
-          "height": 1067
+          "credit": "Sumon Mallick (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "width": 1280,
+          "height": 720,
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ratargul_Swamp_Forest,_Sylhet..jpg"
         }
       ],
       "updatedAt": "2026-12-15",
@@ -157,15 +158,16 @@
       },
       "media": [
         {
-          "url": "/images/seed/sylhet-jaflong.svg",
+          "url": "/images/photos/jaflong.webp",
           "alt": {
             "en": "Clear Piyain River stones with Meghalaya hills in the background at Jaflong",
             "bn": "জাফলংয়ে মেঘালয় পাহাড়ের পাদদেশে পিয়াইন নদীর স্বচ্ছ জল ও পাথর"
           },
-          "credit": "64 Places Editorial Team",
-          "license": "own",
-          "width": 1600,
-          "height": 1067
+          "credit": "Ziaul Hoque from Dhaka, Bangladesh (Wikimedia Commons)",
+          "license": "cc-by",
+          "width": 1280,
+          "height": 720,
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boat_in_river,_Bangladesh.jpg"
         }
       ],
       "updatedAt": "2026-12-15",
@@ -199,15 +201,16 @@
       "unescoFlag": false,
       "media": [
         {
-          "url": "/images/seed/sylhet-bisnakandi.svg",
+          "url": "/images/photos/bisnakandi.webp",
           "alt": {
             "en": "Shallow rocky stream meeting mist-covered hills at Bisnakandi",
             "bn": "বিছনাকান্দিতে পাথুরে স্রোতধারা ও মেঘে ঢাকা পাহাড়ের সারি"
           },
-          "credit": "64 Places Editorial Team",
-          "license": "own",
-          "width": 1600,
-          "height": 1067
+          "credit": "Tahmina.tithi (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "width": 1280,
+          "height": 720,
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piyain_River,_Sylhet,_Bangladesh.jpg"
         }
       ],
       "updatedAt": "2026-12-15",
@@ -261,15 +264,16 @@
         }
       ],
       "media": {
-        "url": "/images/seed/sylhet-satkora-beef.svg",
+        "url": "/images/photos/satkora-beef.webp",
         "alt": {
           "en": "Bowl of Sylheti satkora beef curry served with steamed rice",
           "bn": "গরম ভাতের সাথে পরিবেশিত সিলেটের ঐতিহ্যবাহী সাতকড়া গরুর মাংস"
         },
-        "credit": "64 Places Editorial Team",
-        "license": "own",
-        "width": 1200,
-        "height": 900
+        "credit": "Syed Sajidul Islam (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "width": 960,
+        "height": 720,
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bengali_Beef_curry.jpg"
       },
       "updatedAt": "2026-12-15",
       "searchAliases": ["satkora", "সাতকড়া", "satkora beef", "sylheti curry"]
@@ -310,15 +314,16 @@
         }
       ],
       "media": {
-        "url": "/images/seed/sylhet-seven-layer-tea.svg",
+        "url": "/images/photos/seven-layer-tea.webp",
         "alt": {
           "en": "Clear glass showing seven distinct color layers of Sylhet tea",
           "bn": "স্বচ্ছ গ্লাসে সাতটি আলাদা স্তরের সাত রঙের চা"
         },
-        "credit": "64 Places Editorial Team",
-        "license": "own",
-        "width": 1200,
-        "height": 900
+        "credit": "Kaushikahmed at English Wikipedia (Wikimedia Commons)",
+        "license": "cc0",
+        "width": 960,
+        "height": 720,
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:7layer.JPG"
       },
       "updatedAt": "2026-12-15",
       "searchAliases": ["7 layer tea", "seven layer tea", "sat ronger cha", "সাত রঙের চা"]
@@ -346,15 +351,15 @@
         "max": 1200
       },
       "media": {
-        "url": "/images/seed/sylhet-tea-leaves.svg",
+        "url": "/images/photos/sylhet.webp",
         "alt": {
           "en": "Freshly plucked green tea leaves in a woven basket in Sylhet",
           "bn": "সিলেটের চা বাগানে বেতের ঝুড়িতে তোলা তাজা চা পাতা"
         },
         "credit": "64 Places Editorial Team",
         "license": "own",
-        "width": 1200,
-        "height": 900
+        "width": 1280,
+        "height": 720
       },
       "updatedAt": "2026-12-15",
       "searchAliases": ["sylhet tea", "malnicherra", "lakkatura", "সিলেটের চা"]
@@ -777,6 +782,44 @@
       ],
       "updatedAt": "2026-12-15",
       "searchAliases": ["sylhet 2 day itinerary", "sylhet weekend plan"]
+    }
+  ],
+  "traditions": [
+    {
+      "slug": "hason-raja-baul-mystic-music",
+      "districtSlug": "sylhet",
+      "name": {
+        "en": "Hason Raja & Sylheti Mystic Folk Music",
+        "bn": "হাসন রাজা ও সিলেটের মরমি লোকসংগীত"
+      },
+      "description": {
+        "en": "Sylhet's riverine haors inspired generations of mystic poet-singers—including Hason Raja, Shah Abdul Karim, and Radharaman Dutta—whose dotara-accompanied Dhamail and Baul songs are still sung in winter evening gatherings across the valley.",
+        "bn": "হাসন রাজা, শাহ আবদুল করিম ও রাধারমণ দত্তের মরমি গীতি এবং ধামাইল গান সিলেটের হাওর-উপত্যকার সাংস্কৃতিক প্রাণ হিসেবে আজও গীত হয়।"
+      },
+      "seasonality": {
+        "en": "Year-round; major folk gatherings in November–February",
+        "bn": "সারা বছর; নভেম্বর থেকে ফেব্রুয়ারিতে বড় লোকসংগীত আসর বসে"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["hason raja", "shah abdul karim", "dhamail", "baul", "হাসন রাজা", "ধামাইল"]
+    },
+    {
+      "slug": "manipuri-ras-lila-sylhet",
+      "districtSlug": "sylhet",
+      "name": {
+        "en": "Manipuri Ras Lila & Handloom Heritage",
+        "bn": "মণিপুরি রাসলীলা ও তাঁত ঐতিহ্য"
+      },
+      "description": {
+        "en": "Greater Sylhet's Manipuri communities preserve classical Ras Lila dance dramas featuring mirror-embroidered Kumil skirts, rhythmic pung drums, and backyard waist-loom weaving celebrated during the autumn full moon.",
+        "bn": "বৃহত্তর সিলেটের মণিপুরি জনগোষ্ঠী ঐতিহ্যবাহী মৃদঙ্গ বাদন, ঐতিহ্যবাহী পোশাক ও নৃত্যের মাধ্যমে রাসলীলা এবং তাঁতশিল্পের ধারা টিকিয়ে রেখেছে।"
+      },
+      "seasonality": {
+        "en": "November (Kartik Purnima / Ras Purnima)",
+        "bn": "নভেম্বর (কার্তিক পূর্ণিমা / রাস পূর্ণিমা)"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["manipuri", "ras lila", "মণিপুরি", "রাসলীলা"]
     }
   ]
 }

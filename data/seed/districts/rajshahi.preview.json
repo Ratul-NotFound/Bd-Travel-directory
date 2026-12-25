@@ -74,15 +74,16 @@
         "max": 18000
       },
       "media": {
-        "url": "/images/seed/rajshahi-rajshahi-silk.svg",
+        "url": "/images/photos/rajshahi-silk.webp",
         "alt": {
           "en": "Rajshahi Silk craft or specialty from rajshahi",
           "bn": "রাজশাহী সিল্ক"
         },
-        "credit": "64 Places Editorial Team",
-        "license": "own",
-        "width": 1200,
-        "height": 900
+        "credit": "Sergei Prokudin-Gorskii (Wikimedia Commons)",
+        "license": "cc0",
+        "width": 960,
+        "height": 720,
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gorskii_03948u.jpg"
       },
       "updatedAt": "2026-12-15",
       "searchAliases": ["rajshahi silk", "sopura", "রাজশাহী সিল্ক"]

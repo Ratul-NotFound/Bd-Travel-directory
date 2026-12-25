@@ -111,15 +111,16 @@
       },
       "media": [
         {
-          "url": "/images/seed/dhaka-lalbagh-fort.svg",
+          "url": "/images/photos/lalbagh-fort.webp",
           "alt": {
             "en": "Red-brick Mughal gateway and manicured garden courtyard at Lalbagh Fort",
             "bn": "লালবাগ কেল্লার লাল ইটের মুঘল তোরণ ও সাজানো বাগান প্রাঙ্গণ"
           },
-          "credit": "64 Places Editorial Team",
-          "license": "own",
-          "width": 1600,
-          "height": 1067
+          "credit": "No machine-readable author provided. Shmunmun assumed (based on copyri (Wikimedia Commons)",
+          "license": "cc0",
+          "width": 1280,
+          "height": 720,
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dhaka_Lalbagh_Fort_5.JPG"
         }
       ],
       "updatedAt": "2026-12-15",
@@ -153,15 +154,16 @@
       "unescoFlag": false,
       "media": [
         {
-          "url": "/images/seed/dhaka-ahsan-manzil.svg",
+          "url": "/images/photos/ahsan-manzil.webp",
           "alt": {
             "en": "Rose-pink domed facade of Ahsan Manzil overlooking the Buriganga River",
             "bn": "বুড়িগঙ্গার পাড়ে গোলাপি গম্বুজবিশিষ্ট আহসান মঞ্জিলের সম্মুখভাগ"
           },
-          "credit": "64 Places Editorial Team",
-          "license": "own",
-          "width": 1600,
-          "height": 1067
+          "credit": "Mahbub Hossain Shaheed (mahosha) (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "width": 1280,
+          "height": 720,
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ahsan_Manzil-Front_View.jpg"
         }
       ],
       "updatedAt": "2026-12-15",
@@ -195,15 +197,16 @@
       "unescoFlag": false,
       "media": [
         {
-          "url": "/images/seed/dhaka-sangsad.svg",
+          "url": "/images/photos/jatiya-sangsad-bhaban.webp",
           "alt": {
             "en": "Geometric concrete arches of Bangladesh National Parliament reflected in surrounding lake",
             "bn": "হ্রদের জলে প্রতিফলিত জাতীয় সংসদ ভবনের জ্যামিতিক স্থাপত্য"
           },
-          "credit": "64 Places Editorial Team",
-          "license": "own",
-          "width": 1600,
-          "height": 1067
+          "credit": "Press Information Department (Wikimedia Commons)",
+          "license": "cc0",
+          "width": 1280,
+          "height": 720,
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bhutan_Prime_Minister_Tshering_Tobgay_and_Tarique_Rahman_at_Jatiya_Sangsad_Bhaban,_Dhaka,_2026-02-17.jpg"
         }
       ],
       "updatedAt": "2026-12-15",
@@ -292,15 +295,16 @@
         }
       ],
       "media": {
-        "url": "/images/seed/dhaka-bakarkhani.svg",
+        "url": "/images/photos/bakarkhani.webp",
         "alt": {
           "en": "Golden flaky Old Dhaka bakarkhani flatbreads stacked beside spiced milk tea",
           "bn": "মসলাদার চায়ের পাশে সাজানো পুরান ঢাকার মচমচে বাকরখানি"
         },
-        "credit": "64 Places Editorial Team",
-        "license": "own",
-        "width": 1200,
-        "height": 900
+        "credit": "Wasiul Bahar (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "width": 960,
+        "height": 720,
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bakarkhani_at_puran_dhaka_3.jpg"
       },
       "updatedAt": "2026-12-15",
       "searchAliases": ["bakarkhani", "বাকরখানি", "old dhaka tea", "malai cha"]
@@ -332,15 +336,16 @@
         "max": 120000
       },
       "media": {
-        "url": "/images/seed/dhaka-muslin.svg",
+        "url": "/images/photos/dhakai-muslin-heritage-weave.webp",
         "alt": {
           "en": "Sheer handwoven ivory Dhakai Muslin textile draped across a wooden loom",
           "bn": "কাঠের তাঁতে বোনা সূক্ষ্ম ঢাকাই মসলিন কাপড়"
         },
-        "credit": "64 Places Editorial Team",
-        "license": "own",
-        "width": 1200,
-        "height": 900
+        "credit": "A junaid alam khan at en.wikipedia (Wikimedia Commons)",
+        "license": "cc0",
+        "width": 960,
+        "height": 720,
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blue_jamdani.JPG"
       },
       "updatedAt": "2026-12-15",
       "searchAliases": ["dhakai muslin", "muslin", "মসলিন", "ঢাকাই মসলিন"]
@@ -561,6 +566,50 @@
       ],
       "updatedAt": "2026-12-15",
       "searchAliases": ["dhaka itinerary", "dhaka 2 day"]
+    }
+  ],
+  "traditions": [
+    {
+      "slug": "pohela-boishakh-mangal-shobhajatra",
+      "districtSlug": "dhaka",
+      "name": {
+        "en": "Pohela Boishakh & Mangal Shobhajatra",
+        "bn": "পহেলা বৈশাখ ও মঙ্গল শোভাযাত্রা"
+      },
+      "description": {
+        "en": "Every April 14, Dhaka welcomes the Bengali New Year at dawn under Ramna Batamul with Rabindra Sangeet, followed by the UNESCO-inscribed Mangal Shobhajatra procession of handcrafted folk masks and colorful papier-mache motifs from Dhaka University's Fine Arts faculty.",
+        "bn": "প্রতি বছর ১৪ এপ্রিল রমনা বটমূলে ছায়ানটের প্রভাতি সংগীত এবং ঢাকা বিশ্ববিদ্যালয়ের চারুকলা অনুষদ থেকে ইউনেস্কো স্বীকৃত মঙ্গল শোভাযাত্রার মাধ্যমে বাংলা নববর্ষ বরণ করা হয়।"
+      },
+      "seasonality": {
+        "en": "April 14 (1st Boishakh, Bengali Calendar)",
+        "bn": "১৪ এপ্রিল (১লা বৈশাখ)"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "pohela boishakh",
+        "mangal shobhajatra",
+        "ramna batamul",
+        "পহেলা বৈশাখ",
+        "নববর্ষ"
+      ]
+    },
+    {
+      "slug": "old-dhaka-shakrain-festival",
+      "districtSlug": "dhaka",
+      "name": {
+        "en": "Shakrain Kite Festival of Old Dhaka",
+        "bn": "পুরান ঢাকার সাকরাইন ঘুড়ি উৎসব"
+      },
+      "description": {
+        "en": "Marking the end of the winter month of Poush, rooftops across Shankhari Bazar, Sutrapur, and Tanti Bazar erupt in friendly kite duels by afternoon and glowing sky lanterns and fire-spinning celebrations after dusk.",
+        "bn": "পৌষ সংক্রান্তি উপলক্ষে শাঁখারীবাজার, সূত্রাপুর ও তাঁতীবাজারের ছাদগুলোতে দিনভর ঘুড়ি ওড়ানো এবং সন্ধ্যায় ফানুস ও আতশবাজির উৎসব চলে।"
+      },
+      "seasonality": {
+        "en": "Mid-January (Poush Sankranti)",
+        "bn": "জানুয়ারির মাঝামাঝি (পৌষ সংক্রান্তি)"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["shakrain", "kite festival", "old dhaka", "সাকরাইন", "ঘুড়ি উৎসব"]
     }
   ]
 }

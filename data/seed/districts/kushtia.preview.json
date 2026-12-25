@@ -74,15 +74,16 @@
         "max": 420
       },
       "media": {
-        "url": "/images/seed/kushtia-kushtia-tiler-khaja.svg",
+        "url": "/images/photos/kushtia-tiler-khaja.webp",
         "alt": {
           "en": "Kushtia Tiler Khaja craft or specialty from kushtia",
           "bn": "কুষ্টিয়ার তিলের খাজা"
         },
-        "credit": "64 Places Editorial Team",
-        "license": "own",
-        "width": 1200,
-        "height": 900
+        "credit": "Korea.net / Korean Culture and Information Service (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "width": 960,
+        "height": 720,
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:KOCIS_yeotgangjeong_(4646381661).jpg"
       },
       "updatedAt": "2026-12-15",
       "searchAliases": ["tiler khaja", "তিলের খাজা"]

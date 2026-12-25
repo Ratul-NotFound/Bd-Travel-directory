@@ -74,15 +74,16 @@
         "max": 2600
       },
       "media": {
-        "url": "/images/seed/chandpur-bangladesh-hilsa-ilish.svg",
+        "url": "/images/photos/bangladesh-hilsa-ilish.webp",
         "alt": {
           "en": "Bangladesh Hilsa (Ilish) craft or specialty from chandpur",
           "bn": "বাংলাদেশের ইলিশ"
         },
-        "credit": "64 Places Editorial Team",
-        "license": "own",
-        "width": 1200,
-        "height": 900
+        "credit": "Roddur 123 (Wikimedia Commons)",
+        "license": "cc-by",
+        "width": 960,
+        "height": 720,
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:BHilsa123.jpg"
       },
       "updatedAt": "2026-12-15",
       "searchAliases": ["ilish", "hilsa", "ইলিশ", "chandpur ilish"]

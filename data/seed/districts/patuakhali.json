@@ -107,15 +107,15 @@
       "unescoFlag": false,
       "media": [
         {
-          "url": "/images/seed/patuakhali-kuakata.svg",
+          "url": "/images/photos/patuakhali.webp",
           "alt": {
             "en": "Warm amber sunrise shimmering across calm shallow surf at Kuakata Beach",
             "bn": "কুয়াকাটা সৈকতের শান্ত পানিতে সোনালি সূর্যোদয়"
           },
           "credit": "64 Places Editorial Team",
           "license": "own",
-          "width": 1600,
-          "height": 1067
+          "width": 1280,
+          "height": 720
         }
       ],
       "updatedAt": "2026-12-15",
@@ -149,15 +149,16 @@
       "unescoFlag": false,
       "media": [
         {
-          "url": "/images/seed/patuakhali-fatrar-char.svg",
+          "url": "/images/photos/fatrar-char.webp",
           "alt": {
             "en": "Wooden boat landing along lush tidal mangroves at Fatrar Char",
             "bn": "ফাতরার চরের ম্যানগ্রোভ বনের পাশে কাঠের নৌকা"
           },
-          "credit": "64 Places Editorial Team",
-          "license": "own",
-          "width": 1600,
-          "height": 1067
+          "credit": "Sentinel Hub (Wikimedia Commons)",
+          "license": "cc-by",
+          "width": 1280,
+          "height": 720,
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sundarbans,_Mangrove_forest_(50083279617).png"
         }
       ],
       "updatedAt": "2026-12-15",
@@ -191,15 +192,16 @@
       "unescoFlag": false,
       "media": [
         {
-          "url": "/images/seed/patuakhali-misripara.svg",
+          "url": "/images/photos/misripara-buddhist-temple.webp",
           "alt": {
             "en": "Peaceful coastal Rakhine monastery pavilion framed by coconut palms",
             "bn": "নারিকেল গাছে ঘেরা মিশ্রীপাড়া রাখাইন বৌদ্ধ বিহার"
           },
-          "credit": "64 Places Editorial Team",
-          "license": "own",
-          "width": 1600,
-          "height": 1067
+          "credit": "Sajid Mahamud (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "width": 1280,
+          "height": 720,
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sima_Buddhist_Temple_in_Kuakata.jpg"
         }
       ],
       "updatedAt": "2026-12-15",
@@ -235,15 +237,16 @@
         }
       ],
       "media": {
-        "url": "/images/seed/patuakhali-rupchanda.svg",
+        "url": "/images/photos/kuakata-rupchanda-bbq.webp",
         "alt": {
           "en": "Charcoal-grilled whole silver pomfret served with lime wedges and chili",
           "bn": "লেবু ও মরিচসহ কয়লায় পোড়ানো রূপচাঁদা মাছ"
         },
-        "credit": "64 Places Editorial Team",
-        "license": "own",
-        "width": 1200,
-        "height": 900
+        "credit": "Wie146 (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "width": 960,
+        "height": 720,
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fish_bbq_070826-353_mank.jpg"
       },
       "updatedAt": "2026-12-15",
       "searchAliases": ["rupchanda bbq", "kuakata fish", "রূপচাঁদা বারবিকিউ"]
@@ -276,15 +279,16 @@
         }
       ],
       "media": {
-        "url": "/images/seed/patuakhali-kakra.svg",
+        "url": "/images/photos/coastal-kakra-bhuna.webp",
         "alt": {
           "en": "Spicy caramelized mud crab curry plated with green chilies",
           "bn": "ঝাল মশলায় ভুনা উপকূলীয় কাঁকড়া"
         },
-        "credit": "64 Places Editorial Team",
-        "license": "own",
-        "width": 1200,
-        "height": 900
+        "credit": "Hans Hillewaert (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "width": 960,
+        "height": 720,
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cancer_pagurus.jpg"
       },
       "updatedAt": "2026-12-15",
       "searchAliases": ["kakra", "crab bhuna", "কাঁকড়া ভুনা"]
@@ -312,15 +316,16 @@
         "max": 2000
       },
       "media": {
-        "url": "/images/seed/patuakhali-rakhine-market.svg",
+        "url": "/images/photos/rakhine-coconut-crafts.webp",
         "alt": {
           "en": "Folded Rakhine woven cotton goods arranged beside coastal shells",
           "bn": "রাখাইন মার্কেটে সাজানো তাঁতের কাপড় ও হস্তশিল্প"
         },
-        "credit": "64 Places Editorial Team",
-        "license": "own",
-        "width": 1200,
-        "height": 900
+        "credit": "Nandhinikandhasamy (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "width": 960,
+        "height": 720,
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Craft_item.jpg"
       },
       "updatedAt": "2026-12-15",
       "searchAliases": ["kuakata rakhine market", "শুঁটকি"]
@@ -528,6 +533,44 @@
       ],
       "updatedAt": "2026-12-15",
       "searchAliases": ["kuakata 2 day"]
+    }
+  ],
+  "traditions": [
+    {
+      "slug": "kuakata-rash-mela-pilgrimage",
+      "districtSlug": "patuakhali",
+      "name": {
+        "en": "Kuakata Rash Mela & Dawn Sea Bath",
+        "bn": "কুয়াকাটার রাসমেলা ও পুণ্যস্নান"
+      },
+      "description": {
+        "en": "Every November on the Kartik full moon, tens of thousands of pilgrims and travelers gather along Kuakata's shoreline for a dawn holy dip in the Bay of Bengal, temple rituals, and a bustling coastal handicrafts fair.",
+        "bn": "প্রতি বছর কার্তিক পূর্ণিমায় কুয়াকাটা সৈকতে সূর্যোদয়ের পুণ্যস্নান ও ঐতিহ্যবাহী রাসমেলায় হাজারো মানুষ সমবেত হন।"
+      },
+      "seasonality": {
+        "en": "November (Kartik Purnima full moon)",
+        "bn": "নভেম্বর (কার্তিক পূর্ণিমা)"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["rash mela", "kuakata", "purnima", "রাসমেলা", "কুয়াকাটা"]
+    },
+    {
+      "slug": "kuakata-rakhine-weaving-pagodas",
+      "districtSlug": "patuakhali",
+      "name": {
+        "en": "Coastal Rakhine Weaving & Misripara Pagoda",
+        "bn": "উপকূলীয় রাখাইন তাঁতশিল্প ও মিস্ত্রিপাড়া বৌদ্ধ বিহার"
+      },
+      "description": {
+        "en": "Rakhine families who settled Patuakhali's coast over two centuries ago maintain traditional stilt-house weaving workshops and serene Buddhist viharas including Misripara's giant Gautama Buddha statue.",
+        "bn": "দুই শতাব্দীর বেশি সময় ধরে পটুয়াখালীর উপকূলে বসবাসরত রাখাইন সম্প্রদায় ঐতিহ্যবাহী মাচাং ঘরের তাঁতশিল্প ও বৌদ্ধ বিহারের সংস্কৃতি ধরে রেখেছে।"
+      },
+      "seasonality": {
+        "en": "Year-round",
+        "bn": "সারা বছর"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["rakhine", "misripara", "kuakata culture", "রাখাইন", "মিস্ত্রিপাড়া"]
     }
   ]
 }

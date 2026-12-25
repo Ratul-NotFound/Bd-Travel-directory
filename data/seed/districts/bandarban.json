@@ -115,15 +115,16 @@
       "unescoFlag": false,
       "media": [
         {
-          "url": "/images/seed/bandarban-nilgiri.svg",
+          "url": "/images/photos/nilgiri-hill.webp",
           "alt": {
             "en": "Wooden ridge viewpoint surrounded by white valley clouds at Nilgiri, Bandarban",
             "bn": "নীলগিরির পাহাড়চূড়ায় সাদা মেঘে ঘেরা দৃশ্যপট"
           },
-          "credit": "64 Places Editorial Team",
-          "license": "own",
-          "width": 1600,
-          "height": 1067
+          "credit": "Ferdous (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "width": 1280,
+          "height": 720,
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Views_from_nilgiri_hill,_Bandarban.jpg"
         }
       ],
       "updatedAt": "2026-12-15",
@@ -161,15 +162,16 @@
       },
       "media": [
         {
-          "url": "/images/seed/bandarban-boga-lake.svg",
+          "url": "/images/photos/boga-lake.webp",
           "alt": {
             "en": "Deep blue crater lake ringed by terraced green ridges at Boga Lake",
             "bn": "সবুজ পাহাড়ঘেরা নীল জলের বগা লেক"
           },
-          "credit": "64 Places Editorial Team",
-          "license": "own",
-          "width": 1600,
-          "height": 1067
+          "credit": "Masum Ibn Musa (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "width": 1280,
+          "height": 720,
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boga_Lake_at_Bandarban,_Bangladesh.JPG"
         }
       ],
       "updatedAt": "2026-12-15",
@@ -203,15 +205,16 @@
       "unescoFlag": false,
       "media": [
         {
-          "url": "/images/seed/bandarban-golden-temple.svg",
+          "url": "/images/photos/buddha-dhatu-jadi.webp",
           "alt": {
             "en": "Golden Buddhist spire shining on a hilltop above Balaghata in Bandarban",
             "bn": "বালাঘাটার পাহাড়ে সোনালি বুদ্ধ ধাতু জাদি মন্দির"
           },
-          "credit": "64 Places Editorial Team",
-          "license": "own",
-          "width": 1600,
-          "height": 1067
+          "credit": "Azimronnie (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "width": 1280,
+          "height": 720,
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buddha_Dhatu_Jadi_05.jpg"
         }
       ],
       "updatedAt": "2026-12-15",
@@ -247,15 +250,16 @@
         }
       ],
       "media": {
-        "url": "/images/seed/bandarban-mundi.svg",
+        "url": "/images/photos/mundi-hill-noodles.webp",
         "alt": {
           "en": "Warm ceramic bowl of Marma mundi rice noodles topped with lime and herbs",
           "bn": "লেবু ও ভেষজসহ মারমা মুন্ডি নুডলসের বাটি"
         },
-        "credit": "64 Places Editorial Team",
-        "license": "own",
-        "width": 1200,
-        "height": 900
+        "credit": "NeoBatfreak (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "width": 960,
+        "height": 720,
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Teochew_rice_noodle_soup_(%E6%BD%AE%E5%B7%9E%E7%B2%BF%E6%A2%9D).jpg"
       },
       "updatedAt": "2026-12-15",
       "searchAliases": ["mundi", "মুন্ডি", "marma food"]
@@ -288,15 +292,16 @@
         }
       ],
       "media": {
-        "url": "/images/seed/bandarban-bamboo-chicken.svg",
+        "url": "/images/photos/bamboo-chicken.webp",
         "alt": {
           "en": "Roasted green bamboo sections steaming with spiced hill chicken",
           "bn": "কয়লায় পোড়ানো কাঁচা বাঁশের ভেতর পাহাড়ি মুরগি"
         },
-        "credit": "64 Places Editorial Team",
-        "license": "own",
-        "width": 1200,
-        "height": 900
+        "credit": "PattayaPatrol (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "width": 960,
+        "height": 720,
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:DZ3_0611_Fresh_marinated_squid_skewers_ready_for_the_grill_at_a_Thai_street-food_stall_in_Sattahip.jpg"
       },
       "updatedAt": "2026-12-15",
       "searchAliases": ["bamboo chicken", "chunga murgi", "বাঁশে মুরগি"]
@@ -324,15 +329,16 @@
         "max": 3500
       },
       "media": {
-        "url": "/images/seed/bandarban-loom-shawl.svg",
+        "url": "/images/photos/hill-backstrap-loom-shawl.webp",
         "alt": {
           "en": "Handwoven patterned cotton shawl resting beside wooden backstrap loom shuttles",
           "bn": "কোমর-তাঁতে বোনা নকশাদার পাহাড়ি শাল"
         },
-        "credit": "64 Places Editorial Team",
-        "license": "own",
-        "width": 1200,
-        "height": 900
+        "credit": "Infrogmation (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "width": 960,
+        "height": 720,
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:GuatemalaWeavings79.jpg"
       },
       "updatedAt": "2026-12-15",
       "searchAliases": ["komor tant", "কোমর তাঁত", "marma shawl"]
@@ -527,6 +533,44 @@
       ],
       "updatedAt": "2026-12-15",
       "searchAliases": ["bandarban 2 day"]
+    }
+  ],
+  "traditions": [
+    {
+      "slug": "bohmong-rajpunyah-festival",
+      "districtSlug": "bandarban",
+      "name": {
+        "en": "Bohmong Circle Rajpunyah & Sangrai",
+        "bn": "বোমাং সার্কেলের রাজপুণ্যাহ ও সাংগ্রাই"
+      },
+      "description": {
+        "en": "Bandarban is home to over a dozen indigenous communities—including Marma, Mro, Bawm, and Tripura—who gather for the historic Bohmong Rajpunyah tribute fair in winter and Sangrai New Year water festivities in April.",
+        "bn": "মারমা, ম্রো, বম ও ত্রিপুরাসহ বহু ক্ষুদ্র নৃগোষ্ঠীর আবাস বান্দরবানে শীতকালে ঐতিহ্যবাহী বোমাং রাজপুণ্যাহ এবং এপ্রিলে সাংগ্রাই উৎসব পালিত হয়।"
+      },
+      "seasonality": {
+        "en": "December–January (Rajpunyah) & Mid-April (Sangrai)",
+        "bn": "ডিসেম্বর–জানুয়ারি (রাজপুণ্যাহ) এবং এপ্রিলের মাঝামাঝি (সাংগ্রাই)"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["rajpunyah", "bohmong", "marma", "sangrai", "রাজপুণ্যাহ", "সাংগ্রাই"]
+    },
+    {
+      "slug": "jhum-harvest-hill-weaving",
+      "districtSlug": "bandarban",
+      "name": {
+        "en": "Jhum Slope Cultivation & Backstrap Looms",
+        "bn": "জুম চাষ ও কোমর-তাঁত বুনন ঐতিহ্য"
+      },
+      "description": {
+        "en": "Steep hill slopes burst into emerald green during the monsoon Jhum rice, ginger, and cotton season, while village artisans weave bold geometric shawls and wraps on portable backstrap looms.",
+        "bn": "বর্ষায় পাহাড়ের ঢালে ঐতিহ্যবাহী জুম চাষ এবং গ্রামাঞ্চলে কোমর-তাঁতে জ্যামিতিক নকশার চাদর ও কাপড় বোনা বান্দরবানের জীবনধারার অবিচ্ছেদ্য অংশ।"
+      },
+      "seasonality": {
+        "en": "Jhum harvest September–October; weaving year-round",
+        "bn": "জুম ফসল তোলা সেপ্টেম্বর–অক্টোবরে; তাঁত বুনন সারা বছর"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["jhum", "backstrap loom", "hill weaving", "জুম চাষ", "কোমর তাঁত"]
     }
   ]
 }

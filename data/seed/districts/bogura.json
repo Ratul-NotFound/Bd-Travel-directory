@@ -107,15 +107,16 @@
       "unescoFlag": false,
       "media": [
         {
-          "url": "/images/seed/bogura-mahasthangarh.svg",
+          "url": "/images/photos/mahasthangarh.webp",
           "alt": {
             "en": "Sunlit ancient rampart bricks and museum courtyard at Mahasthangarh",
             "bn": "মহাস্থানগড়ের প্রাচীন ইটের দুর্গপ্রাচীর ও জাদুঘর"
           },
-          "credit": "64 Places Editorial Team",
-          "license": "own",
-          "width": 1600,
-          "height": 1067
+          "credit": "Afifa Afrin (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "width": 1280,
+          "height": 720,
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mahasthangarh,_Bogra,_September_2016_03.jpg"
         }
       ],
       "updatedAt": "2026-12-15",
@@ -149,15 +150,16 @@
       "unescoFlag": false,
       "media": [
         {
-          "url": "/images/seed/bogura-gokul-medh.svg",
+          "url": "/images/photos/gokul-medh.webp",
           "alt": {
             "en": "Stepped terraced brick cells rising over emerald fields at Gokul Medh",
             "bn": "সবুজ মাঠের মাঝে ধাপে ধাপে ওঠা গোকুল মেধ"
           },
-          "credit": "64 Places Editorial Team",
-          "license": "own",
-          "width": 1600,
-          "height": 1067
+          "credit": "Shahnoor Habib Munmun (Wikimedia Commons)",
+          "license": "cc-by",
+          "width": 1280,
+          "height": 720,
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mahasthangar_Gokul_Medh_Bogra_Bangladesh.JPG"
         }
       ],
       "updatedAt": "2026-12-15",
@@ -191,15 +193,16 @@
       "unescoFlag": false,
       "media": [
         {
-          "url": "/images/seed/bogura-vasubihar.svg",
+          "url": "/images/photos/vasubihar.webp",
           "alt": {
             "en": "Tranquil excavated monastic courtyard walls at Vasubihar in Bogura",
             "bn": "সরিষা খেতের পাশে শান্ত ভাসু বিহার প্রত্নস্থল"
           },
-          "credit": "64 Places Editorial Team",
-          "license": "own",
-          "width": 1600,
-          "height": 1067
+          "credit": "Atikur.khokon (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "width": 1280,
+          "height": 720,
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vashu_bihar1.jpg"
         }
       ],
       "updatedAt": "2026-12-15",
@@ -245,15 +248,16 @@
         }
       ],
       "media": {
-        "url": "/images/seed/bogura-doi.svg",
+        "url": "/images/photos/bogurar-doi-gi.webp",
         "alt": {
           "en": "Traditional unglazed terracotta pot holding rich golden caramelized Bogurar Doi",
           "bn": "মাটির হাঁড়িতে জমানো সোনালি রঙের বগুড়ার দই"
         },
-        "credit": "64 Places Editorial Team",
-        "license": "own",
-        "width": 1200,
-        "height": 900
+        "credit": "Kirti Poddar (Wikimedia Commons)",
+        "license": "cc-by",
+        "width": 960,
+        "height": 720,
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mishti_Doi.jpg"
       },
       "updatedAt": "2026-12-15",
       "searchAliases": ["bogurar doi", "doi", "বগুড়ার দই", "akbaria", "asia sweetmeat"]
@@ -286,15 +290,16 @@
         }
       ],
       "media": {
-        "url": "/images/seed/bogura-kotkoti.svg",
+        "url": "/images/photos/kotkoti-mahasthangarh.webp",
         "alt": {
           "en": "Crispy molasses-glazed square kotkoti sweets stacked in brass tray",
           "bn": "গুড়-তিলে ভাজা মহাস্থানগড়ের মচমচে কটকটি"
         },
-        "credit": "64 Places Editorial Team",
-        "license": "own",
-        "width": 1200,
-        "height": 900
+        "credit": "Vijay Sonar (Wikimedia Commons)",
+        "license": "cc-by",
+        "width": 960,
+        "height": 720,
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shankarpali_sweets_mithai_Western_India_2012.jpg"
       },
       "updatedAt": "2026-12-15",
       "searchAliases": ["kotkoti", "কটকটি", "mahasthangarh sweet"]
@@ -326,15 +331,16 @@
         "max": 500
       },
       "media": {
-        "url": "/images/seed/bogura-doi-gi.svg",
+        "url": "/images/photos/bogurar-doi-gi.webp",
         "alt": {
           "en": "Seal-wrapped terracotta sara pot of GI-certified Bogurar Doi",
           "bn": "মাটির সরা ও হাঁড়িতে জিআই স্বীকৃত বগুড়ার দই"
         },
-        "credit": "64 Places Editorial Team",
-        "license": "own",
-        "width": 1200,
-        "height": 900
+        "credit": "Kirti Poddar (Wikimedia Commons)",
+        "license": "cc-by",
+        "width": 960,
+        "height": 720,
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mishti_Doi.jpg"
       },
       "updatedAt": "2026-12-15",
       "searchAliases": ["bogurar doi gi", "bogura yogurt", "বগুড়ার দই"]
@@ -518,6 +524,44 @@
       ],
       "updatedAt": "2026-12-15",
       "searchAliases": ["bogura 2 day"]
+    }
+  ],
+  "traditions": [
+    {
+      "slug": "mahasthangarh-baishakhi-folk-fair",
+      "districtSlug": "bogura",
+      "name": {
+        "en": "Mahasthangarh Baishakhi Fair & Behula Folklore",
+        "bn": "মহাস্থানগড় বৈশাখী মেলা ও বেহুলা-লখিন্দর লোককথা"
+      },
+      "description": {
+        "en": "Rooted in the 3rd-century BCE capital of Pundranagar, Bogura's archaeological landscape is woven with the timeless Bengali ballad of Behula and Lakhindar at Gokul Medh and festive spring fairs around the ancient citadel.",
+        "bn": "খ্রিস্টপূর্ব তৃতীয় শতকের পুণ্ড্রনগরকে কেন্দ্র করে গোকুল মেধের বেহুলা-লখিন্দর লোককথা এবং বৈশাখী লোকমেলা বগুড়ার ঐতিহ্যের প্রাণ।"
+      },
+      "seasonality": {
+        "en": "April–May (Baishakh) & winter archaeological season",
+        "bn": "বৈশাখ মাস ও শীতকালীন পর্যটন মৌসুম"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["pundranagar", "behula", "mahasthangarh fair", "পুণ্ড্রনগর", "বেহুলা"]
+    },
+    {
+      "slug": "clay-pot-doi-craft-bogura",
+      "districtSlug": "bogura",
+      "name": {
+        "en": "Artisanal Shora Clay-Pot Curd Making",
+        "bn": "মাটির সরায় বগুড়ার দই তৈরির ঐতিহ্য"
+      },
+      "description": {
+        "en": "Generations of Sherpur and Bogura sweetmakers slow-reduce local milk over wood-fired hearths and ferment it inside unglazed porous terracotta bowls (shora) that naturally draw moisture for a velvety caramelized finish.",
+        "bn": "শেরপুর ও বগুড়ার ঐতিহ্যবাহী কারিগররা কাঠের চুলায় দুধ জ্বাল দিয়ে পোড়ামাটির সরায় দই বসান, যা এর অনন্য স্বাদ ও ঘনত্ব তৈরি করে।"
+      },
+      "seasonality": {
+        "en": "Practiced daily year-round",
+        "bn": "সারা বছর প্রতিদিন তৈরি হয়"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["bogura doi", "shora", "clay pot yogurt", "বগুড়ার দই", "সরা দই"]
     }
   ]
 }

@@ -74,15 +74,16 @@
         "max": 9500
       },
       "media": {
-        "url": "/images/seed/jamalpur-jamalpur-nakshi-kantha.svg",
+        "url": "/images/photos/jamalpur-nakshi-kantha.webp",
         "alt": {
           "en": "Jamalpur Nakshi Kantha craft or specialty from jamalpur",
           "bn": "জামালপুরের নকশিকাঁথা"
         },
-        "credit": "64 Places Editorial Team",
-        "license": "own",
-        "width": 1200,
-        "height": 900
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc0",
+        "width": 960,
+        "height": 720,
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kantha_(Quilt)_LACMA_AC1994.131.1.jpg"
       },
       "updatedAt": "2026-12-15",
       "searchAliases": ["nakshi kantha", "নকশিকাঁথা"]

@@ -74,15 +74,16 @@
         "max": 220
       },
       "media": {
-        "url": "/images/seed/dinajpur-dinajpur-kataribhog-rice.svg",
+        "url": "/images/photos/dinajpur-kataribhog-rice.webp",
         "alt": {
           "en": "Dinajpur Kataribhog Rice craft or specialty from dinajpur",
           "bn": "দিনাজপুরের কাটারিভোগ চাল"
         },
-        "credit": "64 Places Editorial Team",
-        "license": "own",
-        "width": 1200,
-        "height": 900
+        "credit": "Larry Hoffman (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "width": 960,
+        "height": 720,
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Basmati_Rice.jpg"
       },
       "updatedAt": "2026-12-15",
       "searchAliases": ["kataribhog", "কাটারিভোগ"]

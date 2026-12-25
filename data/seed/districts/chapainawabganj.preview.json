@@ -74,15 +74,16 @@
         "max": 300
       },
       "media": {
-        "url": "/images/seed/chapainawabganj-khirsapat-mango.svg",
+        "url": "/images/photos/khirsapat-mango.webp",
         "alt": {
           "en": "Khirsapat & Fazli Mango craft or specialty from chapainawabganj",
           "bn": "খিরসাপাত ও ফজলি আম"
         },
-        "credit": "64 Places Editorial Team",
-        "license": "own",
-        "width": 1200,
-        "height": 900
+        "credit": "Faisal Akram from Dhaka, Bangladesh (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "width": 960,
+        "height": 720,
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mangoes_Gone_Ripe_(3579718218).jpg"
       },
       "updatedAt": "2026-12-15",
       "searchAliases": ["khirsapat", "fazli", "mango", "আম"]

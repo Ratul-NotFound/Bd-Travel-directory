@@ -153,15 +153,16 @@
       "unescoFlag": false,
       "media": [
         {
-          "url": "/images/seed/khulna-rupsha.svg",
+          "url": "/images/photos/rupsha-riverfront-bridge.webp",
           "alt": {
             "en": "Wide Rupsha estuary with river barges drifting past illuminated dusk spans",
             "bn": "গোধূলির আলোয় রূপসা নদী ও খানজাহান আলী সেতু"
           },
-          "credit": "64 Places Editorial Team",
-          "license": "own",
-          "width": 1600,
-          "height": 1067
+          "credit": "Tarif Ezaz (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "width": 1280,
+          "height": 720,
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rupsha_Bridge_12.jpg"
         }
       ],
       "updatedAt": "2026-12-15",
@@ -195,15 +196,16 @@
       "unescoFlag": false,
       "media": [
         {
-          "url": "/images/seed/khulna-dakshin-dihi.svg",
+          "url": "/images/photos/dakshin-dihi-tagore-house.webp",
           "alt": {
             "en": "Brick courtyard heritage house shaded by green trees at Dakshin Dihi",
             "bn": "সবুজ ছায়াঘেরা দক্ষিণডিহি রবীন্দ্র কমপ্লেক্স"
           },
-          "credit": "64 Places Editorial Team",
-          "license": "own",
-          "width": 1600,
-          "height": 1067
+          "credit": "Mir ripon (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "width": 1280,
+          "height": 720,
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rabindranath_Tagore%27s_house_at_Shilaidaha_bangladesh.jpg"
         }
       ],
       "updatedAt": "2026-12-15",
@@ -239,15 +241,16 @@
         }
       ],
       "media": {
-        "url": "/images/seed/khulna-chui-jhal.svg",
+        "url": "/images/photos/khulna-chui-jhal-beef.webp",
         "alt": {
           "en": "Rich spiced Khulna beef curry speckled with sliced aromatic chui jhal vine",
           "bn": "চুইঝালের টুকরা দিয়ে রান্না খুলনার বিখ্যাত মাংস"
         },
-        "credit": "64 Places Editorial Team",
-        "license": "own",
-        "width": 1200,
-        "height": 900
+        "credit": "Mohammed Tawsif Salam (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "width": 960,
+        "height": 720,
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beef_Curry_in_Bangladesh.jpg"
       },
       "updatedAt": "2026-12-15",
       "searchAliases": ["chui jhal", "chuknagar", "চুইঝাল", "abbas hotel"]
@@ -280,15 +283,16 @@
         }
       ],
       "media": {
-        "url": "/images/seed/khulna-golda-chingri.svg",
+        "url": "/images/photos/golda-chingri-malai.webp",
         "alt": {
           "en": "Whole freshwater giant prawn simmered in creamy golden coconut gravy",
           "bn": "নারিকেলের দুধে রান্না খুলনার গলদা চিংড়ি"
         },
-        "credit": "64 Places Editorial Team",
-        "license": "own",
-        "width": 1200,
-        "height": 900
+        "credit": "cyclonebill from Copenhagen, Denmark (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "width": 960,
+        "height": 720,
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gr%C3%B8ntsager_og_tigerrejer_i_r%C3%B8d_karry_(4477230448).jpg"
       },
       "updatedAt": "2026-12-15",
       "searchAliases": ["golda chingri", "prawn", "গলদা চিংড়ি"]
@@ -320,15 +324,16 @@
         "max": 2200
       },
       "media": {
-        "url": "/images/seed/khulna-honey.svg",
+        "url": "/images/photos/sundarbans-wild-honey.webp",
         "alt": {
           "en": "Amber glass jar of raw Sundarbans mangrove honey with wooden dipper",
           "bn": "কাচের জারে সুন্দরবনের খাঁটি প্রাকৃতিক মধু"
         },
-        "credit": "64 Places Editorial Team",
-        "license": "own",
-        "width": 1200,
-        "height": 900
+        "credit": "Scott Bauer, USDA ARS (Wikimedia Commons)",
+        "license": "cc0",
+        "width": 960,
+        "height": 720,
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Runny_hunny.jpg"
       },
       "updatedAt": "2026-12-15",
       "searchAliases": ["sundarbans honey", "mawali", "সুন্দরবনের মধু"]
@@ -554,6 +559,44 @@
       ],
       "updatedAt": "2026-12-15",
       "searchAliases": ["sundarbans 3 day"]
+    }
+  ],
+  "traditions": [
+    {
+      "slug": "bonbibi-sundarbans-folklore",
+      "districtSlug": "khulna",
+      "name": {
+        "en": "Bonbibi Folk Tradition of the Sundarbans",
+        "bn": "সুন্দরবনের বনবিবি লোকঐতিহ্য"
+      },
+      "description": {
+        "en": "Before entering the tidal mangrove creeks, woodcutters, fishermen, and honey collectors of both Muslim and Hindu communities recite verses honoring Bonbibi, the guardian spirit of the forest, performed in rural Bonbibir Pala folk theatre.",
+        "bn": "সুন্দরবনের খাঁড়িতে প্রবেশের আগে বাওয়ালি, জেলে ও মৌয়ালরা অরণ্যের রক্ষাকর্ত্রী বনবিবির স্মরণে ঐতিহ্যবাহী বনবিবির পালা ও পুঁথিপাঠের আয়োজন করেন।"
+      },
+      "seasonality": {
+        "en": "Performances peak in January–March (winter–spring)",
+        "bn": "জানুয়ারি থেকে মার্চ মাসে বনবিবির পালা বেশি অনুষ্ঠিত হয়"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["bonbibi", "sundarbans folklore", "pala gaan", "বনবিবি", "পালাগান"]
+    },
+    {
+      "slug": "mowali-honey-collector-season",
+      "districtSlug": "khulna",
+      "name": {
+        "en": "Mowali Wild Honey Harvesting Season",
+        "bn": "মৌয়ালদের মধু সংগ্রহ ঐতিহ্য"
+      },
+      "description": {
+        "en": "Each April, licensed teams of Mowali honey gatherers set sail into the Sundarbans in wooden country boats during the Khalisha flower bloom, harvesting golden wild mangrove honey using traditional smoke torches.",
+        "bn": "প্রতি বছর এপ্রিল মাসে খলিশা ফুল ফোটার মৌসুমে অনুমতিপ্রাপ্ত মৌয়াল দল নৌকা নিয়ে সুন্দরবনের গভীরে প্রাকৃতিক মধু সংগ্রহে যাত্রা করেন।"
+      },
+      "seasonality": {
+        "en": "April–May (Official Forest Department harvest window)",
+        "bn": "এপ্রিল–মে (বন বিভাগের নির্ধারিত মধু সংগ্রহ মৌসুম)"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["mowali", "honey collectors", "sundarbans honey", "মৌয়াল", "মধু সংগ্রহ"]
     }
   ]
 }
