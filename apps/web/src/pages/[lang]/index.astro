@@ -131,19 +131,15 @@ const copy = isBangla
           <div class="flex shrink-0 flex-wrap gap-3">
             <a
               href={localizedPath(lang, "/plan")}
-              data-magnetic
-              data-cursor="magnetic"
               class="touch-target rounded-full bg-white px-6 py-3 text-sm font-semibold text-[#14191D] no-underline shadow-sm transition-colors hover:bg-white/90"
             >
-              <span data-magnetic-inner>{copy.closingCta} →</span>
+              {copy.closingCta} →
             </a>
             <a
               href={localizedPath(lang, "/bangladesh-essentials")}
-              data-magnetic
-              data-cursor="magnetic"
               class="touch-target rounded-full border border-white/35 bg-white/10 px-5 py-3 text-sm font-semibold text-white no-underline backdrop-blur-sm transition-colors hover:bg-white/20"
             >
-              <span data-magnetic-inner>{copy.ctaEssentials}</span>
+              {copy.ctaEssentials}
             </a>
           </div>
         </div>

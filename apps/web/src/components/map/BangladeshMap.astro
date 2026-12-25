@@ -232,8 +232,6 @@ const routeArcs = dhakaShape
                   data-zoom-scale={stat.scale}
                   data-zoom-tx={stat.txPct}
                   data-zoom-ty={stat.tyPct}
-                  data-magnetic
-                  data-cursor="magnetic"
                   aria-pressed="false"
                   class="touch-target div-tab rounded-full border border-border-atlas px-3.5 text-xs font-semibold shadow-sm"
                 >
@@ -427,23 +425,6 @@ const routeArcs = dhakaShape
               style={`transform: translate3d(${defaultShape.centroid.x}px, ${defaultShape.centroid.y}px, 0);`}
             ></circle>
 
-            {
-              dhakaShape && (
-                <path
-                  data-live-route-arc
-                  d={`M ${dhakaShape.centroid.x} ${dhakaShape.centroid.y} Q ${(dhakaShape.centroid.x + defaultShape.centroid.x) / 2} ${(dhakaShape.centroid.y + defaultShape.centroid.y) / 2 - 26} ${defaultShape.centroid.x} ${defaultShape.centroid.y}`}
-                  fill="none"
-                  stroke="var(--accent-river)"
-                  stroke-width="2.6"
-                  stroke-linecap="round"
-                  stroke-dasharray="320"
-                  stroke-dashoffset="0"
-                  pointer-events="none"
-                  class="live-route-arc"
-                />
-              )
-            }
-
             <g pointer-events="none" class="bd-flagship-labels">
               {
                 flagshipLabels.map((shape) => {
@@ -541,8 +522,6 @@ const routeArcs = dhakaShape
 
           <a
             data-inspector-cta
-            data-magnetic
-            data-cursor="magnetic"
             href={localizedPath(lang, `/districts/${defaultShape.slug}`)}
             class="touch-target mt-1 w-full rounded-full bg-river px-5 py-3 text-sm font-semibold text-on-accent no-underline shadow-sm transition-colors hover:bg-river-hover"
           >
@@ -658,8 +637,6 @@ const routeArcs = dhakaShape
 
       const svgEl = this.querySelector<SVGElement>("[data-map-svg]");
       const activeRing = this.querySelector<SVGCircleElement>("[data-active-ring]");
-      const liveArcEl = this.querySelector<SVGPathElement>("[data-live-route-arc]");
-      const dhakaData = payload.dhaka;
       const tabs = Array.from(this.querySelectorAll<HTMLButtonElement>("[data-division-tab]"));
       const resetBtn = this.querySelector<HTMLButtonElement>("[data-reset-map]");
       const districtLinks = Array.from(this.querySelectorAll<Element>("[data-district-slug]"));
@@ -690,26 +667,6 @@ const routeArcs = dhakaShape
 
         if (activeRing) {
           activeRing.style.transform = `translate3d(${data.cx}px, ${data.cy}px, 0)`;
-        }
-
-        if (liveArcEl && dhakaData) {
-          if (slug === "dhaka") {
-            liveArcEl.style.opacity = "0";
-          } else {
-            const mx = (dhakaData.cx + data.cx) / 2;
-            const my = (dhakaData.cy + data.cy) / 2 - 26;
-            liveArcEl.setAttribute(
-              "d",
-              `M ${dhakaData.cx} ${dhakaData.cy} Q ${mx} ${my} ${data.cx} ${data.cy}`,
-            );
-            liveArcEl.style.opacity = "1";
-            liveArcEl.style.transition = "none";
-            liveArcEl.style.strokeDashoffset = "320";
-            void liveArcEl.getBoundingClientRect();
-            liveArcEl.style.transition =
-              "stroke-dashoffset 480ms cubic-bezier(0.16, 1, 0.3, 1), opacity 200ms ease";
-            liveArcEl.style.strokeDashoffset = "0";
-          }
         }
 
         if (imgEl && imgEl.getAttribute("src") !== data.heroUrl) {
@@ -803,18 +760,9 @@ const routeArcs = dhakaShape
         let rafId = 0;
         let tx = 0;
         let ty = 0;
-        let cx = 0;
-        let cy = 0;
         const paintTooltip = () => {
-          const dx = tx - cx;
-          const dy = ty - cy;
-          cx += dx * 0.28;
-          cy += dy * 0.28;
-          tooltipEl.style.transform = `translate3d(${cx.toFixed(1)}px, ${cy.toFixed(1)}px, 0)`;
-          rafId =
-            Math.abs(dx) > 0.2 || Math.abs(dy) > 0.2
-              ? window.requestAnimationFrame(paintTooltip)
-              : 0;
+          rafId = 0;
+          tooltipEl.style.transform = `translate3d(${tx}px, ${ty}px, 0)`;
         };
 
         const showTooltip = (slug: string, clientX: number, clientY: number) => {
@@ -823,27 +771,11 @@ const routeArcs = dhakaShape
             tooltipEl.hidden = true;
             return;
           }
-          tooltipEl.textContent = `${data.name} · ${data.distanceText}`;
-          const wasHidden = tooltipEl.hidden;
-          if (wasHidden) {
-            tooltipEl.hidden = false;
-          }
           const rect = viewportEl.getBoundingClientRect();
-          const tw = tooltipEl.offsetWidth || 215;
-          const nextX = Math.min(
-            Math.max(8, Math.round(clientX - rect.left - tw / 2)),
-            Math.max(8, Math.round(rect.width - tw - 10)),
-          );
-          const nextY = Math.min(
-            Math.max(8, Math.round(clientY - rect.top - 38)),
-            Math.max(8, Math.round(rect.height - 38)),
-          );
-          if (wasHidden) {
-            cx = nextX;
-            cy = nextY;
-          }
-          tx = nextX;
-          ty = nextY;
+          tx = Math.min(Math.max(8, Math.round(clientX - rect.left + 12)), Math.max(8, rect.width - 170));
+          ty = Math.min(Math.max(8, Math.round(clientY - rect.top - 34)), Math.max(8, rect.height - 36));
+          tooltipEl.textContent = `${data.name} · ${data.distanceText}`;
+          tooltipEl.hidden = false;
           if (!rafId) rafId = window.requestAnimationFrame(paintTooltip);
         };
 
