@@ -272,7 +272,7 @@ const routeArcs = dhakaShape
             data-map-tooltip
             hidden
             aria-hidden="true"
-            class="pointer-events-none absolute left-0 top-0 z-20 rounded-full bg-[#14191D]/92 px-3 py-1 text-xs font-semibold whitespace-nowrap text-white shadow-lg backdrop-blur-sm"
+            class="pointer-events-none absolute left-0 top-0 z-20 rounded-full bg-[#14191D]/95 px-3 py-1 text-xs font-semibold whitespace-nowrap text-white shadow-lg backdrop-blur-sm"
           ></div>
           <svg
             data-map-svg
@@ -765,21 +765,39 @@ const routeArcs = dhakaShape
           tooltipEl.style.transform = `translate3d(${tx}px, ${ty}px, 0)`;
         };
 
-        svgEl.addEventListener("pointermove", (event) => {
-          const target = event.target instanceof Element ? event.target.closest("[data-district-slug]") : null;
-          const slug = target?.getAttribute("data-district-slug");
-          const data = slug ? payload[slug] : undefined;
+        const showTooltip = (slug: string, clientX: number, clientY: number) => {
+          const data = payload[slug];
           if (!data) {
             tooltipEl.hidden = true;
             return;
           }
           const rect = viewportEl.getBoundingClientRect();
-          tx = Math.min(Math.max(8, Math.round(event.clientX - rect.left + 12)), Math.max(8, rect.width - 140));
-          ty = Math.min(Math.max(8, Math.round(event.clientY - rect.top - 34)), Math.max(8, rect.height - 36));
+          tx = Math.min(Math.max(8, Math.round(clientX - rect.left + 12)), Math.max(8, rect.width - 170));
+          ty = Math.min(Math.max(8, Math.round(clientY - rect.top - 34)), Math.max(8, rect.height - 36));
           tooltipEl.textContent = `${data.name} · ${data.distanceText}`;
           tooltipEl.hidden = false;
           if (!rafId) rafId = window.requestAnimationFrame(paintTooltip);
+        };
+
+        svgEl.addEventListener("pointermove", (event) => {
+          const target = event.target instanceof Element ? event.target.closest("[data-district-slug]") : null;
+          const slug = target?.getAttribute("data-district-slug");
+          if (!slug) {
+            tooltipEl.hidden = true;
+            return;
+          }
+          showTooltip(slug, event.clientX, event.clientY);
         });
+
+        for (const el of districtLinks) {
+          const slug = el.getAttribute("data-district-slug");
+          if (!slug || !el.closest("svg")) continue;
+          el.addEventListener("pointerenter", (event) => {
+            if (event instanceof PointerEvent) {
+              showTooltip(slug, event.clientX, event.clientY);
+            }
+          });
+        }
 
         svgEl.addEventListener("pointerleave", () => {
           if (rafId) {

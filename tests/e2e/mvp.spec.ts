@@ -63,7 +63,7 @@ async function enforceProductionHeaders(page: Page) {
       });
     } catch (error) {
       const message = error instanceof Error ? error.message : String(error);
-      if (/disposed|closed|aborted/i.test(message)) {
+      if (/disposed|closed|aborted|ended/i.test(message)) {
         return;
       }
       throw error;
