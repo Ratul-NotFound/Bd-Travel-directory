@@ -47,9 +47,287 @@
     "updatedAt": "2026-12-15",
     "searchAliases": ["chattogram", "chittagong", "চট্টগ্রাম", "mezban", "patenga"]
   },
-  "places": [],
-  "foods": [],
+  "places": [
+    {
+      "slug": "patenga-sea-beach",
+      "districtSlug": "chattogram",
+      "name": {
+        "en": "Patenga Sea Beach",
+        "bn": "পতেঙ্গা সমুদ্রসৈকত"
+      },
+      "category": "beach",
+      "coordinates": {
+        "lat": 22.3569,
+        "lng": 91.7832
+      },
+      "story": {
+        "en": "Breezy coastal promenade where the Karnaphuli River meets the Bay of Bengal, framed by anchored cargo vessels and golden sunsets.",
+        "bn": "কর্ণফুলী নদী ও বঙ্গোপসাগরের মোহনায় গড়ে ওঠা চট্টগ্রামের জনপ্রিয় উপকূলীয় সৈকত ও সূর্যাস্ত দর্শনের স্থান।"
+      },
+      "openingHours": {
+        "en": "Open 24h",
+        "bn": "২৪ ঘণ্টা খোলা"
+      },
+      "entryFeeBdt": {
+        "min": 0,
+        "max": 0
+      },
+      "bestMonths": [10, 11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/chattogram-hero.webp",
+          "alt": {
+            "en": "Sunset shoreline at Patenga Sea Beach in Chattogram",
+            "bn": "চট্টগ্রামের পতেঙ্গা সমুদ্রসৈকতের সূর্যাস্ত"
+          },
+          "credit": "Motiur Rahman Oni (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Patenga_Sea_Beach,_Chittagong_22.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["chattogram", "patenga sea beach", "patenga sea beach", "পতেঙ্গা সমুদ্রসৈকত"]
+    },
+    {
+      "slug": "foys-lake-chattogram",
+      "districtSlug": "chattogram",
+      "name": {
+        "en": "Foy's Lake & Batali Hill",
+        "bn": "ফয়েজ লেক ও বাটালি হিল"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 22.3719,
+        "lng": 91.7982
+      },
+      "story": {
+        "en": "Serene 1924 railway-built hill lake surrounded by tropical ridges, paired with panoramic city-and-port views from Batali Hill.",
+        "bn": "১৯২৪ সালে আসাম-বেঙ্গল রেলওয়ে নির্মিত পাহাড়ি হ্রদ ও শহরের সর্বোচ্চ বিন্দু বাটালি হিলের দৃশ্যপট।"
+      },
+      "openingHours": {
+        "en": "09:30–18:00 daily",
+        "bn": "প্রতিদিন সকাল ৯:৩০–সন্ধ্যা ৬:০০"
+      },
+      "entryFeeBdt": {
+        "min": 300,
+        "max": 600
+      },
+      "bestMonths": [10, 11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/chattogram-hero.webp",
+          "alt": {
+            "en": "Hills and port vista of Chattogram city",
+            "bn": "চট্টগ্রামের পাহাড়ি উপত্যকা ও প্রকৃতি"
+          },
+          "credit": "Motiur Rahman Oni (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Patenga_Sea_Beach,_Chittagong_22.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "chattogram",
+        "foys lake chattogram",
+        "foy's lake & batali hill",
+        "ফয়েজ লেক ও বাটালি হিল"
+      ]
+    }
+  ],
+  "foods": [
+    {
+      "slug": "chattogram-mezbani-kala-bhuna",
+      "districtSlug": "chattogram",
+      "name": {
+        "en": "Mezbani Beef & Kala Bhuna",
+        "bn": "চট্টগ্রামের ঐতিহ্যবাহী মেজবানি ও কালাভুনা"
+      },
+      "description": {
+        "en": "Chattogram's fiery spice-rich slow-braised beef feast served with white rice, chana dal, and nalli nihari.",
+        "bn": "চট্টগ্রামের ঐতিহ্যবাহী মেজবান উৎসবের মশলাদার গরুর মাংস, কালাভুনা ও চনার ডাল।"
+      },
+      "priceRangeBdt": {
+        "min": 280,
+        "max": 550
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Mezzan Haile Aaiyun / Haatkhola",
+            "bn": "মেজ্জান হাইলে আইয়ুন / হাটখোলা"
+          },
+          "area": {
+            "en": "GEC Circle & Nasirabad, Chattogram",
+            "bn": "জিইসি মোড় ও নাসিরাবাদ, চট্টগ্রাম"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/khulna-chui-jhal-beef.webp",
+        "alt": {
+          "en": "Rich spiced Mezbani and Kala Bhuna beef curry",
+          "bn": "চট্টগ্রামের মেজবানি গরুর মাংস ও কালাভুনা"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "chattogram",
+        "chattogram mezbani kala bhuna",
+        "mezbani beef & kala bhuna",
+        "চট্টগ্রামের ঐতিহ্যবাহী মেজবানি ও কালাভুনা"
+      ]
+    }
+  ],
   "products": [],
-  "routes": [],
-  "stays": []
+  "routes": [
+    {
+      "id": "dhaka-chattogram-train",
+      "districtSlug": "chattogram",
+      "origin": "dhaka",
+      "summaryMode": "train",
+      "easiestBadge": true,
+      "totalDistanceKm": 248,
+      "totalDurationMin": {
+        "min": 255,
+        "max": 345
+      },
+      "totalFareBdt": {
+        "min": 345,
+        "max": 1300
+      },
+      "tips": {
+        "en": "Also 45-minute domestic flights available daily to Shah Amanat Airport.",
+        "bn": "ঢাকা থেকে প্রতিদিন মাত্র ৪৫ মিনিটের অভ্যন্তরীণ ফ্লাইটও রয়েছে।"
+      },
+      "legs": [
+        {
+          "mode": "train",
+          "fromHub": {
+            "en": "Kamalapur Railway Station, Dhaka",
+            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+          },
+          "toHub": {
+            "en": "Chattogram Sites",
+            "bn": "চট্টগ্রাম দর্শনীয় স্থান"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 255,
+            "max": 345
+          },
+          "fareBdt": {
+            "min": 345,
+            "max": 1300
+          },
+          "note": {
+            "en": "Board Subarna Express, Sonar Bangla Express, or Cox's Bazar Express non-stop from Dhaka Kamalapur to Chattogram Station.",
+            "bn": "কমলাপুর থেকে সুবর্ণ, সোনার বাংলা বা পর্যটক এক্সপ্রেস ট্রেনে ৫ ঘণ্টায় সরাসরি চট্টগ্রাম স্টেশনে পৌঁছান।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["chattogram", "dhaka", "train", "dhaka to chattogram"]
+    }
+  ],
+  "stays": [
+    {
+      "id": "stay-chattogram-peninsula",
+      "name": {
+        "en": "The Peninsula Chittagong / Radisson Blu",
+        "bn": "দ্য পেনিনসুলা চিটাগাং / র‍্যাডিসন ব্লু"
+      },
+      "tier": "luxury",
+      "area": {
+        "en": "GEC Circle & Lalkhan Bazar, Chattogram",
+        "bn": "জিইসি মোড় ও লালখান বাজার"
+      },
+      "priceBandBdt": {
+        "min": 7000,
+        "max": 22000
+      },
+      "districtSlug": "chattogram",
+      "isSponsored": false,
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["chattogram", "the peninsula chittagong / radisson blu"]
+    },
+    {
+      "id": "stay-chattogram-mid",
+      "name": {
+        "en": "Hotel Agrabad / Asian SR Hotel",
+        "bn": "হোটেল আগ্রাবাদ / এশিয়ান এসআর হোটেল"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Agrabad & Station Road, Chattogram",
+        "bn": "আগ্রাবাদ ও স্টেশন রোড"
+      },
+      "priceBandBdt": {
+        "min": 2200,
+        "max": 6000
+      },
+      "districtSlug": "chattogram",
+      "isSponsored": false,
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["chattogram", "hotel agrabad / asian sr hotel"]
+    }
+  ],
+  "traditions": [
+    {
+      "slug": "chattogram-living-tradition",
+      "districtSlug": "chattogram",
+      "name": {
+        "en": "Mezban Hospitality & Jabbarer Boli Khela",
+        "bn": "মেজবান সংস্কৃতি ও জব্বারের বলীখেলা"
+      },
+      "description": {
+        "en": "Every April 25 since 1909, Laldighi Maidan hosts Jabbarer Boli Khela traditional wrestling alongside year-round Mezban community feasts.",
+        "bn": "১৯০৯ সাল থেকে প্রতি বৈশাখে লালদীঘি ময়দানে জব্বারের বলীখেলা এবং চট্টগ্রামের ঐতিহ্যবাহী মেজবান ভোজ আয়োজিত হয়।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "chattogram",
+        "mezban hospitality & jabbarer boli khela",
+        "মেজবান সংস্কৃতি ও জব্বারের বলীখেলা"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "slug": "chattogram-short-history",
+      "districtSlug": "chattogram",
+      "title": {
+        "en": "Porto Grande: Ancient Maritime Gateway of Bengal",
+        "bn": "পোর্তো গ্রান্ডে: বাংলার প্রাচীন সমুদ্রবন্দরের ইতিহাস"
+      },
+      "summary": {
+        "en": "Two millennia of Arab, Portuguese, Mughal, and British maritime trade along the Karnaphuli.",
+        "bn": "আরব, পর্তুগিজ ও মোগল আমলের ঐতিহাসিক সমুদ্রবন্দর চট্টগ্রামের দুই সহস্রাব্দের ইতিহাস।"
+      },
+      "body": {
+        "en": "Visited by Arab sailors from the 9th century and named 'Porto Grande' (Great Port) by 16th-century Portuguese merchants, Chattogram served as the maritime jewel of Bengal before becoming Bangladesh's commercial seaport.",
+        "bn": "নবম শতাব্দী থেকে আরব বণিকদের আগমন এবং ষোড়শ শতকে পর্তুগিজদের দেওয়া 'পোর্তো গ্রান্ডে' বা বৃহৎ বন্দর নাম থেকে চট্টগ্রাম বাংলার প্রধান সমুদ্রবন্দর হিসেবে বিকাশ লাভ করে।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "chattogram",
+        "chattogram history",
+        "porto grande: ancient maritime gateway of bengal",
+        "পোর্তো গ্রান্ডে: বাংলার প্রাচীন সমুদ্রবন্দরের ইতিহাস"
+      ]
+    }
+  ]
 }

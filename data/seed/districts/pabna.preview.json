@@ -47,9 +47,259 @@
     "updatedAt": "2026-12-15",
     "searchAliases": ["pabna", "পাবনা", "hardinge bridge"]
   },
-  "places": [],
-  "foods": [],
+  "places": [
+    {
+      "slug": "hardinge-bridge-paksey",
+      "districtSlug": "pabna",
+      "name": {
+        "en": "Hardinge Bridge & Lalon Shah Bridge (Paksey)",
+        "bn": "হার্ডিঞ্জ ব্রিজ ও লালন শাহ সেতু"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 24.0064,
+        "lng": 89.2372
+      },
+      "story": {
+        "en": "Iconic 1915 red steel railway truss bridge spanning the Padma at Paksey alongside the modern Lalon Shah Bridge.",
+        "bn": "১৯১৫ সালে নির্মিত ঐতিহাসিক লাল রঙের হার্ডিঞ্জ ব্রিজ ও পাশাপাশি অবস্থিত লালন শাহ সেতু।"
+      },
+      "openingHours": {
+        "en": "Open all day",
+        "bn": "সারা দিন খোলা"
+      },
+      "bestMonths": [11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/pabna-hero.webp",
+          "alt": {
+            "en": "Hardinge Bridge & Lalon Shah Bridge (Paksey)",
+            "bn": "হার্ডিঞ্জ ব্রিজ ও লালন শাহ সেতু"
+          },
+          "credit": "Shahriar Amin Fahim247 (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hardinge_Bridge_12.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "pabna",
+        "hardinge bridge paksey",
+        "hardinge bridge & lalon shah bridge (paksey)",
+        "হার্ডিঞ্জ ব্রিজ ও লালন শাহ সেতু"
+      ]
+    },
+    {
+      "slug": "jor-bangla-temple-pabna",
+      "districtSlug": "pabna",
+      "name": {
+        "en": "Jor Bangla Temple & Tarash Rajbari",
+        "bn": "জোড় বাংলা মন্দির ও তাড়াশ রাজবাড়ি"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 24.0204,
+        "lng": 89.2512
+      },
+      "story": {
+        "en": "18th-century twin-hut terracotta temple in Pabna town alongside the grand colonial gateway of Tarash Bhaban.",
+        "bn": "আঠারো শতকের টেরাকোটা নকশামণ্ডিত জোড় বাংলা মন্দির ও তাড়াশ জমিদার বাড়ি।"
+      },
+      "openingHours": {
+        "en": "08:00–17:00",
+        "bn": "সকাল ৮:০০–বিকাল ৫:০০"
+      },
+      "bestMonths": [11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/pabna-hero.webp",
+          "alt": {
+            "en": "Jor Bangla Temple & Tarash Rajbari",
+            "bn": "জোড় বাংলা মন্দির ও তাড়াশ রাজবাড়ি"
+          },
+          "credit": "Shahriar Amin Fahim247 (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hardinge_Bridge_12.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "pabna",
+        "jor bangla temple pabna",
+        "jor bangla temple & tarash rajbari",
+        "জোড় বাংলা মন্দির ও তাড়াশ রাজবাড়ি"
+      ]
+    }
+  ],
+  "foods": [
+    {
+      "slug": "pabna-ghee-sweets-chana",
+      "districtSlug": "pabna",
+      "name": {
+        "en": "Pabna Shahi Ghee & Chhana Sweets",
+        "bn": "পাবনার খাঁটি ঘি ও প্যারাডাইসের মিষ্টি"
+      },
+      "description": {
+        "en": "Aromatic dairy ghee from Bera–Santhia pastures and iconic sweetmeat platters in Pabna town.",
+        "bn": "বেড়া-সাঁথিয়ার খাঁটি গাওয়া ঘি এবং পাবনা শহরের বিখ্যাত প্যারাডাইসের মিষ্টান্ন।"
+      },
+      "priceRangeBdt": {
+        "min": 250,
+        "max": 850
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Pabna Heritage Kitchen",
+            "bn": "পাবনা ঐতিহ্যবাহী খাবার"
+          },
+          "area": {
+            "en": "Abdul Hamid Road & Bera",
+            "bn": "আবদুল হামিদ রোড ও বেড়া"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/naogaon-pera-sondesh.webp",
+        "alt": {
+          "en": "Pabna Shahi Ghee & Chhana Sweets",
+          "bn": "পাবনার খাঁটি ঘি ও প্যারাডাইসের মিষ্টি"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "pabna",
+        "pabna ghee sweets chana",
+        "pabna shahi ghee & chhana sweets",
+        "পাবনার খাঁটি ঘি ও প্যারাডাইসের মিষ্টি"
+      ]
+    }
+  ],
   "products": [],
-  "routes": [],
-  "stays": []
+  "routes": [
+    {
+      "id": "dhaka-pabna-bus",
+      "districtSlug": "pabna",
+      "origin": "dhaka",
+      "summaryMode": "bus",
+      "easiestBadge": true,
+      "totalDistanceKm": 158,
+      "totalDurationMin": {
+        "min": 230,
+        "max": 311
+      },
+      "totalFareBdt": {
+        "min": 450,
+        "max": 850
+      },
+      "tips": {
+        "en": "C Line and Pabna Express buses run via Jamuna Bridge, or take trains to Ishwardi.",
+        "bn": "সি-লাইন বাসে যমুনা সেতু হয়ে সাড়ে ৪ ঘণ্টায় পাবনা বা ট্রেনে ঈশ্বরদী যাওয়া যায়।"
+      },
+      "legs": [
+        {
+          "mode": "bus",
+          "fromHub": {
+            "en": "Gabtoli / Kalyanpur, Dhaka",
+            "bn": "গাবতলী / কল্যাণপুর, ঢাকা"
+          },
+          "toHub": {
+            "en": "Pabna Sadar",
+            "bn": "পাবনা সদর"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 230,
+            "max": 311
+          },
+          "fareBdt": {
+            "min": 450,
+            "max": 850
+          },
+          "note": {
+            "en": "C Line and Pabna Express buses run via Jamuna Bridge, or take trains to Ishwardi.",
+            "bn": "সি-লাইন বাসে যমুনা সেতু হয়ে সাড়ে ৪ ঘণ্টায় পাবনা বা ট্রেনে ঈশ্বরদী যাওয়া যায়।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["pabna", "dhaka", "bus", "dhaka to pabna"]
+    }
+  ],
+  "stays": [
+    {
+      "id": "stay-pabna-primary",
+      "districtSlug": "pabna",
+      "name": {
+        "en": "Ratnadweep Resort / Pabna Town Hotels",
+        "bn": "রত্নদ্বীপ রিসোর্ট, পাবনা"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Jalalpur & Abdul Hamid Road",
+        "bn": "জালালপুর ও সদর"
+      },
+      "priceBandBdt": {
+        "min": 2000,
+        "max": 8500
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["pabna", "ratnadweep resort / pabna town hotels"]
+    }
+  ],
+  "traditions": [
+    {
+      "slug": "pabna-living-tradition",
+      "districtSlug": "pabna",
+      "name": {
+        "en": "Dogachhi Handloom & Dairy Cooperative",
+        "bn": "দোগাছির তাঁত ও দুগ্ধ শিল্প"
+      },
+      "description": {
+        "en": "Pabna's centuries-old Jamdani-style cotton saree weaving and riverine dairy culture.",
+        "bn": "দোগাছি ও আতাইকুলার ঐতিহ্যবাহী তাঁতশিল্প এবং বাঘাবাড়ীর দুগ্ধ ঐতিহ্য।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["pabna", "dogachhi handloom & dairy cooperative", "দোগাছির তাঁত ও দুগ্ধ শিল্প"]
+    }
+  ],
+  "stories": [
+    {
+      "slug": "pabna-short-history",
+      "districtSlug": "pabna",
+      "title": {
+        "en": "Paksey Railway Bridge & Suchitra Sen's Childhood Home",
+        "bn": "পাকশী হার্ডিঞ্জ ব্রিজ ও সুচিত্রা সেনের পাবনা"
+      },
+      "summary": {
+        "en": "Engineering marvel of 1915 and cultural home of Bengal cinema's icon.",
+        "bn": "১৯১৫ সালের প্রকৌশল বিস্ময় ও মহানায়িকা সুচিত্রা সেনের স্মৃতি।"
+      },
+      "body": {
+        "en": "Spanning the Padma since 1915, Hardinge Bridge survived war and floods, while Pabna town preserves the childhood home of legendary actress Suchitra Sen.",
+        "bn": "১৯১৫ সালে নির্মিত হার্ডিঞ্জ ব্রিজ এবং পাবনা শহরে মহানায়িকা সুচিত্রা সেনের পৈতৃক বাড়ি আজও দর্শনার্থীদের আকর্ষণ করে।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "pabna",
+        "pabna history",
+        "paksey railway bridge & suchitra sen's childhood home",
+        "পাকশী হার্ডিঞ্জ ব্রিজ ও সুচিত্রা সেনের পাবনা"
+      ]
+    }
+  ]
 }

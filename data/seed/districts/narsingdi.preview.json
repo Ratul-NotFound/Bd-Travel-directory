@@ -47,9 +47,263 @@
     "updatedAt": "2026-12-15",
     "searchAliases": ["narsingdi", "নরসিংদী", "wari bateshwar", "baburhat"]
   },
-  "places": [],
-  "foods": [],
+  "places": [
+    {
+      "slug": "wari-bateshwar-archaeological-site",
+      "districtSlug": "narsingdi",
+      "name": {
+        "en": "Wari-Bateshwar Archaeological Site",
+        "bn": "উয়ারী-বটেশ্বর প্রত্নতাত্ত্বিক নিদর্শন"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 23.9322,
+        "lng": 90.7154
+      },
+      "story": {
+        "en": "2,500-year-old riverine fort city in Belabo revealing silver punch-marked coins, semi-precious beads, and Mauryan trade links.",
+        "bn": "বেলাবোতে অবস্থিত আড়াই হাজার বছরের প্রাচীন দুর্গনগরী—যেখানে ছাপাঙ্কিত রৌপ্যমুদ্রা ও প্রাচীন বাণিজ্য নিদর্শন মিলেছে।"
+      },
+      "openingHours": {
+        "en": "09:00–17:00",
+        "bn": "সকাল ৯:০০–বিকাল ৫:০০"
+      },
+      "bestMonths": [11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/narsingdi-hero.webp",
+          "alt": {
+            "en": "Wari-Bateshwar Archaeological Site",
+            "bn": "উয়ারী-বটেশ্বর প্রত্নতাত্ত্বিক নিদর্শন"
+          },
+          "credit": "W. H. Allen and Co. (Wikimedia Commons)",
+          "license": "cc0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pope1880BengalPres2.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "narsingdi",
+        "wari bateshwar archaeological site",
+        "wari-bateshwar archaeological site",
+        "উয়ারী-বটেশ্বর প্রত্নতাত্ত্বিক নিদর্শন"
+      ]
+    },
+    {
+      "slug": "parulia-shahi-mosque-meghna",
+      "districtSlug": "narsingdi",
+      "name": {
+        "en": "Parulia Shahi Mosque & Dream Holiday Park",
+        "bn": "পারুলিয়া শাহী মসজিদ ও ড্রিম হলিডে পার্ক"
+      },
+      "category": "religious",
+      "coordinates": {
+        "lat": 23.9462,
+        "lng": 90.7294
+      },
+      "story": {
+        "en": "1714 three-domed Mughal mosque in Palash alongside family attractions and Meghna riverfront views.",
+        "bn": "পলাশে ১৭১৪ সালে নির্মিত তিন গম্বুজবিশিষ্ট পারুলিয়া শাহী মসজিদ ও ড্রিম হলিডে পার্ক।"
+      },
+      "openingHours": {
+        "en": "09:00–18:00",
+        "bn": "সকাল ৯:০০–সন্ধ্যা ৬:০০"
+      },
+      "bestMonths": [11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/narsingdi-hero.webp",
+          "alt": {
+            "en": "Parulia Shahi Mosque & Dream Holiday Park",
+            "bn": "পারুলিয়া শাহী মসজিদ ও ড্রিম হলিডে পার্ক"
+          },
+          "credit": "W. H. Allen and Co. (Wikimedia Commons)",
+          "license": "cc0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pope1880BengalPres2.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "narsingdi",
+        "parulia shahi mosque meghna",
+        "parulia shahi mosque & dream holiday park",
+        "পারুলিয়া শাহী মসজিদ ও ড্রিম হলিডে পার্ক"
+      ]
+    }
+  ],
+  "foods": [
+    {
+      "slug": "narsingdi-lotkon-sweets",
+      "districtSlug": "narsingdi",
+      "name": {
+        "en": "Shibpur Lotkon (Burmese Grape) & Narsingdi Sweets",
+        "bn": "শিবপুরের লটকন ও মিষ্টি"
+      },
+      "description": {
+        "en": "Sweet summer lotkon orchards of Shibpur and fresh chhana sweets in Madhabdi Bazaar.",
+        "bn": "শিবপুরের রসালো লটকন এবং মাধবদী বাজারের টাটকা ছানার মিষ্টি।"
+      },
+      "priceRangeBdt": {
+        "min": 120,
+        "max": 300
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Narsingdi Heritage Kitchen",
+            "bn": "নরসিংদী ঐতিহ্যবাহী খাবার"
+          },
+          "area": {
+            "en": "Shibpur & Madhabdi",
+            "bn": "শিবপুর ও মাধবদী"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/barishal-amra-guava-snacks.webp",
+        "alt": {
+          "en": "Shibpur Lotkon (Burmese Grape) & Narsingdi Sweets",
+          "bn": "শিবপুরের লটকন ও মিষ্টি"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "narsingdi",
+        "narsingdi lotkon sweets",
+        "shibpur lotkon (burmese grape) & narsingdi sweets",
+        "শিবপুরের লটকন ও মিষ্টি"
+      ]
+    }
+  ],
   "products": [],
-  "routes": [],
-  "stays": []
+  "routes": [
+    {
+      "id": "dhaka-narsingdi-bus",
+      "districtSlug": "narsingdi",
+      "origin": "dhaka",
+      "summaryMode": "bus",
+      "easiestBadge": true,
+      "totalDistanceKm": 54,
+      "totalDurationMin": {
+        "min": 81,
+        "max": 109
+      },
+      "totalFareBdt": {
+        "min": 120,
+        "max": 200
+      },
+      "tips": {
+        "en": "Sylhet-highway buses and Chattogram commuter trains stop at Narsingdi.",
+        "bn": "সিলেট মহাসড়কের বাস বা কমিউটার ট্রেনে দেড় ঘণ্টায় নরসিংদী পৌঁছানো যায়।"
+      },
+      "legs": [
+        {
+          "mode": "bus",
+          "fromHub": {
+            "en": "Sayedabad / Gulistan, Dhaka",
+            "bn": "সায়েদাবাদ / গুলিস্তান, ঢাকা"
+          },
+          "toHub": {
+            "en": "Narsingdi Sadar",
+            "bn": "নরসিংদী সদর"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 81,
+            "max": 109
+          },
+          "fareBdt": {
+            "min": 120,
+            "max": 200
+          },
+          "note": {
+            "en": "Sylhet-highway buses and Chattogram commuter trains stop at Narsingdi.",
+            "bn": "সিলেট মহাসড়কের বাস বা কমিউটার ট্রেনে দেড় ঘণ্টায় নরসিংদী পৌঁছানো যায়।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["narsingdi", "dhaka", "bus", "dhaka to narsingdi"]
+    }
+  ],
+  "stays": [
+    {
+      "id": "stay-narsingdi-primary",
+      "districtSlug": "narsingdi",
+      "name": {
+        "en": "Dream Holiday Resort / Narsingdi Town",
+        "bn": "ড্রিম হলিডে রিসোর্ট / নরসিংদী"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Panchdona & Narsingdi Sadar",
+        "bn": "পাঁচদোনা ও নরসিংদী সদর"
+      },
+      "priceBandBdt": {
+        "min": 2000,
+        "max": 6500
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["narsingdi", "dream holiday resort / narsingdi town"]
+    }
+  ],
+  "traditions": [
+    {
+      "slug": "narsingdi-living-tradition",
+      "districtSlug": "narsingdi",
+      "name": {
+        "en": "Baburhat & Madhabdi Handloom Weaving",
+        "bn": "বাবুরহাট ও মাধবদীর তাঁতশিল্প"
+      },
+      "description": {
+        "en": "One of South Asia's largest traditional lungi and cotton handloom hubs.",
+        "bn": "দক্ষিণ এশিয়ার অন্যতম বৃহৎ দেশীয় কাপড় ও লুঙ্গির হাট বাবুরহাটের তাঁতশিল্প।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "narsingdi",
+        "baburhat & madhabdi handloom weaving",
+        "বাবুরহাট ও মাধবদীর তাঁতশিল্প"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "slug": "narsingdi-short-history",
+      "districtSlug": "narsingdi",
+      "title": {
+        "en": "2,500 Years of Trade at Wari-Bateshwar",
+        "bn": "আড়াই হাজার বছরের প্রাচীন নগরী উয়ারী-বটেশ্বর"
+      },
+      "summary": {
+        "en": "Prehistoric & Mauryan river port linking Bengal to the Mediterranean.",
+        "bn": "মৌর্য আমলের বাণিজ্যবন্দর ও প্রাচীন সভ্যতার নিদর্শন।"
+      },
+      "body": {
+        "en": "Excavations at Wari-Bateshwar uncovered a 450 BCE fortified urban center connected to ancient Roman and Southeast Asian maritime bead routes.",
+        "bn": "উয়ারী-বটেশ্বর খননে খ্রিস্টপূর্ব ৪৫০ অব্দের প্রাচীন নগরসভ্যতা ও আন্তর্জাতিক বাণিজ্য পথের প্রমাণ পাওয়া গেছে।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "narsingdi",
+        "narsingdi history",
+        "2,500 years of trade at wari-bateshwar",
+        "আড়াই হাজার বছরের প্রাচীন নগরী উয়ারী-বটেশ্বর"
+      ]
+    }
+  ]
 }

@@ -47,9 +47,263 @@
     "updatedAt": "2026-12-15",
     "searchAliases": ["sirajganj", "সিরাজগঞ্জ", "shahjadpur", "jamuna"]
   },
-  "places": [],
-  "foods": [],
+  "places": [
+    {
+      "slug": "rabindra-kachari-bari-shahjadpur",
+      "districtSlug": "sirajganj",
+      "name": {
+        "en": "Rabindra Kachari Bari (Shahjadpur)",
+        "bn": "রবীন্দ্র কাছারিবাড়ি (শাহজাদপুর)"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 24.4534,
+        "lng": 89.7007
+      },
+      "story": {
+        "en": "Tagore family estate where Rabindranath Tagore wrote Chitra, Sonar Tori poems, and Postmaster while managing zamindari affairs.",
+        "bn": "শাহজাদপুরে অবস্থিত রবীন্দ্রনাথ ঠাকুরের স্মৃতিবিজড়িত কাছারিবাড়ি—যেখানে তিনি 'পোস্টমাস্টার' ও বহু কবিতা রচনা করেন।"
+      },
+      "openingHours": {
+        "en": "09:00–17:00 (Closed Sun)",
+        "bn": "সকাল ৯:০০–বিকাল ৫:০০ (রবিবার বন্ধ)"
+      },
+      "bestMonths": [10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/sirajganj-hero.webp",
+          "alt": {
+            "en": "Rabindra Kachari Bari (Shahjadpur)",
+            "bn": "রবীন্দ্র কাছারিবাড়ি (শাহজাদপুর)"
+          },
+          "credit": "Rohul Amin Khan (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%AC%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A7%E0%A7%81_%E0%A6%B8%E0%A7%87%E0%A6%A4%E0%A7%816.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "sirajganj",
+        "rabindra kachari bari shahjadpur",
+        "rabindra kachari bari (shahjadpur)",
+        "রবীন্দ্র কাছারিবাড়ি (শাহজাদপুর)"
+      ]
+    },
+    {
+      "slug": "jamuna-bridge-eco-park-navaratna",
+      "districtSlug": "sirajganj",
+      "name": {
+        "en": "Jamuna Bridge Eco Park & Hatikumrul Navaratna Temple",
+        "bn": "যমুনা সেতু ইকো পার্ক ও হাটিকুমরুল নবরত্ন মন্দির"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 24.4674,
+        "lng": 89.7147
+      },
+      "story": {
+        "en": "Nine-spired 18th-century terracotta temple in Ullapara alongside Jamuna River viewpoints and Crossbar embankments.",
+        "bn": "উল্লাপাড়ার অষ্টাদশ শতকের নবরত্ন মন্দির এবং যমুনার তীরে ইকো পার্ক ও চায়না বাঁধ।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30",
+        "bn": "সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/sirajganj-hero.webp",
+          "alt": {
+            "en": "Jamuna Bridge Eco Park & Hatikumrul Navaratna Temple",
+            "bn": "যমুনা সেতু ইকো পার্ক ও হাটিকুমরুল নবরত্ন মন্দির"
+          },
+          "credit": "Rohul Amin Khan (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%AC%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A7%E0%A7%81_%E0%A6%B8%E0%A7%87%E0%A6%A4%E0%A7%816.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "sirajganj",
+        "jamuna bridge eco park navaratna",
+        "jamuna bridge eco park & hatikumrul navaratna temple",
+        "যমুনা সেতু ইকো পার্ক ও হাটিকুমরুল নবরত্ন মন্দির"
+      ]
+    }
+  ],
+  "foods": [
+    {
+      "slug": "sirajganj-doi-shanir-ghee",
+      "districtSlug": "sirajganj",
+      "name": {
+        "en": "Shahjadpur Ghee, Chhana & Baghabari Curd",
+        "bn": "বাঘাবাড়ীর ঘি, ছানা ও দই"
+      },
+      "description": {
+        "en": "Pure Baghabari dairy ghee, fresh milk sweets, and traditional Sirajganj rice-flour pitha.",
+        "bn": "বাঘাবাড়ীর খাঁটি গাওয়া ঘি, ছানার মিষ্টি ও সিরাজগঞ্জের ঐতিহ্যবাহী দই।"
+      },
+      "priceRangeBdt": {
+        "min": 250,
+        "max": 800
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Sirajganj Heritage Kitchen",
+            "bn": "সিরাজগঞ্জ ঐতিহ্যবাহী খাবার"
+          },
+          "area": {
+            "en": "Shahjadpur & Sirajganj Bazar",
+            "bn": "শাহজাদপুর ও সিরাজগঞ্জ বাজার"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/bogurar-doi-gi.webp",
+        "alt": {
+          "en": "Shahjadpur Ghee, Chhana & Baghabari Curd",
+          "bn": "বাঘাবাড়ীর ঘি, ছানা ও দই"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "sirajganj",
+        "sirajganj doi shanir ghee",
+        "shahjadpur ghee, chhana & baghabari curd",
+        "বাঘাবাড়ীর ঘি, ছানা ও দই"
+      ]
+    }
+  ],
   "products": [],
-  "routes": [],
-  "stays": []
+  "routes": [
+    {
+      "id": "dhaka-sirajganj-bus",
+      "districtSlug": "sirajganj",
+      "origin": "dhaka",
+      "summaryMode": "bus",
+      "easiestBadge": true,
+      "totalDistanceKm": 135,
+      "totalDurationMin": {
+        "min": 153,
+        "max": 207
+      },
+      "totalFareBdt": {
+        "min": 350,
+        "max": 600
+      },
+      "tips": {
+        "en": "SI Enterprise and Abhi buses cross Jamuna Bridge in ~3 hours.",
+        "bn": "মহাখালী থেকে যমুনা সেতু হয়ে ৩ ঘণ্টায় সিরাজগঞ্জ বা শাহজাদপুর যাওয়া যায়।"
+      },
+      "legs": [
+        {
+          "mode": "bus",
+          "fromHub": {
+            "en": "Mohakhali / Gabtoli, Dhaka",
+            "bn": "মহাখালী / গাবতলী, ঢাকা"
+          },
+          "toHub": {
+            "en": "Sirajganj Sadar",
+            "bn": "সিরাজগঞ্জ সদর"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 153,
+            "max": 207
+          },
+          "fareBdt": {
+            "min": 350,
+            "max": 600
+          },
+          "note": {
+            "en": "SI Enterprise and Abhi buses cross Jamuna Bridge in ~3 hours.",
+            "bn": "মহাখালী থেকে যমুনা সেতু হয়ে ৩ ঘণ্টায় সিরাজগঞ্জ বা শাহজাদপুর যাওয়া যায়।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["sirajganj", "dhaka", "bus", "dhaka to sirajganj"]
+    }
+  ],
+  "stays": [
+    {
+      "id": "stay-sirajganj-primary",
+      "districtSlug": "sirajganj",
+      "name": {
+        "en": "Jamuna Resort / Hotel Alisha Sirajganj",
+        "bn": "যমুনা রিসোর্ট / হোটেল আলিশা"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Jamuna Bridge West & Sadar",
+        "bn": "যমুনা সেতুর পশ্চিম পাড় ও সদর"
+      },
+      "priceBandBdt": {
+        "min": 1500,
+        "max": 7500
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["sirajganj", "jamuna resort / hotel alisha sirajganj"]
+    }
+  ],
+  "traditions": [
+    {
+      "slug": "sirajganj-living-tradition",
+      "districtSlug": "sirajganj",
+      "name": {
+        "en": "Belkuchi & Enayetpur Tant Weaving",
+        "bn": "বেলকুচি ও এনায়েতপুরের তাঁতশিল্প"
+      },
+      "description": {
+        "en": "Famous powerloom and handloom jamdani-cotton sarees woven along the Jamuna banks.",
+        "bn": "বেলকুচি ও এনায়েতপুরের শতবর্ষী তাঁতশিল্প ও শাড়ি বুনন।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "sirajganj",
+        "belkuchi & enayetpur tant weaving",
+        "বেলকুচি ও এনায়েতপুরের তাঁতশিল্প"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "slug": "sirajganj-short-history",
+      "districtSlug": "sirajganj",
+      "title": {
+        "en": "Tagore on the Padma–Jamuna & Weaver Towns",
+        "bn": "শাহজাদপুরে রবীন্দ্রনাথ ও তাঁতশিল্পের সিরাজগঞ্জ"
+      },
+      "summary": {
+        "en": "Where Tagore's river boat anchored and Bengal's handlooms hummed.",
+        "bn": "রবীন্দ্রনাথের পদ্মা-যমুনা ভ্রমণ ও তাঁত ঐতিহ্য।"
+      },
+      "body": {
+        "en": "Visiting Shahjadpur in the 1890s, Rabindranath Tagore drew inspiration from rural life for his short stories, while Belkuchi and Ullapara grew into northern Bengal's handloom heartland.",
+        "bn": "১৮৯০-এর দশকে শাহজাদপুর কাছারিবাড়িতে অবস্থানকালে রবীন্দ্রনাথ গ্রামবাংলার জীবন নিয়ে বহু কালজয়ী গল্প রচনা করেন।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "sirajganj",
+        "sirajganj history",
+        "tagore on the padma–jamuna & weaver towns",
+        "শাহজাদপুরে রবীন্দ্রনাথ ও তাঁতশিল্পের সিরাজগঞ্জ"
+      ]
+    }
+  ]
 }

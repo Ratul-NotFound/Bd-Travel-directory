@@ -47,9 +47,263 @@
     "updatedAt": "2026-12-15",
     "searchAliases": ["magura", "মাগুরা", "sitaram"]
   },
-  "places": [],
-  "foods": [],
+  "places": [
+    {
+      "slug": "raja-sitaram-roy-palace",
+      "districtSlug": "magura",
+      "name": {
+        "en": "Raja Sitaram Roy's Palace (Muhammadpur)",
+        "bn": "রাজা সীতারাম রায়ের প্রাসাদ (মহম্মদপুর)"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 23.4873,
+        "lng": 89.4199
+      },
+      "story": {
+        "en": "17th-century fortified palace complex, Dolmancha, and brick temples built by Raja Sitaram Roy in Muhammadpur.",
+        "bn": "মহম্মদপুরে ১৭শ শতকের রাজা সীতারাম রায়ের দুর্গ-প্রাসাদ, দোলমঞ্চ ও দশভুজা মন্দির।"
+      },
+      "openingHours": {
+        "en": "08:00–17:00",
+        "bn": "সকাল ৮:০০–বিকাল ৫:০০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/magura-hero.webp",
+          "alt": {
+            "en": "Raja Sitaram Roy's Palace (Muhammadpur)",
+            "bn": "রাজা সীতারাম রায়ের প্রাসাদ (মহম্মদপুর)"
+          },
+          "credit": "মোঃ সাকিবুল হাসান (Wikimedia Commons)",
+          "license": "cc0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gorai_Bridge_34.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "magura",
+        "raja sitaram roy palace",
+        "raja sitaram roy's palace (muhammadpur)",
+        "রাজা সীতারাম রায়ের প্রাসাদ (মহম্মদপুর)"
+      ]
+    },
+    {
+      "slug": "nobogonga-riverfront-kazi-kader",
+      "districtSlug": "magura",
+      "name": {
+        "en": "Nabaganga Riverfront & Siddheshwari Math",
+        "bn": "নবগঙ্গা নদীর তীর ও সিদ্ধেশ্বরী মঠ"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 23.5013,
+        "lng": 89.4339
+      },
+      "story": {
+        "en": "Quiet riverside ghats on the Nabaganga and the historic Siddheshwari temple spire in Atharakhada.",
+        "bn": "নবগঙ্গা নদীর শান্ত ঘাট ও আঠারোখাদার প্রাচীন সিদ্ধেশ্বরী মঠ।"
+      },
+      "openingHours": {
+        "en": "Open all day",
+        "bn": "সারা দিন খোলা"
+      },
+      "bestMonths": [10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/magura-hero.webp",
+          "alt": {
+            "en": "Nabaganga Riverfront & Siddheshwari Math",
+            "bn": "নবগঙ্গা নদীর তীর ও সিদ্ধেশ্বরী মঠ"
+          },
+          "credit": "মোঃ সাকিবুল হাসান (Wikimedia Commons)",
+          "license": "cc0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gorai_Bridge_34.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "magura",
+        "nobogonga riverfront kazi kader",
+        "nabaganga riverfront & siddheshwari math",
+        "নবগঙ্গা নদীর তীর ও সিদ্ধেশ্বরী মঠ"
+      ]
+    }
+  ],
+  "foods": [
+    {
+      "slug": "magura-nabaganga-chhena-pitha",
+      "districtSlug": "magura",
+      "name": {
+        "en": "Magura Rosmalai & Nabaganga River Fish",
+        "bn": "মাগুরার রসমালাই ও নবগঙ্গার মাছ"
+      },
+      "description": {
+        "en": "Thick milk-cream rosmalai and seasonal hilsa-ruhi fish dishes in Dhaka Road eateries.",
+        "bn": "মাগুরা শহরের খাঁটি দুধের রসমালাই ও নবগঙ্গা নদীর তাজা মাছ।"
+      },
+      "priceRangeBdt": {
+        "min": 150,
+        "max": 380
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Magura Heritage Kitchen",
+            "bn": "মাগুরা ঐতিহ্যবাহী খাবার"
+          },
+          "area": {
+            "en": "Vaina More & Chourangi",
+            "bn": "ভায়না মোড় ও চৌরঙ্গী"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/cumilla-rasmalai.webp",
+        "alt": {
+          "en": "Magura Rosmalai & Nabaganga River Fish",
+          "bn": "মাগুরার রসমালাই ও নবগঙ্গার মাছ"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "magura",
+        "magura nabaganga chhena pitha",
+        "magura rosmalai & nabaganga river fish",
+        "মাগুরার রসমালাই ও নবগঙ্গার মাছ"
+      ]
+    }
+  ],
   "products": [],
-  "routes": [],
-  "stays": []
+  "routes": [
+    {
+      "id": "dhaka-magura-bus",
+      "districtSlug": "magura",
+      "origin": "dhaka",
+      "summaryMode": "bus",
+      "easiestBadge": true,
+      "totalDistanceKm": 156,
+      "totalDurationMin": {
+        "min": 179,
+        "max": 241
+      },
+      "totalFareBdt": {
+        "min": 450,
+        "max": 750
+      },
+      "tips": {
+        "en": "Padma Bridge coaches via Faridpur reach Magura in ~3.5 hours.",
+        "bn": "পদ্মা সেতু দিয়ে ফরিদপুর হয়ে সাড়ে ৩ ঘণ্টায় মাগুরা যাওয়া যায়।"
+      },
+      "legs": [
+        {
+          "mode": "bus",
+          "fromHub": {
+            "en": "Gabtoli / Sayedabad, Dhaka",
+            "bn": "গাবতলী / সায়েদাবাদ, ঢাকা"
+          },
+          "toHub": {
+            "en": "Magura Sadar",
+            "bn": "মাগুরা সদর"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 179,
+            "max": 241
+          },
+          "fareBdt": {
+            "min": 450,
+            "max": 750
+          },
+          "note": {
+            "en": "Padma Bridge coaches via Faridpur reach Magura in ~3.5 hours.",
+            "bn": "পদ্মা সেতু দিয়ে ফরিদপুর হয়ে সাড়ে ৩ ঘণ্টায় মাগুরা যাওয়া যায়।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["magura", "dhaka", "bus", "dhaka to magura"]
+    }
+  ],
+  "stays": [
+    {
+      "id": "stay-magura-primary",
+      "districtSlug": "magura",
+      "name": {
+        "en": "Hotel Chhayabithi / Magura Circuit House Area",
+        "bn": "হোটেল ছায়াবীথি, মাগুরা"
+      },
+      "tier": "budget",
+      "area": {
+        "en": "Vaina More, Magura",
+        "bn": "ভায়না মোড়, মাগুরা"
+      },
+      "priceBandBdt": {
+        "min": 1000,
+        "max": 2800
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["magura", "hotel chhayabithi / magura circuit house area"]
+    }
+  ],
+  "traditions": [
+    {
+      "slug": "magura-living-tradition",
+      "districtSlug": "magura",
+      "name": {
+        "en": "Katyayani Puja & Rural Jatragan",
+        "bn": "মাগুরার ঐতিহ্যবাহী কাত্যায়নী পূজা"
+      },
+      "description": {
+        "en": "Grand autumn Katyayani festival celebrated across Magura with illuminated pandals and fairs.",
+        "bn": "শরতে মাগুরায় দেশবিখ্যাত ঐতিহ্যবাহী কাত্যায়নী পূজা ও মেলা অনুষ্ঠিত হয়।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "magura",
+        "katyayani puja & rural jatragan",
+        "মাগুরার ঐতিহ্যবাহী কাত্যায়নী পূজা"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "slug": "magura-short-history",
+      "districtSlug": "magura",
+      "title": {
+        "en": "Raja Sitaram Roy & Poet Farrukh Ahmad's Homeland",
+        "bn": "রাজা সীতারাম রায় ও কবি ফররুখ আহমদের মাগুরা"
+      },
+      "summary": {
+        "en": "17th-century independent principality of Bhushna.",
+        "bn": "১৭শ শতকের ভূষণা রাজ্য ও সাহিত্য ঐতিহ্য।"
+      },
+      "body": {
+        "en": "In the late 1600s, Raja Sitaram Roy built a fortified capital at Muhammadpur before Nawab Murshid Quli Khan's forces ended his rule; centuries later Magura birthed poet Farrukh Ahmad.",
+        "bn": "১৭শ শতকের শেষভাগে রাজা সীতারাম রায় মহম্মদপুরে শক্তিশালী রাজধানী গড়ে তুলেছিলেন; পরবর্তীকালে এ মাটিতে জন্ম নেন কবি ফররুখ আহমদ।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "magura",
+        "magura history",
+        "raja sitaram roy & poet farrukh ahmad's homeland",
+        "রাজা সীতারাম রায় ও কবি ফররুখ আহমদের মাগুরা"
+      ]
+    }
+  ]
 }

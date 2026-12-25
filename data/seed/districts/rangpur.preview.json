@@ -47,8 +47,153 @@
     "updatedAt": "2026-12-15",
     "searchAliases": ["rangpur", "রংপুর", "tajhat", "shataranji", "haribhanga"]
   },
-  "places": [],
-  "foods": [],
+  "places": [
+    {
+      "slug": "tajhat-palace",
+      "districtSlug": "rangpur",
+      "name": {
+        "en": "Tajhat Zamindar Palace & Museum",
+        "bn": "তাজহাট জমিদার বাড়ী ও জাদুঘর"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 25.7439,
+        "lng": 89.2752
+      },
+      "story": {
+        "en": "Opulent early-20th-century white-and-terracotta Indo-Saracenic palace featuring a sweeping Italian marble staircase and regional museum.",
+        "bn": "বিংশ শতকের শুরুতে নির্মিত মার্বেল পাথরের সিঁড়ি ও গম্বুজবিশিষ্ট দৃষ্টিনন্দন তাজহাট রাজবাড়ী ও প্রত্নতাত্ত্বিক জাদুঘর।"
+      },
+      "openingHours": {
+        "en": "09:00–17:00 (closed Sunday)",
+        "bn": "সকাল ৯:০০–বিকাল ৫:০০ (রবিবার বন্ধ)"
+      },
+      "entryFeeBdt": {
+        "min": 20,
+        "max": 200
+      },
+      "bestMonths": [6, 7, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/rangpur-hero.webp",
+          "alt": {
+            "en": "Grand facade of Tajhat Palace in Rangpur",
+            "bn": "রংপুরের ঐতিহাসিক তাজহাট জমিদার বাড়ী"
+          },
+          "credit": "Cerium4B (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tajhat_Palace_Rangpur_city.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "rangpur",
+        "tajhat palace",
+        "tajhat zamindar palace & museum",
+        "তাজহাট জমিদার বাড়ী ও জাদুঘর"
+      ]
+    },
+    {
+      "slug": "begum-rokeya-memorial",
+      "districtSlug": "rangpur",
+      "name": {
+        "en": "Carmichael College & Pairaband Rokeya Memorial",
+        "bn": "কারমাইকেল কলেজ ও বেগম রোকেয়া স্মৃতিকেন্দ্র"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 25.7589,
+        "lng": 89.2902
+      },
+      "story": {
+        "en": "1916 heritage university campus framed by century-old kaiser palm avenues alongside the birthplace memorial of pioneer writer Begum Rokeya.",
+        "bn": "১৯১৬ সালে নির্মিত ঐতিহ্যবাহী কারমাইকেল কলেজ ও নারী জাগরণের অগ্রদূত বেগম রোকেয়ার জন্মস্থান পায়রাবন্দ স্মৃতিকেন্দ্র।"
+      },
+      "openingHours": {
+        "en": "09:00–17:00 daily",
+        "bn": "প্রতিদিন সকাল ৯:০০–বিকাল ৫:০০"
+      },
+      "entryFeeBdt": {
+        "min": 0,
+        "max": 20
+      },
+      "bestMonths": [6, 7, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/begum-rokeya-memorial.webp",
+          "alt": {
+            "en": "Heritage architecture at Carmichael College in Rangpur",
+            "bn": "রংপুরের ঐতিহ্যবাহী কারমাইকেল কলেজ"
+          },
+          "credit": "Anwar Hossen (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carmichael_College_13.JPG",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "rangpur",
+        "begum rokeya memorial",
+        "carmichael college & pairaband rokeya memorial",
+        "কারমাইকেল কলেজ ও বেগম রোকেয়া স্মৃতিকেন্দ্র"
+      ]
+    }
+  ],
+  "foods": [
+    {
+      "slug": "rangpur-shidol-pitha-haribhanga",
+      "districtSlug": "rangpur",
+      "name": {
+        "en": "Haribhanga Mango & Northern Bhapa Pitha",
+        "bn": "রংপুরের হাড়িভাঙ্গা আম ও গরম ভাপা পিঠা"
+      },
+      "description": {
+        "en": "Fibreless honey-sweet Haribhanga mangoes in June–July and winter steamed rice cakes stuffed with date jaggery.",
+        "bn": "আঁশবিহীন মিষ্টি হাড়িভাঙ্গা আম এবং শীতকালে খেজুর গুড় ও নারকেলের ভাপা পিঠা।"
+      },
+      "priceRangeBdt": {
+        "min": 60,
+        "max": 220
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Jahaj Company More & Mithapukur",
+            "bn": "জাহাজ কোম্পানি মোড় ও মিঠাপুকুর"
+          },
+          "area": {
+            "en": "Sadar & Mithapukur, Rangpur",
+            "bn": "রংপুর সদর ও মিঠাপুকুর"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/khirsapat-mango.webp",
+        "alt": {
+          "en": "Sweet golden Haribhanga mangoes of Rangpur",
+          "bn": "রংপুরের বিখ্যাত হাড়িভাঙ্গা আম"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "rangpur",
+        "rangpur shidol pitha haribhanga",
+        "haribhanga mango & northern bhapa pitha",
+        "রংপুরের হাড়িভাঙ্গা আম ও গরম ভাপা পিঠা"
+      ]
+    }
+  ],
   "products": [
     {
       "slug": "rangpur-shataranji",
@@ -90,6 +235,123 @@
       "searchAliases": ["shataranji", "শতরঞ্জি", "nishbetganj"]
     }
   ],
-  "routes": [],
-  "stays": []
+  "routes": [
+    {
+      "id": "dhaka-rangpur-train",
+      "districtSlug": "rangpur",
+      "origin": "dhaka",
+      "summaryMode": "train",
+      "easiestBadge": true,
+      "totalDistanceKm": 305,
+      "totalDurationMin": {
+        "min": 408,
+        "max": 552
+      },
+      "totalFareBdt": {
+        "min": 455,
+        "max": 1500
+      },
+      "tips": {
+        "en": "Also 55-minute flights to Saidpur Airport (45 min drive to Rangpur).",
+        "bn": "ঢাকা থেকে সৈয়দপুর বিমানবন্দর হয়ে ৪৫ মিনিটে রংপুর আসা যায়।"
+      },
+      "legs": [
+        {
+          "mode": "train",
+          "fromHub": {
+            "en": "Kamalapur Railway Station, Dhaka",
+            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+          },
+          "toHub": {
+            "en": "Rangpur Sites",
+            "bn": "রংপুর দর্শনীয় স্থান"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 408,
+            "max": 552
+          },
+          "fareBdt": {
+            "min": 455,
+            "max": 1500
+          },
+          "note": {
+            "en": "Board Rangpur Express or Kurigram Express from Dhaka Kamalapur directly to Rangpur Station.",
+            "bn": "কমলাপুর থেকে রংপুর এক্সপ্রেস বা কুড়িগ্রাম এক্সপ্রেস ট্রেনে সরাসরি রংপুর স্টেশনে নামুন।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["rangpur", "dhaka", "train", "dhaka to rangpur"]
+    }
+  ],
+  "stays": [
+    {
+      "id": "stay-rangpur-parjatan",
+      "name": {
+        "en": "Parjatan Motel / Grand Palace Rangpur",
+        "bn": "পর্যটন মোটেল / গ্র্যান্ড প্যালেস রংপুর"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Jahaj Company & Station Road, Rangpur",
+        "bn": "জাহাজ কোম্পানি মোড় ও স্টেশন রোড"
+      },
+      "priceBandBdt": {
+        "min": 2000,
+        "max": 6500
+      },
+      "districtSlug": "rangpur",
+      "isSponsored": false,
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["rangpur", "parjatan motel / grand palace rangpur"]
+    }
+  ],
+  "traditions": [
+    {
+      "slug": "rangpur-living-tradition",
+      "districtSlug": "rangpur",
+      "name": {
+        "en": "Bhawaiya Folk Music & GI Shataranji Carpets",
+        "bn": "ভাওয়াইয়া লোকসংগীত ও জিআই শতরঞ্জি বুনন"
+      },
+      "description": {
+        "en": "Nishbetganj artisans hand-weave geometric GI-certified cotton Shataranji carpets while Bhawaiya dotara songs echo across the Teesta plains.",
+        "bn": "নিসবেতগঞ্জের কারিগররা জিআই স্বীকৃত শতরঞ্জি বুনন করেন এবং তিস্তা তীরে ভাওয়াইয়া গান আজও জীবন্ত।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "rangpur",
+        "bhawaiya folk music & gi shataranji carpets",
+        "ভাওয়াইয়া লোকসংগীত ও জিআই শতরঞ্জি বুনন"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "slug": "rangpur-short-history",
+      "districtSlug": "rangpur",
+      "title": {
+        "en": "Bhawaiya Heartland & Rokeya's Legacy",
+        "bn": "ভাওয়াইয়া ও বেগম রোকেয়ার রংপুরের ইতিহাস"
+      },
+      "summary": {
+        "en": "From Tajhat's royal patronage and Nisbetganj looms to Begum Rokeya's pioneering girls' education.",
+        "bn": "তাজহাট রাজবাড়ী ও নিসবেতগঞ্জের শতরঞ্জি থেকে বেগম রোকেয়ার নারী জাগরণের ইতিহাস।"
+      },
+      "body": {
+        "en": "Center of northern Bengal since 1769, Rangpur nurtured the soulful Bhawaiya folk tradition, centuries-old Shataranji carpet weaving, and social reformer Begum Rokeya Sakhawat Hossain's transformative educational legacy.",
+        "bn": "১৭৬৯ সাল থেকে উত্তরবঙ্গের প্রধান কেন্দ্র রংপুর ভাওয়াইয়া লোকসংগীত, শতরঞ্জি বুননশিল্প ও মহীয়সী বেগম রোকেয়ার সমাজ সংস্কারের স্মৃতি বহন করে।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "rangpur",
+        "rangpur history",
+        "bhawaiya heartland & rokeya's legacy",
+        "ভাওয়াইয়া ও বেগম রোকেয়ার রংপুরের ইতিহাস"
+      ]
+    }
+  ]
 }

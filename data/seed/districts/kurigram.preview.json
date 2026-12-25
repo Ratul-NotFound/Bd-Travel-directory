@@ -47,9 +47,263 @@
     "updatedAt": "2026-12-15",
     "searchAliases": ["kurigram", "কুড়িগ্রাম", "chilmari", "bhawaiya"]
   },
-  "places": [],
-  "foods": [],
+  "places": [
+    {
+      "slug": "chilmari-river-port-shahi-mosque",
+      "districtSlug": "kurigram",
+      "name": {
+        "en": "Chilmari Brahmaputra Port & Shahi Mosque",
+        "bn": "চিলমারী বন্দর ও চান্দামারী মসজিদ"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 25.8072,
+        "lng": 89.6295
+      },
+      "story": {
+        "en": "Historic Brahmaputra river port immortalized in Bhawaiya folk songs, paired with the 16th-century Chandamari Mosque.",
+        "bn": "ভাওয়াইয়া গানের 'ও কি গাড়িয়াল ভাই' খ্যাত চিলমারী বন্দর ও প্রাচীন চান্দামারী মসজিদ।"
+      },
+      "openingHours": {
+        "en": "Open all day",
+        "bn": "সারা দিন খোলা"
+      },
+      "bestMonths": [11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/kurigram-hero.webp",
+          "alt": {
+            "en": "Chilmari Brahmaputra Port & Shahi Mosque",
+            "bn": "চিলমারী বন্দর ও চান্দামারী মসজিদ"
+          },
+          "credit": "Antor Habib (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chandamari_mosqu1.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "kurigram",
+        "chilmari river port shahi mosque",
+        "chilmari brahmaputra port & shahi mosque",
+        "চিলমারী বন্দর ও চান্দামারী মসজিদ"
+      ]
+    },
+    {
+      "slug": "dharla-bridge-pangeswari",
+      "districtSlug": "kurigram",
+      "name": {
+        "en": "Dharla Riverfront & Pangeswari Temple",
+        "bn": "ধরলা সেতু পাড় ও পাঙ্গেশ্বরী মন্দির"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 25.8212,
+        "lng": 89.6435
+      },
+      "story": {
+        "en": "Breezy sunset views over the Dharla River and the historic brick ruins of Pangeswari in Rajarhat.",
+        "bn": "ধরলা নদীর মনোরম পাড় এবং রাজারহাটের ঐতিহাসিক পাঙ্গেশ্বরী মন্দির।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30",
+        "bn": "সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/kurigram-hero.webp",
+          "alt": {
+            "en": "Dharla Riverfront & Pangeswari Temple",
+            "bn": "ধরলা সেতু পাড় ও পাঙ্গেশ্বরী মন্দির"
+          },
+          "credit": "Antor Habib (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chandamari_mosqu1.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "kurigram",
+        "dharla bridge pangeswari",
+        "dharla riverfront & pangeswari temple",
+        "ধরলা সেতু পাড় ও পাঙ্গেশ্বরী মন্দির"
+      ]
+    }
+  ],
+  "foods": [
+    {
+      "slug": "kurigram-kheer-sweets-bhapa",
+      "districtSlug": "kurigram",
+      "name": {
+        "en": "Chilmari River Fish & Northern Kheer Sweets",
+        "bn": "চিলমারীর নদীর মাছ ও ক্ষীরমোহন"
+      },
+      "description": {
+        "en": "Fresh Brahmaputra boal-pangas fish curry and traditional sweetened milk kheer across Kurigram.",
+        "bn": "ব্রহ্মপুত্রের তাজা মাছ ও কুড়িগ্রামের ঐতিহ্যবাহী ক্ষীরমোহন মিষ্টি।"
+      },
+      "priceRangeBdt": {
+        "min": 150,
+        "max": 380
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Kurigram Heritage Kitchen",
+            "bn": "কুড়িগ্রাম ঐতিহ্যবাহী খাবার"
+          },
+          "area": {
+            "en": "Ghoshpara & Chilmari Ghat",
+            "bn": "ঘোষপাড়া ও চিলমারী"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/bangladesh-hilsa-ilish.webp",
+        "alt": {
+          "en": "Chilmari River Fish & Northern Kheer Sweets",
+          "bn": "চিলমারীর নদীর মাছ ও ক্ষীরমোহন"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "kurigram",
+        "kurigram kheer sweets bhapa",
+        "chilmari river fish & northern kheer sweets",
+        "চিলমারীর নদীর মাছ ও ক্ষীরমোহন"
+      ]
+    }
+  ],
   "products": [],
-  "routes": [],
-  "stays": []
+  "routes": [
+    {
+      "id": "dhaka-kurigram-train",
+      "districtSlug": "kurigram",
+      "origin": "dhaka",
+      "summaryMode": "train",
+      "easiestBadge": true,
+      "totalDistanceKm": 325,
+      "totalDurationMin": {
+        "min": 383,
+        "max": 518
+      },
+      "totalFareBdt": {
+        "min": 480,
+        "max": 1450
+      },
+      "tips": {
+        "en": "Kurigram Express runs directly from Dhaka to Kurigram.",
+        "bn": "কুড়িগ্রাম এক্সপ্রেস ট্রেনে ঢাকা থেকে সরাসরি কুড়িগ্রাম যাওয়া যায়।"
+      },
+      "legs": [
+        {
+          "mode": "train",
+          "fromHub": {
+            "en": "Kamalapur Railway Station, Dhaka",
+            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+          },
+          "toHub": {
+            "en": "Kurigram Sadar",
+            "bn": "কুড়িগ্রাম সদর"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 383,
+            "max": 518
+          },
+          "fareBdt": {
+            "min": 480,
+            "max": 1450
+          },
+          "note": {
+            "en": "Kurigram Express runs directly from Dhaka to Kurigram.",
+            "bn": "কুড়িগ্রাম এক্সপ্রেস ট্রেনে ঢাকা থেকে সরাসরি কুড়িগ্রাম যাওয়া যায়।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["kurigram", "dhaka", "train", "dhaka to kurigram"]
+    }
+  ],
+  "stays": [
+    {
+      "id": "stay-kurigram-primary",
+      "districtSlug": "kurigram",
+      "name": {
+        "en": "Hotel Aranya / Kurigram Circuit House Area",
+        "bn": "হোটেল অরণ্য, কুড়িগ্রাম"
+      },
+      "tier": "budget",
+      "area": {
+        "en": "College More, Kurigram",
+        "bn": "কলেজ মোড়, কুড়িগ্রাম"
+      },
+      "priceBandBdt": {
+        "min": 1000,
+        "max": 2800
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["kurigram", "hotel aranya / kurigram circuit house area"]
+    }
+  ],
+  "traditions": [
+    {
+      "slug": "kurigram-living-tradition",
+      "districtSlug": "kurigram",
+      "name": {
+        "en": "Bhawaiya Bull-Cart Ballads (Chilmari)",
+        "bn": "চিলমারীর ভাওয়াইয়া গান"
+      },
+      "description": {
+        "en": "Abbasuddin Ahmed's soulful Bhawaiya melodies of bullock-cart drivers echoing across Chilmari.",
+        "bn": "আব্বাসউদ্দীন আহমদের গাওয়া 'ও কি গাড়িয়াল ভাই' ও চিলমারীর ভাওয়াইয়া সংগীত।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "kurigram",
+        "bhawaiya bull-cart ballads (chilmari)",
+        "চিলমারীর ভাওয়াইয়া গান"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "slug": "kurigram-short-history",
+      "districtSlug": "kurigram",
+      "title": {
+        "en": "Chilmari Bandar & Bhawaiya Heritage",
+        "bn": "চিলমারী বন্দর ও ভাওয়াইয়া গানের ইতিহাস"
+      },
+      "summary": {
+        "en": "Borderland of 16 rivers including the Brahmaputra, Teesta, and Dharla.",
+        "bn": "ষোলো নদীর দেশ কুড়িগ্রাম ও চিলমারী বন্দরের গল্প।"
+      },
+      "body": {
+        "en": "Crossed by sixteen rivers, Kurigram's Chilmari was once a bustling Assam–Bengal steamer port whose boatmen and cart-drivers birthed the Bhawaiya musical tradition.",
+        "bn": "ব্রহ্মপুত্র, ধরলা ও তিস্তাসহ ১৬টি নদীর জেলা কুড়িগ্রামের চিলমারী বন্দর ভাওয়াইয়া গানের সূতিকাগার।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "kurigram",
+        "kurigram history",
+        "chilmari bandar & bhawaiya heritage",
+        "চিলমারী বন্দর ও ভাওয়াইয়া গানের ইতিহাস"
+      ]
+    }
+  ]
 }

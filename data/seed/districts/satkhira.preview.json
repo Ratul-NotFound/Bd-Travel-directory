@@ -67,9 +67,263 @@
     "updatedAt": "2026-12-15",
     "searchAliases": ["satkhira", "সাতক্ষীরা", "kalagachhia", "himsagar", "sundarbans"]
   },
-  "places": [],
-  "foods": [],
+  "places": [
+    {
+      "slug": "kaliganj-tetulia-shahi-mosque",
+      "districtSlug": "satkhira",
+      "name": {
+        "en": "Tetulia Shahi Mosque (Tala) & Prabajpur Mosque",
+        "bn": "তেঁতুলিয়া শাহী মসজিদ ও প্রবাজপুর মসজিদ"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 22.7185,
+        "lng": 89.0705
+      },
+      "story": {
+        "en": "1858 six-domed Mughal-revival mosque in Tala and the 17th-century Aurangzeb-era Prabajpur mosque.",
+        "bn": "তালার ১৮৫৮ সালের ছয় গম্বুজবিশিষ্ট তেঁতুলিয়া শাহী মসজিদ ও কালিগঞ্জের প্রবাজপুর মসজিদ।"
+      },
+      "openingHours": {
+        "en": "08:00–17:00",
+        "bn": "সকাল ৮:০০–বিকাল ৫:০০"
+      },
+      "bestMonths": [11, 12, 1, 2, 5, 6],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/satkhira-hero.webp",
+          "alt": {
+            "en": "Tetulia Shahi Mosque (Tala) & Prabajpur Mosque",
+            "bn": "তেঁতুলিয়া শাহী মসজিদ ও প্রবাজপুর মসজিদ"
+          },
+          "credit": "সাইদুর রহমান সাগর (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Our_beautiful_Bangladesh.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "satkhira",
+        "kaliganj tetulia shahi mosque",
+        "tetulia shahi mosque (tala) & prabajpur mosque",
+        "তেঁতুলিয়া শাহী মসজিদ ও প্রবাজপুর মসজিদ"
+      ]
+    },
+    {
+      "slug": "munshiganj-kalagachia-sundarbans",
+      "districtSlug": "satkhira",
+      "name": {
+        "en": "Kalagachia Eco-Tourism Centre (Sundarbans West)",
+        "bn": "কলাগাছিয়া ইকো-ট্যুরিজম (পশ্চিম সুন্দরবন)"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 22.7325,
+        "lng": 89.0845
+      },
+      "story": {
+        "en": "Western Sundarbans mangrove boardwalks, watchtower, and estuarine river cruises departing from Shyamnagar.",
+        "bn": "শ্যামনগরের মুন্সিগঞ্জ ঘাট থেকে সুন্দরবনের পশ্চিম অংশের কলাগাছিয়া ম্যানগ্রোভ বনাঞ্চল।"
+      },
+      "openingHours": {
+        "en": "07:00–16:30",
+        "bn": "সকাল ৭:০০–বিকাল ৪:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 5, 6],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/satkhira-hero.webp",
+          "alt": {
+            "en": "Kalagachia Eco-Tourism Centre (Sundarbans West)",
+            "bn": "কলাগাছিয়া ইকো-ট্যুরিজম (পশ্চিম সুন্দরবন)"
+          },
+          "credit": "সাইদুর রহমান সাগর (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Our_beautiful_Bangladesh.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "satkhira",
+        "munshiganj kalagachia sundarbans",
+        "kalagachia eco-tourism centre (sundarbans west)",
+        "কলাগাছিয়া ইকো-ট্যুরিজম (পশ্চিম সুন্দরবন)"
+      ]
+    }
+  ],
+  "foods": [
+    {
+      "slug": "satkhira-sandesh-bagda-honey",
+      "districtSlug": "satkhira",
+      "name": {
+        "en": "Satkhira Ghosh Dairy Sandesh & Sundarbans Honey",
+        "bn": "সাতক্ষীরার ঘোষের সন্দেশ ও সুন্দরবনের মধু"
+      },
+      "description": {
+        "en": "Iconic pure-chhana sandesh from Satkhira town paired with wild Sundarbans mangrove honey and bagda shrimp.",
+        "bn": "সাতক্ষীরার জগৎখ্যাত খাঁটি ছানার সন্দেশ, সুন্দরবনের মধু ও বাগদা চিংড়ি।"
+      },
+      "priceRangeBdt": {
+        "min": 250,
+        "max": 650
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Satkhira Heritage Kitchen",
+            "bn": "সাতক্ষীরা ঐতিহ্যবাহী খাবার"
+          },
+          "area": {
+            "en": "Pran Sayed Road & Shyamnagar",
+            "bn": "প্রাণসায়র রোড ও শ্যামনগর"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/bagerhat-bagda-chingri.webp",
+        "alt": {
+          "en": "Satkhira Ghosh Dairy Sandesh & Sundarbans Honey",
+          "bn": "সাতক্ষীরার ঘোষের সন্দেশ ও সুন্দরবনের মধু"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "satkhira",
+        "satkhira sandesh bagda honey",
+        "satkhira ghosh dairy sandesh & sundarbans honey",
+        "সাতক্ষীরার ঘোষের সন্দেশ ও সুন্দরবনের মধু"
+      ]
+    }
+  ],
   "products": [],
-  "routes": [],
-  "stays": []
+  "routes": [
+    {
+      "id": "dhaka-satkhira-bus",
+      "districtSlug": "satkhira",
+      "origin": "dhaka",
+      "summaryMode": "bus",
+      "easiestBadge": true,
+      "totalDistanceKm": 262,
+      "totalDurationMin": {
+        "min": 281,
+        "max": 379
+      },
+      "totalFareBdt": {
+        "min": 650,
+        "max": 1100
+      },
+      "tips": {
+        "en": "Direct Padma Bridge coaches reach Satkhira in ~5.5 hours.",
+        "bn": "পদ্মা সেতু হয়ে সাড়ে ৫ ঘণ্টায় সরাসরি বাসে সাতক্ষীরা যাওয়া যায়।"
+      },
+      "legs": [
+        {
+          "mode": "bus",
+          "fromHub": {
+            "en": "Gabtoli / Sayedabad, Dhaka",
+            "bn": "গাবতলী / সায়েদাবাদ, ঢাকা"
+          },
+          "toHub": {
+            "en": "Satkhira Sadar",
+            "bn": "সাতক্ষীরা সদর"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 281,
+            "max": 379
+          },
+          "fareBdt": {
+            "min": 650,
+            "max": 1100
+          },
+          "note": {
+            "en": "Direct Padma Bridge coaches reach Satkhira in ~5.5 hours.",
+            "bn": "পদ্মা সেতু হয়ে সাড়ে ৫ ঘণ্টায় সরাসরি বাসে সাতক্ষীরা যাওয়া যায়।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["satkhira", "dhaka", "bus", "dhaka to satkhira"]
+    }
+  ],
+  "stays": [
+    {
+      "id": "stay-satkhira-primary",
+      "districtSlug": "satkhira",
+      "name": {
+        "en": "Mozaffar Garden & Resort / Barsa Resort",
+        "bn": "মোজাফফর গার্ডেন ও বর্ষা রিসোর্ট"
+      },
+      "tier": "eco-resort",
+      "area": {
+        "en": "Kharibila & Shyamnagar",
+        "bn": "খড়িবিলা ও শ্যামনগর"
+      },
+      "priceBandBdt": {
+        "min": 2000,
+        "max": 7500
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["satkhira", "mozaffar garden & resort / barsa resort"]
+    }
+  ],
+  "traditions": [
+    {
+      "slug": "satkhira-living-tradition",
+      "districtSlug": "satkhira",
+      "name": {
+        "en": "Mawalis Honey Gathering & Bonbibi Folk Lore",
+        "bn": "মৌয়ালদের মধু সংগ্রহ ও বনবিবি পালা"
+      },
+      "description": {
+        "en": "Traditional honey-hunters entering the Sundarbans each spring after Bonbibi prayers.",
+        "bn": "বসন্তে সুন্দরবনের মৌয়ালদের মধু সংগ্রহ ও বনবিবি লোকগাথা।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "satkhira",
+        "mawalis honey gathering & bonbibi folk lore",
+        "মৌয়ালদের মধু সংগ্রহ ও বনবিবি পালা"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "slug": "satkhira-short-history",
+      "districtSlug": "satkhira",
+      "title": {
+        "en": "Pratapaditya's Jessoreswari & Sundarbans Frontier",
+        "bn": "প্রতাপাদিত্যের যশোরেশ্বরী ও সুন্দরবনের পশ্চিম দুয়ার"
+      },
+      "summary": {
+        "en": "16th-century Raja Pratapaditya's island capital in Shyamnagar.",
+        "bn": "ষোড়শ শতকের মহারাজ প্রতাপাদিত্যের রাজধানী ও সুন্দরবন ঐতিহ্য।"
+      },
+      "body": {
+        "en": "Raja Pratapaditya established his Baro-Bhuyan capital near Shyamnagar in the late 1500s, leaving behind the Jessoreswari Temple and Hammam Khana at the edge of the Sundarbans.",
+        "bn": "ষোড়শ শতকের শেষে রাজা প্রতাপাদিত্য শ্যামনগরের ধুমঘাটে রাজধানী ও যশোরেশ্বরী মন্দির প্রতিষ্ঠা করেন।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "satkhira",
+        "satkhira history",
+        "pratapaditya's jessoreswari & sundarbans frontier",
+        "প্রতাপাদিত্যের যশোরেশ্বরী ও সুন্দরবনের পশ্চিম দুয়ার"
+      ]
+    }
+  ]
 }

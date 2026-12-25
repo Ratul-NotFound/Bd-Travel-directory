@@ -595,5 +595,25 @@
       "updatedAt": "2026-12-25",
       "searchAliases": ["nabanna", "rice harvest", "barind", "নবান্ন", "বরেন্দ্র"]
     }
+  ],
+  "stories": [
+    {
+      "slug": "dharmapala-somapura-golden-age",
+      "districtSlug": "naogaon",
+      "title": {
+        "en": "Emperor Dharmapala & the Pala Monastic Golden Age",
+        "bn": "সম্রাট ধর্মপাল ও পাল আমলের স্বর্ণযুগ"
+      },
+      "summary": {
+        "en": "Why Paharpur's 8th-century Somapura Mahavihara influenced temple architecture from Bengal to Java.",
+        "bn": "অষ্টম শতকের পাহাড়পুর সোমপুর মহাবিহার কীভাবে বাংলা থেকে জাভা পর্যন্ত স্থাপত্যকলাকে প্রভাবিত করেছিল।"
+      },
+      "body": {
+        "en": "Built under second Pala emperor Dharmapala (781–821 CE), Naogaon's Somapura Mahavihara was the largest Buddhist monastery south of the Himalayas, housing 177 monk cells around a towering cruciform brick stupa. Scholars such as Atisa Dipankara studied here before carrying Bengal's learning to Tibet and Southeast Asia.",
+        "bn": "দ্বিতীয় পাল সম্রাট ধর্মপালের (৭৮১–৮২১ খ্রি.) আমলে নির্মিত সোমপুর মহাবিহার ছিল হিমালয়ের দক্ষিণে বৃহত্তম বৌদ্ধ বিহার। ১৭৭টি ভিক্ষুকক্ষবিশিষ্ট এই কেন্দ্রে অতীশ দীপঙ্কর শ্রীজ্ঞানের মতো পণ্ডিতরা অধ্যয়ন করেছিলেন, যা তিব্বত ও দক্ষিণ-পূর্ব এশিয়ার স্থাপত্যে প্রভাব ফেলে।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["dharmapala", "atisa", "paharpur history", "ধর্মপাল", "নওগাঁর ইতিহাস"]
+    }
   ]
 }

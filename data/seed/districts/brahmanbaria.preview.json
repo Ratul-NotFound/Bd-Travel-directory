@@ -47,9 +47,263 @@
     "updatedAt": "2026-12-15",
     "searchAliases": ["brahmanbaria", "bbaria", "ব্রাহ্মণবাড়িয়া", "chhanamukhi", "titas"]
   },
-  "places": [],
-  "foods": [],
+  "places": [
+    {
+      "slug": "arifil-mosque-sarail",
+      "districtSlug": "brahmanbaria",
+      "name": {
+        "en": "Arifil Mughal Mosque & Titas Riverfront",
+        "bn": "আরিফাইল শাহী মসজিদ ও তিতাস নদী"
+      },
+      "category": "religious",
+      "coordinates": {
+        "lat": 23.9608,
+        "lng": 91.1115
+      },
+      "story": {
+        "en": "1662 three-domed Mughal mosque in Sarail with twin shrines, beside the lyrical Titas River.",
+        "bn": "সরাইলের ১৬৬২ সালের ঐতিহাসিক আরিফাইল শাহী মসজিদ ও আদ্বৈত মল্লবর্মণের তিতাস নদী।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30",
+        "bn": "সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/brahmanbaria-hero.webp",
+          "alt": {
+            "en": "Arifil Mughal Mosque & Titas Riverfront",
+            "bn": "আরিফাইল শাহী মসজিদ ও তিতাস নদী"
+          },
+          "credit": "Mohammad Hedayet Sarker (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%B9%E0%A6%B0%E0%A6%BF%E0%A6%AA%E0%A7%81%E0%A6%B0_%E0%A6%AC%E0%A6%A1%E0%A6%BC%E0%A6%AC%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF_02.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "brahmanbaria",
+        "arifil mosque sarail",
+        "arifil mughal mosque & titas riverfront",
+        "আরিফাইল শাহী মসজিদ ও তিতাস নদী"
+      ]
+    },
+    {
+      "slug": "khardaha-kalibari-akhaura-border",
+      "districtSlug": "brahmanbaria",
+      "name": {
+        "en": "Kolla Shaheed Shrine & Ustad Alauddin Khan Museum",
+        "bn": "কল্লা শহীদ মাজার ও ওস্তাদ আলাউদ্দিন খাঁ জাদুঘর"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 23.9748,
+        "lng": 91.1255
+      },
+      "story": {
+        "en": "Tributes to classical sitar legend Ustad Alauddin Khan alongside peaceful Akhaura border wetlands.",
+        "bn": "উপমহাদেশের প্রখ্যাত সুরসম্রাট ওস্তাদ আলাউদ্দিন খাঁ স্মৃতি কেন্দ্র ও আখাউড়ার প্রাকৃতিক দৃশ্য।"
+      },
+      "openingHours": {
+        "en": "09:00–17:00",
+        "bn": "সকাল ৯:০০–বিকাল ৫:০০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/brahmanbaria-hero.webp",
+          "alt": {
+            "en": "Kolla Shaheed Shrine & Ustad Alauddin Khan Museum",
+            "bn": "কল্লা শহীদ মাজার ও ওস্তাদ আলাউদ্দিন খাঁ জাদুঘর"
+          },
+          "credit": "Mohammad Hedayet Sarker (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%B9%E0%A6%B0%E0%A6%BF%E0%A6%AA%E0%A7%81%E0%A6%B0_%E0%A6%AC%E0%A6%A1%E0%A6%BC%E0%A6%AC%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF_02.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "brahmanbaria",
+        "khardaha kalibari akhaura border",
+        "kolla shaheed shrine & ustad alauddin khan museum",
+        "কল্লা শহীদ মাজার ও ওস্তাদ আলাউদ্দিন খাঁ জাদুঘর"
+      ]
+    }
+  ],
+  "foods": [
+    {
+      "slug": "brahmanbaria-chanamukhi-sweet",
+      "districtSlug": "brahmanbaria",
+      "name": {
+        "en": "Brahmanbaria Chanamukhi Sweet",
+        "bn": "ব্রাহ্মণবাড়িয়ার ঐতিহ্যবাহী ছানামুখী"
+      },
+      "description": {
+        "en": "Signature square-cut milk-curd cubes glazed in fragrant sugar syrup, famous since the 19th century.",
+        "bn": "খাঁটি দুধের ছানা ও এলাচ-চিনির সিরায় তৈরি ব্রাহ্মণবাড়িয়ার শতবর্ষী ছানামুখী মিষ্টি।"
+      },
+      "priceRangeBdt": {
+        "min": 450,
+        "max": 750
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Brahmanbaria Heritage Kitchen",
+            "bn": "ব্রাহ্মণবাড়িয়া ঐতিহ্যবাহী খাবার"
+          },
+          "area": {
+            "en": "Kachari Para & Anandabazar",
+            "bn": "কাচারী পাড়া ও আনন্দবাজার"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/naogaon-pera-sondesh.webp",
+        "alt": {
+          "en": "Brahmanbaria Chanamukhi Sweet",
+          "bn": "ব্রাহ্মণবাড়িয়ার ঐতিহ্যবাহী ছানামুখী"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "brahmanbaria",
+        "brahmanbaria chanamukhi sweet",
+        "brahmanbaria chanamukhi sweet",
+        "ব্রাহ্মণবাড়িয়ার ঐতিহ্যবাহী ছানামুখী"
+      ]
+    }
+  ],
   "products": [],
-  "routes": [],
-  "stays": []
+  "routes": [
+    {
+      "id": "dhaka-brahmanbaria-train",
+      "districtSlug": "brahmanbaria",
+      "origin": "dhaka",
+      "summaryMode": "train",
+      "easiestBadge": true,
+      "totalDistanceKm": 108,
+      "totalDurationMin": {
+        "min": 102,
+        "max": 138
+      },
+      "totalFareBdt": {
+        "min": 130,
+        "max": 380
+      },
+      "tips": {
+        "en": "Mahanagar, Chattala, and Subarna Express reach Brahmanbaria in ~2 hours.",
+        "bn": "মহানগর ও চট্টগ্রামগামী আন্তঃনগর ট্রেনে মাত্র ২ ঘণ্টায় ব্রাহ্মণবাড়িয়া যাওয়া যায়।"
+      },
+      "legs": [
+        {
+          "mode": "train",
+          "fromHub": {
+            "en": "Kamalapur Railway Station, Dhaka",
+            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+          },
+          "toHub": {
+            "en": "Brahmanbaria Sadar",
+            "bn": "ব্রাহ্মণবাড়িয়া সদর"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 102,
+            "max": 138
+          },
+          "fareBdt": {
+            "min": 130,
+            "max": 380
+          },
+          "note": {
+            "en": "Mahanagar, Chattala, and Subarna Express reach Brahmanbaria in ~2 hours.",
+            "bn": "মহানগর ও চট্টগ্রামগামী আন্তঃনগর ট্রেনে মাত্র ২ ঘণ্টায় ব্রাহ্মণবাড়িয়া যাওয়া যায়।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["brahmanbaria", "dhaka", "train", "dhaka to brahmanbaria"]
+    }
+  ],
+  "stays": [
+    {
+      "id": "stay-brahmanbaria-primary",
+      "districtSlug": "brahmanbaria",
+      "name": {
+        "en": "Hotel Grand A. Rahman / Hotel Titas",
+        "bn": "হোটেল গ্র্যান্ড এ. রহমান / হোটেল তিতাস"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Station Road, Brahmanbaria",
+        "bn": "স্টেশন রোড, ব্রাহ্মণবাড়িয়া"
+      },
+      "priceBandBdt": {
+        "min": 1600,
+        "max": 4500
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["brahmanbaria", "hotel grand a. rahman / hotel titas"]
+    }
+  ],
+  "traditions": [
+    {
+      "slug": "brahmanbaria-living-tradition",
+      "districtSlug": "brahmanbaria",
+      "name": {
+        "en": "Maihar Gharana Classical Music & Sarail Hound",
+        "bn": "আলাউদ্দিন খাঁর সংগীত ঐতিহ্য ও পুতুল নাচ"
+      },
+      "description": {
+        "en": "Birthplace of Ustad Alauddin Khan and traditional Bengali string puppet theater.",
+        "bn": "সুরসম্রাট ওস্তাদ আলাউদ্দিন খাঁ, আয়েত আলী খাঁ এবং ঐতিহ্যবাহী পুতুল নাচের তীর্থভূমি।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "brahmanbaria",
+        "maihar gharana classical music & sarail hound",
+        "আলাউদ্দিন খাঁর সংগীত ঐতিহ্য ও পুতুল নাচ"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "slug": "brahmanbaria-short-history",
+      "districtSlug": "brahmanbaria",
+      "title": {
+        "en": "Titas Ekti Nadir Naam & Subcontinental Music",
+        "bn": "তিতাস একটি নদীর নাম ও সুরের রাজধানী"
+      },
+      "summary": {
+        "en": "From Titas fishermen to Ravi Shankar's guru Ustad Alauddin Khan.",
+        "bn": "অদ্বৈত মল্লবর্মণের তিতাস ও ওস্তাদ আলাউদ্দিন খাঁর জন্মভূমি।"
+      },
+      "body": {
+        "en": "Immortalized in Advaita Mallabarman's novel Titas Ekti Nadir Naam, Brahmanbaria also nurtured Ustad Alauddin Khan, whose disciples reshaped Indian classical music.",
+        "bn": "অদ্বৈত মল্লবর্মণের 'তিতাস একটি নদীর নাম' ও ওস্তাদ আলাউদ্দিন খাঁর সুরসাধনা ব্রাহ্মণবাড়িয়াকে অনন্য উচ্চতায় নিয়ে গেছে।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "brahmanbaria",
+        "brahmanbaria history",
+        "titas ekti nadir naam & subcontinental music",
+        "তিতাস একটি নদীর নাম ও সুরের রাজধানী"
+      ]
+    }
+  ]
 }

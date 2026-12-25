@@ -572,5 +572,31 @@
       "updatedAt": "2026-12-25",
       "searchAliases": ["rakhine", "misripara", "kuakata culture", "রাখাইন", "মিস্ত্রিপাড়া"]
     }
+  ],
+  "stories": [
+    {
+      "slug": "kuakata-wells-and-rakhine-settlement-history",
+      "districtSlug": "patuakhali",
+      "title": {
+        "en": "The Sacred Wells (Kua) of Kuakata Coast",
+        "bn": "কুয়াকাটার প্রাচীন কূপ ও উপকূলীয় বসতির ইতিহাস"
+      },
+      "summary": {
+        "en": "How 18th-century Arakanese Rakhine settlers dug fresh-water wells along the Bay, giving Kuakata its name.",
+        "bn": "অষ্টাদশ শতকে আরাকান থেকে আসা রাখাইন বসতিস্থাপনকারীদের খনন করা মিঠাপানির কূপ থেকেই কুয়াকাটা নামের উৎপত্তি।"
+      },
+      "body": {
+        "en": "After sailing north along the Bay of Bengal in the late 1700s, Rakhine communities cleared coastal forest in Patuakhali and dug deep brick-lined sweet-water wells (kua) to sustain farming along the salt-rimmed shore. The coastal settlement soon became known as Kuakata—'digging of wells'—famous today as Sagar Kannya.",
+        "bn": "অষ্টাদশ শতকের শেষভাগে রাখাইন সম্প্রদায় পটুয়াখালীর উপকূলে বসবাস শুরু করে মিঠাপানির জন্য গভীর কূপ বা কুয়া খনন করেন। সেই প্রাচীন কুয়া থেকেই সাগরকন্যা খ্যাত এই সৈকতের নাম হয় কুয়াকাটা।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "kuakata history",
+        "sagar kannya",
+        "rakhine kuakata",
+        "কুয়াকাটার ইতিহাস",
+        "সাগরকন্যা"
+      ]
+    }
   ]
 }

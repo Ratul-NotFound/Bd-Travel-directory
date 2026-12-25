@@ -47,9 +47,259 @@
     "updatedAt": "2026-12-15",
     "searchAliases": ["gazipur", "গাজীপুর", "bhawal", "nuhash palli"]
   },
-  "places": [],
-  "foods": [],
+  "places": [
+    {
+      "slug": "bhawal-national-park",
+      "districtSlug": "gazipur",
+      "name": {
+        "en": "Bhawal National Park",
+        "bn": "ভাওয়াল জাতীয় উদ্যান"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 23.9999,
+        "lng": 90.4203
+      },
+      "story": {
+        "en": "Expansive sal-forest reserve just north of Dhaka featuring lakeside picnic glades, cycling trails, and quiet forest cottages.",
+        "bn": "ঢাকার অদূরে অবস্থিত বিস্তৃত শালবন, লেক ও শান্ত বনকুটির সমৃদ্ধ ভাওয়াল জাতীয় উদ্যান।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/gazipur-hero.webp",
+          "alt": {
+            "en": "Bhawal National Park",
+            "bn": "ভাওয়াল জাতীয় উদ্যান"
+          },
+          "credit": "Shimul Mohammad (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Road_of_Bhawal_Nationa_Park,_Gazipur.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "gazipur",
+        "bhawal national park",
+        "bhawal national park",
+        "ভাওয়াল জাতীয় উদ্যান"
+      ]
+    },
+    {
+      "slug": "nuhash-polli-gazipur",
+      "districtSlug": "gazipur",
+      "name": {
+        "en": "Nuhash Polli & Bhawal Rajbari",
+        "bn": "নুহাশ পল্লী ও ভাওয়াল রাজবাড়ি"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 24.0139,
+        "lng": 90.4343
+      },
+      "story": {
+        "en": "Humayun Ahmed's serene botanical retreat in Pirujali alongside the historic colonnaded Bhawal Rajbari palace in Joydebpur.",
+        "bn": "পিরুজালীতে কথাসাহিত্যিক হুমায়ূন আহমেদের নুহাশ পল্লী এবং জয়দেবপুরের ঐতিহাসিক ভাওয়াল রাজবাড়ি।"
+      },
+      "openingHours": {
+        "en": "09:00–17:00",
+        "bn": "সকাল ৯:০০–বিকাল ৫:০০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/gazipur-hero.webp",
+          "alt": {
+            "en": "Nuhash Polli & Bhawal Rajbari",
+            "bn": "নুহাশ পল্লী ও ভাওয়াল রাজবাড়ি"
+          },
+          "credit": "Shimul Mohammad (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Road_of_Bhawal_Nationa_Park,_Gazipur.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "gazipur",
+        "nuhash polli gazipur",
+        "nuhash polli & bhawal rajbari",
+        "নুহাশ পল্লী ও ভাওয়াল রাজবাড়ি"
+      ]
+    }
+  ],
+  "foods": [
+    {
+      "slug": "gazipur-jackfruit-duck",
+      "districtSlug": "gazipur",
+      "name": {
+        "en": "Gazipur Jackfruit & Sal-Forest Duck Curry",
+        "bn": "গাজীপুরের কাঁঠাল ও হাঁসের মাংস"
+      },
+      "description": {
+        "en": "Sweet summer Bhawal jackfruit and spicy village-style duck bhuna served in Sreepur and Kapasia.",
+        "bn": "গ্রীষ্মে ভাওয়াল অঞ্চলের মিষ্টি কাঁঠাল ও গ্রামীণ স্বাদের ঝাল হাঁসের মাংস ভুনা।"
+      },
+      "priceRangeBdt": {
+        "min": 180,
+        "max": 420
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Gazipur Heritage Kitchen",
+            "bn": "গাজীপুর ঐতিহ্যবাহী খাবার"
+          },
+          "area": {
+            "en": "Joydebpur & Sreepur Highway",
+            "bn": "জয়দেবপুর ও শ্রীপুর"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/barind-duck-curry.webp",
+        "alt": {
+          "en": "Gazipur Jackfruit & Sal-Forest Duck Curry",
+          "bn": "গাজীপুরের কাঁঠাল ও হাঁসের মাংস"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "gazipur",
+        "gazipur jackfruit duck",
+        "gazipur jackfruit & sal-forest duck curry",
+        "গাজীপুরের কাঁঠাল ও হাঁসের মাংস"
+      ]
+    }
+  ],
   "products": [],
-  "routes": [],
-  "stays": []
+  "routes": [
+    {
+      "id": "dhaka-gazipur-train",
+      "districtSlug": "gazipur",
+      "origin": "dhaka",
+      "summaryMode": "train",
+      "easiestBadge": true,
+      "totalDistanceKm": 36,
+      "totalDurationMin": {
+        "min": 55,
+        "max": 75
+      },
+      "totalFareBdt": {
+        "min": 45,
+        "max": 180
+      },
+      "tips": {
+        "en": "Commuter trains and BRT buses reach Joydebpur in about an hour.",
+        "bn": "কমলাপুর থেকে কমিউটার ট্রেন বা বাসে ১ ঘণ্টায় জয়দেবপুর যাওয়া যায়।"
+      },
+      "legs": [
+        {
+          "mode": "train",
+          "fromHub": {
+            "en": "Kamalapur / Airport Station, Dhaka",
+            "bn": "কমলাপুর / বিমানবন্দর স্টেশন, ঢাকা"
+          },
+          "toHub": {
+            "en": "Gazipur Sadar",
+            "bn": "গাজীপুর সদর"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 55,
+            "max": 75
+          },
+          "fareBdt": {
+            "min": 45,
+            "max": 180
+          },
+          "note": {
+            "en": "Commuter trains and BRT buses reach Joydebpur in about an hour.",
+            "bn": "কমলাপুর থেকে কমিউটার ট্রেন বা বাসে ১ ঘণ্টায় জয়দেবপুর যাওয়া যায়।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["gazipur", "dhaka", "train", "dhaka to gazipur"]
+    }
+  ],
+  "stays": [
+    {
+      "id": "stay-gazipur-primary",
+      "districtSlug": "gazipur",
+      "name": {
+        "en": "Bhawal Resort & Spa / Sarah Resort",
+        "bn": "ভাওয়াল রিসোর্ট অ্যান্ড স্পা / সারাহ রিসোর্ট"
+      },
+      "tier": "eco-resort",
+      "area": {
+        "en": "Mirzapur & Rajabari, Gazipur",
+        "bn": "মির্জাপুর ও রাজাবাড়ি, গাজীপুর"
+      },
+      "priceBandBdt": {
+        "min": 5500,
+        "max": 18000
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["gazipur", "bhawal resort & spa / sarah resort"]
+    }
+  ],
+  "traditions": [
+    {
+      "slug": "gazipur-living-tradition",
+      "districtSlug": "gazipur",
+      "name": {
+        "en": "Bhawal Sal-Forest Craft & Pottery",
+        "bn": "ভাওয়াল মৃৎশিল্প ও বৃক্ষমেলা"
+      },
+      "description": {
+        "en": "Traditional terracotta pottery and medicinal herb gardens preserved around Kapasia and Sreepur.",
+        "bn": "কাপাসিয়া ও শ্রীপুর অঞ্চলের ঐতিহ্যবাহী মৃৎশিল্প ও ভেষজ বাগান চর্চা।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["gazipur", "bhawal sal-forest craft & pottery", "ভাওয়াল মৃৎশিল্প ও বৃক্ষমেলা"]
+    }
+  ],
+  "stories": [
+    {
+      "slug": "gazipur-short-history",
+      "districtSlug": "gazipur",
+      "title": {
+        "en": "Bhawal Estate & Bengal's Famous Sannyasi Case",
+        "bn": "ভাওয়াল রাজবাড়ি ও সন্ন্যাসী রাজার ইতিহাস"
+      },
+      "summary": {
+        "en": "Forest zamindars and one of South Asia's most famous courtroom mysteries.",
+        "bn": "ভাওয়াল জমিদারি ও ইতিহাসের আলোচিত ভাওয়াল সন্ন্যাসী মামলা।"
+      },
+      "body": {
+        "en": "Built around the vast Bhawal pargana, Gazipur's sal forests witnessed centuries of zamindari history and the famous 20th-century Bhawal Sannyasi legal saga.",
+        "bn": "ভাওয়াল পরগনার শালবন ও জয়দেবপুর রাজবাড়ি ঘিরে রচিত হয়েছে বাংলার বিখ্যাত ভাওয়াল সন্ন্যাসী উপাখ্যান।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "gazipur",
+        "gazipur history",
+        "bhawal estate & bengal's famous sannyasi case",
+        "ভাওয়াল রাজবাড়ি ও সন্ন্যাসী রাজার ইতিহাস"
+      ]
+    }
+  ]
 }

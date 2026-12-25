@@ -47,9 +47,259 @@
     "updatedAt": "2026-12-15",
     "searchAliases": ["bhola", "ভোলা", "monpura", "kukri mukri"]
   },
-  "places": [],
-  "foods": [],
+  "places": [
+    {
+      "slug": "monpura-island-char-kukri-mukri",
+      "districtSlug": "bhola",
+      "name": {
+        "en": "Monpura Island & Char Kukri Mukri",
+        "bn": "মনপুরা দ্বীপ ও চর কুকরি মুকরি"
+      },
+      "category": "island",
+      "coordinates": {
+        "lat": 22.6859,
+        "lng": 90.6482
+      },
+      "story": {
+        "en": "Idyllic Meghna estuary islands ringed by mangrove forests, spotted deer, cycling paths, and golden sunsets.",
+        "bn": "মেঘনা মোহনার অপূর্ব দ্বীপ মনপুরা ও চর কুকরি মুকরি—ম্যানগ্রোভ বন, হরিণ ও সূর্যাস্তের স্বর্গ।"
+      },
+      "openingHours": {
+        "en": "Best Nov–Mar",
+        "bn": "সেরা সময় নভেম্বর–মার্চ"
+      },
+      "bestMonths": [11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/bhola-hero.webp",
+          "alt": {
+            "en": "Monpura Island & Char Kukri Mukri",
+            "bn": "মনপুরা দ্বীপ ও চর কুকরি মুকরি"
+          },
+          "credit": "Ekramul haque shamim (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%AD%E0%A7%8B%E0%A6%B2%E0%A6%BE_%E0%A6%B9%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0_%E0%A6%AC%E0%A6%9B%E0%A6%B0%E0%A7%87%E0%A6%B0_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "bhola",
+        "monpura island char kukri mukri",
+        "monpura island & char kukri mukri",
+        "মনপুরা দ্বীপ ও চর কুকরি মুকরি"
+      ]
+    },
+    {
+      "slug": "jacob-tower-charfasson",
+      "districtSlug": "bhola",
+      "name": {
+        "en": "Jacob Watchtower (Charfasson) & Dhal Char",
+        "bn": "জ্যাকব টাওয়ার (চরফ্যাশন) ও ঢাল চর"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 22.6999,
+        "lng": 90.6622
+      },
+      "story": {
+        "en": "225-foot Eiffel-inspired observation tower in Charfasson overlooking surrounding deltaic islands.",
+        "bn": "চরফ্যাশনে অবস্থিত উপমহাদেশের অন্যতম উঁচু ২২৫ ফুট জ্যাকব ওয়াচ টাওয়ার।"
+      },
+      "openingHours": {
+        "en": "09:00–17:30",
+        "bn": "সকাল ৯:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/bhola-hero.webp",
+          "alt": {
+            "en": "Jacob Watchtower (Charfasson) & Dhal Char",
+            "bn": "জ্যাকব টাওয়ার (চরফ্যাশন) ও ঢাল চর"
+          },
+          "credit": "Ekramul haque shamim (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%AD%E0%A7%8B%E0%A6%B2%E0%A6%BE_%E0%A6%B9%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0_%E0%A6%AC%E0%A6%9B%E0%A6%B0%E0%A7%87%E0%A6%B0_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "bhola",
+        "jacob tower charfasson",
+        "jacob watchtower (charfasson) & dhal char",
+        "জ্যাকব টাওয়ার (চরফ্যাশন) ও ঢাল চর"
+      ]
+    }
+  ],
+  "foods": [
+    {
+      "slug": "bhola-mahish-dahi-ilish",
+      "districtSlug": "bhola",
+      "name": {
+        "en": "Bhola Buffalo Curd (Mahish Dahi) & Meghna Ilish",
+        "bn": "ভোলার মহিষের কাঁচা দই ও মেঘনার ইলিশ"
+      },
+      "description": {
+        "en": "Legendary unboiled clay-pot buffalo curd served with warm rice or honey, alongside fresh Bhola hilsa.",
+        "bn": "ভোলার বিখ্যাত মাটির টালির মহিষের কাঁচা দই ও মেঘনা মোহনার তাজা ইলিশ।"
+      },
+      "priceRangeBdt": {
+        "min": 200,
+        "max": 550
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Bhola Heritage Kitchen",
+            "bn": "ভোলা ঐতিহ্যবাহী খাবার"
+          },
+          "area": {
+            "en": "Bhola Sadar & Charfasson",
+            "bn": "ভোলা সদর ও চরফ্যাশন"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/bogurar-doi-gi.webp",
+        "alt": {
+          "en": "Bhola Buffalo Curd (Mahish Dahi) & Meghna Ilish",
+          "bn": "ভোলার মহিষের কাঁচা দই ও মেঘনার ইলিশ"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "bhola",
+        "bhola mahish dahi ilish",
+        "bhola buffalo curd (mahish dahi) & meghna ilish",
+        "ভোলার মহিষের কাঁচা দই ও মেঘনার ইলিশ"
+      ]
+    }
+  ],
   "products": [],
-  "routes": [],
-  "stays": []
+  "routes": [
+    {
+      "id": "dhaka-bhola-launch",
+      "districtSlug": "bhola",
+      "origin": "dhaka",
+      "summaryMode": "launch",
+      "easiestBadge": true,
+      "totalDistanceKm": 195,
+      "totalDurationMin": {
+        "min": 383,
+        "max": 518
+      },
+      "totalFareBdt": {
+        "min": 450,
+        "max": 2500
+      },
+      "tips": {
+        "en": "Luxury overnight launches connect Sadarghat directly to Ilisha, Bhola, and Monpura.",
+        "bn": "সদরঘাট থেকে প্রতি রাতে বিলাসবহুল লঞ্চ ভোলা ও মনপুরার উদ্দেশ্যে ছাড়ে।"
+      },
+      "legs": [
+        {
+          "mode": "launch",
+          "fromHub": {
+            "en": "Sadarghat Launch Terminal, Dhaka",
+            "bn": "সদরঘাট লঞ্চ টার্মিনাল, ঢাকা"
+          },
+          "toHub": {
+            "en": "Bhola Sadar",
+            "bn": "ভোলা সদর"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 383,
+            "max": 518
+          },
+          "fareBdt": {
+            "min": 450,
+            "max": 2500
+          },
+          "note": {
+            "en": "Luxury overnight launches connect Sadarghat directly to Ilisha, Bhola, and Monpura.",
+            "bn": "সদরঘাট থেকে প্রতি রাতে বিলাসবহুল লঞ্চ ভোলা ও মনপুরার উদ্দেশ্যে ছাড়ে।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["bhola", "dhaka", "launch", "dhaka to bhola"]
+    }
+  ],
+  "stays": [
+    {
+      "id": "stay-bhola-primary",
+      "districtSlug": "bhola",
+      "name": {
+        "en": "Char Kukri Mukri Eco Resort / Hotel Crystal Inn",
+        "bn": "চর কুকরি মুকরি রেস্ট হাউস / ক্রিস্টাল ইন"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Charfasson & Bhola Sadar",
+        "bn": "চরফ্যাশন ও ভোলা সদর"
+      },
+      "priceBandBdt": {
+        "min": 1400,
+        "max": 4500
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["bhola", "char kukri mukri eco resort / hotel crystal inn"]
+    }
+  ],
+  "traditions": [
+    {
+      "slug": "bhola-living-tradition",
+      "districtSlug": "bhola",
+      "name": {
+        "en": "Char-Land Buffalo Herding & Boat Folk",
+        "bn": "বাথান সংস্কৃতি ও দই তৈরি"
+      },
+      "description": {
+        "en": "Open-island bathan buffalo herding across Bhola's grassy chars sustaining its famous curd craft.",
+        "bn": "ভোলার চরাঞ্চলের ঐতিহ্যবাহী মহিষের বাথান ও মাটির পাতিলের দই শিল্প।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["bhola", "char-land buffalo herding & boat folk", "বাথান সংস্কৃতি ও দই তৈরি"]
+    }
+  ],
+  "stories": [
+    {
+      "slug": "bhola-short-history",
+      "districtSlug": "bhola",
+      "title": {
+        "en": "Bangladesh's Largest Island: Dakhin Shahbazpur",
+        "bn": "দেশের বৃহত্তম দ্বীপ জেলা দক্ষিণ শাহবাজপুর (ভোলা)"
+      },
+      "summary": {
+        "en": "Island formed at the mighty confluence of the Meghna and Bay of Bengal.",
+        "bn": "মেঘনা ও বঙ্গোপসাগরের মোহনায় জেগে ওঠা বৃহত্তম দ্বীপ।"
+      },
+      "body": {
+        "en": "Known historically as Dakhin Shahbazpur, Bangladesh's largest island district Bhola grew from fertile Meghna silt into a land of buffalo bathans, mangrove sanctuaries, and Bir Shreshtha Mostafa Kamal's homeland.",
+        "bn": "ঐতিহাসিক দক্ষিণ শাহবাজপুর বা আজকের ভোলা বাংলাদেশের বৃহত্তম দ্বীপ জেলা এবং বীরশ্রেষ্ঠ মোস্তফা কামালের জন্মভূমি।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "bhola",
+        "bhola history",
+        "bangladesh's largest island: dakhin shahbazpur",
+        "দেশের বৃহত্তম দ্বীপ জেলা দক্ষিণ শাহবাজপুর (ভোলা)"
+      ]
+    }
+  ]
 }

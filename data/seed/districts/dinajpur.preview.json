@@ -47,8 +47,153 @@
     "updatedAt": "2026-12-15",
     "searchAliases": ["dinajpur", "দিনাজপুর", "kantajew", "ramsagar", "kataribhog"]
   },
-  "places": [],
-  "foods": [],
+  "places": [
+    {
+      "slug": "kantajew-temple",
+      "districtSlug": "dinajpur",
+      "name": {
+        "en": "Kantajew Terracotta Temple",
+        "bn": "কান্তজিউ টেরাকোটা মন্দির"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 25.6217,
+        "lng": 88.6355
+      },
+      "story": {
+        "en": "Completed in 1752 by Maharaja Prannath, every square inch of this navaratna Hindu temple is clad in exquisite handcrafted terracotta panels depicting epics and Mughal courts.",
+        "bn": "১৭৫২ সালে নির্মিত নবরত্ন এই মন্দিরের প্রতিটি ইঞ্চি পোড়ামাটির অপূর্ব টেরাকোটা ফলকে সজ্জিত, যেখানে রামায়ণ, মহাভারত ও মোগল আমলের দৃশ্য খোদাই করা।"
+      },
+      "openingHours": {
+        "en": "06:00–18:00 daily",
+        "bn": "প্রতিদিন সকাল ৬:০০–সন্ধ্যা ৬:০০"
+      },
+      "entryFeeBdt": {
+        "min": 0,
+        "max": 50
+      },
+      "bestMonths": [10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/kantajew-temple.webp",
+          "alt": {
+            "en": "Ornate terracotta facade of Kantajew Temple in Dinajpur",
+            "bn": "দিনাজপুরের কান্তজিউ মন্দিরের টেরাকোটা কারুকাজ"
+          },
+          "credit": "Jubair1985 (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kantajew_Temple_Dinajpur_Galery.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "dinajpur",
+        "kantajew temple",
+        "kantajew terracotta temple",
+        "কান্তজিউ টেরাকোটা মন্দির"
+      ]
+    },
+    {
+      "slug": "ramsagar-national-park",
+      "districtSlug": "dinajpur",
+      "name": {
+        "en": "Ramsagar Dighi & National Park",
+        "bn": "রামসাগর দিঘি ও জাতীয় উদ্যান"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 25.6367,
+        "lng": 88.6505
+      },
+      "story": {
+        "en": "The largest man-made reservoir in Bangladesh, excavated in the 1750s by Raja Ram Nath, ringed by leafy red-soil walking paths.",
+        "bn": "অষ্টাদশ শতকে রাজা রামনাথ কর্তৃক খননকৃত বাংলাদেশের বৃহত্তম মানবসৃষ্ট দিঘি ও সবুজ বৃক্ষশোভিত জাতীয় উদ্যান।"
+      },
+      "openingHours": {
+        "en": "07:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৭:০০–বিকাল ৫:৩০"
+      },
+      "entryFeeBdt": {
+        "min": 20,
+        "max": 50
+      },
+      "bestMonths": [10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/ramsagar-national-park.webp",
+          "alt": {
+            "en": "Serene waters of Ramsagar Lake in Dinajpur",
+            "bn": "দিনাজপুরের রামসাগর দিঘির শান্ত জলরাশি"
+          },
+          "credit": "Panchalsonasan (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ramsagar_Lake_Godhra.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "dinajpur",
+        "ramsagar national park",
+        "ramsagar dighi & national park",
+        "রামসাগর দিঘি ও জাতীয় উদ্যান"
+      ]
+    }
+  ],
+  "foods": [
+    {
+      "slug": "dinajpur-kataribhog-polao-papad",
+      "districtSlug": "dinajpur",
+      "name": {
+        "en": "Kataribhog Polao & Dinajpur Lichu",
+        "bn": "কাটারিভোগ চালের পোলাও ও দিনাজপুরের লিচু"
+      },
+      "description": {
+        "en": "Fragrant GI-certified Kataribhog aromatic rice cooked with ghee, alongside sweet Bombai and Madraji lychees in May–June.",
+        "bn": "দিনাজপুরের জিআই স্বীকৃত সুগন্ধি কাটারিভোগ চালের পোলাও এবং গ্রীষ্মকালীন রসালো লিচু।"
+      },
+      "priceRangeBdt": {
+        "min": 180,
+        "max": 360
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Rustom / Munshipara Eateries",
+            "bn": "রুস্তম হোটেল ও মুন্সিপাড়া খাবারের দোকান"
+          },
+          "area": {
+            "en": "Munshipara & Station Road, Dinajpur",
+            "bn": "মুন্সিপাড়া ও স্টেশন রোড, দিনাজপুর"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/dinajpur-kataribhog-rice.webp",
+        "alt": {
+          "en": "Aromatic Dinajpur Kataribhog rice",
+          "bn": "দিনাজপুরের সুগন্ধি কাটারিভোগ চাল"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "dinajpur",
+        "dinajpur kataribhog polao papad",
+        "kataribhog polao & dinajpur lichu",
+        "কাটারিভোগ চালের পোলাও ও দিনাজপুরের লিচু"
+      ]
+    }
+  ],
   "products": [
     {
       "slug": "dinajpur-kataribhog-rice",
@@ -90,6 +235,123 @@
       "searchAliases": ["kataribhog", "কাটারিভোগ"]
     }
   ],
-  "routes": [],
-  "stays": []
+  "routes": [
+    {
+      "id": "dhaka-dinajpur-train",
+      "districtSlug": "dinajpur",
+      "origin": "dhaka",
+      "summaryMode": "train",
+      "easiestBadge": true,
+      "totalDistanceKm": 336,
+      "totalDurationMin": {
+        "min": 408,
+        "max": 552
+      },
+      "totalFareBdt": {
+        "min": 455,
+        "max": 1550
+      },
+      "tips": {
+        "en": "Kantajew's annual Rash Mela draws crowds in November.",
+        "bn": "নভেম্বরে কান্তজিউ মন্দিরে ঐতিহ্যবাহী রাসমেলা বসে।"
+      },
+      "legs": [
+        {
+          "mode": "train",
+          "fromHub": {
+            "en": "Kamalapur Railway Station, Dhaka",
+            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+          },
+          "toHub": {
+            "en": "Dinajpur Sites",
+            "bn": "দিনাজপুর দর্শনীয় স্থান"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 408,
+            "max": 552
+          },
+          "fareBdt": {
+            "min": 455,
+            "max": 1550
+          },
+          "note": {
+            "en": "Take Ekota, Drutojan, or Panchagarh Express across Jamuna Bridge directly to Dinajpur Station.",
+            "bn": "কমলাপুর থেকে একতা, দ্রুতযান বা পঞ্চগড় এক্সপ্রেস ট্রেনে সরাসরি দিনাজপুর স্টেশনে নামুন।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["dinajpur", "dhaka", "train", "dhaka to dinajpur"]
+    }
+  ],
+  "stays": [
+    {
+      "id": "stay-dinajpur-parjatan",
+      "name": {
+        "en": "Parjatan Motel / Hotel Mrigoya",
+        "bn": "পর্যটন মোটেল / হোটেল মৃগয়া"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Sadar, Dinajpur",
+        "bn": "দিনাজপুর সদর"
+      },
+      "priceBandBdt": {
+        "min": 1500,
+        "max": 4000
+      },
+      "districtSlug": "dinajpur",
+      "isSponsored": false,
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["dinajpur", "parjatan motel / hotel mrigoya"]
+    }
+  ],
+  "traditions": [
+    {
+      "slug": "dinajpur-living-tradition",
+      "districtSlug": "dinajpur",
+      "name": {
+        "en": "Kantajew Rash Mela & Harvest Folk Songs",
+        "bn": "কান্তজিউ রাসমেলা ও ভাওয়াইয়া সংগীত"
+      },
+      "description": {
+        "en": "Every Kartik full moon, Dinajpur hosts a month-long folk fair beside Kantajew Temple alongside traditional northern Bhawaiya melodies.",
+        "bn": "কার্তিক পূর্ণিমায় কান্তজিউ মন্দির প্রাঙ্গণে মাসব্যাপী ঐতিহ্যবাহী রাসমেলা ও উত্তরাঞ্চলের ভাওয়াইয়া গান অনুষ্ঠিত হয়।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "dinajpur",
+        "kantajew rash mela & harvest folk songs",
+        "কান্তজিউ রাসমেলা ও ভাওয়াইয়া সংগীত"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "slug": "dinajpur-short-history",
+      "districtSlug": "dinajpur",
+      "title": {
+        "en": "The Terracotta Kingdom of Kantanagar",
+        "bn": "কান্তনগর ও দিনাজপুর রাজবাড়ির ইতিহাস"
+      },
+      "summary": {
+        "en": "How the Dinajpur Raj family built Bengal's crowning 18th-century terracotta monument.",
+        "bn": "অষ্টাদশ শতকে দিনাজপুরের মহারাজা প্রাণনাথ ও রামনাথের হাতে গড়ে ওঠা টেরাকোটা স্থাপত্যের ইতিহাস।"
+      },
+      "body": {
+        "en": "Under Maharaja Prannath and his adopted son Ramnath in the early 1700s, Dinajpur flourished as an artistic hub producing Kantajew Temple, the colossal Ramsagar tank, and enduring agricultural wealth.",
+        "bn": "১৭০০-এর দশকে মহারাজা প্রাণনাথ ও রামনাথের শাসনামলে কান্তজিউ মন্দির ও রামসাগর দিঘি নির্মিত হয়, যা দিনাজপুরকে উত্তরবঙ্গের সমৃদ্ধ সাংস্কৃতিক কেন্দ্রে পরিণত করে।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "dinajpur",
+        "dinajpur history",
+        "the terracotta kingdom of kantanagar",
+        "কান্তনগর ও দিনাজপুর রাজবাড়ির ইতিহাস"
+      ]
+    }
+  ]
 }

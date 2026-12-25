@@ -47,9 +47,263 @@
     "updatedAt": "2026-12-15",
     "searchAliases": ["netrokona", "নেত্রকোনা", "birisiri", "durgapur", "someshwari"]
   },
-  "places": [],
-  "foods": [],
+  "places": [
+    {
+      "slug": "birisiri-china-clay-hills",
+      "districtSlug": "netrokona",
+      "name": {
+        "en": "Birisiri China Clay Hills & Someshwari River",
+        "bn": "বিরিশিরি চিনামাটির পাহাড় ও সোমেশ্বরী নদী"
+      },
+      "category": "hill",
+      "coordinates": {
+        "lat": 24.871,
+        "lng": 90.7279
+      },
+      "story": {
+        "en": "Turquoise quarry lakes framed by pink-and-white kaolin clay hills and the crystal sandbars of the Someshwari River in Durgapur.",
+        "bn": "দুর্গাপুরের বিরিশিরিতে সাদা-গোলাপি চিনামাটির পাহাড়, নীল জলের লেক ও স্বচ্ছ সোমেশ্বরী নদী।"
+      },
+      "openingHours": {
+        "en": "07:00–17:00",
+        "bn": "সকাল ৭:০০–বিকাল ৫:০০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/netrokona-hero.webp",
+          "alt": {
+            "en": "Birisiri China Clay Hills & Someshwari River",
+            "bn": "বিরিশিরি চিনামাটির পাহাড় ও সোমেশ্বরী নদী"
+          },
+          "credit": "Shubha Sarker (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beautiful_Durgapur.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "netrokona",
+        "birisiri china clay hills",
+        "birisiri china clay hills & someshwari river",
+        "বিরিশিরি চিনামাটির পাহাড় ও সোমেশ্বরী নদী"
+      ]
+    },
+    {
+      "slug": "ranikhong-mission-susang-durgapur",
+      "districtSlug": "netrokona",
+      "name": {
+        "en": "Ranikhong Church & Susang Durgapur Rajbari",
+        "bn": "রানীখং মিশন ও সুসং দুর্গাপুর রাজবাড়ি"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 24.885,
+        "lng": 90.7419
+      },
+      "story": {
+        "en": "1912 hillside church overlooking the Meghalaya border alongside the historic Susang Zamindar estate.",
+        "bn": "সোমেশ্বরী তীরের উঁচু টিলায় ১৯১২ সালের রানীখং গির্জা ও সুসং রাজবাড়ি।"
+      },
+      "openingHours": {
+        "en": "08:00–17:00",
+        "bn": "সকাল ৮:০০–বিকাল ৫:০০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/netrokona-hero.webp",
+          "alt": {
+            "en": "Ranikhong Church & Susang Durgapur Rajbari",
+            "bn": "রানীখং মিশন ও সুসং দুর্গাপুর রাজবাড়ি"
+          },
+          "credit": "Shubha Sarker (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beautiful_Durgapur.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "netrokona",
+        "ranikhong mission susang durgapur",
+        "ranikhong church & susang durgapur rajbari",
+        "রানীখং মিশন ও সুসং দুর্গাপুর রাজবাড়ি"
+      ]
+    }
+  ],
+  "foods": [
+    {
+      "slug": "netrokona-balish-misti",
+      "districtSlug": "netrokona",
+      "name": {
+        "en": "Netrokona Giant Balish Misti (Pillow Sweet)",
+        "bn": "নেত্রকোনার বিখ্যাত বালিশ মিষ্টি"
+      },
+      "description": {
+        "en": "Pillow-shaped giant chhana sweet coated in rich kheer, invented by Gaya Nath Ghosh a century ago.",
+        "bn": "গয়ানাথ ঘোষের উদ্ভাবিত ক্ষীরের প্রলেপযুক্ত নেত্রকোনার শতবর্ষী বিশাল বালিশ মিষ্টি।"
+      },
+      "priceRangeBdt": {
+        "min": 100,
+        "max": 500
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Netrokona Heritage Kitchen",
+            "bn": "নেত্রকোনা ঐতিহ্যবাহী খাবার"
+          },
+          "area": {
+            "en": "Barhatta Road, Netrokona",
+            "bn": "বড়বাজার ও বারহাট্টা রোড"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/naogaon-pera-sondesh.webp",
+        "alt": {
+          "en": "Netrokona Giant Balish Misti (Pillow Sweet)",
+          "bn": "নেত্রকোনার বিখ্যাত বালিশ মিষ্টি"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "netrokona",
+        "netrokona balish misti",
+        "netrokona giant balish misti (pillow sweet)",
+        "নেত্রকোনার বিখ্যাত বালিশ মিষ্টি"
+      ]
+    }
+  ],
   "products": [],
-  "routes": [],
-  "stays": []
+  "routes": [
+    {
+      "id": "dhaka-netrokona-train",
+      "districtSlug": "netrokona",
+      "origin": "dhaka",
+      "summaryMode": "train",
+      "easiestBadge": true,
+      "totalDistanceKm": 160,
+      "totalDurationMin": {
+        "min": 204,
+        "max": 276
+      },
+      "totalFareBdt": {
+        "min": 210,
+        "max": 650
+      },
+      "tips": {
+        "en": "Mohanganj & Haor Express reach Netrokona; buses from Mohakhali go straight to Birisiri.",
+        "bn": "মোহনগঞ্জ ও হাওর এক্সপ্রেসে নেত্রকোনা অথবা মহাখালী থেকে সরাসরি বিরিশিরি বাস চলে।"
+      },
+      "legs": [
+        {
+          "mode": "train",
+          "fromHub": {
+            "en": "Kamalapur Railway Station, Dhaka",
+            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+          },
+          "toHub": {
+            "en": "Netrokona Sadar",
+            "bn": "নেত্রকোনা সদর"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 204,
+            "max": 276
+          },
+          "fareBdt": {
+            "min": 210,
+            "max": 650
+          },
+          "note": {
+            "en": "Mohanganj & Haor Express reach Netrokona; buses from Mohakhali go straight to Birisiri.",
+            "bn": "মোহনগঞ্জ ও হাওর এক্সপ্রেসে নেত্রকোনা অথবা মহাখালী থেকে সরাসরি বিরিশিরি বাস চলে।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["netrokona", "dhaka", "train", "dhaka to netrokona"]
+    }
+  ],
+  "stays": [
+    {
+      "id": "stay-netrokona-primary",
+      "districtSlug": "netrokona",
+      "name": {
+        "en": "YWCA Guest House Birisiri / Swarnakamal",
+        "bn": "ওয়াইডব্লিউসিএ গেস্ট হাউস, বিরিশিরি"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Birisiri, Durgapur & Netrokona",
+        "bn": "বিরিশিরি ও নেত্রকোনা শহর"
+      },
+      "priceBandBdt": {
+        "min": 1200,
+        "max": 3600
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["netrokona", "ywca guest house birisiri / swarnakamal"]
+    }
+  ],
+  "traditions": [
+    {
+      "slug": "netrokona-living-tradition",
+      "districtSlug": "netrokona",
+      "name": {
+        "en": "Garo & Hajong Tribal Festivals (Wangala)",
+        "bn": "গারো ও হাজংদের ওয়ানগালা উৎসব"
+      },
+      "description": {
+        "en": "Vibrant Garo Wangala harvest drum dances and Hajong heritage at the Birisiri Tribal Cultural Academy.",
+        "bn": "বিরিশিরি ক্ষুদ্র নৃগোষ্ঠী কালচারাল একাডেমিতে গারো ও হাজং সম্প্রদায়ের ওয়ানগালা উৎসব।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "netrokona",
+        "garo & hajong tribal festivals (wangala)",
+        "গারো ও হাজংদের ওয়ানগালা উৎসব"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "slug": "netrokona-short-history",
+      "districtSlug": "netrokona",
+      "title": {
+        "en": "Tanka Movement, Susang Rajas & Balish Misti",
+        "bn": "টংক আন্দোলন, সুসং রাজবাড়ি ও বালিশ মিষ্টি"
+      },
+      "summary": {
+        "en": "Garo-Hajong frontier of peasant history, turquoise clay lakes, and folk ballads.",
+        "bn": "টংক আন্দোলনের ইতিহাস ও চিনামাটির পাহাড়।"
+      },
+      "body": {
+        "en": "Home to the 1940s Tanka peasant movement led by Comrade Moni Singh and the Garo–Hajong hills of Susang Durgapur, Netrokona blends borderland ecology with the legacy of Balish Misti and Humayun Ahmed's Kendua.",
+        "bn": "কমরেড মণি সিংহের টংক আন্দোলন, সুসং দুর্গাপুরের চিনামাটির পাহাড় ও কেন্দুয়ার সাহিত্যিক ঐতিহ্য নেত্রকোনার গর্ব।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "netrokona",
+        "netrokona history",
+        "tanka movement, susang rajas & balish misti",
+        "টংক আন্দোলন, সুসং রাজবাড়ি ও বালিশ মিষ্টি"
+      ]
+    }
+  ]
 }

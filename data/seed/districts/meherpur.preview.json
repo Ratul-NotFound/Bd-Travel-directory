@@ -47,9 +47,263 @@
     "updatedAt": "2026-12-15",
     "searchAliases": ["meherpur", "মেহেরপুর", "mujibnagar", "amjhupi"]
   },
-  "places": [],
-  "foods": [],
+  "places": [
+    {
+      "slug": "mujibnagar-memorial-complex",
+      "districtSlug": "meherpur",
+      "name": {
+        "en": "Mujibnagar Liberation Memorial & Mango Grove",
+        "bn": "মুজিবনগর স্মৃতিসৌধ ও আম্রকানন"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 23.7622,
+        "lng": 88.6318
+      },
+      "story": {
+        "en": "Historic Baidyanathtala mango grove where Bangladesh's first provisional government took oath on 17 April 1971.",
+        "bn": "বৈদ্যনাথতলার ঐতিহাসিক আম্রকানন—যেখানে ১৯৭১ সালের ১৭ এপ্রিল বাংলাদেশের প্রথম অস্থায়ী সরকার শপথ গ্রহণ করে।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30",
+        "bn": "সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [5, 6, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/meherpur-hero.webp",
+          "alt": {
+            "en": "Mujibnagar Liberation Memorial & Mango Grove",
+            "bn": "মুজিবনগর স্মৃতিসৌধ ও আম্রকানন"
+          },
+          "credit": "Masum-al-hasan (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mujibnogor_smritisoudho_lal_monch.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "meherpur",
+        "mujibnagar memorial complex",
+        "mujibnagar liberation memorial & mango grove",
+        "মুজিবনগর স্মৃতিসৌধ ও আম্রকানন"
+      ]
+    },
+    {
+      "slug": "amjhupi-nilkuthi-bhatpara",
+      "districtSlug": "meherpur",
+      "name": {
+        "en": "Amjhupi Nilkuthi (Indigo Planters' Bungalow)",
+        "bn": "আমঝুপি নীলকুঠি"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 23.7762,
+        "lng": 88.6458
+      },
+      "story": {
+        "en": "19th-century colonial indigo plantation manor beside the Kazla River, tied to Bengal's Indigo Revolt.",
+        "bn": "কাজলা নদীর তীরে অবস্থিত উনিশ শতকের ঐতিহাসিক আমঝুপি নীলকুঠি ও নীল বিদ্রোহের স্মারক।"
+      },
+      "openingHours": {
+        "en": "09:00–17:00",
+        "bn": "সকাল ৯:০০–বিকাল ৫:০০"
+      },
+      "bestMonths": [5, 6, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/meherpur-hero.webp",
+          "alt": {
+            "en": "Amjhupi Nilkuthi (Indigo Planters' Bungalow)",
+            "bn": "আমঝুপি নীলকুঠি"
+          },
+          "credit": "Masum-al-hasan (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mujibnogor_smritisoudho_lal_monch.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "meherpur",
+        "amjhupi nilkuthi bhatpara",
+        "amjhupi nilkuthi (indigo planters' bungalow)",
+        "আমঝুপি নীলকুঠি"
+      ]
+    }
+  ],
+  "foods": [
+    {
+      "slug": "meherpur-sabri-mango-rasakadam",
+      "districtSlug": "meherpur",
+      "name": {
+        "en": "Meherpur Rasakadam & Himsagar Mango",
+        "bn": "মেহেরপুরের রসকদম ও হিমসাগর আম"
+      },
+      "description": {
+        "en": "Pear-shaped saffron Rasakadam sweets and juicy Himsagar mangoes from Baidyanathtala orchards.",
+        "bn": "মেহেরপুরের ঐতিহ্যবাহী সাবিত্রী ও রসকদম মিষ্টি এবং সুমিষ্ট হিমসাগর আম।"
+      },
+      "priceRangeBdt": {
+        "min": 180,
+        "max": 420
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Meherpur Heritage Kitchen",
+            "bn": "মেহেরপুর ঐতিহ্যবাহী খাবার"
+          },
+          "area": {
+            "en": "Boro Bazar & Mujibnagar Road",
+            "bn": "বড় বাজার ও মুজিবনগর রোড"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/khirsapat-mango.webp",
+        "alt": {
+          "en": "Meherpur Rasakadam & Himsagar Mango",
+          "bn": "মেহেরপুরের রসকদম ও হিমসাগর আম"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "meherpur",
+        "meherpur sabri mango rasakadam",
+        "meherpur rasakadam & himsagar mango",
+        "মেহেরপুরের রসকদম ও হিমসাগর আম"
+      ]
+    }
+  ],
   "products": [],
-  "routes": [],
-  "stays": []
+  "routes": [
+    {
+      "id": "dhaka-meherpur-bus",
+      "districtSlug": "meherpur",
+      "origin": "dhaka",
+      "summaryMode": "bus",
+      "easiestBadge": true,
+      "totalDistanceKm": 258,
+      "totalDurationMin": {
+        "min": 281,
+        "max": 379
+      },
+      "totalFareBdt": {
+        "min": 650,
+        "max": 1100
+      },
+      "tips": {
+        "en": "JR & Chuadanga Deluxe run directly from Dhaka to Meherpur.",
+        "bn": "গাবতলী থেকে সরাসরি বাসে সাড়ে ৫ ঘণ্টায় মেহেরপুর যাওয়া যায়।"
+      },
+      "legs": [
+        {
+          "mode": "bus",
+          "fromHub": {
+            "en": "Gabtoli / Kalyanpur, Dhaka",
+            "bn": "গাবতলী / কল্যাণপুর, ঢাকা"
+          },
+          "toHub": {
+            "en": "Meherpur Sadar",
+            "bn": "মেহেরপুর সদর"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 281,
+            "max": 379
+          },
+          "fareBdt": {
+            "min": 650,
+            "max": 1100
+          },
+          "note": {
+            "en": "JR & Chuadanga Deluxe run directly from Dhaka to Meherpur.",
+            "bn": "গাবতলী থেকে সরাসরি বাসে সাড়ে ৫ ঘণ্টায় মেহেরপুর যাওয়া যায়।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["meherpur", "dhaka", "bus", "dhaka to meherpur"]
+    }
+  ],
+  "stays": [
+    {
+      "id": "stay-meherpur-primary",
+      "districtSlug": "meherpur",
+      "name": {
+        "en": "Mujibnagar Tourist Motel / Hotel Fin",
+        "bn": "মুজিবনগর পর্যটন মোটেল, মেহেরপুর"
+      },
+      "tier": "budget",
+      "area": {
+        "en": "Mujibnagar & Hotel Bazar",
+        "bn": "মুজিবনগর ও হোটেল বাজার"
+      },
+      "priceBandBdt": {
+        "min": 1000,
+        "max": 2800
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["meherpur", "mujibnagar tourist motel / hotel fin"]
+    }
+  ],
+  "traditions": [
+    {
+      "slug": "meherpur-living-tradition",
+      "districtSlug": "meherpur",
+      "name": {
+        "en": "17 April Mujibnagar Heritage & Mango Culture",
+        "bn": "১৭ এপ্রিল মুজিবনগর দিবস ও লোকশিল্প"
+      },
+      "description": {
+        "en": "Annual national commemorations in the Baidyanathtala mango grove.",
+        "bn": "ঐতিহাসিক ১৭ এপ্রিল মুজিবনগর দিবস ও গ্রামীণ মেলা।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "meherpur",
+        "17 april mujibnagar heritage & mango culture",
+        "১৭ এপ্রিল মুজিবনগর দিবস ও লোকশিল্প"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "slug": "meherpur-short-history",
+      "districtSlug": "meherpur",
+      "title": {
+        "en": "From Indigo Revolt at Amjhupi to 17 April 1971",
+        "bn": "আমঝুপি নীলকুঠি থেকে ১৯৭১-এর মুজিবনগর"
+      },
+      "summary": {
+        "en": "Where the Provisional Government of Bangladesh was sworn in.",
+        "bn": "বাংলাদেশের প্রথম সরকারের শপথগ্রহণের ঐতিহাসিক ভূমি।"
+      },
+      "body": {
+        "en": "After witnessing 19th-century peasant resistance against British indigo planters at Amjhupi, Meherpur's Baidyanathtala mango grove entered world history on 17 April 1971 as Mujibnagar.",
+        "bn": "নীল বিদ্রোহের স্মৃতিবিজড়িত আমঝুপি ও ১৯৭১ সালের ১৭ এপ্রিল বৈদ্যনাথতলায় প্রথম সরকারের শপথগ্রহণ মেহেরপুরকে চিরস্মরণীয় করেছে।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "meherpur",
+        "meherpur history",
+        "from indigo revolt at amjhupi to 17 april 1971",
+        "আমঝুপি নীলকুঠি থেকে ১৯৭১-এর মুজিবনগর"
+      ]
+    }
+  ]
 }

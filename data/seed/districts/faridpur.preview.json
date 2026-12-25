@@ -47,9 +47,259 @@
     "updatedAt": "2026-12-15",
     "searchAliases": ["faridpur", "ফরিদপুর", "jasimuddin", "bhanga"]
   },
-  "places": [],
-  "foods": [],
+  "places": [
+    {
+      "slug": "river-research-padma-bank",
+      "districtSlug": "faridpur",
+      "name": {
+        "en": "Padma Riverbank & Tepakhola Lake",
+        "bn": "পদ্মা পাড় ও টেপাখোলা লেক"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 23.6071,
+        "lng": 89.8429
+      },
+      "story": {
+        "en": "Scenic Padma riverfronts near Ambikapur paired with Tepakhola Lake parkways, popular for sunset river breezes and country boat rides.",
+        "bn": "অম্বিকাপুর সংলগ্ন পদ্মার তীর এবং টেপাখোলা লেক—সূর্যাস্তে নদীর বাতাস ও নৌকা ভ্রমণের জন্য প্রিয় স্থান।"
+      },
+      "openingHours": {
+        "en": "Open all day",
+        "bn": "সারা দিন খোলা"
+      },
+      "bestMonths": [11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/faridpur-hero.webp",
+          "alt": {
+            "en": "Padma Riverbank & Tepakhola Lake",
+            "bn": "পদ্মা পাড় ও টেপাখোলা লেক"
+          },
+          "credit": "Towhidul Islam 21 (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boro_Vanga,_Faridpur.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "faridpur",
+        "river research padma bank",
+        "padma riverbank & tepakhola lake",
+        "পদ্মা পাড় ও টেপাখোলা লেক"
+      ]
+    },
+    {
+      "slug": "jasimuddin-homestead-ambikapur",
+      "districtSlug": "faridpur",
+      "name": {
+        "en": "Polli Kobi Jasimuddin Homestead",
+        "bn": "পল্লীকবি জসীমউদ্দীনের বাড়ি"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 23.6211,
+        "lng": 89.8569
+      },
+      "story": {
+        "en": "The ancestral village home and museum of Bangladesh's beloved Rural Poet Jasimuddin in Ambikapur beside the Kumar River.",
+        "bn": "কুমার নদের তীরে অম্বিকাপুরে পল্লীকবি জসীমউদ্দীনের পৈতৃক ভিটা ও স্মৃতি জাদুঘর।"
+      },
+      "openingHours": {
+        "en": "09:00–17:00 (Closed Sun)",
+        "bn": "সকাল ৯:০০–বিকাল ৫:০০ (রবিবার বন্ধ)"
+      },
+      "bestMonths": [11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/faridpur-hero.webp",
+          "alt": {
+            "en": "Polli Kobi Jasimuddin Homestead",
+            "bn": "পল্লীকবি জসীমউদ্দীনের বাড়ি"
+          },
+          "credit": "Towhidul Islam 21 (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boro_Vanga,_Faridpur.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "faridpur",
+        "jasimuddin homestead ambikapur",
+        "polli kobi jasimuddin homestead",
+        "পল্লীকবি জসীমউদ্দীনের বাড়ি"
+      ]
+    }
+  ],
+  "foods": [
+    {
+      "slug": "faridpur-khejur-gur-pitha",
+      "districtSlug": "faridpur",
+      "name": {
+        "en": "Faridpur Date-Palm Jaggery & Patali",
+        "bn": "ফরিদপুরের খেজুরের গুড় ও পাটালি"
+      },
+      "description": {
+        "en": "Winter's golden date-palm jaggery and nolen gur patali melted over steaming bhapa and chitoi pitha.",
+        "bn": "শীতের মৌসুমে ফরিদপুরের খাঁটি খেজুরের ঝোলা গুড়, পাটালি ও নলেন গুড়ের ভাপা পিঠা।"
+      },
+      "priceRangeBdt": {
+        "min": 150,
+        "max": 350
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Faridpur Heritage Kitchen",
+            "bn": "ফরিদপুর ঐতিহ্যবাহী খাবার"
+          },
+          "area": {
+            "en": "New Market & Boalmari Bazaar",
+            "bn": "নিউ মার্কেট ও বোয়ালমারী বাজার"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/coconut-pitha-bagerhat.webp",
+        "alt": {
+          "en": "Faridpur Date-Palm Jaggery & Patali",
+          "bn": "ফরিদপুরের খেজুরের গুড় ও পাটালি"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "faridpur",
+        "faridpur khejur gur pitha",
+        "faridpur date-palm jaggery & patali",
+        "ফরিদপুরের খেজুরের গুড় ও পাটালি"
+      ]
+    }
+  ],
   "products": [],
-  "routes": [],
-  "stays": []
+  "routes": [
+    {
+      "id": "dhaka-faridpur-train",
+      "districtSlug": "faridpur",
+      "origin": "dhaka",
+      "summaryMode": "train",
+      "easiestBadge": true,
+      "totalDistanceKm": 130,
+      "totalDurationMin": {
+        "min": 128,
+        "max": 173
+      },
+      "totalFareBdt": {
+        "min": 185,
+        "max": 520
+      },
+      "tips": {
+        "en": "Sundarban & Benapole Express cross Padma Bridge in ~2.5 hours.",
+        "bn": "পদ্মা সেতু দিয়ে সুন্দরবন ও বেনাপোল এক্সপ্রেসে আড়াই ঘণ্টায় যাওয়া যায়।"
+      },
+      "legs": [
+        {
+          "mode": "train",
+          "fromHub": {
+            "en": "Kamalapur / Padma Bridge Rail, Dhaka",
+            "bn": "কমলাপুর রেলস্টেশন, ঢাকা"
+          },
+          "toHub": {
+            "en": "Faridpur Sadar",
+            "bn": "ফরিদপুর সদর"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 128,
+            "max": 173
+          },
+          "fareBdt": {
+            "min": 185,
+            "max": 520
+          },
+          "note": {
+            "en": "Sundarban & Benapole Express cross Padma Bridge in ~2.5 hours.",
+            "bn": "পদ্মা সেতু দিয়ে সুন্দরবন ও বেনাপোল এক্সপ্রেসে আড়াই ঘণ্টায় যাওয়া যায়।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["faridpur", "dhaka", "train", "dhaka to faridpur"]
+    }
+  ],
+  "stays": [
+    {
+      "id": "stay-faridpur-primary",
+      "districtSlug": "faridpur",
+      "name": {
+        "en": "Hotel Raffles Inn / Circuit House Road",
+        "bn": "হোটেল রাফেলস ইন, ফরিদপুর"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Goalchamat, Faridpur",
+        "bn": "গোয়ালচামট, ফরিদপুর"
+      },
+      "priceBandBdt": {
+        "min": 1500,
+        "max": 4200
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["faridpur", "hotel raffles inn / circuit house road"]
+    }
+  ],
+  "traditions": [
+    {
+      "slug": "faridpur-living-tradition",
+      "districtSlug": "faridpur",
+      "name": {
+        "en": "Polli Geeti & Nakshi Kantha",
+        "bn": "পল্লীগীতি ও নকশীকাঁথা"
+      },
+      "description": {
+        "en": "Pastoral folk ballads inspired by Jasimuddin's Nakshi Kanthar Math continue to shape Faridpur's cultural identity.",
+        "bn": "জসীমউদ্দীনের 'নকশীকাঁথার মাঠ' ঘিরে গড়ে ওঠা পল্লীগীতি ও সূচিশিল্পের চর্চা আজও জীবন্ত।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["faridpur", "polli geeti & nakshi kantha", "পল্লীগীতি ও নকশীকাঁথা"]
+    }
+  ],
+  "stories": [
+    {
+      "slug": "faridpur-short-history",
+      "districtSlug": "faridpur",
+      "title": {
+        "en": "From Fatehabad Mint to the Rural Poet's Homeland",
+        "bn": "ফতেহাবাদ টাঁকশাল থেকে পল্লীকবির অম্বিকাপুর"
+      },
+      "summary": {
+        "en": "Medieval Bengal's Sultanate mint city on the Padma.",
+        "bn": "সুলতানি আমলের ফতেহাবাদ ও সাহিত্য-ঐতিহ্যের ফরিদপুর।"
+      },
+      "body": {
+        "en": "Known as Fatehabad in Sultanate Bengal, Faridpur served as an important riverine mint and administrative center before giving Bengal poet Jasimuddin.",
+        "bn": "সুলতানি আমলে ফতেহাবাদ নামে পরিচিত ফরিদপুর পদ্মাবিধৌত অঞ্চলের গুরুত্বপূর্ণ বাণিজ্য ও সাংস্কৃতিক কেন্দ্র ছিল।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "faridpur",
+        "faridpur history",
+        "from fatehabad mint to the rural poet's homeland",
+        "ফতেহাবাদ টাঁকশাল থেকে পল্লীকবির অম্বিকাপুর"
+      ]
+    }
+  ]
 }

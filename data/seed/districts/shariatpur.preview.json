@@ -47,9 +47,263 @@
     "updatedAt": "2026-12-15",
     "searchAliases": ["shariatpur", "শরীয়তপুর", "zajira", "sureshwar"]
   },
-  "places": [],
-  "foods": [],
+  "places": [
+    {
+      "slug": "kartikpur-zamindar-bari-sureswar",
+      "districtSlug": "shariatpur",
+      "name": {
+        "en": "Kartikpur Zamindar Bari & Sureswar Darbar",
+        "bn": "কার্তিকপুর জমিদার বাড়ি ও সুরেশ্বর দরবার"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 23.2423,
+        "lng": 90.4348
+      },
+      "story": {
+        "en": "Historic 19th-century mansions and mango groves near Bhedarganj alongside the riverside Sureswar shrine.",
+        "bn": "ভেদরগঞ্জের কাছে কার্তিকপুরের প্রাচীন জমিদার বাড়ি ও পদ্মা তীরের সুরেশ্বর দরবার শরীফ।"
+      },
+      "openingHours": {
+        "en": "08:00–17:00",
+        "bn": "সকাল ৮:০০–বিকাল ৫:০০"
+      },
+      "bestMonths": [11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/shariatpur-hero.webp",
+          "alt": {
+            "en": "Kartikpur Zamindar Bari & Sureswar Darbar",
+            "bn": "কার্তিকপুর জমিদার বাড়ি ও সুরেশ্বর দরবার"
+          },
+          "credit": "Chishtinagarkhanka-e-chishtia (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chishtinagar.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "shariatpur",
+        "kartikpur zamindar bari sureswar",
+        "kartikpur zamindar bari & sureswar darbar",
+        "কার্তিকপুর জমিদার বাড়ি ও সুরেশ্বর দরবার"
+      ]
+    },
+    {
+      "slug": "rudrakar-math-padma-bridge-south",
+      "districtSlug": "shariatpur",
+      "name": {
+        "en": "Rudrakar Math & Jajira Padma Shore",
+        "bn": "রুদ্রকর মঠ ও জাজিরা পদ্মা পাড়"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 23.2563,
+        "lng": 90.4488
+      },
+      "story": {
+        "en": "Striking tiered brick temple in Rudrakar paired with breezy river embankments at Jajira near the Padma Bridge south end.",
+        "bn": "রুদ্রকরের প্রাচীন চূড়াযুক্ত মঠ ও পদ্মা সেতুর জাজিরা প্রান্তের মনোরম নদীর পাড়।"
+      },
+      "openingHours": {
+        "en": "07:00–18:00",
+        "bn": "সকাল ৭:০০–সন্ধ্যা ৬:০০"
+      },
+      "bestMonths": [11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/shariatpur-hero.webp",
+          "alt": {
+            "en": "Rudrakar Math & Jajira Padma Shore",
+            "bn": "রুদ্রকর মঠ ও জাজিরা পদ্মা পাড়"
+          },
+          "credit": "Chishtinagarkhanka-e-chishtia (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chishtinagar.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "shariatpur",
+        "rudrakar math padma bridge south",
+        "rudrakar math & jajira padma shore",
+        "রুদ্রকর মঠ ও জাজিরা পদ্মা পাড়"
+      ]
+    }
+  ],
+  "foods": [
+    {
+      "slug": "shariatpur-naria-ilish-bibikhana",
+      "districtSlug": "shariatpur",
+      "name": {
+        "en": "Naria Padma Ilish & Bibikhana Pitha",
+        "bn": "নড়িয়ার পদ্মার ইলিশ ও বিবিখানা পিঠা"
+      },
+      "description": {
+        "en": "River-fresh Padma hilsa from Naria ghat and saffron-scented steamed Bibikhana cake.",
+        "bn": "নড়িয়া ঘাটের পদ্মার ইলিশ এবং ঐতিহ্যবাহী বিবিখানা পিঠা।"
+      },
+      "priceRangeBdt": {
+        "min": 250,
+        "max": 650
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Shariatpur Heritage Kitchen",
+            "bn": "শরীয়তপুর ঐতিহ্যবাহী খাবার"
+          },
+          "area": {
+            "en": "Naria Bazar & Jajira",
+            "bn": "নড়িয়া বাজার ও জাজিরা"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/bangladesh-hilsa-ilish.webp",
+        "alt": {
+          "en": "Naria Padma Ilish & Bibikhana Pitha",
+          "bn": "নড়িয়ার পদ্মার ইলিশ ও বিবিখানা পিঠা"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "shariatpur",
+        "shariatpur naria ilish bibikhana",
+        "naria padma ilish & bibikhana pitha",
+        "নড়িয়ার পদ্মার ইলিশ ও বিবিখানা পিঠা"
+      ]
+    }
+  ],
   "products": [],
-  "routes": [],
-  "stays": []
+  "routes": [
+    {
+      "id": "dhaka-shariatpur-bus",
+      "districtSlug": "shariatpur",
+      "origin": "dhaka",
+      "summaryMode": "bus",
+      "easiestBadge": true,
+      "totalDistanceKm": 128,
+      "totalDurationMin": {
+        "min": 94,
+        "max": 126
+      },
+      "totalFareBdt": {
+        "min": 220,
+        "max": 350
+      },
+      "tips": {
+        "en": "Direct Padma Bridge coaches reach Shariatpur via Jajira in under 2 hours.",
+        "bn": "পদ্মা সেতুর জাজিরা প্রান্ত দিয়ে ২ ঘণ্টার কম সময়ে শরীয়তপুর যাওয়া যায়।"
+      },
+      "legs": [
+        {
+          "mode": "bus",
+          "fromHub": {
+            "en": "Gulistan / Jatrabari, Dhaka",
+            "bn": "গুলিস্তান / যাত্রাবাড়ী, ঢাকা"
+          },
+          "toHub": {
+            "en": "Shariatpur Sadar",
+            "bn": "শরীয়তপুর সদর"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 94,
+            "max": 126
+          },
+          "fareBdt": {
+            "min": 220,
+            "max": 350
+          },
+          "note": {
+            "en": "Direct Padma Bridge coaches reach Shariatpur via Jajira in under 2 hours.",
+            "bn": "পদ্মা সেতুর জাজিরা প্রান্ত দিয়ে ২ ঘণ্টার কম সময়ে শরীয়তপুর যাওয়া যায়।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["shariatpur", "dhaka", "bus", "dhaka to shariatpur"]
+    }
+  ],
+  "stays": [
+    {
+      "id": "stay-shariatpur-primary",
+      "districtSlug": "shariatpur",
+      "name": {
+        "en": "Hotel Noor / Jajira Padma Cottages",
+        "bn": "হোটেল নূর / জাজিরা পদ্মা রিসোর্ট"
+      },
+      "tier": "budget",
+      "area": {
+        "en": "Palong & Jajira",
+        "bn": "পালং ও জাজিরা"
+      },
+      "priceBandBdt": {
+        "min": 1000,
+        "max": 3200
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["shariatpur", "hotel noor / jajira padma cottages"]
+    }
+  ],
+  "traditions": [
+    {
+      "slug": "shariatpur-living-tradition",
+      "districtSlug": "shariatpur",
+      "name": {
+        "en": "Bibikhana Pitha & Kartikpur Baishakhi Fair",
+        "bn": "বিবিখানা পিঠা ও কার্তিকপুর মেলা"
+      },
+      "description": {
+        "en": "Traditional steamed rice-flour Bibikhana pitha baked in clay pots for weddings and winter feasts.",
+        "bn": "মাটির হাঁড়িতে তৈরি শরীয়তপুরের ঐতিহ্যবাহী বিবিখানা পিঠা ও বৈশাখী মেলা।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "shariatpur",
+        "bibikhana pitha & kartikpur baishakhi fair",
+        "বিবিখানা পিঠা ও কার্তিকপুর মেলা"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "slug": "shariatpur-short-history",
+      "districtSlug": "shariatpur",
+      "title": {
+        "en": "From Bikrampur's Southern Riverlands to Padma Bridge",
+        "bn": "বিক্রমপুরের দক্ষিণাঞ্চল থেকে পদ্মা সেতুর শরীয়তপুর"
+      },
+      "summary": {
+        "en": "Named after 19th-century reformer Haji Shariatullah.",
+        "bn": "ফরায়েজি আন্দোলনের নেতা হাজী শরীয়তুল্লাহর নামে নামকরণ।"
+      },
+      "body": {
+        "en": "Created in 1977 and named after 19th-century social reformer Haji Shariatullah, Shariatpur's riverine char lands are now directly linked to Dhaka via the Padma Bridge at Jajira.",
+        "bn": "১৯ শতকের সংস্কারক হাজী শরীয়তুল্লাহর নামে নামকরণ করা শরীয়তপুর আজ পদ্মা সেতুর মাধ্যমে ঢাকার সাথে সরাসরি যুক্ত।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "shariatpur",
+        "shariatpur history",
+        "from bikrampur's southern riverlands to padma bridge",
+        "বিক্রমপুরের দক্ষিণাঞ্চল থেকে পদ্মা সেতুর শরীয়তপুর"
+      ]
+    }
+  ]
 }

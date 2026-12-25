@@ -572,5 +572,31 @@
       "updatedAt": "2026-12-25",
       "searchAliases": ["jhum", "backstrap loom", "hill weaving", "জুম চাষ", "কোমর তাঁত"]
     }
+  ],
+  "stories": [
+    {
+      "slug": "sangu-valley-bohmong-history",
+      "districtSlug": "bandarban",
+      "title": {
+        "en": "The Sangu River & Bohmong Hill Kingdom",
+        "bn": "সাঙ্গু নদী ও বোমাং পার্বত্য ইতিহাসের কথা"
+      },
+      "summary": {
+        "en": "How the Bohmong Circle chieftaincy and eleven hill communities shaped Bandarban's living heritage.",
+        "bn": "সাঙ্গু উপত্যকায় বোমাং সার্কেল ও এগারোটি নৃগোষ্ঠীর সমন্বিত ইতিহাসের সংক্ষিপ্ত বিবরণ।"
+      },
+      "body": {
+        "en": "Carved by the winding Sangu River—one of the few rivers originating inside Bangladesh—Bandarban evolved as the seat of the Bohmong Circle chieftaincy since the early 17th century. Its mist-covered ridges remain home to Marma, Mro, Bawm, Khyang, Khumi, and Tripura villages connected by highland trails.",
+        "bn": "দেশের অভ্যন্তরে উৎপন্ন অন্যতম নদী সাঙ্গুর তীরে সপ্তদশ শতক থেকে গড়ে ওঠে ঐতিহাসিক বোমাং সার্কেল। মেঘাচ্ছন্ন এই পাহাড়ি জনপদে মারমা, ম্রো, বম, খিয়াং, খুমি ও ত্রিপুরা জনগোষ্ঠীর শতাব্দীপ্রাচীন সংস্কৃতি আজও অক্ষুণ্ণ রয়েছে।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "bohmong history",
+        "sangu river",
+        "bandarban history",
+        "বোমাং",
+        "বান্দরবানের ইতিহাস"
+      ]
+    }
   ]
 }

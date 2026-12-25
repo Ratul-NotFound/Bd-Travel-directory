@@ -47,8 +47,153 @@
     "updatedAt": "2026-12-15",
     "searchAliases": ["comilla", "cumilla", "কুমিল্লা", "rasmalai", "mainamati", "khadi"]
   },
-  "places": [],
-  "foods": [],
+  "places": [
+    {
+      "slug": "shalban-vihara",
+      "districtSlug": "comilla",
+      "name": {
+        "en": "Shalban Vihara & Mainamati Museum",
+        "bn": "শালবন বিহার ও ময়নামতি জাদুঘর"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 23.4607,
+        "lng": 91.1809
+      },
+      "story": {
+        "en": "8th-century Buddhist monastery complex built by Deva dynasty kings along the red-clay Lalmai hills, housing 115 monastic cells.",
+        "bn": "লালমাই পাহাড়ের লাল মাটিতে অষ্টম শতকে দেব বংশের রাজাদের নির্মিত ১১৫ কক্ষবিশিষ্ট ঐতিহাসিক বৌদ্ধ বিহার।"
+      },
+      "openingHours": {
+        "en": "09:00–17:00 (closed Sunday)",
+        "bn": "সকাল ৯:০০–বিকাল ৫:০০ (রবিবার বন্ধ)"
+      },
+      "entryFeeBdt": {
+        "min": 20,
+        "max": 200
+      },
+      "bestMonths": [10, 11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/comilla-hero.webp",
+          "alt": {
+            "en": "Red brick ruins of Shalban Vihara in Cumilla",
+            "bn": "কুমিল্লার শালবন বিহারের প্রাচীন ধ্বংসাবশেষ"
+          },
+          "credit": "Sakib Ahmed Nasim (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shalbon-vihara-04-by-Sakib-Ahmed-Nasim.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "comilla",
+        "shalban vihara",
+        "shalban vihara & mainamati museum",
+        "শালবন বিহার ও ময়নামতি জাদুঘর"
+      ]
+    },
+    {
+      "slug": "moynamoti-war-cemetery",
+      "districtSlug": "comilla",
+      "name": {
+        "en": "Mainamati Commonwealth War Cemetery",
+        "bn": "ময়নামতি ওয়ার সিমেট্রি"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 23.4757,
+        "lng": 91.1959
+      },
+      "story": {
+        "en": "Peaceful terraced hillside memorial honoring 736 World War II Commonwealth and Allied soldiers amid frangipani trees.",
+        "bn": "দ্বিতীয় বিশ্বযুদ্ধে নিহত ৭৩৬ জন সেনার সমাধি নিয়ে গড়ে ওঠা সুশৃঙ্খল ও শান্ত পরিবেশের ঐতিহাসিক সমাধিক্ষেত্র।"
+      },
+      "openingHours": {
+        "en": "07:00–17:00 daily",
+        "bn": "প্রতিদিন সকাল ৭:০০–বিকাল ৫:০০"
+      },
+      "entryFeeBdt": {
+        "min": 0,
+        "max": 0
+      },
+      "bestMonths": [10, 11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/moynamoti-war-cemetery.webp",
+          "alt": {
+            "en": "Mainamati War Cemetery manicured lawns in Cumilla",
+            "bn": "কুমিল্লার ময়নামতি ওয়ার সিমেট্রির সবুজ প্রাঙ্গণ"
+          },
+          "credit": "CAPTAIN RAJU (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mainamati_War_Cemetery_in_2022.03.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "comilla",
+        "moynamoti war cemetery",
+        "mainamati commonwealth war cemetery",
+        "ময়নামতি ওয়ার সিমেট্রি"
+      ]
+    }
+  ],
+  "foods": [
+    {
+      "slug": "cumilla-original-rasmalai",
+      "districtSlug": "comilla",
+      "name": {
+        "en": "Matri Bhandar Cumilla Rasmalai",
+        "bn": "মাতৃভাণ্ডারের কুমিল্লার রসমালাই"
+      },
+      "description": {
+        "en": "GI-certified mini chhana dumplings simmered in thick saffron-scented condensed milk—served in clay bowls since 1930.",
+        "bn": "১৯৩০ সাল থেকে খাঁটি ছানা ও ঘন দুধের ক্ষীরে তৈরি কুমিল্লার জিআই স্বীকৃত ঐতিহ্যবাহী রসমালাই।"
+      },
+      "priceRangeBdt": {
+        "min": 150,
+        "max": 350
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Matri Bhandar (Original)",
+            "bn": "মাতৃভাণ্ডার (আসল)"
+          },
+          "area": {
+            "en": "Manoharpur, Kandirpar, Cumilla",
+            "bn": "মনোহরপুর, কান্দিরপাড়, কুমিল্লা"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/cumilla-rasmalai.webp",
+        "alt": {
+          "en": "Authentic Cumilla Rasmalai in creamy milk",
+          "bn": "কুমিল্লার ঐতিহ্যবাহী রসমালাই"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "comilla",
+        "cumilla original rasmalai",
+        "matri bhandar cumilla rasmalai",
+        "মাতৃভাণ্ডারের কুমিল্লার রসমালাই"
+      ]
+    }
+  ],
   "products": [
     {
       "slug": "cumilla-rasmalai",
@@ -90,6 +235,119 @@
       "searchAliases": ["rasmalai", "রসমালাই", "matri bhandar"]
     }
   ],
-  "routes": [],
-  "stays": []
+  "routes": [
+    {
+      "id": "dhaka-comilla-bus",
+      "districtSlug": "comilla",
+      "origin": "dhaka",
+      "summaryMode": "bus",
+      "easiestBadge": true,
+      "totalDistanceKm": 97,
+      "totalDurationMin": {
+        "min": 128,
+        "max": 173
+      },
+      "totalFareBdt": {
+        "min": 250,
+        "max": 450
+      },
+      "tips": {
+        "en": "Easy day trip from Dhaka; leave by 07:00 to beat highway traffic.",
+        "bn": "ঢাকা থেকে এক দিনের সহজ ভ্রমণ; যানজট এড়াতে সকাল ৭টায় বের হন।"
+      },
+      "legs": [
+        {
+          "mode": "bus",
+          "fromHub": {
+            "en": "Sayedabad / Jatrabari, Dhaka",
+            "bn": "সায়েদাবাদ / যাত্রাবাড়ী, ঢাকা"
+          },
+          "toHub": {
+            "en": "Cumilla Sites",
+            "bn": "কুমিল্লা দর্শনীয় স্থান"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 128,
+            "max": 173
+          },
+          "fareBdt": {
+            "min": 250,
+            "max": 450
+          },
+          "note": {
+            "en": "Board Asia Aircon or Tisha Plus bus via Dhaka–Chattogram Highway to Kotbari / Kandirpar.",
+            "bn": "ঢাকা–চট্টগ্রাম মহাসড়কে এশিয়া বা তিশা বাসে আড়াই ঘণ্টায় কোটবাড়ি বা কান্দিরপাড় নামুন।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["comilla", "dhaka", "bus", "dhaka to comilla"]
+    }
+  ],
+  "stays": [
+    {
+      "id": "stay-comilla-bard",
+      "name": {
+        "en": "BARD Guest House / Cumilla Club",
+        "bn": "বার্ড গেস্ট হাউস / হোটেল লালমাই"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Kotbari & Kandirpar, Cumilla",
+        "bn": "কোটবাড়ি ও কান্দিরপাড়, কুমিল্লা"
+      },
+      "priceBandBdt": {
+        "min": 1500,
+        "max": 4000
+      },
+      "districtSlug": "comilla",
+      "isSponsored": false,
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["comilla", "bard guest house / cumilla club"]
+    }
+  ],
+  "traditions": [
+    {
+      "slug": "comilla-living-tradition",
+      "districtSlug": "comilla",
+      "name": {
+        "en": "Cumilla Khadi Handspun Cotton",
+        "bn": "কুমিল্লার ঐতিহ্যবাহী খাদি কাপড়"
+      },
+      "description": {
+        "en": "Revived during the 1921 Swadeshi movement, Chandina and Cumilla weavers still hand-spin breathable khadi cotton for Panjabis and shawls.",
+        "bn": "১৯২১ সালের স্বদেশী আন্দোলনে জনপ্রিয় হয়ে ওঠা কুমিল্লা ও চান্দিনার হাতে বোনা খাদি বস্ত্র আজও দেশজুড়ে সমাদৃত।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["comilla", "cumilla khadi handspun cotton", "কুমিল্লার ঐতিহ্যবাহী খাদি কাপড়"]
+    }
+  ],
+  "stories": [
+    {
+      "slug": "comilla-short-history",
+      "districtSlug": "comilla",
+      "title": {
+        "en": "Samatata Kingdom on the Lalmai Ridge",
+        "bn": "লালমাই পাহাড়ের প্রাচীন সমতট রাজ্য"
+      },
+      "summary": {
+        "en": "How 7th–12th century Buddhist rulers turned Mainamati into eastern Bengal's royal capital.",
+        "bn": "সপ্তম থেকে দ্বাদশ শতক পর্যন্ত সমতট রাজ্যের রাজধানী ময়নামতি ও শালবন বিহারের ইতিহাস।"
+      },
+      "body": {
+        "en": "Excavations across the 18km Lalmai-Mainamati ridge uncovered gold coins, bronze Buddha statues, and monastic universities of ancient Samatata, alongside the 1930s legacy of poet Kazi Nazrul Islam's stays in Cumilla.",
+        "bn": "লালমাই-ময়নামতি অঞ্চলে খননে প্রাচীন সমতট রাজ্যের স্বর্ণমুদ্রা, ব্রোঞ্জমূর্তি ও বৌদ্ধ বিশ্ববিদ্যালয়ের নিদর্শন পাওয়া গেছে, যা পরবর্তীতে কাজী নজরুল ইসলামের স্মৃতিবিজড়িত শহরে পরিণত হয়।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "comilla",
+        "comilla history",
+        "samatata kingdom on the lalmai ridge",
+        "লালমাই পাহাড়ের প্রাচীন সমতট রাজ্য"
+      ]
+    }
+  ]
 }

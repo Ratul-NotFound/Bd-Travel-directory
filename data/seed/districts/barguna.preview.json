@@ -47,9 +47,263 @@
     "updatedAt": "2026-12-15",
     "searchAliases": ["barguna", "বরগুনা", "haringhata", "bibichini"]
   },
-  "places": [],
-  "foods": [],
+  "places": [
+    {
+      "slug": "taltali-tengragiri-subhoshondha",
+      "districtSlug": "barguna",
+      "name": {
+        "en": "Subhoshondha Sea Beach & Tengragiri Forest",
+        "bn": "শুভসন্ধ্যা সমুদ্র সৈকত ও টেংরাগিরি বন"
+      },
+      "category": "beach",
+      "coordinates": {
+        "lat": 22.1592,
+        "lng": 90.1256
+      },
+      "story": {
+        "en": "Peaceful mangrove-lined beach at the confluence of the Payra, Bishkhali, and Baleshwar rivers in Taltali.",
+        "bn": "পায়রা, বিষখালী ও বলেশ্বর নদীর মোহনায় ম্যানগ্রোভ বনঘেরা শুভসন্ধ্যা সমুদ্র সৈকত ও টেংরাগিরি।"
+      },
+      "openingHours": {
+        "en": "Open all day",
+        "bn": "সারা দিন খোলা"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/barguna-hero.webp",
+          "alt": {
+            "en": "Subhoshondha Sea Beach & Tengragiri Forest",
+            "bn": "শুভসন্ধ্যা সমুদ্র সৈকত ও টেংরাগিরি বন"
+          },
+          "credit": "Saad Faruque from Bangalore, India (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cottage_in_Barguna_Coastal_area,_Bangladesh_(2).jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "barguna",
+        "taltali tengragiri subhoshondha",
+        "subhoshondha sea beach & tengragiri forest",
+        "শুভসন্ধ্যা সমুদ্র সৈকত ও টেংরাগিরি বন"
+      ]
+    },
+    {
+      "slug": "bibichini-shahi-mosque",
+      "districtSlug": "barguna",
+      "name": {
+        "en": "Bibichini Shahi Mosque (Betagi)",
+        "bn": "বিবিচিনি শাহী মসজিদ (বেতাগী)"
+      },
+      "category": "religious",
+      "coordinates": {
+        "lat": 22.1732,
+        "lng": 90.1396
+      },
+      "story": {
+        "en": "17th-century Mughal single-domed hilltop mosque built by saint Shah Niamatullah in 1659.",
+        "bn": "১৬৫৯ সালে মোগল আমলে নির্মিত বেতাগীর ঐতিহাসিক বিবিচিনি শাহী মসজিদ।"
+      },
+      "openingHours": {
+        "en": "08:00–17:00",
+        "bn": "সকাল ৮:০০–বিকাল ৫:০০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/barguna-hero.webp",
+          "alt": {
+            "en": "Bibichini Shahi Mosque (Betagi)",
+            "bn": "বিবিচিনি শাহী মসজিদ (বেতাগী)"
+          },
+          "credit": "Saad Faruque from Bangalore, India (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cottage_in_Barguna_Coastal_area,_Bangladesh_(2).jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "barguna",
+        "bibichini shahi mosque",
+        "bibichini shahi mosque (betagi)",
+        "বিবিচিনি শাহী মসজিদ (বেতাগী)"
+      ]
+    }
+  ],
+  "foods": [
+    {
+      "slug": "barguna-chui-ilish-rakhaine-pitha",
+      "districtSlug": "barguna",
+      "name": {
+        "en": "Payra River Ilish & Rakhaine Mundi Noodles",
+        "bn": "পায়রার ইলিশ ও রাখাইন মুন্ডি"
+      },
+      "description": {
+        "en": "Fresh silver hilsa from the Payra–Bishkhali estuary alongside Taltali Rakhaine community noodles.",
+        "bn": "পায়রা-বিষখালী মোহনার তাজা ইলিশ ও তালতলীর রাখাইন ঐতিহ্যবাহী মুন্ডি খাবার।"
+      },
+      "priceRangeBdt": {
+        "min": 180,
+        "max": 520
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Barguna Heritage Kitchen",
+            "bn": "বরগুনা ঐতিহ্যবাহী খাবার"
+          },
+          "area": {
+            "en": "Barguna Sadar & Taltali",
+            "bn": "বরগুনা সদর ও তালতলী"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/bangladesh-hilsa-ilish.webp",
+        "alt": {
+          "en": "Payra River Ilish & Rakhaine Mundi Noodles",
+          "bn": "পায়রার ইলিশ ও রাখাইন মুন্ডি"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "barguna",
+        "barguna chui ilish rakhaine pitha",
+        "payra river ilish & rakhaine mundi noodles",
+        "পায়রার ইলিশ ও রাখাইন মুন্ডি"
+      ]
+    }
+  ],
   "products": [],
-  "routes": [],
-  "stays": []
+  "routes": [
+    {
+      "id": "dhaka-barguna-launch",
+      "districtSlug": "barguna",
+      "origin": "dhaka",
+      "summaryMode": "launch",
+      "easiestBadge": true,
+      "totalDistanceKm": 248,
+      "totalDurationMin": {
+        "min": 510,
+        "max": 690
+      },
+      "totalFareBdt": {
+        "min": 400,
+        "max": 2400
+      },
+      "tips": {
+        "en": "Overnight passenger launches depart Sadarghat daily; Padma Bridge buses take ~6.5 hours.",
+        "bn": "সদরঘাট থেকে রাতের লঞ্চ অথবা পদ্মা সেতু হয়ে সাড়ে ৬ ঘণ্টায় বাসে বরগুনা যাওয়া যায়।"
+      },
+      "legs": [
+        {
+          "mode": "launch",
+          "fromHub": {
+            "en": "Sadarghat Launch Terminal, Dhaka",
+            "bn": "সদরঘাট লঞ্চ টার্মিনাল, ঢাকা"
+          },
+          "toHub": {
+            "en": "Barguna Sadar",
+            "bn": "বরগুনা সদর"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 510,
+            "max": 690
+          },
+          "fareBdt": {
+            "min": 400,
+            "max": 2400
+          },
+          "note": {
+            "en": "Overnight passenger launches depart Sadarghat daily; Padma Bridge buses take ~6.5 hours.",
+            "bn": "সদরঘাট থেকে রাতের লঞ্চ অথবা পদ্মা সেতু হয়ে সাড়ে ৬ ঘণ্টায় বাসে বরগুনা যাওয়া যায়।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["barguna", "dhaka", "launch", "dhaka to barguna"]
+    }
+  ],
+  "stays": [
+    {
+      "id": "stay-barguna-primary",
+      "districtSlug": "barguna",
+      "name": {
+        "en": "Hotel Taj / Barguna Parjatan Rest House",
+        "bn": "হোটেল তাজ, বরগুনা"
+      },
+      "tier": "budget",
+      "area": {
+        "en": "Sadar Road, Barguna",
+        "bn": "সদর রোড, বরগুনা"
+      },
+      "priceBandBdt": {
+        "min": 1000,
+        "max": 2800
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["barguna", "hotel taj / barguna parjatan rest house"]
+    }
+  ],
+  "traditions": [
+    {
+      "slug": "barguna-living-tradition",
+      "districtSlug": "barguna",
+      "name": {
+        "en": "Taltali Rakhaine Weaving & Estuary Boatmen",
+        "bn": "তালতলীর রাখাইন তাঁত ও উপকূলীয় সংস্কৃতি"
+      },
+      "description": {
+        "en": "200-year-old Rakhaine Buddhist villages in Taltali weaving vibrant handloom lungis and shawls.",
+        "bn": "তালতলীর রাখাইন পল্লীর ঐতিহ্যবাহী তাঁতবস্ত্র ও জলকেলি উৎসব।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "barguna",
+        "taltali rakhaine weaving & estuary boatmen",
+        "তালতলীর রাখাইন তাঁত ও উপকূলীয় সংস্কৃতি"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "slug": "barguna-short-history",
+      "districtSlug": "barguna",
+      "title": {
+        "en": "Estuary Mangrove Frontier & Rakhaine Settlement",
+        "bn": "তিন নদীর মোহনা ও রাখাইন বসতির ইতিহাস"
+      },
+      "summary": {
+        "en": "Where the Payra and Bishkhali meet the Bay of Bengal.",
+        "bn": "পায়রা-বিষখালীর মোহনা ও রাখাইন জনগোষ্ঠীর ইতিহাস।"
+      },
+      "body": {
+        "en": "Cleared by Arakanese Rakhaine settlers and Bengali river farmers in the late 18th century, Barguna's coastal forests shelter Bangladesh's quietest estuarine beaches.",
+        "bn": "১৮শ শতকের শেষে রাখাইন ও বাঙালি বসতি স্থাপনকারীদের হাত ধরে গড়ে ওঠা বরগুনা আজ শান্ত উপকূলীয় পর্যটন গন্তব্য।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "barguna",
+        "barguna history",
+        "estuary mangrove frontier & rakhaine settlement",
+        "তিন নদীর মোহনা ও রাখাইন বসতির ইতিহাস"
+      ]
+    }
+  ]
 }

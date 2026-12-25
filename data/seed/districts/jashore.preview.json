@@ -47,9 +47,263 @@
     "updatedAt": "2026-12-15",
     "searchAliases": ["jashore", "jessore", "যশোর", "godkhali", "sagardari"]
   },
-  "places": [],
-  "foods": [],
+  "places": [
+    {
+      "slug": "sagardari-madhusudan-dutt-home",
+      "districtSlug": "jashore",
+      "name": {
+        "en": "Sagardari (Michael Madhusudan Dutt's Home)",
+        "bn": "সাগরদাঁড়ি (মাইকেল মধুসূদন দত্তের বাড়ি)"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 23.1634,
+        "lng": 89.2182
+      },
+      "story": {
+        "en": "Riverside ancestral estate in Keshabpur on the Kopotakkho River celebrating Bengal's pioneering sonnet poet.",
+        "bn": "কপোতাক্ষ নদের তীরে কেশবপুরের সাগরদাঁড়িতে মহাকবি মাইকেল মধুসূদন দত্তের পৈতৃক ভিটা ও জাদুঘর।"
+      },
+      "openingHours": {
+        "en": "09:00–17:00",
+        "bn": "সকাল ৯:০০–বিকাল ৫:০০"
+      },
+      "bestMonths": [11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/jashore-hero.webp",
+          "alt": {
+            "en": "Sagardari (Michael Madhusudan Dutt's Home)",
+            "bn": "সাগরদাঁড়ি (মাইকেল মধুসূদন দত্তের বাড়ি)"
+          },
+          "credit": "Munir Uddin Shamim (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Michael_Madhusudan_Dutta_Home_1.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "jashore",
+        "sagardari madhusudan dutt home",
+        "sagardari (michael madhusudan dutt's home)",
+        "সাগরদাঁড়ি (মাইকেল মধুসূদন দত্তের বাড়ি)"
+      ]
+    },
+    {
+      "slug": "goddakhali-flower-fields-chachra",
+      "districtSlug": "jashore",
+      "name": {
+        "en": "Gadkhali Flower Gardens & Eleven-Shiva Temple",
+        "bn": "গদখালী ফুলের রাজ্য ও এগারো শিবমন্দির"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 23.1774,
+        "lng": 89.2322
+      },
+      "story": {
+        "en": "Hundreds of acres of marigold, rose, and gladiolus fields in Jhikargacha alongside the historic Abhaynagar Shiva temple cluster.",
+        "bn": "ঝিকরগাছার গদখালীর রঙিন ফুলের বাগান এবং অভয়নগরের ঐতিহাসিক এগারো শিবমন্দির।"
+      },
+      "openingHours": {
+        "en": "07:00–17:00",
+        "bn": "সকাল ৭:০০–বিকাল ৫:০০"
+      },
+      "bestMonths": [11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/jashore-hero.webp",
+          "alt": {
+            "en": "Gadkhali Flower Gardens & Eleven-Shiva Temple",
+            "bn": "গদখালী ফুলের রাজ্য ও এগারো শিবমন্দির"
+          },
+          "credit": "Munir Uddin Shamim (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Michael_Madhusudan_Dutta_Home_1.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "jashore",
+        "goddakhali flower fields chachra",
+        "gadkhali flower gardens & eleven-shiva temple",
+        "গদখালী ফুলের রাজ্য ও এগারো শিবমন্দির"
+      ]
+    }
+  ],
+  "foods": [
+    {
+      "slug": "jashore-jamtolla-rosogolla-nolen-gur",
+      "districtSlug": "jashore",
+      "name": {
+        "en": "Jamtola Sada Chomchom & Jashore Nolen Gur",
+        "bn": "জামতলার সাদেক গোল্লা ও যশোরের নলেন গুড়"
+      },
+      "description": {
+        "en": "Famous light-syrup rasogolla from Jamtola Bazaar paired with aromatic winter date-palm jaggery.",
+        "bn": "শার্শার জামতলার বিশ্বখ্যাত সাদেক গোল্লা ও যশোরের সুগন্ধি খেজুর গুড়।"
+      },
+      "priceRangeBdt": {
+        "min": 180,
+        "max": 420
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Jashore Heritage Kitchen",
+            "bn": "যশোর ঐতিহ্যবাহী খাবার"
+          },
+          "area": {
+            "en": "Jamtola & Daratana",
+            "bn": "জামতলা ও দড়াটানা"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/cumilla-rasmalai.webp",
+        "alt": {
+          "en": "Jamtola Sada Chomchom & Jashore Nolen Gur",
+          "bn": "জামতলার সাদেক গোল্লা ও যশোরের নলেন গুড়"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "jashore",
+        "jashore jamtolla rosogolla nolen gur",
+        "jamtola sada chomchom & jashore nolen gur",
+        "জামতলার সাদেক গোল্লা ও যশোরের নলেন গুড়"
+      ]
+    }
+  ],
   "products": [],
-  "routes": [],
-  "stays": []
+  "routes": [
+    {
+      "id": "dhaka-jashore-air",
+      "districtSlug": "jashore",
+      "origin": "dhaka",
+      "summaryMode": "air",
+      "easiestBadge": true,
+      "totalDistanceKm": 192,
+      "totalDurationMin": {
+        "min": 43,
+        "max": 57
+      },
+      "totalFareBdt": {
+        "min": 3500,
+        "max": 6000
+      },
+      "tips": {
+        "en": "45-minute flights land at Jashore Airport; Benapole Express crosses Padma Bridge in 4 hours.",
+        "bn": "ঢাকা থেকে ৪৫ মিনিটে বিমান অথবা পদ্মা সেতু হয়ে বেনাপোল এক্সপ্রেসে ৪ ঘণ্টায় যশোর যাওয়া যায়।"
+      },
+      "legs": [
+        {
+          "mode": "air",
+          "fromHub": {
+            "en": "Hazrat Shahjalal Airport, Dhaka",
+            "bn": "হযরত শাহজালাল বিমানবন্দর, ঢাকা"
+          },
+          "toHub": {
+            "en": "Jashore Sadar",
+            "bn": "যশোর সদর"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 43,
+            "max": 57
+          },
+          "fareBdt": {
+            "min": 3500,
+            "max": 6000
+          },
+          "note": {
+            "en": "45-minute flights land at Jashore Airport; Benapole Express crosses Padma Bridge in 4 hours.",
+            "bn": "ঢাকা থেকে ৪৫ মিনিটে বিমান অথবা পদ্মা সেতু হয়ে বেনাপোল এক্সপ্রেসে ৪ ঘণ্টায় যশোর যাওয়া যায়।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["jashore", "dhaka", "air", "dhaka to jashore"]
+    }
+  ],
+  "stays": [
+    {
+      "id": "stay-jashore-primary",
+      "districtSlug": "jashore",
+      "name": {
+        "en": "Zabeer Hotel International / Jashore IT Park Resort",
+        "bn": "জাবির হোটেল ইন্টারন্যাশনাল, যশোর"
+      },
+      "tier": "luxury",
+      "area": {
+        "en": "Chitra More & Jail Road",
+        "bn": "চিত্রা মোড় ও জেল রোড"
+      },
+      "priceBandBdt": {
+        "min": 2200,
+        "max": 9500
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["jashore", "zabeer hotel international / jashore it park resort"]
+    }
+  ],
+  "traditions": [
+    {
+      "slug": "jashore-living-tradition",
+      "districtSlug": "jashore",
+      "name": {
+        "en": "Jashore Stitch Nakshi Kantha & Madhu Mela",
+        "bn": "যশোরের স্টিচ নকশীকাঁথা ও মধুমেলা"
+      },
+      "description": {
+        "en": "Signature fine-needle Jashore Stitch embroidery and the annual Sagardari Madhu Mela.",
+        "bn": "দেশবিখ্যাত যশোর স্টিচ নকশীকাঁথা ও সাগরদাঁড়ির বার্ষিক মধুমেলা।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "jashore",
+        "jashore stitch nakshi kantha & madhu mela",
+        "যশোরের স্টিচ নকশীকাঁথা ও মধুমেলা"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "slug": "jashore-short-history",
+      "districtSlug": "jashore",
+      "title": {
+        "en": "Kopotakkho's Poet & Bengal's Flower Capital",
+        "bn": "কপোতাক্ষের কবি মধুসূদন ও ফুলের রাজধানী যশোর"
+      },
+      "summary": {
+        "en": "Oldest district of Bengal (1781) and birthplace of Bengali blank verse.",
+        "bn": "১৭৮১ সালে গঠিত প্রাচীনতম জেলা ও বাংলা অমিত্রাক্ষর ছন্দের জন্মভূমি।"
+      },
+      "body": {
+        "en": "Established in 1781 as one of Bengal's earliest districts, Jashore gave Bengali literature Michael Madhusudan Dutt and today supplies most of Bangladesh's fresh flowers from Gadkhali.",
+        "bn": "১৭৮১ সালে প্রতিষ্ঠিত যশোর জেলা মাইকেল মধুসূদন দত্তের কাব্যসাধনা ও গদখালীর ফুলচাষের জন্য অনন্য।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "jashore",
+        "jashore history",
+        "kopotakkho's poet & bengal's flower capital",
+        "কপোতাক্ষের কবি মধুসূদন ও ফুলের রাজধানী যশোর"
+      ]
+    }
+  ]
 }

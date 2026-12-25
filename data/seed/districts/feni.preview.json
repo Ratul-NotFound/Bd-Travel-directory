@@ -47,9 +47,263 @@
     "updatedAt": "2026-12-15",
     "searchAliases": ["feni", "ফেনী", "muhuri"]
   },
-  "places": [],
-  "foods": [],
+  "places": [
+    {
+      "slug": "bijoy-singh-dighi-feni",
+      "districtSlug": "feni",
+      "name": {
+        "en": "Bijoy Singh Dighi & Muhuri Dam",
+        "bn": "বিজয় সিংহ দিঘি ও মুহুরী প্রজেক্ট"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 23.0159,
+        "lng": 91.3976
+      },
+      "story": {
+        "en": "Expansive 38-acre historic reservoir in Feni town and the breezy Muhuri Irrigation Dam estuary in Sonagazi.",
+        "bn": "৩৮ একর বিস্তৃত ঐতিহাসিক বিজয় সিংহ দিঘি এবং সোনাগাজীর মনোরম মুহুরী সেচ প্রকল্প ও মোহনা।"
+      },
+      "openingHours": {
+        "en": "Open all day",
+        "bn": "সারা দিন খোলা"
+      },
+      "bestMonths": [10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/feni-hero.webp",
+          "alt": {
+            "en": "Bijoy Singh Dighi & Muhuri Dam",
+            "bn": "বিজয় সিংহ দিঘি ও মুহুরী প্রজেক্ট"
+          },
+          "credit": "Tahsab0209 (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asgar_Ali_Chowdhury_Mosque.JPG",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "feni",
+        "bijoy singh dighi feni",
+        "bijoy singh dighi & muhuri dam",
+        "বিজয় সিংহ দিঘি ও মুহুরী প্রজেক্ট"
+      ]
+    },
+    {
+      "slug": "shamsheer-gazi-shrine-chhagalnaiya",
+      "districtSlug": "feni",
+      "name": {
+        "en": "Shamsher Gazi's Tunnel & Shiloa",
+        "bn": "শমসের গাজীর কেল্লা ও শিলুয়া"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 23.0299,
+        "lng": 91.4116
+      },
+      "story": {
+        "en": "18th-century folk hero Shamsher Gazi's historic site in Chhagalnaiya alongside ancient Shiloa stone relics.",
+        "bn": "ছাগলনাইয়ায় ভাটির বাঘ খ্যাত শমসের গাজীর ঐতিহাসিক কেল্লা ও প্রাচীন শিলুয়ার শীল।"
+      },
+      "openingHours": {
+        "en": "08:00–17:00",
+        "bn": "সকাল ৮:০০–বিকাল ৫:০০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/feni-hero.webp",
+          "alt": {
+            "en": "Shamsher Gazi's Tunnel & Shiloa",
+            "bn": "শমসের গাজীর কেল্লা ও শিলুয়া"
+          },
+          "credit": "Tahsab0209 (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asgar_Ali_Chowdhury_Mosque.JPG",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "feni",
+        "shamsheer gazi shrine chhagalnaiya",
+        "shamsher gazi's tunnel & shiloa",
+        "শমসের গাজীর কেল্লা ও শিলুয়া"
+      ]
+    }
+  ],
+  "foods": [
+    {
+      "slug": "feni-mahish-dahi-khondol",
+      "districtSlug": "feni",
+      "name": {
+        "en": "Feni Buffalo Curd & Khondol Sweets",
+        "bn": "ফেনীর মহিষের দই ও খন্ডল মিষ্টি"
+      },
+      "description": {
+        "en": "Thick creamy buffalo-milk curd and warm deep-fried khondol sweets served across Trunk Road.",
+        "bn": "সোনাগাজীর ঘন মহিষের দই ও ফেনীর ঐতিহ্যবাহী গরম খন্ডল মিষ্টি।"
+      },
+      "priceRangeBdt": {
+        "min": 150,
+        "max": 350
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Feni Heritage Kitchen",
+            "bn": "ফেনী ঐতিহ্যবাহী খাবার"
+          },
+          "area": {
+            "en": "Trunk Road & Sonagazi",
+            "bn": "ট্রাঙ্ক রোড ও সোনাগাজী"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/bogurar-doi-gi.webp",
+        "alt": {
+          "en": "Feni Buffalo Curd & Khondol Sweets",
+          "bn": "ফেনীর মহিষের দই ও খন্ডল মিষ্টি"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "feni",
+        "feni mahish dahi khondol",
+        "feni buffalo curd & khondol sweets",
+        "ফেনীর মহিষের দই ও খন্ডল মিষ্টি"
+      ]
+    }
+  ],
   "products": [],
-  "routes": [],
-  "stays": []
+  "routes": [
+    {
+      "id": "dhaka-feni-train",
+      "districtSlug": "feni",
+      "origin": "dhaka",
+      "summaryMode": "train",
+      "easiestBadge": true,
+      "totalDistanceKm": 152,
+      "totalDurationMin": {
+        "min": 179,
+        "max": 241
+      },
+      "totalFareBdt": {
+        "min": 250,
+        "max": 580
+      },
+      "tips": {
+        "en": "Dhaka–Chattogram trains and Star Line AC buses run every 30 minutes.",
+        "bn": "চট্টগ্রামগামী ট্রেন ও স্টার লাইন এসি বাসে সাড়ে ৩ ঘণ্টায় ফেনী যাওয়া যায়।"
+      },
+      "legs": [
+        {
+          "mode": "train",
+          "fromHub": {
+            "en": "Kamalapur / Sayedabad, Dhaka",
+            "bn": "কমলাপুর / সায়েদাবাদ, ঢাকা"
+          },
+          "toHub": {
+            "en": "Feni Sadar",
+            "bn": "ফেনী সদর"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 179,
+            "max": 241
+          },
+          "fareBdt": {
+            "min": 250,
+            "max": 580
+          },
+          "note": {
+            "en": "Dhaka–Chattogram trains and Star Line AC buses run every 30 minutes.",
+            "bn": "চট্টগ্রামগামী ট্রেন ও স্টার লাইন এসি বাসে সাড়ে ৩ ঘণ্টায় ফেনী যাওয়া যায়।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["feni", "dhaka", "train", "dhaka to feni"]
+    }
+  ],
+  "stays": [
+    {
+      "id": "stay-feni-primary",
+      "districtSlug": "feni",
+      "name": {
+        "en": "Hotel Best Inn / Grand Sultan Feni",
+        "bn": "হোটেল বেস্ট ইন, ফেনী"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Shahid Shahidullah Kaisar Road",
+        "bn": "শহীদ শহীদুল্লা কায়সার রোড"
+      },
+      "priceBandBdt": {
+        "min": 1500,
+        "max": 4200
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["feni", "hotel best inn / grand sultan feni"]
+    }
+  ],
+  "traditions": [
+    {
+      "slug": "feni-living-tradition",
+      "districtSlug": "feni",
+      "name": {
+        "en": "Muhuri Estuary Boatmen & Folk Ballads",
+        "bn": "মুহুরী নদীর সংস্কৃতি ও পুঁথিপাঠ"
+      },
+      "description": {
+        "en": "Estuary fishing heritage and ballads celebrating 18th-century rebel ruler Shamsher Gazi.",
+        "bn": "ভাটির বাঘ শমসের গাজীকে ঘিরে প্রচলিত পুঁথি ও লোকগাথা।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "feni",
+        "muhuri estuary boatmen & folk ballads",
+        "মুহুরী নদীর সংস্কৃতি ও পুঁথিপাঠ"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "slug": "feni-short-history",
+      "districtSlug": "feni",
+      "title": {
+        "en": "Shamsher Gazi: Tiger of the Bhati",
+        "bn": "ভাটির বাঘ শমসের গাজীর বীরত্বগাথা"
+      },
+      "summary": {
+        "en": "The 18th-century peasant leader who ruled Tripura & Chakla Roshnabad.",
+        "bn": "১৮শ শতকের অকুতোভয় কৃষক নেতা শমসের গাজীর ইতিহাস।"
+      },
+      "body": {
+        "en": "Rising from a peasant family in Chhagalnaiya in the 1740s, Shamsher Gazi defeated feudal armies to establish tax-free land reforms before facing Nawab Mir Qasim's forces.",
+        "bn": "১৭৪০-এর দশকে ছাগলনাইয়া থেকে উঠে আসা শমসের গাজী সামন্তদের পরাজিত করে জনকল্যাণমূলক শাসন প্রতিষ্ঠা করেছিলেন।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "feni",
+        "feni history",
+        "shamsher gazi: tiger of the bhati",
+        "ভাটির বাঘ শমসের গাজীর বীরত্বগাথা"
+      ]
+    }
+  ]
 }

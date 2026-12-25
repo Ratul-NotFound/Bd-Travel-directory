@@ -47,9 +47,271 @@
     "updatedAt": "2026-12-15",
     "searchAliases": ["barishal", "barisal", "বরিশাল", "guthia", "kirtankhola"]
   },
-  "places": [],
-  "foods": [],
+  "places": [
+    {
+      "slug": "durga-sagar-barishal",
+      "districtSlug": "barishal",
+      "name": {
+        "en": "Durga Sagar Dighi & Floating Guava Markets",
+        "bn": "দুর্গাসাগর দিঘি ও ভাসমান পেয়ারা বাজার"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 22.701,
+        "lng": 90.3535
+      },
+      "story": {
+        "en": "A serene 1780 royal reservoir in Madhabpasha paired with morning country-boat guava markets winding through Barishal-Jhalokathi backwaters.",
+        "bn": "১৭৮০ সালে খননকৃত দুর্গাসাগর দিঘি এবং ভোরবেলা খালের জলে শত শত নৌকায় বসা ভাসমান পেয়ারা বাজার।"
+      },
+      "openingHours": {
+        "en": "07:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৭:০০–বিকাল ৫:৩০"
+      },
+      "entryFeeBdt": {
+        "min": 20,
+        "max": 50
+      },
+      "bestMonths": [10, 11, 12, 1, 2, 8],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/barishal-hero.webp",
+          "alt": {
+            "en": "Lush tree-lined waters of Durga Sagar in Barishal",
+            "bn": "বরিশালের দুর্গাসাগর দিঘির সবুজ জলরাশি"
+          },
+          "credit": "Jafar Cyclist (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%85%E0%A6%95%E0%A7%8D%E0%A6%B8%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A7%8D%E0%A6%A1_%E0%A6%AE%E0%A6%BF%E0%A6%B6%E0%A6%A8_%E0%A6%97%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%9C%E0%A6%BE_1.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "barishal",
+        "durga sagar barishal",
+        "durga sagar dighi & floating guava markets",
+        "দুর্গাসাগর দিঘি ও ভাসমান পেয়ারা বাজার"
+      ]
+    },
+    {
+      "slug": "guthia-mosque-barishal",
+      "districtSlug": "barishal",
+      "name": {
+        "en": "Guthia Baitul Aman Mosque & Oxford Epiphany Church",
+        "bn": "গুঠিয়া মসজিদ ও অক্সফোর্ড মিশন গির্জা"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 22.716,
+        "lng": 90.3685
+      },
+      "story": {
+        "en": "Striking 20-dome marble-and-fountain mosque complex alongside the 1903 red-brick Oxford Mission Epiphany Church—one of Asia's largest brick churches.",
+        "bn": "২০ গম্বুজবিশিষ্ট দৃষ্টিনন্দন গুঠিয়া বায়তুল আমান মসজিদ ও ১৯০৩ সালে নির্মিত এশিয়ার অন্যতম বৃহৎ লাল ইটের অক্সফোর্ড মিশন গির্জা।"
+      },
+      "openingHours": {
+        "en": "08:00–19:00 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–সন্ধ্যা ৭:০০"
+      },
+      "entryFeeBdt": {
+        "min": 0,
+        "max": 0
+      },
+      "bestMonths": [10, 11, 12, 1, 2, 8],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/barishal-hero.webp",
+          "alt": {
+            "en": "Historic architecture in Barishal",
+            "bn": "বরিশালের ঐতিহ্যবাহী স্থাপত্য"
+          },
+          "credit": "Jafar Cyclist (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%85%E0%A6%95%E0%A7%8D%E0%A6%B8%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A7%8D%E0%A6%A1_%E0%A6%AE%E0%A6%BF%E0%A6%B6%E0%A6%A8_%E0%A6%97%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%9C%E0%A6%BE_1.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "barishal",
+        "guthia mosque barishal",
+        "guthia baitul aman mosque & oxford epiphany church",
+        "গুঠিয়া মসজিদ ও অক্সফোর্ড মিশন গির্জা"
+      ]
+    }
+  ],
+  "foods": [
+    {
+      "slug": "barishal-amra-malai-chana",
+      "districtSlug": "barishal",
+      "name": {
+        "en": "Barishal Amra, Guava & River Ilish",
+        "bn": "বরিশালের আমড়া, পেয়ারা ও কীর্তনখোলার ইলিশ"
+      },
+      "description": {
+        "en": "Crisp tangy Barishal hog-plums (amra), sweet orchard guavas, and freshly fried river ilish along Kirtankhola.",
+        "bn": "দেশখ্যাত বরিশালের টক-মিষ্টি আমড়া, ভাসমান বাজারের পেয়ারা ও কীর্তনখোলা নদীর ইলিশ ভাজা।"
+      },
+      "priceRangeBdt": {
+        "min": 150,
+        "max": 450
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Bangla Bazar / Launch Terminal",
+            "bn": "বাংলাবাজার ও বরিশাল লঞ্চ ঘাট"
+          },
+          "area": {
+            "en": "Sadar Road & Launch Ghat, Barishal",
+            "bn": "সদর রোড ও লঞ্চ ঘাট, বরিশাল"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/barishal-amra-guava-snacks.webp",
+        "alt": {
+          "en": "Fresh green orchard guavas of Barishal",
+          "bn": "বরিশালের তাজা পেয়ারা"
+        },
+        "credit": "Lonely Explorer (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bhimruli_Floating_Guava_Market,_Jhalokathi_(2).jpg",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "barishal",
+        "barishal amra malai chana",
+        "barishal amra, guava & river ilish",
+        "বরিশালের আমড়া, পেয়ারা ও কীর্তনখোলার ইলিশ"
+      ]
+    }
+  ],
   "products": [],
-  "routes": [],
-  "stays": []
+  "routes": [
+    {
+      "id": "dhaka-barishal-launch",
+      "districtSlug": "barishal",
+      "origin": "dhaka",
+      "summaryMode": "launch",
+      "easiestBadge": true,
+      "totalDistanceKm": 178,
+      "totalDurationMin": {
+        "min": 357,
+        "max": 483
+      },
+      "totalFareBdt": {
+        "min": 350,
+        "max": 2600
+      },
+      "tips": {
+        "en": "Green Line / Padma Bridge buses also reach Barishal in ~3.5 hours.",
+        "bn": "পদ্মা সেতু হয়ে এসি বাসেও মাত্র সাড়ে ৩ ঘণ্টায় যাওয়া যায়।"
+      },
+      "legs": [
+        {
+          "mode": "launch",
+          "fromHub": {
+            "en": "Sadarghat Launch Terminal, Dhaka",
+            "bn": "সদরঘাট লঞ্চ টার্মিনাল, ঢাকা"
+          },
+          "toHub": {
+            "en": "Barishal Sites",
+            "bn": "বরিশাল দর্শনীয় স্থান"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 357,
+            "max": 483
+          },
+          "fareBdt": {
+            "min": 350,
+            "max": 2600
+          },
+          "note": {
+            "en": "Board an overnight multi-deck passenger launch (Sundarban, Suravi, or Adventure) from Dhaka Sadarghat at ~20:30 to arrive in Barishal at dawn.",
+            "bn": "সদরঘাট থেকে রাত ৮:৩০-এ সুরভী বা সুন্দরবন লঞ্চে উঠে ভোরে বরিশাল লঞ্চ ঘাটে নামুন।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["barishal", "dhaka", "launch", "dhaka to barishal"]
+    }
+  ],
+  "stays": [
+    {
+      "id": "stay-barishal-grand-park",
+      "name": {
+        "en": "Hotel Grand Park / Hotel Arena",
+        "bn": "হোটেল গ্র্যান্ড পার্ক / হোটেল এরিনা"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Band Road & Sadar Road, Barishal",
+        "bn": "বান্দ রোড ও সদর রোড, বরিশাল"
+      },
+      "priceBandBdt": {
+        "min": 2000,
+        "max": 7500
+      },
+      "districtSlug": "barishal",
+      "isSponsored": false,
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["barishal", "hotel grand park / hotel arena"]
+    }
+  ],
+  "traditions": [
+    {
+      "slug": "barishal-living-tradition",
+      "districtSlug": "barishal",
+      "name": {
+        "en": "Venice of Bengal River Boat Culture",
+        "bn": "বাংলার ভেনিস খ্যাত নৌ-বাজার ও কীর্তনখোলা সংস্কৃতি"
+      },
+      "description": {
+        "en": "Interlaced by dozens of rivers and canals, Barishal preserves floating harvest markets and historic overnight river steamers.",
+        "bn": "অসংখ্য নদী ও খালের শহর বরিশাল ‘বাংলার ভেনিস’ নামে পরিচিত, যেখানে ভাসমান নৌ-বাজার ও লঞ্চ ভ্রমণের অনন্য সংস্কৃতি রয়েছে।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "barishal",
+        "venice of bengal river boat culture",
+        "বাংলার ভেনিস খ্যাত নৌ-বাজার ও কীর্তনখোলা সংস্কৃতি"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "slug": "barishal-short-history",
+      "districtSlug": "barishal",
+      "title": {
+        "en": "Bakla-Chandradwip & the Rice Granary of Bengal",
+        "bn": "বাকলা-চন্দ্রদ্বীপ ও বাংলার শস্যভাণ্ডার বরিশালের ইতিহাস"
+      },
+      "summary": {
+        "en": "From medieval Chandradwip kingdom and poet Jibanananda Das to Kirtankhola's river ports.",
+        "bn": "প্রাচীন চন্দ্রদ্বীপ রাজ্য ও কবি জীবনানন্দ দাশের রূপসী বাংলার স্মৃতিবিজড়িত বরিশাল।"
+      },
+      "body": {
+        "en": "Historically called Bakla-Chandradwip, Barishal fed Bengal with abundant paddy and betelnuts for centuries and inspired modern Bengali poet Jibanananda Das's iconic verses of Ruposhi Bangla.",
+        "bn": "প্রাচীন চন্দ্রদ্বীপ রাজ্যের প্রাণকেন্দ্র বরিশাল শতাব্দী ধরে ধান-সুপারির সমৃদ্ধ জনপদ এবং কবি জীবনানন্দ দাশের 'রূপসী বাংলা' কাব্যের অনুপ্রেরণা।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "barishal",
+        "barishal history",
+        "bakla-chandradwip & the rice granary of bengal",
+        "বাকলা-চন্দ্রদ্বীপ ও বাংলার শস্যভাণ্ডার বরিশালের ইতিহাস"
+      ]
+    }
+  ]
 }

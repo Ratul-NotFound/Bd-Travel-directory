@@ -47,9 +47,311 @@
     "updatedAt": "2026-12-15",
     "searchAliases": ["sunamganj", "সুনামগঞ্জ", "tanguar haor", "niladri", "jadukata", "shimul bagan"]
   },
-  "places": [],
-  "foods": [],
+  "places": [
+    {
+      "slug": "tanguar-haor",
+      "districtSlug": "sunamganj",
+      "name": {
+        "en": "Tanguar Haor Ramsar Wetland",
+        "bn": "টাঙ্গুয়ার হাওর"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 25.0658,
+        "lng": 91.395
+      },
+      "story": {
+        "en": "A vast freshwater haor basin beneath the blue Meghalaya hills where flooded hijol-koroch swamp forests turn into an inland sea during monsoon.",
+        "bn": "মেঘালয় পাহাড়ের পাদদেশে বিস্তৃত এই মিঠাপানির হাওর বর্ষায় হিজল-করচ বনে ঘেরা এক বিশাল জলরাশিতে রূপ নেয়।"
+      },
+      "openingHours": {
+        "en": "Open 24h (day boats best 07:00–17:00)",
+        "bn": "সারা দিন খোলা (নৌকা ভ্রমণ সকাল ৭:০০–বিকাল ৫:০০)"
+      },
+      "entryFeeBdt": {
+        "min": 0,
+        "max": 100
+      },
+      "bestMonths": [7, 8, 9, 10, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/tanguar-haor.webp",
+          "alt": {
+            "en": "Wooden boat crossing Tanguar Haor waters",
+            "bn": "টাঙ্গুয়ার হাওরের স্বচ্ছ জলরাশিতে নৌকা"
+          },
+          "credit": "wall-e71 (Wikimedia Commons)",
+          "license": "cc-by",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boat_in_Tanguar_haor.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["sunamganj", "tanguar haor", "tanguar haor ramsar wetland", "টাঙ্গুয়ার হাওর"]
+    },
+    {
+      "slug": "niladri-lake-sunamganj",
+      "districtSlug": "sunamganj",
+      "name": {
+        "en": "Niladri Lake (Shaheed Siraj Lake)",
+        "bn": "নীলাদ্রি লেক (শহীদ সিরাজ লেক)"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 25.0808,
+        "lng": 91.41
+      },
+      "story": {
+        "en": "Turquoise limestone quarry lake at Tekerghat bordered by green hillocks and the scenic Jadukata River sands.",
+        "bn": "টেকেরঘাটে অবস্থিত ফিরোজা-নীল জলের লেক, যার পাশে সবুজ টিলা ও জাদুকাটা নদীর বালুচর।"
+      },
+      "openingHours": {
+        "en": "Daylight hours",
+        "bn": "দিনের বেলা খোলা"
+      },
+      "entryFeeBdt": {
+        "min": 0,
+        "max": 50
+      },
+      "bestMonths": [7, 8, 9, 10, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/sunamganj-hero.webp",
+          "alt": {
+            "en": "Blue waters and green hillocks at Niladri Lake",
+            "bn": "নীলাদ্রি লেকের নীল জল ও টিলা"
+          },
+          "credit": "Abdul Momin (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tanguar_Haor_1.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "sunamganj",
+        "niladri lake sunamganj",
+        "niladri lake (shaheed siraj lake)",
+        "নীলাদ্রি লেক (শহীদ সিরাজ লেক)"
+      ]
+    }
+  ],
+  "foods": [
+    {
+      "slug": "haor-boal-duck-curry",
+      "districtSlug": "sunamganj",
+      "name": {
+        "en": "Fresh Haor Boal/Aair Fish & Duck Curry",
+        "bn": "হাওরের তাজা বোয়াল-আইড় মাছ ও হাঁসের মাংস"
+      },
+      "description": {
+        "en": "Freshly caught wetland catfish and spicy winter duck curry cooked right aboard Tanguar Haor houseboats.",
+        "bn": "টাঙ্গুয়ার হাওরের তাজা মাছ ও হাউসবোটে রান্না করা ঝাল হাঁসের মাংস ভুনা।"
+      },
+      "priceRangeBdt": {
+        "min": 220,
+        "max": 450
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Tahirpur Boat Galley & Sunamganj Panchbhai",
+            "bn": "তাহিরপুর হাউসবোট ও সুনামগঞ্জ পাঁচভাই"
+          },
+          "area": {
+            "en": "Tahirpur Ghat & Sunamganj Town",
+            "bn": "তাহিরপুর ঘাট ও সুনামগঞ্জ শহর"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/barind-duck-curry.webp",
+        "alt": {
+          "en": "Spiced haor duck curry platter",
+          "bn": "হাওরের ঝাল হাঁসের মাংস ভুনা"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "sunamganj",
+        "haor boal duck curry",
+        "fresh haor boal/aair fish & duck curry",
+        "হাওরের তাজা বোয়াল-আইড় মাছ ও হাঁসের মাংস"
+      ]
+    }
+  ],
   "products": [],
-  "routes": [],
-  "stays": []
+  "routes": [
+    {
+      "id": "dhaka-sunamganj-bus",
+      "districtSlug": "sunamganj",
+      "origin": "dhaka",
+      "summaryMode": "bus",
+      "easiestBadge": true,
+      "totalDistanceKm": 312,
+      "totalDurationMin": {
+        "min": 332,
+        "max": 448
+      },
+      "totalFareBdt": {
+        "min": 750,
+        "max": 1400
+      },
+      "tips": {
+        "en": "Best June–September (full flooded haor) & Nov–Feb (migratory birds).",
+        "bn": "জুন–সেপ্টেম্বরে পূর্ণ বর্ষার হাওর ও শীতে অতিথি পাখি দেখা যায়।"
+      },
+      "legs": [
+        {
+          "mode": "bus",
+          "fromHub": {
+            "en": "Sayedabad / Mohakhali Bus Terminal, Dhaka",
+            "bn": "সায়েদাবাদ / মহাখালী বাস টার্মিনাল, ঢাকা"
+          },
+          "toHub": {
+            "en": "Sunamganj Transit",
+            "bn": "সুনামগঞ্জ ট্রানজিট"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 281,
+            "max": 379
+          },
+          "fareBdt": {
+            "min": 750,
+            "max": 1400
+          },
+          "note": {
+            "en": "Take an overnight or morning coach (Ena, Hanif, Shyamoli) from Dhaka to Sunamganj town.",
+            "bn": "ঢাকা থেকে এনা, হানিফ বা শ্যামলী বাসে সরাসরি সুনামগঞ্জ শহরে আসুন।"
+          }
+        },
+        {
+          "mode": "bus",
+          "fromHub": {
+            "en": "Sunamganj Hub",
+            "bn": "সুনামগঞ্জ সদর"
+          },
+          "toHub": {
+            "en": "Sunamganj Sites",
+            "bn": "সুনামগঞ্জ দর্শনীয় স্থান"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 51,
+            "max": 69
+          },
+          "fareBdt": {
+            "min": 150,
+            "max": 350
+          },
+          "note": {
+            "en": "Ride a CNG or motorbike from Abdur Zahur Bridge to Tahirpur Ghat to board your Tanguar Haor boat.",
+            "bn": "আব্দুজ জহুর সেতু থেকে সিএনজি বা মোটরসাইকেলে তাহিরপুর ঘাটে পৌঁছে হাওরের নৌকায় উঠুন।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["sunamganj", "dhaka", "bus", "dhaka to sunamganj"]
+    }
+  ],
+  "stays": [
+    {
+      "id": "stay-sunamganj-houseboat",
+      "name": {
+        "en": "Tanguar Haor AC / Non-AC Houseboats",
+        "bn": "টাঙ্গুয়ার হাওর হাউসবোট"
+      },
+      "tier": "eco-resort",
+      "area": {
+        "en": "Tahirpur Ghat, Sunamganj",
+        "bn": "তাহিরপুর ঘাট, সুনামগঞ্জ"
+      },
+      "priceBandBdt": {
+        "min": 3000,
+        "max": 9000
+      },
+      "districtSlug": "sunamganj",
+      "isSponsored": false,
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["sunamganj", "tanguar haor ac / non-ac houseboats"]
+    },
+    {
+      "id": "stay-sunamganj-town",
+      "name": {
+        "en": "Hotel Noorani / Panthoshala Guest House",
+        "bn": "হোটেল নূরানী / পান্থশালা গেস্ট হাউস"
+      },
+      "tier": "budget",
+      "area": {
+        "en": "Station Road, Sunamganj",
+        "bn": "স্টেশন রোড, সুনামগঞ্জ"
+      },
+      "priceBandBdt": {
+        "min": 1000,
+        "max": 2500
+      },
+      "districtSlug": "sunamganj",
+      "isSponsored": false,
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["sunamganj", "hotel noorani / panthoshala guest house"]
+    }
+  ],
+  "traditions": [
+    {
+      "slug": "sunamganj-living-tradition",
+      "districtSlug": "sunamganj",
+      "name": {
+        "en": "Baul Shah Abdul Karim & Bhatiali Songs",
+        "bn": "বাউল সম্রাট শাহ আবদুল করিম ও ভাটিয়ালি গান"
+      },
+      "description": {
+        "en": "Sunamganj's vast haors gave birth to the timeless folk songs of Baul Shah Abdul Karim and Hason Raja.",
+        "bn": "সুনামগঞ্জের হাওর-বাঁওড় থেকেই বাউল সম্রাট শাহ আবদুল করিম ও মরমী কবি হাসন রাজার কালজয়ী গানের সৃষ্টি।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "sunamganj",
+        "baul shah abdul karim & bhatiali songs",
+        "বাউল সম্রাট শাহ আবদুল করিম ও ভাটিয়ালি গান"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "slug": "sunamganj-short-history",
+      "districtSlug": "sunamganj",
+      "title": {
+        "en": "Where the Haor Meets Meghalaya",
+        "bn": "হাওর ও মেঘালয় পাহাড়ের মিলনস্থল সুনামগঞ্জ"
+      },
+      "summary": {
+        "en": "How seasonal wetlands shape fishing, limestone trade, and mystic folk poetry in northern Sylhet.",
+        "bn": "জলমগ্ন হাওর কীভাবে এ অঞ্চলের মৎস্যজীবন ও মরমি সংগীত গড়ে তুলেছে।"
+      },
+      "body": {
+        "en": "Protected as Bangladesh's second Ramsar wetland in 2000, Tanguar Haor supports over 200 bird species and 140 fish species, sustained by community-guarded swamp forests of hijol and koroch trees.",
+        "bn": "২০০০ সালে রামসার সাইট ঘোষিত টাঙ্গুয়ার হাওর ২০০ প্রজাতির পাখি ও ১৪০ প্রজাতির মাছের আশ্রয়স্থল, যা হিজল-করচ বনের দ্বারা সুরক্ষিত।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "sunamganj",
+        "sunamganj history",
+        "where the haor meets meghalaya",
+        "হাওর ও মেঘালয় পাহাড়ের মিলনস্থল সুনামগঞ্জ"
+      ]
+    }
+  ]
 }

@@ -47,8 +47,145 @@
     "updatedAt": "2026-12-15",
     "searchAliases": ["chapainawabganj", "nawabganj", "চাঁপাইনবাবগঞ্জ", "gaur", "choto sona", "mango"]
   },
-  "places": [],
-  "foods": [],
+  "places": [
+    {
+      "slug": "choto-sona-mosque-gaur",
+      "districtSlug": "chapainawabganj",
+      "name": {
+        "en": "Choto Sona Mosque & Darasbari Mosque",
+        "bn": "ছোট সোনা মসজিদ ও দারাসবাড়ি মসজিদ"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 24.5965,
+        "lng": 88.2775
+      },
+      "story": {
+        "en": "Exquisite 15-domed carved stone Sultanate mosque built around 1493–1519 in Gaur, once gilded with gold.",
+        "bn": "সুলতান আলাউদ্দিন হোসেন শাহের আমলে ১৪৯৩-১৫১৯ সালে নির্মিত অপরূপ পাথুরে কারুকাজের ১৫ গম্বুজবিশিষ্ট ছোট সোনা মসজিদ।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30",
+        "bn": "সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [5, 6, 7, 11, 12, 1],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/chapainawabganj-hero.webp",
+          "alt": {
+            "en": "Choto Sona Mosque & Darasbari Mosque",
+            "bn": "ছোট সোনা মসজিদ ও দারাসবাড়ি মসজিদ"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sona_Masjid01.JPG",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "chapainawabganj",
+        "choto sona mosque gaur",
+        "choto sona mosque & darasbari mosque",
+        "ছোট সোনা মসজিদ ও দারাসবাড়ি মসজিদ"
+      ]
+    },
+    {
+      "slug": "tahkhana-complex-toha-khana",
+      "districtSlug": "chapainawabganj",
+      "name": {
+        "en": "Tahkhana Mughal Palace & Shah Niamatullah Mosque",
+        "bn": "তাহখানা প্রাসাদ ও শাহ নেয়ামতউল্লাহ মসজিদ"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 24.6105,
+        "lng": 88.2915
+      },
+      "story": {
+        "en": "17th-century lakeside Mughal retreat built by Prince Shah Shuja beside medieval Gaur ruins in Shibganj.",
+        "bn": "শিবগঞ্জে মুঘল সুবাদার শাহ সুজার নির্মিত তাহখানা কমপ্লেক্স ও পুকুরপাড়ের ঐতিহাসিক মসজিদ।"
+      },
+      "openingHours": {
+        "en": "09:00–17:00",
+        "bn": "সকাল ৯:০০–বিকাল ৫:০০"
+      },
+      "bestMonths": [5, 6, 7, 11, 12, 1],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/chapainawabganj-hero.webp",
+          "alt": {
+            "en": "Tahkhana Mughal Palace & Shah Niamatullah Mosque",
+            "bn": "তাহখানা প্রাসাদ ও শাহ নেয়ামতউল্লাহ মসজিদ"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sona_Masjid01.JPG",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "chapainawabganj",
+        "tahkhana complex toha khana",
+        "tahkhana mughal palace & shah niamatullah mosque",
+        "তাহখানা প্রাসাদ ও শাহ নেয়ামতউল্লাহ মসজিদ"
+      ]
+    }
+  ],
+  "foods": [
+    {
+      "slug": "chapai-khirsapat-mango-kalai-ruti",
+      "districtSlug": "chapainawabganj",
+      "name": {
+        "en": "GI Khirsapat & Fazli Mango + Kalai Ruti",
+        "bn": "চাঁপাইনবাবগঞ্জের আম ও কালাই রুটি"
+      },
+      "description": {
+        "en": "GI-certified summer mangoes from Kansat alongside thick black-gram Kalai Ruti served with garlic-chili bhorta.",
+        "bn": "কানসাটের বিশ্বখ্যাত খিরসাপাত আম এবং পোড়া মরিচ-রসুনের ভর্তাসহ গরম কালাই রুটি।"
+      },
+      "priceRangeBdt": {
+        "min": 100,
+        "max": 350
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Chapainawabganj Heritage Kitchen",
+            "bn": "চাঁপাইনবাবগঞ্জ ঐতিহ্যবাহী খাবার"
+          },
+          "area": {
+            "en": "Kansat & Chapai Town",
+            "bn": "কানসাট ও চাঁপাইনবাবগঞ্জ শহর"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/khirsapat-mango.webp",
+        "alt": {
+          "en": "GI Khirsapat & Fazli Mango + Kalai Ruti",
+          "bn": "চাঁপাইনবাবগঞ্জের আম ও কালাই রুটি"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "chapainawabganj",
+        "chapai khirsapat mango kalai ruti",
+        "gi khirsapat & fazli mango + kalai ruti",
+        "চাঁপাইনবাবগঞ্জের আম ও কালাই রুটি"
+      ]
+    }
+  ],
   "products": [
     {
       "slug": "khirsapat-mango",
@@ -90,6 +227,123 @@
       "searchAliases": ["khirsapat", "fazli", "mango", "আম"]
     }
   ],
-  "routes": [],
-  "stays": []
+  "routes": [
+    {
+      "id": "dhaka-chapainawabganj-train",
+      "districtSlug": "chapainawabganj",
+      "origin": "dhaka",
+      "summaryMode": "train",
+      "easiestBadge": true,
+      "totalDistanceKm": 302,
+      "totalDurationMin": {
+        "min": 306,
+        "max": 414
+      },
+      "totalFareBdt": {
+        "min": 450,
+        "max": 1350
+      },
+      "tips": {
+        "en": "Banalata Express runs directly from Dhaka to Chapainawabganj in ~6 hours.",
+        "bn": "বনলতা এক্সপ্রেস ট্রেনে ঢাকা থেকে সরাসরি ৬ ঘণ্টায় চাঁপাইনবাবগঞ্জ যাওয়া যায়।"
+      },
+      "legs": [
+        {
+          "mode": "train",
+          "fromHub": {
+            "en": "Kamalapur Railway Station, Dhaka",
+            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+          },
+          "toHub": {
+            "en": "Chapainawabganj Sadar",
+            "bn": "চাঁপাইনবাবগঞ্জ সদর"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 306,
+            "max": 414
+          },
+          "fareBdt": {
+            "min": 450,
+            "max": 1350
+          },
+          "note": {
+            "en": "Banalata Express runs directly from Dhaka to Chapainawabganj in ~6 hours.",
+            "bn": "বনলতা এক্সপ্রেস ট্রেনে ঢাকা থেকে সরাসরি ৬ ঘণ্টায় চাঁপাইনবাবগঞ্জ যাওয়া যায়।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["chapainawabganj", "dhaka", "train", "dhaka to chapainawabganj"]
+    }
+  ],
+  "stays": [
+    {
+      "id": "stay-chapainawabganj-primary",
+      "districtSlug": "chapainawabganj",
+      "name": {
+        "en": "Hotel Skyview / Parjatan Motel",
+        "bn": "হোটেল স্কাইভিউ, চাঁপাইনবাবগঞ্জ"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Shantir Mor, Chapainawabganj",
+        "bn": "শান্তির মোড়, চাঁপাইনবাবগঞ্জ"
+      },
+      "priceBandBdt": {
+        "min": 1400,
+        "max": 3800
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["chapainawabganj", "hotel skyview / parjatan motel"]
+    }
+  ],
+  "traditions": [
+    {
+      "slug": "chapainawabganj-living-tradition",
+      "districtSlug": "chapainawabganj",
+      "name": {
+        "en": "Gambhira Folk Satire & Nakshi Kantha",
+        "bn": "গম্ভীরা লোকগান ও নকশীকাঁথা"
+      },
+      "description": {
+        "en": "Witty Nana-Nati Gambhira folk performances blending social commentary, rhythm, and humor.",
+        "bn": "নানা-নাতির রসাত্মক সংলাপ ও গানের মাধ্যমে পরিবেশিত চাঁপাইনবাবগঞ্জের ঐতিহ্যবাহী গম্ভীরা।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "chapainawabganj",
+        "gambhira folk satire & nakshi kantha",
+        "গম্ভীরা লোকগান ও নকশীকাঁথা"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "slug": "chapainawabganj-short-history",
+      "districtSlug": "chapainawabganj",
+      "title": {
+        "en": "Gaur: Medieval Sultanate Capital of Bengal",
+        "bn": "গৌড়: মধ্যযুগীয় বাংলার সুলতানি রাজধানী"
+      },
+      "summary": {
+        "en": "Stone mosques, gateways, and mango orchards of ancient Gaur.",
+        "bn": "সুলতানি বাংলার রাজধানী গৌড়ের পাথুরে স্থাপত্য ও ইতিহাস।"
+      },
+      "body": {
+        "en": "On the border of ancient Gaur, Chapainawabganj preserves the finest Sultanate stone architecture in Bangladesh alongside South Asia's richest mango-growing heritage.",
+        "bn": "প্রাচীন গৌড়ের অংশ চাঁপাইনবাবগঞ্জে টিকে আছে সুলতানি বাংলার শ্রেষ্ঠ পাথরের মসজিদ ও আমবাগান সংস্কৃতি।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "chapainawabganj",
+        "chapainawabganj history",
+        "gaur: medieval sultanate capital of bengal",
+        "গৌড়: মধ্যযুগীয় বাংলার সুলতানি রাজধানী"
+      ]
+    }
+  ]
 }

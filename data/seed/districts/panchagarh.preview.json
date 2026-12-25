@@ -47,9 +47,263 @@
     "updatedAt": "2026-12-15",
     "searchAliases": ["panchagarh", "পঞ্চগড়", "tetulia", "kanchenjunga", "banglabandha"]
   },
-  "places": [],
-  "foods": [],
+  "places": [
+    {
+      "slug": "tetulia-banglabandha-kanchenjunga",
+      "districtSlug": "panchagarh",
+      "name": {
+        "en": "Tetulia Dak Bungalow & Tea Gardens",
+        "bn": "তেঁতুলিয়া ডাকবাংলো ও সমতলের চা বাগান"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 26.3411,
+        "lng": 88.5542
+      },
+      "story": {
+        "en": "Northernmost tip of Bangladesh beside the Mahananda River, offering clear autumn views of Mount Kanchenjunga and flatland tea estates.",
+        "bn": "বাংলাদেশের সর্বউত্তরে মহানন্দা তীরে তেঁতুলিয়া ডাকবাংলো—যেখান থেকে শরতে কাঞ্চনজঙ্ঘা দেখা যায় ও সমতলের চা বাগান রয়েছে।"
+      },
+      "openingHours": {
+        "en": "Open all day",
+        "bn": "সারা দিন খোলা"
+      },
+      "bestMonths": [10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/panchagarh-hero.webp",
+          "alt": {
+            "en": "Tetulia Dak Bungalow & Tea Gardens",
+            "bn": "তেঁতুলিয়া ডাকবাংলো ও সমতলের চা বাগান"
+          },
+          "credit": "Sajjad hossain photography (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kanchenjunga_view_from_Bangladesh.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "panchagarh",
+        "tetulia banglabandha kanchenjunga",
+        "tetulia dak bungalow & tea gardens",
+        "তেঁতুলিয়া ডাকবাংলো ও সমতলের চা বাগান"
+      ]
+    },
+    {
+      "slug": "bhitargarh-archaeological-citadel",
+      "districtSlug": "panchagarh",
+      "name": {
+        "en": "Bhitargarh Fort City & Rocks Museum",
+        "bn": "ভিতরগড় দুর্গনগরী ও রকস মিউজিয়াম"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 26.3551,
+        "lng": 88.5682
+      },
+      "story": {
+        "en": "South Asia's largest 6th–7th century earthen-walled citadel in Sadar alongside Bangladesh's only pebble and rock museum.",
+        "bn": "সদরের ৬ষ্ঠ-৭ম শতাব্দীর বিশাল ভিতরগড় দুর্গনগরী ও দেশের একমাত্র পাথরের জাদুঘর।"
+      },
+      "openingHours": {
+        "en": "09:00–17:00",
+        "bn": "সকাল ৯:০০–বিকাল ৫:০০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/panchagarh-hero.webp",
+          "alt": {
+            "en": "Bhitargarh Fort City & Rocks Museum",
+            "bn": "ভিতরগড় দুর্গনগরী ও রকস মিউজিয়াম"
+          },
+          "credit": "Sajjad hossain photography (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kanchenjunga_view_from_Bangladesh.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "panchagarh",
+        "bhitargarh archaeological citadel",
+        "bhitargarh fort city & rocks museum",
+        "ভিতরগড় দুর্গনগরী ও রকস মিউজিয়াম"
+      ]
+    }
+  ],
+  "foods": [
+    {
+      "slug": "panchagarh-tea-shidol-pitha",
+      "districtSlug": "panchagarh",
+      "name": {
+        "en": "Tetulia Organic Tea & Crispy Rice Pitha",
+        "bn": "তেঁতুলিয়ার অর্গানিক চা ও ভাপা পিঠা"
+      },
+      "description": {
+        "en": "Freshly plucked flatland organic green and orthodox teas paired with winter rice-flour cakes.",
+        "bn": "তেঁতুলিয়ার সমতল চা বাগানের খাঁটি অর্গানিক চা ও শীতের গরম পিঠা।"
+      },
+      "priceRangeBdt": {
+        "min": 60,
+        "max": 220
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Panchagarh Heritage Kitchen",
+            "bn": "পঞ্চগড় ঐতিহ্যবাহী খাবার"
+          },
+          "area": {
+            "en": "Tetulia Chowrasta & Banglabandha",
+            "bn": "তেঁতুলিয়া চৌরাস্তা"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/seven-layer-tea.webp",
+        "alt": {
+          "en": "Tetulia Organic Tea & Crispy Rice Pitha",
+          "bn": "তেঁতুলিয়ার অর্গানিক চা ও ভাপা পিঠা"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "panchagarh",
+        "panchagarh tea shidol pitha",
+        "tetulia organic tea & crispy rice pitha",
+        "তেঁতুলিয়ার অর্গানিক চা ও ভাপা পিঠা"
+      ]
+    }
+  ],
   "products": [],
-  "routes": [],
-  "stays": []
+  "routes": [
+    {
+      "id": "dhaka-panchagarh-train",
+      "districtSlug": "panchagarh",
+      "origin": "dhaka",
+      "summaryMode": "train",
+      "easiestBadge": true,
+      "totalDistanceKm": 435,
+      "totalDurationMin": {
+        "min": 459,
+        "max": 621
+      },
+      "totalFareBdt": {
+        "min": 550,
+        "max": 1650
+      },
+      "tips": {
+        "en": "Panchagarh, Ekota, and Drutajan Express reach Bir Muktijoddha Sirajul Islam Station directly.",
+        "bn": "পঞ্চগড়, একতা ও দ্রুতযান এক্সপ্রেসে সরাসরি পঞ্চগড় নামা যায়।"
+      },
+      "legs": [
+        {
+          "mode": "train",
+          "fromHub": {
+            "en": "Kamalapur Railway Station, Dhaka",
+            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+          },
+          "toHub": {
+            "en": "Panchagarh Sadar",
+            "bn": "পঞ্চগড় সদর"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 459,
+            "max": 621
+          },
+          "fareBdt": {
+            "min": 550,
+            "max": 1650
+          },
+          "note": {
+            "en": "Panchagarh, Ekota, and Drutajan Express reach Bir Muktijoddha Sirajul Islam Station directly.",
+            "bn": "পঞ্চগড়, একতা ও দ্রুতযান এক্সপ্রেসে সরাসরি পঞ্চগড় নামা যায়।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["panchagarh", "dhaka", "train", "dhaka to panchagarh"]
+    }
+  ],
+  "stays": [
+    {
+      "id": "stay-panchagarh-primary",
+      "districtSlug": "panchagarh",
+      "name": {
+        "en": "Kazi & Kazi Tea Estate Cottage / Hotel Mouchak",
+        "bn": "কাজী অ্যান্ড কাজী টি এস্টেট / হোটেল মৌচাক"
+      },
+      "tier": "eco-resort",
+      "area": {
+        "en": "Tetulia & Panchagarh Town",
+        "bn": "তেঁতুলিয়া ও পঞ্চগড় শহর"
+      },
+      "priceBandBdt": {
+        "min": 1400,
+        "max": 6500
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["panchagarh", "kazi & kazi tea estate cottage / hotel mouchak"]
+    }
+  ],
+  "traditions": [
+    {
+      "slug": "panchagarh-living-tradition",
+      "districtSlug": "panchagarh",
+      "name": {
+        "en": "Dhamail & Stone-Collection Craft",
+        "bn": "পঞ্চগড়ের ধামের গান ও পাথর শিল্প"
+      },
+      "description": {
+        "en": "River-pebble craftsmanship and vibrant folk satires performed during winter harvests.",
+        "bn": "মহানন্দা ও করতোয়া নদীর পাথর সংগ্রহ ও লোকজ ধামের গানের আসর।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "panchagarh",
+        "dhamail & stone-collection craft",
+        "পঞ্চগড়ের ধামের গান ও পাথর শিল্প"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "slug": "panchagarh-short-history",
+      "districtSlug": "panchagarh",
+      "title": {
+        "en": "Bhitargarh: Silk-Route Citadel in the Himalayan Foothills",
+        "bn": "হিমালয়ের পাদদেশে প্রাচীন দুর্গনগরী ভিতরগড়"
+      },
+      "summary": {
+        "en": "A 25 sq km 6th-century fortified city linking Bengal to Tibet and Nepal.",
+        "bn": "২৫ বর্গকিলোমিটার বিস্তৃত প্রাচীন ভিতরগড় দুর্গের ইতিহাস।"
+      },
+      "body": {
+        "en": "Before the modern border, Bhitargarh was a thriving 6th-century trade citadel along the Karatoya river connecting Bengal's plains to Sikkim, Bhutan, and Tibet.",
+        "bn": "ষষ্ঠ শতাব্দীতে করতোয়া তীরের ভিতরগড় ছিল বাংলার সমভূমি ও হিমালয় অঞ্চলের বাণিজ্যের অন্যতম কেন্দ্র।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "panchagarh",
+        "panchagarh history",
+        "bhitargarh: silk-route citadel in the himalayan foothills",
+        "হিমালয়ের পাদদেশে প্রাচীন দুর্গনগরী ভিতরগড়"
+      ]
+    }
+  ]
 }

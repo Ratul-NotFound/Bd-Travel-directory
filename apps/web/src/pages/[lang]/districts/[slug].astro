@@ -123,7 +123,7 @@ const jsonLd = buildDistrictJsonLd(bundle, lang, canonicalUrl);
 >
   <JsonLd data={jsonLd} />
   {
-    district.tier === "flagship" ? (
+    district.tier === "flagship" || bundle.places.length > 0 ? (
       <DistrictFlagshipView bundle={bundle} nearbyDistricts={nearbyDistricts} lang={lang} />
     ) : (
       <DistrictPreviewView

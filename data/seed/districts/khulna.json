@@ -598,5 +598,25 @@
       "updatedAt": "2026-12-25",
       "searchAliases": ["mowali", "honey collectors", "sundarbans honey", "মৌয়াল", "মধু সংগ্রহ"]
     }
+  ],
+  "stories": [
+    {
+      "slug": "sundarbans-estuary-and-shipyard-history",
+      "districtSlug": "khulna",
+      "title": {
+        "en": "Gateway of the Tidal Delta & Industrial River Port",
+        "bn": "সুন্দরবনের দ্বার ও ঐতিহাসিক নদীবন্দর খুলনা"
+      },
+      "summary": {
+        "en": "From ancient Gangaridai tidal settlements to southern Bengal's historic maritime and rail terminus.",
+        "bn": "প্রাচীন গঙ্গারিডাই ব-দ্বীপ সভ্যতা থেকে দক্ষিণ বাংলার প্রধান নদীবন্দর খুলনার ইতিহাস।"
+      },
+      "body": {
+        "en": "Sitting along the Bhairab and Rupsha rivers, Khulna served for centuries as the northern threshold of the Sundarbans mangrove wilderness. After the 1882 Bengal Central Railway reached its river docks, Khulna blossomed into Bangladesh's southern commercial hub linking Dhaka's overnight steamers to Mongla and the Bay.",
+        "bn": "ভৈরব ও রূপসা নদীর সংযোগস্থলে অবস্থিত খুলনা যুগ যুগ ধরে সুন্দরবনের প্রবেশদ্বার হিসেবে পরিচিত। ১৮৮২ সালে রেলপথ যুক্ত হওয়ার পর স্টিমার, জাহাজ নির্মাণ ও পাট বাণিজ্যের মাধ্যমে এটি দক্ষিণ বাংলার প্রধান নদীবন্দরে পরিণত হয়।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["bhairab", "rupsha", "khulna history", "খুলনার ইতিহাস", "ভৈরব নদী"]
+    }
   ]
 }

@@ -47,9 +47,263 @@
     "updatedAt": "2026-12-15",
     "searchAliases": ["narail", "নড়াইল", "sm sultan", "chitra"]
   },
-  "places": [],
-  "foods": [],
+  "places": [
+    {
+      "slug": "sm-sultan-complex-chitra",
+      "districtSlug": "narail",
+      "name": {
+        "en": "SM Sultan Complex & Chitra Riverfront",
+        "bn": "এস এম সুলতান স্মৃতি সংগ্রহশালা ও চিত্রা নদী"
+      },
+      "category": "museum",
+      "coordinates": {
+        "lat": 23.1725,
+        "lng": 89.5127
+      },
+      "story": {
+        "en": "Riverside studio, gallery, and iconic artist boat of legendary Bangladeshi painter SM Sultan on the Chitra River.",
+        "bn": "চিত্রা নদীর তীরে বিশ্ববরেণ্য চিত্রশিল্পী এস এম সুলতানের সংগ্রহশালা, সমাধি ও ঐতিহাসিক 'শিশুস্বর্গ' নৌকা।"
+      },
+      "openingHours": {
+        "en": "09:00–17:00 (Closed Sun)",
+        "bn": "সকাল ৯:০০–বিকাল ৫:০০ (রবিবার বন্ধ)"
+      },
+      "bestMonths": [10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/narail-hero.webp",
+          "alt": {
+            "en": "SM Sultan Complex & Chitra Riverfront",
+            "bn": "এস এম সুলতান স্মৃতি সংগ্রহশালা ও চিত্রা নদী"
+          },
+          "credit": "Rounik Ghosh (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Narail_House,_Cossipore.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "narail",
+        "sm sultan complex chitra",
+        "sm sultan complex & chitra riverfront",
+        "এস এম সুলতান স্মৃতি সংগ্রহশালা ও চিত্রা নদী"
+      ]
+    },
+    {
+      "slug": "arunima-eco-golf-resort-chitra",
+      "districtSlug": "narail",
+      "name": {
+        "en": "Arunima Resort Golf Club & Niribili Picnic Spot",
+        "bn": "অরুণিমা রিসোর্ট ও নিরিবিলি পিকনিক স্পট"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 23.1865,
+        "lng": 89.5267
+      },
+      "story": {
+        "en": "Lush lakeside resort in Kalia famous for winter roosting egrets and serene village landscapes.",
+        "bn": "কালিয়ার অরুণিমা ইকো রিসোর্ট—শীতের অতিথি পাখি ও সবুজ প্রকৃতির অনন্য মিলনস্থল।"
+      },
+      "openingHours": {
+        "en": "09:00–17:30",
+        "bn": "সকাল ৯:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/narail-hero.webp",
+          "alt": {
+            "en": "Arunima Resort Golf Club & Niribili Picnic Spot",
+            "bn": "অরুণিমা রিসোর্ট ও নিরিবিলি পিকনিক স্পট"
+          },
+          "credit": "Rounik Ghosh (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Narail_House,_Cossipore.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "narail",
+        "arunima eco golf resort chitra",
+        "arunima resort golf club & niribili picnic spot",
+        "অরুণিমা রিসোর্ট ও নিরিবিলি পিকনিক স্পট"
+      ]
+    }
+  ],
+  "foods": [
+    {
+      "slug": "narail-chitra-pitha-sandesh",
+      "districtSlug": "narail",
+      "name": {
+        "en": "Narail Pera Sandesh & Chitra River Fish",
+        "bn": "নড়াইলের প্যারা সন্দেশ ও চিত্রা নদীর মাছ"
+      },
+      "description": {
+        "en": "Rich caramel-milk pera sandesh in Rupganj alongside fresh Chitra river koi and pabda.",
+        "bn": "রূপগঞ্জ বাজারের সুস্বাদু প্যারা সন্দেশ ও চিত্রা নদীর তাজা মাছ।"
+      },
+      "priceRangeBdt": {
+        "min": 180,
+        "max": 420
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Narail Heritage Kitchen",
+            "bn": "নড়াইল ঐতিহ্যবাহী খাবার"
+          },
+          "area": {
+            "en": "Rupganj Bazar & Chitra Ghat",
+            "bn": "রূপগঞ্জ বাজার ও চিত্রা ঘাট"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/naogaon-pera-sondesh.webp",
+        "alt": {
+          "en": "Narail Pera Sandesh & Chitra River Fish",
+          "bn": "নড়াইলের প্যারা সন্দেশ ও চিত্রা নদীর মাছ"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "narail",
+        "narail chitra pitha sandesh",
+        "narail pera sandesh & chitra river fish",
+        "নড়াইলের প্যারা সন্দেশ ও চিত্রা নদীর মাছ"
+      ]
+    }
+  ],
   "products": [],
-  "routes": [],
-  "stays": []
+  "routes": [
+    {
+      "id": "dhaka-narail-bus",
+      "districtSlug": "narail",
+      "origin": "dhaka",
+      "summaryMode": "bus",
+      "easiestBadge": true,
+      "totalDistanceKm": 165,
+      "totalDurationMin": {
+        "min": 153,
+        "max": 207
+      },
+      "totalFareBdt": {
+        "min": 450,
+        "max": 700
+      },
+      "tips": {
+        "en": "Direct Padma Bridge buses via Madhumati Bridge reach Narail in ~3 hours.",
+        "bn": "পদ্মা সেতু ও মধুমতী সেতু হয়ে মাত্র ৩ ঘণ্টায় সরাসরি নড়াইল যাওয়া যায়।"
+      },
+      "legs": [
+        {
+          "mode": "bus",
+          "fromHub": {
+            "en": "Gulistan / Sayedabad, Dhaka",
+            "bn": "গুলিস্তান / সায়েদাবাদ, ঢাকা"
+          },
+          "toHub": {
+            "en": "Narail Sadar",
+            "bn": "নড়াইল সদর"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 153,
+            "max": 207
+          },
+          "fareBdt": {
+            "min": 450,
+            "max": 700
+          },
+          "note": {
+            "en": "Direct Padma Bridge buses via Madhumati Bridge reach Narail in ~3 hours.",
+            "bn": "পদ্মা সেতু ও মধুমতী সেতু হয়ে মাত্র ৩ ঘণ্টায় সরাসরি নড়াইল যাওয়া যায়।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["narail", "dhaka", "bus", "dhaka to narail"]
+    }
+  ],
+  "stays": [
+    {
+      "id": "stay-narail-primary",
+      "districtSlug": "narail",
+      "name": {
+        "en": "Arunima Resort / Hotel Dolphin",
+        "bn": "অরুণিমা রিসোর্ট / হোটেল ডলফিন"
+      },
+      "tier": "eco-resort",
+      "area": {
+        "en": "Kalia & Rupganj, Narail",
+        "bn": "কালিয়া ও রূপগঞ্জ, নড়াইল"
+      },
+      "priceBandBdt": {
+        "min": 1400,
+        "max": 8500
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["narail", "arunima resort / hotel dolphin"]
+    }
+  ],
+  "traditions": [
+    {
+      "slug": "narail-living-tradition",
+      "districtSlug": "narail",
+      "name": {
+        "en": "Sultan Mela & Chitra Boat Races",
+        "bn": "সুলতান মেলা ও চিত্রা নদীর নৌকা বাইচ"
+      },
+      "description": {
+        "en": "Annual art fair, rural wrestling, and traditional Chitra river boat races honoring SM Sultan.",
+        "bn": "এস এম সুলতানের স্মরণে আয়োজিত সুলতান মেলা, লাঠিখেলা ও নৌকা বাইচ।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "narail",
+        "sultan mela & chitra boat races",
+        "সুলতান মেলা ও চিত্রা নদীর নৌকা বাইচ"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "slug": "narail-short-history",
+      "districtSlug": "narail",
+      "title": {
+        "en": "SM Sultan's Chitra & Classical Arts of Narail",
+        "bn": "এস এম সুলতানের চিত্রা পাড় ও সংস্কৃতির নড়াইল"
+      },
+      "summary": {
+        "en": "Birthplace of painter SM Sultan and sitar maestro Ravi Shankar's ancestors.",
+        "bn": "চিত্রশিল্পী এস এম সুলতান ও পণ্ডিত রবিশঙ্করের পূর্বপুরুষের ভিটা।"
+      },
+      "body": {
+        "en": "On the peaceful banks of the Chitra River, SM Sultan painted monumental portraits of Bengali peasants, while Kalia preserves the ancestral roots of sitar legend Ravi Shankar and dancer Uday Shankar.",
+        "bn": "চিত্রা নদীর পাড়ে এস এম সুলতানের চিত্রকলা ও কালিয়ায় উদয়শঙ্কর-রবিশঙ্করের পৈতৃক ঐতিহ্য নড়াইলকে করেছে অনন্য।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "narail",
+        "narail history",
+        "sm sultan's chitra & classical arts of narail",
+        "এস এম সুলতানের চিত্রা পাড় ও সংস্কৃতির নড়াইল"
+      ]
+    }
+  ]
 }

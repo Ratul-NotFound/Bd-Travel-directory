@@ -564,5 +564,31 @@
       "updatedAt": "2026-12-25",
       "searchAliases": ["pinon hadi", "alam", "chakma weaving", "পিনন হাদি", "আলম"]
     }
+  ],
+  "stories": [
+    {
+      "slug": "chakma-raj-and-kaptai-valley-history",
+      "districtSlug": "rangamati",
+      "title": {
+        "en": "Chakma Circle & the Making of Kaptai Lake",
+        "bn": "চাকমা সার্কেল ও কাপ্তাই হ্রদ সৃষ্টির ইতিহাস"
+      },
+      "summary": {
+        "en": "The story of Old Rangamati's submerged royal palace and the emerald lake valley visible today.",
+        "bn": "পুরাতন রাঙামাটির রাজপ্রাসাদ এবং ১৯৬০-এর দশকে কাপ্তাই বাঁধ নির্মাণে সৃষ্ট বিশাল হ্রদের ইতিহাস।"
+      },
+      "body": {
+        "en": "Established as the Chakma Circle royal capital in the late 19th century, Rangamati's original river valley and royal palace were transformed forever in 1960 when the Kaptai hydroelectric dam flooded 655 square kilometers of hills into South Asia's largest man-made lake—turning hilltop ridges into serene emerald islands.",
+        "bn": "উনবিংশ শতকের শেষভাগে চাকমা সার্কেলের রাজধানী হিসেবে গড়ে ওঠা রাঙামাটির আদি উপত্যকা ও রাজবাড়ি ১৯৬০ সালে কাপ্তাই জলবিদ্যুৎ বাঁধ নির্মাণের পর প্লাবিত হয়। সেই জলরাশিই আজকের ৬৫৫ বর্গকিলোমিটার বিস্তৃত কাপ্তাই হ্রদ ও সবুজ দ্বীপপুঞ্জের জন্ম দেয়।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "kaptai dam",
+        "chakma circle",
+        "rangamati history",
+        "কাপ্তাই বাঁধ",
+        "রাঙামাটির ইতিহাস"
+      ]
+    }
   ]
 }

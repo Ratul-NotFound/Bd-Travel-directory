@@ -47,8 +47,153 @@
     "updatedAt": "2026-12-15",
     "searchAliases": ["kushtia", "কুষ্টিয়া", "lalon", "shilaidaha", "tiler khaja"]
   },
-  "places": [],
-  "foods": [],
+  "places": [
+    {
+      "slug": "shilaidaha-kuthibadi",
+      "districtSlug": "kushtia",
+      "name": {
+        "en": "Shilaidaha Rabindra Kuthibadi",
+        "bn": "শিলাইদহ রবীন্দ্র কুঠিবাড়ী"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 23.9013,
+        "lng": 89.1205
+      },
+      "story": {
+        "en": "Peaceful three-story mansion overlooking green Padma pastures where Nobel laureate Rabindranath Tagore wrote Gitanjali poems and Sonar Tari.",
+        "bn": "পদ্মা নদীর তীরে অবস্থিত এই তিনতলা জমিদার বাড়িতে বসেই বিশ্বকবি রবীন্দ্রনাথ ঠাকুর ‘সোনার তরী’ ও ‘গীতাঞ্জলি’র বহু কবিতা রচনা করেন।"
+      },
+      "openingHours": {
+        "en": "09:00–17:00 (closed Sunday)",
+        "bn": "সকাল ৯:০০–বিকাল ৫:০০ (রবিবার বন্ধ)"
+      },
+      "entryFeeBdt": {
+        "min": 20,
+        "max": 200
+      },
+      "bestMonths": [10, 11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/kushtia-hero.webp",
+          "alt": {
+            "en": "Shilaidaha Rabindra Kuthibadi mansion in Kushtia",
+            "bn": "কুষ্টিয়ার শিলাইদহ রবীন্দ্র কুঠিবাড়ী"
+          },
+          "credit": "Armanaziz (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tagore_Kuthibari.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "kushtia",
+        "shilaidaha kuthibadi",
+        "shilaidaha rabindra kuthibadi",
+        "শিলাইদহ রবীন্দ্র কুঠিবাড়ী"
+      ]
+    },
+    {
+      "slug": "lalon-shah-akhra",
+      "districtSlug": "kushtia",
+      "name": {
+        "en": "Lalon Shah Akhra (Chheuriya)",
+        "bn": "লালন শাহের আখড়া (ছেউড়িয়া)"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 23.9163,
+        "lng": 89.1355
+      },
+      "story": {
+        "en": "White-domed mausoleum and riverside courtyard of mystic philosopher Fakir Lalon Shah, echoing daily with ektara and dotara Baul music.",
+        "bn": "মরমী সাধক ফকির লালন শাহের সমাধি ও সাংস্কৃতিক কেন্দ্র, যেখানে প্রতিদিন একতারা ও দোতারার সুরে বাউল গান শোনা যায়।"
+      },
+      "openingHours": {
+        "en": "08:00–20:00 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ৮:০০"
+      },
+      "entryFeeBdt": {
+        "min": 0,
+        "max": 20
+      },
+      "bestMonths": [10, 11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/kushtia-hero.webp",
+          "alt": {
+            "en": "White mausoleum of Fakir Lalon Shah in Kushtia",
+            "bn": "কুষ্টিয়ার ছেউড়িয়ায় ফকির লালন শাহের মাজার"
+          },
+          "credit": "Armanaziz (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tagore_Kuthibari.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "kushtia",
+        "lalon shah akhra",
+        "lalon shah akhra (chheuriya)",
+        "লালন শাহের আখড়া (ছেউড়িয়া)"
+      ]
+    }
+  ],
+  "foods": [
+    {
+      "slug": "kushtia-tiler-khaja-kulfi",
+      "districtSlug": "kushtia",
+      "name": {
+        "en": "Kushtia Tiler Khaja & Malai Kulfi",
+        "bn": "কুষ্টিয়ার তিলের খাজা ও মালাই কুলফি"
+      },
+      "description": {
+        "en": "Crisp caramelized sesame-sugar brittle paired with clay-pot Kulfi chilled in ice and salt.",
+        "bn": "দেশখ্যাত কুষ্টিয়ার মচমচে তিলের খাজা এবং মাটির ভাঁড়ে জমাট বাঁধা ঐতিহ্যবাহী মালাই কুলফি।"
+      },
+      "priceRangeBdt": {
+        "min": 50,
+        "max": 200
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Bhabanathpur & Desh Tiler Khaja",
+            "bn": "দেশ তিলের খাজা ও মজমপুর কুলফি"
+          },
+          "area": {
+            "en": "Mazampur Gate & NS Road, Kushtia",
+            "bn": "মজমপুর গেট ও এনএস রোড, কুষ্টিয়া"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/kushtia-tiler-khaja.webp",
+        "alt": {
+          "en": "Kushtia sesame Tiler Khaja sweet",
+          "bn": "কুষ্টিয়ার ঐতিহ্যবাহী তিলের খাজা"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "kushtia",
+        "kushtia tiler khaja kulfi",
+        "kushtia tiler khaja & malai kulfi",
+        "কুষ্টিয়ার তিলের খাজা ও মালাই কুলফি"
+      ]
+    }
+  ],
   "products": [
     {
       "slug": "kushtia-tiler-khaja",
@@ -90,6 +235,119 @@
       "searchAliases": ["tiler khaja", "তিলের খাজা"]
     }
   ],
-  "routes": [],
-  "stays": []
+  "routes": [
+    {
+      "id": "dhaka-kushtia-train",
+      "districtSlug": "kushtia",
+      "origin": "dhaka",
+      "summaryMode": "train",
+      "easiestBadge": true,
+      "totalDistanceKm": 186,
+      "totalDurationMin": {
+        "min": 230,
+        "max": 311
+      },
+      "totalFareBdt": {
+        "min": 300,
+        "max": 900
+      },
+      "tips": {
+        "en": "Lalon Smaranotsab (March) and Tirodhan Dibosh (October) attract Bauls nationwide.",
+        "bn": "দোলপূর্ণিমা ও অক্টোবর মাসে লালন স্মরণোৎসবে সারা দেশের বাউলরা সমবেত হন।"
+      },
+      "legs": [
+        {
+          "mode": "train",
+          "fromHub": {
+            "en": "Kamalapur Railway Station, Dhaka",
+            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+          },
+          "toHub": {
+            "en": "Kushtia Sites",
+            "bn": "কুষ্টিয়া দর্শনীয় স্থান"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 230,
+            "max": 311
+          },
+          "fareBdt": {
+            "min": 300,
+            "max": 900
+          },
+          "note": {
+            "en": "Board Sundarban Express or Chitra Express via Padma Bridge / Jamuna directly to Kushtia Court or Poradaha.",
+            "bn": "কমলাপুর থেকে সুন্দরবন বা চিত্রা এক্সপ্রেস ট্রেনে সরাসরি কুষ্টিয়া কোর্ট বা পোড়াদহ স্টেশনে নামুন।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["kushtia", "dhaka", "train", "dhaka to kushtia"]
+    }
+  ],
+  "stays": [
+    {
+      "id": "stay-kushtia-desha",
+      "name": {
+        "en": "Desha Tarc / Hotel Fair",
+        "bn": "দিশা টার্ক / হোটেল ফেয়ার"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Mazampur & NS Road, Kushtia",
+        "bn": "মজমপুর ও এনএস রোড, কুষ্টিয়া"
+      },
+      "priceBandBdt": {
+        "min": 1500,
+        "max": 4500
+      },
+      "districtSlug": "kushtia",
+      "isSponsored": false,
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["kushtia", "desha tarc / hotel fair"]
+    }
+  ],
+  "traditions": [
+    {
+      "slug": "kushtia-living-tradition",
+      "districtSlug": "kushtia",
+      "name": {
+        "en": "UNESCO Baul Song Heritage",
+        "bn": "ইউনেস্কো স্বীকৃত বাউল সংগীত ঐতিহ্য"
+      },
+      "description": {
+        "en": "Baul mystic songs honoring humanity above caste and creed earned UNESCO Intangible Cultural Heritage recognition in 2005.",
+        "bn": "জাতি-ধর্ম নির্বিশেষে মানবতার জয়গান গাওয়া ফকির লালনের বাউল গান ২০০৫ সালে ইউনেস্কোর বিশ্ব সাংস্কৃতিক ঐতিহ্যের স্বীকৃতি পায়।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["kushtia", "unesco baul song heritage", "ইউনেস্কো স্বীকৃত বাউল সংগীত ঐতিহ্য"]
+    }
+  ],
+  "stories": [
+    {
+      "slug": "kushtia-short-history",
+      "districtSlug": "kushtia",
+      "title": {
+        "en": "Cradle of Bengali Literature & Mystic Philosophy",
+        "bn": "বাংলা সাহিত্য ও বাউল দর্শনের তীর্থভূমি কুষ্টিয়া"
+      },
+      "summary": {
+        "en": "Where Fakir Lalon Shah, Rabindranath Tagore, and Mir Mosharraf Hossain shaped modern Bengali thought.",
+        "bn": "ফকির লালন শাহ, রবীন্দ্রনাথ ঠাকুর ও মীর মশাররফ হোসেনের স্মৃতিধন্য কুষ্টিয়ার সাংস্কৃতিক ইতিহাস।"
+      },
+      "body": {
+        "en": "Few districts rival Kushtia's literary footprint: in the 19th century Lalon Shah's humanist Baul ballads echoed beside the Kaliganga while Tagore's river journeys along the Padma at Shilaidaha transformed Bengali prose and poetry.",
+        "bn": "উনবিংশ শতকে কালীগঙ্গা ও গড়াই তীরে ফকির লালনের মানবতাবাদী গান এবং শিলাইদহে রবীন্দ্রনাথের পদ্মাবক্ষে বসবাস আধুনিক বাংলা সাহিত্য ও সংগীতকে সমৃদ্ধ করেছে।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "kushtia",
+        "kushtia history",
+        "cradle of bengali literature & mystic philosophy",
+        "বাংলা সাহিত্য ও বাউল দর্শনের তীর্থভূমি কুষ্টিয়া"
+      ]
+    }
+  ]
 }

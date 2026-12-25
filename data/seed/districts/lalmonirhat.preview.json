@@ -47,9 +47,263 @@
     "updatedAt": "2026-12-15",
     "searchAliases": ["lalmonirhat", "লালমনিরহাট", "teesta", "tin bigha"]
   },
-  "places": [],
-  "foods": [],
+  "places": [
+    {
+      "slug": "teesta-barrage-dalia",
+      "districtSlug": "lalmonirhat",
+      "name": {
+        "en": "Teesta Barrage & Tin Bigha Corridor",
+        "bn": "তিস্তা ব্যারেজ ও তিন বিঘা করিডোর"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 25.9923,
+        "lng": 89.2847
+      },
+      "story": {
+        "en": "Expansive flood-control barrage across the emerald Teesta River alongside the historic Dahagram–Angarpota enclave corridor.",
+        "bn": "তিস্তা নদীর বুকে বিশাল তিস্তা ব্যারেজ ও ঐতিহাসিক দহগ্রাম-আঙ্গরপোতা তিন বিঘা করিডোর।"
+      },
+      "openingHours": {
+        "en": "07:00–17:30",
+        "bn": "সকাল ৭:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/lalmonirhat-hero.webp",
+          "alt": {
+            "en": "Teesta Barrage & Tin Bigha Corridor",
+            "bn": "তিস্তা ব্যারেজ ও তিন বিঘা করিডোর"
+          },
+          "credit": "Sayom Shakib (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tiny_epic.JPG",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "lalmonirhat",
+        "teesta barrage dalia",
+        "teesta barrage & tin bigha corridor",
+        "তিস্তা ব্যারেজ ও তিন বিঘা করিডোর"
+      ]
+    },
+    {
+      "slug": "harano-mosque-kakina-rajbari",
+      "districtSlug": "lalmonirhat",
+      "name": {
+        "en": "69 AH Lost Mosque & Kakina Rajbari",
+        "bn": "হারানো মসজিদ (৬৯ হিজরি) ও কাকিনা রাজবাড়ি"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 26.0063,
+        "lng": 89.2987
+      },
+      "story": {
+        "en": "Remarkable ancient mosque foundation discovered in Panchagram alongside historic Kakina zamindar ruins in Kaliganj.",
+        "bn": "পঞ্চগ্রামে আবিষ্কৃত ৬৯ হিজরির প্রাচীন হারানো মসজিদ ও কাকিনা জমিদার বাড়ি।"
+      },
+      "openingHours": {
+        "en": "08:00–17:00",
+        "bn": "সকাল ৮:০০–বিকাল ৫:০০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/lalmonirhat-hero.webp",
+          "alt": {
+            "en": "69 AH Lost Mosque & Kakina Rajbari",
+            "bn": "হারানো মসজিদ (৬৯ হিজরি) ও কাকিনা রাজবাড়ি"
+          },
+          "credit": "Sayom Shakib (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tiny_epic.JPG",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "lalmonirhat",
+        "harano mosque kakina rajbari",
+        "69 ah lost mosque & kakina rajbari",
+        "হারানো মসজিদ (৬৯ হিজরি) ও কাকিনা রাজবাড়ি"
+      ]
+    }
+  ],
+  "foods": [
+    {
+      "slug": "lalmonirhat-teesta-fish-shidal",
+      "districtSlug": "lalmonirhat",
+      "name": {
+        "en": "Teesta Bairali Fish & Northern Shidal Bhorta",
+        "bn": "তিস্তার বৈরালি মাছ ও সিঁদল ভর্তা"
+      },
+      "description": {
+        "en": "Delicate golden bairali fish from the Teesta River and traditional sun-cured shidal spice paste.",
+        "bn": "তিস্তা নদীর সুস্বাদু বৈরালি মাছ ও উত্তরাঞ্চলের ঐতিহ্যবাহী সিঁদল ভর্তা।"
+      },
+      "priceRangeBdt": {
+        "min": 150,
+        "max": 350
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Lalmonirhat Heritage Kitchen",
+            "bn": "লালমনিরহাট ঐতিহ্যবাহী খাবার"
+          },
+          "area": {
+            "en": "Mission More & Hatibandha",
+            "bn": "মিশন মোড় ও হাতীবান্ধা"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/shutki-bhorta.webp",
+        "alt": {
+          "en": "Teesta Bairali Fish & Northern Shidal Bhorta",
+          "bn": "তিস্তার বৈরালি মাছ ও সিঁদল ভর্তা"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "lalmonirhat",
+        "lalmonirhat teesta fish shidal",
+        "teesta bairali fish & northern shidal bhorta",
+        "তিস্তার বৈরালি মাছ ও সিঁদল ভর্তা"
+      ]
+    }
+  ],
   "products": [],
-  "routes": [],
-  "stays": []
+  "routes": [
+    {
+      "id": "dhaka-lalmonirhat-train",
+      "districtSlug": "lalmonirhat",
+      "origin": "dhaka",
+      "summaryMode": "train",
+      "easiestBadge": true,
+      "totalDistanceKm": 342,
+      "totalDurationMin": {
+        "min": 408,
+        "max": 552
+      },
+      "totalFareBdt": {
+        "min": 480,
+        "max": 1450
+      },
+      "tips": {
+        "en": "Lalmoni Express & Burimari Express run directly from Dhaka.",
+        "bn": "লালমনি ও বুড়িমারী এক্সপ্রেসে সরাসরি লালমনিরহাট যাওয়া যায়।"
+      },
+      "legs": [
+        {
+          "mode": "train",
+          "fromHub": {
+            "en": "Kamalapur Railway Station, Dhaka",
+            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+          },
+          "toHub": {
+            "en": "Lalmonirhat Sadar",
+            "bn": "লালমনিরহাট সদর"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 408,
+            "max": 552
+          },
+          "fareBdt": {
+            "min": 480,
+            "max": 1450
+          },
+          "note": {
+            "en": "Lalmoni Express & Burimari Express run directly from Dhaka.",
+            "bn": "লালমনি ও বুড়িমারী এক্সপ্রেসে সরাসরি লালমনিরহাট যাওয়া যায়।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["lalmonirhat", "dhaka", "train", "dhaka to lalmonirhat"]
+    }
+  ],
+  "stays": [
+    {
+      "id": "stay-lalmonirhat-primary",
+      "districtSlug": "lalmonirhat",
+      "name": {
+        "en": "Teesta Tourist Rest House / Hotel Khan",
+        "bn": "তিস্তা পর্যটন রেস্ট হাউস / লালমনিরহাট"
+      },
+      "tier": "budget",
+      "area": {
+        "en": "Mission More & Dalia",
+        "bn": "মিশন মোড় ও ডালিয়া"
+      },
+      "priceBandBdt": {
+        "min": 1000,
+        "max": 3000
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["lalmonirhat", "teesta tourist rest house / hotel khan"]
+    }
+  ],
+  "traditions": [
+    {
+      "slug": "lalmonirhat-living-tradition",
+      "districtSlug": "lalmonirhat",
+      "name": {
+        "en": "Shidal Craft & Kushan Folk Theatre",
+        "bn": "সিঁদল শিল্প ও কুশান পালাগান"
+      },
+      "description": {
+        "en": "Fermented taro-and-fish shidal preparation and lively Kushan folk drama.",
+        "bn": "গ্রামবাংলার ঐতিহ্যবাহী সিঁদল তৈরি ও কুশান পালাগানের আসর।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "lalmonirhat",
+        "shidal craft & kushan folk theatre",
+        "সিঁদল শিল্প ও কুশান পালাগান"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "slug": "lalmonirhat-short-history",
+      "districtSlug": "lalmonirhat",
+      "title": {
+        "en": "Dahagram–Angarpota & the 69 AH Lost Mosque",
+        "bn": "দহগ্রাম-আঙ্গরপোতা ও হারানো মসজিদের ইতিহাস"
+      },
+      "summary": {
+        "en": "Ancient Islamic relics and historic borderland enclave resolution.",
+        "bn": "প্রাচীন মসজিদের নিদর্শন ও ছিটমহল ইতিহাসের লালমনিরহাট।"
+      },
+      "body": {
+        "en": "Straddling the Teesta valley, Lalmonirhat drew international attention for the Tin Bigha Corridor linking Dahagram-Angarpota and the archaeological discovery of the Lost Mosque in Panchagram.",
+        "bn": "তিস্তা উপত্যকার লালমনিরহাট তিন বিঘা করিডোর ও পঞ্চগ্রামের প্রাচীন হারানো মসজিদের জন্য বিশেষ পরিচিত।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "lalmonirhat",
+        "lalmonirhat history",
+        "dahagram–angarpota & the 69 ah lost mosque",
+        "দহগ্রাম-আঙ্গরপোতা ও হারানো মসজিদের ইতিহাস"
+      ]
+    }
+  ]
 }

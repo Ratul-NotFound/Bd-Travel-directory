@@ -47,9 +47,263 @@
     "updatedAt": "2026-12-15",
     "searchAliases": ["kishoreganj", "কিশোরগঞ্জ", "nikli", "mithamain", "haor"]
   },
-  "places": [],
-  "foods": [],
+  "places": [
+    {
+      "slug": "nikli-haor-itna-mithamain",
+      "districtSlug": "kishoreganj",
+      "name": {
+        "en": "Nikli Haor & Itna–Mithamain–Austagram All-Weather Road",
+        "bn": "নিকলী হাওর ও ইটনা-মিঠামইন-অষ্টগ্রাম সড়ক"
+      },
+      "category": "haor",
+      "coordinates": {
+        "lat": 24.4331,
+        "lng": 90.7866
+      },
+      "story": {
+        "en": "Expansive monsoon inland sea with a dramatic 30 km elevated highway cutting straight across the haor waters.",
+        "bn": "বর্ষায় বিশাল জলরাশির বুকে ৩০ কিলোমিটার দীর্ঘ ইটনা-মিঠামইন-অষ্টগ্রাম অল-ওয়েদার সড়ক ও নিকলী হাওর।"
+      },
+      "openingHours": {
+        "en": "Best 07:00–17:30",
+        "bn": "সকাল ৭:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [7, 8, 9, 10, 11],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/kishoreganj-hero.webp",
+          "alt": {
+            "en": "Nikli Haor & Itna–Mithamain–Austagram All-Weather Road",
+            "bn": "নিকলী হাওর ও ইটনা-মিঠামইন-অষ্টগ্রাম সড়ক"
+          },
+          "credit": "Sazid311 (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mosque_of_Junglebari_Fort.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "kishoreganj",
+        "nikli haor itna mithamain",
+        "nikli haor & itna–mithamain–austagram all-weather road",
+        "নিকলী হাওর ও ইটনা-মিঠামইন-অষ্টগ্রাম সড়ক"
+      ]
+    },
+    {
+      "slug": "egarasindur-ishakhan-fort",
+      "districtSlug": "kishoreganj",
+      "name": {
+        "en": "Jangal Bari Fort & Chandrabati Temple",
+        "bn": "জঙ্গলবাড়ি দুর্গ ও চন্দ্রাবতী মন্দির"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 24.4471,
+        "lng": 90.8006
+      },
+      "story": {
+        "en": "16th-century stronghold of Isa Khan in Karimganj and the riverside Shiva temple of Bengal's first female poet, Chandrabati.",
+        "bn": "করিমগঞ্জে বারো ভূঁইয়াদের প্রধান ঈশা খাঁর জঙ্গলবাড়ি দুর্গ এবং বাংলা সাহিত্যের প্রথম মহিলা কবি চন্দ্রাবতীর শিবমন্দির।"
+      },
+      "openingHours": {
+        "en": "08:00–17:00",
+        "bn": "সকাল ৮:০০–বিকাল ৫:০০"
+      },
+      "bestMonths": [7, 8, 9, 10, 11],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/kishoreganj-hero.webp",
+          "alt": {
+            "en": "Jangal Bari Fort & Chandrabati Temple",
+            "bn": "জঙ্গলবাড়ি দুর্গ ও চন্দ্রাবতী মন্দির"
+          },
+          "credit": "Sazid311 (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mosque_of_Junglebari_Fort.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "kishoreganj",
+        "egarasindur ishakhan fort",
+        "jangal bari fort & chandrabati temple",
+        "জঙ্গলবাড়ি দুর্গ ও চন্দ্রাবতী মন্দির"
+      ]
+    }
+  ],
+  "foods": [
+    {
+      "slug": "kishoreganj-balish-misti-haor-fish",
+      "districtSlug": "kishoreganj",
+      "name": {
+        "en": "Austagram Cheese & Haor Fresh Fish",
+        "bn": "অষ্টগ্রামের পনির ও হাওরের তাজা মাছ"
+      },
+      "description": {
+        "en": "Artisanal buffalo-milk cheese from Austagram paired with smoked haor boal, pabda, and kalibaush.",
+        "bn": "অষ্টগ্রামের ঐতিহ্যবাহী মহিষের দুধের পনির ও হাওরের তাজা পাবদা-বোয়াল মাছের ভুনা।"
+      },
+      "priceRangeBdt": {
+        "min": 180,
+        "max": 500
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Kishoreganj Heritage Kitchen",
+            "bn": "কিশোরগঞ্জ ঐতিহ্যবাহী খাবার"
+          },
+          "area": {
+            "en": "Nikli Beribadh & Kishoreganj Town",
+            "bn": "নিকলী বেড়িবাঁধ ও কিশোরগঞ্জ শহর"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/golda-chingri-malai.webp",
+        "alt": {
+          "en": "Austagram Cheese & Haor Fresh Fish",
+          "bn": "অষ্টগ্রামের পনির ও হাওরের তাজা মাছ"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "kishoreganj",
+        "kishoreganj balish misti haor fish",
+        "austagram cheese & haor fresh fish",
+        "অষ্টগ্রামের পনির ও হাওরের তাজা মাছ"
+      ]
+    }
+  ],
   "products": [],
-  "routes": [],
-  "stays": []
+  "routes": [
+    {
+      "id": "dhaka-kishoreganj-train",
+      "districtSlug": "kishoreganj",
+      "origin": "dhaka",
+      "summaryMode": "train",
+      "easiestBadge": true,
+      "totalDistanceKm": 118,
+      "totalDurationMin": {
+        "min": 166,
+        "max": 224
+      },
+      "totalFareBdt": {
+        "min": 150,
+        "max": 450
+      },
+      "tips": {
+        "en": "Egarosindhur & Kishoreganj Express run daily to Kishoreganj.",
+        "bn": "এগারোসিন্ধুর ও কিশোরগঞ্জ এক্সপ্রেস প্রতিদিন কমলাপুর থেকে চলে।"
+      },
+      "legs": [
+        {
+          "mode": "train",
+          "fromHub": {
+            "en": "Kamalapur Railway Station, Dhaka",
+            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+          },
+          "toHub": {
+            "en": "Kishoreganj Sadar",
+            "bn": "কিশোরগঞ্জ সদর"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 166,
+            "max": 224
+          },
+          "fareBdt": {
+            "min": 150,
+            "max": 450
+          },
+          "note": {
+            "en": "Egarosindhur & Kishoreganj Express run daily to Kishoreganj.",
+            "bn": "এগারোসিন্ধুর ও কিশোরগঞ্জ এক্সপ্রেস প্রতিদিন কমলাপুর থেকে চলে।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["kishoreganj", "dhaka", "train", "dhaka to kishoreganj"]
+    }
+  ],
+  "stays": [
+    {
+      "id": "stay-kishoreganj-primary",
+      "districtSlug": "kishoreganj",
+      "name": {
+        "en": "Grand Sayed / Haor Floating Eco-Resorts",
+        "bn": "হোটেল গাংচিল / নিকলী হাওর গেস্টহাউস"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Station Road & Nikli",
+        "bn": "স্টেশন রোড ও নিকলী"
+      },
+      "priceBandBdt": {
+        "min": 1500,
+        "max": 4500
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["kishoreganj", "grand sayed / haor floating eco-resorts"]
+    }
+  ],
+  "traditions": [
+    {
+      "slug": "kishoreganj-living-tradition",
+      "districtSlug": "kishoreganj",
+      "name": {
+        "en": "Solakia Eid Congregation & Bhatiali",
+        "bn": "শোলাকিয়া ঈদ জামাত ও ভাটিয়ালি"
+      },
+      "description": {
+        "en": "Home to one of the world's largest Eid congregations at Solakia and centuries-old haor boatman songs.",
+        "bn": "ঐতিহাসিক শোলাকিয়া ঈদগাহ এবং হাওরের মাঝিদের ভাটিয়ালি গানের জীবন্ত ঐতিহ্য।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "kishoreganj",
+        "solakia eid congregation & bhatiali",
+        "শোলাকিয়া ঈদ জামাত ও ভাটিয়ালি"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "slug": "kishoreganj-short-history",
+      "districtSlug": "kishoreganj",
+      "title": {
+        "en": "Isa Khan's Baro-Bhuyan Bastion & Poet Chandrabati",
+        "bn": "ঈশা খাঁর জঙ্গলবাড়ি ও কবি চন্দ্রাবতীর উপাখ্যান"
+      },
+      "summary": {
+        "en": "Mughal resistance in the haor frontier and 16th-century Bengali verse.",
+        "bn": "হাওর অঞ্চলে ঈশা খাঁর প্রতিরোধ ও ১৬শ শতকের কাব্যগীতি।"
+      },
+      "body": {
+        "en": "From his mud-walled fort at Jangal Bari, Isa Khan led the Baro-Bhuyan confederacy against Mughal armies, while poet Chandrabati composed her Ramayana on the Phuleswari banks.",
+        "bn": "জঙ্গলবাড়ি দুর্গ থেকে ঈশা খাঁ মুঘলদের বিরুদ্ধে প্রতিরোধ গড়ে তোলেন এবং ফুলেশ্বরী তীরে কবি চন্দ্রাবতী রচনা করেন তাঁর কালজয়ী রামায়ণ।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "kishoreganj",
+        "kishoreganj history",
+        "isa khan's baro-bhuyan bastion & poet chandrabati",
+        "ঈশা খাঁর জঙ্গলবাড়ি ও কবি চন্দ্রাবতীর উপাখ্যান"
+      ]
+    }
+  ]
 }

@@ -611,5 +611,31 @@
       "updatedAt": "2026-12-25",
       "searchAliases": ["shakrain", "kite festival", "old dhaka", "সাকরাইন", "ঘুড়ি উৎসব"]
     }
+  ],
+  "stories": [
+    {
+      "slug": "mughal-jahangirnagar-to-dhaka-history",
+      "districtSlug": "dhaka",
+      "title": {
+        "en": "From Mughal Jahangirnagar to River Capital",
+        "bn": "মোগল জাহাঙ্গীরনগর থেকে নদীর রাজধানী ঢাকার ইতিহাস"
+      },
+      "summary": {
+        "en": "How a 17th-century Subahdar garrison on the Buriganga grew into a global muslin trading hub and modern capital.",
+        "bn": "সপ্তদশ শতকে বুড়িগঙ্গা তীরের মোগল সুবাহদার ঘাঁটি কীভাবে বিশ্বখ্যাত মসলিন বাণিজ্যকেন্দ্র ও রাজধানীতে পরিণত হলো।"
+      },
+      "body": {
+        "en": "In 1608, Mughal governor Islam Khan Chisti moved Bengal's capital to Dhaka and named it Jahangirnagar. Within decades, river fleets connected the Buriganga to Sonargaon's muslin looms and Portuguese, Dutch, and Armenian river warehouses along Old Dhaka. Today, Lalbagh Fort, Bara Katra, and Ahsan Manzil trace those overlapping Mughal, Nawabi, and modern Bangladeshi chapters.",
+        "bn": "১৬০৮ খ্রিস্টাব্দে মোগল সুবাহদার ইসলাম খান চিশতী বাংলার রাজধানী ঢাকায় স্থানান্তর করে এর নাম রাখেন জাহাঙ্গীরনগর। বুড়িগঙ্গার তীরে গড়ে ওঠা নদী-বাণিজ্য এবং সোনারগাঁওয়ের মসলিন তাঁত বিশ্বজুড়ে খ্যাতি পায়। লালবাগ কেল্লা, বড় কাটরা ও আহসান মঞ্জিল মোগল, নবাবী ও আধুনিক বাংলাদেশের সেই ইতিহাসের জীবন্ত সাক্ষী।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "jahangirnagar",
+        "mughal dhaka",
+        "dhaka history",
+        "জাহাঙ্গীরনগর",
+        "ঢাকার ইতিহাস"
+      ]
+    }
   ]
 }

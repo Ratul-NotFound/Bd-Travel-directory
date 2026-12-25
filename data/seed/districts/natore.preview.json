@@ -47,8 +47,145 @@
     "updatedAt": "2026-12-15",
     "searchAliases": ["natore", "নাটোর", "kachagolla", "uttara gonobhaban", "chalan beel"]
   },
-  "places": [],
-  "foods": [],
+  "places": [
+    {
+      "slug": "uttara-ganabhaban-natore",
+      "districtSlug": "natore",
+      "name": {
+        "en": "Uttara Ganabhaban (Dighapatia Rajbari)",
+        "bn": "উত্তরা গণভবন (দিঘাপতিয়া রাজবাড়ি)"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 24.4206,
+        "lng": 89.0006
+      },
+      "story": {
+        "en": "18th-century moated palace complex with Italian marble sculptures, botanical gardens, and a clock tower.",
+        "bn": "চারপাশে পরিখা বেষ্টিত ১৮শ শতকের দিঘাপতিয়া রাজবাড়ি—যার চত্বরে রয়েছে মার্বেল ভাস্কর্য ও সুরম্য উদ্যান।"
+      },
+      "openingHours": {
+        "en": "09:00–17:00",
+        "bn": "সকাল ৯:০০–বিকাল ৫:০০"
+      },
+      "bestMonths": [8, 9, 10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/natore-hero.webp",
+          "alt": {
+            "en": "Uttara Ganabhaban (Dighapatia Rajbari)",
+            "bn": "উত্তরা গণভবন (দিঘাপতিয়া রাজবাড়ি)"
+          },
+          "credit": "Ratul Chandra Das (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%89%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A6%BE_%E0%A6%97%E0%A6%A8%E0%A6%AC%E0%A6%AD%E0%A6%A8_%E0%A7%A7.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "natore",
+        "uttara ganabhaban natore",
+        "uttara ganabhaban (dighapatia rajbari)",
+        "উত্তরা গণভবন (দিঘাপতিয়া রাজবাড়ি)"
+      ]
+    },
+    {
+      "slug": "rani-bhawani-rajbari-chalan-beel",
+      "districtSlug": "natore",
+      "name": {
+        "en": "Rani Bhabani Rajbari & Chalan Beel",
+        "bn": "রানী ভবানীর রাজবাড়ি ও চলন বিল"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 24.4346,
+        "lng": 89.0146
+      },
+      "story": {
+        "en": "18th-century palace of philanthropist Rani Bhabani alongside the sweeping monsoon waters of Chalan Beel in Singra.",
+        "bn": "অষ্টাদশ শতকের প্রজাদরদী রানী ভবানীর রাজপ্রাসাদ ও বর্ষায় সমুদ্রসম চলন বিল।"
+      },
+      "openingHours": {
+        "en": "09:00–17:00",
+        "bn": "সকাল ৯:০০–বিকাল ৫:০০"
+      },
+      "bestMonths": [8, 9, 10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/natore-hero.webp",
+          "alt": {
+            "en": "Rani Bhabani Rajbari & Chalan Beel",
+            "bn": "রানী ভবানীর রাজবাড়ি ও চলন বিল"
+          },
+          "credit": "Ratul Chandra Das (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%89%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A6%BE_%E0%A6%97%E0%A6%A8%E0%A6%AC%E0%A6%AD%E0%A6%A8_%E0%A7%A7.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "natore",
+        "rani bhawani rajbari chalan beel",
+        "rani bhabani rajbari & chalan beel",
+        "রানী ভবানীর রাজবাড়ি ও চলন বিল"
+      ]
+    }
+  ],
+  "foods": [
+    {
+      "slug": "natore-kachagolla-gi",
+      "districtSlug": "natore",
+      "name": {
+        "en": "GI Natore Kachagolla & Chalan Beel Fish",
+        "bn": "নাটোরের জিআই কাঁচাগোল্লা ও চলন বিলের মাছ"
+      },
+      "description": {
+        "en": "Melt-in-the-mouth fresh chhana sweet invented in 1757 at Rani Bhabani's court, plus spicy Chalan Beel shutki and koi.",
+        "bn": "১৭৫৭ সালে রানী ভবানীর আমলে উদ্ভাবিত খাঁটি ছানার কাঁচাগোল্লা ও চলন বিলের কৈ-শুঁটকি।"
+      },
+      "priceRangeBdt": {
+        "min": 450,
+        "max": 700
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Natore Heritage Kitchen",
+            "bn": "নাটোর ঐতিহ্যবাহী খাবার"
+          },
+          "area": {
+            "en": "Lal Bazar & Kanaikhali",
+            "bn": "লাল বাজার ও কানাইখালী"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/natore-kachagolla.webp",
+        "alt": {
+          "en": "GI Natore Kachagolla & Chalan Beel Fish",
+          "bn": "নাটোরের জিআই কাঁচাগোল্লা ও চলন বিলের মাছ"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "natore",
+        "natore kachagolla gi",
+        "gi natore kachagolla & chalan beel fish",
+        "নাটোরের জিআই কাঁচাগোল্লা ও চলন বিলের মাছ"
+      ]
+    }
+  ],
   "products": [
     {
       "slug": "natore-kachagolla",
@@ -90,6 +227,123 @@
       "searchAliases": ["kachagolla", "কাঁচাগোল্লা"]
     }
   ],
-  "routes": [],
-  "stays": []
+  "routes": [
+    {
+      "id": "dhaka-natore-train",
+      "districtSlug": "natore",
+      "origin": "dhaka",
+      "summaryMode": "train",
+      "easiestBadge": true,
+      "totalDistanceKm": 206,
+      "totalDurationMin": {
+        "min": 230,
+        "max": 311
+      },
+      "totalFareBdt": {
+        "min": 320,
+        "max": 980
+      },
+      "tips": {
+        "en": "Lalmoni, Rangpur, Ekota, and Kurigram Express stop at Natore.",
+        "bn": "উত্তরবঙ্গগামী প্রায় সব আন্তঃনগর ট্রেনে সাড়ে ৪ ঘণ্টায় নাটোর পৌঁছানো যায়।"
+      },
+      "legs": [
+        {
+          "mode": "train",
+          "fromHub": {
+            "en": "Kamalapur Railway Station, Dhaka",
+            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+          },
+          "toHub": {
+            "en": "Natore Sadar",
+            "bn": "নাটোর সদর"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 230,
+            "max": 311
+          },
+          "fareBdt": {
+            "min": 320,
+            "max": 980
+          },
+          "note": {
+            "en": "Lalmoni, Rangpur, Ekota, and Kurigram Express stop at Natore.",
+            "bn": "উত্তরবঙ্গগামী প্রায় সব আন্তঃনগর ট্রেনে সাড়ে ৪ ঘণ্টায় নাটোর পৌঁছানো যায়।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["natore", "dhaka", "train", "dhaka to natore"]
+    }
+  ],
+  "stays": [
+    {
+      "id": "stay-natore-primary",
+      "districtSlug": "natore",
+      "name": {
+        "en": "Hotel VIP / Chalan Beel Resort",
+        "bn": "হোটেল ভিআইপি, নাটোর"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Madrasa Mor, Natore",
+        "bn": "মাদ্রাসা মোড়, নাটোর"
+      },
+      "priceBandBdt": {
+        "min": 1300,
+        "max": 3500
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["natore", "hotel vip / chalan beel resort"]
+    }
+  ],
+  "traditions": [
+    {
+      "slug": "natore-living-tradition",
+      "districtSlug": "natore",
+      "name": {
+        "en": "Bonolota Sen Literary Heritage & Kachagolla Craft",
+        "bn": "বনলতা সেন ও কাঁচাগোল্লা শিল্প"
+      },
+      "description": {
+        "en": "Immortalized by Jibanananda Das's poem Bonolota Sen and 260 years of artisanal sweet-making.",
+        "bn": "জীবনানন্দ দাশের 'বনলতা সেন' কবিতা ও আড়াইশ বছরের পুরনো কাঁচাগোল্লা তৈরির ঐতিহ্য।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "natore",
+        "bonolota sen literary heritage & kachagolla craft",
+        "বনলতা সেন ও কাঁচাগোল্লা শিল্প"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "slug": "natore-short-history",
+      "districtSlug": "natore",
+      "title": {
+        "en": "Rani Bhabani's Enlightenment & the Birth of Kachagolla",
+        "bn": "রানী ভবানীর নাটোর ও কাঁচাগোল্লার জন্ম"
+      },
+      "summary": {
+        "en": "Eighteenth-century zamindar patronage of temples, poetry, and cuisine.",
+        "bn": "রানী ভবানীর প্রজাকল্যাণ ও নাটোরের সাংস্কৃতিক ঐতিহ্য।"
+      },
+      "body": {
+        "en": "Under Rani Bhabani in the 1750s, Natore became Bengal's second-largest zamindari, famous for educational patronage, architecture, and accidental culinary magic when a sweetmaker turned surplus chhana into Kachagolla.",
+        "bn": "১৭৫০-এর দশকে রানী ভবানীর শাসনে নাটোর শিক্ষা, স্থাপত্য ও সংস্কৃতিতে সমৃদ্ধ হয়ে ওঠে এবং লাল বাজারে জন্ম নেয় বিখ্যাত কাঁচাগোল্লা।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "natore",
+        "natore history",
+        "rani bhabani's enlightenment & the birth of kachagolla",
+        "রানী ভবানীর নাটোর ও কাঁচাগোল্লার জন্ম"
+      ]
+    }
+  ]
 }

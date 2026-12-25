@@ -47,9 +47,263 @@
     "updatedAt": "2026-12-15",
     "searchAliases": ["madaripur", "মাদারীপুর", "shakuni lake"]
   },
-  "places": [],
-  "foods": [],
+  "places": [
+    {
+      "slug": "shokuni-lake-madaripur",
+      "districtSlug": "madaripur",
+      "name": {
+        "en": "Shokuni Lake & Arial Khan Riverfront",
+        "bn": "শকুনি লেক ও আড়িয়াল খাঁ পাড়"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 23.1641,
+        "lng": 90.1897
+      },
+      "story": {
+        "en": "Tree-lined artificial lake in the heart of Madaripur town alongside tranquil ferries across the Arial Khan River.",
+        "bn": "মাদারীপুর শহরের প্রাণকেন্দ্রে সবুজ ঘেরা শকুনি লেক এবং আড়িয়াল খাঁ নদের শান্ত তীর।"
+      },
+      "openingHours": {
+        "en": "Open all day",
+        "bn": "সারা দিন খোলা"
+      },
+      "bestMonths": [11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/madaripur-hero.webp",
+          "alt": {
+            "en": "Shokuni Lake & Arial Khan Riverfront",
+            "bn": "শকুনি লেক ও আড়িয়াল খাঁ পাড়"
+          },
+          "credit": "Kazi Rashed Abdallah (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Madaripur_RajaramMondir_19Feb16_MG_2664.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "madaripur",
+        "shokuni lake madaripur",
+        "shokuni lake & arial khan riverfront",
+        "শকুনি লেক ও আড়িয়াল খাঁ পাড়"
+      ]
+    },
+    {
+      "slug": "mithapur-zamindar-bari-auliapur",
+      "districtSlug": "madaripur",
+      "name": {
+        "en": "Mithapur Zamindar Bari & Auliapur Mosque",
+        "bn": "মিঠাপুর জমিদার বাড়ি ও আউলিয়াপুর মসজিদ"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 23.1781,
+        "lng": 90.2037
+      },
+      "story": {
+        "en": "Brick colonial manor in Mithapur and the centuries-old Auliapur Nilkuthi heritage site.",
+        "bn": "মিঠাপুরের প্রাচীন জমিদার বাড়ি এবং আউলিয়াপুরের ঐতিহাসিক স্থাপনা।"
+      },
+      "openingHours": {
+        "en": "08:00–17:00",
+        "bn": "সকাল ৮:০০–বিকাল ৫:০০"
+      },
+      "bestMonths": [11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/madaripur-hero.webp",
+          "alt": {
+            "en": "Mithapur Zamindar Bari & Auliapur Mosque",
+            "bn": "মিঠাপুর জমিদার বাড়ি ও আউলিয়াপুর মসজিদ"
+          },
+          "credit": "Kazi Rashed Abdallah (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Madaripur_RajaramMondir_19Feb16_MG_2664.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "madaripur",
+        "mithapur zamindar bari auliapur",
+        "mithapur zamindar bari & auliapur mosque",
+        "মিঠাপুর জমিদার বাড়ি ও আউলিয়াপুর মসজিদ"
+      ]
+    }
+  ],
+  "foods": [
+    {
+      "slug": "madaripur-rosmalai-khejur-gur",
+      "districtSlug": "madaripur",
+      "name": {
+        "en": "Madaripur Khejur Gur & Shokuni Lake Chotpoti",
+        "bn": "মাদারীপুরের খেজুরের গুড় ও মিষ্টান্ন"
+      },
+      "description": {
+        "en": "Aromatic winter date-palm jaggery, patali, and crisp evening snacks along Shokuni Lake.",
+        "bn": "শীতের খাঁটি খেজুরের গুড়, পাটালি ও শকুনি লেক পাড়ের মুখরোচক খাবার।"
+      },
+      "priceRangeBdt": {
+        "min": 100,
+        "max": 300
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Madaripur Heritage Kitchen",
+            "bn": "মাদারীপুর ঐতিহ্যবাহী খাবার"
+          },
+          "area": {
+            "en": "Puran Bazar & Shokuni Lake",
+            "bn": "পুরান বাজার ও শকুনি লেক"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/cumilla-rasmalai.webp",
+        "alt": {
+          "en": "Madaripur Khejur Gur & Shokuni Lake Chotpoti",
+          "bn": "মাদারীপুরের খেজুরের গুড় ও মিষ্টান্ন"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "madaripur",
+        "madaripur rosmalai khejur gur",
+        "madaripur khejur gur & shokuni lake chotpoti",
+        "মাদারীপুরের খেজুরের গুড় ও মিষ্টান্ন"
+      ]
+    }
+  ],
   "products": [],
-  "routes": [],
-  "stays": []
+  "routes": [
+    {
+      "id": "dhaka-madaripur-bus",
+      "districtSlug": "madaripur",
+      "origin": "dhaka",
+      "summaryMode": "bus",
+      "easiestBadge": true,
+      "totalDistanceKm": 138,
+      "totalDurationMin": {
+        "min": 128,
+        "max": 173
+      },
+      "totalFareBdt": {
+        "min": 250,
+        "max": 420
+      },
+      "tips": {
+        "en": "Express buses via Padma Bridge reach Madaripur in ~2.5 hours.",
+        "bn": "পদ্মা সেতু হয়ে আড়াই ঘণ্টায় সরাসরি বাসে যাওয়া যায়।"
+      },
+      "legs": [
+        {
+          "mode": "bus",
+          "fromHub": {
+            "en": "Gulistan / Jatrabari, Dhaka",
+            "bn": "গুলিস্তান / যাত্রাবাড়ী, ঢাকা"
+          },
+          "toHub": {
+            "en": "Madaripur Sadar",
+            "bn": "মাদারীপুর সদর"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 128,
+            "max": 173
+          },
+          "fareBdt": {
+            "min": 250,
+            "max": 420
+          },
+          "note": {
+            "en": "Express buses via Padma Bridge reach Madaripur in ~2.5 hours.",
+            "bn": "পদ্মা সেতু হয়ে আড়াই ঘণ্টায় সরাসরি বাসে যাওয়া যায়।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["madaripur", "dhaka", "bus", "dhaka to madaripur"]
+    }
+  ],
+  "stays": [
+    {
+      "id": "stay-madaripur-primary",
+      "districtSlug": "madaripur",
+      "name": {
+        "en": "Hotel Metropole / Parjatan Guest House",
+        "bn": "হোটেল মেট্রোপোল, মাদারীপুর"
+      },
+      "tier": "budget",
+      "area": {
+        "en": "Puran Bazar, Madaripur",
+        "bn": "পুরান বাজার, মাদারীপুর"
+      },
+      "priceBandBdt": {
+        "min": 1000,
+        "max": 2800
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["madaripur", "hotel metropole / parjatan guest house"]
+    }
+  ],
+  "traditions": [
+    {
+      "slug": "madaripur-living-tradition",
+      "districtSlug": "madaripur",
+      "name": {
+        "en": "Char-Muguria Monkey Sanctuary & Boat Races",
+        "bn": "চরমুগুরিয়া ও নৌকা বাইচ"
+      },
+      "description": {
+        "en": "Historic Char-Muguria jute port heritage and monsoon boat races on the Arial Khan.",
+        "bn": "ঐতিহ্যবাহী চরমুগুরিয়া পাটবন্দর এবং আড়িয়াল খাঁ নদীতে বর্ষার নৌকা বাইচ।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "madaripur",
+        "char-muguria monkey sanctuary & boat races",
+        "চরমুগুরিয়া ও নৌকা বাইচ"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "slug": "madaripur-short-history",
+      "districtSlug": "madaripur",
+      "title": {
+        "en": "Char-Muguria Jute Port & Anti-Colonial Heritage",
+        "bn": "চরমুগুরিয়া পাটবন্দর ও স্বদেশী আন্দোলনের ইতিহাস"
+      },
+      "summary": {
+        "en": "Once a bustling jute trade hub along the Arial Khan River.",
+        "bn": "আড়িয়াল খাঁ তীরের সমৃদ্ধ পাট বাণিজ্য ও ইতিহাস।"
+      },
+      "body": {
+        "en": "Named after Madaripur's riverside trade depots, Char-Muguria flourished as a jute port and played a notable role in Bengal's early 20th-century Swadeshi movement.",
+        "bn": "আড়িয়াল খাঁ তীরের চরমুগুরিয়া ছিল পূর্ব বাংলার অন্যতম পাট রপ্তানি কেন্দ্র ও স্বদেশী আন্দোলনের পীঠস্থান।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "madaripur",
+        "madaripur history",
+        "char-muguria jute port & anti-colonial heritage",
+        "চরমুগুরিয়া পাটবন্দর ও স্বদেশী আন্দোলনের ইতিহাস"
+      ]
+    }
+  ]
 }

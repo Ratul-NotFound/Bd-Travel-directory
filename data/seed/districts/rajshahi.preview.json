@@ -47,8 +47,153 @@
     "updatedAt": "2026-12-15",
     "searchAliases": ["rajshahi", "রাজশাহী", "puthia", "silk", "varendra"]
   },
-  "places": [],
-  "foods": [],
+  "places": [
+    {
+      "slug": "puthia-temple-complex",
+      "districtSlug": "rajshahi",
+      "name": {
+        "en": "Puthia Royal Temple Complex",
+        "bn": "পুঠিয়া রাজবাড়ী ও মন্দির চত্বর"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 24.3745,
+        "lng": 88.6042
+      },
+      "story": {
+        "en": "Bangladesh's largest concentration of historic Hindu terracotta temples—highlighted by the monumental Pancharatna Govinda Temple and Rajbari reflecting in a quiet moat.",
+        "bn": "বাংলাদেশের বৃহত্তম ঐতিহাসিক মন্দির চত্বর, যেখানে পঞ্চরত্ন গোবিন্দ মন্দির ও রাজপ্রাসাদ বিশাল দিঘির জলে প্রতিফলিত হয়।"
+      },
+      "openingHours": {
+        "en": "08:00–17:00 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:০০"
+      },
+      "entryFeeBdt": {
+        "min": 0,
+        "max": 50
+      },
+      "bestMonths": [10, 11, 12, 1, 2, 5, 6],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/puthia-temple-complex.webp",
+          "alt": {
+            "en": "Terracotta domes of Puthia Temple Complex in Rajshahi",
+            "bn": "রাজশাহীর পুঠিয়া রাজবাড়ী ও মন্দির চত্বর"
+          },
+          "credit": "Tanweer Morshed (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shiva_temple_at_Puthia,_Rajshahi.JPG",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "rajshahi",
+        "puthia temple complex",
+        "puthia royal temple complex",
+        "পুঠিয়া রাজবাড়ী ও মন্দির চত্বর"
+      ]
+    },
+    {
+      "slug": "varendra-research-museum",
+      "districtSlug": "rajshahi",
+      "name": {
+        "en": "Varendra Research Museum & Padma T-Groin",
+        "bn": "বরেন্দ্র গবেষণা জাদুঘর ও পদ্মার টি-বাঁধ"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 24.3895,
+        "lng": 88.6192
+      },
+      "story": {
+        "en": "Established in 1910 as Bengal's oldest archaeological museum housing Pala black-basalt sculptures, paired with breezy evening strolls along the Padma riverfront.",
+        "bn": "১৯১০ সালে প্রতিষ্ঠিত বাংলার প্রাচীনতম প্রত্নতাত্ত্বিক জাদুঘর এবং বিকেলে পদ্মা নদীর তীরে মনোরম ভ্রমণের স্থান টি-বাঁধ।"
+      },
+      "openingHours": {
+        "en": "10:00–17:00 (closed Thursday)",
+        "bn": "সকাল ১০:০০–বিকাল ৫:০০ (বৃহস্পতিবার বন্ধ)"
+      },
+      "entryFeeBdt": {
+        "min": 20,
+        "max": 200
+      },
+      "bestMonths": [10, 11, 12, 1, 2, 5, 6],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/varendra-research-museum.webp",
+          "alt": {
+            "en": "Varendra Research Museum heritage building in Rajshahi",
+            "bn": "রাজশাহীর ঐতিহাসিক বরেন্দ্র গবেষণা জাদুঘর"
+          },
+          "credit": "Asker Ibne Firoz (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:River_is_dying.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "rajshahi",
+        "varendra research museum",
+        "varendra research museum & padma t-groin",
+        "বরেন্দ্র গবেষণা জাদুঘর ও পদ্মার টি-বাঁধ"
+      ]
+    }
+  ],
+  "foods": [
+    {
+      "slug": "rajshahi-kala-bhuna-kalai-ruti",
+      "districtSlug": "rajshahi",
+      "name": {
+        "en": "Kalai Ruti & Rajshahi Fazli Mangoes",
+        "bn": "কালাই রুটি ও রাজশাহীর ফজলি আম"
+      },
+      "description": {
+        "en": "Thick hand-patted black-gram lentil flatbreads served piping hot with spicy duck or brinjal bhorta by the Padma bank.",
+        "bn": "পদ্মার তীরে মাষকলাইয়ের গরম রুটির সাথে ঝাল বেগুন ভর্তা, হাঁসের মাংস ও মৌসুমি ফজলি আম।"
+      },
+      "priceRangeBdt": {
+        "min": 80,
+        "max": 250
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Padma Garden / Upashahar Kalai Ruti",
+            "bn": "পদ্মা গার্ডেন ও উপশহর কালাই রুটি"
+          },
+          "area": {
+            "en": "Padma Riverbank & Laxmipur, Rajshahi",
+            "bn": "পদ্মার পাড় ও লক্ষ্মীপুর, রাজশাহী"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/khirsapat-mango.webp",
+        "alt": {
+          "en": "Ripe golden Rajshahi mangoes",
+          "bn": "রাজশাহীর রসালো আম"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "rajshahi",
+        "rajshahi kala bhuna kalai ruti",
+        "kalai ruti & rajshahi fazli mangoes",
+        "কালাই রুটি ও রাজশাহীর ফজলি আম"
+      ]
+    }
+  ],
   "products": [
     {
       "slug": "rajshahi-silk",
@@ -90,6 +235,123 @@
       "searchAliases": ["rajshahi silk", "sopura", "রাজশাহী সিল্ক"]
     }
   ],
-  "routes": [],
-  "stays": []
+  "routes": [
+    {
+      "id": "dhaka-rajshahi-train",
+      "districtSlug": "rajshahi",
+      "origin": "dhaka",
+      "summaryMode": "train",
+      "easiestBadge": true,
+      "totalDistanceKm": 256,
+      "totalDurationMin": {
+        "min": 255,
+        "max": 345
+      },
+      "totalFareBdt": {
+        "min": 340,
+        "max": 1100
+      },
+      "tips": {
+        "en": "Banalata Express runs non-stop in ~4.5 hours.",
+        "bn": "বনলতা এক্সপ্রেস বিরতিহীনভাবে প্রায় সাড়ে ৪ ঘণ্টায় পৌঁছায়।"
+      },
+      "legs": [
+        {
+          "mode": "train",
+          "fromHub": {
+            "en": "Kamalapur Railway Station, Dhaka",
+            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+          },
+          "toHub": {
+            "en": "Rajshahi Sites",
+            "bn": "রাজশাহী দর্শনীয় স্থান"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 255,
+            "max": 345
+          },
+          "fareBdt": {
+            "min": 340,
+            "max": 1100
+          },
+          "note": {
+            "en": "Ride Silk City, Padma, Dhumketu, or Banalata Express from Dhaka straight to Rajshahi Station.",
+            "bn": "কমলাপুর থেকে সিল্কসিটি, পদ্মা, ধূমকেতু বা বনলতা এক্সপ্রেস ট্রেনে সরাসরি রাজশাহী আসুন।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["rajshahi", "dhaka", "train", "dhaka to rajshahi"]
+    }
+  ],
+  "stays": [
+    {
+      "id": "stay-rajshahi-grand-riverview",
+      "name": {
+        "en": "Grand Riverview Hotel / Parjatan Motel",
+        "bn": "গ্র্যান্ড রিভারভিউ হোটেল / পর্যটন মোটেল"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Padma Riverfront & Shaheb Bazar",
+        "bn": "পদ্মা পাড় ও সাহেব বাজার"
+      },
+      "priceBandBdt": {
+        "min": 2200,
+        "max": 8500
+      },
+      "districtSlug": "rajshahi",
+      "isSponsored": false,
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["rajshahi", "grand riverview hotel / parjatan motel"]
+    }
+  ],
+  "traditions": [
+    {
+      "slug": "rajshahi-living-tradition",
+      "districtSlug": "rajshahi",
+      "name": {
+        "en": "Rajshahi Sericulture & Silk Weaving",
+        "bn": "রাজশাহীর রেশম ও সিল্ক বুনন ঐতিহ্য"
+      },
+      "description": {
+        "en": "Known as Silk City, Rajshahi spins mulberry cocoons into luminous Balaka and Mulberry silk sarees prized across South Asia.",
+        "bn": "রেশম নগরী খ্যাত রাজশাহীতে তুঁতগাছ ও রেশমগুটি থেকে ঐতিহ্যবাহী বলাকা ও মটকা সিল্ক তৈরি হয়।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "rajshahi",
+        "rajshahi sericulture & silk weaving",
+        "রাজশাহীর রেশম ও সিল্ক বুনন ঐতিহ্য"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "slug": "rajshahi-short-history",
+      "districtSlug": "rajshahi",
+      "title": {
+        "en": "Silk City & Center of Varendra Scholarship",
+        "bn": "সিল্ক সিটি ও বরেন্দ্র বিদ্যাচর্চার ইতিহাস"
+      },
+      "summary": {
+        "en": "From ancient Pundra scholarship and Puthia's estates to Bangladesh's cleanest university city.",
+        "bn": "পুঠিয়া রাজবংশ ও বরেন্দ্র জাদুঘর থেকে আধুনিক শিক্ষানগরী রাজশাহী গড়ে ওঠার গল্প।"
+      },
+      "body": {
+        "en": "Seated along the mighty Padma, Rajshahi rose in the early 20th century as Bengal's cradle of archaeological preservation through the Varendra Research Society while perfecting silk reeling and mango horticulture.",
+        "bn": "পদ্মার তীরে অবস্থিত রাজশাহী ১৯১০ সালে বরেন্দ্র অনুসন্ধান সমিতির মাধ্যমে প্রত্নতাত্ত্বিক ঐতিহ্য সংরক্ষণ এবং রেশম ও আম চাষের প্রধান কেন্দ্রে পরিণত হয়।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "rajshahi",
+        "rajshahi history",
+        "silk city & center of varendra scholarship",
+        "সিল্ক সিটি ও বরেন্দ্র বিদ্যাচর্চার ইতিহাস"
+      ]
+    }
+  ]
 }

@@ -821,5 +821,25 @@
       "updatedAt": "2026-12-25",
       "searchAliases": ["manipuri", "ras lila", "মণিপুরি", "রাসলীলা"]
     }
+  ],
+  "stories": [
+    {
+      "slug": "hazrat-shah-jalal-and-tea-valley-history",
+      "districtSlug": "sylhet",
+      "title": {
+        "en": "Srihatta, Shah Jalal & Bengal's First Tea Gardens",
+        "bn": "শ্রীহট্ট, হযরত শাহজালাল ও বাংলার প্রথম চা বাগানের ইতিহাস"
+      },
+      "summary": {
+        "en": "Seven centuries of Sufi heritage meeting the birth of South Asia's commercial tea estates in the 1850s.",
+        "bn": "সাত শতাব্দীর সুফি ঐতিহ্য এবং ১৮৫০-এর দশকে দক্ষিণ এশিয়ার প্রথম বাণিজ্যিক চা বাগানের সূচনা।"
+      },
+      "body": {
+        "en": "Known historically as Srihatta, Sylhet became a spiritual crossroads after the 1303 arrival of Hazrat Shah Jalal (RA) and his 360 companions. In 1854, Malnicherra on Sylhet's outskirts became the subcontinent's earliest commercial tea garden—shaping the emerald terraced hills and cosmopolitan diaspora culture visible today.",
+        "bn": "প্রাচীনকালে শ্রীহট্ট নামে পরিচিত সিলেটে ১৩০৩ সালে ৩৬০ আউলিয়াসহ হযরত শাহজালাল (রহ.)-এর আগমনের পর আধ্যাত্মিক ঐতিহ্য গড়ে ওঠে। পরবর্তীতে ১৮৫৪ সালে সিলেটের মালনীছড়ায় উপমহাদেশের প্রথম বাণিজ্যিক চা বাগান প্রতিষ্ঠিত হয়, যা আজকের সবুজ পাহাড়ি উপত্যকাকে রূপ দিয়েছে।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["srihatta", "shah jalal", "malnicherra", "শ্রীহট্ট", "সিলেটের ইতিহাস"]
+    }
   ]
 }

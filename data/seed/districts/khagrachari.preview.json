@@ -67,9 +67,266 @@
     "updatedAt": "2026-12-15",
     "searchAliases": ["khagrachari", "khagrachhari", "খাগড়াছড়ি", "alutila", "risang", "sajek"]
   },
-  "places": [],
-  "foods": [],
+  "places": [
+    {
+      "slug": "alutila-cave",
+      "districtSlug": "khagrachari",
+      "name": {
+        "en": "Alutila Mysterious Cave",
+        "bn": "আলুটিলা রহস্যময় সুড়ঙ্গ গুহা"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 23.1193,
+        "lng": 91.9847
+      },
+      "story": {
+        "en": "A 100-meter natural dark limestone cavern carved through forested hills above Khagrachari town, traversed by bamboo torchlight.",
+        "bn": "খাগড়াছড়ির সবুজ পাহাড়ের ভেতর প্রাকৃতিকভাবে সৃষ্ট ১০০ মিটার দীর্ঘ সুড়ঙ্গ গুহা, যা মশাল বা টর্চ জ্বালিয়ে পার হতে হয়।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "entryFeeBdt": {
+        "min": 30,
+        "max": 100
+      },
+      "bestMonths": [9, 10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/khagrachari-hero.webp",
+          "alt": {
+            "en": "Alutila forest hill cave steps in Khagrachari",
+            "bn": "খাগড়াছড়ির আলুটিলা পাহাড় ও গুহার প্রবেশপথ"
+          },
+          "credit": "Press Information Department (Wikimedia Commons)",
+          "license": "cc0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Distribution_of_agricultural_machinery_Khagrachhari_Hill_District_Council_2023-10-01_(PID-0013373).jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "khagrachari",
+        "alutila cave",
+        "alutila mysterious cave",
+        "আলুটিলা রহস্যময় সুড়ঙ্গ গুহা"
+      ]
+    },
+    {
+      "slug": "richang-waterfall",
+      "districtSlug": "khagrachari",
+      "name": {
+        "en": "Risang Waterfall",
+        "bn": "রিসাং ঝরনা"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 23.1343,
+        "lng": 91.9997
+      },
+      "story": {
+        "en": "Stepped natural rock-slide waterfall tucked in Matiranga hills, popular for sliding down smooth stone cascades.",
+        "bn": "মাটিরাঙ্গা পাহাড়ের কোলে অবস্থিত মসৃণ পাথুরে ঢালু ঝরনা, যেখানে পর্যটকরা প্রাকৃতিক ওয়াটার স্লাইড উপভোগ করেন।"
+      },
+      "openingHours": {
+        "en": "08:00–17:00 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:০০"
+      },
+      "entryFeeBdt": {
+        "min": 20,
+        "max": 50
+      },
+      "bestMonths": [9, 10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/khagrachari-hero.webp",
+          "alt": {
+            "en": "Green hills and cascade around Khagrachari",
+            "bn": "খাগড়াছড়ির সবুজ পাহাড়ি ঝরনা"
+          },
+          "credit": "Press Information Department (Wikimedia Commons)",
+          "license": "cc0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Distribution_of_agricultural_machinery_Khagrachhari_Hill_District_Council_2023-10-01_(PID-0013373).jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["khagrachari", "richang waterfall", "risang waterfall", "রিসাং ঝরনা"]
+    }
+  ],
+  "foods": [
+    {
+      "slug": "khagrachari-banshkoral-chicken",
+      "districtSlug": "khagrachari",
+      "name": {
+        "en": "Bamboo Shoot Pork/Chicken & Chakma Hebang",
+        "bn": "বাঁশকোড়ল ও পাহাড়ি হেবাং"
+      },
+      "description": {
+        "en": "Tender bamboo shoots cooked with hill spices and steamed banana-leaf wrapped fish or chicken.",
+        "bn": "কচি বাঁশকোড়ল ভাজি ও কলাপাতায় ভাপে রান্না ঐতিহ্যবাহী পাহাড়ি হেবাং।"
+      },
+      "priceRangeBdt": {
+        "min": 180,
+        "max": 350
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "System Restaurant",
+            "bn": "সিস্টেম রেস্তোরাঁ"
+          },
+          "area": {
+            "en": "Pankhaiya Para, Khagrachari",
+            "bn": "পানখাইয়া পাড়া, খাগড়াছড়ি"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/bamboo-shot-curry.webp",
+        "alt": {
+          "en": "Hill bamboo shoot and spiced curry",
+          "bn": "পাহাড়ি বাঁশকোড়ল ও ঐতিহ্যবাহী পদ"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "khagrachari",
+        "khagrachari banshkoral chicken",
+        "bamboo shoot pork/chicken & chakma hebang",
+        "বাঁশকোড়ল ও পাহাড়ি হেবাং"
+      ]
+    }
+  ],
   "products": [],
-  "routes": [],
-  "stays": []
+  "routes": [
+    {
+      "id": "dhaka-khagrachari-bus",
+      "districtSlug": "khagrachari",
+      "origin": "dhaka",
+      "summaryMode": "bus",
+      "easiestBadge": true,
+      "totalDistanceKm": 272,
+      "totalDurationMin": {
+        "min": 357,
+        "max": 483
+      },
+      "totalFareBdt": {
+        "min": 800,
+        "max": 1450
+      },
+      "tips": {
+        "en": "Foreigners require advance Ministry of Home Affairs / DC permit before entering CHT.",
+        "bn": "বিদেশি পর্যটকদের পার্বত্য চট্টগ্রামে প্রবেশের আগে সরকারি অনুমতি নেওয়া বাধ্যতামূলক।"
+      },
+      "legs": [
+        {
+          "mode": "bus",
+          "fromHub": {
+            "en": "Sayedabad / Arambagh Bus Counter, Dhaka",
+            "bn": "সায়েদাবাদ / আরামবাগ বাস কাউন্টার, ঢাকা"
+          },
+          "toHub": {
+            "en": "Khagrachari Sites",
+            "bn": "খাগড়াছড়ি দর্শনীয় স্থান"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 357,
+            "max": 483
+          },
+          "fareBdt": {
+            "min": 800,
+            "max": 1450
+          },
+          "note": {
+            "en": "Take a direct overnight coach (Shanti Paribahan, Saintmartin, Shyamoli) from Dhaka to Khagrachari Shapla Chattar.",
+            "bn": "ঢাকা থেকে শান্তি পরিবহন বা শ্যামলী বাসে সরাসরি খাগড়াছড়ি শাপলা চত্বরে পৌঁছান।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["khagrachari", "dhaka", "bus", "dhaka to khagrachari"]
+    }
+  ],
+  "stays": [
+    {
+      "id": "stay-khagrachari-parjatan",
+      "name": {
+        "en": "Parjatan Motel / Hotel Eco Chari",
+        "bn": "পর্যটন মোটেল / হোটেল ইকো ছড়ি"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Zero Mile & Chengi River, Khagrachari",
+        "bn": "জিরো মাইল ও চেঙ্গী নদীর তীর"
+      },
+      "priceBandBdt": {
+        "min": 2000,
+        "max": 4500
+      },
+      "districtSlug": "khagrachari",
+      "isSponsored": false,
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["khagrachari", "parjatan motel / hotel eco chari"]
+    }
+  ],
+  "traditions": [
+    {
+      "slug": "khagrachari-living-tradition",
+      "districtSlug": "khagrachari",
+      "name": {
+        "en": "Baisu, Sangrai & Bizu (Boishabi)",
+        "bn": "ত্রিপুরা, মারমা ও চাকমাদের বৈসাবি উৎসব"
+      },
+      "description": {
+        "en": "Every April, Khagrachari's Tripura, Marma, and Chakma communities unite for Boishabi—three days of floral water blessings and hill folk dances.",
+        "bn": "চৈত্র সংক্রান্তি ও নববর্ষে খাগড়াছড়ির ত্রিপুরা, মারমা ও চাকমা জনগোষ্ঠী সম্মিলিতভাবে বৈসাবি উৎসব পালন করে।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "khagrachari",
+        "baisu, sangrai & bizu (boishabi)",
+        "ত্রিপুরা, মারমা ও চাকমাদের বৈসাবি উৎসব"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "slug": "khagrachari-short-history",
+      "districtSlug": "khagrachari",
+      "title": {
+        "en": "The Chengi River Valley Gateway",
+        "bn": "চেঙ্গী উপত্যকার ইতিহাস"
+      },
+      "summary": {
+        "en": "How Khagrachari became the cultural crossroads for northern Chittagong Hill Tracts and Sajek.",
+        "bn": "চেঙ্গী নদীর অববাহিকায় খাগড়াছড়ির পাহাড়ি জনপদ ও সাজেক ভ্রমণের প্রবেশদ্বারের ইতিহাস।"
+      },
+      "body": {
+        "en": "Named after wild khagra reeds along the Chengi River, Khagrachari bridges Tripura, Chakma, and Marma traditions and serves as the primary jeep route up to the cloud ridges of Sajek.",
+        "bn": "চেঙ্গী নদীর তীরের খাগড়া বন থেকে নামকরণ হওয়া খাগড়াছড়ি ত্রিপুরা, চাকমা ও মারমা সংস্কৃতির মিলনস্থল এবং সাজেক ভ্যালির প্রধান যাতায়াত পথ।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "khagrachari",
+        "khagrachari history",
+        "the chengi river valley gateway",
+        "চেঙ্গী উপত্যকার ইতিহাস"
+      ]
+    }
+  ]
 }

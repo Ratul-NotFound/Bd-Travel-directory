@@ -47,9 +47,263 @@
     "updatedAt": "2026-12-15",
     "searchAliases": ["pirojpur", "পিরোজপুর", "kuriana", "swarupkathi"]
   },
-  "places": [],
-  "foods": [],
+  "places": [
+    {
+      "slug": "atghar-kuriana-floating-market",
+      "districtSlug": "pirojpur",
+      "name": {
+        "en": "Atghar-Kuriana Floating Market & Chhayanir",
+        "bn": "আটঘর-কুড়িয়ানা ভাসমান বাজার ও পেয়ারা বাগান"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 22.5841,
+        "lng": 89.972
+      },
+      "story": {
+        "en": "Emerald canal network in Swarupkathi where farmers paddle wooden boats loaded with guavas, saplings, and vegetables.",
+        "bn": "স্বরূপকাঠির আটঘর-কুড়িয়ানা খালে পেয়ারা ও চারা গাছের ঐতিহ্যবাহী ভাসমান নৌ-বাজার।"
+      },
+      "openingHours": {
+        "en": "06:30–12:00",
+        "bn": "সকাল ৬:৩০–দুপুর ১২:০০"
+      },
+      "bestMonths": [7, 8, 9, 11, 12, 1],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/pirojpur-hero.webp",
+          "alt": {
+            "en": "Atghar-Kuriana Floating Market & Chhayanir",
+            "bn": "আটঘর-কুড়িয়ানা ভাসমান বাজার ও পেয়ারা বাগান"
+          },
+          "credit": "Kazi Asadullah Al Emran (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Floating_markets_in_Barisal.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "pirojpur",
+        "atghar kuriana floating market",
+        "atghar-kuriana floating market & chhayanir",
+        "আটঘর-কুড়িয়ানা ভাসমান বাজার ও পেয়ারা বাগান"
+      ]
+    },
+    {
+      "slug": "momin-mosque-rayerkathi",
+      "districtSlug": "pirojpur",
+      "name": {
+        "en": "Momin Mosque (All-Wood) & Rayerkathi Rajbari",
+        "bn": "কাঠের তৈরি মমিন মসজিদ ও রায়েরকাঠি রাজবাড়ি"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 22.5981,
+        "lng": 89.986
+      },
+      "story": {
+        "en": "1913 mosque in Mathbaria constructed entirely of carved Burma teak without a single iron nail, alongside 17th-century Rayerkathi temples.",
+        "bn": "মঠবাড়িয়ায় লোহার পেরেক ছাড়াই সেগুন কাঠে নির্মিত ১৯১৩ সালের মমিন মসজিদ ও রায়েরকাঠি রাজবাড়ি।"
+      },
+      "openingHours": {
+        "en": "08:00–17:00",
+        "bn": "সকাল ৮:০০–বিকাল ৫:০০"
+      },
+      "bestMonths": [7, 8, 9, 11, 12, 1],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/pirojpur-hero.webp",
+          "alt": {
+            "en": "Momin Mosque (All-Wood) & Rayerkathi Rajbari",
+            "bn": "কাঠের তৈরি মমিন মসজিদ ও রায়েরকাঠি রাজবাড়ি"
+          },
+          "credit": "Kazi Asadullah Al Emran (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Floating_markets_in_Barisal.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "pirojpur",
+        "momin mosque rayerkathi",
+        "momin mosque (all-wood) & rayerkathi rajbari",
+        "কাঠের তৈরি মমিন মসজিদ ও রায়েরকাঠি রাজবাড়ি"
+      ]
+    }
+  ],
+  "foods": [
+    {
+      "slug": "pirojpur-coconut-pitha-hilsa",
+      "districtSlug": "pirojpur",
+      "name": {
+        "en": "Swarupkathi Guava & Sandhya River Hilsa",
+        "bn": "স্বরূপকাঠির পেয়ারা ও সন্ধ্যা নদীর ইলিশ"
+      },
+      "description": {
+        "en": "Orchard-fresh guavas, coconut pitha, and silver hilsa from the Sandhya and Kacha rivers.",
+        "bn": "স্বরূপকাঠির পেয়ারা, নারিকেলের পিঠা ও সন্ধ্যা নদীর তাজা ইলিশ।"
+      },
+      "priceRangeBdt": {
+        "min": 150,
+        "max": 450
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Pirojpur Heritage Kitchen",
+            "bn": "পিরোজপুর ঐতিহ্যবাহী খাবার"
+          },
+          "area": {
+            "en": "Nesarabad & Pirojpur Sadar",
+            "bn": "নেছারাবাদ ও পিরোজপুর সদর"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/barishal-amra-guava-snacks.webp",
+        "alt": {
+          "en": "Swarupkathi Guava & Sandhya River Hilsa",
+          "bn": "স্বরূপকাঠির পেয়ারা ও সন্ধ্যা নদীর ইলিশ"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "pirojpur",
+        "pirojpur coconut pitha hilsa",
+        "swarupkathi guava & sandhya river hilsa",
+        "স্বরূপকাঠির পেয়ারা ও সন্ধ্যা নদীর ইলিশ"
+      ]
+    }
+  ],
   "products": [],
-  "routes": [],
-  "stays": []
+  "routes": [
+    {
+      "id": "dhaka-pirojpur-bus",
+      "districtSlug": "pirojpur",
+      "origin": "dhaka",
+      "summaryMode": "bus",
+      "easiestBadge": true,
+      "totalDistanceKm": 205,
+      "totalDurationMin": {
+        "min": 230,
+        "max": 311
+      },
+      "totalFareBdt": {
+        "min": 550,
+        "max": 900
+      },
+      "tips": {
+        "en": "Direct Padma Bridge coaches reach Pirojpur in ~4.5 hours; launches serve Hularhat overnight.",
+        "bn": "পদ্মা সেতু দিয়ে সাড়ে ৪ ঘণ্টায় বাসে অথবা সদরঘাট থেকে লঞ্চে হুলারহাট যাওয়া যায়।"
+      },
+      "legs": [
+        {
+          "mode": "bus",
+          "fromHub": {
+            "en": "Sayedabad / Sadarghat, Dhaka",
+            "bn": "সায়েদাবাদ / সদরঘাট, ঢাকা"
+          },
+          "toHub": {
+            "en": "Pirojpur Sadar",
+            "bn": "পিরোজপুর সদর"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 230,
+            "max": 311
+          },
+          "fareBdt": {
+            "min": 550,
+            "max": 900
+          },
+          "note": {
+            "en": "Direct Padma Bridge coaches reach Pirojpur in ~4.5 hours; launches serve Hularhat overnight.",
+            "bn": "পদ্মা সেতু দিয়ে সাড়ে ৪ ঘণ্টায় বাসে অথবা সদরঘাট থেকে লঞ্চে হুলারহাট যাওয়া যায়।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["pirojpur", "dhaka", "bus", "dhaka to pirojpur"]
+    }
+  ],
+  "stays": [
+    {
+      "id": "stay-pirojpur-primary",
+      "districtSlug": "pirojpur",
+      "name": {
+        "en": "Hotel Relax / Parjatan Guest House",
+        "bn": "হোটেল রিল্যাক্স, পিরোজপুর"
+      },
+      "tier": "budget",
+      "area": {
+        "en": "Hospital Road, Pirojpur",
+        "bn": "হাসপাতাল রোড, পিরোজপুর"
+      },
+      "priceBandBdt": {
+        "min": 1000,
+        "max": 2800
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["pirojpur", "hotel relax / parjatan guest house"]
+    }
+  ],
+  "traditions": [
+    {
+      "slug": "pirojpur-living-tradition",
+      "districtSlug": "pirojpur",
+      "name": {
+        "en": "Swarupkathi Floating Sapling Nursery",
+        "bn": "স্বরূপকাঠির ভাসমান চারা গাছের বাজার"
+      },
+      "description": {
+        "en": "Generational canal-bed nurseries supplying millions of fruit and timber saplings nationwide.",
+        "bn": "আটঘর-কুড়িয়ানার শতবর্ষী ভাসমান নার্সারি ও নৌকা তৈরির ঐতিহ্য।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "pirojpur",
+        "swarupkathi floating sapling nursery",
+        "স্বরূপকাঠির ভাসমান চারা গাছের বাজার"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "slug": "pirojpur-short-history",
+      "districtSlug": "pirojpur",
+      "title": {
+        "en": "Nail-Free Timber Mosque & Canal Nurseries",
+        "bn": "পেরেকবিহীন কাঠের মসজিদ ও খালপাড়ের নার্সারি"
+      },
+      "summary": {
+        "en": "Master carpenters of Mathbaria and floating orchards of Swarupkathi.",
+        "bn": "মঠবাড়িয়ার কাঠশিল্প ও স্বরূপকাঠির ভাসমান বাগান।"
+      },
+      "body": {
+        "en": "Built in 1913 by Momin Uddin Akon using interlocking teak joinery without nails, the Momin Mosque showcases Pirojpur's mastery of timber alongside Swarupkathi's century-old floating boat markets.",
+        "bn": "১৯১৩ সালে লোহার পেরেক ছাড়াই নির্মিত মমিন মসজিদ এবং স্বরূপকাঠির ভাসমান পেয়ারা বাজার পিরোজপুরের অনন্য ঐতিহ্য।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "pirojpur",
+        "pirojpur history",
+        "nail-free timber mosque & canal nurseries",
+        "পেরেকবিহীন কাঠের মসজিদ ও খালপাড়ের নার্সারি"
+      ]
+    }
+  ]
 }

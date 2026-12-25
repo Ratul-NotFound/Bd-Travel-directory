@@ -47,9 +47,263 @@
     "updatedAt": "2026-12-15",
     "searchAliases": ["nilphamari", "নীলফামারী", "saidpur", "nilsagar", "chini mosque"]
   },
-  "places": [],
-  "foods": [],
+  "places": [
+    {
+      "slug": "nilsagar-bird-sanctuary",
+      "districtSlug": "nilphamari",
+      "name": {
+        "en": "Nilsagar Dighi & Bird Sanctuary",
+        "bn": "নীলসাগর দিঘি ও পাখির অভয়ারণ্য"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 25.9318,
+        "lng": 88.856
+      },
+      "story": {
+        "en": "Ancient 53-acre Birat Raja reservoir teeming with migratory ducks and tree-lined walkways in winter.",
+        "bn": "শীতকালে হাজারো অতিথি পাখিতে মুখরিত ৫৩ একর বিস্তৃত প্রাচীন নীলসাগর দিঘি।"
+      },
+      "openingHours": {
+        "en": "07:00–17:30",
+        "bn": "সকাল ৭:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/nilphamari-hero.webp",
+          "alt": {
+            "en": "Nilsagar Dighi & Bird Sanctuary",
+            "bn": "নীলসাগর দিঘি ও পাখির অভয়ারণ্য"
+          },
+          "credit": "Sunny Mahfuj (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%9A%E0%A6%BF%E0%A6%A8%E0%A6%BF_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "nilphamari",
+        "nilsagar bird sanctuary",
+        "nilsagar dighi & bird sanctuary",
+        "নীলসাগর দিঘি ও পাখির অভয়ারণ্য"
+      ]
+    },
+    {
+      "slug": "saidpur-railway-factory-chini-mosque",
+      "districtSlug": "nilphamari",
+      "name": {
+        "en": "Chini Mosque (Saidpur) & Railway Workshop",
+        "bn": "চিনি মসজিদ ও সৈয়দপুর রেলওয়ে কারখানা"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 25.9458,
+        "lng": 88.87
+      },
+      "story": {
+        "en": "1863 mosque encrusted in dazzling porcelain shards alongside Bangladesh's oldest 1870 railway workshop.",
+        "bn": "১৮৬৩ সালে নির্মিত চিনামাটির টুকরায় সজ্জিত চিনি মসজিদ ও ১৮৭০ সালের সৈয়দপুর রেলওয়ে কারখানা।"
+      },
+      "openingHours": {
+        "en": "08:00–17:00",
+        "bn": "সকাল ৮:০০–বিকাল ৫:০০"
+      },
+      "bestMonths": [11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/nilphamari-hero.webp",
+          "alt": {
+            "en": "Chini Mosque (Saidpur) & Railway Workshop",
+            "bn": "চিনি মসজিদ ও সৈয়দপুর রেলওয়ে কারখানা"
+          },
+          "credit": "Sunny Mahfuj (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%9A%E0%A6%BF%E0%A6%A8%E0%A6%BF_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "nilphamari",
+        "saidpur railway factory chini mosque",
+        "chini mosque (saidpur) & railway workshop",
+        "চিনি মসজিদ ও সৈয়দপুর রেলওয়ে কারখানা"
+      ]
+    }
+  ],
+  "foods": [
+    {
+      "slug": "saidpur-bihari-kabab-khichuri",
+      "districtSlug": "nilphamari",
+      "name": {
+        "en": "Saidpur Charcoal Kabab & Nilphamari Pelka",
+        "bn": "সৈয়দপুরের কাবাব ও নীলফামারীর পেলকা"
+      },
+      "description": {
+        "en": "Smoky Saidpur beef boti-kabab with flaky paratha alongside traditional herbal greens pelka.",
+        "bn": "সৈয়দপুরের বিখ্যাত কয়লার আগুনের কাবাব-পরোটা ও উত্তরাঞ্চলের ঐতিহ্যবাহী পেলকা।"
+      },
+      "priceRangeBdt": {
+        "min": 140,
+        "max": 350
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Nilphamari Heritage Kitchen",
+            "bn": "নীলফামারী ঐতিহ্যবাহী খাবার"
+          },
+          "area": {
+            "en": "Saidpur Railway Bazar & Chowrangi",
+            "bn": "সৈয়দপুর বাজার ও চৌরঙ্গী"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/kacchi-biryani.webp",
+        "alt": {
+          "en": "Saidpur Charcoal Kabab & Nilphamari Pelka",
+          "bn": "সৈয়দপুরের কাবাব ও নীলফামারীর পেলকা"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "nilphamari",
+        "saidpur bihari kabab khichuri",
+        "saidpur charcoal kabab & nilphamari pelka",
+        "সৈয়দপুরের কাবাব ও নীলফামারীর পেলকা"
+      ]
+    }
+  ],
   "products": [],
-  "routes": [],
-  "stays": []
+  "routes": [
+    {
+      "id": "dhaka-nilphamari-air",
+      "districtSlug": "nilphamari",
+      "origin": "dhaka",
+      "summaryMode": "air",
+      "easiestBadge": true,
+      "totalDistanceKm": 355,
+      "totalDurationMin": {
+        "min": 51,
+        "max": 69
+      },
+      "totalFareBdt": {
+        "min": 3800,
+        "max": 6500
+      },
+      "tips": {
+        "en": "55-minute flights land directly at Saidpur Airport; Nilsagar & Chilahati trains also serve the district.",
+        "bn": "ঢাকা থেকে ৫৫ মিনিটে বিমানে সৈয়দপুর অথবা নীলসাগর এক্সপ্রেস ট্রেনে যাওয়া যায়।"
+      },
+      "legs": [
+        {
+          "mode": "air",
+          "fromHub": {
+            "en": "Hazrat Shahjalal Airport, Dhaka",
+            "bn": "হযরত শাহজালাল বিমানবন্দর, ঢাকা"
+          },
+          "toHub": {
+            "en": "Nilphamari Sadar",
+            "bn": "নীলফামারী সদর"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 51,
+            "max": 69
+          },
+          "fareBdt": {
+            "min": 3800,
+            "max": 6500
+          },
+          "note": {
+            "en": "55-minute flights land directly at Saidpur Airport; Nilsagar & Chilahati trains also serve the district.",
+            "bn": "ঢাকা থেকে ৫৫ মিনিটে বিমানে সৈয়দপুর অথবা নীলসাগর এক্সপ্রেস ট্রেনে যাওয়া যায়।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["nilphamari", "dhaka", "air", "dhaka to nilphamari"]
+    }
+  ],
+  "stays": [
+    {
+      "id": "stay-nilphamari-primary",
+      "districtSlug": "nilphamari",
+      "name": {
+        "en": "Equilibrium Hotel / Saidpur Plaza",
+        "bn": "ইকুইলিব্রিয়াম হোটেল, সৈয়দপুর"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Saidpur Town & Nilphamari",
+        "bn": "সৈয়দপুর ও নীলফামারী"
+      },
+      "priceBandBdt": {
+        "min": 1600,
+        "max": 5200
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["nilphamari", "equilibrium hotel / saidpur plaza"]
+    }
+  ],
+  "traditions": [
+    {
+      "slug": "nilphamari-living-tradition",
+      "districtSlug": "nilphamari",
+      "name": {
+        "en": "Uttara EPZ Crafts & Saidpur Railway Heritage",
+        "bn": "সৈয়দপুরের রেলওয়ে ঐতিহ্য ও দারুশিল্প"
+      },
+      "description": {
+        "en": "150-year-old railway township heritage and bamboo-cane artisan cooperatives.",
+        "bn": "দেড়শ বছরের পুরনো সৈয়দপুর রেলশহর ও বাঁশ-বেতের হস্তশিল্প।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "nilphamari",
+        "uttara epz crafts & saidpur railway heritage",
+        "সৈয়দপুরের রেলওয়ে ঐতিহ্য ও দারুশিল্প"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "slug": "nilphamari-short-history",
+      "districtSlug": "nilphamari",
+      "title": {
+        "en": "From Birat Raja's Nilsagar to the 1870 Railway Hub",
+        "bn": "বিরাট রাজার নীলসাগর থেকে ১৮৭০ সালের সৈয়দপুর"
+      },
+      "summary": {
+        "en": "How Saidpur became northern Bengal's rail and aviation gateway.",
+        "bn": "উত্তরবঙ্গের ঐতিহাসিক রেল ও বিমানবন্দর শহরের গল্প।"
+      },
+      "body": {
+        "en": "Combining the ancient legend of Nilsagar reservoir with the 1870 Assam Bengal Railway workshop at Saidpur, Nilphamari remains northern Bangladesh's primary air and rail gateway.",
+        "bn": "প্রাচীন নীলসাগর দিঘি ও ১৮৭০ সালের সৈয়দপুর রেলওয়ে কারখানাকে কেন্দ্র করে গড়ে উঠেছে নীলফামারীর সমৃদ্ধ ইতিহাস।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "nilphamari",
+        "nilphamari history",
+        "from birat raja's nilsagar to the 1870 railway hub",
+        "বিরাট রাজার নীলসাগর থেকে ১৮৭০ সালের সৈয়দপুর"
+      ]
+    }
+  ]
 }

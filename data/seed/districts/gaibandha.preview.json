@@ -47,9 +47,263 @@
     "updatedAt": "2026-12-15",
     "searchAliases": ["gaibandha", "গাইবান্ধা", "rosmonjuri", "balashi"]
   },
-  "places": [],
-  "foods": [],
+  "places": [
+    {
+      "slug": "friendship-centre-gaibandha",
+      "districtSlug": "gaibandha",
+      "name": {
+        "en": "Friendship Centre & Balashi Ghat",
+        "bn": "ফ্রেন্ডশিপ সেন্টার ও বালাশী ঘাট"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 25.3297,
+        "lng": 89.543
+      },
+      "story": {
+        "en": "Award-winning terracotta subterranean campus inspired by Mahasthangarh alongside the wide sandy Brahmaputra ghat at Balashi.",
+        "bn": "মহাস্থানগড়ের অনুপ্রেরণায় নির্মিত বিশ্বখ্যাত টেরাকোটা স্থাপনা ফ্রেন্ডশিপ সেন্টার ও ব্রহ্মপুত্র পাড়ের বালাশী ঘাট।"
+      },
+      "openingHours": {
+        "en": "09:00–17:00",
+        "bn": "সকাল ৯:০০–বিকাল ৫:০০"
+      },
+      "bestMonths": [11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/gaibandha-hero.webp",
+          "alt": {
+            "en": "Friendship Centre & Balashi Ghat",
+            "bn": "ফ্রেন্ডশিপ সেন্টার ও বালাশী ঘাট"
+          },
+          "credit": "Abdul Momin (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fulsori_Ghat_Gaibandha.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "gaibandha",
+        "friendship centre gaibandha",
+        "friendship centre & balashi ghat",
+        "ফ্রেন্ডশিপ সেন্টার ও বালাশী ঘাট"
+      ]
+    },
+    {
+      "slug": "bardhan-kuthi-gobindaganj",
+      "districtSlug": "gaibandha",
+      "name": {
+        "en": "Bardhan Kuthi & SKS Inn Lake",
+        "bn": "বর্ধন কুঠি ও এসকেএস ইন"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 25.3437,
+        "lng": 89.557
+      },
+      "story": {
+        "en": "Ancient royal palace site in Gobindaganj dating back to medieval Bengal alongside peaceful landscaped gardens.",
+        "bn": "গোবিন্দগঞ্জের প্রাচীন বর্ধন কুঠি রাজবাড়ি ও মনোরম উদ্যান।"
+      },
+      "openingHours": {
+        "en": "08:00–17:00",
+        "bn": "সকাল ৮:০০–বিকাল ৫:০০"
+      },
+      "bestMonths": [11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/gaibandha-hero.webp",
+          "alt": {
+            "en": "Bardhan Kuthi & SKS Inn Lake",
+            "bn": "বর্ধন কুঠি ও এসকেএস ইন"
+          },
+          "credit": "Abdul Momin (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fulsori_Ghat_Gaibandha.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "gaibandha",
+        "bardhan kuthi gobindaganj",
+        "bardhan kuthi & sks inn lake",
+        "বর্ধন কুঠি ও এসকেএস ইন"
+      ]
+    }
+  ],
+  "foods": [
+    {
+      "slug": "gaibandha-rasamanjari",
+      "districtSlug": "gaibandha",
+      "name": {
+        "en": "Gaibandha Rasamanjari",
+        "bn": "গাইবান্ধার ঐতিহ্যবাহী রসমঞ্জরী"
+      },
+      "description": {
+        "en": "Signature small milk-curd spheres simmered in thickened saffron malai cream since 1940.",
+        "bn": "১৯৪০ সাল থেকে গাইবান্ধার খাঁটি দুধের ক্ষীর ও ছানায় তৈরি বিখ্যাত রসমঞ্জরী।"
+      },
+      "priceRangeBdt": {
+        "min": 350,
+        "max": 600
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Gaibandha Heritage Kitchen",
+            "bn": "গাইবান্ধা ঐতিহ্যবাহী খাবার"
+          },
+          "area": {
+            "en": "Station Road & DB Road, Gaibandha",
+            "bn": "স্টেশন রোড ও ডিবি রোড"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/cumilla-rasmalai.webp",
+        "alt": {
+          "en": "Gaibandha Rasamanjari",
+          "bn": "গাইবান্ধার ঐতিহ্যবাহী রসমঞ্জরী"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "gaibandha",
+        "gaibandha rasamanjari",
+        "gaibandha rasamanjari",
+        "গাইবান্ধার ঐতিহ্যবাহী রসমঞ্জরী"
+      ]
+    }
+  ],
   "products": [],
-  "routes": [],
-  "stays": []
+  "routes": [
+    {
+      "id": "dhaka-gaibandha-train",
+      "districtSlug": "gaibandha",
+      "origin": "dhaka",
+      "summaryMode": "train",
+      "easiestBadge": true,
+      "totalDistanceKm": 262,
+      "totalDurationMin": {
+        "min": 281,
+        "max": 379
+      },
+      "totalFareBdt": {
+        "min": 380,
+        "max": 1100
+      },
+      "tips": {
+        "en": "Lalmoni & Rangpur Express stop directly at Gaibandha.",
+        "bn": "লালমনি ও রংপুর এক্সপ্রেসে সরাসরি গাইবান্ধা পৌঁছানো যায়।"
+      },
+      "legs": [
+        {
+          "mode": "train",
+          "fromHub": {
+            "en": "Kamalapur Railway Station, Dhaka",
+            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+          },
+          "toHub": {
+            "en": "Gaibandha Sadar",
+            "bn": "গাইবান্ধা সদর"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 281,
+            "max": 379
+          },
+          "fareBdt": {
+            "min": 380,
+            "max": 1100
+          },
+          "note": {
+            "en": "Lalmoni & Rangpur Express stop directly at Gaibandha.",
+            "bn": "লালমনি ও রংপুর এক্সপ্রেসে সরাসরি গাইবান্ধা পৌঁছানো যায়।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["gaibandha", "dhaka", "train", "dhaka to gaibandha"]
+    }
+  ],
+  "stays": [
+    {
+      "id": "stay-gaibandha-primary",
+      "districtSlug": "gaibandha",
+      "name": {
+        "en": "SKS Inn / Hotel Ganaprobha",
+        "bn": "এসকেএস ইন, গাইবান্ধা"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Radhakrishnapur, Gaibandha",
+        "bn": "রাধাকৃষ্ণপুর, গাইবান্ধা"
+      },
+      "priceBandBdt": {
+        "min": 1800,
+        "max": 6500
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["gaibandha", "sks inn / hotel ganaprobha"]
+    }
+  ],
+  "traditions": [
+    {
+      "slug": "gaibandha-living-tradition",
+      "districtSlug": "gaibandha",
+      "name": {
+        "en": "Brahmaputra Char Folk Theatre",
+        "bn": "চর অঞ্চলের ভাওয়াইয়া ও পালাগান"
+      },
+      "description": {
+        "en": "Bhawaiya folk songs and traditional boatman crafts along the Brahmaputra chars.",
+        "bn": "ব্রহ্মপুত্র তীরের চর অঞ্চলের ভাওয়াইয়া গান ও গ্রামীণ সংস্কৃতি।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "gaibandha",
+        "brahmaputra char folk theatre",
+        "চর অঞ্চলের ভাওয়াইয়া ও পালাগান"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "slug": "gaibandha-short-history",
+      "districtSlug": "gaibandha",
+      "title": {
+        "en": "From Ancient Bardhan Kuthi to Modern Terracotta Design",
+        "bn": "বর্ধন কুঠি থেকে আধুনিক টেরাকোটা স্থাপত্যের গাইবান্ধা"
+      },
+      "summary": {
+        "en": "Brahmaputra riverlands blending medieval courts with contemporary architecture.",
+        "bn": "ব্রহ্মপুত্র তীরের প্রাচীন জনপদ ও স্থাপত্য ঐতিহ্য।"
+      },
+      "body": {
+        "en": "Named after Gaibandha's historic cowherd settlement along the Teesta–Brahmaputra confluence, the district connects ancient Bardhan Kuthi with contemporary sustainable brick architecture.",
+        "bn": "তিস্তা ও ব্রহ্মপুত্র বিধৌত গাইবান্ধা প্রাচীন বর্ধন কুঠি ও আধুনিক পরিবেশবান্ধব স্থাপত্যের মেলবন্ধন।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "gaibandha",
+        "gaibandha history",
+        "from ancient bardhan kuthi to modern terracotta design",
+        "বর্ধন কুঠি থেকে আধুনিক টেরাকোটা স্থাপত্যের গাইবান্ধা"
+      ]
+    }
+  ]
 }

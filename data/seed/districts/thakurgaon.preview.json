@@ -47,9 +47,263 @@
     "updatedAt": "2026-12-15",
     "searchAliases": ["thakurgaon", "ঠাকুরগাঁও", "balia mosque"]
   },
-  "places": [],
-  "foods": [],
+  "places": [
+    {
+      "slug": "baliadangi-suryapuri-mango-tree",
+      "districtSlug": "thakurgaon",
+      "name": {
+        "en": "200-Year Suryapuri Mango Tree & Ranisankail",
+        "bn": "হরিপুরের প্রাচীন সূর্যপুরী আমগাছ ও রাণীশংকৈল"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 26.0337,
+        "lng": 88.4617
+      },
+      "story": {
+        "en": "Sprawling centuries-old Suryapuri mango tree canopy covering two bighas in Baliadangi alongside ancient Raja Tanknath's palace.",
+        "bn": "বালিয়াডাঙ্গীর দুই বিঘা জমি জুড়ে বিস্তৃত শতবর্ষী সূর্যপুরী আমগাছ ও রাণীশংকৈলের রাজা টংকনাথের জমিদার বাড়ি।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30",
+        "bn": "সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/thakurgaon-hero.webp",
+          "alt": {
+            "en": "200-Year Suryapuri Mango Tree & Ranisankail",
+            "bn": "হরিপুরের প্রাচীন সূর্যপুরী আমগাছ ও রাণীশংকৈল"
+          },
+          "credit": "Pritom deb (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%AC%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "thakurgaon",
+        "baliadangi suryapuri mango tree",
+        "200-year suryapuri mango tree & ranisankail",
+        "হরিপুরের প্রাচীন সূর্যপুরী আমগাছ ও রাণীশংকৈল"
+      ]
+    },
+    {
+      "slug": "jamalpur-zamindar-mosque-pirganj",
+      "districtSlug": "thakurgaon",
+      "name": {
+        "en": "Jamalpur Zamindar Bari Mosque & Tangon River",
+        "bn": "জামালপুর জমিদার বাড়ি মসজিদ ও টাঙ্গন নদী"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 26.0477,
+        "lng": 88.4757
+      },
+      "story": {
+        "en": "1867 three-domed ornate mosque with 24 minarets in Pirganj beside the serene Tangon River.",
+        "bn": "পীরগঞ্জের ২৪ মিনারযুক্ত ১৮৬৭ সালের জামালপুর মসজিদ ও শান্ত টাঙ্গন নদীর পাড়।"
+      },
+      "openingHours": {
+        "en": "08:00–17:00",
+        "bn": "সকাল ৮:০০–বিকাল ৫:০০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/thakurgaon-hero.webp",
+          "alt": {
+            "en": "Jamalpur Zamindar Bari Mosque & Tangon River",
+            "bn": "জামালপুর জমিদার বাড়ি মসজিদ ও টাঙ্গন নদী"
+          },
+          "credit": "Pritom deb (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%AC%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "thakurgaon",
+        "jamalpur zamindar mosque pirganj",
+        "jamalpur zamindar bari mosque & tangon river",
+        "জামালপুর জমিদার বাড়ি মসজিদ ও টাঙ্গন নদী"
+      ]
+    }
+  ],
+  "foods": [
+    {
+      "slug": "thakurgaon-suryapuri-mango-kataribhog",
+      "districtSlug": "thakurgaon",
+      "name": {
+        "en": "Suryapuri Mango & Barind Duck Bhuna",
+        "bn": "ঠাকুরগাঁওয়ের সূর্যপুরী আম ও হাঁস ভুনা"
+      },
+      "description": {
+        "en": "Honey-sweet Suryapuri mangoes in summer and spicy country-style duck curry with puffed rice.",
+        "bn": "বালিয়াডাঙ্গীর বিখ্যাত মিষ্টি সূর্যপুরী আম ও শীতের হাঁসের মাংস ভুনা।"
+      },
+      "priceRangeBdt": {
+        "min": 150,
+        "max": 350
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Thakurgaon Heritage Kitchen",
+            "bn": "ঠাকুরগাঁও ঐতিহ্যবাহী খাবার"
+          },
+          "area": {
+            "en": "Baliadangi & Thakurgaon Chowrasta",
+            "bn": "বালিয়াডাঙ্গী ও চৌরাস্তা"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/khirsapat-mango.webp",
+        "alt": {
+          "en": "Suryapuri Mango & Barind Duck Bhuna",
+          "bn": "ঠাকুরগাঁওয়ের সূর্যপুরী আম ও হাঁস ভুনা"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "thakurgaon",
+        "thakurgaon suryapuri mango kataribhog",
+        "suryapuri mango & barind duck bhuna",
+        "ঠাকুরগাঁওয়ের সূর্যপুরী আম ও হাঁস ভুনা"
+      ]
+    }
+  ],
   "products": [],
-  "routes": [],
-  "stays": []
+  "routes": [
+    {
+      "id": "dhaka-thakurgaon-train",
+      "districtSlug": "thakurgaon",
+      "origin": "dhaka",
+      "summaryMode": "train",
+      "easiestBadge": true,
+      "totalDistanceKm": 405,
+      "totalDurationMin": {
+        "min": 425,
+        "max": 575
+      },
+      "totalFareBdt": {
+        "min": 520,
+        "max": 1550
+      },
+      "tips": {
+        "en": "Panchagarh, Ekota, and Drutajan Express stop directly at Thakurgaon Road.",
+        "bn": "পঞ্চগড়, একতা ও দ্রুতযান এক্সপ্রেসে সরাসরি ঠাকুরগাঁও রোড স্টেশনে নামা যায়।"
+      },
+      "legs": [
+        {
+          "mode": "train",
+          "fromHub": {
+            "en": "Kamalapur Railway Station, Dhaka",
+            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+          },
+          "toHub": {
+            "en": "Thakurgaon Sadar",
+            "bn": "ঠাকুরগাঁও সদর"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 425,
+            "max": 575
+          },
+          "fareBdt": {
+            "min": 520,
+            "max": 1550
+          },
+          "note": {
+            "en": "Panchagarh, Ekota, and Drutajan Express stop directly at Thakurgaon Road.",
+            "bn": "পঞ্চগড়, একতা ও দ্রুতযান এক্সপ্রেসে সরাসরি ঠাকুরগাঁও রোড স্টেশনে নামা যায়।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["thakurgaon", "dhaka", "train", "dhaka to thakurgaon"]
+    }
+  ],
+  "stays": [
+    {
+      "id": "stay-thakurgaon-primary",
+      "districtSlug": "thakurgaon",
+      "name": {
+        "en": "Hotel Salam International / Parjatan Motel",
+        "bn": "হোটেল সালাম ইন্টারন্যাশনাল, ঠাকুরগাঁও"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Bangabandhu Road, Thakurgaon",
+        "bn": "ঠাকুরগাঁও সদর"
+      },
+      "priceBandBdt": {
+        "min": 1400,
+        "max": 3800
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["thakurgaon", "hotel salam international / parjatan motel"]
+    }
+  ],
+  "traditions": [
+    {
+      "slug": "thakurgaon-living-tradition",
+      "districtSlug": "thakurgaon",
+      "name": {
+        "en": "Tebhaga Peasant Heritage & Dhamer Gaan",
+        "bn": "তেভাগা আন্দোলনের ইতিহাস ও ধামের গান"
+      },
+      "description": {
+        "en": "Remembered for the historic 1946 Tebhaga sharecroppers' movement and traditional harvest folk drama.",
+        "bn": "১৯৪৬ সালের ঐতিহাসিক তেভাগা আন্দোলন এবং গ্রামের ধামের গানের ঐতিহ্য।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "thakurgaon",
+        "tebhaga peasant heritage & dhamer gaan",
+        "তেভাগা আন্দোলনের ইতিহাস ও ধামের গান"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "slug": "thakurgaon-short-history",
+      "districtSlug": "thakurgaon",
+      "title": {
+        "en": "Tebhaga Heartland & Ancient Nekmard Fair",
+        "bn": "তেভাগা আন্দোলনের ভূমি ও নেকমরদ মেলা"
+      },
+      "summary": {
+        "en": "Where sharecroppers shaped Bengal history and fairs last a week.",
+        "bn": "ঐতিহাসিক তেভাগা আন্দোলন ও শতবর্ষী নেকমরদ মেলার ইতিহাস।"
+      },
+      "body": {
+        "en": "Ranisankail and Baliadangi played a central role in Bengal's 1946–47 Tebhaga peasant uprising, while Nekmard hosts one of northern Bangladesh's oldest winter fairs.",
+        "bn": "১৯৪৬ সালের তেভাগা আন্দোলনে ঠাকুরগাঁওয়ের কৃষকদের ভূমিকা এবং ঐতিহ্যবাহী নেকমরদ মেলা এ জেলার ইতিহাসে অম্লান।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "thakurgaon",
+        "thakurgaon history",
+        "tebhaga heartland & ancient nekmard fair",
+        "তেভাগা আন্দোলনের ভূমি ও নেকমরদ মেলা"
+      ]
+    }
+  ]
 }

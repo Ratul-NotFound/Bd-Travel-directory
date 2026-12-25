@@ -563,5 +563,25 @@
       "updatedAt": "2026-12-25",
       "searchAliases": ["bogura doi", "shora", "clay pot yogurt", "বগুড়ার দই", "সরা দই"]
     }
+  ],
+  "stories": [
+    {
+      "slug": "pundranagara-2300-years-history",
+      "districtSlug": "bogura",
+      "title": {
+        "en": "Pundranagara: 2,300 Years Beside the Karatoya",
+        "bn": "পুণ্ড্রনগর: করতোয়া তীরে ২,৩০০ বছরের প্রাচীন নগরী"
+      },
+      "summary": {
+        "en": "Discover the Mauryan Brahmi inscription and fortified ramparts that mark Bengal's oldest urban city.",
+        "bn": "মৌর্য যুগের ব্রাহ্মী শিলালিপি ও বাংলার প্রাচীনতম নগরসভ্যতা পুণ্ড্রনগরের ঐতিহাসিক কাহিনি।"
+      },
+      "body": {
+        "en": "An excavated 3rd-century BCE limestone slab inscribed in Prakrit Brahmi proves Bogura's Mahasthangarh was ancient Pundranagara—Bengal's earliest known urban capital across the Maurya, Gupta, and Pala dynasties. Chinese pilgrim Xuanzang recorded its thriving monasteries and orchards when he visited in 639 CE.",
+        "bn": "মহাস্থানগড়ে প্রাপ্ত খ্রিস্টপূর্ব তৃতীয় শতকের প্রাকৃত ব্রাহ্মী শিলালিপি প্রমাণ করে এটি ছিল মৌর্য, গুপ্ত ও পাল যুগের সমৃদ্ধ রাজধানী পুণ্ড্রনগর। ৬৩৯ খ্রিস্টাব্দে চীনা পরিব্রাজক হিউয়েন সাং তাঁর ভ্রমণকাহিনিতে এই নগরীর বৌদ্ধ বিহার ও উদ্যানের প্রশংসা করেছেন।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["pundranagara", "xuanzang", "bogura history", "পুণ্ড্রনগর", "বগুড়ার ইতিহাস"]
+    }
   ]
 }

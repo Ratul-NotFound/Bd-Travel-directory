@@ -47,9 +47,263 @@
     "updatedAt": "2026-12-15",
     "searchAliases": ["rajbari", "রাজবাড়ী", "goalanda"]
   },
-  "places": [],
-  "foods": [],
+  "places": [
+    {
+      "slug": "godar-bazar-padma-kalyanpur",
+      "districtSlug": "rajbari",
+      "name": {
+        "en": "Godar Bazar Padma Riverfront & Goalanda Ghat",
+        "bn": "গোদার বাজার পদ্মার তীর ও গোয়ালন্দ ঘাট"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 23.7574,
+        "lng": 89.6445
+      },
+      "story": {
+        "en": "Expansive Padma sandbars and historic Goalanda river port, famous since British railway steamer days.",
+        "bn": "ব্রিটিশ আমলের ঐতিহাসিক গোয়ালন্দ স্টিমার ঘাট ও গোদার বাজারের বিস্তীর্ণ পদ্মা পাড়।"
+      },
+      "openingHours": {
+        "en": "Open all day",
+        "bn": "সারা দিন খোলা"
+      },
+      "bestMonths": [10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/rajbari-hero.webp",
+          "alt": {
+            "en": "Godar Bazar Padma Riverfront & Goalanda Ghat",
+            "bn": "গোদার বাজার পদ্মার তীর ও গোয়ালন্দ ঘাট"
+          },
+          "credit": "Its.masud (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_village_home_yard_of_Rajbari,_situated_at_College-Para,_Rajbari.JPG",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "rajbari",
+        "godar bazar padma kalyanpur",
+        "godar bazar padma riverfront & goalanda ghat",
+        "গোদার বাজার পদ্মার তীর ও গোয়ালন্দ ঘাট"
+      ]
+    },
+    {
+      "slug": "mir-mosharraf-hossain-memorial",
+      "districtSlug": "rajbari",
+      "name": {
+        "en": "Mir Mosharraf Hossain Memorial & Shahi Mosque",
+        "bn": "মীর মশাররফ হোসেন স্মৃতি কেন্দ্র"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 23.7714,
+        "lng": 89.6585
+      },
+      "story": {
+        "en": "Cultural complex in Padamdi honoring the author of Bishad Sindhu, alongside historic Pangsha estates.",
+        "bn": "পদমদীতে 'বিষাদ-সিন্ধু' রচয়িতা মীর মশাররফ হোসেনের স্মৃতি কমপ্লেক্স ও সমাধি।"
+      },
+      "openingHours": {
+        "en": "09:00–17:00",
+        "bn": "সকাল ৯:০০–বিকাল ৫:০০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/rajbari-hero.webp",
+          "alt": {
+            "en": "Mir Mosharraf Hossain Memorial & Shahi Mosque",
+            "bn": "মীর মশাররফ হোসেন স্মৃতি কেন্দ্র"
+          },
+          "credit": "Its.masud (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_village_home_yard_of_Rajbari,_situated_at_College-Para,_Rajbari.JPG",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "rajbari",
+        "mir mosharraf hossain memorial",
+        "mir mosharraf hossain memorial & shahi mosque",
+        "মীর মশাররফ হোসেন স্মৃতি কেন্দ্র"
+      ]
+    }
+  ],
+  "foods": [
+    {
+      "slug": "rajbari-goalanda-ilish-chomchom",
+      "districtSlug": "rajbari",
+      "name": {
+        "en": "Goalanda Steamer Chicken Curry & Rajbari Chomchom",
+        "bn": "গোয়ালন্দের বিখ্যাত স্টিমার মুরগি ও চমচম"
+      },
+      "description": {
+        "en": "Iconic slow-cooked chicken curry once served aboard Goalanda Padma steamers, plus warm Rajbari chomchom.",
+        "bn": "পদ্মার স্টিমার যুগের ঐতিহ্যবাহী গোয়ালন্দ মুরগির ঝোল ও রাজবাড়ীর চমচম।"
+      },
+      "priceRangeBdt": {
+        "min": 180,
+        "max": 420
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Rajbari Heritage Kitchen",
+            "bn": "রাজবাড়ী ঐতিহ্যবাহী খাবার"
+          },
+          "area": {
+            "en": "Goalanda & Rajbari Railgate",
+            "bn": "গোয়ালন্দ ও রাজবাড়ী"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/kacchi-biryani.webp",
+        "alt": {
+          "en": "Goalanda Steamer Chicken Curry & Rajbari Chomchom",
+          "bn": "গোয়ালন্দের বিখ্যাত স্টিমার মুরগি ও চমচম"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "rajbari",
+        "rajbari goalanda ilish chomchom",
+        "goalanda steamer chicken curry & rajbari chomchom",
+        "গোয়ালন্দের বিখ্যাত স্টিমার মুরগি ও চমচম"
+      ]
+    }
+  ],
   "products": [],
-  "routes": [],
-  "stays": []
+  "routes": [
+    {
+      "id": "dhaka-rajbari-train",
+      "districtSlug": "rajbari",
+      "origin": "dhaka",
+      "summaryMode": "train",
+      "easiestBadge": true,
+      "totalDistanceKm": 136,
+      "totalDurationMin": {
+        "min": 140,
+        "max": 190
+      },
+      "totalFareBdt": {
+        "min": 200,
+        "max": 500
+      },
+      "tips": {
+        "en": "Madhumati & Sundarban Express reach Rajbari via Padma Bridge.",
+        "bn": "পদ্মা সেতু হয়ে মধুমতী ও সুন্দরবন এক্সপ্রেসে রাজবাড়ী যাওয়া যায়।"
+      },
+      "legs": [
+        {
+          "mode": "train",
+          "fromHub": {
+            "en": "Kamalapur Railway Station, Dhaka",
+            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+          },
+          "toHub": {
+            "en": "Rajbari Sadar",
+            "bn": "রাজবাড়ী সদর"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 140,
+            "max": 190
+          },
+          "fareBdt": {
+            "min": 200,
+            "max": 500
+          },
+          "note": {
+            "en": "Madhumati & Sundarban Express reach Rajbari via Padma Bridge.",
+            "bn": "পদ্মা সেতু হয়ে মধুমতী ও সুন্দরবন এক্সপ্রেসে রাজবাড়ী যাওয়া যায়।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["rajbari", "dhaka", "train", "dhaka to rajbari"]
+    }
+  ],
+  "stays": [
+    {
+      "id": "stay-rajbari-primary",
+      "districtSlug": "rajbari",
+      "name": {
+        "en": "Hotel Golden / Rajbari Circuit House Area",
+        "bn": "হোটেল গোল্ডেন, রাজবাড়ী"
+      },
+      "tier": "budget",
+      "area": {
+        "en": "Rajbari Sadar",
+        "bn": "রাজবাড়ী সদর"
+      },
+      "priceBandBdt": {
+        "min": 1000,
+        "max": 2600
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["rajbari", "hotel golden / rajbari circuit house area"]
+    }
+  ],
+  "traditions": [
+    {
+      "slug": "rajbari-living-tradition",
+      "districtSlug": "rajbari",
+      "name": {
+        "en": "Padma Boatmen Folk Songs & Literary Heritage",
+        "bn": "পদ্মা তীরের লোকসংগীত ও সাহিত্য"
+      },
+      "description": {
+        "en": "Steamer-era culinary and literary traditions celebrated in Padamdi and Goalanda.",
+        "bn": "পদ্মার স্টিমার ঘাটের সংস্কৃতি ও মীর মশাররফ হোসেনের সাহিত্য ঐতিহ্য।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "rajbari",
+        "padma boatmen folk songs & literary heritage",
+        "পদ্মা তীরের লোকসংগীত ও সাহিত্য"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "slug": "rajbari-short-history",
+      "districtSlug": "rajbari",
+      "title": {
+        "en": "Goalanda Steamer Gateway & Bishad Sindhu",
+        "bn": "গোয়ালন্দ স্টিমার ঘাট ও বিষাদ-সিন্ধুর পদমদী"
+      },
+      "summary": {
+        "en": "Where Calcutta–Dhaka rail met mighty Padma paddle steamers.",
+        "bn": "কলকাতা-ঢাকা রেল ও স্টিমার সংযোগের ঐতিহাসিক কেন্দ্র।"
+      },
+      "body": {
+        "en": "For a century, Goalanda Ghat connected Bengal's railways to Padma river steamers bound for Narayanganj, while Padamdi nurtured Bengali prose pioneer Mir Mosharraf Hossain.",
+        "bn": "ব্রিটিশ আমলে গোয়ালন্দ ছিল রেল ও পদ্মার স্টিমারের প্রধান সংযোগস্থল এবং পদমদী বাংলা গদ্যসাহিত্যের অন্যতম পীঠস্থান।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "rajbari",
+        "rajbari history",
+        "goalanda steamer gateway & bishad sindhu",
+        "গোয়ালন্দ স্টিমার ঘাট ও বিষাদ-সিন্ধুর পদমদী"
+      ]
+    }
+  ]
 }

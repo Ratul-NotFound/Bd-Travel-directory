@@ -47,9 +47,263 @@
     "updatedAt": "2026-12-15",
     "searchAliases": ["sherpur", "শেরপুর", "gajni", "madhutila", "tulshimala"]
   },
-  "places": [],
-  "foods": [],
+  "places": [
+    {
+      "slug": "gajni-obokash-madhutila",
+      "districtSlug": "sherpur",
+      "name": {
+        "en": "Gajni Obokash & Madhutila Eco Park",
+        "bn": "গজনী অবকাশ কেন্দ্র ও মধুটিলা ইকোপার্ক"
+      },
+      "category": "hill",
+      "coordinates": {
+        "lat": 25.0205,
+        "lng": 90.0153
+      },
+      "story": {
+        "en": "Forested Garo Hills borderland ridges in Jhenaigati and Nalitabari with lake boats, watchtowers, and wild elephant corridors.",
+        "bn": "ঝিনাইগাতী ও নালিতাবাড়ীর গারো পাহাড়ের পাদদেশে গজনী অবকাশ ও মধুটিলা ইকোপার্ক।"
+      },
+      "openingHours": {
+        "en": "08:00–17:00",
+        "bn": "সকাল ৮:০০–বিকাল ৫:০০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/sherpur-hero.webp",
+          "alt": {
+            "en": "Gajni Obokash & Madhutila Eco Park",
+            "bn": "গজনী অবকাশ কেন্দ্র ও মধুটিলা ইকোপার্ক"
+          },
+          "credit": "Skmalamgir (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mai_Saheba_Mosque_-_2.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "sherpur",
+        "gajni obokash madhutila",
+        "gajni obokash & madhutila eco park",
+        "গজনী অবকাশ কেন্দ্র ও মধুটিলা ইকোপার্ক"
+      ]
+    },
+    {
+      "slug": "ghaghra-laskar-bari-mosque",
+      "districtSlug": "sherpur",
+      "name": {
+        "en": "Ghaghra Laskar Mosque & Mai Shaheba Mosque",
+        "bn": "ঘাঘড়া লস্কর বাড়ি মসজিদ ও মাই সাহেবা মসজিদ"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 25.0345,
+        "lng": 90.0293
+      },
+      "story": {
+        "en": "1808 Mughal-style single-domed mosque in Jhenaigati alongside the revered Mai Shaheba Mosque in Sherpur town.",
+        "bn": "ঝিনাইগাতীর ১৮০৮ সালের ঘাঘড়া লস্কর মসজিদ ও শেরপুর শহরের মাই সাহেবা জামে মসজিদ।"
+      },
+      "openingHours": {
+        "en": "08:00–17:00",
+        "bn": "সকাল ৮:০০–বিকাল ৫:০০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/sherpur-hero.webp",
+          "alt": {
+            "en": "Ghaghra Laskar Mosque & Mai Shaheba Mosque",
+            "bn": "ঘাঘড়া লস্কর বাড়ি মসজিদ ও মাই সাহেবা মসজিদ"
+          },
+          "credit": "Skmalamgir (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mai_Saheba_Mosque_-_2.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "sherpur",
+        "ghaghra laskar bari mosque",
+        "ghaghra laskar mosque & mai shaheba mosque",
+        "ঘাঘড়া লস্কর বাড়ি মসজিদ ও মাই সাহেবা মসজিদ"
+      ]
+    }
+  ],
+  "foods": [
+    {
+      "slug": "sherpur-chhana-payesh-tulshimala",
+      "districtSlug": "sherpur",
+      "name": {
+        "en": "GI Tulshimala Rice Payesh & Chhana Sweets",
+        "bn": "তুলশীমালা চালের পায়েস ও ছানার পায়েস"
+      },
+      "description": {
+        "en": "GI-certified aromatic tiny-grain Tulshimala rice cooked into fragrant polao and rich Sherpur chhana payesh.",
+        "bn": "শেরপুরের জিআই স্বীকৃত সুগন্ধি তুলশীমালা চালের পোলাও ও বিখ্যাত ছানার পায়েস।"
+      },
+      "priceRangeBdt": {
+        "min": 180,
+        "max": 450
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Sherpur Heritage Kitchen",
+            "bn": "শেরপুর ঐতিহ্যবাহী খাবার"
+          },
+          "area": {
+            "en": "New Market & Raghunath Bazar",
+            "bn": "নিউ মার্কেট ও রঘুনাথ বাজার"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/naogaon-katari-rice.webp",
+        "alt": {
+          "en": "GI Tulshimala Rice Payesh & Chhana Sweets",
+          "bn": "তুলশীমালা চালের পায়েস ও ছানার পায়েস"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "sherpur",
+        "sherpur chhana payesh tulshimala",
+        "gi tulshimala rice payesh & chhana sweets",
+        "তুলশীমালা চালের পায়েস ও ছানার পায়েস"
+      ]
+    }
+  ],
   "products": [],
-  "routes": [],
-  "stays": []
+  "routes": [
+    {
+      "id": "dhaka-sherpur-bus",
+      "districtSlug": "sherpur",
+      "origin": "dhaka",
+      "summaryMode": "bus",
+      "easiestBadge": true,
+      "totalDistanceKm": 195,
+      "totalDurationMin": {
+        "min": 230,
+        "max": 311
+      },
+      "totalFareBdt": {
+        "min": 450,
+        "max": 650
+      },
+      "tips": {
+        "en": "Sonar Bangla and Dreamland coaches run hourly from Mohakhali to Sherpur.",
+        "bn": "মহাখালী থেকে সোনার বাংলা ও ড্রিমল্যান্ড বাসে সাড়ে ৪ ঘণ্টায় শেরপুর যাওয়া যায়।"
+      },
+      "legs": [
+        {
+          "mode": "bus",
+          "fromHub": {
+            "en": "Mohakhali Bus Terminal, Dhaka",
+            "bn": "মহাখালী বাস টার্মিনাল, ঢাকা"
+          },
+          "toHub": {
+            "en": "Sherpur Sadar",
+            "bn": "শেরপুর সদর"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 230,
+            "max": 311
+          },
+          "fareBdt": {
+            "min": 450,
+            "max": 650
+          },
+          "note": {
+            "en": "Sonar Bangla and Dreamland coaches run hourly from Mohakhali to Sherpur.",
+            "bn": "মহাখালী থেকে সোনার বাংলা ও ড্রিমল্যান্ড বাসে সাড়ে ৪ ঘণ্টায় শেরপুর যাওয়া যায়।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["sherpur", "dhaka", "bus", "dhaka to sherpur"]
+    }
+  ],
+  "stays": [
+    {
+      "id": "stay-sherpur-primary",
+      "districtSlug": "sherpur",
+      "name": {
+        "en": "Hotel Sampad / Gajni Forest Rest House",
+        "bn": "হোটেল সম্পদ, শেরপুর"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "New Market, Sherpur",
+        "bn": "নিউ মার্কেট, শেরপুর"
+      },
+      "priceBandBdt": {
+        "min": 1300,
+        "max": 3500
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["sherpur", "hotel sampad / gajni forest rest house"]
+    }
+  ],
+  "traditions": [
+    {
+      "slug": "sherpur-living-tradition",
+      "districtSlug": "sherpur",
+      "name": {
+        "en": "Garo Hills Tribal Heritage & Tulshimala Harvest",
+        "bn": "গারো পাহাড়ের সংস্কৃতি ও তুলশীমালা ধানের উৎসব"
+      },
+      "description": {
+        "en": "Garo, Koch, and Mandi community harvest dances alongside GI Tulshimala rice cultivation.",
+        "bn": "গারো-কোচ সম্প্রদায়ের ঐতিহ্যবাহী উৎসব এবং তুলশীমালা ধান চাষের সংস্কৃতি।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "sherpur",
+        "garo hills tribal heritage & tulshimala harvest",
+        "গারো পাহাড়ের সংস্কৃতি ও তুলশীমালা ধানের উৎসব"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "slug": "sherpur-short-history",
+      "districtSlug": "sherpur",
+      "title": {
+        "en": "Sher Ali Ghazi's Hills & GI Tulshimala Rice",
+        "bn": "শের আলী গাজীর ইতিহাস ও তুলশীমালা চালের শেরপুর"
+      },
+      "summary": {
+        "en": "Garo foothills known for aromatic rice and ancient mosques.",
+        "bn": "গারো পাহাড়ের পাদদেশে সুগন্ধি তুলশীমালা চালের জনপদ।"
+      },
+      "body": {
+        "en": "Named after Mughal-era ruler Sher Ali Ghazi, Sherpur lies against the Meghalaya Garo Hills and is famed nationwide for GI-certified Tulshimala aromatic rice and chhana payesh.",
+        "bn": "মুঘল আমলের শের আলী গাজীর নামে নামকরণ করা শেরপুর গারো পাহাড়ের প্রকৃতি ও জিআই তুলশীমালা চালের জন্য খ্যাত।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "sherpur",
+        "sherpur history",
+        "sher ali ghazi's hills & gi tulshimala rice",
+        "শের আলী গাজীর ইতিহাস ও তুলশীমালা চালের শেরপুর"
+      ]
+    }
+  ]
 }

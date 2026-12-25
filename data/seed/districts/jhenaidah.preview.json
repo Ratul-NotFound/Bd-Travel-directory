@@ -47,9 +47,263 @@
     "updatedAt": "2026-12-15",
     "searchAliases": ["jhenaidah", "ঝিনাইদহ", "barobazar"]
   },
-  "places": [],
-  "foods": [],
+  "places": [
+    {
+      "slug": "barobazar-sultanate-mosques",
+      "districtSlug": "jhenaidah",
+      "name": {
+        "en": "Barobazar 15-Century Sultanate Mosques",
+        "bn": "বারোবাজারের সুলতানি আমলের মসজিদসমূহ"
+      },
+      "category": "religious",
+      "coordinates": {
+        "lat": 23.5448,
+        "lng": 89.1539
+      },
+      "story": {
+        "en": "Cluster of 15th-century Sultanate mosques including Satgachhia, Golakata, and Pathagar mosques in Kaliganj.",
+        "bn": "কালীগঞ্জের বারোবাজারে ১৫শ শতকের সাতগাছিয়া, গোড়াপাড়া ও পাঠাগার মসজিদসহ প্রাচীন স্থাপনা।"
+      },
+      "openingHours": {
+        "en": "08:00–17:00",
+        "bn": "সকাল ৮:০০–বিকাল ৫:০০"
+      },
+      "bestMonths": [11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/jhenaidah-hero.webp",
+          "alt": {
+            "en": "Barobazar 15-Century Sultanate Mosques",
+            "bn": "বারোবাজারের সুলতানি আমলের মসজিদসমূহ"
+          },
+          "credit": "This work was made by Tushar Hossain and released under the license(s) (Wikimedia Commons)",
+          "license": "cc0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%9D%E0%A6%BF%E0%A6%A8%E0%A6%BE%E0%A6%87%E0%A6%A6%E0%A6%B9_%E0%A6%AA%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A6%B0%E0%A6%BE_%E0%A6%9A%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%AC%E0%A6%B0.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "jhenaidah",
+        "barobazar sultanate mosques",
+        "barobazar 15-century sultanate mosques",
+        "বারোবাজারের সুলতানি আমলের মসজিদসমূহ"
+      ]
+    },
+    {
+      "slug": "mollikpur-banyan-tree-dholsamudra",
+      "districtSlug": "jhenaidah",
+      "name": {
+        "en": "Mallikpur Ancient Banyan Tree & Dholsamudra",
+        "bn": "মল্লিকপুরের শতবর্ষী বটগাছ ও ঢোলসমুদ্র দিঘি"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 23.5588,
+        "lng": 89.1679
+      },
+      "story": {
+        "en": "Massive multi-trunk banyan tree sprawling over 2 acres in Kaliganj alongside the historic Dholsamudra lake.",
+        "bn": "কালীগঞ্জের মল্লিকপুরে দুই একর জুড়ে বিস্তৃত বিশাল বটগাছ ও ঢোলসমুদ্র দিঘি।"
+      },
+      "openingHours": {
+        "en": "Open all day",
+        "bn": "সারা দিন খোলা"
+      },
+      "bestMonths": [11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/jhenaidah-hero.webp",
+          "alt": {
+            "en": "Mallikpur Ancient Banyan Tree & Dholsamudra",
+            "bn": "মল্লিকপুরের শতবর্ষী বটগাছ ও ঢোলসমুদ্র দিঘি"
+          },
+          "credit": "This work was made by Tushar Hossain and released under the license(s) (Wikimedia Commons)",
+          "license": "cc0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%9D%E0%A6%BF%E0%A6%A8%E0%A6%BE%E0%A6%87%E0%A6%A6%E0%A6%B9_%E0%A6%AA%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A6%B0%E0%A6%BE_%E0%A6%9A%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%AC%E0%A6%B0.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "jhenaidah",
+        "mollikpur banyan tree dholsamudra",
+        "mallikpur ancient banyan tree & dholsamudra",
+        "মল্লিকপুরের শতবর্ষী বটগাছ ও ঢোলসমুদ্র দিঘি"
+      ]
+    }
+  ],
+  "foods": [
+    {
+      "slug": "jhenaidah-kaliganj-chomchom-banana",
+      "districtSlug": "jhenaidah",
+      "name": {
+        "en": "Jhenaidah Chhana Sweets & Country Chicken Curry",
+        "bn": "ঝিনাইদহের ছানার মিষ্টি ও দেশি খাবার"
+      },
+      "description": {
+        "en": "Fresh milk sweets in Payra Chattar and Kaliganj's famous highway rice-and-mutton platters.",
+        "bn": "পায়রা চত্বরের ছানার মিষ্টি ও কালীগঞ্জের ঐতিহ্যবাহী খাবার।"
+      },
+      "priceRangeBdt": {
+        "min": 150,
+        "max": 350
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Jhenaidah Heritage Kitchen",
+            "bn": "ঝিনাইদহ ঐতিহ্যবাহী খাবার"
+          },
+          "area": {
+            "en": "Payra Chattar & Kaliganj",
+            "bn": "পায়রা চত্বর ও কালীগঞ্জ"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/khulna-chui-jhal-beef.webp",
+        "alt": {
+          "en": "Jhenaidah Chhana Sweets & Country Chicken Curry",
+          "bn": "ঝিনাইদহের ছানার মিষ্টি ও দেশি খাবার"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "jhenaidah",
+        "jhenaidah kaliganj chomchom banana",
+        "jhenaidah chhana sweets & country chicken curry",
+        "ঝিনাইদহের ছানার মিষ্টি ও দেশি খাবার"
+      ]
+    }
+  ],
   "products": [],
-  "routes": [],
-  "stays": []
+  "routes": [
+    {
+      "id": "dhaka-jhenaidah-bus",
+      "districtSlug": "jhenaidah",
+      "origin": "dhaka",
+      "summaryMode": "bus",
+      "easiestBadge": true,
+      "totalDistanceKm": 178,
+      "totalDurationMin": {
+        "min": 204,
+        "max": 276
+      },
+      "totalFareBdt": {
+        "min": 500,
+        "max": 850
+      },
+      "tips": {
+        "en": "Royal, Purbasha, and Hanif coaches run via Padma Bridge in ~4 hours.",
+        "bn": "পদ্মা সেতু হয়ে ৪ ঘণ্টায় সরাসরি বাসে ঝিনাইদহ যাওয়া যায়।"
+      },
+      "legs": [
+        {
+          "mode": "bus",
+          "fromHub": {
+            "en": "Gabtoli / Sayedabad, Dhaka",
+            "bn": "গাবতলী / সায়েদাবাদ, ঢাকা"
+          },
+          "toHub": {
+            "en": "Jhenaidah Sadar",
+            "bn": "ঝিনাইদহ সদর"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 204,
+            "max": 276
+          },
+          "fareBdt": {
+            "min": 500,
+            "max": 850
+          },
+          "note": {
+            "en": "Royal, Purbasha, and Hanif coaches run via Padma Bridge in ~4 hours.",
+            "bn": "পদ্মা সেতু হয়ে ৪ ঘণ্টায় সরাসরি বাসে ঝিনাইদহ যাওয়া যায়।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["jhenaidah", "dhaka", "bus", "dhaka to jhenaidah"]
+    }
+  ],
+  "stays": [
+    {
+      "id": "stay-jhenaidah-primary",
+      "districtSlug": "jhenaidah",
+      "name": {
+        "en": "Hotel Dream International / Johnny's Villa",
+        "bn": "হোটেল ড্রিম ইন্টারন্যাশনাল, ঝিনাইদহ"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Arappur & Sadar",
+        "bn": "আরাপপুর ও সদর"
+      },
+      "priceBandBdt": {
+        "min": 1400,
+        "max": 3800
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["jhenaidah", "hotel dream international / johnny's villa"]
+    }
+  ],
+  "traditions": [
+    {
+      "slug": "jhenaidah-living-tradition",
+      "districtSlug": "jhenaidah",
+      "name": {
+        "en": "Baul Songs of Lalon & Pagla Kanai",
+        "bn": "বাউল সম্রাট লালন ও পাগলা কানাইয়ের ধাম"
+      },
+      "description": {
+        "en": "Home to 19th-century mystic folk poet Pagla Kanai and deep Baul musical roots.",
+        "bn": "মরমী কবি পাগলা কানাই ও বাউল সম্রাট লালনের স্মৃতিধন্য লোকসংগীত ঐতিহ্য।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "jhenaidah",
+        "baul songs of lalon & pagla kanai",
+        "বাউল সম্রাট লালন ও পাগলা কানাইয়ের ধাম"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "slug": "jhenaidah-short-history",
+      "districtSlug": "jhenaidah",
+      "title": {
+        "en": "Muhammadabad (Barobazar) & Pagla Kanai's Land",
+        "bn": "সুলতানি মুহম্মদাবাদ ও পাগলা কানাইয়ের ঝিনাইদহ"
+      },
+      "summary": {
+        "en": "A lost 15th-century Sultanate town uncovered under rice fields.",
+        "bn": "বারোবাজারে আবিষ্কৃত ১৫শ শতকের সুলতানি নগরী।"
+      },
+      "body": {
+        "en": "Excavations at Barobazar revealed Muhammadabad, a prosperous 15th-century Khan Jahan Ali-era town with brick streets, wells, and over a dozen terracotta mosques.",
+        "bn": "বারোবাজার খননে ১৫শ শতকের সমৃদ্ধ মুহম্মদাবাদ নগরী ও খান জাহান আলী আমলের এক ডজনের বেশি মসজিদ আবিষ্কৃত হয়েছে।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "jhenaidah",
+        "jhenaidah history",
+        "muhammadabad (barobazar) & pagla kanai's land",
+        "সুলতানি মুহম্মদাবাদ ও পাগলা কানাইয়ের ঝিনাইদহ"
+      ]
+    }
+  ]
 }

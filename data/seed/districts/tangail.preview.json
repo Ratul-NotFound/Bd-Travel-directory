@@ -47,8 +47,153 @@
     "updatedAt": "2026-12-15",
     "searchAliases": ["tangail", "টাঙ্গাইল", "chamcham", "porabari", "mohera"]
   },
-  "places": [],
-  "foods": [],
+  "places": [
+    {
+      "slug": "atia-mosque",
+      "districtSlug": "tangail",
+      "name": {
+        "en": "Atia Mosque (1609 CE)",
+        "bn": "আতিয়া মসজিদ (১৬০৯ খ্রি.)"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 24.2513,
+        "lng": 89.9167
+      },
+      "story": {
+        "en": "Four-century-old Mughal brick mosque with a carved chala cornice and terracotta arches immortalized on Bangladesh's 10-taka banknote.",
+        "bn": "১৬০৯ সালে নির্মিত চার শতাব্দী প্রাচীন টেরাকোটা নকশাখচিত মোগল মসজিদ, যা বাংলাদেশের ১০ টাকার নোটে স্থান পেয়েছিল।"
+      },
+      "openingHours": {
+        "en": "06:00–20:00 daily",
+        "bn": "প্রতিদিন সকাল ৬:০০–রাত ৮:০০"
+      },
+      "entryFeeBdt": {
+        "min": 0,
+        "max": 0
+      },
+      "bestMonths": [10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/tangail-hero.webp",
+          "alt": {
+            "en": "Historic terracotta brick Atia Mosque in Tangail",
+            "bn": "টাঙ্গাইলের ঐতিহাসিক আতিয়া মসজিদ"
+          },
+          "credit": "Chowdhury Santanu Barua (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mahera_Jamidar_Bari.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "tangail",
+        "atia mosque",
+        "atia mosque (1609 ce)",
+        "আতিয়া মসজিদ (১৬০৯ খ্রি.)"
+      ]
+    },
+    {
+      "slug": "mohera-jamidar-bari",
+      "districtSlug": "tangail",
+      "name": {
+        "en": "Mohera Jamidar Bari",
+        "bn": "মহেড়া জমিদার বাড়ী"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 24.2663,
+        "lng": 89.9317
+      },
+      "story": {
+        "en": "Restored 1890s white Corinthian-columned palace complex featuring Bisakha Sagar pond and serene botanical gardens.",
+        "bn": "১৮৯০-এর দশকে নির্মিত সাদা কোরিন্থিয়ান স্তম্ভবিশিষ্ট রাজপ্রাসাদ, বিশাখা সাগর দিঘি ও সুসজ্জিত উদ্যান।"
+      },
+      "openingHours": {
+        "en": "09:00–17:00 daily",
+        "bn": "প্রতিদিন সকাল ৯:০০–বিকাল ৫:০০"
+      },
+      "entryFeeBdt": {
+        "min": 80,
+        "max": 100
+      },
+      "bestMonths": [10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/tangail-hero.webp",
+          "alt": {
+            "en": "Restored colonial zamindar palace at Mohera in Tangail",
+            "bn": "টাঙ্গাইলের মহেড়া জমিদার বাড়ীর প্রাসাদ"
+          },
+          "credit": "Chowdhury Santanu Barua (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mahera_Jamidar_Bari.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "tangail",
+        "mohera jamidar bari",
+        "mohera jamidar bari",
+        "মহেড়া জমিদার বাড়ী"
+      ]
+    }
+  ],
+  "foods": [
+    {
+      "slug": "porabarir-chomchom",
+      "districtSlug": "tangail",
+      "name": {
+        "en": "Porabarir Chomchom (GI-Certified)",
+        "bn": "পোড়াবাড়ির চমচম (জিআই স্বীকৃত)"
+      },
+      "description": {
+        "en": "Velvety, brick-red caramelized milk chhena sweet dusted with mawa, born in Porabari using Dhaleshwari river water.",
+        "bn": "পোড়াবাড়ির খাঁটি ছানা ও মাওয়া দিয়ে তৈরি প্রায় দুই শতাব্দী প্রাচীন জিআই স্বীকৃত ঐতিহ্যবাহী চমচম।"
+      },
+      "priceRangeBdt": {
+        "min": 320,
+        "max": 520
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Porabari Sweet Shops & Panch Ani Bazar",
+            "bn": "পোড়াবাড়ি বাজার ও পাঁচআনি বাজার মিষ্টান্ন ভাণ্ডার"
+          },
+          "area": {
+            "en": "Panch Ani Bazar & Porabari, Tangail",
+            "bn": "পাঁচআনি বাজার ও পোড়াবাড়ি, টাঙ্গাইল"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/natore-kachagolla.webp",
+        "alt": {
+          "en": "Traditional Bengali caramelized milk sweet Chomchom",
+          "bn": "টাঙ্গাইলের ঐতিহ্যবাহী পোড়াবাড়ির চমচম"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "tangail",
+        "porabarir chomchom",
+        "porabarir chomchom (gi-certified)",
+        "পোড়াবাড়ির চমচম (জিআই স্বীকৃত)"
+      ]
+    }
+  ],
   "products": [
     {
       "slug": "tangail-tant-saree",
@@ -90,6 +235,123 @@
       "searchAliases": ["tangail saree", "pathrail", "টাঙ্গাইল শাড়ি"]
     }
   ],
-  "routes": [],
-  "stays": []
+  "routes": [
+    {
+      "id": "dhaka-tangail-bus",
+      "districtSlug": "tangail",
+      "origin": "dhaka",
+      "summaryMode": "bus",
+      "easiestBadge": true,
+      "totalDistanceKm": 96,
+      "totalDurationMin": {
+        "min": 128,
+        "max": 173
+      },
+      "totalFareBdt": {
+        "min": 200,
+        "max": 350
+      },
+      "tips": {
+        "en": "Easy day trip from Dhaka combining Pathrail Tant weavers and Mohera Palace.",
+        "bn": "ঢাকা থেকে এক দিনে পাথরাইল তাঁতপল্লী ও মহেড়া জমিদার বাড়ি ঘুরে আসা যায়।"
+      },
+      "legs": [
+        {
+          "mode": "bus",
+          "fromHub": {
+            "en": "Mohakhali / Gabtoli, Dhaka",
+            "bn": "মহাখালী / গাবতলী, ঢাকা"
+          },
+          "toHub": {
+            "en": "Tangail Sites",
+            "bn": "টাঙ্গাইল দর্শনীয় স্থান"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 128,
+            "max": 173
+          },
+          "fareBdt": {
+            "min": 200,
+            "max": 350
+          },
+          "note": {
+            "en": "Take Nirala Super or Sokal Sondha bus from Mohakhali directly to Tangail Bypass / New Bus Terminal.",
+            "bn": "মহাখালী থেকে নিরালা সুপার বা সকাল-সন্ধ্যা বাসে আড়াই ঘণ্টায় টাঙ্গাইল শহরে নামুন।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["tangail", "dhaka", "bus", "dhaka to tangail"]
+    }
+  ],
+  "stays": [
+    {
+      "id": "stay-tangail-elenga",
+      "name": {
+        "en": "Elenga Resort / Hotel Al Faisal",
+        "bn": "এলেঙ্গা রিসোর্ট / হোটেল আল ফয়সাল"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Elenga & Victoria Road, Tangail",
+        "bn": "এলেঙ্গা ও ভিক্টোরিয়া রোড, টাঙ্গাইল"
+      },
+      "priceBandBdt": {
+        "min": 2000,
+        "max": 6500
+      },
+      "districtSlug": "tangail",
+      "isSponsored": false,
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["tangail", "elenga resort / hotel al faisal"]
+    }
+  ],
+  "traditions": [
+    {
+      "slug": "tangail-living-tradition",
+      "districtSlug": "tangail",
+      "name": {
+        "en": "Pathrail Tant Handloom Saree Tradition",
+        "bn": "পাথরাইলের টাঙ্গাইল তাঁত শাড়ির ঐতিহ্য"
+      },
+      "description": {
+        "en": "Master weavers in Delduar's Pathrail village hand-weave delicate jamdani-inspired cotton and silk Tangail sarees prized nationwide.",
+        "bn": "দেলদুয়ারের পাথরাইল গ্রামে শতাব্দীপ্রাচীন হস্তচালিত তাঁতে বোনা টাঙ্গাইল শাড়ি বাংলার নারী ঐতিহ্যের অবিচ্ছেদ্য অংশ।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "tangail",
+        "pathrail tant handloom saree tradition",
+        "পাথরাইলের টাঙ্গাইল তাঁত শাড়ির ঐতিহ্য"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "slug": "tangail-short-history",
+      "districtSlug": "tangail",
+      "title": {
+        "en": "From Atia Pargana to Tant Handloom Capital",
+        "bn": "আতিয়া পরগনা ও টাঙ্গাইল তাঁতশিল্পের ইতিহাস"
+      },
+      "summary": {
+        "en": "Four centuries of Mughal mosques, zamindar mansions, and Basak weavers shaping Tangail.",
+        "bn": "১৬০৯ সালের আতিয়া মসজিদ থেকে বসাক তাঁতিদের হাত ধরে টাঙ্গাইল তাঁতশিল্পের বিকাশ।"
+      },
+      "body": {
+        "en": "After Mughal subahdar Islam Khan granted Atia Pargana in 1608, Tangail flourished as a riverine textile hub when master Basak weavers settled near Dhamrai and Pathrail, birthing the world-famous Tangail saree.",
+        "bn": "১৬০৮ সালে আতিয়া পরগনা প্রতিষ্ঠার পর লৌহজং তীরে পাথরাইল ও চন্ডি গ্রামে বসাক তাঁতিদের বসতি গড়ে ওঠে, যা টাঙ্গাইল শাড়িকে বিশ্বখ্যাত করে তোলে।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "tangail",
+        "tangail history",
+        "from atia pargana to tant handloom capital",
+        "আতিয়া পরগনা ও টাঙ্গাইল তাঁতশিল্পের ইতিহাস"
+      ]
+    }
+  ]
 }

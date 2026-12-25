@@ -47,9 +47,263 @@
     "updatedAt": "2026-12-15",
     "searchAliases": ["chuadanga", "চুয়াডাঙ্গা", "darshana"]
   },
-  "places": [],
-  "foods": [],
+  "places": [
+    {
+      "slug": "carew-co-heritage-darshana",
+      "districtSlug": "chuadanga",
+      "name": {
+        "en": "Carew & Co. Heritage Complex & Ghuldari Mosque",
+        "bn": "দর্শনা কেরু অ্যান্ড কোং ও ঘোলদাড়ি মসজিদ"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 23.6402,
+        "lng": 88.8418
+      },
+      "story": {
+        "en": "1938 historic sugar-mill campus in Darshana with vintage steam locomotives alongside the 1006 AH Ghuldari Mughal mosque.",
+        "bn": "দর্শনায় ১৯৩৮ সালে প্রতিষ্ঠিত ঐতিহাসিক কেরু অ্যান্ড কোং চিনিকল ও প্রাচীন ঘোলদাড়ি মসজিদ।"
+      },
+      "openingHours": {
+        "en": "09:00–17:00",
+        "bn": "সকাল ৯:০০–বিকাল ৫:০০"
+      },
+      "bestMonths": [11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/chuadanga-hero.webp",
+          "alt": {
+            "en": "Carew & Co. Heritage Complex & Ghuldari Mosque",
+            "bn": "দর্শনা কেরু অ্যান্ড কোং ও ঘোলদাড়ি মসজিদ"
+          },
+          "credit": "CDC Global (Wikimedia Commons)",
+          "license": "cc-by",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_doctor_interviews_a_patient_during_a_cholera_outbreak_in_Chuadanga,_Bangladesh_in_2013.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "chuadanga",
+        "carew co heritage darshana",
+        "carew & co. heritage complex & ghuldari mosque",
+        "দর্শনা কেরু অ্যান্ড কোং ও ঘোলদাড়ি মসজিদ"
+      ]
+    },
+    {
+      "slug": "mathabhanga-river-karimpur-park",
+      "districtSlug": "chuadanga",
+      "name": {
+        "en": "Mathabhanga Riverfront & Dhatri Bazar",
+        "bn": "মাথাভাঙ্গা নদীর পাড় ও আলমডাঙ্গা"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 23.6542,
+        "lng": 88.8558
+      },
+      "story": {
+        "en": "Quiet meandering Mathabhanga river bends and colonial-era railway stations.",
+        "bn": "শান্ত মাথাভাঙ্গা নদীর বাঁক ও ব্রিটিশ আমলের পুরনো রেলস্টেশন।"
+      },
+      "openingHours": {
+        "en": "Open all day",
+        "bn": "সারা দিন খোলা"
+      },
+      "bestMonths": [11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/chuadanga-hero.webp",
+          "alt": {
+            "en": "Mathabhanga Riverfront & Dhatri Bazar",
+            "bn": "মাথাভাঙ্গা নদীর পাড় ও আলমডাঙ্গা"
+          },
+          "credit": "CDC Global (Wikimedia Commons)",
+          "license": "cc-by",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_doctor_interviews_a_patient_during_a_cholera_outbreak_in_Chuadanga,_Bangladesh_in_2013.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "chuadanga",
+        "mathabhanga river karimpur park",
+        "mathabhanga riverfront & dhatri bazar",
+        "মাথাভাঙ্গা নদীর পাড় ও আলমডাঙ্গা"
+      ]
+    }
+  ],
+  "foods": [
+    {
+      "slug": "chuadanga-khejur-gur-black-bengal",
+      "districtSlug": "chuadanga",
+      "name": {
+        "en": "Chuadanga Khejur Gur & Black Bengal Goat Roast",
+        "bn": "চুয়াডাঙ্গার খেজুর গুড় ও খাসির মাংস"
+      },
+      "description": {
+        "en": "Pure winter date-palm jaggery and tender slow-cooked Black Bengal goat curry.",
+        "bn": "শীতের খাঁটি খেজুরের গুড় ও চুয়াডাঙ্গার বিখ্যাত ব্ল্যাক বেঙ্গল ছাগলের মাংস ভুনা।"
+      },
+      "priceRangeBdt": {
+        "min": 220,
+        "max": 500
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Chuadanga Heritage Kitchen",
+            "bn": "চুয়াডাঙ্গা ঐতিহ্যবাহী খাবার"
+          },
+          "area": {
+            "en": "Shaheed Hasan Chattar & Darshana",
+            "bn": "শহীদ হাসান চত্বর ও দর্শনা"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/khulna-chui-jhal-beef.webp",
+        "alt": {
+          "en": "Chuadanga Khejur Gur & Black Bengal Goat Roast",
+          "bn": "চুয়াডাঙ্গার খেজুর গুড় ও খাসির মাংস"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "chuadanga",
+        "chuadanga khejur gur black bengal",
+        "chuadanga khejur gur & black bengal goat roast",
+        "চুয়াডাঙ্গার খেজুর গুড় ও খাসির মাংস"
+      ]
+    }
+  ],
   "products": [],
-  "routes": [],
-  "stays": []
+  "routes": [
+    {
+      "id": "dhaka-chuadanga-train",
+      "districtSlug": "chuadanga",
+      "origin": "dhaka",
+      "summaryMode": "train",
+      "easiestBadge": true,
+      "totalDistanceKm": 215,
+      "totalDurationMin": {
+        "min": 230,
+        "max": 311
+      },
+      "totalFareBdt": {
+        "min": 320,
+        "max": 980
+      },
+      "tips": {
+        "en": "Sundarban & Chitra Express reach Chuadanga directly via Padma/Jamuna routes.",
+        "bn": "সুন্দরবন ও চিত্রা এক্সপ্রেস ট্রেনে সরাসরি চুয়াডাঙ্গা যাওয়া যায়।"
+      },
+      "legs": [
+        {
+          "mode": "train",
+          "fromHub": {
+            "en": "Kamalapur Railway Station, Dhaka",
+            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+          },
+          "toHub": {
+            "en": "Chuadanga Sadar",
+            "bn": "চুয়াডাঙ্গা সদর"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 230,
+            "max": 311
+          },
+          "fareBdt": {
+            "min": 320,
+            "max": 980
+          },
+          "note": {
+            "en": "Sundarban & Chitra Express reach Chuadanga directly via Padma/Jamuna routes.",
+            "bn": "সুন্দরবন ও চিত্রা এক্সপ্রেস ট্রেনে সরাসরি চুয়াডাঙ্গা যাওয়া যায়।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["chuadanga", "dhaka", "train", "dhaka to chuadanga"]
+    }
+  ],
+  "stays": [
+    {
+      "id": "stay-chuadanga-primary",
+      "districtSlug": "chuadanga",
+      "name": {
+        "en": "Hotel Antor / Chuadanga Town Guest Houses",
+        "bn": "হোটেল অন্তর, চুয়াডাঙ্গা"
+      },
+      "tier": "budget",
+      "area": {
+        "en": "Boro Bazar, Chuadanga",
+        "bn": "বড় বাজার, চুয়াডাঙ্গা"
+      },
+      "priceBandBdt": {
+        "min": 1000,
+        "max": 2800
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["chuadanga", "hotel antor / chuadanga town guest houses"]
+    }
+  ],
+  "traditions": [
+    {
+      "slug": "chuadanga-living-tradition",
+      "districtSlug": "chuadanga",
+      "name": {
+        "en": "Black Bengal Goat Husbandry & Baul Music",
+        "bn": "ব্ল্যাক বেঙ্গল ছাগল পালন ও বাউল গান"
+      },
+      "description": {
+        "en": "World-renowned Black Bengal goat breeding heritage and rural Baul akhras.",
+        "bn": "বিশ্বখ্যাত ব্ল্যাক বেঙ্গল ছাগল পালন ও গ্রামীণ বাউল আসর।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "chuadanga",
+        "black bengal goat husbandry & baul music",
+        "ব্ল্যাক বেঙ্গল ছাগল পালন ও বাউল গান"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "slug": "chuadanga-short-history",
+      "districtSlug": "chuadanga",
+      "title": {
+        "en": "1862 Eastern Bengal Railway & First Provisional Capital Link",
+        "bn": "১৮৬২ সালের রেলপথ ও মুক্তিযুদ্ধের স্মৃতিবিজড়িত চুয়াডাঙ্গা"
+      },
+      "summary": {
+        "en": "One of Bengal's earliest 1862 railway towns.",
+        "bn": "উপমহাদেশের প্রাচীনতম রেলস্টেশনগুলোর একটি চুয়াডাঙ্গা।"
+      },
+      "body": {
+        "en": "Connected by the Eastern Bengal Railway in 1862, Chuadanga later served as a vital base during the early weeks of the 1971 Liberation War.",
+        "bn": "১৮৬২ সালে কলকাতা-কুষ্টিয়া রেলপথের মাধ্যমে যুক্ত হওয়া চুয়াডাঙ্গা ১৯৭১ সালের মুক্তিযুদ্ধের প্রথম পর্বে গুরুত্বপূর্ণ ভূমিকা পালন করে।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "chuadanga",
+        "chuadanga history",
+        "1862 eastern bengal railway & first provisional capital link",
+        "১৮৬২ সালের রেলপথ ও মুক্তিযুদ্ধের স্মৃতিবিজড়িত চুয়াডাঙ্গা"
+      ]
+    }
+  ]
 }

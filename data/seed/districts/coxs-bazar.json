@@ -653,5 +653,31 @@
       "updatedAt": "2026-12-25",
       "searchAliases": ["sampan", "boatbuilding", "coastal", "সাম্পান", "নৌকা"]
     }
+  ],
+  "stories": [
+    {
+      "slug": "palongkee-to-coxs-bazar-history",
+      "districtSlug": "coxs-bazar",
+      "title": {
+        "en": "From Palongkee Coastal Outpost to Cox's Bazar",
+        "bn": "পালংকি থেকে কক্সবাজার হয়ে ওঠার ইতিহাস"
+      },
+      "summary": {
+        "en": "The 18th-century Rakhine settlement along the Bay of Bengal that grew around Captain Hiram Cox's bazar.",
+        "bn": "অষ্টাদশ শতকে ক্যাপ্টেন হিরাম কক্সের প্রতিষ্ঠিত বাজার ও রাখাইন বসতির ঐতিহাসিক পটভূমি।"
+      },
+      "body": {
+        "en": "Historically called Palongkee (Yellow Flower), the coast became a refuge in the 1790s when Captain Hiram Cox of the East India Company mediated between local Arakanese settlers and Chittagong's coastal communities. Following his death in 1799, a market was established in his honor—known ever since as Cox's Bazar.",
+        "bn": "প্রাচীনকালে পালংকি বা প্যানোয়া নামে পরিচিত এই উপকূল ১৭৯০-এর দশকে ইস্ট ইন্ডিয়া কোম্পানির ক্যাপ্টেন হিরাম কক্সের মধ্যস্থতায় পুনর্বাসন ও বাণিজ্যিক বাজারে পরিণত হয়। ১৭৯৯ সালে তাঁর মৃত্যুর পর প্রতিষ্ঠিত বাজারটির নাম থেকেই আজকের কক্সবাজার নামের উৎপত্তি।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "palongkee",
+        "hiram cox",
+        "coxs bazar history",
+        "পালংকি",
+        "কক্সবাজারের ইতিহাস"
+      ]
+    }
   ]
 }

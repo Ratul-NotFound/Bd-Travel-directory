@@ -47,9 +47,263 @@
     "updatedAt": "2026-12-15",
     "searchAliases": ["munshiganj", "মুন্সীগঞ্জ", "bikrampur", "mawa"]
   },
-  "places": [],
-  "foods": [],
+  "places": [
+    {
+      "slug": "idrakpur-fort-bikrampur",
+      "districtSlug": "munshiganj",
+      "name": {
+        "en": "Idrakpur River Fort & Baba Adam's Mosque",
+        "bn": "ইদ্রাকপুর দুর্গ ও বাবা আদম মসজিদ"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 23.5422,
+        "lng": 90.5305
+      },
+      "story": {
+        "en": "1660 Mughal river fort built by Mir Jumla to defend Dhaka from pirates, paired with the 1483 Sultanate-era Baba Adam Mosque.",
+        "bn": "১৬৬০ সালে মীর জুমলা নির্মিত মুঘল ইদ্রাকপুর জলদুর্গ এবং ১৪৮৩ সালের সুলতানি বাবা আদম মসজিদ।"
+      },
+      "openingHours": {
+        "en": "09:00–17:00",
+        "bn": "সকাল ৯:০০–বিকাল ৫:০০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/munshiganj-hero.webp",
+          "alt": {
+            "en": "Idrakpur River Fort & Baba Adam's Mosque",
+            "bn": "ইদ্রাকপুর দুর্গ ও বাবা আদম মসজিদ"
+          },
+          "credit": "Mithun Ahmed (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edrakpor_kella_in_Munshiganj_(1).JPG",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "munshiganj",
+        "idrakpur fort bikrampur",
+        "idrakpur river fort & baba adam's mosque",
+        "ইদ্রাকপুর দুর্গ ও বাবা আদম মসজিদ"
+      ]
+    },
+    {
+      "slug": "arial-beel-mawa-padma",
+      "districtSlug": "munshiganj",
+      "name": {
+        "en": "Arial Beel & Mawa Padma Viewpoint",
+        "bn": "আড়িয়াল বিল ও মাওয়া পদ্মা পাড়"
+      },
+      "category": "haor",
+      "coordinates": {
+        "lat": 23.5562,
+        "lng": 90.5445
+      },
+      "story": {
+        "en": "Monsoon wetland of lotus blooms and pumpkin islands in Sreenagar alongside dramatic views of the Padma Bridge from Mawa.",
+        "bn": "শ্রীনগরের শাপলা-পদ্মে ভরা আড়িয়াল বিল এবং মাওয়া ঘাট থেকে পদ্মা সেতুর মনোরম দৃশ্য।"
+      },
+      "openingHours": {
+        "en": "Open all day",
+        "bn": "সারা দিন খোলা"
+      },
+      "bestMonths": [10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/munshiganj-hero.webp",
+          "alt": {
+            "en": "Arial Beel & Mawa Padma Viewpoint",
+            "bn": "আড়িয়াল বিল ও মাওয়া পদ্মা পাড়"
+          },
+          "credit": "Mithun Ahmed (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edrakpor_kella_in_Munshiganj_(1).JPG",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "munshiganj",
+        "arial beel mawa padma",
+        "arial beel & mawa padma viewpoint",
+        "আড়িয়াল বিল ও মাওয়া পদ্মা পাড়"
+      ]
+    }
+  ],
+  "foods": [
+    {
+      "slug": "mawa-padma-ilish-fry",
+      "districtSlug": "munshiganj",
+      "name": {
+        "en": "Mawa Ghat Crispy Padma Ilish & Bhorta",
+        "bn": "মাওয়া ঘাটের পদ্মার ইলিশ ভাজা ও লেজ ভর্তা"
+      },
+      "description": {
+        "en": "Freshly caught Padma hilsa fried in mustard oil with spicy roasted tail bhorta and hot rice.",
+        "bn": "মাওয়া ঘাটের তাজা পদ্মার ইলিশ ভাজা, ইলিশের লেজ ভর্তা ও গরম ভাত।"
+      },
+      "priceRangeBdt": {
+        "min": 350,
+        "max": 900
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Munshiganj Heritage Kitchen",
+            "bn": "মুন্সীগঞ্জ ঐতিহ্যবাহী খাবার"
+          },
+          "area": {
+            "en": "Mawa Ghat & Shimulia",
+            "bn": "মাওয়া ঘাট ও শিমুলিয়া"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/bangladesh-hilsa-ilish.webp",
+        "alt": {
+          "en": "Mawa Ghat Crispy Padma Ilish & Bhorta",
+          "bn": "মাওয়া ঘাটের পদ্মার ইলিশ ভাজা ও লেজ ভর্তা"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "munshiganj",
+        "mawa padma ilish fry",
+        "mawa ghat crispy padma ilish & bhorta",
+        "মাওয়া ঘাটের পদ্মার ইলিশ ভাজা ও লেজ ভর্তা"
+      ]
+    }
+  ],
   "products": [],
-  "routes": [],
-  "stays": []
+  "routes": [
+    {
+      "id": "dhaka-munshiganj-bus",
+      "districtSlug": "munshiganj",
+      "origin": "dhaka",
+      "summaryMode": "bus",
+      "easiestBadge": true,
+      "totalDistanceKm": 32,
+      "totalDurationMin": {
+        "min": 64,
+        "max": 86
+      },
+      "totalFareBdt": {
+        "min": 80,
+        "max": 160
+      },
+      "tips": {
+        "en": "Dhaka–Mawa Expressway buses reach Munshiganj or Mawa in ~1 hour.",
+        "bn": "ঢাকা-মাওয়া এক্সপ্রেসওয়ে ধরে মাত্র ১ ঘণ্টায় মাওয়া বা মুন্সিগঞ্জ যাওয়া যায়।"
+      },
+      "legs": [
+        {
+          "mode": "bus",
+          "fromHub": {
+            "en": "Gulistan / Jatrabari, Dhaka",
+            "bn": "গুলিস্তান / যাত্রাবাড়ী, ঢাকা"
+          },
+          "toHub": {
+            "en": "Munshiganj Sadar",
+            "bn": "মুন্সীগঞ্জ সদর"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 64,
+            "max": 86
+          },
+          "fareBdt": {
+            "min": 80,
+            "max": 160
+          },
+          "note": {
+            "en": "Dhaka–Mawa Expressway buses reach Munshiganj or Mawa in ~1 hour.",
+            "bn": "ঢাকা-মাওয়া এক্সপ্রেসওয়ে ধরে মাত্র ১ ঘণ্টায় মাওয়া বা মুন্সিগঞ্জ যাওয়া যায়।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["munshiganj", "dhaka", "bus", "dhaka to munshiganj"]
+    }
+  ],
+  "stays": [
+    {
+      "id": "stay-munshiganj-primary",
+      "districtSlug": "munshiganj",
+      "name": {
+        "en": "Padma Resort Louhajang / Mawa Cottages",
+        "bn": "পদ্মা রিসোর্ট লৌহজং / মাওয়া"
+      },
+      "tier": "eco-resort",
+      "area": {
+        "en": "Louhajang & Mawa",
+        "bn": "লৌহজং ও মাওয়া"
+      },
+      "priceBandBdt": {
+        "min": 3000,
+        "max": 9000
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["munshiganj", "padma resort louhajang / mawa cottages"]
+    }
+  ],
+  "traditions": [
+    {
+      "slug": "munshiganj-living-tradition",
+      "districtSlug": "munshiganj",
+      "name": {
+        "en": "Bikrampur Wooden Stilt Houses & Boat Craft",
+        "bn": "বিক্রমপুরের ঐতিহ্যবাহী কাঠের ঘর"
+      },
+      "description": {
+        "en": "Intricately carved movable tin-and-timber houses crafted by Bikrampur carpenters for generations.",
+        "bn": "বিক্রমপুরের কারিগরদের তৈরি অপূর্ব নকশার স্থানান্তরযোগ্য কাঠ ও টিনের ঘর।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "munshiganj",
+        "bikrampur wooden stilt houses & boat craft",
+        "বিক্রমপুরের ঐতিহ্যবাহী কাঠের ঘর"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "slug": "munshiganj-short-history",
+      "districtSlug": "munshiganj",
+      "title": {
+        "en": "Ancient Bikrampur: Atish Dipankara & Sena Capital",
+        "bn": "প্রাচীন বিক্রমপুর ও অতীশ দীপঙ্করের জন্মভূমি"
+      },
+      "summary": {
+        "en": "Seat of Buddhist scholarship and medieval Bengal dynasties.",
+        "bn": "বৌদ্ধ পণ্ডিত অতীশ দীপঙ্কর ও সেন বংশের প্রাচীন রাজধানী।"
+      },
+      "body": {
+        "en": "Historical Bikrampur birthed 10th-century Buddhist scholar Atish Dipankara and served as a capital under the Chandra, Varman, and Sena dynasties.",
+        "bn": "প্রাচীন বিক্রমপুরে জন্মগ্রহণ করেন মহাপণ্ডিত অতীশ দীপঙ্কর শ্রীজ্ঞান; চন্দ্র ও সেন রাজবংশের অন্যতম রাজধানী ছিল এটি।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "munshiganj",
+        "munshiganj history",
+        "ancient bikrampur: atish dipankara & sena capital",
+        "প্রাচীন বিক্রমপুর ও অতীশ দীপঙ্করের জন্মভূমি"
+      ]
+    }
+  ]
 }

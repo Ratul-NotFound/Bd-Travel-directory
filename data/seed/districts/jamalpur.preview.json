@@ -47,8 +47,145 @@
     "updatedAt": "2026-12-15",
     "searchAliases": ["jamalpur", "জামালপুর", "nakshi kantha", "নকশিকাঁথা"]
   },
-  "places": [],
-  "foods": [],
+  "places": [
+    {
+      "slug": "lauchapra-gandhi-ashram-jamuna",
+      "districtSlug": "jamalpur",
+      "name": {
+        "en": "Lauchapra Hill Picnic Spot & Gandhi Ashram",
+        "bn": "লাউচাপড়া পাহাড় ও গান্ধী আশ্রম"
+      },
+      "category": "hill",
+      "coordinates": {
+        "lat": 24.9375,
+        "lng": 89.9378
+      },
+      "story": {
+        "en": "Garo Hills border viewpoint in Bakshiganj alongside the historic 1934 Gandhi Ashram in Melandaha.",
+        "bn": "বকশীগঞ্জের গারো পাহাড়ের পাদদেশে সবুজ লাউচাপড়া ও মেলান্দহের ঐতিহাসিক গান্ধী আশ্রম।"
+      },
+      "openingHours": {
+        "en": "08:00–17:00",
+        "bn": "সকাল ৮:০০–বিকাল ৫:০০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/jamalpur-hero.webp",
+          "alt": {
+            "en": "Lauchapra Hill Picnic Spot & Gandhi Ashram",
+            "bn": "লাউচাপড়া পাহাড় ও গান্ধী আশ্রম"
+          },
+          "credit": "Anup Sadi (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jamalpur_Town_Junction_railway_station_(9)_(cropped).jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "jamalpur",
+        "lauchapra gandhi ashram jamuna",
+        "lauchapra hill picnic spot & gandhi ashram",
+        "লাউচাপড়া পাহাড় ও গান্ধী আশ্রম"
+      ]
+    },
+    {
+      "slug": "dayamoyee-temple-jamuna-fertilizer",
+      "districtSlug": "jamalpur",
+      "name": {
+        "en": "Dayamoyee Temple & Jamuna Jetty",
+        "bn": "দয়াময়ী মন্দির ও যমুনা সার কারখানা"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 24.9515,
+        "lng": 89.9518
+      },
+      "story": {
+        "en": "17th-century terracotta Dayamoyee Temple in Jamalpur town paired with Jamuna riverbank views in Sarishabari.",
+        "bn": "সতেরো শতকের দয়াময়ী মন্দির ও সরিষাবাড়ীর যমুনা পাড়।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30",
+        "bn": "সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/jamalpur-hero.webp",
+          "alt": {
+            "en": "Dayamoyee Temple & Jamuna Jetty",
+            "bn": "দয়াময়ী মন্দির ও যমুনা সার কারখানা"
+          },
+          "credit": "Anup Sadi (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jamalpur_Town_Junction_railway_station_(9)_(cropped).jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "jamalpur",
+        "dayamoyee temple jamuna fertilizer",
+        "dayamoyee temple & jamuna jetty",
+        "দয়াময়ী মন্দির ও যমুনা সার কারখানা"
+      ]
+    }
+  ],
+  "foods": [
+    {
+      "slug": "jamalpur-chhana-pitha-duck",
+      "districtSlug": "jamalpur",
+      "name": {
+        "en": "Jamalpur Millee & Chhana Sweets",
+        "bn": "জামালপুরের ঐতিহ্যবাহী মিল্লী ও ছানার পায়েস"
+      },
+      "description": {
+        "en": "Slow-simmered traditional rice-and-beef millee stew served with chhana payesh at village feasts.",
+        "bn": "জামালপুরের মেজবানি খ্যাতিসম্পন্ন মিল্লী (পিঠালি) ও খাঁটি ছানার পায়েস।"
+      },
+      "priceRangeBdt": {
+        "min": 160,
+        "max": 360
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Jamalpur Heritage Kitchen",
+            "bn": "জামালপুর ঐতিহ্যবাহী খাবার"
+          },
+          "area": {
+            "en": "Station Road & Dayamoyee More",
+            "bn": "স্টেশন রোড ও দয়াময়ী মোড়"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/khulna-chui-jhal-beef.webp",
+        "alt": {
+          "en": "Jamalpur Millee & Chhana Sweets",
+          "bn": "জামালপুরের ঐতিহ্যবাহী মিল্লী ও ছানার পায়েস"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "jamalpur",
+        "jamalpur chhana pitha duck",
+        "jamalpur millee & chhana sweets",
+        "জামালপুরের ঐতিহ্যবাহী মিল্লী ও ছানার পায়েস"
+      ]
+    }
+  ],
   "products": [
     {
       "slug": "jamalpur-nakshi-kantha",
@@ -90,6 +227,119 @@
       "searchAliases": ["nakshi kantha", "নকশিকাঁথা"]
     }
   ],
-  "routes": [],
-  "stays": []
+  "routes": [
+    {
+      "id": "dhaka-jamalpur-train",
+      "districtSlug": "jamalpur",
+      "origin": "dhaka",
+      "summaryMode": "train",
+      "easiestBadge": true,
+      "totalDistanceKm": 178,
+      "totalDurationMin": {
+        "min": 204,
+        "max": 276
+      },
+      "totalFareBdt": {
+        "min": 210,
+        "max": 650
+      },
+      "tips": {
+        "en": "Teesta, Brahmaputra, and Jamalpur Express run directly from Dhaka.",
+        "bn": "তিস্তা, ব্রহ্মপুত্র ও জামালপুর এক্সপ্রেস ট্রেনে সরাসরি ৪ ঘণ্টায় যাওয়া যায়।"
+      },
+      "legs": [
+        {
+          "mode": "train",
+          "fromHub": {
+            "en": "Kamalapur Railway Station, Dhaka",
+            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+          },
+          "toHub": {
+            "en": "Jamalpur Sadar",
+            "bn": "জামালপুর সদর"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 204,
+            "max": 276
+          },
+          "fareBdt": {
+            "min": 210,
+            "max": 650
+          },
+          "note": {
+            "en": "Teesta, Brahmaputra, and Jamalpur Express run directly from Dhaka.",
+            "bn": "তিস্তা, ব্রহ্মপুত্র ও জামালপুর এক্সপ্রেস ট্রেনে সরাসরি ৪ ঘণ্টায় যাওয়া যায়।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["jamalpur", "dhaka", "train", "dhaka to jamalpur"]
+    }
+  ],
+  "stays": [
+    {
+      "id": "stay-jamalpur-primary",
+      "districtSlug": "jamalpur",
+      "name": {
+        "en": "Lauchapra Hill Resort / Hotel Rony International",
+        "bn": "লাউচাপড়া রিসোর্ট / হোটেল রনি, জামালপুর"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Bakshiganj & Station Road",
+        "bn": "বকশীগঞ্জ ও স্টেশন রোড"
+      },
+      "priceBandBdt": {
+        "min": 1300,
+        "max": 4200
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["jamalpur", "lauchapra hill resort / hotel rony international"]
+    }
+  ],
+  "traditions": [
+    {
+      "slug": "jamalpur-living-tradition",
+      "districtSlug": "jamalpur",
+      "name": {
+        "en": "GI Jamalpur Nakshi Kantha",
+        "bn": "জামালপুরের জিআই নকশীকাঁথা"
+      },
+      "description": {
+        "en": "Bangladesh's premier GI-recognized Nakshi Kantha embroidery hub crafted by tens of thousands of women artisans.",
+        "bn": "জামালপুরের হাজার হাজার নারী কারিগরের হাতে বোনা দেশবিখ্যাত জিআই নকশীকাঁথা।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["jamalpur", "gi jamalpur nakshi kantha", "জামালপুরের জিআই নকশীকাঁথা"]
+    }
+  ],
+  "stories": [
+    {
+      "slug": "jamalpur-short-history",
+      "districtSlug": "jamalpur",
+      "title": {
+        "en": "Capital of Nakshi Kantha & Old Brahmaputra Plains",
+        "bn": "নকশীকাঁথার রাজধানী জামালপুর"
+      },
+      "summary": {
+        "en": "Where GI-certified hand embroidery sustains rural artistry.",
+        "bn": "জিআই স্বীকৃত নকশীকাঁথা ও মেলান্দহ গান্ধী আশ্রমের ইতিহাস।"
+      },
+      "body": {
+        "en": "Along the Old Brahmaputra, Jamalpur grew from a Mughal-era river outpost (Singhjani) into Bangladesh's foremost hub for GI-certified Nakshi Kantha needlecraft.",
+        "bn": "পুরাতন ব্রহ্মপুত্র তীরের জামালপুর আজ বাংলাদেশের নকশীকাঁথা শিল্পের প্রধান কেন্দ্র।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "jamalpur",
+        "jamalpur history",
+        "capital of nakshi kantha & old brahmaputra plains",
+        "নকশীকাঁথার রাজধানী জামালপুর"
+      ]
+    }
+  ]
 }

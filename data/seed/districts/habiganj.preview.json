@@ -47,9 +47,263 @@
     "updatedAt": "2026-12-15",
     "searchAliases": ["habiganj", "হবিগঞ্জ", "satchari", "rema kalenga"]
   },
-  "places": [],
-  "foods": [],
+  "places": [
+    {
+      "slug": "remakalenga-wildlife-sanctuary",
+      "districtSlug": "habiganj",
+      "name": {
+        "en": "Rema-Kalenga Wildlife Sanctuary & Satchari",
+        "bn": "রেমা-কালেঙ্গা অভয়ারণ্য ও সাতছড়ি"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 24.3749,
+        "lng": 91.4155
+      },
+      "story": {
+        "en": "Pristine mixed-evergreen hill forest near Chunarughat sheltering capped langurs, hornbills, and bamboo-grove trails.",
+        "bn": "চুনারুঘাটের কাছে প্রাকৃতিক শাল-সেগুন অরণ্য, বিরল বানর ও পাখির অভয়ারণ্য রেমা-কালেঙ্গা ও সাতছড়ি জাতীয় উদ্যান।"
+      },
+      "openingHours": {
+        "en": "06:30–17:00",
+        "bn": "সকাল ৬:৩০–বিকাল ৫:০০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/habiganj-hero.webp",
+          "alt": {
+            "en": "Rema-Kalenga Wildlife Sanctuary & Satchari",
+            "bn": "রেমা-কালেঙ্গা অভয়ারণ্য ও সাতছড়ি"
+          },
+          "credit": "Abdul Momin (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Satchari_National_Park,_Habiganj,_Sylhet.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "habiganj",
+        "remakalenga wildlife sanctuary",
+        "rema-kalenga wildlife sanctuary & satchari",
+        "রেমা-কালেঙ্গা অভয়ারণ্য ও সাতছড়ি"
+      ]
+    },
+    {
+      "slug": "bithangal-akhra-shankarpasha",
+      "districtSlug": "habiganj",
+      "name": {
+        "en": "Shankarpasha Shahi Mosque & Bithangal Akhra",
+        "bn": "শঙ্করপাশা শাহী মসজিদ ও বিথঙ্গল আখড়া"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 24.3889,
+        "lng": 91.4295
+      },
+      "story": {
+        "en": "15th-century terracotta-carved mosque of Sultan Alauddin Husain Shah alongside the 16th-century Vaishnava monastery in Baniyachong.",
+        "bn": "সুলতান আলাউদ্দিন হোসেন শাহের শঙ্করপাশা শাহী মসজিদ ও বানিয়াচংয়ের ঐতিহাসিক বিথঙ্গল আখড়া।"
+      },
+      "openingHours": {
+        "en": "08:00–17:00",
+        "bn": "সকাল ৮:০০–বিকাল ৫:০০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/habiganj-hero.webp",
+          "alt": {
+            "en": "Shankarpasha Shahi Mosque & Bithangal Akhra",
+            "bn": "শঙ্করপাশা শাহী মসজিদ ও বিথঙ্গল আখড়া"
+          },
+          "credit": "Abdul Momin (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Satchari_National_Park,_Habiganj,_Sylhet.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "habiganj",
+        "bithangal akhra shankarpasha",
+        "shankarpasha shahi mosque & bithangal akhra",
+        "শঙ্করপাশা শাহী মসজিদ ও বিথঙ্গল আখড়া"
+      ]
+    }
+  ],
+  "foods": [
+    {
+      "slug": "habiganj-satkora-tea-pineapple",
+      "districtSlug": "habiganj",
+      "name": {
+        "en": "Chunarughat Tea-Garden Cuisine & Satkora Beef",
+        "bn": "চুনারুঘাটের সাতকরা মাংস ও বাগানের চা"
+      },
+      "description": {
+        "en": "Tangy citrus satkora beef curry and fresh estate-grown orthodox tea.",
+        "bn": "সুগন্ধি সাতকরা দিয়ে গরুর মাংস ও হবিগঞ্জের চা-বাগানের খাঁটি চা।"
+      },
+      "priceRangeBdt": {
+        "min": 180,
+        "max": 420
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Habiganj Heritage Kitchen",
+            "bn": "হবিগঞ্জ ঐতিহ্যবাহী খাবার"
+          },
+          "area": {
+            "en": "Shaistaganj & Habiganj Town",
+            "bn": "শায়েস্তাগঞ্জ ও হবিগঞ্জ শহর"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/satkora-beef.webp",
+        "alt": {
+          "en": "Chunarughat Tea-Garden Cuisine & Satkora Beef",
+          "bn": "চুনারুঘাটের সাতকরা মাংস ও বাগানের চা"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "habiganj",
+        "habiganj satkora tea pineapple",
+        "chunarughat tea-garden cuisine & satkora beef",
+        "চুনারুঘাটের সাতকরা মাংস ও বাগানের চা"
+      ]
+    }
+  ],
   "products": [],
-  "routes": [],
-  "stays": []
+  "routes": [
+    {
+      "id": "dhaka-habiganj-train",
+      "districtSlug": "habiganj",
+      "origin": "dhaka",
+      "summaryMode": "train",
+      "easiestBadge": true,
+      "totalDistanceKm": 148,
+      "totalDurationMin": {
+        "min": 179,
+        "max": 241
+      },
+      "totalFareBdt": {
+        "min": 220,
+        "max": 720
+      },
+      "tips": {
+        "en": "Sylhet-bound Parabat, Jayantika, and Kalni Express stop at Shaistaganj.",
+        "bn": "সিলেটগামী আন্তঃনগর ট্রেনে শায়েস্তাগঞ্জ নেমে ২০ মিনিটে হবিগঞ্জ বা সাতছড়ি যাওয়া যায়।"
+      },
+      "legs": [
+        {
+          "mode": "train",
+          "fromHub": {
+            "en": "Kamalapur Railway Station, Dhaka",
+            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+          },
+          "toHub": {
+            "en": "Habiganj Sadar",
+            "bn": "হবিগঞ্জ সদর"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 179,
+            "max": 241
+          },
+          "fareBdt": {
+            "min": 220,
+            "max": 720
+          },
+          "note": {
+            "en": "Sylhet-bound Parabat, Jayantika, and Kalni Express stop at Shaistaganj.",
+            "bn": "সিলেটগামী আন্তঃনগর ট্রেনে শায়েস্তাগঞ্জ নেমে ২০ মিনিটে হবিগঞ্জ বা সাতছড়ি যাওয়া যায়।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["habiganj", "dhaka", "train", "dhaka to habiganj"]
+    }
+  ],
+  "stays": [
+    {
+      "id": "stay-habiganj-primary",
+      "districtSlug": "habiganj",
+      "name": {
+        "en": "The Palace Luxury Resort / Hotel Amad",
+        "bn": "দ্য প্যালেস লাক্সারি রিসোর্ট / হবিগঞ্জ"
+      },
+      "tier": "luxury",
+      "area": {
+        "en": "Bahubal & Shaistaganj",
+        "bn": "বাহুবল ও শায়েস্তাগঞ্জ"
+      },
+      "priceBandBdt": {
+        "min": 2200,
+        "max": 22000
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["habiganj", "the palace luxury resort / hotel amad"]
+    }
+  ],
+  "traditions": [
+    {
+      "slug": "habiganj-living-tradition",
+      "districtSlug": "habiganj",
+      "name": {
+        "en": "Baniyachong Nauka Baich & Tripuri Dance",
+        "bn": "বানিয়াচংয়ের নৌকা বাইচ ও টিপরা নৃত্য"
+      },
+      "description": {
+        "en": "Vibrant monsoon boat races in the world's largest village Baniyachong and indigenous forest festivals.",
+        "bn": "বৃহত্তম গ্রাম বানিয়াচংয়ের বর্ষার নৌকা বাইচ এবং চা-বাগানের লোকনৃত্য।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "habiganj",
+        "baniyachong nauka baich & tripuri dance",
+        "বানিয়াচংয়ের নৌকা বাইচ ও টিপরা নৃত্য"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "slug": "habiganj-short-history",
+      "districtSlug": "habiganj",
+      "title": {
+        "en": "Baniyachong & Sultanate Mosques of Sylhet's Gateway",
+        "bn": "বানিয়াচং ও সুলতানি শঙ্করপাশার ইতিহাস"
+      },
+      "summary": {
+        "en": "Gateway to Sylhet's tea hills and ancient haor kingdoms.",
+        "bn": "বৃহত্তম গ্রাম বানিয়াচং ও সুলতানি স্থাপত্যের হবিগঞ্জ।"
+      },
+      "body": {
+        "en": "Home to Baniyachong—historically cited as one of the world's largest villages—and the 1493–1519 Shankarpasha Mosque, Habiganj links the Sylhet hills to the central haor basin.",
+        "bn": "ঐতিহাসিক বানিয়াচং গ্রাম এবং সুলতানি আমলের শঙ্করপাশা মসজিদ হবিগঞ্জের প্রাচীন সমৃদ্ধির পরিচায়ক।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "habiganj",
+        "habiganj history",
+        "baniyachong & sultanate mosques of sylhet's gateway",
+        "বানিয়াচং ও সুলতানি শঙ্করপাশার ইতিহাস"
+      ]
+    }
+  ]
 }

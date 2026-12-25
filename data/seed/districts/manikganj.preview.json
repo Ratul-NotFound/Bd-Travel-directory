@@ -47,9 +47,259 @@
     "updatedAt": "2026-12-15",
     "searchAliases": ["manikganj", "মানিকগঞ্জ", "baliati", "hazari gur"]
   },
-  "places": [],
-  "foods": [],
+  "places": [
+    {
+      "slug": "baliati-palace-manikganj",
+      "districtSlug": "manikganj",
+      "name": {
+        "en": "Baliati Palace (Zamindar Bari)",
+        "bn": "বালিয়াটি জমিদার বাড়ি"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 23.8617,
+        "lng": 90.0003
+      },
+      "story": {
+        "en": "Grand 19th-century Corinthian-columned palace complex in Saturia with seven surviving buildings, lion gates, and a tranquil back pond.",
+        "bn": "সাটুরিয়ায় অবস্থিত উনিশ শতকের বিশাল করিন্থিয়ান স্তম্ভযুক্ত বালিয়াটি রাজপ্রাসাদ, সিংহদুয়ার ও দিঘি।"
+      },
+      "openingHours": {
+        "en": "10:00–17:00 (Closed Sun)",
+        "bn": "সকাল ১০:০০–বিকাল ৫:০০ (রবিবার বন্ধ)"
+      },
+      "bestMonths": [11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/manikganj-hero.webp",
+          "alt": {
+            "en": "Baliati Palace (Zamindar Bari)",
+            "bn": "বালিয়াটি জমিদার বাড়ি"
+          },
+          "credit": "Touhid.Sajib (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Baliati_Palace.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "manikganj",
+        "baliati palace manikganj",
+        "baliati palace (zamindar bari)",
+        "বালিয়াটি জমিদার বাড়ি"
+      ]
+    },
+    {
+      "slug": "teota-zamindar-bari-aricha",
+      "districtSlug": "manikganj",
+      "name": {
+        "en": "Teota Zamindar Bari & Jamuna Ghat",
+        "bn": "তেওতা জমিদার বাড়ি ও আরিচা ঘাট"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 23.8757,
+        "lng": 90.0143
+      },
+      "story": {
+        "en": "Historic 18th-century estate in Shivalaya beside the mighty Jamuna, where Kazi Nazrul Islam met Pramila Devi.",
+        "bn": "যমুনার তীরে শিবালয়ের তেওতা জমিদার বাড়ি—যেখানে কবি নজরুল ও প্রমীলা দেবীর স্মৃতি জড়িয়ে আছে।"
+      },
+      "openingHours": {
+        "en": "08:00–17:00",
+        "bn": "সকাল ৮:০০–বিকাল ৫:০০"
+      },
+      "bestMonths": [11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/manikganj-hero.webp",
+          "alt": {
+            "en": "Teota Zamindar Bari & Jamuna Ghat",
+            "bn": "তেওতা জমিদার বাড়ি ও আরিচা ঘাট"
+          },
+          "credit": "Touhid.Sajib (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Baliati_Palace.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "manikganj",
+        "teota zamindar bari aricha",
+        "teota zamindar bari & jamuna ghat",
+        "তেওতা জমিদার বাড়ি ও আরিচা ঘাট"
+      ]
+    }
+  ],
+  "foods": [
+    {
+      "slug": "manikganj-hazariguri-patali",
+      "districtSlug": "manikganj",
+      "name": {
+        "en": "Jhitka Hazari Gur (White Date Jaggery)",
+        "bn": "ঝিটকার হাজারি গুড়"
+      },
+      "description": {
+        "en": "Rare snow-white, melt-in-the-mouth Hazari jaggery crafted exclusively in Jhitka, Harirampur.",
+        "bn": "হরিরামপুরের ঝিটকার বিশ্বখ্যাত সাদা ও সুগন্ধি হাজারি খেজুর গুড়।"
+      },
+      "priceRangeBdt": {
+        "min": 450,
+        "max": 1200
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Manikganj Heritage Kitchen",
+            "bn": "মানিকগঞ্জ ঐতিহ্যবাহী খাবার"
+          },
+          "area": {
+            "en": "Jhitka Bazaar & Manikganj Bus Stand",
+            "bn": "ঝিটকা বাজার ও মানিকগঞ্জ"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/naogaon-pera-sondesh.webp",
+        "alt": {
+          "en": "Jhitka Hazari Gur (White Date Jaggery)",
+          "bn": "ঝিটকার হাজারি গুড়"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "manikganj",
+        "manikganj hazariguri patali",
+        "jhitka hazari gur (white date jaggery)",
+        "ঝিটকার হাজারি গুড়"
+      ]
+    }
+  ],
   "products": [],
-  "routes": [],
-  "stays": []
+  "routes": [
+    {
+      "id": "dhaka-manikganj-bus",
+      "districtSlug": "manikganj",
+      "origin": "dhaka",
+      "summaryMode": "bus",
+      "easiestBadge": true,
+      "totalDistanceKm": 62,
+      "totalDurationMin": {
+        "min": 94,
+        "max": 126
+      },
+      "totalFareBdt": {
+        "min": 130,
+        "max": 220
+      },
+      "tips": {
+        "en": "Frequent buses from Gabtoli reach Manikganj and Saturia in under 2 hours.",
+        "bn": "গাবতলী থেকে ২ ঘণ্টার কম সময়ে মানিকগঞ্জ ও সাটুরিয়া পৌঁছানো যায়।"
+      },
+      "legs": [
+        {
+          "mode": "bus",
+          "fromHub": {
+            "en": "Gabtoli Bus Terminal, Dhaka",
+            "bn": "গাবতলী বাস টার্মিনাল, ঢাকা"
+          },
+          "toHub": {
+            "en": "Manikganj Sadar",
+            "bn": "মানিকগঞ্জ সদর"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 94,
+            "max": 126
+          },
+          "fareBdt": {
+            "min": 130,
+            "max": 220
+          },
+          "note": {
+            "en": "Frequent buses from Gabtoli reach Manikganj and Saturia in under 2 hours.",
+            "bn": "গাবতলী থেকে ২ ঘণ্টার কম সময়ে মানিকগঞ্জ ও সাটুরিয়া পৌঁছানো যায়।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["manikganj", "dhaka", "bus", "dhaka to manikganj"]
+    }
+  ],
+  "stays": [
+    {
+      "id": "stay-manikganj-primary",
+      "districtSlug": "manikganj",
+      "name": {
+        "en": "Resort Riviera / Manikganj Town Hotels",
+        "bn": "রিসোর্ট রিভিয়েরা / মানিকগঞ্জ"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Saturia & Manikganj Sadar",
+        "bn": "সাটুরিয়া ও মানিকগঞ্জ সদর"
+      },
+      "priceBandBdt": {
+        "min": 1500,
+        "max": 4500
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["manikganj", "resort riviera / manikganj town hotels"]
+    }
+  ],
+  "traditions": [
+    {
+      "slug": "manikganj-living-tradition",
+      "districtSlug": "manikganj",
+      "name": {
+        "en": "Hazari Gur Craft & Baul Akhra",
+        "bn": "হাজারি গুড় শিল্প ও বাউল আখড়া"
+      },
+      "description": {
+        "en": "Generational jaggery artisans in Jhitka preserve a secret winter boiling technique passed down for centuries.",
+        "bn": "ঝিটকার গাছিদের বংশপরম্পরায় সংরক্ষিত হাজারি গুড় তৈরির ঐতিহ্য।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["manikganj", "hazari gur craft & baul akhra", "হাজারি গুড় শিল্প ও বাউল আখড়া"]
+    }
+  ],
+  "stories": [
+    {
+      "slug": "manikganj-short-history",
+      "districtSlug": "manikganj",
+      "title": {
+        "en": "Baliati Merchant Princes & Nazrul's Teota",
+        "bn": "বালিয়াটির বণিক জমিদার ও নজরুলের তেওতা"
+      },
+      "summary": {
+        "en": "Salt merchants who built one of Bengal's grandest neoclassical palaces.",
+        "bn": "লবণ ব্যবসায়ী জমিদারদের প্রাসাদ ও নজরুলের স্মৃতি।"
+      },
+      "body": {
+        "en": "Founded by wealthy salt merchant Gobinda Ram Saha, Baliati Palace stands as an architectural landmark of 19th-century Bengal, while Teota preserves poet Nazrul's personal history.",
+        "bn": "উনিশ শতকের বণিক জমিদার গোবিন্দ রাম সাহার নির্মিত বালিয়াটি প্রাসাদ ও তেওতা মানিকগঞ্জের সমৃদ্ধ অতীতের প্রতীক।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "manikganj",
+        "manikganj history",
+        "baliati merchant princes & nazrul's teota",
+        "বালিয়াটির বণিক জমিদার ও নজরুলের তেওতা"
+      ]
+    }
+  ]
 }

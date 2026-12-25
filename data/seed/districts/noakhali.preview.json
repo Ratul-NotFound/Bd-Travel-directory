@@ -47,9 +47,263 @@
     "updatedAt": "2026-12-15",
     "searchAliases": ["noakhali", "নোয়াখালী", "nijhum dwip", "hatiya", "bajra"]
   },
-  "places": [],
-  "foods": [],
+  "places": [
+    {
+      "slug": "nijhum-dwip-national-park",
+      "districtSlug": "noakhali",
+      "name": {
+        "en": "Nijhum Dwip National Park",
+        "bn": "নিঝুম দ্বীপ জাতীয় উদ্যান"
+      },
+      "category": "island",
+      "coordinates": {
+        "lat": 22.8696,
+        "lng": 91.0994
+      },
+      "story": {
+        "en": "Remote mangrove island at the mouth of the Meghna estuary famous for spotted deer herds, migratory shorebirds, and wild beaches.",
+        "bn": "মেঘনা মোহনায় অবস্থিত চিত্রা হরিণ, কেওড়া বন ও অতিথি পাখির স্বর্গরাজ্য নিঝুম দ্বীপ।"
+      },
+      "openingHours": {
+        "en": "Best Nov–Mar",
+        "bn": "ভ্রমণের সেরা সময় নভেম্বর–মার্চ"
+      },
+      "bestMonths": [11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/noakhali-hero.webp",
+          "alt": {
+            "en": "Nijhum Dwip National Park",
+            "bn": "নিঝুম দ্বীপ জাতীয় উদ্যান"
+          },
+          "credit": "Md Saiful Islam Khan (Aopu) (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nijhum_Dwip.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "noakhali",
+        "nijhum dwip national park",
+        "nijhum dwip national park",
+        "নিঝুম দ্বীপ জাতীয় উদ্যান"
+      ]
+    },
+    {
+      "slug": "gandhi-ashram-bajra-shahi-mosque",
+      "districtSlug": "noakhali",
+      "name": {
+        "en": "Bajra Shahi Mosque & Gandhi Ashram",
+        "bn": "বজরা শাহী মসজিদ ও গান্ধী আশ্রম"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 22.8836,
+        "lng": 91.1134
+      },
+      "story": {
+        "en": "1741 Mughal mosque in Sonaimuri modeled on Delhi's Jama Masjid alongside Mahatma Gandhi's 1946 peace mission ashram in Jayag.",
+        "bn": "সোনাইমুড়ীর ১৭৪১ সালের মুঘল বজরা শাহী মসজিদ এবং জয়াগের ঐতিহাসিক গান্ধী আশ্রম।"
+      },
+      "openingHours": {
+        "en": "09:00–17:00",
+        "bn": "সকাল ৯:০০–বিকাল ৫:০০"
+      },
+      "bestMonths": [11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/noakhali-hero.webp",
+          "alt": {
+            "en": "Bajra Shahi Mosque & Gandhi Ashram",
+            "bn": "বজরা শাহী মসজিদ ও গান্ধী আশ্রম"
+          },
+          "credit": "Md Saiful Islam Khan (Aopu) (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nijhum_Dwip.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "noakhali",
+        "gandhi ashram bajra shahi mosque",
+        "bajra shahi mosque & gandhi ashram",
+        "বজরা শাহী মসজিদ ও গান্ধী আশ্রম"
+      ]
+    }
+  ],
+  "foods": [
+    {
+      "slug": "noakhali-narikel-naru-duck",
+      "districtSlug": "noakhali",
+      "name": {
+        "en": "Noakhali Coconut Duck Curry & Mahish Curd",
+        "bn": "নারিকেল দুধে হাঁসের মাংস ও মহিষের দই"
+      },
+      "description": {
+        "en": "Slow-braised duck curry simmered in fresh coconut milk and spices, finished with Hatiya buffalo curd.",
+        "bn": "তাজা নারিকেলের দুধে রান্না করা হাঁসের মাংস ও হাতিয়ার মহিষের দই।"
+      },
+      "priceRangeBdt": {
+        "min": 200,
+        "max": 450
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Noakhali Heritage Kitchen",
+            "bn": "নোয়াখালী ঐতিহ্যবাহী খাবার"
+          },
+          "area": {
+            "en": "Maijdee Court & Chowmuhani",
+            "bn": "মাইজদী কোর্ট ও চৌমুহনী"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/barind-duck-curry.webp",
+        "alt": {
+          "en": "Noakhali Coconut Duck Curry & Mahish Curd",
+          "bn": "নারিকেল দুধে হাঁসের মাংস ও মহিষের দই"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "noakhali",
+        "noakhali narikel naru duck",
+        "noakhali coconut duck curry & mahish curd",
+        "নারিকেল দুধে হাঁসের মাংস ও মহিষের দই"
+      ]
+    }
+  ],
   "products": [],
-  "routes": [],
-  "stays": []
+  "routes": [
+    {
+      "id": "dhaka-noakhali-train",
+      "districtSlug": "noakhali",
+      "origin": "dhaka",
+      "summaryMode": "train",
+      "easiestBadge": true,
+      "totalDistanceKm": 158,
+      "totalDurationMin": {
+        "min": 230,
+        "max": 311
+      },
+      "totalFareBdt": {
+        "min": 250,
+        "max": 700
+      },
+      "tips": {
+        "en": "Upakul Express train goes to Maijdee; Sadarghat launches go overnight to Hatiya for Nijhum Dwip.",
+        "bn": "উপকূল এক্সপ্রেসে মাইজদী এবং সদরঘাট থেকে লঞ্চে হাতিয়া হয়ে নিঝুম দ্বীপ যাওয়া যায়।"
+      },
+      "legs": [
+        {
+          "mode": "train",
+          "fromHub": {
+            "en": "Kamalapur / Sadarghat, Dhaka",
+            "bn": "কমলাপুর / সদরঘাট, ঢাকা"
+          },
+          "toHub": {
+            "en": "Noakhali Sadar",
+            "bn": "নোয়াখালী সদর"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 230,
+            "max": 311
+          },
+          "fareBdt": {
+            "min": 250,
+            "max": 700
+          },
+          "note": {
+            "en": "Upakul Express train goes to Maijdee; Sadarghat launches go overnight to Hatiya for Nijhum Dwip.",
+            "bn": "উপকূল এক্সপ্রেসে মাইজদী এবং সদরঘাট থেকে লঞ্চে হাতিয়া হয়ে নিঝুম দ্বীপ যাওয়া যায়।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["noakhali", "dhaka", "train", "dhaka to noakhali"]
+    }
+  ],
+  "stays": [
+    {
+      "id": "stay-noakhali-primary",
+      "districtSlug": "noakhali",
+      "name": {
+        "en": "Nijhum Resort / Hotel Pubali Maijdee",
+        "bn": "নিঝুম রিসোর্ট / হোটেল পুবালী মাইজদী"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Maijdee & Nijhum Dwip",
+        "bn": "মাইজদী ও নিঝুম দ্বীপ"
+      },
+      "priceBandBdt": {
+        "min": 1500,
+        "max": 4500
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["noakhali", "nijhum resort / hotel pubali maijdee"]
+    }
+  ],
+  "traditions": [
+    {
+      "slug": "noakhali-living-tradition",
+      "districtSlug": "noakhali",
+      "name": {
+        "en": "Noakhali Kholapitha & Estuary Folklore",
+        "bn": "খোলাজা পিঠা ও উপকূলীয় লোকসংস্কৃতি"
+      },
+      "description": {
+        "en": "Lacy clay-griddle kholapitha pancakes paired with duck curry at coastal festivals.",
+        "bn": "মাটির খোলায় ভাজা জালি পিঠা (খোলাজা পিঠা) ও হাঁসের মাংসের ঐতিহ্যবাহী উৎসব।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "noakhali",
+        "noakhali kholapitha & estuary folklore",
+        "খোলাজা পিঠা ও উপকূলীয় লোকসংস্কৃতি"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "slug": "noakhali-short-history",
+      "districtSlug": "noakhali",
+      "title": {
+        "en": "From Ancient Bhulua Kingdom to Nijhum Dwip",
+        "bn": "প্রাচীন ভুলুয়া রাজ্য থেকে নিঝুম দ্বীপ"
+      },
+      "summary": {
+        "en": "An ever-shifting deltaic frontier of saints, mosques, and new islands.",
+        "bn": "ভুলুয়া পরগনা ও বঙ্গোপসাগরের বুকে জেগে ওঠা নতুন দ্বীপের ইতিহাস।"
+      },
+      "body": {
+        "en": "Historically known as Bhulua, Noakhali weathered shifting river channels and cyclones to form fertile coastal plains and newly emerged islands like Nijhum Dwip.",
+        "bn": "প্রাচীন ভুলুয়া রাজ্য থেকে আজকের নোয়াখালী ও নিঝুম দ্বীপ—নদীভাঙন ও পলি জমে গড়ে ওঠা এক সংগ্রামী উপকূলীয় জনপদ।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "noakhali",
+        "noakhali history",
+        "from ancient bhulua kingdom to nijhum dwip",
+        "প্রাচীন ভুলুয়া রাজ্য থেকে নিঝুম দ্বীপ"
+      ]
+    }
+  ]
 }

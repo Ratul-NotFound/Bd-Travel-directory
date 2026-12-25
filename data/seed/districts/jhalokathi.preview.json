@@ -47,9 +47,263 @@
     "updatedAt": "2026-12-15",
     "searchAliases": ["jhalokathi", "ঝালকাঠি", "bhimruli", "guava market"]
   },
-  "places": [],
-  "foods": [],
+  "places": [
+    {
+      "slug": "bhimruli-floating-guava-market",
+      "districtSlug": "jhalokathi",
+      "name": {
+        "en": "Bhimruli Floating Guava Market",
+        "bn": "ভিমরুলি ভাসমান পেয়ারা বাজার"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 22.6406,
+        "lng": 90.1987
+      },
+      "story": {
+        "en": "Vibrant monsoon canal market where hundreds of wooden dinghies piled with ripe guavas gather at dawn.",
+        "bn": "বর্ষায় শত শত নৌকায় সতেজ পেয়ারা নিয়ে ভিমরুলি খালের মোহনায় জমে ওঠা ঐতিহ্যবাহী ভাসমান বাজার।"
+      },
+      "openingHours": {
+        "en": "06:30–12:00 (Jul–Sep peak)",
+        "bn": "সকাল ৬:৩০–দুপুর ১২:০০ (জুলাই–সেপ্টেম্বর)"
+      },
+      "bestMonths": [7, 8, 9, 11, 12, 1],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/jhalokathi-hero.webp",
+          "alt": {
+            "en": "Bhimruli Floating Guava Market",
+            "bn": "ভিমরুলি ভাসমান পেয়ারা বাজার"
+          },
+          "credit": "Lonely Explorer (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bhimruli_Floating_Guava_Market,_Jhalokathi_(2).jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "jhalokathi",
+        "bhimruli floating guava market",
+        "bhimruli floating guava market",
+        "ভিমরুলি ভাসমান পেয়ারা বাজার"
+      ]
+    },
+    {
+      "slug": "kirtipasha-zamindar-bari-sujabad",
+      "districtSlug": "jhalokathi",
+      "name": {
+        "en": "Kirtipasha Zamindar Bari & Galua Paka Mosque",
+        "bn": "কীর্তিপাশা জমিদার বাড়ি ও গালুয়া পাকা মসজিদ"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 22.6546,
+        "lng": 90.2127
+      },
+      "story": {
+        "en": "Banyan-draped 19th-century manor ruins in Kirtipasha alongside the 1716 Galua Paka Mosque in Rajapur.",
+        "bn": "বটবৃক্ষে আচ্ছাদিত কীর্তিপাশা জমিদার বাড়ি ও রাজাপুরের ১৭১৬ সালের গালুয়া পাকা মসজিদ।"
+      },
+      "openingHours": {
+        "en": "08:00–17:00",
+        "bn": "সকাল ৮:০০–বিকাল ৫:০০"
+      },
+      "bestMonths": [7, 8, 9, 11, 12, 1],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/jhalokathi-hero.webp",
+          "alt": {
+            "en": "Kirtipasha Zamindar Bari & Galua Paka Mosque",
+            "bn": "কীর্তিপাশা জমিদার বাড়ি ও গালুয়া পাকা মসজিদ"
+          },
+          "credit": "Lonely Explorer (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bhimruli_Floating_Guava_Market,_Jhalokathi_(2).jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "jhalokathi",
+        "kirtipasha zamindar bari sujabad",
+        "kirtipasha zamindar bari & galua paka mosque",
+        "কীর্তিপাশা জমিদার বাড়ি ও গালুয়া পাকা মসজিদ"
+      ]
+    }
+  ],
+  "foods": [
+    {
+      "slug": "jhalokathi-guava-amra-shitalpati",
+      "districtSlug": "jhalokathi",
+      "name": {
+        "en": "Bhimruli Guava, Hog-Plum & Chhena",
+        "bn": "ভিমরুলির পেয়ারা, আমড়া ও ছানার সন্দেশ"
+      },
+      "description": {
+        "en": "Crisp orchard-fresh guavas and tangy hog-plum (amra) spiced with mustard-chili salt on canal boats.",
+        "bn": "নৌকায় বসেই খাওয়া ভিমরুলির টাটকা পেয়ারা ও কাসুন্দি-মরিচ মাখানো আমড়া।"
+      },
+      "priceRangeBdt": {
+        "min": 60,
+        "max": 220
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Jhalokathi Heritage Kitchen",
+            "bn": "ঝালকাঠি ঐতিহ্যবাহী খাবার"
+          },
+          "area": {
+            "en": "Bhimruli & Nalchity",
+            "bn": "ভিমরুলি ও নলছিটি"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/barishal-amra-guava-snacks.webp",
+        "alt": {
+          "en": "Bhimruli Guava, Hog-Plum & Chhena",
+          "bn": "ভিমরুলির পেয়ারা, আমড়া ও ছানার সন্দেশ"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "jhalokathi",
+        "jhalokathi guava amra shitalpati",
+        "bhimruli guava, hog-plum & chhena",
+        "ভিমরুলির পেয়ারা, আমড়া ও ছানার সন্দেশ"
+      ]
+    }
+  ],
   "products": [],
-  "routes": [],
-  "stays": []
+  "routes": [
+    {
+      "id": "dhaka-jhalokathi-bus",
+      "districtSlug": "jhalokathi",
+      "origin": "dhaka",
+      "summaryMode": "bus",
+      "easiestBadge": true,
+      "totalDistanceKm": 196,
+      "totalDurationMin": {
+        "min": 230,
+        "max": 311
+      },
+      "totalFareBdt": {
+        "min": 550,
+        "max": 900
+      },
+      "tips": {
+        "en": "Padma Bridge buses reach Jhalokathi via Barishal in ~4.5 hours; overnight launches also serve the town.",
+        "bn": "পদ্মা সেতু দিয়ে বরিশাল হয়ে সাড়ে ৪ ঘণ্টায় বাসে বা সদরঘাট থেকে লঞ্চে যাওয়া যায়।"
+      },
+      "legs": [
+        {
+          "mode": "bus",
+          "fromHub": {
+            "en": "Gabtoli / Sadarghat, Dhaka",
+            "bn": "গাবতলী / সদরঘাট, ঢাকা"
+          },
+          "toHub": {
+            "en": "Jhalokathi Sadar",
+            "bn": "ঝালকাঠি সদর"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 230,
+            "max": 311
+          },
+          "fareBdt": {
+            "min": 550,
+            "max": 900
+          },
+          "note": {
+            "en": "Padma Bridge buses reach Jhalokathi via Barishal in ~4.5 hours; overnight launches also serve the town.",
+            "bn": "পদ্মা সেতু দিয়ে বরিশাল হয়ে সাড়ে ৪ ঘণ্টায় বাসে বা সদরঘাট থেকে লঞ্চে যাওয়া যায়।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["jhalokathi", "dhaka", "bus", "dhaka to jhalokathi"]
+    }
+  ],
+  "stays": [
+    {
+      "id": "stay-jhalokathi-primary",
+      "districtSlug": "jhalokathi",
+      "name": {
+        "en": "Hotel Dhanshiri / Stay in Barishal City",
+        "bn": "হোটেল ধানসিঁড়ি, ঝালকাঠি"
+      },
+      "tier": "budget",
+      "area": {
+        "en": "Kalibari Road, Jhalokathi",
+        "bn": "কালীবাড়ি রোড, ঝালকাঠি"
+      },
+      "priceBandBdt": {
+        "min": 1000,
+        "max": 2600
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["jhalokathi", "hotel dhanshiri / stay in barishal city"]
+    }
+  ],
+  "traditions": [
+    {
+      "slug": "jhalokathi-living-tradition",
+      "districtSlug": "jhalokathi",
+      "name": {
+        "en": "Jhalokathi Shital Pati & Dinghy Boat Building",
+        "bn": "ঝালকাঠির শীতলপাটি ও ডিঙি নৌকা"
+      },
+      "description": {
+        "en": "Renowned cooling cane-mat weaving in Rajapur and traditional wooden boat yards in Gabkhan.",
+        "bn": "রাজাপুরের বিশ্বখ্যাত শীতলপাটি ও গাবখান চ্যানেলের কাঠের নৌকা শিল্প।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "jhalokathi",
+        "jhalokathi shital pati & dinghy boat building",
+        "ঝালকাঠির শীতলপাটি ও ডিঙি নৌকা"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "slug": "jhalokathi-short-history",
+      "districtSlug": "jhalokathi",
+      "title": {
+        "en": "Dhanshiri River & Bengal's Floating Orchards",
+        "bn": "ধানসিঁড়ি নদী ও ভাসমান পেয়ারা বাগানের ইতিহাস"
+      },
+      "summary": {
+        "en": "Immortalized by Jibanananda Das's poem 'Abar Ashibo Phire'.",
+        "bn": "জীবনানন্দ দাশের 'আবার আসিব ফিরে' কবিতার ধানসিঁড়ি নদী।"
+      },
+      "body": {
+        "en": "Along the poetic Dhanshiri and Gabkhan channels, Jhalokathi's canal farmers developed raised orchard beds (kandi) two centuries ago, creating South Asia's iconic floating guava markets.",
+        "bn": "জীবনানন্দ দাশের স্মৃতিবিজড়িত ধানসিঁড়ি নদী ও কন্দি পদ্ধতিতে চাষকৃত শতবর্ষী পেয়ারা বাগান ঝালকাঠিকে অনন্য করেছে।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "jhalokathi",
+        "jhalokathi history",
+        "dhanshiri river & bengal's floating orchards",
+        "ধানসিঁড়ি নদী ও ভাসমান পেয়ারা বাগানের ইতিহাস"
+      ]
+    }
+  ]
 }

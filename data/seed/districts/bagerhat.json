@@ -597,5 +597,31 @@
       "updatedAt": "2026-12-25",
       "searchAliases": ["terracotta", "sultanate", "chala roof", "টেরাকোটা", "সুলতানি স্থাপত্য"]
     }
+  ],
+  "stories": [
+    {
+      "slug": "khalifatabad-mint-town-history",
+      "districtSlug": "bagerhat",
+      "title": {
+        "en": "Khalifatabad: Lost Mint City of the Mangroves",
+        "bn": "খলিফাতাবাদ: সুন্দরবনের তীরে হারানো টাঁকশাল নগরী"
+      },
+      "summary": {
+        "en": "How Ulugh Khan Jahan Ali engineered a 15th-century brick city out of saline tidal swamps.",
+        "bn": "পঞ্চদশ শতকে উলুঘ খান জাহান আলী কীভাবে লবণাক্ত জলাভূমির বুকে ইটের তৈরি খলিফাতাবাদ নগরী গড়ে তুলেছিলেন।"
+      },
+      "body": {
+        "en": "In the mid-15th century, saint-commander Ulugh Khan Jahan Ali cleared dense Sundarbans jungle to establish Khalifatabad—a planned Bengal Sultanate mint town with brick roads, bridges, mosques, and 360 sweet-water reservoirs. Its surviving Shat Gombuj Masjid and terracotta monuments earned UNESCO World Heritage status in 1985.",
+        "bn": "পঞ্চদশ শতকের মাঝামাঝি উলুঘ খান জাহান আলী সুন্দরবনের জঙ্গল পরিষ্কার করে ইটের রাস্তা, পুল, মসজিদ ও ৩৬০টি মিঠাপানির দিঘিসহ পরিকল্পিত সুলতানি টাঁকশাল নগরী খলিফাতাবাদ প্রতিষ্ঠা করেন। ষাটগম্বুজ মসজিদসহ এর স্থাপত্য ১৯৮৫ সালে ইউনেস্কো বিশ্ব ঐতিহ্যের স্বীকৃতি পায়।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "khalifatabad",
+        "khan jahan ali",
+        "bagerhat history",
+        "খলিফাতাবাদ",
+        "বাগেরহাটের ইতিহাস"
+      ]
+    }
   ]
 }

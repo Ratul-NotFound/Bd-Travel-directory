@@ -47,9 +47,263 @@
     "updatedAt": "2026-12-15",
     "searchAliases": ["joypurhat", "জয়পুরহাট", "nandail"]
   },
-  "places": [],
-  "foods": [],
+  "places": [
+    {
+      "slug": "nandail-dighi-barashibala",
+      "districtSlug": "joypurhat",
+      "name": {
+        "en": "Nandail Dighi & Barashivalaya Mandir",
+        "bn": "নন্দাইল দিঘি ও বারোশিবালয় মন্দির"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 25.0968,
+        "lng": 89.0227
+      },
+      "story": {
+        "en": "Peaceful medieval 59-acre lake in Kalai alongside the twelve-shrine cluster of Barashivalaya.",
+        "bn": "কালাইয়ের বিশাল নন্দাইল দিঘি ও বারোটি শিবমন্দিরের সমন্বয়ে গঠিত বারোশিবালয়।"
+      },
+      "openingHours": {
+        "en": "07:00–17:30",
+        "bn": "সকাল ৭:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/joypurhat-hero.webp",
+          "alt": {
+            "en": "Nandail Dighi & Barashivalaya Mandir",
+            "bn": "নন্দাইল দিঘি ও বারোশিবালয় মন্দির"
+          },
+          "credit": "Md. Nabial Haramian (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Green_City_of_Bangladesh.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "joypurhat",
+        "nandail dighi barashibala",
+        "nandail dighi & barashivalaya mandir",
+        "নন্দাইল দিঘি ও বারোশিবালয় মন্দির"
+      ]
+    },
+    {
+      "slug": "panchbibi-lakhma-zamindar-bari",
+      "districtSlug": "joypurhat",
+      "name": {
+        "en": "Lakhma Zamindar Bari & Hindakasba Shahi Mosque",
+        "bn": "লখমা জমিদার বাড়ি ও হিন্দা কসবা মসজিদ"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 25.1108,
+        "lng": 89.0367
+      },
+      "story": {
+        "en": "Mosaic-decorated Hinda-Kasba Shahi Mosque in Khetlal and historic Lakhma estate near Panchbibi.",
+        "bn": "ক্ষেতলালের রঙিন মোজাইক নকশার হিন্দা কসবা শাহী মসজিদ ও পাঁচবিবির লখমা জমিদার বাড়ি।"
+      },
+      "openingHours": {
+        "en": "08:00–17:00",
+        "bn": "সকাল ৮:০০–বিকাল ৫:০০"
+      },
+      "bestMonths": [11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/joypurhat-hero.webp",
+          "alt": {
+            "en": "Lakhma Zamindar Bari & Hindakasba Shahi Mosque",
+            "bn": "লখমা জমিদার বাড়ি ও হিন্দা কসবা মসজিদ"
+          },
+          "credit": "Md. Nabial Haramian (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Green_City_of_Bangladesh.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "joypurhat",
+        "panchbibi lakhma zamindar bari",
+        "lakhma zamindar bari & hindakasba shahi mosque",
+        "লখমা জমিদার বাড়ি ও হিন্দা কসবা মসজিদ"
+      ]
+    }
+  ],
+  "foods": [
+    {
+      "slug": "joypurhat-curd-kataribhog",
+      "districtSlug": "joypurhat",
+      "name": {
+        "en": "Barind Curd & Panchbibi Rice Dishes",
+        "bn": "জয়পুরহাটের দই ও বরেন্দ্রর খাবার"
+      },
+      "description": {
+        "en": "Rich clay-pot sweet yogurt and fragrant Barind rice with spicy village duck curry.",
+        "bn": "মাটির হাঁড়ির ঘন দই এবং বরেন্দ্র অঞ্চলের সুগন্ধি চালের সাথে হাঁসের মাংস।"
+      },
+      "priceRangeBdt": {
+        "min": 150,
+        "max": 350
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Joypurhat Heritage Kitchen",
+            "bn": "জয়পুরহাট ঐতিহ্যবাহী খাবার"
+          },
+          "area": {
+            "en": "Panchur Mor & Panchbibi",
+            "bn": "পাঁচুর মোড় ও পাঁচবিবি"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/bogurar-doi-gi.webp",
+        "alt": {
+          "en": "Barind Curd & Panchbibi Rice Dishes",
+          "bn": "জয়পুরহাটের দই ও বরেন্দ্রর খাবার"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "joypurhat",
+        "joypurhat curd kataribhog",
+        "barind curd & panchbibi rice dishes",
+        "জয়পুরহাটের দই ও বরেন্দ্রর খাবার"
+      ]
+    }
+  ],
   "products": [],
-  "routes": [],
-  "stays": []
+  "routes": [
+    {
+      "id": "dhaka-joypurhat-train",
+      "districtSlug": "joypurhat",
+      "origin": "dhaka",
+      "summaryMode": "train",
+      "easiestBadge": true,
+      "totalDistanceKm": 242,
+      "totalDurationMin": {
+        "min": 281,
+        "max": 379
+      },
+      "totalFareBdt": {
+        "min": 380,
+        "max": 1100
+      },
+      "tips": {
+        "en": "Drutajan, Ekota, and Chilahati Express stop directly at Joypurhat.",
+        "bn": "দ্রুতযান, একতা ও চিলাহাটি এক্সপ্রেসে সরাসরি জয়পুরহাট নামা যায়।"
+      },
+      "legs": [
+        {
+          "mode": "train",
+          "fromHub": {
+            "en": "Kamalapur Railway Station, Dhaka",
+            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+          },
+          "toHub": {
+            "en": "Joypurhat Sadar",
+            "bn": "জয়পুরহাট সদর"
+          },
+          "operators": [],
+          "durationMin": {
+            "min": 281,
+            "max": 379
+          },
+          "fareBdt": {
+            "min": 380,
+            "max": 1100
+          },
+          "note": {
+            "en": "Drutajan, Ekota, and Chilahati Express stop directly at Joypurhat.",
+            "bn": "দ্রুতযান, একতা ও চিলাহাটি এক্সপ্রেসে সরাসরি জয়পুরহাট নামা যায়।"
+          }
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["joypurhat", "dhaka", "train", "dhaka to joypurhat"]
+    }
+  ],
+  "stays": [
+    {
+      "id": "stay-joypurhat-primary",
+      "districtSlug": "joypurhat",
+      "name": {
+        "en": "Hotel Jashim / Joypurhat Circuit House Area",
+        "bn": "হোটেল জসিম, জয়পুরহাট"
+      },
+      "tier": "budget",
+      "area": {
+        "en": "Sadar Road, Joypurhat",
+        "bn": "সদর রোড, জয়পুরহাট"
+      },
+      "priceBandBdt": {
+        "min": 1000,
+        "max": 2800
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "searchAliases": ["joypurhat", "hotel jashim / joypurhat circuit house area"]
+    }
+  ],
+  "traditions": [
+    {
+      "slug": "joypurhat-living-tradition",
+      "districtSlug": "joypurhat",
+      "name": {
+        "en": "Jamalganj Coal-Belt & Santal Harvest Dances",
+        "bn": "সাঁওতালদের সোহরাই ও বরেন্দ্রের মেলা"
+      },
+      "description": {
+        "en": "Indigenous Santal harvest celebrations and winter rural fairs across Barind villages.",
+        "bn": "বরেন্দ্র অঞ্চলের সাঁওতাল সম্প্রদায়ের ঐতিহ্যবাহী উৎসব ও নৃত্য।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "joypurhat",
+        "jamalganj coal-belt & santal harvest dances",
+        "সাঁওতালদের সোহরাই ও বরেন্দ্রের মেলা"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "slug": "joypurhat-short-history",
+      "districtSlug": "joypurhat",
+      "title": {
+        "en": "Pundra Heartland & Limestone Treasures of Barind",
+        "bn": "প্রাচীন পুণ্ড্র জনপদ ও বরেন্দ্রের জয়পুরহাট"
+      },
+      "summary": {
+        "en": "Adjacent to Paharpur, nestled in fertile red-clay Barind plains.",
+        "bn": "পাহাড়পুর সংলগ্ন প্রাচীন পুণ্ড্র ও বরেন্দ্র সভ্যতার অংশ।"
+      },
+      "body": {
+        "en": "Historically part of ancient Pundravardhana beside Paharpur, Joypurhat sits on elevated Barind red soil rich in limestone deposits and medieval agrarian heritage.",
+        "bn": "পাহাড়পুর মহাবিহারের নিকটবর্তী জয়পুরহাট প্রাচীন পুণ্ড্রবর্ধন জনপদের উর্বর বরেন্দ্র ভূমি।"
+      },
+      "updatedAt": "2026-12-25",
+      "searchAliases": [
+        "joypurhat",
+        "joypurhat history",
+        "pundra heartland & limestone treasures of barind",
+        "প্রাচীন পুণ্ড্র জনপদ ও বরেন্দ্রের জয়পুরহাট"
+      ]
+    }
+  ]
 }
