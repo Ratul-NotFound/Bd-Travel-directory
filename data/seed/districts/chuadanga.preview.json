@@ -31,15 +31,16 @@
       "lng": 88.8418
     },
     "heroMedia": {
-      "url": "/images/seed/chuadanga-hero.svg",
+      "url": "/images/photos/chuadanga-hero.webp",
       "alt": {
         "en": "Editorial vector vista representing Chuadanga district in khulna division",
         "bn": "খুলনা বিভাগের চুয়াডাঙ্গা জেলার দৃশ্যপট"
       },
-      "credit": "64 Places Editorial Team",
-      "license": "own",
-      "width": 1600,
-      "height": 1067
+      "credit": "CDC Global (Wikimedia Commons)",
+      "license": "cc-by",
+      "width": 1280,
+      "height": 720,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_doctor_interviews_a_patient_during_a_cholera_outbreak_in_Chuadanga,_Bangladesh_in_2013.jpg"
     },
     "bestMonths": [11, 12, 1, 2],
     "nearbyDistrictSlugs": ["meherpur", "kushtia", "jhenaidah"],

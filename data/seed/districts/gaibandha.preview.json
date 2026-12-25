@@ -31,15 +31,16 @@
       "lng": 89.543
     },
     "heroMedia": {
-      "url": "/images/seed/gaibandha-hero.svg",
+      "url": "/images/photos/gaibandha-hero.webp",
       "alt": {
         "en": "Editorial vector vista representing Gaibandha district in rangpur division",
         "bn": "রংপুর বিভাগের গাইবান্ধা জেলার দৃশ্যপট"
       },
-      "credit": "64 Places Editorial Team",
-      "license": "own",
-      "width": 1600,
-      "height": 1067
+      "credit": "Abdul Momin (Wikimedia Commons)",
+      "license": "cc-by-sa",
+      "width": 1280,
+      "height": 720,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fulsori_Ghat_Gaibandha.jpg"
     },
     "bestMonths": [11, 12, 1, 2],
     "nearbyDistrictSlugs": ["rangpur", "bogura", "joypurhat", "kurigram"],

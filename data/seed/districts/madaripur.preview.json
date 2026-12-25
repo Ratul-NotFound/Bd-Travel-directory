@@ -31,15 +31,16 @@
       "lng": 90.1897
     },
     "heroMedia": {
-      "url": "/images/seed/madaripur-hero.svg",
+      "url": "/images/photos/madaripur-hero.webp",
       "alt": {
         "en": "Editorial vector vista representing Madaripur district in dhaka division",
         "bn": "ঢাকা বিভাগের মাদারীপুর জেলার দৃশ্যপট"
       },
-      "credit": "64 Places Editorial Team",
-      "license": "own",
-      "width": 1600,
-      "height": 1067
+      "credit": "Kazi Rashed Abdallah (Wikimedia Commons)",
+      "license": "cc-by-sa",
+      "width": 1280,
+      "height": 720,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Madaripur_RajaramMondir_19Feb16_MG_2664.jpg"
     },
     "bestMonths": [11, 12, 1, 2],
     "nearbyDistrictSlugs": ["faridpur", "shariatpur", "gopalganj", "barishal"],

@@ -31,15 +31,16 @@
       "lng": 90.7154
     },
     "heroMedia": {
-      "url": "/images/seed/narsingdi-hero.svg",
+      "url": "/images/photos/narsingdi-hero.webp",
       "alt": {
         "en": "Editorial vector vista representing Narsingdi district in dhaka division",
         "bn": "ঢাকা বিভাগের নরসিংদী জেলার দৃশ্যপট"
       },
-      "credit": "64 Places Editorial Team",
-      "license": "own",
-      "width": 1600,
-      "height": 1067
+      "credit": "W. H. Allen and Co. (Wikimedia Commons)",
+      "license": "cc0",
+      "width": 1280,
+      "height": 720,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pope1880BengalPres2.jpg"
     },
     "bestMonths": [11, 12, 1, 2],
     "nearbyDistrictSlugs": ["dhaka", "gazipur", "narayanganj", "kishoreganj", "brahmanbaria"],

@@ -31,15 +31,16 @@
       "lng": 89.9167
     },
     "heroMedia": {
-      "url": "/images/seed/tangail-hero.svg",
+      "url": "/images/photos/tangail-hero.webp",
       "alt": {
         "en": "Editorial vector vista representing Tangail district in dhaka division",
         "bn": "ঢাকা বিভাগের টাঙ্গাইল জেলার দৃশ্যপট"
       },
-      "credit": "64 Places Editorial Team",
-      "license": "own",
-      "width": 1600,
-      "height": 1067
+      "credit": "Chowdhury Santanu Barua (Wikimedia Commons)",
+      "license": "cc-by-sa",
+      "width": 1280,
+      "height": 720,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mahera_Jamidar_Bari.jpg"
     },
     "bestMonths": [10, 11, 12, 1, 2],
     "nearbyDistrictSlugs": ["gazipur", "sirajganj", "jamalpur", "mymensingh", "manikganj"],

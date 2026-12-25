@@ -31,15 +31,16 @@
       "lng": 90.3535
     },
     "heroMedia": {
-      "url": "/images/seed/barishal-hero.svg",
+      "url": "/images/photos/barishal-hero.webp",
       "alt": {
         "en": "Editorial vector vista representing Barishal district in barishal division",
         "bn": "বরিশাল বিভাগের বরিশাল জেলার দৃশ্যপট"
       },
-      "credit": "64 Places Editorial Team",
-      "license": "own",
-      "width": 1600,
-      "height": 1067
+      "credit": "Jafar Cyclist (Wikimedia Commons)",
+      "license": "cc-by-sa",
+      "width": 1280,
+      "height": 720,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%85%E0%A6%95%E0%A7%8D%E0%A6%B8%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A7%8D%E0%A6%A1_%E0%A6%AE%E0%A6%BF%E0%A6%B6%E0%A6%A8_%E0%A6%97%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%9C%E0%A6%BE_1.jpg"
     },
     "bestMonths": [10, 11, 12, 1, 2, 8],
     "nearbyDistrictSlugs": ["jhalokathi", "pirojpur", "patuakhali", "bhola", "madaripur"],

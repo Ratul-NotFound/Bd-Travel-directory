@@ -31,15 +31,16 @@
       "lng": 89.972
     },
     "heroMedia": {
-      "url": "/images/seed/pirojpur-hero.svg",
+      "url": "/images/photos/pirojpur-hero.webp",
       "alt": {
         "en": "Editorial vector vista representing Pirojpur district in barishal division",
         "bn": "বরিশাল বিভাগের পিরোজপুর জেলার দৃশ্যপট"
       },
-      "credit": "64 Places Editorial Team",
-      "license": "own",
-      "width": 1600,
-      "height": 1067
+      "credit": "Kazi Asadullah Al Emran (Wikimedia Commons)",
+      "license": "cc-by-sa",
+      "width": 1280,
+      "height": 720,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Floating_markets_in_Barisal.jpg"
     },
     "bestMonths": [7, 8, 9, 11, 12, 1],
     "nearbyDistrictSlugs": ["barishal", "jhalokathi", "bagerhat", "barguna"],

@@ -31,15 +31,16 @@
       "lng": 88.856
     },
     "heroMedia": {
-      "url": "/images/seed/nilphamari-hero.svg",
+      "url": "/images/photos/nilphamari-hero.webp",
       "alt": {
         "en": "Editorial vector vista representing Nilphamari district in rangpur division",
         "bn": "রংপুর বিভাগের নীলফামারী জেলার দৃশ্যপট"
       },
-      "credit": "64 Places Editorial Team",
-      "license": "own",
-      "width": 1600,
-      "height": 1067
+      "credit": "Sunny Mahfuj (Wikimedia Commons)",
+      "license": "cc-by-sa",
+      "width": 1280,
+      "height": 720,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%9A%E0%A6%BF%E0%A6%A8%E0%A6%BF_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6.jpg"
     },
     "bestMonths": [11, 12, 1, 2],
     "nearbyDistrictSlugs": ["panchagarh", "dinajpur", "rangpur", "lalmonirhat"],

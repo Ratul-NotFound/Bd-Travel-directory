@@ -31,15 +31,16 @@
       "lng": 91.395
     },
     "heroMedia": {
-      "url": "/images/seed/sunamganj-hero.svg",
+      "url": "/images/photos/sunamganj-hero.webp",
       "alt": {
         "en": "Editorial vector vista representing Sunamganj district in sylhet division",
         "bn": "সিলেট বিভাগের সুনামগঞ্জ জেলার দৃশ্যপট"
       },
-      "credit": "64 Places Editorial Team",
-      "license": "own",
-      "width": 1600,
-      "height": 1067
+      "credit": "Abdul Momin (Wikimedia Commons)",
+      "license": "cc-by-sa",
+      "width": 1280,
+      "height": 720,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tanguar_Haor_1.jpg"
     },
     "bestMonths": [7, 8, 9, 10, 2],
     "nearbyDistrictSlugs": ["sylhet", "netrokona", "kishoreganj", "habiganj"],

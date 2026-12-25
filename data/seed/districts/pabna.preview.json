@@ -31,15 +31,16 @@
       "lng": 89.2372
     },
     "heroMedia": {
-      "url": "/images/seed/pabna-hero.svg",
+      "url": "/images/photos/pabna-hero.webp",
       "alt": {
         "en": "Editorial vector vista representing Pabna district in rajshahi division",
         "bn": "রাজশাহী বিভাগের পাবনা জেলার দৃশ্যপট"
       },
-      "credit": "64 Places Editorial Team",
-      "license": "own",
-      "width": 1600,
-      "height": 1067
+      "credit": "Shahriar Amin Fahim247 (Wikimedia Commons)",
+      "license": "cc-by-sa",
+      "width": 1280,
+      "height": 720,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hardinge_Bridge_12.jpg"
     },
     "bestMonths": [11, 12, 1, 2],
     "nearbyDistrictSlugs": ["rajbari", "kushtia", "natore", "sirajganj"],

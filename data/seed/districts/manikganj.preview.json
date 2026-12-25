@@ -31,15 +31,16 @@
       "lng": 90.0003
     },
     "heroMedia": {
-      "url": "/images/seed/manikganj-hero.svg",
+      "url": "/images/photos/manikganj-hero.webp",
       "alt": {
         "en": "Editorial vector vista representing Manikganj district in dhaka division",
         "bn": "ঢাকা বিভাগের মানিকগঞ্জ জেলার দৃশ্যপট"
       },
-      "credit": "64 Places Editorial Team",
-      "license": "own",
-      "width": 1600,
-      "height": 1067
+      "credit": "Touhid.Sajib (Wikimedia Commons)",
+      "license": "cc-by-sa",
+      "width": 1280,
+      "height": 720,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Baliati_Palace.jpg"
     },
     "bestMonths": [11, 12, 1, 2],
     "nearbyDistrictSlugs": ["dhaka", "tangail", "rajbari", "faridpur"],

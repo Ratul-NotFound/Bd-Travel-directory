@@ -31,15 +31,16 @@
       "lng": 89.6295
     },
     "heroMedia": {
-      "url": "/images/seed/kurigram-hero.svg",
+      "url": "/images/photos/kurigram-hero.webp",
       "alt": {
         "en": "Editorial vector vista representing Kurigram district in rangpur division",
         "bn": "রংপুর বিভাগের কুড়িগ্রাম জেলার দৃশ্যপট"
       },
-      "credit": "64 Places Editorial Team",
-      "license": "own",
-      "width": 1600,
-      "height": 1067
+      "credit": "Antor Habib (Wikimedia Commons)",
+      "license": "cc-by-sa",
+      "width": 1280,
+      "height": 720,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chandamari_mosqu1.jpg"
     },
     "bestMonths": [11, 12, 1, 2],
     "nearbyDistrictSlugs": ["lalmonirhat", "rangpur", "gaibandha"],

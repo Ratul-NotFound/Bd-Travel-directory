@@ -31,15 +31,16 @@
       "lng": 90.7866
     },
     "heroMedia": {
-      "url": "/images/seed/kishoreganj-hero.svg",
+      "url": "/images/photos/kishoreganj-hero.webp",
       "alt": {
         "en": "Editorial vector vista representing Kishoreganj district in dhaka division",
         "bn": "ঢাকা বিভাগের কিশোরগঞ্জ জেলার দৃশ্যপট"
       },
-      "credit": "64 Places Editorial Team",
-      "license": "own",
-      "width": 1600,
-      "height": 1067
+      "credit": "Sazid311 (Wikimedia Commons)",
+      "license": "cc-by-sa",
+      "width": 1280,
+      "height": 720,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mosque_of_Junglebari_Fort.jpg"
     },
     "bestMonths": [7, 8, 9, 10, 11],
     "nearbyDistrictSlugs": ["narsingdi", "netrokona", "sunamganj", "habiganj"],

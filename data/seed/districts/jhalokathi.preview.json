@@ -31,15 +31,16 @@
       "lng": 90.1987
     },
     "heroMedia": {
-      "url": "/images/seed/jhalokathi-hero.svg",
+      "url": "/images/photos/jhalokathi-hero.webp",
       "alt": {
         "en": "Editorial vector vista representing Jhalokathi district in barishal division",
         "bn": "বরিশাল বিভাগের ঝালকাঠি জেলার দৃশ্যপট"
       },
-      "credit": "64 Places Editorial Team",
-      "license": "own",
-      "width": 1600,
-      "height": 1067
+      "credit": "Lonely Explorer (Wikimedia Commons)",
+      "license": "cc-by-sa",
+      "width": 1280,
+      "height": 720,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bhimruli_Floating_Guava_Market,_Jhalokathi_(2).jpg"
     },
     "bestMonths": [7, 8, 9, 11, 12, 1],
     "nearbyDistrictSlugs": ["barishal", "pirojpur", "barguna"],

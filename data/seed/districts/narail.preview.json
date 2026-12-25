@@ -31,15 +31,16 @@
       "lng": 89.5127
     },
     "heroMedia": {
-      "url": "/images/seed/narail-hero.svg",
+      "url": "/images/photos/narail-hero.webp",
       "alt": {
         "en": "Editorial vector vista representing Narail district in khulna division",
         "bn": "খুলনা বিভাগের নড়াইল জেলার দৃশ্যপট"
       },
-      "credit": "64 Places Editorial Team",
-      "license": "own",
-      "width": 1600,
-      "height": 1067
+      "credit": "Rounik Ghosh (Wikimedia Commons)",
+      "license": "cc-by-sa",
+      "width": 1280,
+      "height": 720,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Narail_House,_Cossipore.jpg"
     },
     "bestMonths": [10, 11, 12, 1, 2],
     "nearbyDistrictSlugs": ["magura", "jashore", "khulna", "gopalganj"],

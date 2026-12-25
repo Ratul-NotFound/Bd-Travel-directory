@@ -31,15 +31,16 @@
       "lng": 89.1205
     },
     "heroMedia": {
-      "url": "/images/seed/kushtia-hero.svg",
+      "url": "/images/photos/kushtia-hero.webp",
       "alt": {
         "en": "Editorial vector vista representing Kushtia district in khulna division",
         "bn": "খুলনা বিভাগের কুষ্টিয়া জেলার দৃশ্যপট"
       },
-      "credit": "64 Places Editorial Team",
-      "license": "own",
-      "width": 1600,
-      "height": 1067
+      "credit": "Armanaziz (Wikimedia Commons)",
+      "license": "cc-by-sa",
+      "width": 1280,
+      "height": 720,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tagore_Kuthibari.jpg"
     },
     "bestMonths": [10, 11, 12, 1, 2, 3],
     "nearbyDistrictSlugs": ["pabna", "rajbari", "jhenaidah", "chuadanga", "meherpur"],

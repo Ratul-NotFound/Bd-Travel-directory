@@ -31,15 +31,16 @@
       "lng": 90.4348
     },
     "heroMedia": {
-      "url": "/images/seed/shariatpur-hero.svg",
+      "url": "/images/photos/shariatpur-hero.webp",
       "alt": {
         "en": "Editorial vector vista representing Shariatpur district in dhaka division",
         "bn": "ঢাকা বিভাগের শরীয়তপুর জেলার দৃশ্যপট"
       },
-      "credit": "64 Places Editorial Team",
-      "license": "own",
-      "width": 1600,
-      "height": 1067
+      "credit": "Chishtinagarkhanka-e-chishtia (Wikimedia Commons)",
+      "license": "cc-by-sa",
+      "width": 1280,
+      "height": 720,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chishtinagar.jpg"
     },
     "bestMonths": [11, 12, 1, 2],
     "nearbyDistrictSlugs": ["munshiganj", "madaripur", "chandpur", "barishal"],

@@ -31,15 +31,16 @@
       "lng": 88.6355
     },
     "heroMedia": {
-      "url": "/images/seed/dinajpur-hero.svg",
+      "url": "/images/photos/dinajpur-hero.webp",
       "alt": {
         "en": "Editorial vector vista representing Dinajpur district in rangpur division",
         "bn": "রংপুর বিভাগের দিনাজপুর জেলার দৃশ্যপট"
       },
-      "credit": "64 Places Editorial Team",
-      "license": "own",
-      "width": 1600,
-      "height": 1067
+      "credit": "Jubair1985 (Wikimedia Commons)",
+      "license": "cc-by-sa",
+      "width": 1280,
+      "height": 720,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kantajew_Temple_Dinajpur_Galery.jpg"
     },
     "bestMonths": [10, 11, 12, 1, 2],
     "nearbyDistrictSlugs": ["thakurgaon", "panchagarh", "nilphamari", "rangpur", "joypurhat"],

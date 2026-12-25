@@ -31,15 +31,16 @@
       "lng": 91.0994
     },
     "heroMedia": {
-      "url": "/images/seed/noakhali-hero.svg",
+      "url": "/images/photos/noakhali-hero.webp",
       "alt": {
         "en": "Editorial vector vista representing Noakhali district in chattogram division",
         "bn": "চট্টগ্রাম বিভাগের নোয়াখালী জেলার দৃশ্যপট"
       },
-      "credit": "64 Places Editorial Team",
-      "license": "own",
-      "width": 1600,
-      "height": 1067
+      "credit": "Md Saiful Islam Khan (Aopu) (Wikimedia Commons)",
+      "license": "cc-by-sa",
+      "width": 1280,
+      "height": 720,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nijhum_Dwip.jpg"
     },
     "bestMonths": [11, 12, 1, 2],
     "nearbyDistrictSlugs": ["feni", "lakshmipur", "chattogram"],

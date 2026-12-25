@@ -31,15 +31,16 @@
       "lng": 90.4203
     },
     "heroMedia": {
-      "url": "/images/seed/gazipur-hero.svg",
+      "url": "/images/photos/gazipur-hero.webp",
       "alt": {
         "en": "Editorial vector vista representing Gazipur district in dhaka division",
         "bn": "ঢাকা বিভাগের গাজীপুর জেলার দৃশ্যপট"
       },
-      "credit": "64 Places Editorial Team",
-      "license": "own",
-      "width": 1600,
-      "height": 1067
+      "credit": "Shimul Mohammad (Wikimedia Commons)",
+      "license": "cc-by-sa",
+      "width": 1280,
+      "height": 720,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Road_of_Bhawal_Nationa_Park,_Gazipur.jpg"
     },
     "bestMonths": [10, 11, 12, 1, 2, 3],
     "nearbyDistrictSlugs": ["dhaka", "tangail", "narsingdi", "kishoreganj"],

@@ -31,15 +31,16 @@
       "lng": 91.7832
     },
     "heroMedia": {
-      "url": "/images/seed/chattogram-hero.svg",
+      "url": "/images/photos/chattogram-hero.webp",
       "alt": {
         "en": "Editorial vector vista representing Chattogram district in chattogram division",
         "bn": "চট্টগ্রাম বিভাগের চট্টগ্রাম জেলার দৃশ্যপট"
       },
-      "credit": "64 Places Editorial Team",
-      "license": "own",
-      "width": 1600,
-      "height": 1067
+      "credit": "Motiur Rahman Oni (Wikimedia Commons)",
+      "license": "cc-by-sa",
+      "width": 1280,
+      "height": 720,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Patenga_Sea_Beach,_Chittagong_22.jpg"
     },
     "bestMonths": [10, 11, 12, 1, 2, 3],
     "nearbyDistrictSlugs": ["feni", "coxs-bazar", "bandarban", "rangamati", "khagrachari"],

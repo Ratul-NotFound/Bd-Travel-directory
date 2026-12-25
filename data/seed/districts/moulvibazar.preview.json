@@ -31,15 +31,16 @@
       "lng": 91.7774
     },
     "heroMedia": {
-      "url": "/images/seed/moulvibazar-hero.svg",
+      "url": "/images/photos/moulvibazar-hero.webp",
       "alt": {
         "en": "Editorial vector vista representing Moulvibazar district in sylhet division",
         "bn": "সিলেট বিভাগের মৌলভীবাজার জেলার দৃশ্যপট"
       },
-      "credit": "64 Places Editorial Team",
-      "license": "own",
-      "width": 1600,
-      "height": 1067
+      "credit": "Pallabkabir (Wikimedia Commons)",
+      "license": "cc-by-sa",
+      "width": 1280,
+      "height": 720,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Life_around_jungle.jpg"
     },
     "bestMonths": [10, 11, 12, 1, 2, 3],
     "nearbyDistrictSlugs": ["sylhet", "habiganj"],

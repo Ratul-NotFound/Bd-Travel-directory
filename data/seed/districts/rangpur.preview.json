@@ -31,15 +31,16 @@
       "lng": 89.2752
     },
     "heroMedia": {
-      "url": "/images/seed/rangpur-hero.svg",
+      "url": "/images/photos/rangpur-hero.webp",
       "alt": {
         "en": "Editorial vector vista representing Rangpur district in rangpur division",
         "bn": "রংপুর বিভাগের রংপুর জেলার দৃশ্যপট"
       },
-      "credit": "64 Places Editorial Team",
-      "license": "own",
-      "width": 1600,
-      "height": 1067
+      "credit": "Cerium4B (Wikimedia Commons)",
+      "license": "cc-by-sa",
+      "width": 1280,
+      "height": 720,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tajhat_Palace_Rangpur_city.jpg"
     },
     "bestMonths": [6, 7, 11, 12, 1, 2],
     "nearbyDistrictSlugs": ["nilphamari", "lalmonirhat", "kurigram", "gaibandha", "dinajpur"],

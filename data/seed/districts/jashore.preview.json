@@ -31,15 +31,16 @@
       "lng": 89.2182
     },
     "heroMedia": {
-      "url": "/images/seed/jashore-hero.svg",
+      "url": "/images/photos/jashore-hero.webp",
       "alt": {
         "en": "Editorial vector vista representing Jashore district in khulna division",
         "bn": "খুলনা বিভাগের যশোর জেলার দৃশ্যপট"
       },
-      "credit": "64 Places Editorial Team",
-      "license": "own",
-      "width": 1600,
-      "height": 1067
+      "credit": "Munir Uddin Shamim (Wikimedia Commons)",
+      "license": "cc-by-sa",
+      "width": 1280,
+      "height": 720,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Michael_Madhusudan_Dutta_Home_1.jpg"
     },
     "bestMonths": [11, 12, 1, 2],
     "nearbyDistrictSlugs": ["khulna", "satkhira", "jhenaidah", "narail"],

@@ -31,15 +31,16 @@
       "lng": 90.0153
     },
     "heroMedia": {
-      "url": "/images/seed/sherpur-hero.svg",
+      "url": "/images/photos/sherpur-hero.webp",
       "alt": {
         "en": "Editorial vector vista representing Sherpur district in mymensingh division",
         "bn": "ময়মনসিংহ বিভাগের শেরপুর জেলার দৃশ্যপট"
       },
-      "credit": "64 Places Editorial Team",
-      "license": "own",
-      "width": 1600,
-      "height": 1067
+      "credit": "Skmalamgir (Wikimedia Commons)",
+      "license": "cc-by-sa",
+      "width": 1280,
+      "height": 720,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mai_Saheba_Mosque_-_2.jpg"
     },
     "bestMonths": [10, 11, 12, 1, 2],
     "nearbyDistrictSlugs": ["jamalpur", "mymensingh"],

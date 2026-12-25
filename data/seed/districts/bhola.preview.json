@@ -31,15 +31,16 @@
       "lng": 90.6482
     },
     "heroMedia": {
-      "url": "/images/seed/bhola-hero.svg",
+      "url": "/images/photos/bhola-hero.webp",
       "alt": {
         "en": "Editorial vector vista representing Bhola district in barishal division",
         "bn": "বরিশাল বিভাগের ভোলা জেলার দৃশ্যপট"
       },
-      "credit": "64 Places Editorial Team",
-      "license": "own",
-      "width": 1600,
-      "height": 1067
+      "credit": "Ekramul haque shamim (Wikimedia Commons)",
+      "license": "cc-by-sa",
+      "width": 1280,
+      "height": 720,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%AD%E0%A7%8B%E0%A6%B2%E0%A6%BE_%E0%A6%B9%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0_%E0%A6%AC%E0%A6%9B%E0%A6%B0%E0%A7%87%E0%A6%B0_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6.jpg"
     },
     "bestMonths": [11, 12, 1, 2],
     "nearbyDistrictSlugs": ["lakshmipur", "barishal", "patuakhali"],

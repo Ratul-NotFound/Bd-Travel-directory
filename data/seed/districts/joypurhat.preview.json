@@ -31,15 +31,16 @@
       "lng": 89.0227
     },
     "heroMedia": {
-      "url": "/images/seed/joypurhat-hero.svg",
+      "url": "/images/photos/joypurhat-hero.webp",
       "alt": {
         "en": "Editorial vector vista representing Joypurhat district in rajshahi division",
         "bn": "রাজশাহী বিভাগের জয়পুরহাট জেলার দৃশ্যপট"
       },
-      "credit": "64 Places Editorial Team",
-      "license": "own",
-      "width": 1600,
-      "height": 1067
+      "credit": "Md. Nabial Haramian (Wikimedia Commons)",
+      "license": "cc-by-sa",
+      "width": 1280,
+      "height": 720,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Green_City_of_Bangladesh.jpg"
     },
     "bestMonths": [11, 12, 1, 2],
     "nearbyDistrictSlugs": ["naogaon", "bogura", "gaibandha", "dinajpur"],

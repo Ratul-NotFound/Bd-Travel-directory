@@ -31,15 +31,16 @@
       "lng": 89.1539
     },
     "heroMedia": {
-      "url": "/images/seed/jhenaidah-hero.svg",
+      "url": "/images/photos/jhenaidah-hero.webp",
       "alt": {
         "en": "Editorial vector vista representing Jhenaidah district in khulna division",
         "bn": "খুলনা বিভাগের ঝিনাইদহ জেলার দৃশ্যপট"
       },
-      "credit": "64 Places Editorial Team",
-      "license": "own",
-      "width": 1600,
-      "height": 1067
+      "credit": "This work was made by Tushar Hossain and released under the license(s) (Wikimedia Commons)",
+      "license": "cc0",
+      "width": 1280,
+      "height": 720,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%9D%E0%A6%BF%E0%A6%A8%E0%A6%BE%E0%A6%87%E0%A6%A6%E0%A6%B9_%E0%A6%AA%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A6%B0%E0%A6%BE_%E0%A6%9A%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%AC%E0%A6%B0.jpg"
     },
     "bestMonths": [11, 12, 1, 2],
     "nearbyDistrictSlugs": ["kushtia", "chuadanga", "magura", "jashore"],

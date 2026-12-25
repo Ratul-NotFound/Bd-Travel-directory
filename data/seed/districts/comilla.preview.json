@@ -31,15 +31,16 @@
       "lng": 91.1809
     },
     "heroMedia": {
-      "url": "/images/seed/comilla-hero.svg",
+      "url": "/images/photos/comilla-hero.webp",
       "alt": {
         "en": "Editorial vector vista representing Cumilla district in chattogram division",
         "bn": "চট্টগ্রাম বিভাগের কুমিল্লা জেলার দৃশ্যপট"
       },
-      "credit": "64 Places Editorial Team",
-      "license": "own",
-      "width": 1600,
-      "height": 1067
+      "credit": "Sakib Ahmed Nasim (Wikimedia Commons)",
+      "license": "cc-by-sa",
+      "width": 1280,
+      "height": 720,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shalbon-vihara-04-by-Sakib-Ahmed-Nasim.jpg"
     },
     "bestMonths": [10, 11, 12, 1, 2, 3],
     "nearbyDistrictSlugs": ["brahmanbaria", "chandpur", "feni", "narayanganj"],

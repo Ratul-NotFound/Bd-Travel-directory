@@ -31,15 +31,16 @@
       "lng": 91.4155
     },
     "heroMedia": {
-      "url": "/images/seed/habiganj-hero.svg",
+      "url": "/images/photos/habiganj-hero.webp",
       "alt": {
         "en": "Editorial vector vista representing Habiganj district in sylhet division",
         "bn": "সিলেট বিভাগের হবিগঞ্জ জেলার দৃশ্যপট"
       },
-      "credit": "64 Places Editorial Team",
-      "license": "own",
-      "width": 1600,
-      "height": 1067
+      "credit": "Abdul Momin (Wikimedia Commons)",
+      "license": "cc-by-sa",
+      "width": 1280,
+      "height": 720,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Satchari_National_Park,_Habiganj,_Sylhet.jpg"
     },
     "bestMonths": [10, 11, 12, 1, 2, 3],
     "nearbyDistrictSlugs": ["moulvibazar", "brahmanbaria", "kishoreganj", "sunamganj"],

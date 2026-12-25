@@ -31,15 +31,16 @@
       "lng": 89.9378
     },
     "heroMedia": {
-      "url": "/images/seed/jamalpur-hero.svg",
+      "url": "/images/photos/jamalpur-hero.webp",
       "alt": {
         "en": "Editorial vector vista representing Jamalpur district in mymensingh division",
         "bn": "ময়মনসিংহ বিভাগের জামালপুর জেলার দৃশ্যপট"
       },
-      "credit": "64 Places Editorial Team",
-      "license": "own",
-      "width": 1600,
-      "height": 1067
+      "credit": "Anup Sadi (Wikimedia Commons)",
+      "license": "cc-by-sa",
+      "width": 1280,
+      "height": 720,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jamalpur_Town_Junction_railway_station_(9)_(cropped).jpg"
     },
     "bestMonths": [10, 11, 12, 1, 2],
     "nearbyDistrictSlugs": ["sherpur", "mymensingh", "tangail"],

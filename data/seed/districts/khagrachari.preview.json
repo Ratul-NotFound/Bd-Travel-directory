@@ -31,15 +31,16 @@
       "lng": 91.9847
     },
     "heroMedia": {
-      "url": "/images/seed/khagrachari-hero.svg",
+      "url": "/images/photos/khagrachari-hero.webp",
       "alt": {
         "en": "Editorial vector vista representing Khagrachari district in chattogram division",
         "bn": "চট্টগ্রাম বিভাগের খাগড়াছড়ি জেলার দৃশ্যপট"
       },
-      "credit": "64 Places Editorial Team",
-      "license": "own",
-      "width": 1600,
-      "height": 1067
+      "credit": "Press Information Department (Wikimedia Commons)",
+      "license": "cc0",
+      "width": 1280,
+      "height": 720,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Distribution_of_agricultural_machinery_Khagrachhari_Hill_District_Council_2023-10-01_(PID-0013373).jpg"
     },
     "bestMonths": [9, 10, 11, 12, 1, 2],
     "foreignVisitorInfo": {

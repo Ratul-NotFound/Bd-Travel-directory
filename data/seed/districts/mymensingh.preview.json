@@ -31,15 +31,16 @@
       "lng": 90.4203
     },
     "heroMedia": {
-      "url": "/images/seed/mymensingh-hero.svg",
+      "url": "/images/photos/mymensingh-hero.webp",
       "alt": {
         "en": "Editorial vector vista representing Mymensingh district in mymensingh division",
         "bn": "ময়মনসিংহ বিভাগের ময়মনসিংহ জেলার দৃশ্যপট"
       },
-      "credit": "64 Places Editorial Team",
-      "license": "own",
-      "width": 1600,
-      "height": 1067
+      "credit": "Najmul Huda (Wikimedia Commons)",
+      "license": "cc-by-sa",
+      "width": 1280,
+      "height": 720,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shashi_Lodge_best_view.jpg"
     },
     "bestMonths": [10, 11, 12, 1, 2, 3],
     "nearbyDistrictSlugs": ["sherpur", "netrokona", "jamalpur", "tangail", "gazipur"],

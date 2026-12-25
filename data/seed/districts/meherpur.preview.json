@@ -31,15 +31,16 @@
       "lng": 88.6318
     },
     "heroMedia": {
-      "url": "/images/seed/meherpur-hero.svg",
+      "url": "/images/photos/meherpur-hero.webp",
       "alt": {
         "en": "Editorial vector vista representing Meherpur district in khulna division",
         "bn": "খুলনা বিভাগের মেহেরপুর জেলার দৃশ্যপট"
       },
-      "credit": "64 Places Editorial Team",
-      "license": "own",
-      "width": 1600,
-      "height": 1067
+      "credit": "Masum-al-hasan (Wikimedia Commons)",
+      "license": "cc-by-sa",
+      "width": 1280,
+      "height": 720,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mujibnogor_smritisoudho_lal_monch.jpg"
     },
     "bestMonths": [5, 6, 11, 12, 1, 2],
     "nearbyDistrictSlugs": ["chuadanga", "kushtia"],

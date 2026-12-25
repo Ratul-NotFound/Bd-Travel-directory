@@ -31,15 +31,16 @@
       "lng": 89.0006
     },
     "heroMedia": {
-      "url": "/images/seed/natore-hero.svg",
+      "url": "/images/photos/natore-hero.webp",
       "alt": {
         "en": "Editorial vector vista representing Natore district in rajshahi division",
         "bn": "রাজশাহী বিভাগের নাটোর জেলার দৃশ্যপট"
       },
-      "credit": "64 Places Editorial Team",
-      "license": "own",
-      "width": 1600,
-      "height": 1067
+      "credit": "Ratul Chandra Das (Wikimedia Commons)",
+      "license": "cc-by-sa",
+      "width": 1280,
+      "height": 720,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%89%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A6%BE_%E0%A6%97%E0%A6%A8%E0%A6%AC%E0%A6%AD%E0%A6%A8_%E0%A7%A7.jpg"
     },
     "bestMonths": [8, 9, 10, 11, 12, 1, 2],
     "nearbyDistrictSlugs": ["rajshahi", "pabna", "sirajganj", "bogura", "naogaon"],

@@ -31,15 +31,16 @@
       "lng": 90.8282
     },
     "heroMedia": {
-      "url": "/images/seed/lakshmipur-hero.svg",
+      "url": "/images/photos/lakshmipur-hero.webp",
       "alt": {
         "en": "Editorial vector vista representing Lakshmipur district in chattogram division",
         "bn": "চট্টগ্রাম বিভাগের লক্ষ্মীপুর জেলার দৃশ্যপট"
       },
-      "credit": "64 Places Editorial Team",
-      "license": "own",
-      "width": 1600,
-      "height": 1067
+      "credit": "আহসান হাবীব (Wikimedia Commons)",
+      "license": "cc-by-sa",
+      "width": 1280,
+      "height": 720,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Road_to_Dhaka_from_Lakshmipur_at_dust,_Photo--_Ahsan.jpg"
     },
     "bestMonths": [10, 11, 12, 1, 2],
     "nearbyDistrictSlugs": ["chandpur", "noakhali", "bhola"],

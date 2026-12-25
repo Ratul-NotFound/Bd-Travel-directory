@@ -31,15 +31,16 @@
       "lng": 89.8429
     },
     "heroMedia": {
-      "url": "/images/seed/faridpur-hero.svg",
+      "url": "/images/photos/faridpur-hero.webp",
       "alt": {
         "en": "Editorial vector vista representing Faridpur district in dhaka division",
         "bn": "ঢাকা বিভাগের ফরিদপুর জেলার দৃশ্যপট"
       },
-      "credit": "64 Places Editorial Team",
-      "license": "own",
-      "width": 1600,
-      "height": 1067
+      "credit": "Towhidul Islam 21 (Wikimedia Commons)",
+      "license": "cc-by-sa",
+      "width": 1280,
+      "height": 720,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boro_Vanga,_Faridpur.jpg"
     },
     "bestMonths": [11, 12, 1, 2],
     "nearbyDistrictSlugs": ["rajbari", "madaripur", "gopalganj", "manikganj"],

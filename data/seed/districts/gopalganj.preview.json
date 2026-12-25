@@ -31,15 +31,16 @@
       "lng": 89.8266
     },
     "heroMedia": {
-      "url": "/images/seed/gopalganj-hero.svg",
+      "url": "/images/photos/gopalganj-hero.webp",
       "alt": {
         "en": "Editorial vector vista representing Gopalganj district in dhaka division",
         "bn": "ঢাকা বিভাগের গোপালগঞ্জ জেলার দৃশ্যপট"
       },
-      "credit": "64 Places Editorial Team",
-      "license": "own",
-      "width": 1600,
-      "height": 1067
+      "credit": "Maharun Nesa Bristy (Wikimedia Commons)",
+      "license": "cc-by-sa",
+      "width": 1280,
+      "height": 720,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C.jpg"
     },
     "bestMonths": [11, 12, 1, 2],
     "nearbyDistrictSlugs": ["faridpur", "madaripur", "bagerhat", "narail"],

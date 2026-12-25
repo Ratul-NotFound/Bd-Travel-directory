@@ -31,15 +31,16 @@
       "lng": 89.7007
     },
     "heroMedia": {
-      "url": "/images/seed/sirajganj-hero.svg",
+      "url": "/images/photos/sirajganj-hero.webp",
       "alt": {
         "en": "Editorial vector vista representing Sirajganj district in rajshahi division",
         "bn": "রাজশাহী বিভাগের সিরাজগঞ্জ জেলার দৃশ্যপট"
       },
-      "credit": "64 Places Editorial Team",
-      "license": "own",
-      "width": 1600,
-      "height": 1067
+      "credit": "Rohul Amin Khan (Wikimedia Commons)",
+      "license": "cc-by-sa",
+      "width": 1280,
+      "height": 720,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%AC%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A7%E0%A7%81_%E0%A6%B8%E0%A7%87%E0%A6%A4%E0%A7%816.jpg"
     },
     "bestMonths": [10, 11, 12, 1, 2],
     "nearbyDistrictSlugs": ["tangail", "bogura", "natore", "pabna"],

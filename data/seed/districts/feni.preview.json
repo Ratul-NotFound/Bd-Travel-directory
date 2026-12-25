@@ -31,15 +31,16 @@
       "lng": 91.3976
     },
     "heroMedia": {
-      "url": "/images/seed/feni-hero.svg",
+      "url": "/images/photos/feni-hero.webp",
       "alt": {
         "en": "Editorial vector vista representing Feni district in chattogram division",
         "bn": "চট্টগ্রাম বিভাগের ফেনী জেলার দৃশ্যপট"
       },
-      "credit": "64 Places Editorial Team",
-      "license": "own",
-      "width": 1600,
-      "height": 1067
+      "credit": "Tahsab0209 (Wikimedia Commons)",
+      "license": "cc-by-sa",
+      "width": 1280,
+      "height": 720,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asgar_Ali_Chowdhury_Mosque.JPG"
     },
     "bestMonths": [10, 11, 12, 1, 2],
     "nearbyDistrictSlugs": ["comilla", "noakhali", "chattogram"],

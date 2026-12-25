@@ -31,15 +31,16 @@
       "lng": 91.1115
     },
     "heroMedia": {
-      "url": "/images/seed/brahmanbaria-hero.svg",
+      "url": "/images/photos/brahmanbaria-hero.webp",
       "alt": {
         "en": "Editorial vector vista representing Brahmanbaria district in chattogram division",
         "bn": "চট্টগ্রাম বিভাগের ব্রাহ্মণবাড়িয়া জেলার দৃশ্যপট"
       },
-      "credit": "64 Places Editorial Team",
-      "license": "own",
-      "width": 1600,
-      "height": 1067
+      "credit": "Mohammad Hedayet Sarker (Wikimedia Commons)",
+      "license": "cc-by-sa",
+      "width": 1280,
+      "height": 720,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%B9%E0%A6%B0%E0%A6%BF%E0%A6%AA%E0%A7%81%E0%A6%B0_%E0%A6%AC%E0%A6%A1%E0%A6%BC%E0%A6%AC%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF_02.jpg"
     },
     "bestMonths": [10, 11, 12, 1, 2],
     "nearbyDistrictSlugs": ["narsingdi", "kishoreganj", "habiganj", "comilla"],
