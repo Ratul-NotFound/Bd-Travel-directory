@@ -99,6 +99,8 @@ const utilityNavLabel = isBangla ? "ভাষা, অনুসন্ধান �
       <a
         href={searchHref}
         data-search-trigger
+        data-magnetic
+        data-cursor="magnetic"
         aria-label={searchAriaLabel}
         class="header-pill touch-target gap-1.5 rounded-full border px-3.5 text-sm font-medium no-underline transition-colors"
       >
@@ -122,6 +124,8 @@ const utilityNavLabel = isBangla ? "ভাষা, অনুসন্ধান �
         href={switchHref}
         hreflang={otherLang}
         lang={otherLang}
+        data-magnetic
+        data-cursor="magnetic"
         aria-label={switchAriaLabel}
         class="header-pill touch-target rounded-full border px-3.5 text-sm font-semibold no-underline transition-colors"
       >

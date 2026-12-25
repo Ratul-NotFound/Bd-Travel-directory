@@ -140,12 +140,17 @@ const copy = isBangla
       </div>
       <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/40 to-black/35"></div>
       <div class="absolute inset-0 bg-gradient-to-r from-black/65 via-black/20 to-transparent"></div>
+      <canvas
+        data-hero-canvas
+        aria-hidden="true"
+        class="pointer-events-none absolute inset-0 h-full w-full opacity-70"
+      ></canvas>
     </div>
 
     <!-- Main Foreground Content Container -->
     <div class="hero-foreground-scroll relative z-10 mx-auto flex w-full max-w-7xl flex-col gap-8 px-4 pb-10 pt-28 sm:px-6 sm:pb-14 lg:flex-row lg:items-end lg:justify-between lg:px-8 lg:pb-16">
       <!-- Left: Editorial Headline + Floating Search Pill -->
-      <div class="flex max-w-2xl flex-col gap-5">
+      <div data-depth-left class="flex max-w-2xl flex-col gap-5">
         <span class="inline-flex w-fit items-center gap-2 rounded-full border border-white/25 bg-white/10 px-3.5 py-1.5 text-xs font-semibold tracking-wide text-white/95 backdrop-blur-md">
           <span aria-hidden="true" class="h-2 w-2 rounded-full bg-emerald-400"></span>
           <span>{copy.kicker}</span>
@@ -195,9 +200,11 @@ const copy = isBangla
           </div>
           <button
             type="submit"
+            data-magnetic
+            data-cursor="magnetic"
             class="touch-target shrink-0 rounded-xl bg-[#0E5A58] px-6 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#0A4543] sm:rounded-full"
           >
-            {copy.searchButton}
+            <span data-magnetic-inner>{copy.searchButton}</span>
           </button>
         </form>
 
@@ -224,7 +231,7 @@ const copy = isBangla
       </div>
 
       <!-- Right: Interactive 5-Scene Thumbnail Switcher + Active District Link -->
-      <div class="flex flex-col gap-3 lg:items-end">
+      <div data-depth-right class="flex flex-col gap-3 lg:items-end">
         {
           firstScene && (
             <div class="flex flex-col gap-1 rounded-2xl border border-white/20 bg-black/45 p-3.5 backdrop-blur-md lg:w-72">
@@ -247,9 +254,11 @@ const copy = isBangla
                       </div>
                       <a
                         href={localizedPath(lang, `/districts/${scene.slug}`)}
+                        data-magnetic
+                        data-cursor="magnetic"
                         class="touch-target shrink-0 rounded-full bg-white px-3.5 py-1.5 text-xs font-semibold text-[#14191D] no-underline transition-colors hover:bg-white/90"
                       >
-                        {copy.explorePrefix} →
+                        <span data-magnetic-inner>{copy.explorePrefix} →</span>
                       </a>
                     </div>
                   </div>
@@ -315,31 +324,132 @@ const copy = isBangla
         });
       }
 
-      // Subtle desktop pointer parallax on backdrop
+      // Multi-layer spring pointer parallax + interactive golden-hour mist/ripple canvas
       const pointerLayer = this.querySelector<HTMLElement>(".hero-pointer-layer");
+      const leftLayer = this.querySelector<HTMLElement>("[data-depth-left]");
+      const rightLayer = this.querySelector<HTMLElement>("[data-depth-right]");
+      const canvas = this.querySelector<HTMLCanvasElement>("[data-hero-canvas]");
       const finePointer = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
       const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-      if (pointerLayer && finePointer && !reduceMotion) {
-        let rafId = 0;
-        let tx = 0;
-        let ty = 0;
-        const apply = () => {
-          rafId = 0;
-          pointerLayer.style.transform = `translate3d(${tx}px, ${ty}px, 0)`;
-        };
-        this.addEventListener("pointermove", (event) => {
+
+      if (!reduceMotion && canvas) {
+        const ctx = canvas.getContext("2d");
+        let w = 0;
+        let h = 0;
+        let isVisible = true;
+        let pointerX = -999;
+        let pointerY = -999;
+        let normX = 0;
+        let normY = 0;
+        let curBgX = 0;
+        let curBgY = 0;
+
+        const resize = () => {
           const rect = this.getBoundingClientRect();
-          const nx = (event.clientX - rect.left) / rect.width - 0.5;
-          const ny = (event.clientY - rect.top) / rect.height - 0.5;
-          tx = Number((-nx * 16).toFixed(2));
-          ty = Number((-ny * 12).toFixed(2));
-          if (!rafId) rafId = window.requestAnimationFrame(apply);
-        });
-        this.addEventListener("pointerleave", () => {
-          tx = 0;
-          ty = 0;
-          if (!rafId) rafId = window.requestAnimationFrame(apply);
-        });
+          const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+          w = Math.max(1, Math.floor(rect.width));
+          h = Math.max(1, Math.floor(rect.height));
+          canvas.width = Math.floor(w * dpr);
+          canvas.height = Math.floor(h * dpr);
+          ctx?.setTransform(dpr, 0, 0, dpr, 0, 0);
+        };
+        resize();
+        window.addEventListener("resize", resize, { passive: true });
+
+        const motes = Array.from({ length: 44 }, (_, i) => ({
+          x: ((i * 73) % 100) / 100,
+          y: ((i * 41) % 100) / 100,
+          vx: (((i % 7) - 3) * 0.00018) || 0.00012,
+          vy: -0.00016 - (i % 5) * 0.00004,
+          r: 1.3 + (i % 4) * 0.8,
+          alpha: 0.22 + (i % 5) * 0.11,
+        }));
+
+        if (finePointer) {
+          this.addEventListener(
+            "pointermove",
+            (event) => {
+              const rect = this.getBoundingClientRect();
+              pointerX = event.clientX - rect.left;
+              pointerY = event.clientY - rect.top;
+              normX = pointerX / rect.width - 0.5;
+              normY = pointerY / rect.height - 0.5;
+            },
+            { passive: true },
+          );
+          this.addEventListener("pointerleave", () => {
+            pointerX = -999;
+            pointerY = -999;
+            normX = 0;
+            normY = 0;
+          });
+        }
+
+        const obs = new IntersectionObserver(
+          (entries) => {
+            isVisible = Boolean(entries[0]?.isIntersecting);
+          },
+          { threshold: 0.02 },
+        );
+        obs.observe(this);
+
+        const frame = () => {
+          if (isVisible) {
+            // Smooth spring parallax across 3 layers
+            const targetX = finePointer ? -normX * 18 : 0;
+            const targetY = finePointer ? -normY * 14 : 0;
+            curBgX += (targetX - curBgX) * 0.09;
+            curBgY += (targetY - curBgY) * 0.09;
+
+            if (pointerLayer) {
+              pointerLayer.style.transform = `translate3d(${curBgX.toFixed(2)}px, ${curBgY.toFixed(2)}px, 0)`;
+            }
+            if (leftLayer) {
+              leftLayer.style.transform = `translate3d(${(-curBgX * 0.18).toFixed(2)}px, ${(-curBgY * 0.18).toFixed(2)}px, 0)`;
+            }
+            if (rightLayer) {
+              rightLayer.style.transform = `translate3d(${(-curBgX * 0.32).toFixed(2)}px, ${(-curBgY * 0.32).toFixed(2)}px, 0)`;
+            }
+
+            if (ctx) {
+              ctx.clearRect(0, 0, w, h);
+              if (pointerX > 0) {
+                const aura = ctx.createRadialGradient(pointerX, pointerY, 0, pointerX, pointerY, 170);
+                aura.addColorStop(0, "rgba(255, 224, 150, 0.16)");
+                aura.addColorStop(1, "rgba(255, 224, 150, 0)");
+                ctx.fillStyle = aura;
+                ctx.fillRect(pointerX - 170, pointerY - 170, 340, 340);
+              }
+
+              for (const m of motes) {
+                m.x = (m.x + m.vx + 1) % 1;
+                m.y = (m.y + m.vy + 1) % 1;
+                let mx = m.x * w;
+                let my = m.y * h;
+                let boost = 0;
+
+                if (pointerX > 0) {
+                  const dx = mx - pointerX;
+                  const dy = my - pointerY;
+                  const dist = Math.hypot(dx, dy);
+                  if (dist < 140 && dist > 1) {
+                    const push = (1 - dist / 140) * 26;
+                    mx += (dx / dist) * push;
+                    my += (dy / dist) * push;
+                    boost = (1 - dist / 140) * 0.45;
+                  }
+                }
+
+                ctx.beginPath();
+                ctx.arc(mx, my, m.r + boost * 1.4, 0, Math.PI * 2);
+                ctx.fillStyle = `rgba(255, 236, 185, ${(m.alpha + boost).toFixed(2)})`;
+                ctx.fill();
+              }
+            }
+          }
+          window.requestAnimationFrame(frame);
+        };
+        window.requestAnimationFrame(frame);
       }
     }
   }
