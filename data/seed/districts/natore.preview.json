@@ -8,21 +8,13 @@
     "division": "rajshahi",
     "tier": "preview",
     "tagline": {
-      "en": "Royal palaces of Rani Bhabani, Chalan Beel wetlands, and GI-certified Kachagolla",
-      "bn": "রাণী ভবানীর রাজবাড়ি, চলন বিল ও জিআই স্বীকৃত কাঁচাগোল্লার জেলা"
+      "en": "Royal Uttara Ganabhaban, Rani Bhabani Palace, Chalan-Halati Beel boats & GI Natore Kachagolla",
+      "bn": "উত্তরা গণভবন, রানী ভবানী রাজবাড়ি, চলনবিল-হালতিবিল এবং জিআই নাটোরের কাঁচাগোল্লা"
     },
     "knownFor": [
       {
-        "en": "Natore Rajbari & Uttara Gonobhaban",
-        "bn": "নাটোর রাজবাড়ি ও উত্তরা গণভবন"
-      },
-      {
-        "en": "Chalan Beel boat horizon",
-        "bn": "চলন বিল"
-      },
-      {
-        "en": "Natore Kachagolla (GI)",
-        "bn": "নাটোরের কাঁচাগোল্লা (জিআই)"
+        "en": "Uttara Ganabhaban (Dighapatia Palace), Rani Bhabani Palace, Halati/Chalan Beel & GI Kachagolla",
+        "bn": "উত্তরা গণভবন, রানী ভবানীর রাজবাড়ি, চলনবিল-হালতিবিল ও জিআই কাঁচাগোল্লা"
       }
     ],
     "distanceFromDhakaKm": 206,
@@ -33,8 +25,8 @@
     "heroMedia": {
       "url": "/images/photos/natore-hero.webp",
       "alt": {
-        "en": "Editorial vector vista representing Natore district in rajshahi division",
-        "bn": "রাজশাহী বিভাগের নাটোর জেলার দৃশ্যপট"
+        "en": "Scenic landmark and cultural heritage of Natore District",
+        "bn": "নাটোর জেলার ঐতিহাসিক ও প্রাকৃতিক দৃশ্যপট"
       },
       "credit": "Ratul Chandra Das (Wikimedia Commons)",
       "license": "cc-by-sa",
@@ -42,98 +34,372 @@
       "height": 720,
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%89%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A6%BE_%E0%A6%97%E0%A6%A8%E0%A6%AC%E0%A6%AD%E0%A6%A8_%E0%A7%A7.jpg"
     },
-    "bestMonths": [8, 9, 10, 11, 12, 1, 2],
+    "bestMonths": [7, 8, 9, 11, 12, 1, 2],
     "nearbyDistrictSlugs": ["rajshahi", "pabna", "sirajganj", "bogura", "naogaon"],
-    "updatedAt": "2026-12-15",
-    "searchAliases": ["natore", "নাটোর", "kachagolla", "uttara gonobhaban", "chalan beel"]
+    "updatedAt": "2026-12-27",
+    "searchAliases": ["natore", "নাটোর", "kachagolla", "uttara gonobhaban", "chalan beel"],
+    "introStory": {
+      "en": "Forever immortalized in Jibanananda Das's poem 'Banalata Sen', Natore is crowned by Dighapatia's sculpted Uttara Ganabhaban gardens, philanthropic queen Rani Bhabani's moated estate, sunken monsoon roads across Halati-Chalan Beel, and 260-year-old melt-in-the-mouth GI Kachagolla.",
+      "bn": "কবি জীবনানন্দ দাশের 'বনলতা সেন'-এর নাটোর—এখানে রয়েছে দীঘাপতিয়া রাজাদের উত্তরা গণভবন, মহীয়সী রানী ভবানীর রাজবাড়ি, বর্ষায় হালতি ও চলনবিলের ডুবন্ত সড়ক এবং ২৫০ বছরের ঐতিহ্যবাহী জিআই কাঁচাগোল্লা।"
+    },
+    "climateSummary": {
+      "en": "Monsoon Jul–Oct fills Halati & Chalan Beel like an inland sea; Nov–Feb ideal for royal palace gardens.",
+      "bn": "বর্ষায় (জুলাই–অক্টোবর) হালতি ও চলনবিল সমুদ্রসম; নভেম্বর–ফেব্রুয়ারি রাজবাড়ি ভ্রমণের সেরা সময়।"
+    },
+    "upazilas": [
+      {
+        "en": "Natore Sadar",
+        "bn": "Natore Sadar"
+      },
+      {
+        "en": "Singra (Chalan Beel)",
+        "bn": "Singra (Chalan Beel)"
+      },
+      {
+        "en": "Naldanga (Halati Beel)",
+        "bn": "Naldanga (Halati Beel)"
+      },
+      {
+        "en": "Baraigram",
+        "bn": "Baraigram"
+      },
+      {
+        "en": "Gurudaspur",
+        "bn": "Gurudaspur"
+      },
+      {
+        "en": "Lalpur",
+        "bn": "Lalpur"
+      },
+      {
+        "en": "Bagatipara",
+        "bn": "Bagatipara"
+      }
+    ],
+    "localTransportGuide": {
+      "en": "Rani Bhabani Rajbari sits 5 min rickshaw from Madrasa Mor; Uttara Ganabhaban lies 10 min north (CNG BDT 20–30); Halati Beel Patul Haptu lies 20 min north via Naldanga (CNG BDT 40).",
+      "bn": "মাদরাসা মোড় থেকে রানী ভবানী রাজবাড়ি রিকশায় ৫ মিনিট, উত্তরা গণভবন ১০ মিনিট ও হালতিবিল পাটুল ঘাট সিএনজিতে ২০ মিনিট।"
+    },
+    "dailyBudgetBdt": {
+      "budget": {
+        "min": 910,
+        "max": 1300
+      },
+      "mid": {
+        "min": 2320,
+        "max": 3770
+      },
+      "luxury": {
+        "min": 4930,
+        "max": 9280
+      }
+    },
+    "emergencyContacts": {
+      "touristPolice": "01320-163999 / 999",
+      "districtHospital": "Natore Adhunik Sadar Hospital (0771-62411)",
+      "fireService": "16163 / 999"
+    },
+    "foreignVisitorInfo": {
+      "permitRequired": false,
+      "atmAndCashNote": {
+        "en": "ATMs operate in Natore Sadar; carry BDT cash for local rickshaws, boats, and village eateries.",
+        "bn": "নাটোর সদরে এটিএম সুবিধা রয়েছে; স্থানীয় রিকশা, নৌকা ও বাজারের জন্য নগদ টাকা রাখুন।"
+      },
+      "networkCoverage": {
+        "en": "Reliable 4G mobile coverage across Natore Sadar and main tourist highways.",
+        "bn": "নাটোর সদর ও প্রধান সড়কে ভালো ৪জি নেটওয়ার্ক পাওয়া যায়।"
+      },
+      "etiquetteAndSafety": {
+        "en": "Passport/NID copy required at Uttara Ganabhaban ticket counter (closed Monday & Sundays intermittently — verify morning gates open 10:00 AM).",
+        "bn": "উত্তরা গণভবনে প্রবেশের জন্য এনআইডি বা পাসপোর্ট কপি সঙ্গে রাখা জরুরি।"
+      },
+      "touristPoliceContact": "01320-163999 / 999"
+    },
+    "directoryTags": ["heritage", "haor", "food", "day-trip", "nature"]
   },
   "places": [
     {
-      "slug": "uttara-ganabhaban-natore",
+      "slug": "uttara-ganabhaban-dighapatia",
       "districtSlug": "natore",
       "name": {
-        "en": "Uttara Ganabhaban (Dighapatia Rajbari)",
+        "en": "Uttara Ganabhaban (Dighapatia Royal Palace)",
         "bn": "উত্তরা গণভবন (দিঘাপতিয়া রাজবাড়ি)"
       },
       "category": "heritage",
       "coordinates": {
-        "lat": 24.4206,
-        "lng": 89.0006
+        "lat": 24.4264,
+        "lng": 89.0112
+      },
+      "upazila": {
+        "en": "Dighapatia (Sadar)",
+        "bn": "Dighapatia (Sadar)"
+      },
+      "howToReachFromSadar": {
+        "en": "3 km north of Madrasa Mor along Bogura highway (10 min CNG, BDT 25).",
+        "bn": "মাদরাসা মোড় থেকে ৩ কিমি উত্তরে সিএনজিতে ১০ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 90,
+        "max": 140
       },
       "story": {
-        "en": "18th-century moated palace complex with Italian marble sculptures, botanical gardens, and a clock tower.",
-        "bn": "চারপাশে পরিখা বেষ্টিত ১৮শ শতকের দিঘাপতিয়া রাজবাড়ি—যার চত্বরে রয়েছে মার্বেল ভাস্কর্য ও সুরম্য উদ্যান।"
+        "en": "43-acre Victorian Indo-Saracenic palace of the Dighapatia Maharajas adorned with a majestic clock-tower gateway, moat, Italian marble fountains, and rare mango species.",
+        "bn": "৪৩ একরজুড়ে দিঘাপতিয়া রাজাদের ভিক্টোরিয়ান প্রাসাদ, বিশাল ফটক, ইতালীয় মার্বেল ভাস্কর্য ও দুর্লভ উদ্যান; বর্তমানে প্রধানমন্ত্রীর উত্তরাঞ্চলীয় বাসভবন।"
+      },
+      "entryFeeBdt": {
+        "min": 30,
+        "max": 30
       },
       "openingHours": {
-        "en": "09:00–17:00",
-        "bn": "সকাল ৯:০০–বিকাল ৫:০০"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
-      "bestMonths": [8, 9, 10, 11, 12, 1, 2],
+      "bestMonths": [7, 8, 9, 11, 12, 1, 2],
       "unescoFlag": false,
       "media": [
         {
           "url": "/images/photos/natore-hero.webp",
           "alt": {
-            "en": "Uttara Ganabhaban (Dighapatia Rajbari)",
+            "en": "Uttara Ganabhaban (Dighapatia Royal Palace)",
             "bn": "উত্তরা গণভবন (দিঘাপতিয়া রাজবাড়ি)"
           },
-          "credit": "Ratul Chandra Das (Wikimedia Commons)",
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%89%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A6%BE_%E0%A6%97%E0%A6%A8%E0%A6%AC%E0%A6%AD%E0%A6%A8_%E0%A7%A7.jpg",
-          "width": 1280,
-          "height": 720
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "natore",
-        "uttara ganabhaban natore",
-        "uttara ganabhaban (dighapatia rajbari)",
+        "uttara ganabhaban dighapatia",
+        "uttara ganabhaban (dighapatia royal palace)",
         "উত্তরা গণভবন (দিঘাপতিয়া রাজবাড়ি)"
       ]
     },
     {
-      "slug": "rani-bhawani-rajbari-chalan-beel",
+      "slug": "rani-bhabani-palace-natore",
       "districtSlug": "natore",
       "name": {
-        "en": "Rani Bhabani Rajbari & Chalan Beel",
-        "bn": "রানী ভবানীর রাজবাড়ি ও চলন বিল"
+        "en": "Rani Bhabani Palace (Natore Rajbari)",
+        "bn": "রানী ভবানীর রাজবাড়ি"
       },
       "category": "heritage",
       "coordinates": {
-        "lat": 24.4346,
-        "lng": 89.0146
+        "lat": 24.4148,
+        "lng": 88.9838
+      },
+      "upazila": {
+        "en": "Natore Sadar",
+        "bn": "Natore Sadar"
+      },
+      "howToReachFromSadar": {
+        "en": "5 min rickshaw north of Madrasa Mor inside Bongajol quarter.",
+        "bn": "মাদরাসা মোড় থেকে বঙ্গজল এলাকায় রিকশায় ৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 110
       },
       "story": {
-        "en": "18th-century palace of philanthropist Rani Bhabani alongside the sweeping monsoon waters of Chalan Beel in Singra.",
-        "bn": "অষ্টাদশ শতকের প্রজাদরদী রানী ভবানীর রাজপ্রাসাদ ও বর্ষায় সমুদ্রসম চলন বিল।"
+        "en": "18th-century seat of philanthropic queen Rani Bhabani ('Ardha-Bangeshwari'), framed by Boro Taraf, Choto Taraf, twin moats, and historic Kali-Shiva shrines.",
+        "bn": "'অর্ধবঙ্গেশ্বরী' খ্যাত দানবীর মহারাণী ভবানীর ১৮শ শতকের ঐতিহাসিক প্রাসাদ ও মন্দির কমপ্লেক্স।"
       },
       "openingHours": {
-        "en": "09:00–17:00",
-        "bn": "সকাল ৯:০০–বিকাল ৫:০০"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
-      "bestMonths": [8, 9, 10, 11, 12, 1, 2],
+      "bestMonths": [7, 8, 9, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/puthia-temple-complex.webp",
+          "alt": {
+            "en": "Rani Bhabani Palace (Natore Rajbari)",
+            "bn": "রানী ভবানীর রাজবাড়ি"
+          },
+          "credit": "Tanweer Morshed (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shiva_temple_at_Puthia,_Rajshahi.JPG",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "natore",
+        "rani bhabani palace natore",
+        "rani bhabani palace (natore rajbari)",
+        "রানী ভবানীর রাজবাড়ি"
+      ]
+    },
+    {
+      "slug": "halati-beel-submersible-road",
+      "districtSlug": "natore",
+      "name": {
+        "en": "Halati Beel & Patul Mini Cox's Bazar",
+        "bn": "হালতি বিল ও পাটুল ঘাট"
+      },
+      "category": "haor",
+      "coordinates": {
+        "lat": 24.4822,
+        "lng": 89.0018
+      },
+      "upazila": {
+        "en": "Naldanga",
+        "bn": "Naldanga"
+      },
+      "howToReachFromSadar": {
+        "en": "20 min CNG north past Dighapatia into Patul Ghat submerged causeway (BDT 40).",
+        "bn": "দিঘাপতিয়া পেরিয়ে সিএনজিতে ২০ মিনিটে পাটুল হাপতু ঘাট।"
+      },
+      "recommendedDurationMin": {
+        "min": 90,
+        "max": 150
+      },
+      "story": {
+        "en": "Endless monsoon wetland bisected by a wave-lapped submersible stone road where visitors launch boats toward sunken Khajura island.",
+        "bn": "বর্ষায় ডুবন্ত সড়কের দুই পাশে অথৈ জলরাশি ও নৌকা ভ্রমণের জন্য মিনি কক্সবাজার খ্যাত বিল।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [7, 8, 9, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/tanguar-haor.webp",
+          "alt": {
+            "en": "Halati Beel & Patul Mini Cox's Bazar",
+            "bn": "হালতি বিল ও পাটুল ঘাট"
+          },
+          "credit": "wall-e71 (Wikimedia Commons)",
+          "license": "cc-by",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boat_in_Tanguar_haor.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "natore",
+        "halati beel submersible road",
+        "halati beel & patul mini cox's bazar",
+        "হালতি বিল ও পাটুল ঘাট"
+      ]
+    },
+    {
+      "slug": "chalan-beel-singra-museum",
+      "districtSlug": "natore",
+      "name": {
+        "en": "Chalan Beel Wetland & Chalan Beel Museum",
+        "bn": "চলনবিল ও চলনবিল জাদুঘর"
+      },
+      "category": "haor",
+      "coordinates": {
+        "lat": 24.4922,
+        "lng": 89.1812
+      },
+      "upazila": {
+        "en": "Singra / Gurudaspur",
+        "bn": "Singra / Gurudaspur"
+      },
+      "howToReachFromSadar": {
+        "en": "35 min east via Singra–Bogura highway -> 20 min boat into open Chalan Beel.",
+        "bn": "সিংড়া মহাসড়ক হয়ে ৩৫ মিনিটে তিশিখালী বা বিলদহর ঘাট।"
+      },
+      "recommendedDurationMin": {
+        "min": 120,
+        "max": 210
+      },
+      "story": {
+        "en": "Bangladesh's largest natural wetland (spanning 3 districts), bursting with monsoon lotus sails, winter mustard plains, and local Guru-dayal archaeological artifacts.",
+        "bn": "দেশের বৃহত্তম প্রাকৃতিক বিল; বর্ষায় পদ্ম-শাপলার নৌ-যাত্রা ও শীতে সরিষা ফুলের দিগন্ত।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [7, 8, 9, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/nikli-haor.webp",
+          "alt": {
+            "en": "Chalan Beel Wetland & Chalan Beel Museum",
+            "bn": "চলনবিল ও চলনবিল জাদুঘর"
+          },
+          "credit": "Frameofashik (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ANikli_Haor_10.jpg",
+          "width": 1200,
+          "height": 901
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "natore",
+        "chalan beel singra museum",
+        "chalan beel wetland & chalan beel museum",
+        "চলনবিল ও চলনবিল জাদুঘর"
+      ]
+    },
+    {
+      "slug": "green-valley-and-padma-lalpur",
+      "districtSlug": "natore",
+      "name": {
+        "en": "Green Valley Eco Park & Lalpur Padma Bank",
+        "bn": "গ্রীন ভ্যালি পার্ক ও লালপুর পদ্মা পাড়"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 24.2212,
+        "lng": 88.9722
+      },
+      "upazila": {
+        "en": "Lalpur",
+        "bn": "Lalpur"
+      },
+      "howToReachFromSadar": {
+        "en": "30 min south via Bonpara to Lalpur Bazar along sugar-cane estates.",
+        "bn": "বনপাড়া হয়ে লালপুর সড়কে ৩০ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 90,
+        "max": 150
+      },
+      "story": {
+        "en": "Lake-centered family park at Lalpur alongside Bangladesh's driest microclimate orchards and sweet winter date-palm jaggery huts.",
+        "bn": "লালপুরের সবুজ লেক উদ্যান ও শীতকালীন খেজুরের গুড়-পাটালি ঐতিহ্যের অঞ্চল।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [7, 8, 9, 11, 12, 1, 2],
       "unescoFlag": false,
       "media": [
         {
           "url": "/images/photos/natore-hero.webp",
           "alt": {
-            "en": "Rani Bhabani Rajbari & Chalan Beel",
-            "bn": "রানী ভবানীর রাজবাড়ি ও চলন বিল"
+            "en": "Green Valley Eco Park & Lalpur Padma Bank",
+            "bn": "গ্রীন ভ্যালি পার্ক ও লালপুর পদ্মা পাড়"
           },
-          "credit": "Ratul Chandra Das (Wikimedia Commons)",
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%89%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A6%BE_%E0%A6%97%E0%A6%A8%E0%A6%AC%E0%A6%AD%E0%A6%A8_%E0%A7%A7.jpg",
-          "width": 1280,
-          "height": 720
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "natore",
-        "rani bhawani rajbari chalan beel",
-        "rani bhabani rajbari & chalan beel",
-        "রানী ভবানীর রাজবাড়ি ও চলন বিল"
+        "green valley and padma lalpur",
+        "green valley eco park & lalpur padma bank",
+        "গ্রীন ভ্যালি পার্ক ও লালপুর পদ্মা পাড়"
       ]
     }
   ],
@@ -142,93 +408,151 @@
       "slug": "natore-kachagolla-gi",
       "districtSlug": "natore",
       "name": {
-        "en": "GI Natore Kachagolla & Chalan Beel Fish",
-        "bn": "নাটোরের জিআই কাঁচাগোল্লা ও চলন বিলের মাছ"
+        "en": "Natore Kachagolla (GI Certified Heritage Sweet)",
+        "bn": "নাটোরের ঐতিহ্যবাহী কাঁচাগোল্লা (GI)"
       },
       "description": {
-        "en": "Melt-in-the-mouth fresh chhana sweet invented in 1757 at Rani Bhabani's court, plus spicy Chalan Beel shutki and koi.",
-        "bn": "১৭৫৭ সালে রানী ভবানীর আমলে উদ্ভাবিত খাঁটি ছানার কাঁচাগোল্লা ও চলন বিলের কৈ-শুঁটকি।"
+        "en": "Invented in 1757 at Rani Bhabani's court by Madhusudan Pal — feathery uncooked fresh chhena gently sweetened with warm sugar & cardamom.",
+        "bn": "১৭৫৭ সালে রানী ভবানীর আমলে মধুসূদন পালের হাতে জন্ম নেওয়া দুধের ছানা-চিনির অমৃতসম জিআই কাঁচাগোল্লা।"
       },
       "priceRangeBdt": {
-        "min": 450,
-        "max": 700
+        "min": 520,
+        "max": 750
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Natore Heritage Kitchen",
-            "bn": "নাটোর ঐতিহ্যবাহী খাবার"
+            "en": "Dwarkadas / Madhu Bhandar (Lal Bazar)",
+            "bn": "দ্বারিকাদাস ও মধু ভাণ্ডার (লালবাজার)"
           },
           "area": {
-            "en": "Lal Bazar & Kanaikhali",
-            "bn": "লাল বাজার ও কানাইখালী"
+            "en": "Lal Bazar",
+            "bn": "লালবাজার"
+          }
+        },
+        {
+          "name": {
+            "en": "Kalibari Jaykali Mistanna",
+            "bn": "জয়কালী মিষ্টান্ন ভাণ্ডার"
+          },
+          "area": {
+            "en": "Kalibari",
+            "bn": "কালীবাড়ি"
           }
         }
       ],
       "media": {
         "url": "/images/photos/natore-kachagolla.webp",
         "alt": {
-          "en": "GI Natore Kachagolla & Chalan Beel Fish",
-          "bn": "নাটোরের জিআই কাঁচাগোল্লা ও চলন বিলের মাছ"
+          "en": "Natore Kachagolla (GI Certified Heritage Sweet)",
+          "bn": "নাটোরের ঐতিহ্যবাহী কাঁচাগোল্লা (GI)"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "natore",
         "natore kachagolla gi",
-        "gi natore kachagolla & chalan beel fish",
-        "নাটোরের জিআই কাঁচাগোল্লা ও চলন বিলের মাছ"
+        "natore kachagolla (gi certified heritage sweet)",
+        "নাটোরের ঐতিহ্যবাহী কাঁচাগোল্লা (GI)"
       ]
     },
     {
-      "slug": "natore-signature-specialty",
+      "slug": "chalan-beel-shutki-fish",
       "districtSlug": "natore",
       "name": {
-        "en": "Barind Duck Curry & Puffed Rice",
-        "bn": "বরেন্দ্র অঞ্চলের হাঁসের মাংস ও মুড়ি"
+        "en": "Chalan Beel Fresh Chital, Boal & Shutki Bhorta",
+        "bn": "চলনবিলের তাজা চিতল, বোয়াল ও বিখ্যাত শুঁটকি"
       },
       "description": {
-        "en": "Winter village delicacy of spicy slow-cooked duck curry paired with crisp rice flatbread or muri.",
-        "bn": "শীতের সন্ধ্যায় ঝাল হাঁসের মাংস ভুনা, চালের রুটি ও মচমচে মুড়ি।"
+        "en": "Sun-cured small wetland fish from Chalan Beel alongside fresh sweetwater prawn curries served hot at Madrasa Mor.",
+        "bn": "চলনবিলের ঐতিহ্যবাহী শুঁটকি ভর্তা ও তাজা চিতল-বোয়াল মাছের ঝাল রান্না।"
       },
       "priceRangeBdt": {
         "min": 200,
-        "max": 450
+        "max": 420
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Natore Central Bazaar & Heritage Hotels",
-            "bn": "নাটোর কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+            "en": "Ujan Bhati / Hotel Abakash",
+            "bn": "মাদ্রাসা মোড় বাঙালি হোটেল"
           },
           "area": {
-            "en": "Natore Sadar",
-            "bn": "নাটোর সদর"
+            "en": "Madrasa Mor",
+            "bn": "মাদরাসা মোড়"
           }
         }
       ],
       "media": {
-        "url": "/images/photos/barind-duck-curry.webp",
+        "url": "/images/photos/shutki-bhorta.webp",
         "alt": {
-          "en": "Barind Duck Curry & Puffed Rice",
-          "bn": "বরেন্দ্র অঞ্চলের হাঁসের মাংস ও মুড়ি"
+          "en": "Chalan Beel Fresh Chital, Boal & Shutki Bhorta",
+          "bn": "চলনবিলের তাজা চিতল, বোয়াল ও বিখ্যাত শুঁটকি"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-26",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "natore",
-        "barind duck curry & puffed rice",
-        "বরেন্দ্র অঞ্চলের হাঁসের মাংস ও মুড়ি"
+        "chalan beel shutki fish",
+        "chalan beel fresh chital, boal & shutki bhorta",
+        "চলনবিলের তাজা চিতল, বোয়াল ও বিখ্যাত শুঁটকি"
+      ]
+    },
+    {
+      "slug": "lalpur-khejurer-gur-pitha",
+      "districtSlug": "natore",
+      "name": {
+        "en": "Lalpur Khejurer Patali Gur & Kheer Bhapa",
+        "bn": "লালপুরের খেজুর গুড় ও ক্ষীর ভাপা পিঠা"
+      },
+      "description": {
+        "en": "Artisan winter date-palm jaggery blocks boiled in Lalpur villages folded inside hot coconut rice cakes.",
+        "bn": "লালপুরের খাঁটি খেজুর পাটালি গুড় ও শীতের ভাপা পিঠা।"
+      },
+      "priceRangeBdt": {
+        "min": 150,
+        "max": 320
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Lalpur & Bonpara Winter Gur Stalls",
+            "bn": "লালপুর ও বনপাড়া গুড় বাজার"
+          },
+          "area": {
+            "en": "Lalpur",
+            "bn": "লালপুর"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/natore-kachagolla.webp",
+        "alt": {
+          "en": "Lalpur Khejurer Patali Gur & Kheer Bhapa",
+          "bn": "লালপুরের খেজুর গুড় ও ক্ষীর ভাপা পিঠা"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "natore",
+        "lalpur khejurer gur pitha",
+        "lalpur khejurer patali gur & kheer bhapa",
+        "লালপুরের খেজুর গুড় ও ক্ষীর ভাপা পিঠা"
       ]
     }
   ],
@@ -275,238 +599,592 @@
   ],
   "routes": [
     {
-      "id": "dhaka-natore-train",
-      "districtSlug": "natore",
-      "origin": "dhaka",
-      "summaryMode": "train",
-      "easiestBadge": true,
-      "totalDistanceKm": 206,
-      "totalDurationMin": {
-        "min": 230,
-        "max": 311
-      },
-      "totalFareBdt": {
-        "min": 320,
-        "max": 980
-      },
-      "tips": {
-        "en": "Lalmoni, Rangpur, Ekota, and Kurigram Express stop at Natore.",
-        "bn": "উত্তরবঙ্গগামী প্রায় সব আন্তঃনগর ট্রেনে সাড়ে ৪ ঘণ্টায় নাটোর পৌঁছানো যায়।"
-      },
-      "legs": [
-        {
-          "mode": "train",
-          "fromHub": {
-            "en": "Kamalapur Railway Station, Dhaka",
-            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
-          },
-          "toHub": {
-            "en": "Natore Sadar",
-            "bn": "নাটোর সদর"
-          },
-          "operators": [],
-          "durationMin": {
-            "min": 230,
-            "max": 311
-          },
-          "fareBdt": {
-            "min": 320,
-            "max": 980
-          },
-          "note": {
-            "en": "Lalmoni, Rangpur, Ekota, and Kurigram Express stop at Natore.",
-            "bn": "উত্তরবঙ্গগামী প্রায় সব আন্তঃনগর ট্রেনে সাড়ে ৪ ঘণ্টায় নাটোর পৌঁছানো যায়।"
-          }
-        }
-      ],
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["natore", "dhaka", "train", "dhaka to natore"]
-    },
-    {
-      "id": "dhaka-natore-bus-alt",
+      "id": "dhaka-natore-bus-1",
       "districtSlug": "natore",
       "origin": "dhaka",
       "summaryMode": "bus",
-      "easiestBadge": false,
-      "totalDistanceKm": 206,
+      "easiestBadge": true,
+      "totalDistanceKm": 215,
       "totalDurationMin": {
-        "min": 248,
-        "max": 330
+        "min": 280,
+        "max": 322
       },
       "totalFareBdt": {
-        "min": 453,
-        "max": 865
+        "min": 550,
+        "max": 1200
       },
-      "tips": {
-        "en": "Frequent AC and non-AC coaches depart Gabtoli, Mohakhali, or Sayedabad for Natore throughout the day.",
-        "bn": "ঢাকার গাবতলী, মহাখালী বা সায়েদাবাদ থেকে সারা দিন নাটোর-গামী এসি ও নন-এসি বাস পাওয়া যায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Non-AC Coach (Hanif / Shyamoli / Bablu)",
+            "bn": "নন-এসি কোচ"
+          },
+          "fareBdt": {
+            "min": 580,
+            "max": 580
+          }
+        },
+        {
+          "className": {
+            "en": "AC Business (National / Desh)",
+            "bn": "এসি কোচ (ন্যাশনাল / দেশ)"
+          },
+          "fareBdt": {
+            "min": 1150,
+            "max": 1150
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "06:00–23:30 every 25 min from Kalyanpur & Gabtoli via Jamuna Bridge -> Bonpara -> Natore",
+        "bn": "কল্যাণপুর-গাবতলী থেকে প্রতি ২৫ মিনিটে বনপাড়া হয়ে নাটোর"
       },
+      "localLastMile": {
+        "en": "Madrasa Mor bus drop sits 5 min rickshaw from Rajbari & Kachagolla Lal Bazar",
+        "bn": "মাদরাসা মোড় থেকেই রাজবাড়ি ও লালবাজার ৫ মিনিট"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "bus",
           "fromHub": {
-            "en": "Gabtoli / Sayedabad / Mohakhali Terminal, Dhaka",
-            "bn": "গাবতলী / সায়েদাবাদ / মহাখালী টার্মিনাল, ঢাকা"
+            "en": "Dhaka (Kalyanpur/Gabtoli)",
+            "bn": "ঢাকা (কল্যাণপুর)"
           },
           "toHub": {
-            "en": "Natore Bus Stand",
-            "bn": "নাটোর বাস স্ট্যান্ড"
+            "en": "Natore (Madrasa Mor)",
+            "bn": "নাটোর (মাদরাসা মোড়)"
           },
-          "operators": [],
+          "operators": ["National Travels", "Desh Travels", "Hanif Enterprise", "Bablu Enterprise"],
           "durationMin": {
-            "min": 248,
-            "max": 330
+            "min": 280,
+            "max": 322
           },
           "fareBdt": {
-            "min": 453,
-            "max": 865
-          },
-          "note": {
-            "en": "Direct highway coach option with flexible departure times.",
-            "bn": "সরাসরি মহাসড়ক বাস রুট; সুবিধাজনক সময়ে ছাড়ে।"
+            "min": 550,
+            "max": 1200
           }
         }
       ],
-      "lastVerified": "2026-12-26",
-      "updatedAt": "2026-12-26",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["natore", "dhaka", "bus", "dhaka to natore"]
+    },
+    {
+      "id": "dhaka-natore-train-2",
+      "districtSlug": "natore",
+      "origin": "dhaka",
+      "summaryMode": "train",
+      "easiestBadge": false,
+      "totalDistanceKm": 282,
+      "totalDurationMin": {
+        "min": 310,
+        "max": 357
+      },
+      "totalFareBdt": {
+        "min": 350,
+        "max": 1000
+      },
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Shovon Chair",
+            "bn": "শোভন চেয়ার"
+          },
+          "fareBdt": {
+            "min": 365,
+            "max": 365
+          }
+        },
+        {
+          "className": {
+            "en": "Snigdha (AC Chair)",
+            "bn": "স্নিগ্ধা (এসি)"
+          },
+          "fareBdt": {
+            "min": 695,
+            "max": 695
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Ekota, Drutojan, Nilsagar, Lalmoni, Chilahati & Silkcity Expresses serve Natore / Abdulpur Junction",
+        "bn": "একতা, দ্রুতযান, নীলসাগর, বুড়িমারী ও চিলাহাটি এক্সপ্রেস নাটোর থামে"
+      },
+      "localLastMile": {
+        "en": "Natore Railway Station sits 10 min rickshaw from Rajbari and Madrasa Mor",
+        "bn": "নাটোর স্টেশন থেকে রিকশায় ১০ মিনিটে রাজবাড়ি ও শহর"
+      },
+      "bookingLinks": [],
+      "legs": [
+        {
+          "mode": "train",
+          "fromHub": {
+            "en": "Dhaka Kamalapur",
+            "bn": "ঢাকা কমলাপুর"
+          },
+          "toHub": {
+            "en": "Natore Railway Station",
+            "bn": "নাটোর রেলস্টেশন"
+          },
+          "operators": ["Ekota Express", "Drutojan Express", "Nilsagar Express", "Lalmoni Express"],
+          "durationMin": {
+            "min": 310,
+            "max": 357
+          },
+          "fareBdt": {
+            "min": 350,
+            "max": 1000
+          }
+        }
+      ],
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["natore", "dhaka", "train", "dhaka to natore"]
     }
   ],
   "stays": [
     {
-      "id": "stay-natore-primary",
+      "id": "stay-natore-1",
       "districtSlug": "natore",
       "name": {
-        "en": "Hotel VIP / Chalan Beel Resort",
-        "bn": "হোটেল ভিআইপি, নাটোর"
+        "en": "Banalata Eco Resort & Luxmipur",
+        "bn": "বনলতা ইকো রিসোর্ট ও লক্ষ্মীপুর গেস্ট হাউস"
       },
       "tier": "mid",
       "area": {
-        "en": "Madrasa Mor, Natore",
-        "bn": "মাদ্রাসা মোড়, নাটোর"
+        "en": "Dighapatia / Sadar",
+        "bn": "দিঘাপতিয়া"
       },
+      "address": {
+        "en": "Near Uttara Ganabhaban, Natore",
+        "bn": "উত্তরা গণভবন সংলগ্ন, নাটোর"
+      },
+      "amenities": ["ac", "wifi", "garden", "parking"],
       "priceBandBdt": {
-        "min": 1300,
+        "min": 2200,
+        "max": 4800
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "natore",
+        "banalata eco resort & luxmipur",
+        "বনলতা ইকো রিসোর্ট ও লক্ষ্মীপুর গেস্ট হাউস"
+      ]
+    },
+    {
+      "id": "stay-natore-2",
+      "districtSlug": "natore",
+      "name": {
+        "en": "Hotel Vip / Hotel Raj Residential",
+        "bn": "হোটেল ভিআইপি ও হোটেল রাজ"
+      },
+      "tier": "budget",
+      "area": {
+        "en": "Madrasa Mor",
+        "bn": "মাদরাসা মোড়"
+      },
+      "address": {
+        "en": "Kanikhali / Madrasa Mor, Natore Sadar",
+        "bn": "মাদরাসা মোড়, নাটোর"
+      },
+      "amenities": ["ac", "wifi"],
+      "priceBandBdt": {
+        "min": 1000,
+        "max": 2200
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["natore", "hotel vip / hotel raj residential", "হোটেল ভিআইপি ও হোটেল রাজ"]
+    },
+    {
+      "id": "stay-natore-3",
+      "districtSlug": "natore",
+      "name": {
+        "en": "Natore Circuit House & Dak Bungalow",
+        "bn": "নাটোর সার্কিট হাউস"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Rajbari Area",
+        "bn": "রাজবাড়ি এলাকা"
+      },
+      "address": {
+        "en": "Circuit House Road, Natore",
+        "bn": "সার্কিট হাউস রোড, নাটোর"
+      },
+      "amenities": ["ac", "garden", "security"],
+      "priceBandBdt": {
+        "min": 1800,
         "max": 3500
       },
       "isSponsored": false,
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["natore", "hotel vip / chalan beel resort"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["natore", "natore circuit house & dak bungalow", "নাটোর সার্কিট হাউস"]
     }
   ],
   "traditions": [
     {
-      "slug": "natore-living-tradition",
+      "slug": "natore-tradition-1",
       "districtSlug": "natore",
       "name": {
-        "en": "Bonolota Sen Literary Heritage & Kachagolla Craft",
-        "bn": "বনলতা সেন ও কাঁচাগোল্লা শিল্প"
+        "en": "260 Years of GI Natore Kachagolla Craft",
+        "bn": "আড়াইশো বছরের জিআই নাটোর কাঁচাগোল্লা"
       },
       "description": {
-        "en": "Immortalized by Jibanananda Das's poem Bonolota Sen and 260 years of artisanal sweet-making.",
-        "bn": "জীবনানন্দ দাশের 'বনলতা সেন' কবিতা ও আড়াইশ বছরের পুরনো কাঁচাগোল্লা তৈরির ঐতিহ্য।"
+        "en": "Sweetmaker Madhusudan Pal turned accidentally left-over sourless chhena and raw sugar into Bengal's lightest milk sweet in 1757.",
+        "bn": "১৭৫৭ সালে লালবাজারের মধুসূদন পালের হাত ধরে সূচনা হওয়া রসালো ও হালকা ছানার মিষ্টি।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "natore",
-        "bonolota sen literary heritage & kachagolla craft",
-        "বনলতা সেন ও কাঁচাগোল্লা শিল্প"
+        "260 years of gi natore kachagolla craft",
+        "আড়াইশো বছরের জিআই নাটোর কাঁচাগোল্লা"
+      ]
+    },
+    {
+      "slug": "natore-tradition-2",
+      "districtSlug": "natore",
+      "name": {
+        "en": "Monsoon Beel Fishing & Wetland Life",
+        "bn": "হালতি ও চলনবিলের নৌকা ও মৎস্য সংস্কৃতি"
+      },
+      "description": {
+        "en": "Thousands of flat-bottomed dinghies navigate submerged paddy fields each monsoon hauling wetland catch to Patul and Singra.",
+        "bn": "বর্ষায় বিলের ডুবন্ত গ্রামে ডিঙি নৌকায় যাতায়াত ও মিঠাপানির মাছ ধরার ঐতিহ্য।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "natore",
+        "monsoon beel fishing & wetland life",
+        "হালতি ও চলনবিলের নৌকা ও মৎস্য সংস্কৃতি"
       ]
     }
   ],
   "stories": [
     {
-      "slug": "natore-short-history",
+      "slug": "natore-story-1",
       "districtSlug": "natore",
       "title": {
-        "en": "Rani Bhabani's Enlightenment & the Birth of Kachagolla",
-        "bn": "রানী ভবানীর নাটোর ও কাঁচাগোল্লার জন্ম"
+        "en": "How Kachagolla Was Born by Mistake",
+        "bn": "দুই মণ ছানা বাঁচাতে কাঁচাগোল্লার উদ্ভব"
       },
       "summary": {
-        "en": "Eighteenth-century zamindar patronage of temples, poetry, and cuisine.",
-        "bn": "রানী ভবানীর প্রজাকল্যাণ ও নাটোরের সাংস্কৃতিক ঐতিহ্য।"
+        "en": "When regular sweet cooks failed to arrive, Madhusudan Pal blended raw chhena and warm sugar.",
+        "bn": "কারিগর না আসায় নষ্ট হওয়ার হাত থেকে ছানা বাঁচাতে গিয়েই জন্ম নেয় বিখ্যাত কাঁচাগোল্লা।"
       },
       "body": {
-        "en": "Under Rani Bhabani in the 1750s, Natore became Bengal's second-largest zamindari, famous for educational patronage, architecture, and accidental culinary magic when a sweetmaker turned surplus chhana into Kachagolla.",
-        "bn": "১৭৫০-এর দশকে রানী ভবানীর শাসনে নাটোর শিক্ষা, স্থাপত্য ও সংস্কৃতিতে সমৃদ্ধ হয়ে ওঠে এবং লাল বাজারে জন্ম নেয় বিখ্যাত কাঁচাগোল্লা।"
+        "en": "Refusing to waste 80 kg of fresh chhena ordered for Rani Bhabani's feast, master cook Madhusudan gently stirred uncooked chhena with syrup — creating an instant favorite named Kachagolla ('raw ball').",
+        "bn": "রানী ভবানীর ভোজের জন্য তৈরি দু'মণ ছানা পাক না দিয়ে সরাসরি চিনির রসে মাখিয়ে পরিবেশন করায় তাৎক্ষণিক প্রশংসা পায় 'কাঁচাগোল্লা'।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "natore",
-        "natore history",
-        "rani bhabani's enlightenment & the birth of kachagolla",
-        "রানী ভবানীর নাটোর ও কাঁচাগোল্লার জন্ম"
+        "history",
+        "how kachagolla was born by mistake",
+        "দুই মণ ছানা বাঁচাতে কাঁচাগোল্লার উদ্ভব"
+      ]
+    },
+    {
+      "slug": "natore-story-2",
+      "districtSlug": "natore",
+      "title": {
+        "en": "Jibanananda's Natore & Banalata Sen",
+        "bn": "জীবনানন্দ দাশের 'নাটোরের বনলতা সেন'"
+      },
+      "summary": {
+        "en": "Quiet dark-green moats and Dighapatia trees inspired Bengali literature's most quoted line.",
+        "bn": "শান্ত রাজবাড়ি, দীঘির জলের পাখি আর সবুজ বৃক্ষরাজি আজও কবিপ্রেমীদের মনে দোলা দেয়।"
+      },
+      "body": {
+        "en": "To generations across South Asia, Natore evokes serene twilight stillness along ancient palace ponds.",
+        "bn": "বাংলার শ্রেষ্ঠতম রূপক-কবিতার শহর হিসেবে নাটোর চির অমর।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "natore",
+        "history",
+        "jibanananda's natore & banalata sen",
+        "জীবনানন্দ দাশের 'নাটোরের বনলতা সেন'"
       ]
     }
   ],
   "events": [
     {
-      "slug": "natore-annual-festival",
+      "slug": "natore-event-1",
       "districtSlug": "natore",
       "name": {
-        "en": "Natore Baishakhi & Winter Folk Fair",
-        "bn": "নাটোর বৈশাখী ও শীতকালীন লোকমেলা"
+        "en": "Chalan Beel Monsoon Boat Regatta & Kachagolla Mela",
+        "bn": "হালতি ও চলনবিল নৌ-ভ্রমণ মৌসুম"
       },
       "description": {
-        "en": "Seasonal cultural fair in Natore featuring local artisans, pitha stalls, folk music, and riverside gatherings.",
-        "bn": "নাটোর জেলার ঐতিহ্যবাহী হস্তশিল্প, পিঠা উৎসব ও লোকসংগীতের বার্ষিক মেলা।"
+        "en": "Monsoon July–September boat festivities across Patul and Singra along winter mango fairs.",
+        "bn": "জুলাই–সেপ্টেম্বরে পাটুল ও চলনবিলে বর্ষা ভ্রমণ এবং স্থানীয় গ্রামীণ মেলা।"
       },
-      "months": [4, 11, 12],
-      "banglaCalendarNote": {
-        "en": "1st Boishakh & Agrahayan",
-        "bn": "১লা বৈশাখ ও অগ্রহায়ণ"
-      },
+      "months": [7, 8, 9],
       "location": {
-        "en": "Natore Sadar Town",
-        "bn": "নাটোর সদর"
+        "en": "Halati Beel & Chalan Beel",
+        "bn": "হালতি বিল ও চলনবিল"
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["natore", "festival", "mela", "natore"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "natore",
+        "festival",
+        "chalan beel monsoon boat regatta & kachagolla mela",
+        "হালতি ও চলনবিল নৌ-ভ্রমণ মৌসুম"
+      ]
     }
   ],
   "itineraries": [
     {
-      "slug": "natore-weekend-itinerary",
+      "slug": "natore-itinerary-1",
       "districtSlug": "natore",
       "title": {
-        "en": "2-Day Natore Explorer Plan",
-        "bn": "নাটোর ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+        "en": "Twin Palaces, Halati Beel & Kachagolla Same-Day/Overnight Trip",
+        "bn": "উত্তরা গণভবন, রানী ভবানী রাজবাড়ি, হালতিবিল ও কাঁচাগোল্লা ভ্রমণ"
       },
-      "durationDays": 2,
+      "durationDays": 1,
       "summary": {
-        "en": "A balanced two-day route from Dhaka covering Uttara Ganabhaban (Dighapatia Rajbari), signature local dishes, and cultural landmarks.",
-        "bn": "ঢাকা থেকে যাতায়াতসহ উত্তরা গণভবন (দিঘাপতিয়া রাজবাড়ি), স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+        "en": "Morning Rani Bhabani -> Uttara Ganabhaban -> Lal Bazar Kachagolla -> Halati Beel sunset boat ride.",
+        "bn": "সকালে রানী ভবানী রাজবাড়ি ও উত্তরা গণভবন -> লালবাজারের কাঁচাগোল্লা -> বিকেলে হালতিবিলে নৌ-ভ্রমণ।"
       },
       "days": [
         {
           "dayNumber": 1,
           "title": {
-            "en": "Arrival & Uttara Ganabhaban (Dighapatia Rajbari)",
-            "bn": "আগমন ও উত্তরা গণভবন (দিঘাপতিয়া রাজবাড়ি)"
+            "en": "Royal Palaces to Halati Beel Sunset",
+            "bn": "জোড়া রাজবাড়ি থেকে হালতিবিল"
           },
-          "placeSlugs": ["uttara-ganabhaban-natore"],
+          "placeSlugs": [
+            "rani-bhabani-palace-natore",
+            "uttara-ganabhaban-dighapatia",
+            "halati-beel-submersible-road",
+            "chalan-beel-singra-museum"
+          ],
           "summary": {
-            "en": "Arrive from Dhaka, check into your local stay, explore Uttara Ganabhaban (Dighapatia Rajbari), and enjoy GI Natore Kachagolla & Chalan Beel Fish for dinner.",
-            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে উত্তরা গণভবন (দিঘাপতিয়া রাজবাড়ি) ঘুরে দেখুন এবং রাতে নাটোরের জিআই কাঁচাগোল্লা ও চলন বিলের মাছ উপভোগ করুন।"
-          }
-        },
-        {
-          "dayNumber": 2,
-          "title": {
-            "en": "Rani Bhabani Rajbari & Chalan Beel & Return to Dhaka",
-            "bn": "রানী ভবানীর রাজবাড়ি ও চলন বিল ও ঢাকায় ফেরা"
-          },
-          "placeSlugs": ["rani-bhawani-rajbari-chalan-beel"],
-          "summary": {
-            "en": "Morning visit to Rani Bhabani Rajbari & Chalan Beel, pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
-            "bn": "সকালে রানী ভবানীর রাজবাড়ি ও চলন বিল ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+            "en": "Royal Palaces to Halati Beel Sunset",
+            "bn": "জোড়া রাজবাড়ি থেকে হালতিবিল"
           }
         }
       ],
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["natore", "itinerary", "2 day plan", "natore"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "natore",
+        "itinerary",
+        "twin palaces, halati beel & kachagolla same-day/overnight trip",
+        "উত্তরা গণভবন, রানী ভবানী রাজবাড়ি, হালতিবিল ও কাঁচাগোল্লা ভ্রমণ"
+      ]
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest-natore-1",
+      "districtSlug": "natore",
+      "name": {
+        "en": "Dwarkadas / Madhusudan Pal Mistanna (Est. 1760s)",
+        "bn": "দ্বারিকাদাস ও মধুসূদন পাল মিষ্টান্ন (আসল কাঁচাগোল্লা)"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "Lal Bazar",
+        "bn": "লালবাজার"
+      },
+      "address": {
+        "en": "Lal Bazar Main Lane, Natore Sadar",
+        "bn": "লালবাজার, নাটোর সদর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Authentic GI Natore Kachagolla & Obak Sandesh",
+          "bn": "আসল জিআই কাঁচাগোল্লা ও অবাক সন্দেশ"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 160,
+        "max": 450
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "natore",
+        "dwarkadas / madhusudan pal mistanna (est. 1760s)",
+        "দ্বারিকাদাস ও মধুসূদন পাল মিষ্টান্ন (আসল কাঁচাগোল্লা)"
+      ]
+    },
+    {
+      "id": "rest-natore-2",
+      "districtSlug": "natore",
+      "name": {
+        "en": "Jaykali Mistanna Bhandar",
+        "bn": "জয়কালী মিষ্টান্ন ভাণ্ডার"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "Kalibari / Station Bazar",
+        "bn": "কালীবাড়ি"
+      },
+      "address": {
+        "en": "Kalibari Mor, Natore",
+        "bn": "কালীবাড়ি মোড়, নাটোর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Kachagolla, Cream Jam & Curd",
+          "bn": "কাঁচাগোল্লা ও ক্রিমজাম"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 140,
+        "max": 380
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["natore", "jaykali mistanna bhandar", "জয়কালী মিষ্টান্ন ভাণ্ডার"]
+    },
+    {
+      "id": "rest-natore-3",
+      "districtSlug": "natore",
+      "name": {
+        "en": "Hotel Food Village / Abakash Dine",
+        "bn": "হোটেল ফুড ভিলেজ অ্যান্ড অবকাশ"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Madrasa Mor",
+        "bn": "মাদরাসা মোড়"
+      },
+      "address": {
+        "en": "Madrasa Mor Central Highway, Natore",
+        "bn": "মাদরাসা মোড়, নাটোর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Chalan Beel Boal, Kacchi & Deshi Murgi",
+          "bn": "চলনবিলের বোয়াল, কাচ্চি ও দেশি মুরগি"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 240,
+        "max": 520
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["natore", "hotel food village / abakash dine", "হোটেল ফুড ভিলেজ অ্যান্ড অবকাশ"]
+    },
+    {
+      "id": "rest-natore-4",
+      "districtSlug": "natore",
+      "name": {
+        "en": "Green Valley Park Lakeside Kitchen",
+        "bn": "গ্রীন ভ্যালি পার্ক রেস্তোরাঁ"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Lalpur",
+        "bn": "লালপুর"
+      },
+      "address": {
+        "en": "Green Valley Eco Park, Lalpur, Natore",
+        "bn": "লালপুর, নাটোর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Bengali Lunch Set & Kabab Platter",
+          "bn": "বাঙালি থালি ও কাবাব"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 260,
+        "max": 600
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["natore", "green valley park lakeside kitchen", "গ্রীন ভ্যালি পার্ক রেস্তোরাঁ"]
+    },
+    {
+      "id": "rest-natore-5",
+      "districtSlug": "natore",
+      "name": {
+        "en": "Patul Halati Beel Fish Ghor",
+        "bn": "হালতিবিল পাটুল ফিশ ঘর"
+      },
+      "type": "local-bazaar",
+      "area": {
+        "en": "Patul Ghat",
+        "bn": "পাটুল ঘাট"
+      },
+      "address": {
+        "en": "Submersible Road Boat Ghat, Naldanga",
+        "bn": "পাটুল ঘাট, নলডাঙ্গা"
+      },
+      "signatureDishes": [
+        {
+          "en": "Crisp Fried Koi, Chingri & Potato Bhorta",
+          "bn": "মচমচে কই ভাজা, চিংড়ি ও আলু ভর্তা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 180,
+        "max": 380
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["natore", "patul halati beel fish ghor", "হালতিবিল পাটুল ফিশ ঘর"]
+    }
+  ],
+  "heritages": [
+    {
+      "slug": "natore-heritage-1",
+      "districtSlug": "natore",
+      "name": {
+        "en": "Natore Royal Palaces & Kachagolla GI Heritage",
+        "bn": "নাটোরের যুগল রাজপ্রাসাদ ও কাঁচাগোল্লা জিআই ঐতিহ্য"
+      },
+      "heritageType": "architectural",
+      "summary": {
+        "en": "Twin royal estates (Dighapatia & Rani Bhabani) paired with GI-registered Natore Kachagolla.",
+        "bn": "দিঘাপতিয়া ও রানী ভবানীর জোড়া রাজবাড়ি এবং জিআই কাঁচাগোল্লা ঐতিহ্য।"
+      },
+      "period": {
+        "en": "1734–1908 CE",
+        "bn": "১৭৩৪–১৯০৮"
+      },
+      "unescoFlag": false,
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "natore",
+        "natore royal palaces & kachagolla gi heritage",
+        "নাটোরের যুগল রাজপ্রাসাদ ও কাঁচাগোল্লা জিআই ঐতিহ্য"
+      ]
     }
   ]
 }

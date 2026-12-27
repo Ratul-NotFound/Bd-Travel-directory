@@ -8,21 +8,13 @@
     "division": "rajshahi",
     "tier": "preview",
     "tagline": {
-      "en": "Clean Padma river city famed for silk looms, Puthia temples, and Fazli mangoes",
-      "bn": "রেশম শিল্প, পুঠিয়া রাজবাড়ি, পদ্মাপাড় ও ফজলি আমের পরিচ্ছন্ন শহর"
+      "en": "Silk City on the Padma: Puthia Hindu temples, 1523 Bagha Mosque, Varendra Museum & Kalai Ruti",
+      "bn": "পদ্মাপাড়ের রেশম নগরী রাজশাহী: পুঠিয়া রাজবাড়ি ও মন্দির, বাঘা মসজিদ, বরেন্দ্র জাদুঘর ও কালাই রুটি"
     },
     "knownFor": [
       {
-        "en": "Puthia Temple Complex",
-        "bn": "পুঠিয়া রাজবাড়ি ও মন্দির"
-      },
-      {
-        "en": "Rajshahi Silk (GI)",
-        "bn": "রাজশাহী সিল্ক (জিআই)"
-      },
-      {
-        "en": "Varendra Research Museum",
-        "bn": "বরেন্দ্র গবেষণা জাদুঘর"
+        "en": "Puthia Temple Complex, Varendra Research Museum, Bagha Mosque, GI Rajshahi Silk & Mangoes",
+        "bn": "পুঠিয়া মন্দির কমপ্লেক্স, বরেন্দ্র গবেষণা জাদুঘর, বাঘা মসজিদ, রেশম সিল্ক ও আম"
       }
     ],
     "distanceFromDhakaKm": 256,
@@ -33,8 +25,8 @@
     "heroMedia": {
       "url": "/images/photos/rajshahi-hero.webp",
       "alt": {
-        "en": "Editorial vector vista representing Rajshahi district in rajshahi division",
-        "bn": "রাজশাহী বিভাগের রাজশাহী জেলার দৃশ্যপট"
+        "en": "Scenic landmark and cultural heritage of Rajshahi District",
+        "bn": "রাজশাহী জেলার ঐতিহাসিক ও প্রাকৃতিক দৃশ্যপট"
       },
       "credit": "Tanweer Morshed (Wikimedia Commons)",
       "license": "cc-by-sa",
@@ -42,44 +34,138 @@
       "height": 720,
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shiva_temple_at_Puthia,_Rajshahi.JPG"
     },
-    "bestMonths": [10, 11, 12, 1, 2, 5, 6],
+    "bestMonths": [11, 12, 1, 2, 5, 6],
     "nearbyDistrictSlugs": ["chapainawabganj", "naogaon", "natore", "kushtia"],
-    "updatedAt": "2026-12-15",
-    "searchAliases": ["rajshahi", "রাজশাহী", "puthia", "silk", "varendra"]
+    "updatedAt": "2026-12-27",
+    "searchAliases": ["rajshahi", "রাজশাহী", "puthia", "silk", "varendra"],
+    "introStory": {
+      "en": "Known across Bangladesh as the cleanest riverside Silk City overlooking the shimmering Padma, Rajshahi pairs 18th-century terracotta temples at Puthia and Sultanate Bagha Mosque with Bangladesh's oldest Varendra Museum, mango avenues, and sizzling Kalai Ruti flatbreads.",
+      "bn": "পরিচ্ছন্ন ও ছায়াঘেরা রেশম নগরী রাজশাহী—পদ্মা তীরে রয়েছে ঐতিহাসিক পুঠিয়া রাজবাড়ি-মন্দির, ১৫২৩ সালের বাঘা মসজিদ, দেশের প্রাচীনতম বরেন্দ্র জাদুঘর, সিল্ক শোরুম ও সুস্বাদু কালাই রুটি।"
+    },
+    "climateSummary": {
+      "en": "Crisp pleasant riverfront winter Nov–Feb; May–Jul lights up Baneshwar Hat with sweet Fazli, Himsagar & Langra mangoes.",
+      "bn": "নভেম্বর–ফেব্রুয়ারিতে পদ্মার পাড়ে মনোরম শীত; মে–জুলাই বানেশ্বর আম বাজারে আমের মহোৎসব।"
+    },
+    "upazilas": [
+      {
+        "en": "Rajshahi City (Boalia/Motihar)",
+        "bn": "Rajshahi City (Boalia/Motihar)"
+      },
+      {
+        "en": "Puthia",
+        "bn": "Puthia"
+      },
+      {
+        "en": "Bagha",
+        "bn": "Bagha"
+      },
+      {
+        "en": "Charghat",
+        "bn": "Charghat"
+      },
+      {
+        "en": "Godagari",
+        "bn": "Godagari"
+      },
+      {
+        "en": "Tanore",
+        "bn": "Tanore"
+      },
+      {
+        "en": "Paba",
+        "bn": "Paba"
+      },
+      {
+        "en": "Mohanpur",
+        "bn": "Mohanpur"
+      }
+    ],
+    "localTransportGuide": {
+      "en": "Auto-rickshaws connect Zero Point, Varendra Museum, and Padma Garden (T-Bandh) for BDT 20–40. Local buses or CNGs take 35 min east along Dhaka highway to Puthia Temple Complex (BDT 40 shared) and 1 hr southeast to Bagha Mosque.",
+      "bn": "শহরে অটোতে বরেন্দ্র জাদুঘর-পদ্মা গার্ডেন ২০–৪০ টাকা; ঢাকা মহাসড়কে পূর্বে ৩৫ মিনিটে পুঠিয়া রাজবাড়ি (বাস/সিএনজি ৪০ টাকা) ও বাঘা মসজিদ ১ ঘণ্টা।"
+    },
+    "dailyBudgetBdt": {
+      "budget": {
+        "min": 1050,
+        "max": 1500
+      },
+      "mid": {
+        "min": 2880,
+        "max": 4680
+      },
+      "luxury": {
+        "min": 8075,
+        "max": 15200
+      }
+    },
+    "emergencyContacts": {
+      "touristPolice": "01320-163999 / 999",
+      "districtHospital": "Rajshahi Medical College Hospital (0721-772150)",
+      "fireService": "16163 / 999"
+    },
+    "foreignVisitorInfo": {
+      "permitRequired": false,
+      "atmAndCashNote": {
+        "en": "ATMs operate in Rajshahi Sadar; carry BDT cash for local rickshaws, boats, and village eateries.",
+        "bn": "রাজশাহী সদরে এটিএম সুবিধা রয়েছে; স্থানীয় রিকশা, নৌকা ও বাজারের জন্য নগদ টাকা রাখুন।"
+      },
+      "networkCoverage": {
+        "en": "Reliable 4G mobile coverage across Rajshahi Sadar and main tourist highways.",
+        "bn": "রাজশাহী সদর ও প্রধান সড়কে ভালো ৪জি নেটওয়ার্ক পাওয়া যায়।"
+      },
+      "etiquetteAndSafety": {
+        "en": "Shah Makhdum Airport (RJH) runs quick 45-min flights from Dhaka; Banalata Express offers non-stop 4.5-hour luxury rail transit.",
+        "bn": "শাহ মখদুম বিমানবন্দর (RJH) থেকে ঢাকায় ৪৫ মিনিটের ফ্লাইট এবং বিরতিহীন বনলতা এক্সপ্রেস ট্রেন চলে।"
+      },
+      "touristPoliceContact": "01320-163999 / 999"
+    },
+    "directoryTags": ["heritage", "craft", "food", "day-trip", "nature"]
   },
   "places": [
     {
       "slug": "puthia-temple-complex",
       "districtSlug": "rajshahi",
       "name": {
-        "en": "Puthia Royal Temple Complex",
-        "bn": "পুঠিয়া রাজবাড়ী ও মন্দির চত্বর"
+        "en": "Puthia Temple Complex & Rajbari",
+        "bn": "পুঠিয়া রাজবাড়ি ও মন্দির কমপ্লেক্স"
       },
       "category": "heritage",
       "coordinates": {
-        "lat": 24.3745,
-        "lng": 88.6042
+        "lat": 24.3612,
+        "lng": 88.8364
+      },
+      "upazila": {
+        "en": "Puthia",
+        "bn": "Puthia"
+      },
+      "howToReachFromSadar": {
+        "en": "32 km east along Rajshahi–Dhaka Highway -> drop at Puthia Bazar -> 5 min walk.",
+        "bn": "রাজশাহী থেকে নাটোর/ঢাকা মহাসড়কে ৩২ কিমি পূর্বে পুঠিয়া বাজারের পাশেই।"
+      },
+      "recommendedDurationMin": {
+        "min": 120,
+        "max": 180
       },
       "story": {
-        "en": "Bangladesh's largest concentration of historic Hindu terracotta temples—highlighted by the monumental Pancharatna Govinda Temple and Rajbari reflecting in a quiet moat.",
-        "bn": "বাংলাদেশের বৃহত্তম ঐতিহাসিক মন্দির চত্বর, যেখানে পঞ্চরত্ন গোবিন্দ মন্দির ও রাজপ্রাসাদ বিশাল দিঘির জলে প্রতিফলিত হয়।"
-      },
-      "openingHours": {
-        "en": "08:00–17:00 daily",
-        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:০০"
+        "en": "Cluster of monumental 18th–19th century terracotta Hindu temples (Govinda, Pancharatna Shiva, Dol Mandir) circling a regal palace moat.",
+        "bn": "পুঠিয়া রাজবাড়ির বিশাল দীঘির পাড়ে অবস্থিত বাংলাদেশের বৃহত্তম ঐতিহাসিক টেরাকোটা শিব ও গোবিন্দ মন্দির গুচ্ছ।"
       },
       "entryFeeBdt": {
-        "min": 0,
-        "max": 50
+        "min": 30,
+        "max": 30
       },
-      "bestMonths": [10, 11, 12, 1, 2, 5, 6],
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 5, 6],
       "unescoFlag": false,
       "media": [
         {
           "url": "/images/photos/puthia-temple-complex.webp",
           "alt": {
-            "en": "Terracotta domes of Puthia Temple Complex in Rajshahi",
-            "bn": "রাজশাহীর পুঠিয়া রাজবাড়ী ও মন্দির চত্বর"
+            "en": "Puthia Temple Complex & Rajbari",
+            "bn": "পুঠিয়া রাজবাড়ি ও মন্দির কমপ্লেক্স"
           },
           "credit": "Tanweer Morshed (Wikimedia Commons)",
           "license": "cc-by-sa",
@@ -88,46 +174,58 @@
           "height": 720
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "rajshahi",
         "puthia temple complex",
-        "puthia royal temple complex",
-        "পুঠিয়া রাজবাড়ী ও মন্দির চত্বর"
+        "puthia temple complex & rajbari",
+        "পুঠিয়া রাজবাড়ি ও মন্দির কমপ্লেক্স"
       ]
     },
     {
       "slug": "varendra-research-museum",
       "districtSlug": "rajshahi",
       "name": {
-        "en": "Varendra Research Museum & Padma T-Groin",
-        "bn": "বরেন্দ্র গবেষণা জাদুঘর ও পদ্মার টি-বাঁধ"
+        "en": "Varendra Research Museum (Est. 1910)",
+        "bn": "বরেন্দ্র গবেষণা জাদুঘর (১৯১০)"
       },
-      "category": "heritage",
+      "category": "museum",
       "coordinates": {
-        "lat": 24.3895,
-        "lng": 88.6192
+        "lat": 24.3672,
+        "lng": 88.5912
+      },
+      "upazila": {
+        "en": "Rajshahi Sadar (Hetemkhan)",
+        "bn": "Rajshahi Sadar (Hetemkhan)"
+      },
+      "howToReachFromSadar": {
+        "en": "5 min auto north of Shaheb Bazar Zero Point.",
+        "bn": "সাহেববাজার জিরো পয়েন্ট থেকে অটোতে ৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 75,
+        "max": 120
       },
       "story": {
-        "en": "Established in 1910 as Bengal's oldest archaeological museum housing Pala black-basalt sculptures, paired with breezy evening strolls along the Padma riverfront.",
-        "bn": "১৯১০ সালে প্রতিষ্ঠিত বাংলার প্রাচীনতম প্রত্নতাত্ত্বিক জাদুঘর এবং বিকেলে পদ্মা নদীর তীরে মনোরম ভ্রমণের স্থান টি-বাঁধ।"
-      },
-      "openingHours": {
-        "en": "10:00–17:00 (closed Thursday)",
-        "bn": "সকাল ১০:০০–বিকাল ৫:০০ (বৃহস্পতিবার বন্ধ)"
+        "en": "Bangladesh's oldest museum founded in 1910 by Sarat Kumar Ray, displaying black-basalt Pala-Sena sculptures, Indus Valley objects, and Sanskrit manuscripts.",
+        "bn": "১৯১০ সালে প্রতিষ্ঠিত দেশের প্রাচীনতম জাদুঘর; পাল-সেন যুগের কষ্টিপাথরের মূর্তি ও প্রাচীন পাণ্ডুলিপির বিশাল সংগ্রহ।"
       },
       "entryFeeBdt": {
         "min": 20,
-        "max": 200
+        "max": 100
       },
-      "bestMonths": [10, 11, 12, 1, 2, 5, 6],
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 5, 6],
       "unescoFlag": false,
       "media": [
         {
           "url": "/images/photos/varendra-research-museum.webp",
           "alt": {
-            "en": "Varendra Research Museum heritage building in Rajshahi",
-            "bn": "রাজশাহীর ঐতিহাসিক বরেন্দ্র গবেষণা জাদুঘর"
+            "en": "Varendra Research Museum (Est. 1910)",
+            "bn": "বরেন্দ্র গবেষণা জাদুঘর (১৯১০)"
           },
           "credit": "Asker Ibne Firoz (Wikimedia Commons)",
           "license": "cc-by-sa",
@@ -136,107 +234,323 @@
           "height": 720
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "rajshahi",
         "varendra research museum",
-        "varendra research museum & padma t-groin",
-        "বরেন্দ্র গবেষণা জাদুঘর ও পদ্মার টি-বাঁধ"
+        "varendra research museum (est. 1910)",
+        "বরেন্দ্র গবেষণা জাদুঘর (১৯১০)"
+      ]
+    },
+    {
+      "slug": "bagha-shahi-mosque",
+      "districtSlug": "rajshahi",
+      "name": {
+        "en": "Bagha Shahi Mosque (1523 CE)",
+        "bn": "বাঘা শাহী মসজিদ (১৫২৩ খ্রি.)"
+      },
+      "category": "religious",
+      "coordinates": {
+        "lat": 24.1932,
+        "lng": 88.8318
+      },
+      "upazila": {
+        "en": "Bagha",
+        "bn": "Bagha"
+      },
+      "howToReachFromSadar": {
+        "en": "50 min CNG/bus southeast via Charghat & Baneshwar along Padma road.",
+        "bn": "বানেশ্বর ও চারঘাট হয়ে বাঘা বাজারের কাছে (৫০ মিনিট)।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 90
+      },
+      "story": {
+        "en": "Sultan Nusrat Shah's 10-domed terracotta mosque flanked by a 52-bigha brick-ghat tank — iconic symbol featured on Bangladesh's 50-Taka note.",
+        "bn": "সুলতান নুসরাত শাহ নির্মিত ১০ গম্বুজ ও অপরূপ পোড়ামাটির নকশার মসজিদ (৫০ টাকার নোটে অঙ্কিত)।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 5, 6],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/bagha-mosque-rajshahi.webp",
+          "alt": {
+            "en": "Bagha Shahi Mosque (1523 CE)",
+            "bn": "বাঘা শাহী মসজিদ (১৫২৩ খ্রি.)"
+          },
+          "credit": "Afifa Afrin (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bagha_Mosque,_Rajshahi,_Bangladesh_03.jpg",
+          "width": 1200,
+          "height": 900
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "rajshahi",
+        "bagha shahi mosque",
+        "bagha shahi mosque (1523 ce)",
+        "বাঘা শাহী মসজিদ (১৫২৩ খ্রি.)"
+      ]
+    },
+    {
+      "slug": "padma-garden-t-bandh",
+      "districtSlug": "rajshahi",
+      "name": {
+        "en": "Padma Garden & T-Bandh Riverfront",
+        "bn": "পদ্মা গার্ডেন ও টি-বাঁধ"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 24.3612,
+        "lng": 88.6008
+      },
+      "upazila": {
+        "en": "Rajshahi Sadar",
+        "bn": "Rajshahi Sadar"
+      },
+      "howToReachFromSadar": {
+        "en": "5 min walk south of Shaheb Bazar Zero Point straight down to Padma promenade.",
+        "bn": "সাহেববাজার থেকে দক্ষিণে মাত্র ৫ মিনিট হাঁটলেই পদ্মাপাড়।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 120
+      },
+      "story": {
+        "en": "Clean stone-revetted riverfront terrace lined with sunset tea boats, Kalai Ruti grills, and cycling paths along the wide Padma.",
+        "bn": "সন্ধ্যার পদ্মাপাড়ে চা-কালাই রুটি আড্ডা, নৌভ্রমণ ও সূর্যাস্ত উপভোগের প্রাণকেন্দ্র।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 5, 6],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/rajshahi-hero.webp",
+          "alt": {
+            "en": "Padma Garden & T-Bandh Riverfront",
+            "bn": "পদ্মা গার্ডেন ও টি-বাঁধ"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "rajshahi",
+        "padma garden t bandh",
+        "padma garden & t-bandh riverfront",
+        "পদ্মা গার্ডেন ও টি-বাঁধ"
+      ]
+    },
+    {
+      "slug": "bscic-silk-city-and-shah-makhdum",
+      "districtSlug": "rajshahi",
+      "name": {
+        "en": "Shah Makhdum Dargah & Sopura Silk Mills",
+        "bn": "হযরত শাহ মখদুম (র.) মাজার ও সপুরা সিল্ক"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 24.3822,
+        "lng": 88.6014
+      },
+      "upazila": {
+        "en": "Boalia / Sopura",
+        "bn": "Boalia / Sopura"
+      },
+      "howToReachFromSadar": {
+        "en": "Shah Makhdum Dargah overlooks Padma near Court; Sopura Silk showrooms line BSCIC Airport Rd (15 min).",
+        "bn": "দরগাহ পদ্মা পাড়ে এবং সপুরা সিল্ক বিসিক শোরুম এয়ারপোর্ট রোডে (১৫ মিনিট)।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 110
+      },
+      "story": {
+        "en": "14th-century riverine shrine of Shah Makhdum Ruposh paired with working silk-reeling factories spinning GI Rajshahi Balaka sarees.",
+        "bn": "১৪শ শতকের সুফি সাধক শাহ মখদুম (র.)-এর মাজার ও ঐতিহ্যবাহী জিআই রাজশাহী সিল্ক তৈরির কারখানা।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 5, 6],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/rajshahi-silk.webp",
+          "alt": {
+            "en": "Shah Makhdum Dargah & Sopura Silk Mills",
+            "bn": "হযরত শাহ মখদুম (র.) মাজার ও সপুরা সিল্ক"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "rajshahi",
+        "bscic silk city and shah makhdum",
+        "shah makhdum dargah & sopura silk mills",
+        "হযরত শাহ মখদুম (র.) মাজার ও সপুরা সিল্ক"
       ]
     }
   ],
   "foods": [
     {
-      "slug": "rajshahi-kala-bhuna-kalai-ruti",
+      "slug": "rajshahi-kalai-ruti",
       "districtSlug": "rajshahi",
       "name": {
-        "en": "Kalai Ruti & Rajshahi Fazli Mangoes",
-        "bn": "কালাই রুটি ও রাজশাহীর ফজলি আম"
+        "en": "Hot Kalai Ruti with Duck Bhuna & Coriander Bharta",
+        "bn": "গরম কালাই রুটি, হাঁস ভুনা ও ধনেপাতা-মরিচ ভর্তা"
       },
       "description": {
-        "en": "Thick hand-patted black-gram lentil flatbreads served piping hot with spicy duck or brinjal bhorta by the Padma bank.",
-        "bn": "পদ্মার তীরে মাষকলাইয়ের গরম রুটির সাথে ঝাল বেগুন ভর্তা, হাঁসের মাংস ও মৌসুমি ফজলি আম।"
+        "en": "Thick wood-clay griddle flatbreads mixed with black mashkalai lentil flour, crushed hot by hand with spicy onion-chilli mash & duck curry.",
+        "bn": "মাষকলাই ও চালের গুঁড়ায় মাটির তাওয়ায় সেঁকা কালাই রুটি, ঝাল ধনেপাতা-মরিচ ভর্তা ও হাঁস ভুনা।"
       },
       "priceRangeBdt": {
         "min": 80,
-        "max": 250
+        "max": 280
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Padma Garden / Upashahar Kalai Ruti",
-            "bn": "পদ্মা গার্ডেন ও উপশহর কালাই রুটি"
+            "en": "Padma T-Bandh & Uposhahar Kalai Stalls",
+            "bn": "টি-বাঁধ ও উপশহর কালাই রুটি ঘর"
           },
           "area": {
-            "en": "Padma Riverbank & Laxmipur, Rajshahi",
-            "bn": "পদ্মার পাড় ও লক্ষ্মীপুর, রাজশাহী"
-          }
-        }
-      ],
-      "media": {
-        "url": "/images/photos/khirsapat-mango.webp",
-        "alt": {
-          "en": "Ripe golden Rajshahi mangoes",
-          "bn": "রাজশাহীর রসালো আম"
-        },
-        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
-        "license": "cc-by-sa",
-        "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
-      },
-      "updatedAt": "2026-12-25",
-      "searchAliases": [
-        "rajshahi",
-        "rajshahi kala bhuna kalai ruti",
-        "kalai ruti & rajshahi fazli mangoes",
-        "কালাই রুটি ও রাজশাহীর ফজলি আম"
-      ]
-    },
-    {
-      "slug": "rajshahi-signature-specialty",
-      "districtSlug": "rajshahi",
-      "name": {
-        "en": "Barind Duck Curry & Puffed Rice",
-        "bn": "বরেন্দ্র অঞ্চলের হাঁসের মাংস ও মুড়ি"
-      },
-      "description": {
-        "en": "Winter village delicacy of spicy slow-cooked duck curry paired with crisp rice flatbread or muri.",
-        "bn": "শীতের সন্ধ্যায় ঝাল হাঁসের মাংস ভুনা, চালের রুটি ও মচমচে মুড়ি।"
-      },
-      "priceRangeBdt": {
-        "min": 200,
-        "max": 450
-      },
-      "whereToTry": [
-        {
-          "name": {
-            "en": "Rajshahi Central Bazaar & Heritage Hotels",
-            "bn": "রাজশাহী কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
-          },
-          "area": {
-            "en": "Rajshahi Sadar",
-            "bn": "রাজশাহী সদর"
+            "en": "Padma Bank / Uposhahar",
+            "bn": "টি-বাঁধ / উপশহর"
           }
         }
       ],
       "media": {
         "url": "/images/photos/barind-duck-curry.webp",
         "alt": {
-          "en": "Barind Duck Curry & Puffed Rice",
-          "bn": "বরেন্দ্র অঞ্চলের হাঁসের মাংস ও মুড়ি"
+          "en": "Hot Kalai Ruti with Duck Bhuna & Coriander Bharta",
+          "bn": "গরম কালাই রুটি, হাঁস ভুনা ও ধনেপাতা-মরিচ ভর্তা"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-26",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "rajshahi",
-        "barind duck curry & puffed rice",
-        "বরেন্দ্র অঞ্চলের হাঁসের মাংস ও মুড়ি"
+        "rajshahi kalai ruti",
+        "hot kalai ruti with duck bhuna & coriander bharta",
+        "গরম কালাই রুটি, হাঁস ভুনা ও ধনেপাতা-মরিচ ভর্তা"
+      ]
+    },
+    {
+      "slug": "baneshwar-fazli-himsagar-mango",
+      "districtSlug": "rajshahi",
+      "name": {
+        "en": "Rajshahi Khirsapat, Himsagar & Fazli Mango",
+        "bn": "রাজশাহীর খিরসাপাত, হিমসাগর ও ফজলি আম"
+      },
+      "description": {
+        "en": "Summer orchard harvests centered at Baneshwar Hat supplying Bangladesh's finest juicy fragrant mango varieties May–July.",
+        "bn": "বানেশ্বর আমের হাটের সেরা খিরসাপাত, ল্যাংড়া ও ফজলি আম (মে–জুলাই)।"
+      },
+      "priceRangeBdt": {
+        "min": 100,
+        "max": 260
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Baneshwar Mango Wholesale Hat",
+            "bn": "বানেশ্বর আম বাজার"
+          },
+          "area": {
+            "en": "Baneshwar, Puthia",
+            "bn": "বানেশ্বর"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/khirsapat-mango.webp",
+        "alt": {
+          "en": "Rajshahi Khirsapat, Himsagar & Fazli Mango",
+          "bn": "রাজশাহীর খিরসাপাত, হিমসাগর ও ফজলি আম"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "rajshahi",
+        "baneshwar fazli himsagar mango",
+        "rajshahi khirsapat, himsagar & fazli mango",
+        "রাজশাহীর খিরসাপাত, হিমসাগর ও ফজলি আম"
+      ]
+    },
+    {
+      "slug": "rajshahi-rosokodom-ruti",
+      "districtSlug": "rajshahi",
+      "name": {
+        "en": "Rajshahi Mistanna Rosokodom & Padma Ilish",
+        "bn": "রাজশাহীর রসকদম ও পদ্মার মাছ"
+      },
+      "description": {
+        "en": "Spherical chhena-stuffed balls rolled in tiny toasted poppy/sugar pearls alongside Padma grilled fish.",
+        "bn": "সাহেববাজারের বিখ্যাত রসকদম মিষ্টি ও পদ্মার টাটকা মাছ।"
+      },
+      "priceRangeBdt": {
+        "min": 180,
+        "max": 450
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Mouchak / Rahmaniya Restaurant",
+            "bn": "রহমানিয়া হোটেল"
+          },
+          "area": {
+            "en": "Shaheb Bazar",
+            "bn": "সাহেববাজার"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/cumilla-rasmalai.webp",
+        "alt": {
+          "en": "Rajshahi Mistanna Rosokodom & Padma Ilish",
+          "bn": "রাজশাহীর রসকদম ও পদ্মার মাছ"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "rajshahi",
+        "rajshahi rosokodom ruti",
+        "rajshahi mistanna rosokodom & padma ilish",
+        "রাজশাহীর রসকদম ও পদ্মার মাছ"
       ]
     }
   ],
@@ -283,238 +597,666 @@
   ],
   "routes": [
     {
-      "id": "dhaka-rajshahi-train",
+      "id": "dhaka-rajshahi-train-1",
       "districtSlug": "rajshahi",
       "origin": "dhaka",
       "summaryMode": "train",
       "easiestBadge": true,
-      "totalDistanceKm": 256,
+      "totalDistanceKm": 343,
       "totalDurationMin": {
-        "min": 255,
-        "max": 345
+        "min": 270,
+        "max": 311
       },
       "totalFareBdt": {
-        "min": 340,
+        "min": 380,
         "max": 1100
       },
-      "tips": {
-        "en": "Banalata Express runs non-stop in ~4.5 hours.",
-        "bn": "বনলতা এক্সপ্রেস বিরতিহীনভাবে প্রায় সাড়ে ৪ ঘণ্টায় পৌঁছায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Shovon Chair (Banalata / Silkcity / Padma / Dhumketu)",
+            "bn": "শোভন চেয়ার"
+          },
+          "fareBdt": {
+            "min": 380,
+            "max": 380
+          }
+        },
+        {
+          "className": {
+            "en": "Snigdha (AC Chair)",
+            "bn": "স্নিগ্ধা (এসি)"
+          },
+          "fareBdt": {
+            "min": 730,
+            "max": 730
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Non-stop Banalata Express (13:30) plus Dhumketu (06:00), Silkcity (14:30), Padma (22:45) from Kamalapur",
+        "bn": "বিরতিহীন বনলতা, ধূমকেতু, সিল্কসিটি ও পদ্মা এক্সপ্রেস"
       },
+      "localLastMile": {
+        "en": "Rajshahi Station exits at Shiroil — 10 min auto to Shaheb Bazar & Padma riverside",
+        "bn": "শিরোইল রেলস্টেশন থেকে সাহেববাজার ও পদ্মা পাড় অটোতে ১০ মিনিট"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "train",
           "fromHub": {
-            "en": "Kamalapur Railway Station, Dhaka",
-            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+            "en": "Dhaka Kamalapur",
+            "bn": "ঢাকা কমলাপুর"
           },
           "toHub": {
-            "en": "Rajshahi Sites",
-            "bn": "রাজশাহী দর্শনীয় স্থান"
+            "en": "Rajshahi Station",
+            "bn": "রাজশাহী রেলস্টেশন"
           },
-          "operators": [],
+          "operators": [
+            "Banalata Express",
+            "Silkcity Express",
+            "Padma Express",
+            "Dhumketu Express"
+          ],
           "durationMin": {
-            "min": 255,
-            "max": 345
+            "min": 270,
+            "max": 311
           },
           "fareBdt": {
-            "min": 340,
+            "min": 380,
             "max": 1100
-          },
-          "note": {
-            "en": "Ride Silk City, Padma, Dhumketu, or Banalata Express from Dhaka straight to Rajshahi Station.",
-            "bn": "কমলাপুর থেকে সিল্কসিটি, পদ্মা, ধূমকেতু বা বনলতা এক্সপ্রেস ট্রেনে সরাসরি রাজশাহী আসুন।"
           }
         }
       ],
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["rajshahi", "dhaka", "train", "dhaka to rajshahi"]
     },
     {
-      "id": "dhaka-rajshahi-bus-alt",
+      "id": "dhaka-rajshahi-air-2",
+      "districtSlug": "rajshahi",
+      "origin": "dhaka",
+      "summaryMode": "air",
+      "easiestBadge": false,
+      "totalDistanceKm": 200,
+      "totalDurationMin": {
+        "min": 45,
+        "max": 52
+      },
+      "totalFareBdt": {
+        "min": 3500,
+        "max": 6200
+      },
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Economy Flight (DAC -> RJH)",
+            "bn": "ইকোনমি ফ্লাইট"
+          },
+          "fareBdt": {
+            "min": 4000,
+            "max": 4000
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "4–5 daily flights DAC -> Shah Makhdum Airport (RJH)",
+        "bn": "ঢাকা থেকে প্রতিদিন ৪–৫টি ফ্লাইট শাহ মখদুম বিমানবন্দরে (RJH)"
+      },
+      "localLastMile": {
+        "en": "RJH sits beside BSCIC Silk factories — 20 min taxi into Padma City Center",
+        "bn": "বিমানবন্দর থেকে সপুরা সিল্ক বিসিক হয়ে শহর ২০ মিনিট"
+      },
+      "bookingLinks": [],
+      "legs": [
+        {
+          "mode": "air",
+          "fromHub": {
+            "en": "Dhaka Airport (DAC)",
+            "bn": "ঢাকা বিমানবন্দর (DAC)"
+          },
+          "toHub": {
+            "en": "Shah Makhdum Airport (RJH)",
+            "bn": "শাহ মখদুম বিমানবন্দর (RJH)"
+          },
+          "operators": ["Biman Bangladesh", "US-Bangla Airlines", "Novoair"],
+          "durationMin": {
+            "min": 45,
+            "max": 52
+          },
+          "fareBdt": {
+            "min": 3500,
+            "max": 6200
+          }
+        }
+      ],
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["rajshahi", "dhaka", "air", "dhaka to rajshahi"]
+    },
+    {
+      "id": "dhaka-rajshahi-bus-3",
       "districtSlug": "rajshahi",
       "origin": "dhaka",
       "summaryMode": "bus",
       "easiestBadge": false,
       "totalDistanceKm": 256,
       "totalDurationMin": {
-        "min": 307,
-        "max": 409
+        "min": 330,
+        "max": 379
       },
       "totalFareBdt": {
-        "min": 563,
-        "max": 1075
+        "min": 650,
+        "max": 1500
       },
-      "tips": {
-        "en": "Frequent AC and non-AC coaches depart Gabtoli, Mohakhali, or Sayedabad for Rajshahi throughout the day.",
-        "bn": "ঢাকার গাবতলী, মহাখালী বা সায়েদাবাদ থেকে সারা দিন রাজশাহী-গামী এসি ও নন-এসি বাস পাওয়া যায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Non-AC Coach (Desh / National / Hanif)",
+            "bn": "নন-এসি কোচ"
+          },
+          "fareBdt": {
+            "min": 710,
+            "max": 710
+          }
+        },
+        {
+          "className": {
+            "en": "AC Coach (Desh Travels / Grameen / Green Line)",
+            "bn": "এসি কোচ"
+          },
+          "fareBdt": {
+            "min": 1400,
+            "max": 1400
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Every 20 min from Gabtoli, Kalyanpur & Arambagh to Shiroil / Vodra",
+        "bn": "কল্যাণপুর-গাবতলী থেকে প্রতি ২০ মিনিটে দেশ ও ন্যাশনাল ট্রাভেলস"
       },
+      "localLastMile": {
+        "en": "Vodra & Shiroil stops sit right beside city auto routes",
+        "bn": "শিরোইল ও ভদ্রা মোড় থেকেই অটো মেলে"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "bus",
           "fromHub": {
-            "en": "Gabtoli / Sayedabad / Mohakhali Terminal, Dhaka",
-            "bn": "গাবতলী / সায়েদাবাদ / মহাখালী টার্মিনাল, ঢাকা"
+            "en": "Dhaka (Kalyanpur/Gabtoli)",
+            "bn": "ঢাকা (কল্যাণপুর)"
           },
           "toHub": {
-            "en": "Rajshahi Bus Stand",
-            "bn": "রাজশাহী বাস স্ট্যান্ড"
+            "en": "Rajshahi (Shiroil/Vodra)",
+            "bn": "রাজশাহী (শিরোইল)"
           },
-          "operators": [],
+          "operators": ["Desh Travels", "National Travels", "Grameen Travels", "Hanif"],
           "durationMin": {
-            "min": 307,
-            "max": 409
+            "min": 330,
+            "max": 379
           },
           "fareBdt": {
-            "min": 563,
-            "max": 1075
-          },
-          "note": {
-            "en": "Direct highway coach option with flexible departure times.",
-            "bn": "সরাসরি মহাসড়ক বাস রুট; সুবিধাজনক সময়ে ছাড়ে।"
+            "min": 650,
+            "max": 1500
           }
         }
       ],
-      "lastVerified": "2026-12-26",
-      "updatedAt": "2026-12-26",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["rajshahi", "dhaka", "bus", "dhaka to rajshahi"]
     }
   ],
   "stays": [
     {
-      "id": "stay-rajshahi-grand-riverview",
+      "id": "stay-rajshahi-1",
+      "districtSlug": "rajshahi",
       "name": {
-        "en": "Grand Riverview Hotel / Parjatan Motel",
-        "bn": "গ্র্যান্ড রিভারভিউ হোটেল / পর্যটন মোটেল"
+        "en": "Grand Riverview Hotel",
+        "bn": "গ্র্যান্ড রিভারভিউ হোটেল"
+      },
+      "tier": "luxury",
+      "area": {
+        "en": "Kazihata / C&B Mor",
+        "bn": "সিঅ্যান্ডবি মোড়"
+      },
+      "address": {
+        "en": "234 Kazihata, C&B Mor, Rajshahi",
+        "bn": "কাজীহাটা, সিঅ্যান্ডবি মোড়, রাজশাহী"
+      },
+      "amenities": ["ac", "wifi", "pool", "gym", "restaurant"],
+      "priceBandBdt": {
+        "min": 7500,
+        "max": 16000
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["rajshahi", "grand riverview hotel", "গ্র্যান্ড রিভারভিউ হোটেল"]
+    },
+    {
+      "id": "stay-rajshahi-2",
+      "districtSlug": "rajshahi",
+      "name": {
+        "en": "Hotel Royal Raj & Warisan",
+        "bn": "হোটেল রয়েল রাজ"
       },
       "tier": "mid",
       "area": {
-        "en": "Padma Riverfront & Shaheb Bazar",
-        "bn": "পদ্মা পাড় ও সাহেব বাজার"
+        "en": "Laxmipur / Shaheb Bazar",
+        "bn": "সাহেববাজার / লক্ষ্মীপুর"
       },
+      "address": {
+        "en": "Laxmipur Greater Road, Rajshahi",
+        "bn": "লক্ষ্মীপুর, রাজশাহী"
+      },
+      "amenities": ["ac", "wifi", "restaurant"],
       "priceBandBdt": {
-        "min": 2200,
-        "max": 8500
+        "min": 3200,
+        "max": 6500
       },
-      "districtSlug": "rajshahi",
       "isSponsored": false,
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["rajshahi", "grand riverview hotel / parjatan motel"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["rajshahi", "hotel royal raj & warisan", "হোটেল রয়েল রাজ"]
+    },
+    {
+      "id": "stay-rajshahi-3",
+      "districtSlug": "rajshahi",
+      "name": {
+        "en": "Parjatan Motel Rajshahi",
+        "bn": "পর্যটন মোটেল রাজশাহী"
+      },
+      "tier": "budget",
+      "area": {
+        "en": "Sreerampur / C&B",
+        "bn": "শ্রীরামপুর"
+      },
+      "address": {
+        "en": "Abdul Majid Road, Near Police Line, Rajshahi",
+        "bn": "পুলিশ লাইন সংলগ্ন, শ্রীরামপুর"
+      },
+      "amenities": ["ac", "wifi", "parking"],
+      "priceBandBdt": {
+        "min": 1800,
+        "max": 3800
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["rajshahi", "parjatan motel rajshahi", "পর্যটন মোটেল রাজশাহী"]
     }
   ],
   "traditions": [
     {
-      "slug": "rajshahi-living-tradition",
+      "slug": "rajshahi-tradition-1",
       "districtSlug": "rajshahi",
       "name": {
-        "en": "Rajshahi Sericulture & Silk Weaving",
-        "bn": "রাজশাহীর রেশম ও সিল্ক বুনন ঐতিহ্য"
+        "en": "Rajshahi Silk Reeling & Hand-Printing (GI)",
+        "bn": "রাজশাহী সিল্ক (জিআই ঐতিহ্য)"
       },
       "description": {
-        "en": "Known as Silk City, Rajshahi spins mulberry cocoons into luminous Balaka and Mulberry silk sarees prized across South Asia.",
-        "bn": "রেশম নগরী খ্যাত রাজশাহীতে তুঁতগাছ ও রেশমগুটি থেকে ঐতিহ্যবাহী বলাকা ও মটকা সিল্ক তৈরি হয়।"
+        "en": "Mulberry cocoons reeled at Sopura factories create lightweight Muslin-Silk, Balaka, and Endi fabrics.",
+        "bn": "রেশম গুটি থেকে সুতা তৈরি করে বোনা বিশ্বখ্যাত বলাকা, মটকা ও অ্যান্ডি সিল্ক শাড়ি-পাঞ্জাবি।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "rajshahi",
-        "rajshahi sericulture & silk weaving",
-        "রাজশাহীর রেশম ও সিল্ক বুনন ঐতিহ্য"
+        "rajshahi silk reeling & hand-printing (gi)",
+        "রাজশাহী সিল্ক (জিআই ঐতিহ্য)"
+      ]
+    },
+    {
+      "slug": "rajshahi-tradition-2",
+      "districtSlug": "rajshahi",
+      "name": {
+        "en": "Alpona Mud Walls & Gambhira Folk Satire",
+        "bn": "গম্ভীরা লোকগান ও বরেন্দ্র আলপনা"
+      },
+      "description": {
+        "en": "Nana-Nati folk dialogue songs (Gambhira) blend comedy and social commentary across Rajshahi and Chapai.",
+        "bn": "নানা-নাতির হাস্যরসাত্মক গম্ভীরা গান ও বরেন্দ্র অঞ্চলের আলপনাচিত্র।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "rajshahi",
+        "alpona mud walls & gambhira folk satire",
+        "গম্ভীরা লোকগান ও বরেন্দ্র আলপনা"
       ]
     }
   ],
   "stories": [
     {
-      "slug": "rajshahi-short-history",
+      "slug": "rajshahi-story-1",
       "districtSlug": "rajshahi",
       "title": {
-        "en": "Silk City & Center of Varendra Scholarship",
-        "bn": "সিল্ক সিটি ও বরেন্দ্র বিদ্যাচর্চার ইতিহাস"
+        "en": "Banalata Express: Non-Stop Rail Along the Padma",
+        "bn": "বনলতা এক্সপ্রেস: ঢাকা–রাজশাহী দ্রুততম রেলসেবা"
       },
       "summary": {
-        "en": "From ancient Pundra scholarship and Puthia's estates to Bangladesh's cleanest university city.",
-        "bn": "পুঠিয়া রাজবংশ ও বরেন্দ্র জাদুঘর থেকে আধুনিক শিক্ষানগরী রাজশাহী গড়ে ওঠার গল্প।"
+        "en": "Four and a half hours comfortably from Kamalapur straight into the Silk City.",
+        "bn": "মাত্র সাড়ে চার ঘণ্টায় যানজট ছাড়াই কমলাপুর থেকে রাজশাহী পৌঁছানোর সেরা বাহন।"
       },
       "body": {
-        "en": "Seated along the mighty Padma, Rajshahi rose in the early 20th century as Bengal's cradle of archaeological preservation through the Varendra Research Society while perfecting silk reeling and mango horticulture.",
-        "bn": "পদ্মার তীরে অবস্থিত রাজশাহী ১৯১০ সালে বরেন্দ্র অনুসন্ধান সমিতির মাধ্যমে প্রত্নতাত্ত্বিক ঐতিহ্য সংরক্ষণ এবং রেশম ও আম চাষের প্রধান কেন্দ্রে পরিণত হয়।"
+        "en": "Named after Jibanananda Das's eternal Natore poem, the streamlined high-speed coach transformed weekend cultural travel to Rajshahi.",
+        "bn": "জীবনানন্দ দাশের কবিতার নামে নামাঙ্কিত বনলতা এক্সপ্রেস উত্তরাঞ্চল ভ্রমণকে অত্যন্ত জনপ্রিয় করেছে।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "rajshahi",
-        "rajshahi history",
-        "silk city & center of varendra scholarship",
-        "সিল্ক সিটি ও বরেন্দ্র বিদ্যাচর্চার ইতিহাস"
+        "history",
+        "banalata express: non-stop rail along the padma",
+        "বনলতা এক্সপ্রেস: ঢাকা–রাজশাহী দ্রুততম রেলসেবা"
+      ]
+    },
+    {
+      "slug": "rajshahi-story-2",
+      "districtSlug": "rajshahi",
+      "title": {
+        "en": "How Varendra Museum Saved 1,000 Years of Art",
+        "bn": "বরেন্দ্র গবেষণা জাদুঘর: বাংলা ঐতিহ্যের রক্ষাকবচ"
+      },
+      "summary": {
+        "en": "Started in 1910 by three friends scouring Bengal villages by bullock cart.",
+        "bn": "কুমার শরৎকুমার রায় ও অক্ষয়কুমার মৈত্রেয়-এর হাত ধরে ১৯১০ সালে প্রথম জাদুঘর প্রতিষ্ঠা।"
+      },
+      "body": {
+        "en": "Collectors Sarat Kumar Ray, Akshay Kumar Maitreya, and Ramaprasad Chanda gathered ancient Pala sculptures lying abandoned under village banyan trees.",
+        "bn": "গ্রামের বটতলায় ছড়িয়ে থাকা পাল-সেন যুগের দুর্লভ প্রস্তর মূর্তিগুলো সংগ্রহ করে এই জাদুঘর গড়ে ওঠে।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "rajshahi",
+        "history",
+        "how varendra museum saved 1,000 years of art",
+        "বরেন্দ্র গবেষণা জাদুঘর: বাংলা ঐতিহ্যের রক্ষাকবচ"
       ]
     }
   ],
   "events": [
     {
-      "slug": "rajshahi-annual-festival",
+      "slug": "rajshahi-event-1",
       "districtSlug": "rajshahi",
       "name": {
-        "en": "Rajshahi Mango Festival & Puthia Rath Yatra",
-        "bn": "রাজশাহীর আম উৎসব ও পুঠিয়া রথযাত্রা"
+        "en": "Puthia Rath Yatra & Baneshwar Summer Mango Season",
+        "bn": "পুঠিয়া রথযাত্রা ও বানেশ্বর আম উৎসব"
       },
       "description": {
-        "en": "Summer mango markets bursting with Fazli, Himsagar, and Langra alongside Puthia's temple festival.",
-        "bn": "জ্যৈষ্ঠ-আষাঢ়ে রাজশাহীর আমের উৎসব এবং পুঠিয়া রাজবাড়ির ঐতিহ্যবাহী রথযাত্রা।"
+        "en": "Grand Puthia temple festival alongside peak mango markets May–July.",
+        "bn": "পুঠিয়া মন্দিরে রথযাত্রা এবং মে–জুলাইয়ে বানেশ্বরের বিশাল আমমেলা।"
       },
       "months": [5, 6, 7],
-      "banglaCalendarNote": {
-        "en": "Joishtho–Asharh",
-        "bn": "জ্যৈষ্ঠ-আষাঢ়"
-      },
       "location": {
-        "en": "Puthia & Shaheb Bazar",
-        "bn": "পুঠিয়া ও সাহেব বাজার"
+        "en": "Puthia & Baneshwar",
+        "bn": "পুঠিয়া ও বানেশ্বর"
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["rajshahi", "festival", "mela", "rajshahi"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "rajshahi",
+        "festival",
+        "puthia rath yatra & baneshwar summer mango season",
+        "পুঠিয়া রথযাত্রা ও বানেশ্বর আম উৎসব"
+      ]
     }
   ],
   "itineraries": [
     {
-      "slug": "rajshahi-weekend-itinerary",
+      "slug": "rajshahi-itinerary-1",
       "districtSlug": "rajshahi",
       "title": {
-        "en": "2-Day Rajshahi Explorer Plan",
-        "bn": "রাজশাহী ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+        "en": "Puthia Temples, Varendra Museum, Bagha & Silk 2-Day Loop",
+        "bn": "পুঠিয়া রাজবাড়ি, বাঘা মসজিদ, বরেন্দ্র জাদুঘর ও সিল্ক ভ্রমণ"
       },
       "durationDays": 2,
       "summary": {
-        "en": "A balanced two-day route from Dhaka covering Puthia Royal Temple Complex, signature local dishes, and cultural landmarks.",
-        "bn": "ঢাকা থেকে যাতায়াতসহ পুঠিয়া রাজবাড়ী ও মন্দির চত্বর, স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+        "en": "Day 1 Puthia Complex & Bagha Mosque; Day 2 Varendra Museum, Sopura Silk, Padma T-Bandh & Kalai Ruti sunset.",
+        "bn": "১ম দিন পুঠিয়া ও বাঘা মসজিদ; ২য় দিন বরেন্দ্র জাদুঘর, সপুরা সিল্ক ও পদ্মাপাড়ে কালাই রুটি।"
       },
       "days": [
         {
           "dayNumber": 1,
           "title": {
-            "en": "Arrival & Puthia Royal Temple Complex",
-            "bn": "আগমন ও পুঠিয়া রাজবাড়ী ও মন্দির চত্বর"
+            "en": "Puthia Temples & Bagha Terracotta",
+            "bn": "পুঠিয়া ও বাঘা মসজিদ"
           },
-          "placeSlugs": ["puthia-temple-complex"],
+          "placeSlugs": ["puthia-temple-complex", "bagha-shahi-mosque"],
           "summary": {
-            "en": "Arrive from Dhaka, check into your local stay, explore Puthia Royal Temple Complex, and enjoy Kalai Ruti & Rajshahi Fazli Mangoes for dinner.",
-            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে পুঠিয়া রাজবাড়ী ও মন্দির চত্বর ঘুরে দেখুন এবং রাতে কালাই রুটি ও রাজশাহীর ফজলি আম উপভোগ করুন।"
+            "en": "Puthia Temples & Bagha Terracotta",
+            "bn": "পুঠিয়া ও বাঘা মসজিদ"
           }
         },
         {
           "dayNumber": 2,
           "title": {
-            "en": "Varendra Research Museum & Padma T-Groin & Return to Dhaka",
-            "bn": "বরেন্দ্র গবেষণা জাদুঘর ও পদ্মার টি-বাঁধ ও ঢাকায় ফেরা"
+            "en": "Varendra Museum, Silk Mills & Padma Sunset",
+            "bn": "বরেন্দ্র জাদুঘর, সিল্ক ও পদ্মা গার্ডেন"
           },
-          "placeSlugs": ["varendra-research-museum"],
+          "placeSlugs": [
+            "varendra-research-museum",
+            "bscic-silk-city-and-shah-makhdum",
+            "padma-garden-t-bandh"
+          ],
           "summary": {
-            "en": "Morning visit to Varendra Research Museum & Padma T-Groin, pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
-            "bn": "সকালে বরেন্দ্র গবেষণা জাদুঘর ও পদ্মার টি-বাঁধ ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+            "en": "Varendra Museum, Silk Mills & Padma Sunset",
+            "bn": "বরেন্দ্র জাদুঘর, সিল্ক ও পদ্মা গার্ডেন"
           }
         }
       ],
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["rajshahi", "itinerary", "2 day plan", "rajshahi"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "rajshahi",
+        "itinerary",
+        "puthia temples, varendra museum, bagha & silk 2-day loop",
+        "পুঠিয়া রাজবাড়ি, বাঘা মসজিদ, বরেন্দ্র জাদুঘর ও সিল্ক ভ্রমণ"
+      ]
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest-rajshahi-1",
+      "districtSlug": "rajshahi",
+      "name": {
+        "en": "Rahmaniya Hotel & Restaurant",
+        "bn": "রহমানিয়া হোটেল অ্যান্ড রেস্টুরেন্ট"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Shaheb Bazar",
+        "bn": "সাহেববাজার"
+      },
+      "address": {
+        "en": "Zero Point, Shaheb Bazar, Rajshahi",
+        "bn": "জিরো পয়েন্ট, সাহেববাজার, রাজশাহী"
+      },
+      "signatureDishes": [
+        {
+          "en": "Padma Boal, Duck Curry & Morning Bhuna Khichuri",
+          "bn": "পদ্মার বোয়াল, হাঁস ভুনা ও খিচুড়ি"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 220,
+        "max": 500
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["rajshahi", "rahmaniya hotel & restaurant", "রহমানিয়া হোটেল অ্যান্ড রেস্টুরেন্ট"]
+    },
+    {
+      "id": "rest-rajshahi-2",
+      "districtSlug": "rajshahi",
+      "name": {
+        "en": "Chili's & Padma Garden Food Stalls",
+        "bn": "পদ্মা গার্ডেন ও টি-বাঁধ কালাই ঘর"
+      },
+      "type": "street-food",
+      "area": {
+        "en": "T-Bandh / Padma Park",
+        "bn": "টি-বাঁধ / পদ্মা গার্ডেন"
+      },
+      "address": {
+        "en": "Padma River Embankment Promenade, Rajshahi",
+        "bn": "পদ্মা পাড়, রাজশাহী"
+      },
+      "signatureDishes": [
+        {
+          "en": "Kalai Ruti, Begun-Morich Bhorta & Malai Tea",
+          "bn": "কালাই রুটি, ভর্তা ও মালাই চা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 90,
+        "max": 250
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "rajshahi",
+        "chili's & padma garden food stalls",
+        "পদ্মা গার্ডেন ও টি-বাঁধ কালাই ঘর"
+      ]
+    },
+    {
+      "id": "rest-rajshahi-3",
+      "districtSlug": "rajshahi",
+      "name": {
+        "en": "Master Chef & Flavours Dine",
+        "bn": "মাস্টার শেফ রেস্তোরাঁ"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Alupotti / Shaheb Bazar",
+        "bn": "আলুপট্টি"
+      },
+      "address": {
+        "en": "Alupotti Mor, Boalia, Rajshahi",
+        "bn": "আলুপট্টি মোড়, রাজশাহী"
+      },
+      "signatureDishes": [
+        {
+          "en": "Hyderabadi Kacchi & Tandoori Platter",
+          "bn": "কাচ্চি ও তন্দুরি"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 350,
+        "max": 750
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["rajshahi", "master chef & flavours dine", "মাস্টার শেফ রেস্তোরাঁ"]
+    },
+    {
+      "id": "rest-rajshahi-4",
+      "districtSlug": "rajshahi",
+      "name": {
+        "en": "Royal Raj / Grand Riverview Kitchen",
+        "bn": "গ্র্যান্ড রিভারভিউ কিচেন"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "C&B Mor",
+        "bn": "সিঅ্যান্ডবি মোড়"
+      },
+      "address": {
+        "en": "234 Kazihata, C&B Mor, Rajshahi",
+        "bn": "কাজীহাটা, সিঅ্যান্ডবি মোড়"
+      },
+      "signatureDishes": [
+        {
+          "en": "Riverview Buffet & Continental",
+          "bn": "রিভারভিউ বুফে ও কন্টিনেন্টাল"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 750,
+        "max": 1800
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["rajshahi", "royal raj / grand riverview kitchen", "গ্র্যান্ড রিভারভিউ কিচেন"]
+    },
+    {
+      "id": "rest-rajshahi-5",
+      "districtSlug": "rajshahi",
+      "name": {
+        "en": "Mouchak Mistanna Bhandar",
+        "bn": "মৌচাক মিষ্টান্ন ভাণ্ডার"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "Shaheb Bazar",
+        "bn": "সাহেববাজার"
+      },
+      "address": {
+        "en": "Shaheb Bazar Main Rd, Rajshahi",
+        "bn": "সাহেববাজার, রাজশাহী"
+      },
+      "signatureDishes": [
+        {
+          "en": "Rosokodom, Chhena Chomchom & Curd",
+          "bn": "রসকদম ও চমচম"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 100,
+        "max": 280
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["rajshahi", "mouchak mistanna bhandar", "মৌচাক মিষ্টান্ন ভাণ্ডার"]
+    }
+  ],
+  "heritages": [
+    {
+      "slug": "rajshahi-heritage-1",
+      "districtSlug": "rajshahi",
+      "name": {
+        "en": "Puthia Rajbari Temples, Bagha Mosque & Varendra Archive",
+        "bn": "পুঠিয়া মন্দির, বাঘা মসজিদ ও বরেন্দ্র জাদুঘর"
+      },
+      "heritageType": "architectural",
+      "summary": {
+        "en": "Landmark terracotta Hindu shrines, 1523 Sultanate mosque, and South Asia's pioneering regional archaeological museum.",
+        "bn": "বাংলার টেরাকোটা মন্দির স্থাপত্য, সুলতানি বাঘা মসজিদ ও প্রাচীনতম জাদুঘর।"
+      },
+      "period": {
+        "en": "1523–1910 CE",
+        "bn": "১৫২৩–১৯১০"
+      },
+      "unescoFlag": false,
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "rajshahi",
+        "puthia rajbari temples, bagha mosque & varendra archive",
+        "পুঠিয়া মন্দির, বাঘা মসজিদ ও বরেন্দ্র জাদুঘর"
+      ]
     }
   ]
 }

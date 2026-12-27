@@ -8,21 +8,13 @@
     "division": "rajshahi",
     "tier": "preview",
     "tagline": {
-      "en": "Barind rail junction close to Paharpur with ancient Buddhist mounds and sweet lotkon",
-      "bn": "বরেন্দ্র ভূমির কৃষিপ্রধান ও প্রত্নতাত্ত্বিক নিদর্শনসমৃদ্ধ জেলা জয়পুরহাট"
+      "en": "Twelve-shrine Baro Shibaloy, Lockma Rajbari ruins, Nanadighi reservoir & Barind Granary",
+      "bn": "বারো শিবালয় মন্দির, লকমা রাজবাড়ি, নন্দাইল দীঘি ও উত্তরের শস্যভাণ্ডার জয়পুরহাট"
     },
     "knownFor": [
       {
-        "en": "Baro Shibaloy Temple",
-        "bn": "বারো শিবালয় মন্দির"
-      },
-      {
-        "en": "Nandail Dighi lake",
-        "bn": "নান্দাইল দিঘি"
-      },
-      {
-        "en": "Gateway north of Paharpur",
-        "bn": "পাহাড়পুর সংলগ্ন উত্তরাঞ্চল"
+        "en": "Baro Shibaloy Twelve-Temple Cluster, Lockma Rajbari, Nanadighi Reservoir & Kalai Potatoes",
+        "bn": "বেল-আমলা বারো শিবালয়, লকমা রাজবাড়ি, নন্দাইল দীঘি ও কৃষি ঐতিহ্য"
       }
     ],
     "distanceFromDhakaKm": 242,
@@ -33,8 +25,8 @@
     "heroMedia": {
       "url": "/images/photos/joypurhat-hero.webp",
       "alt": {
-        "en": "Editorial vector vista representing Joypurhat district in rajshahi division",
-        "bn": "রাজশাহী বিভাগের জয়পুরহাট জেলার দৃশ্যপট"
+        "en": "Scenic landmark and cultural heritage of Joypurhat District",
+        "bn": "জয়পুরহাট জেলার ঐতিহাসিক ও প্রাকৃতিক দৃশ্যপট"
       },
       "credit": "Md. Nabial Haramian (Wikimedia Commons)",
       "license": "cc-by-sa",
@@ -42,112 +34,421 @@
       "height": 720,
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Green_City_of_Bangladesh.jpg"
     },
-    "bestMonths": [11, 12, 1, 2],
+    "bestMonths": [11, 12, 1, 2, 3],
     "nearbyDistrictSlugs": ["naogaon", "bogura", "gaibandha", "dinajpur"],
-    "updatedAt": "2026-12-15",
-    "searchAliases": ["joypurhat", "জয়পুরহাট", "nandail"]
+    "updatedAt": "2026-12-27",
+    "searchAliases": ["joypurhat", "জয়পুরহাট", "nandail"],
+    "introStory": {
+      "en": "Tucked cleanly between Naogaon's Paharpur ruins and Dinajpur's plains, Joypurhat is Bangladesh's serene Barind granary — sheltering twelve side-by-side Shiva shrines at Bel-Amla beside Chhoto Jamuna, moss-wrapped Lockma Rajbari arches near Panchbibi, and kilometer-long Nanadighi lakes.",
+      "bn": "নওগাঁ ও দিনাজপুরের মধ্যবর্তী সবুজ শস্যভাণ্ডার জয়পুরহাট—ছোট যমুনার তীরে বেল-আমলা বারো শিবালয় মন্দির, পাঁচবিবির লকমা রাজবাড়ি এবং কালাইয়ের ঐতিহাসিক নন্দাইল দীঘির জন্য পরিচিত।"
+    },
+    "climateSummary": {
+      "en": "Winter Nov–Feb wraps Nanadighi and rural mustard fields in bright dry sunshine.",
+      "bn": "নভেম্বর–ফেব্রুয়ারিতে নন্দাইল দীঘি ও সরিষা ক্ষেতে সুন্দর রোদেলা শীত থাকে।"
+    },
+    "upazilas": [
+      {
+        "en": "Joypurhat Sadar",
+        "bn": "Joypurhat Sadar"
+      },
+      {
+        "en": "Panchbibi",
+        "bn": "Panchbibi"
+      },
+      {
+        "en": "Kalai",
+        "bn": "Kalai"
+      },
+      {
+        "en": "Akkelpur",
+        "bn": "Akkelpur"
+      },
+      {
+        "en": "Khetlal",
+        "bn": "Khetlal"
+      }
+    ],
+    "localTransportGuide": {
+      "en": "Joypurhat Rail Station lands right inside Sadar town. CNGs and battery vans run 15 min west to Baro Shibaloy (BDT 25) and 25 min north to Panchbibi & Lockma Rajbari (BDT 50).",
+      "bn": "জয়পুরহাট রেলস্টেশন শহরের কেন্দ্রে; অটোতে ১৫ মিনিটে বেল-আমলা বারো শিবালয় (২৫ টাকা) এবং পাঁচবিবির লকমা রাজবাড়ি ২৫–৩০ মিনিট।"
+    },
+    "dailyBudgetBdt": {
+      "budget": {
+        "min": 840,
+        "max": 1200
+      },
+      "mid": {
+        "min": 2080,
+        "max": 3380
+      },
+      "luxury": {
+        "min": 4080,
+        "max": 7680
+      }
+    },
+    "emergencyContacts": {
+      "touristPolice": "01320-163000 / 999",
+      "districtHospital": "Joypurhat 250 Bed Modern Hospital (0571-62411)",
+      "fireService": "16163 / 999"
+    },
+    "foreignVisitorInfo": {
+      "permitRequired": false,
+      "atmAndCashNote": {
+        "en": "ATMs operate in Joypurhat Sadar; carry BDT cash for local rickshaws, boats, and village eateries.",
+        "bn": "জয়পুরহাট সদরে এটিএম সুবিধা রয়েছে; স্থানীয় রিকশা, নৌকা ও বাজারের জন্য নগদ টাকা রাখুন।"
+      },
+      "networkCoverage": {
+        "en": "Reliable 4G mobile coverage across Joypurhat Sadar and main tourist highways.",
+        "bn": "জয়পুরহাট সদর ও প্রধান সড়কে ভালো ৪জি নেটওয়ার্ক পাওয়া যায়।"
+      },
+      "etiquetteAndSafety": {
+        "en": "Panchbibi–Hili border corridor connects smoothly with Paharpur (Naogaon) just 35 min southwest; carry ID near border villages at Lockma.",
+        "bn": "পাহাড়পুর বৌদ্ধ বিহার জয়পুরহাট থেকে মাত্র ৩৫ মিনিটের পথ; সীমান্তবর্তী লকমা রাজবাড়ি এলাকায় এনআইডি/পাসপোর্ট সঙ্গে রাখুন।"
+      },
+      "touristPoliceContact": "01320-163000 / 999"
+    },
+    "directoryTags": ["heritage", "nature", "day-trip", "food"]
   },
   "places": [
     {
-      "slug": "nandail-dighi-barashibala",
+      "slug": "baro-shibaloy-bel-amla",
       "districtSlug": "joypurhat",
       "name": {
-        "en": "Nandail Dighi & Barashivalaya Mandir",
-        "bn": "নন্দাইল দিঘি ও বারোশিবালয় মন্দির"
-      },
-      "category": "nature",
-      "coordinates": {
-        "lat": 25.0968,
-        "lng": 89.0227
-      },
-      "story": {
-        "en": "Peaceful medieval 59-acre lake in Kalai alongside the twelve-shrine cluster of Barashivalaya.",
-        "bn": "কালাইয়ের বিশাল নন্দাইল দিঘি ও বারোটি শিবমন্দিরের সমন্বয়ে গঠিত বারোশিবালয়।"
-      },
-      "openingHours": {
-        "en": "07:00–17:30",
-        "bn": "সকাল ৭:০০–বিকাল ৫:৩০"
-      },
-      "bestMonths": [11, 12, 1, 2],
-      "unescoFlag": false,
-      "media": [
-        {
-          "url": "/images/photos/joypurhat-hero.webp",
-          "alt": {
-            "en": "Nandail Dighi & Barashivalaya Mandir",
-            "bn": "নন্দাইল দিঘি ও বারোশিবালয় মন্দির"
-          },
-          "credit": "Md. Nabial Haramian (Wikimedia Commons)",
-          "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Green_City_of_Bangladesh.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "updatedAt": "2026-12-25",
-      "searchAliases": [
-        "joypurhat",
-        "nandail dighi barashibala",
-        "nandail dighi & barashivalaya mandir",
-        "নন্দাইল দিঘি ও বারোশিবালয় মন্দির"
-      ]
-    },
-    {
-      "slug": "panchbibi-lakhma-zamindar-bari",
-      "districtSlug": "joypurhat",
-      "name": {
-        "en": "Lakhma Zamindar Bari & Hindakasba Shahi Mosque",
-        "bn": "লখমা জমিদার বাড়ি ও হিন্দা কসবা মসজিদ"
+        "en": "Baro Shibaloy (Twelve Shiva Temples, Bel-Amla)",
+        "bn": "বেল-আমলা বারো শিবালয় মন্দির"
       },
       "category": "heritage",
       "coordinates": {
-        "lat": 25.1108,
-        "lng": 89.0367
+        "lat": 25.0938,
+        "lng": 89.0762
+      },
+      "upazila": {
+        "en": "Joypurhat Sadar",
+        "bn": "Joypurhat Sadar"
+      },
+      "howToReachFromSadar": {
+        "en": "15 min battery van or CNG 5 km north of Sadar along Chhoto Jamuna bank in Bel-Amla.",
+        "bn": "সদর থেকে উত্তরে বেল-আমলা গ্রামে ছোট যমুনার পাড়ে ১৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 45,
+        "max": 75
       },
       "story": {
-        "en": "Mosaic-decorated Hinda-Kasba Shahi Mosque in Khetlal and historic Lakhma estate near Panchbibi.",
-        "bn": "ক্ষেতলালের রঙিন মোজাইক নকশার হিন্দা কসবা শাহী মসজিদ ও পাঁচবিবির লখমা জমিদার বাড়ি।"
+        "en": "Unique architectural crescent of twelve identical colonial-era brick Shiva sanctuaries aligned overlooking the Chhoto Jamuna River.",
+        "bn": "ছোট যমুনা নদীর তীরে একসারিতে নির্মিত ১২টি প্রাচীন শিব মন্দির ও অশ্বত্থ গাছের ছায়াঘেরা প্রাঙ্গণ।"
       },
       "openingHours": {
-        "en": "08:00–17:00",
-        "bn": "সকাল ৮:০০–বিকাল ৫:০০"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
-      "bestMonths": [11, 12, 1, 2],
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/puthia-temple-complex.webp",
+          "alt": {
+            "en": "Baro Shibaloy (Twelve Shiva Temples, Bel-Amla)",
+            "bn": "বেল-আমলা বারো শিবালয় মন্দির"
+          },
+          "credit": "Tanweer Morshed (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shiva_temple_at_Puthia,_Rajshahi.JPG",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "joypurhat",
+        "baro shibaloy bel amla",
+        "baro shibaloy (twelve shiva temples, bel-amla)",
+        "বেল-আমলা বারো শিবালয় মন্দির"
+      ]
+    },
+    {
+      "slug": "lockma-rajbari-panchbibi",
+      "districtSlug": "joypurhat",
+      "name": {
+        "en": "Lockma Rajbari & Colonial Arches",
+        "bn": "লকমা রাজবাড়ি, পাঁচবিবি"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 25.2142,
+        "lng": 88.9438
+      },
+      "upazila": {
+        "en": "Panchbibi",
+        "bn": "Panchbibi"
+      },
+      "howToReachFromSadar": {
+        "en": "25 min CNG/train north to Panchbibi Station -> 15 min east along border road to Paschim Koroi.",
+        "bn": "পাঁচবিবি নেমে পূর্বে সীমান্ত সড়ক ধরে ১৫ মিনিটে লকমা গ্রাম।"
+      },
+      "recommendedDurationMin": {
+        "min": 50,
+        "max": 90
+      },
+      "story": {
+        "en": "Overgrown red-brick estate mansion, domed gateway arches, and old stables built by Lockma Chowdhury zamindars near Tulshiganga stream.",
+        "bn": "পাঁচবিবির প্রাচীন লকমা জমিদার বাড়ির ইটের ফটক, দেওয়ানখানা ও ঐতিহাসিক স্থাপনা।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
       "unescoFlag": false,
       "media": [
         {
           "url": "/images/photos/joypurhat-hero.webp",
           "alt": {
-            "en": "Lakhma Zamindar Bari & Hindakasba Shahi Mosque",
-            "bn": "লখমা জমিদার বাড়ি ও হিন্দা কসবা মসজিদ"
+            "en": "Lockma Rajbari & Colonial Arches",
+            "bn": "লকমা রাজবাড়ি, পাঁচবিবি"
           },
-          "credit": "Md. Nabial Haramian (Wikimedia Commons)",
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Green_City_of_Bangladesh.jpg",
-          "width": 1280,
-          "height": 720
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "joypurhat",
-        "panchbibi lakhma zamindar bari",
-        "lakhma zamindar bari & hindakasba shahi mosque",
-        "লখমা জমিদার বাড়ি ও হিন্দা কসবা মসজিদ"
+        "lockma rajbari panchbibi",
+        "lockma rajbari & colonial arches",
+        "লকমা রাজবাড়ি, পাঁচবিবি"
+      ]
+    },
+    {
+      "slug": "nanadighi-lake-kalai",
+      "districtSlug": "joypurhat",
+      "name": {
+        "en": "Nanadighi (Nandail Dighi) Reservoir",
+        "bn": "নন্দাইল দীঘি, কালাই"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 25.0608,
+        "lng": 89.1932
+      },
+      "upazila": {
+        "en": "Kalai",
+        "bn": "Kalai"
+      },
+      "howToReachFromSadar": {
+        "en": "30 min southeast along Joypurhat–Bogura highway to Punat Bazar -> 5 min to Nanadighi.",
+        "bn": "জয়পুরহাট–বগুড়া সড়কে কালাই পুনট বাজারে নেমে ৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 45,
+        "max": 80
+      },
+      "story": {
+        "en": "Over 1 km long historic tank attributed to King Nanda (4th c BCE legend), beloved in winter for calm tree-lined reflections and migratory birds.",
+        "bn": "প্রায় ১ কিমি দীর্ঘ ঐতিহাসিক দীঘি; শীতের রোদে ও পরিযায়ী পাখির ভিড়ে অপূর্ব দেখায়।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/dharmasagar-cumilla.webp",
+          "alt": {
+            "en": "Nanadighi (Nandail Dighi) Reservoir",
+            "bn": "নন্দাইল দীঘি, কালাই"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "joypurhat",
+        "nanadighi lake kalai",
+        "nanadighi (nandail dighi) reservoir",
+        "নন্দাইল দীঘি, কালাই"
+      ]
+    },
+    {
+      "slug": "pagla-dewan-1971-memorial",
+      "districtSlug": "joypurhat",
+      "name": {
+        "en": "Pagla Dewan 1971 Liberation Memorial",
+        "bn": "পাগলা দেওয়ান মুক্তিযুদ্ধ বধ্যভূমি স্মৃতিসৌধ"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 25.1312,
+        "lng": 88.9522
+      },
+      "upazila": {
+        "en": "Joypurhat Sadar",
+        "bn": "Joypurhat Sadar"
+      },
+      "howToReachFromSadar": {
+        "en": "25 min northwest by CNG via Chakbarkat Road.",
+        "bn": "সদর থেকে চকবরকত সড়ক হয়ে সিএনজিতে ২৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 40,
+        "max": 65
+      },
+      "story": {
+        "en": "Somber, landscaped red-brick monument honoring over 10,000 martyrs along the Chhoto Jamuna during December 1971.",
+        "bn": "১৯৭১ সালের মহান মুক্তিযুদ্ধে অসংখ্য শহীদের স্মৃতিবিজড়িত সংরক্ষিত বধ্যভূমি ও স্মৃতিসৌধ।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/joypurhat-hero.webp",
+          "alt": {
+            "en": "Pagla Dewan 1971 Liberation Memorial",
+            "bn": "পাগলা দেওয়ান মুক্তিযুদ্ধ বধ্যভূমি স্মৃতিসৌধ"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "joypurhat",
+        "pagla dewan 1971 memorial",
+        "pagla dewan 1971 liberation memorial",
+        "পাগলা দেওয়ান মুক্তিযুদ্ধ বধ্যভূমি স্মৃতিসৌধ"
+      ]
+    },
+    {
+      "slug": "hindu-ghosh-jamalganj-tulshiganga",
+      "districtSlug": "joypurhat",
+      "name": {
+        "en": "Tulshiganga Riverbank & Hindupara/Gopalpur Mandir",
+        "bn": "তুলসীগঙ্গা নদী তীর ও অক্কেলপুর মন্দির"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 24.9905,
+        "lng": 89.0352
+      },
+      "upazila": {
+        "en": "Akkelpur",
+        "bn": "Akkelpur"
+      },
+      "howToReachFromSadar": {
+        "en": "20 min south to Akkelpur along Tulshiganga bridge (gateway linking seamlessly with Paharpur UNESCO site).",
+        "bn": "সদর থেকে দক্ষিণে ২০ মিনিটে আক্কেলপুর তুলসীগঙ্গা পাড়।"
+      },
+      "recommendedDurationMin": {
+        "min": 45,
+        "max": 75
+      },
+      "story": {
+        "en": "Peaceful green Barind stream winding beside paddy expanses between Joypurhat Sadar and Paharpur.",
+        "bn": "ধানক্ষেতের বুক চিরে বয়ে চলা তুলসীগঙ্গা নদীর সবুজ পাড় ও পাহাড়পুর সংযোগ পথ।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/patisar-rabindra-kachari.webp",
+          "alt": {
+            "en": "Tulshiganga Riverbank & Hindupara/Gopalpur Mandir",
+            "bn": "তুলসীগঙ্গা নদী তীর ও অক্কেলপুর মন্দির"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "joypurhat",
+        "hindu ghosh jamalganj tulshiganga",
+        "tulshiganga riverbank & hindupara/gopalpur mandir",
+        "তুলসীগঙ্গা নদী তীর ও অক্কেলপুর মন্দির"
       ]
     }
   ],
   "foods": [
     {
-      "slug": "joypurhat-curd-kataribhog",
+      "slug": "joypurhat-winter-pitha-gur",
       "districtSlug": "joypurhat",
       "name": {
-        "en": "Barind Curd & Panchbibi Rice Dishes",
-        "bn": "জয়পুরহাটের দই ও বরেন্দ্রর খাবার"
+        "en": "Kalai Kheer Pitha & Sugarcane Patali Gur",
+        "bn": "কালাইয়ের ক্ষীর পিঠা ও আখের গুড়"
       },
       "description": {
-        "en": "Rich clay-pot sweet yogurt and fragrant Barind rice with spicy village duck curry.",
-        "bn": "মাটির হাঁড়ির ঘন দই এবং বরেন্দ্র অঞ্চলের সুগন্ধি চালের সাথে হাঁসের মাংস।"
+        "en": "Traditional Joypurhat Sugar Mill valley jaggery folded hot inside fragrant coconut-rice chitoi and dudh-puli.",
+        "bn": "জয়পুরহাটের ঐতিহ্যবাহী সুগার মিল অঞ্চলের খাঁটি আখের গুড় ও শীতের ক্ষীর পিঠা।"
+      },
+      "priceRangeBdt": {
+        "min": 80,
+        "max": 200
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Panchur Mor & Zero Point Stalls",
+            "bn": "পাঁচুর মোড় পিঠা ঘর"
+          },
+          "area": {
+            "en": "Sadar",
+            "bn": "সদর"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/natore-kachagolla.webp",
+        "alt": {
+          "en": "Kalai Kheer Pitha & Sugarcane Patali Gur",
+          "bn": "কালাইয়ের ক্ষীর পিঠা ও আখের গুড়"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "joypurhat",
+        "joypurhat winter pitha gur",
+        "kalai kheer pitha & sugarcane patali gur",
+        "কালাইয়ের ক্ষীর পিঠা ও আখের গুড়"
+      ]
+    },
+    {
+      "slug": "panchbibi-lachha-chhena-curd",
+      "districtSlug": "joypurhat",
+      "name": {
+        "en": "Panchbibi Shahi Doi & Khichuri Meals",
+        "bn": "পাঁচবিবির দই, ছানার মিষ্টি ও ভুনা খিচুড়ি"
+      },
+      "description": {
+        "en": "Rich northern milk yogurt and spiced potato-mutton curry reflecting Joypurhat's title as Bangladesh's top potato hub.",
+        "bn": "উত্তরাঞ্চলের খাঁটি দুধের দই এবং জয়পুরহাটের আলু-মাংসের ঝাল তরকারি।"
       },
       "priceRangeBdt": {
         "min": 150,
@@ -156,317 +457,677 @@
       "whereToTry": [
         {
           "name": {
-            "en": "Joypurhat Heritage Kitchen",
-            "bn": "জয়পুরহাট ঐতিহ্যবাহী খাবার"
+            "en": "Prithibi Hotel Restaurant",
+            "bn": "হোটেল পৃথিবী রেস্তোরাঁ"
           },
           "area": {
-            "en": "Panchur Mor & Panchbibi",
-            "bn": "পাঁচুর মোড় ও পাঁচবিবি"
+            "en": "Panchur Mor",
+            "bn": "পাঁচুর মোড়"
           }
         }
       ],
       "media": {
         "url": "/images/photos/bogurar-doi-gi.webp",
         "alt": {
-          "en": "Barind Curd & Panchbibi Rice Dishes",
-          "bn": "জয়পুরহাটের দই ও বরেন্দ্রর খাবার"
+          "en": "Panchbibi Shahi Doi & Khichuri Meals",
+          "bn": "পাঁচবিবির দই, ছানার মিষ্টি ও ভুনা খিচুড়ি"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "joypurhat",
-        "joypurhat curd kataribhog",
-        "barind curd & panchbibi rice dishes",
-        "জয়পুরহাটের দই ও বরেন্দ্রর খাবার"
+        "panchbibi lachha chhena curd",
+        "panchbibi shahi doi & khichuri meals",
+        "পাঁচবিবির দই, ছানার মিষ্টি ও ভুনা খিচুড়ি"
       ]
     },
     {
-      "slug": "joypurhat-signature-specialty",
+      "slug": "katari-pulao-tulshiganga-fish",
       "districtSlug": "joypurhat",
       "name": {
-        "en": "Barind Duck Curry & Puffed Rice",
-        "bn": "বরেন্দ্র অঞ্চলের হাঁসের মাংস ও মুড়ি"
+        "en": "Aromatic Katari Polao & Chhoto Jamuna Fish",
+        "bn": "সুগন্ধি কাটারি পোলাও ও ছোট যমুনার মাছ"
       },
       "description": {
-        "en": "Winter village delicacy of spicy slow-cooked duck curry paired with crisp rice flatbread or muri.",
-        "bn": "শীতের সন্ধ্যায় ঝাল হাঁসের মাংস ভুনা, চালের রুটি ও মচমচে মুড়ি।"
+        "en": "Slender Barind plain rice cooked with mustard koi and crispy eggplant fries in Joypurhat town kitchens.",
+        "bn": "সুগন্ধি কাটারিভোগ চালের ভাতের সাথে ছোট যমুনার তাজা মাছ ভাজা।"
       },
       "priceRangeBdt": {
-        "min": 200,
-        "max": 450
+        "min": 180,
+        "max": 380
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Joypurhat Central Bazaar & Heritage Hotels",
-            "bn": "জয়পুরহাট কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+            "en": "Joypurhat Central Bazar Kitchens",
+            "bn": "জয়পুরহাট কেন্দ্রীয় বাজার হোটেল"
           },
           "area": {
-            "en": "Joypurhat Sadar",
-            "bn": "জয়পুরহাট সদর"
+            "en": "Thana Road",
+            "bn": "থানা রোড"
           }
         }
       ],
       "media": {
-        "url": "/images/photos/barind-duck-curry.webp",
+        "url": "/images/photos/naogaon-katari-rice.webp",
         "alt": {
-          "en": "Barind Duck Curry & Puffed Rice",
-          "bn": "বরেন্দ্র অঞ্চলের হাঁসের মাংস ও মুড়ি"
+          "en": "Aromatic Katari Polao & Chhoto Jamuna Fish",
+          "bn": "সুগন্ধি কাটারি পোলাও ও ছোট যমুনার মাছ"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-26",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "joypurhat",
-        "barind duck curry & puffed rice",
-        "বরেন্দ্র অঞ্চলের হাঁসের মাংস ও মুড়ি"
+        "katari pulao tulshiganga fish",
+        "aromatic katari polao & chhoto jamuna fish",
+        "সুগন্ধি কাটারি পোলাও ও ছোট যমুনার মাছ"
       ]
     }
   ],
   "products": [],
   "routes": [
     {
-      "id": "dhaka-joypurhat-train",
+      "id": "dhaka-joypurhat-train-1",
       "districtSlug": "joypurhat",
       "origin": "dhaka",
       "summaryMode": "train",
       "easiestBadge": true,
-      "totalDistanceKm": 242,
+      "totalDistanceKm": 325,
       "totalDurationMin": {
-        "min": 281,
-        "max": 379
+        "min": 360,
+        "max": 414
       },
       "totalFareBdt": {
-        "min": 380,
-        "max": 1100
+        "min": 425,
+        "max": 1200
       },
-      "tips": {
-        "en": "Drutajan, Ekota, and Chilahati Express stop directly at Joypurhat.",
-        "bn": "দ্রুতযান, একতা ও চিলাহাটি এক্সপ্রেসে সরাসরি জয়পুরহাট নামা যায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Shovon Chair (Ekota / Drutojan / Nilsagar / Panchagarh)",
+            "bn": "শোভন চেয়ার"
+          },
+          "fareBdt": {
+            "min": 425,
+            "max": 425
+          }
+        },
+        {
+          "className": {
+            "en": "Snigdha (AC Chair)",
+            "bn": "স্নিগ্ধা (এসি)"
+          },
+          "fareBdt": {
+            "min": 815,
+            "max": 815
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Ekota, Drutojan, Nilsagar, Chilahati & Panchagarh Expresses stop directly inside Sadar & Panchbibi daily",
+        "bn": "একতা, দ্রুতযান, নীলসাগর, চিলাহাটি ও পঞ্চগড় এক্সপ্রেস সরাসরি জয়পুরহাট থামে"
       },
+      "localLastMile": {
+        "en": "Joypurhat Rail Station exits onto Zero Point / Panchur Mor directly",
+        "bn": "রেলস্টেশন থেকেই পাঁচুড় মোড় ও সব অটো মেলে"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "train",
           "fromHub": {
-            "en": "Kamalapur Railway Station, Dhaka",
-            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+            "en": "Dhaka Kamalapur",
+            "bn": "ঢাকা কমলাপুর"
           },
           "toHub": {
-            "en": "Joypurhat Sadar",
-            "bn": "জয়পুরহাট সদর"
+            "en": "Joypurhat Station",
+            "bn": "জয়পুরহাট স্টেশন"
           },
-          "operators": [],
+          "operators": [
+            "Ekota Express",
+            "Drutojan Express",
+            "Nilsagar Express",
+            "Panchagarh Express"
+          ],
           "durationMin": {
-            "min": 281,
-            "max": 379
+            "min": 360,
+            "max": 414
           },
           "fareBdt": {
-            "min": 380,
-            "max": 1100
-          },
-          "note": {
-            "en": "Drutajan, Ekota, and Chilahati Express stop directly at Joypurhat.",
-            "bn": "দ্রুতযান, একতা ও চিলাহাটি এক্সপ্রেসে সরাসরি জয়পুরহাট নামা যায়।"
+            "min": 425,
+            "max": 1200
           }
         }
       ],
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["joypurhat", "dhaka", "train", "dhaka to joypurhat"]
     },
     {
-      "id": "dhaka-joypurhat-bus-alt",
+      "id": "dhaka-joypurhat-bus-2",
       "districtSlug": "joypurhat",
       "origin": "dhaka",
       "summaryMode": "bus",
       "easiestBadge": false,
-      "totalDistanceKm": 242,
+      "totalDistanceKm": 268,
       "totalDurationMin": {
-        "min": 291,
-        "max": 388
+        "min": 360,
+        "max": 414
       },
       "totalFareBdt": {
-        "min": 532,
-        "max": 1016
+        "min": 680,
+        "max": 1300
       },
-      "tips": {
-        "en": "Frequent AC and non-AC coaches depart Gabtoli, Mohakhali, or Sayedabad for Joypurhat throughout the day.",
-        "bn": "ঢাকার গাবতলী, মহাখালী বা সায়েদাবাদ থেকে সারা দিন জয়পুরহাট-গামী এসি ও নন-এসি বাস পাওয়া যায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Non-AC Coach (SR / Shyamoli / Hanif)",
+            "bn": "নন-এসি কোচ"
+          },
+          "fareBdt": {
+            "min": 700,
+            "max": 700
+          }
+        },
+        {
+          "className": {
+            "en": "AC Coach (Shyamoli / Hanif)",
+            "bn": "এসি কোচ"
+          },
+          "fareBdt": {
+            "min": 1200,
+            "max": 1200
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Day & night coaches from Kalyanpur, Gabtoli & Mohakhali via Bogura–Mokamtola",
+        "bn": "গাবতলী ও কল্যাণপুর থেকে বগুড়া-মোকামতলা হয়ে সরাসরি জয়পুরহাট"
       },
+      "localLastMile": {
+        "en": "Drop at Panchur Mor -> auto/CNG to Baro Shibaloy (15 min) or Paharpur border (30 min)",
+        "bn": "পাঁচুর মোড়ে নেমে অটোতে ১৫ মিনিটে বারো শিবালয়"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "bus",
           "fromHub": {
-            "en": "Gabtoli / Sayedabad / Mohakhali Terminal, Dhaka",
-            "bn": "গাবতলী / সায়েদাবাদ / মহাখালী টার্মিনাল, ঢাকা"
+            "en": "Dhaka (Kalyanpur/Gabtoli)",
+            "bn": "ঢাকা (কল্যাণপুর)"
           },
           "toHub": {
-            "en": "Joypurhat Bus Stand",
-            "bn": "জয়পুরহাট বাস স্ট্যান্ড"
+            "en": "Joypurhat (Panchur Mor)",
+            "bn": "জয়পুরহাট (পাঁচুর মোড়)"
           },
-          "operators": [],
+          "operators": ["SR Travels", "Shyamoli NR", "Hanif Enterprise"],
           "durationMin": {
-            "min": 291,
-            "max": 388
+            "min": 360,
+            "max": 414
           },
           "fareBdt": {
-            "min": 532,
-            "max": 1016
-          },
-          "note": {
-            "en": "Direct highway coach option with flexible departure times.",
-            "bn": "সরাসরি মহাসড়ক বাস রুট; সুবিধাজনক সময়ে ছাড়ে।"
+            "min": 680,
+            "max": 1300
           }
         }
       ],
-      "lastVerified": "2026-12-26",
-      "updatedAt": "2026-12-26",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["joypurhat", "dhaka", "bus", "dhaka to joypurhat"]
     }
   ],
   "stays": [
     {
-      "id": "stay-joypurhat-primary",
+      "id": "stay-joypurhat-1",
       "districtSlug": "joypurhat",
       "name": {
-        "en": "Hotel Jashim / Joypurhat Circuit House Area",
-        "bn": "হোটেল জসিম, জয়পুরহাট"
+        "en": "Hotel Prithibi International",
+        "bn": "হোটেল পৃথিবী ইন্টারন্যাশনাল"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Panchur Mor",
+        "bn": "পাঁচুর মোড়"
+      },
+      "address": {
+        "en": "Sadar Main Road, Joypurhat",
+        "bn": "পাঁচুর মোড়, জয়পুরহাট"
+      },
+      "amenities": ["ac", "wifi", "restaurant", "parking"],
+      "priceBandBdt": {
+        "min": 1600,
+        "max": 3400
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["joypurhat", "hotel prithibi international", "হোটেল পৃথিবী ইন্টারন্যাশনাল"]
+    },
+    {
+      "id": "stay-joypurhat-2",
+      "districtSlug": "joypurhat",
+      "name": {
+        "en": "Hotel Shourav & Jashim Residential",
+        "bn": "হোটেল সৌরভ ও জসিম আবাসিক"
       },
       "tier": "budget",
       "area": {
-        "en": "Sadar Road, Joypurhat",
-        "bn": "সদর রোড, জয়পুরহাট"
+        "en": "Station Road",
+        "bn": "স্টেশন রোড"
       },
+      "address": {
+        "en": "Station Road, Joypurhat Sadar",
+        "bn": "স্টেশন রোড, জয়পুরহাট"
+      },
+      "amenities": ["ac", "wifi"],
       "priceBandBdt": {
-        "min": 1000,
-        "max": 2800
+        "min": 850,
+        "max": 1900
       },
       "isSponsored": false,
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["joypurhat", "hotel jashim / joypurhat circuit house area"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "joypurhat",
+        "hotel shourav & jashim residential",
+        "হোটেল সৌরভ ও জসিম আবাসিক"
+      ]
+    },
+    {
+      "id": "stay-joypurhat-3",
+      "districtSlug": "joypurhat",
+      "name": {
+        "en": "Joypurhat Circuit House & Zila Dak Bungalow",
+        "bn": "জয়পুরহাট সার্কিট হাউস"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Collectorate",
+        "bn": "কালেক্টরেট"
+      },
+      "address": {
+        "en": "Circuit House Road, Joypurhat",
+        "bn": "সার্কিট হাউস রোড"
+      },
+      "amenities": ["ac", "garden", "security"],
+      "priceBandBdt": {
+        "min": 1800,
+        "max": 3500
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "joypurhat",
+        "joypurhat circuit house & zila dak bungalow",
+        "জয়পুরহাট সার্কিট হাউস"
+      ]
     }
   ],
   "traditions": [
     {
-      "slug": "joypurhat-living-tradition",
+      "slug": "joypurhat-tradition-1",
       "districtSlug": "joypurhat",
       "name": {
-        "en": "Jamalganj Coal-Belt & Santal Harvest Dances",
-        "bn": "সাঁওতালদের সোহরাই ও বরেন্দ্রের মেলা"
+        "en": "Bangladesh's Seed-Potato & Paddy Granary",
+        "bn": "উত্তরের আলু ও ধানের প্রধান শস্যভাণ্ডার"
       },
       "description": {
-        "en": "Indigenous Santal harvest celebrations and winter rural fairs across Barind villages.",
-        "bn": "বরেন্দ্র অঞ্চলের সাঁওতাল সম্প্রদায়ের ঐতিহ্যবাহী উৎসব ও নৃত্য।"
+        "en": "Rich alluvial plains in Kalai and Khetlal produce high-yield cold-storage potato crops distributed nationwide.",
+        "bn": "কালাই-ক্ষেতলালের উর্বর জমিতে উৎপাদিত বিপুল আলু ও ধান সারাদেশে সরবরাহ হয়।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "joypurhat",
-        "jamalganj coal-belt & santal harvest dances",
-        "সাঁওতালদের সোহরাই ও বরেন্দ্রের মেলা"
+        "bangladesh's seed-potato & paddy granary",
+        "উত্তরের আলু ও ধানের প্রধান শস্যভাণ্ডার"
+      ]
+    },
+    {
+      "slug": "joypurhat-tradition-2",
+      "districtSlug": "joypurhat",
+      "name": {
+        "en": "Gopalpur & Bel-Amla Temple Artisans",
+        "bn": "বারো শিবালয় ও গ্রামীণ উৎসব"
+      },
+      "description": {
+        "en": "Maha Shivaratri fair draws villagers across twelve shrines each Phalgun month along Chhoto Jamuna.",
+        "bn": "ফাল্গুন মাসে শিবরাত্রিতে বেল-আমলা বারো শিবালয়ে ঐতিহ্যবাহী লোকজ মেলা বসে।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "joypurhat",
+        "gopalpur & bel-amla temple artisans",
+        "বারো শিবালয় ও গ্রামীণ উৎসব"
       ]
     }
   ],
   "stories": [
     {
-      "slug": "joypurhat-short-history",
+      "slug": "joypurhat-story-1",
       "districtSlug": "joypurhat",
       "title": {
-        "en": "Pundra Heartland & Limestone Treasures of Barind",
-        "bn": "প্রাচীন পুণ্ড্র জনপদ ও বরেন্দ্রের জয়পুরহাট"
+        "en": "Twelve Sanctuaries in One Quiet Curve",
+        "bn": "ছোট যমুনার বাঁকে বারোটি শিবমন্দিরের গল্প"
       },
       "summary": {
-        "en": "Adjacent to Paharpur, nestled in fertile red-clay Barind plains.",
-        "bn": "পাহাড়পুর সংলগ্ন প্রাচীন পুণ্ড্র ও বরেন্দ্র সভ্যতার অংশ।"
+        "en": "A peaceful curved row of twelve shrines tucked neatly north of Sadar.",
+        "bn": "ছোট যমুনা নদীর তীরে একসারিতে দাঁড়িয়ে থাকা বারোটি প্রাচীন মন্দির।"
       },
       "body": {
-        "en": "Historically part of ancient Pundravardhana beside Paharpur, Joypurhat sits on elevated Barind red soil rich in limestone deposits and medieval agrarian heritage.",
-        "bn": "পাহাড়পুর মহাবিহারের নিকটবর্তী জয়পুরহাট প্রাচীন পুণ্ড্রবর্ধন জনপদের উর্বর বরেন্দ্র ভূমি।"
+        "en": "Shaded by old banyan and ashwattha roots beside Chhoto Jamuna, Baro Shibaloy bridges Barind rural quiet and folk devotion.",
+        "bn": "শতবর্ষী অশ্বত্থের ছায়ায় নদীপাড়ের এই বারো শিবালয় প্রশান্তির এক অনন্য প্রতীক।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "joypurhat",
-        "joypurhat history",
-        "pundra heartland & limestone treasures of barind",
-        "প্রাচীন পুণ্ড্র জনপদ ও বরেন্দ্রের জয়পুরহাট"
+        "history",
+        "twelve sanctuaries in one quiet curve",
+        "ছোট যমুনার বাঁকে বারোটি শিবমন্দিরের গল্প"
+      ]
+    },
+    {
+      "slug": "joypurhat-story-2",
+      "districtSlug": "joypurhat",
+      "title": {
+        "en": "Gateway Connecting Paharpur to Dinajpur",
+        "bn": "পাহাড়পুর ও দিনাজপুরের মধ্যবর্তী সংযোগস্থল"
+      },
+      "summary": {
+        "en": "Just half an hour separates Joypurhat Station from UNESCO Somapura.",
+        "bn": "জয়পুরহাট থেকেই মাত্র আধঘণ্টায় পৌঁছানো যায় বিশ্ব ঐতিহ্য পাহাড়পুরে।"
+      },
+      "body": {
+        "en": "Many heritage travelers board morning trains into Akkelpur or Joypurhat to cover both Baro Shibaloy and Somapura Vihara in one crisp circuit.",
+        "bn": "একই ভ্রমণে আক্কেলপুর ও জয়পুরহাট হয়ে সহজেই পাহাড়পুর ও বারো শিবালয় দেখা যায়।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "joypurhat",
+        "history",
+        "gateway connecting paharpur to dinajpur",
+        "পাহাড়পুর ও দিনাজপুরের মধ্যবর্তী সংযোগস্থল"
       ]
     }
   ],
   "events": [
     {
-      "slug": "joypurhat-annual-festival",
+      "slug": "joypurhat-event-1",
       "districtSlug": "joypurhat",
       "name": {
-        "en": "Joypurhat Baishakhi & Winter Folk Fair",
-        "bn": "জয়পুরহাট বৈশাখী ও শীতকালীন লোকমেলা"
+        "en": "Bel-Amla Shivaratri Mela & Winter Pitha Fair",
+        "bn": "বেল-আমলা শিবরাত্রি মেলা"
       },
       "description": {
-        "en": "Seasonal cultural fair in Joypurhat featuring local artisans, pitha stalls, folk music, and riverside gatherings.",
-        "bn": "জয়পুরহাট জেলার ঐতিহ্যবাহী হস্তশিল্প, পিঠা উৎসব ও লোকসংগীতের বার্ষিক মেলা।"
+        "en": "Annual late-winter pilgrimage and craft gathering around the twelve riverside temples.",
+        "bn": "ফাল্গুন মাসে বারো শিবালয় প্রাঙ্গণে ঐতিহ্যবাহী লোকজ মেলা।"
       },
-      "months": [4, 11, 12],
-      "banglaCalendarNote": {
-        "en": "1st Boishakh & Agrahayan",
-        "bn": "১লা বৈশাখ ও অগ্রহায়ণ"
-      },
+      "months": [2, 3],
       "location": {
-        "en": "Joypurhat Sadar Town",
-        "bn": "জয়পুরহাট সদর"
+        "en": "Bel-Amla, Sadar",
+        "bn": "বেল-আমলা, সদর"
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["joypurhat", "festival", "mela", "joypurhat"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "joypurhat",
+        "festival",
+        "bel-amla shivaratri mela & winter pitha fair",
+        "বেল-আমলা শিবরাত্রি মেলা"
+      ]
     }
   ],
   "itineraries": [
     {
-      "slug": "joypurhat-weekend-itinerary",
+      "slug": "joypurhat-itinerary-1",
       "districtSlug": "joypurhat",
       "title": {
-        "en": "2-Day Joypurhat Explorer Plan",
-        "bn": "জয়পুরহাট ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+        "en": "Baro Shibaloy, Lockma Rajbari & Nanadighi Heritage Day",
+        "bn": "বারো শিবালয়, লকমা রাজবাড়ি ও নন্দাইল দীঘি ভ্রমণ"
       },
-      "durationDays": 2,
+      "durationDays": 1,
       "summary": {
-        "en": "A balanced two-day route from Dhaka covering Nandail Dighi & Barashivalaya Mandir, signature local dishes, and cultural landmarks.",
-        "bn": "ঢাকা থেকে যাতায়াতসহ নন্দাইল দিঘি ও বারোশিবালয় মন্দির, স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+        "en": "Day trip starting from Joypurhat Station -> Baro Shibaloy -> Lockma Rajbari -> Pagla Dewan -> Nanadighi.",
+        "bn": "জয়পুরহাট স্টেশন থেকে বারো শিবালয়, লকমা রাজবাড়ি, পাগলা দেওয়ান ও নন্দাইল দীঘি।"
       },
       "days": [
         {
           "dayNumber": 1,
           "title": {
-            "en": "Arrival & Nandail Dighi & Barashivalaya Mandir",
-            "bn": "আগমন ও নন্দাইল দিঘি ও বারোশিবালয় মন্দির"
+            "en": "Twelve Shrines to Lockma & Nanadighi",
+            "bn": "বারো শিবালয় থেকে নন্দাইল দীঘি"
           },
-          "placeSlugs": ["nandail-dighi-barashibala"],
+          "placeSlugs": [
+            "baro-shibaloy-bel-amla",
+            "lockma-rajbari-panchbibi",
+            "pagla-dewan-1971-memorial",
+            "nanadighi-lake-kalai"
+          ],
           "summary": {
-            "en": "Arrive from Dhaka, check into your local stay, explore Nandail Dighi & Barashivalaya Mandir, and enjoy Barind Curd & Panchbibi Rice Dishes for dinner.",
-            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে নন্দাইল দিঘি ও বারোশিবালয় মন্দির ঘুরে দেখুন এবং রাতে জয়পুরহাটের দই ও বরেন্দ্রর খাবার উপভোগ করুন।"
-          }
-        },
-        {
-          "dayNumber": 2,
-          "title": {
-            "en": "Lakhma Zamindar Bari & Hindakasba Shahi Mosque & Return to Dhaka",
-            "bn": "লখমা জমিদার বাড়ি ও হিন্দা কসবা মসজিদ ও ঢাকায় ফেরা"
-          },
-          "placeSlugs": ["panchbibi-lakhma-zamindar-bari"],
-          "summary": {
-            "en": "Morning visit to Lakhma Zamindar Bari & Hindakasba Shahi Mosque, pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
-            "bn": "সকালে লখমা জমিদার বাড়ি ও হিন্দা কসবা মসজিদ ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+            "en": "Twelve Shrines to Lockma & Nanadighi",
+            "bn": "বারো শিবালয় থেকে নন্দাইল দীঘি"
           }
         }
       ],
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["joypurhat", "itinerary", "2 day plan", "joypurhat"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "joypurhat",
+        "itinerary",
+        "baro shibaloy, lockma rajbari & nanadighi heritage day",
+        "বারো শিবালয়, লকমা রাজবাড়ি ও নন্দাইল দীঘি ভ্রমণ"
+      ]
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest-joypurhat-1",
+      "districtSlug": "joypurhat",
+      "name": {
+        "en": "Prithibi Hotel & Restaurant",
+        "bn": "পৃথিবী হোটেল অ্যান্ড রেস্টুরেন্ট"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Panchur Mor",
+        "bn": "পাঁচুর মোড়"
+      },
+      "address": {
+        "en": "Sadar Road, Near Panchur Mor, Joypurhat",
+        "bn": "পাঁচুর মোড়, জয়পুরহাট"
+      },
+      "signatureDishes": [
+        {
+          "en": "Katari Rice, Duck Curry & Bengali Meal",
+          "bn": "কাটারি ভাত, হাঁস ভুনা ও মাছ"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 200,
+        "max": 480
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["joypurhat", "prithibi hotel & restaurant", "পৃথিবী হোটেল অ্যান্ড রেস্টুরেন্ট"]
+    },
+    {
+      "id": "rest-joypurhat-2",
+      "districtSlug": "joypurhat",
+      "name": {
+        "en": "Hotel Jashim / Star Plaza Dine",
+        "bn": "স্টার প্লাজা ও জসিম রেস্তোরাঁ"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Station Road",
+        "bn": "স্টেশন রোড"
+      },
+      "address": {
+        "en": "Main Station Rd, Joypurhat Sadar",
+        "bn": "স্টেশন রোড, জয়পুরহাট"
+      },
+      "signatureDishes": [
+        {
+          "en": "Biryani, Tandoori & Deshi Chicken",
+          "bn": "বিরিয়ানি ও দেশি মুরগি"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 220,
+        "max": 480
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["joypurhat", "hotel jashim / star plaza dine", "স্টার প্লাজা ও জসিম রেস্তোরাঁ"]
+    },
+    {
+      "id": "rest-joypurhat-3",
+      "districtSlug": "joypurhat",
+      "name": {
+        "en": "Banalata Mistanna Bhandar",
+        "bn": "বনলতা মিষ্টান্ন ভাণ্ডার"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "Thana Road",
+        "bn": "থানা রোড"
+      },
+      "address": {
+        "en": "New Market–Thana Road, Joypurhat",
+        "bn": "থানা রোড, জয়পুরহাট"
+      },
+      "signatureDishes": [
+        {
+          "en": "Shahi Doi, Chamcham & Pera",
+          "bn": "দই, চমচম ও প্যারা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 100,
+        "max": 280
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["joypurhat", "banalata mistanna bhandar", "বনলতা মিষ্টান্ন ভাণ্ডার"]
+    },
+    {
+      "id": "rest-joypurhat-4",
+      "districtSlug": "joypurhat",
+      "name": {
+        "en": "Kutum Bari Café & Kabab",
+        "bn": "কুটুমবাড়ি ক্যাফে ও কাবাব"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Sadar Hospital Rd",
+        "bn": "হাসপাতাল রোড"
+      },
+      "address": {
+        "en": "Sadar Hospital Crossing, Joypurhat",
+        "bn": "হাসপাতাল মোড়, জয়পুরহাট"
+      },
+      "signatureDishes": [
+        {
+          "en": "Chicken Grill & Chinese/Bangla Combos",
+          "bn": "গ্রিল চিকেন ও কম্বো"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 250,
+        "max": 520
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["joypurhat", "kutum bari café & kabab", "কুটুমবাড়ি ক্যাফে ও কাবাব"]
+    },
+    {
+      "id": "rest-joypurhat-5",
+      "districtSlug": "joypurhat",
+      "name": {
+        "en": "Panchbibi Shahi Sweet House",
+        "bn": "পাঁচবিবি শাহী মিষ্টান্ন ঘর"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "Panchbibi Bazar",
+        "bn": "পাঁচবিবি বাজার"
+      },
+      "address": {
+        "en": "Panchbibi Station Road, Joypurhat",
+        "bn": "পাঁচবিবি স্টেশন রোড"
+      },
+      "signatureDishes": [
+        {
+          "en": "Fresh Buffalo Curd & Kalojam",
+          "bn": "তাজা দই ও কালোজাম"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 90,
+        "max": 220
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["joypurhat", "panchbibi shahi sweet house", "পাঁচবিবি শাহী মিষ্টান্ন ঘর"]
+    }
+  ],
+  "heritages": [
+    {
+      "slug": "joypurhat-heritage-1",
+      "districtSlug": "joypurhat",
+      "name": {
+        "en": "Baro Shibaloy Temples & Lockma Zamindar Ruins",
+        "bn": "বারো শিবালয় ও লকমা রাজবাড়ি"
+      },
+      "heritageType": "architectural",
+      "summary": {
+        "en": "Twelve-sanctuary colonial Shiva terrace and Panchbibi medieval brick mansion ruins.",
+        "bn": "বারোটি ঐতিহাসিক শিবমন্দির ও পাঁচবিবির লকমা জমিদার বাড়ি।"
+      },
+      "period": {
+        "en": "18th–19th century CE",
+        "bn": "১৮শ–১৯শ শতক"
+      },
+      "unescoFlag": false,
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "joypurhat",
+        "baro shibaloy temples & lockma zamindar ruins",
+        "বারো শিবালয় ও লকমা রাজবাড়ি"
+      ]
     }
   ]
 }

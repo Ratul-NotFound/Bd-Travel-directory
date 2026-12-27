@@ -8,25 +8,13 @@
     "division": "rajshahi",
     "tier": "flagship",
     "tagline": {
-      "en": "Home of Somapura Mahavihara at Paharpur—South Asia's monumental UNESCO Buddhist vihara",
-      "bn": "ইউনেস্কো বিশ্ব ঐতিহ্য পাহাড়পুর বৌদ্ধ বিহার (সোমপুর মহাবিহার) ও বরেন্দ্র ঐতিহ্যের জেলা"
+      "en": "UNESCO World Heritage Somapura Mahavihara, 1558 stone Kusumba Mosque & Tagore's Patisar",
+      "bn": "ইউনেস্কো বিশ্ব ঐতিহ্য পাহাড়পুর সোমপুর বিহার, কুসুম্বা পাথরের মসজিদ ও পতিসর রবীন্দ্র কাছারিবাড়ি"
     },
     "knownFor": [
       {
-        "en": "Somapura Mahavihara / Paharpur (UNESCO)",
-        "bn": "সোমপুর মহাবিহার / পাহাড়পুর (ইউনেস্কো)"
-      },
-      {
-        "en": "Kusumba Mosque (on BDT 5 note)",
-        "bn": "কুসুম্বা মসজিদ (৫ টাকার নোটে খ্যাত)"
-      },
-      {
-        "en": "Patisar Rabindranath Kachari Bari",
-        "bn": "পতিসর রবীন্দ্র কাচারি বাড়ি"
-      },
-      {
-        "en": "Naogaon Nakshi / Pera Sondesh",
-        "bn": "নওগাঁর প্যারা সন্দেশ ও চাল"
+        "en": "UNESCO Paharpur Somapura Mahavihara, Kusumba Mosque, Patisar Rabindra Estate & Pera Sondesh",
+        "bn": "ইউনেস্কো পাহাড়পুর বিহার, কুসুম্বা মসজিদ, পতিসর কাছারিবাড়ি ও প্যারা সন্দেশ"
       }
     ],
     "distanceFromDhakaKm": 260,
@@ -46,166 +34,436 @@
       "height": 720
     },
     "introStory": {
-      "en": "Across the quiet red-soil Barind tract of northwestern Bangladesh, Naogaon preserves Somapura Mahavihara—an 8th-century Pala monastery inscribed as a UNESCO World Heritage Site—alongside the carved basalt arches of Kusumba Mosque and Rabindranath Tagore's estate at Patisar.",
-      "bn": "বরেন্দ্র ভূমির শান্ত প্রান্তরে অবস্থিত নওগাঁয় রয়েছে অষ্টম শতকের ইউনেস্কো বিশ্ব ঐতিহ্য পাহাড়পুর বৌদ্ধ বিহার (সোমপুর মহাবিহার), কালো পাথরের কুসুম্বা মসজিদ ও রবীন্দ্রনাথ ঠাকুরের পতিসর কাচারি বাড়ি।"
+      "en": "Heart of the ancient Varendra terracotta kingdom, Naogaon guards Bangladesh's crowning Buddhist UNESCO monument at Paharpur Somapura Mahavihara alongside black-basalt Kusumba Mosque, Tagore's agricultural estate at Patisar, and prized Pera Sondesh sweets.",
+      "bn": "বরেন্দ্র ভূমির অন্যতম প্রাণকেন্দ্র নওগাঁ—এখানে আছে ৮ম শতকের ইউনেস্কো বিশ্ব ঐতিহ্য পাহাড়পুর সোমপুর বিহার, কালো পাথরের কুসুম্বা মসজিদ, রবীন্দ্রনাথের পতিসর কাছারিবাড়ি ও বিখ্যাত প্যারা সন্দেশ।"
     },
-    "bestMonths": [11, 12, 1, 2],
+    "bestMonths": [11, 12, 1, 2, 3],
     "climateSummary": {
-      "en": "Winter (Nov–Feb) brings crisp golden mornings across open Barind fields—ideal for archaeological photography. Summers (April–May) turn sharply dry and hot.",
-      "bn": "নভেম্বর-ফেব্রুয়ারি প্রত্নতাত্ত্বিক ভ্রমণের সেরা সময়; গ্রীষ্মকালে বরেন্দ্র অঞ্চলে বেশ গরম পড়ে।"
+      "en": "Dry Nov–Mar ideal for climbing Paharpur terraces; May–Jul brings juicy Naogaon Amrapali mango harvests.",
+      "bn": "নভেম্বর–মার্চ প্রত্নস্থল দর্শনের শ্রেষ্ঠ সময়; মে–জুলাই আম্রপালি আমের ভরা মৌসুম।"
     },
     "foreignVisitorInfo": {
       "permitRequired": false,
-      "permitDetails": {
-        "en": "No special travel permit is needed for Naogaon district. Standard Department of Archaeology entry tickets are sold at Paharpur Museum and Site Gate.",
-        "bn": "নওগাঁ জেলায় ভ্রমণের জন্য কোনো পারমিটের প্রয়োজন নেই। পাহাড়পুর বিহার ও জাদুঘরে প্রত্নতাত্ত্বিক টিকিট প্রযোজ্য।"
-      },
       "atmAndCashNote": {
-        "en": "ATMs operate in Naogaon town and Joypurhat. Bring BDT cash before heading to Paharpur village or Patisar.",
-        "bn": "নওগাঁ শহরে এটিএম রয়েছে; পাহাড়পুর বা পতিসর যাওয়ার আগে নগদ টাকা সাথে রাখুন।"
+        "en": "ATMs operate in Naogaon Sadar; carry BDT cash for local rickshaws, boats, and village eateries.",
+        "bn": "নওগাঁ সদরে এটিএম সুবিধা রয়েছে; স্থানীয় রিকশা, নৌকা ও বাজারের জন্য নগদ টাকা রাখুন।"
       },
       "networkCoverage": {
-        "en": "Reliable 4G in Naogaon town and near Paharpur main gate; slight dips in rural Patisar lanes.",
-        "bn": "নওগাঁ শহর ও পাহাড়পুর সংলগ্ন এলাকায় ভালো ৪জি নেটওয়ার্ক পাওয়া যায়।"
+        "en": "Reliable 4G mobile coverage across Naogaon Sadar and main tourist highways.",
+        "bn": "নওগাঁ সদর ও প্রধান সড়কে ভালো ৪জি নেটওয়ার্ক পাওয়া যায়।"
       },
       "etiquetteAndSafety": {
-        "en": "Respect archaeological preservation ropes—do not touch terracotta plaques along the central cruciform shrine.",
-        "bn": "কেন্দ্রীয় বিহারের পোড়ামাটির ফলক স্পর্শ করবেন না এবং সংরক্ষিত সীমানার ভেতরে প্রবেশ করবেন না।"
+        "en": "UNESCO Paharpur charges BDT 200 foreign entry (BDT 100 SAARC) with well-curated English museum labels and adjacent Parjatan Motel guest rooms.",
+        "bn": "পাহাড়পুরে বিদেশি পর্যটকদের ২০০ টাকা ও সার্ক দেশীয়দের ১০০ টাকা ফি প্রযোজ্য; পাশে পর্যটন মোটেল রয়েছে।"
       },
-      "touristPoliceContact": "+8801320222222 (Emergency: 999)"
+      "touristPoliceContact": "01320-163000 / 999"
     },
     "nearbyDistrictSlugs": ["joypurhat", "bogura", "natore", "rajshahi", "chapainawabganj"],
-    "updatedAt": "2026-12-15",
-    "searchAliases": ["naogaon", "নওগাঁ", "paharpur", "somapura", "পাহাড়পুর", "kusumba", "patisar"]
+    "updatedAt": "2026-12-27",
+    "searchAliases": ["naogaon", "নওগাঁ", "paharpur", "somapura", "পাহাড়পুর", "kusumba", "patisar"],
+    "upazilas": [
+      {
+        "en": "Naogaon Sadar",
+        "bn": "Naogaon Sadar"
+      },
+      {
+        "en": "Badalgachhi (Paharpur)",
+        "bn": "Badalgachhi (Paharpur)"
+      },
+      {
+        "en": "Manda (Kusumba)",
+        "bn": "Manda (Kusumba)"
+      },
+      {
+        "en": "Atrai (Patisar)",
+        "bn": "Atrai (Patisar)"
+      },
+      {
+        "en": "Mahadevpur",
+        "bn": "Mahadevpur"
+      },
+      {
+        "en": "Patnitala",
+        "bn": "Patnitala"
+      },
+      {
+        "en": "Sapahar",
+        "bn": "Sapahar"
+      },
+      {
+        "en": "Dhamoirhat",
+        "bn": "Dhamoirhat"
+      }
+    ],
+    "localTransportGuide": {
+      "en": "Take Dhaka trains to Santahar Junction (15 min auto from Naogaon Town). From Baludanga Bus Stand, CNGs run north to Paharpur UNESCO Site (45 min, BDT 60–80 shared), south to Kusumba Mosque (35 min), and Atrai/Patisar.",
+      "bn": "সান্তাহার জংশন বা বালুডাঙ্গা বাসস্ট্যান্ড থেকে সিএনজিতে পাহাড়পুর বৌদ্ধ বিহার ৪৫ মিনিট (৬০–৮০ টাকা), কুসুম্বা মসজিদ ৩৫ মিনিট এবং আত্রাই পতিসর ৫০ মিনিট।"
+    },
+    "dailyBudgetBdt": {
+      "budget": {
+        "min": 980,
+        "max": 1400
+      },
+      "mid": {
+        "min": 2560,
+        "max": 4160
+      },
+      "luxury": {
+        "min": 5525,
+        "max": 10400
+      }
+    },
+    "emergencyContacts": {
+      "touristPolice": "01320-163000 / 999",
+      "districtHospital": "Naogaon 250 Bed General Hospital (0741-62441)",
+      "fireService": "16163 / 999"
+    },
+    "directoryTags": ["heritage", "food", "nature", "day-trip"]
   },
   "places": [
     {
-      "slug": "somapura-mahavihara-paharpur",
+      "slug": "paharpur-somapura-mahavihara",
       "districtSlug": "naogaon",
       "name": {
-        "en": "Somapura Mahavihara (Paharpur UNESCO Site)",
-        "bn": "সোমপুর মহাবিহার (পাহাড়পুর বৌদ্ধ বিহার)"
+        "en": "Somapura Mahavihara (UNESCO Paharpur)",
+        "bn": "পাহাড়পুর সোমপুর মহাবিহার (ইউনেস্কো)"
       },
       "category": "heritage",
       "coordinates": {
-        "lat": 25.0312,
+        "lat": 25.0311,
         "lng": 88.9768
       },
+      "upazila": {
+        "en": "Badalgachhi",
+        "bn": "Badalgachhi"
+      },
+      "howToReachFromSadar": {
+        "en": "32 km north from Baludanga Stand via Badalgachhi (45 min CNG, BDT 70) or 20 min from Jamalganj Rail Station.",
+        "bn": "বালুডাঙ্গা বাসস্ট্যান্ড থেকে বদলগাছি হয়ে সিএনজিতে ৪৫ মিনিট বা জামালগঞ্জ রেলস্টেশন থেকে ২০ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 150,
+        "max": 240
+      },
       "story": {
-        "en": "Commissioned by Pala Emperor Dharmapala in the late 8th century, this 177-cell monastic quadrangle around a towering central terracotta shrine influenced Buddhist architecture from Tibet to Southeast Asia.",
-        "bn": "অষ্টম শতকে পাল সম্রাট ধর্মপাল নির্মিত ১৭৭ কক্ষবিশিষ্ট এই মহাবিহারটি দক্ষিণ ও দক্ষিণ-পূর্ব এশিয়ার বৌদ্ধ স্থাপত্যে গভীর প্রভাব ফেলেছিল।"
+        "en": "8th-century Pala Emperor Dharmapala masterpiece covering 27 acres with 177 monastic cells, a 21-meter central cruciform stupa, and 2,000+ carved terracotta panels.",
+        "bn": "৮ম শতকে পাল সম্রাট ধর্মপাল নির্মিত ২৭ একর আয়তনের দক্ষিণ এশিয়ার বৃহত্তম বৌদ্ধ বিহার ও ইউনেস্কো বিশ্ব ঐতিহ্য।"
       },
       "entryFeeBdt": {
         "min": 30,
-        "max": 500
+        "max": 200
       },
       "openingHours": {
-        "en": "9:00 AM - 5:00 PM (closed Sundays)",
-        "bn": "সকাল ৯:০০টা - বিকাল ৫:০০টা (রবিবার বন্ধ)"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
-      "bestMonths": [11, 12, 1, 2],
+      "bestMonths": [11, 12, 1, 2, 3],
       "unescoFlag": true,
       "media": [
         {
-          "url": "/images/photos/naogaon.webp",
+          "url": "/images/photos/paharpur-somapura.webp",
           "alt": {
-            "en": "Monumental cruciform brick shrine surrounded by 177 monastic cells at Paharpur",
-            "bn": "পাহাড়পুর সোমপুর মহাবিহারের কেন্দ্রীয় স্তূপ ও ১৭৭টি কক্ষ"
+            "en": "Somapura Mahavihara (UNESCO Paharpur)",
+            "bn": "পাহাড়পুর সোমপুর মহাবিহার (ইউনেস্কো)"
           },
-          "credit": "64 Places Editorial Team",
-          "license": "own",
-          "width": 1280,
-          "height": 720
+          "credit": "Rangan Datta Wiki (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paharpur_Museum_3.jpg",
+          "width": 1080,
+          "height": 1345
         }
       ],
-      "updatedAt": "2026-12-15",
-      "searchAliases": ["paharpur", "somapura mahavihara", "পাহাড়পুর", "unesco naogaon"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "naogaon",
+        "paharpur somapura mahavihara",
+        "somapura mahavihara (unesco paharpur)",
+        "পাহাড়পুর সোমপুর মহাবিহার (ইউনেস্কো)"
+      ]
     },
     {
-      "slug": "kusumba-mosque",
+      "slug": "kusumba-shahi-mosque",
       "districtSlug": "naogaon",
       "name": {
-        "en": "Kusumba Mosque",
-        "bn": "কুসুম্বা মসজিদ"
+        "en": "Kusumba Stone Shahi Mosque (1558 CE)",
+        "bn": "কুসুম্বা শাহী মসজিদ (১৫৫৮ খ্রি.)"
       },
-      "category": "heritage",
+      "category": "religious",
       "coordinates": {
-        "lat": 24.7547,
+        "lat": 24.7495,
         "lng": 88.6852
       },
-      "story": {
-        "en": "Completed in 1558–59 in dark Rajmahal basalt carved with delicate floral medallions, Kusumba Mosque stands famously depicted on Bangladesh's five-taka banknote.",
-        "bn": "১৫৫৮-৫৯ সালে কালো ব্যাসল্ট পাথরে নির্মিত ও সূক্ষ্ম লতাপাতায় খোদাই করা কুসুম্বা মসজিদের ছবি বাংলাদেশের পাঁচ টাকার নোটে স্থান পেয়েছে।"
+      "upazila": {
+        "en": "Manda",
+        "bn": "Manda"
       },
-      "entryFeeBdt": {
-        "min": 0,
-        "max": 20
+      "howToReachFromSadar": {
+        "en": "35 min southwest along Naogaon–Rajshahi highway directly opposite Kusumba Dighi.",
+        "bn": "নওগাঁ–রাজশাহী মহাসড়কের মান্দায় কুসুম্বা দীঘির পাড়ে (৩৫ মিনিট)।"
+      },
+      "recommendedDurationMin": {
+        "min": 45,
+        "max": 75
+      },
+      "story": {
+        "en": "Six-domed Afghan-Sultanate gem clad head-to-toe in carved Rajmahal black basalt stone — proudly featured on the Bangladesh 5-Taka banknote.",
+        "bn": "১৫৫৮ সালে নির্মিত রাজমহলের কালো পাথরে মোড়ানো ছয় গম্বুজের মসজিদ, যা ৫ টাকার নোটে অঙ্কিত।"
       },
       "openingHours": {
-        "en": "Sunrise to sunset daily",
-        "bn": "প্রতিদিন সূর্যোদয় থেকে সূর্যাস্ত পর্যন্ত খোলা"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
-      "bestMonths": [10, 11, 12, 1, 2, 3],
+      "bestMonths": [11, 12, 1, 2, 3],
       "unescoFlag": false,
       "media": [
         {
           "url": "/images/photos/kusumba-mosque.webp",
           "alt": {
-            "en": "Dark basalt carved arches of 16th-century Kusumba Mosque beside reflective tank",
-            "bn": "দিঘির পাড়ে কালো পাথরে নির্মিত কুসুম্বা মসজিদ"
+            "en": "Kusumba Stone Shahi Mosque (1558 CE)",
+            "bn": "কুসুম্বা শাহী মসজিদ (১৫৫৮ খ্রি.)"
           },
-          "credit": "David Stanley from Nanaimo, Canada (Wikimedia Commons)",
-          "license": "cc-by",
-          "width": 1280,
-          "height": 720,
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kusumba_Mosque_2.jpg"
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-15",
-      "searchAliases": ["kusumba mosque", "কুসুম্বা মসজিদ"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "naogaon",
+        "kusumba shahi mosque",
+        "kusumba stone shahi mosque (1558 ce)",
+        "কুসুম্বা শাহী মসজিদ (১৫৫৮ খ্রি.)"
+      ]
     },
     {
-      "slug": "patisar-rabindra-kachari",
+      "slug": "patisar-rabindra-kachari-bari",
       "districtSlug": "naogaon",
       "name": {
         "en": "Patisar Rabindra Kachari Bari",
-        "bn": "পতিসর রবীন্দ্র কাচারি বাড়ি"
+        "bn": "পতিসর রবীন্দ্র কাছারিবাড়ি"
       },
       "category": "museum",
       "coordinates": {
-        "lat": 24.6303,
-        "lng": 89.0351
+        "lat": 24.6305,
+        "lng": 89.0352
+      },
+      "upazila": {
+        "en": "Atrai",
+        "bn": "Atrai"
+      },
+      "howToReachFromSadar": {
+        "en": "50 min southeast via Atrai or Raninagar beside Nagor River.",
+        "bn": "নওগাঁ থেকে আত্রাই হয়ে নাগর নদীর তীরে সিএনজিতে ৫০ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 110
       },
       "story": {
-        "en": "Along the quiet Nagar River where Rabindranath Tagore managed the family estate and penned poems and short stories inspired by rural Bengal.",
-        "bn": "নাগর নদীর তীরে অবস্থিত রবীন্দ্রনাথ ঠাকুরের জমিদারির এই কাচারি বাড়িতে তাঁর অনেক কবিতা ও ছোটগল্প রচিত হয়েছে।"
+        "en": "Serene Kaligram Pargana manor along Nagor River where Rabindranath Tagore founded an agricultural microcredit bank and penned timeless peasant stories.",
+        "bn": "নাগর নদীর তীরে রবীন্দ্রনাথের জমিদারি কাছারিবাড়ি; এখানেই তিনি কৃষি ব্যাংক ও গ্রামীণ উন্নয়ন কর্মকাণ্ড পরিচালনা করেন।"
       },
       "entryFeeBdt": {
         "min": 20,
-        "max": 100
+        "max": 20
       },
       "openingHours": {
-        "en": "10:00 AM - 5:00 PM (closed Sundays)",
-        "bn": "সকাল ১০:০০টা - বিকাল ৫:০০টা (রবিবার বন্ধ)"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
-      "bestMonths": [11, 12, 1, 2],
+      "bestMonths": [11, 12, 1, 2, 3],
       "unescoFlag": false,
       "media": [
         {
           "url": "/images/photos/patisar-rabindra-kachari.webp",
           "alt": {
-            "en": "Whitewashed estate manor courtyard shaded by riverside trees at Patisar",
-            "bn": "নাগর নদীর তীরে পতিসর রবীন্দ্র কাচারি বাড়ি"
+            "en": "Patisar Rabindra Kachari Bari",
+            "bn": "পতিসর রবীন্দ্র কাছারিবাড়ি"
           },
-          "credit": "Press Information Department (Wikimedia Commons)",
-          "license": "cc0",
-          "width": 1280,
-          "height": 720,
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2017-05-08_Md_Abdul_Hamid_addresses_156th_Rabindranath_Tagore_birth_anniversary_ceremony_at_Rabindra_Kachari_Bari_Patisar_Naogaon_(PID-0049402).jpg"
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-15",
-      "searchAliases": ["patisar", "পতিসর", "rabindranath"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "naogaon",
+        "patisar rabindra kachari bari",
+        "patisar rabindra kachari bari",
+        "পতিসর রবীন্দ্র কাছারিবাড়ি"
+      ]
+    },
+    {
+      "slug": "dubalhati-zamindar-palace",
+      "districtSlug": "naogaon",
+      "name": {
+        "en": "Dubalhati Rajbari Ruins",
+        "bn": "দুবলহাটি রাজবাড়ি"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 24.7918,
+        "lng": 88.9102
+      },
+      "upazila": {
+        "en": "Naogaon Sadar",
+        "bn": "Naogaon Sadar"
+      },
+      "howToReachFromSadar": {
+        "en": "15 min rickshaw/CNG 6 km south of Naogaon Town.",
+        "bn": "নওগাঁ শহর থেকে মাত্র ৬ কিমি দক্ষিণে অটোরিকশায় ১৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 45,
+        "max": 75
+      },
+      "story": {
+        "en": "Atmospheric 19th-century three-storied Greek-pillared estate courtyard housing Raja Haranath Roy's former grand durbar hall and twin temples.",
+        "bn": "উনিশ শতকের রোমান-গ্রিক স্তম্ভশোভিত দুবলহাটি জমিদার প্রাসাদ ও রাজবাড়ির ধ্বংসাবশেষ।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/naogaon.webp",
+          "alt": {
+            "en": "Dubalhati Rajbari Ruins",
+            "bn": "দুবলহাটি রাজবাড়ি"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "naogaon",
+        "dubalhati zamindar palace",
+        "dubalhati rajbari ruins",
+        "দুবলহাটি রাজবাড়ি"
+      ]
+    },
+    {
+      "slug": "jagaddala-mahavihara-dhamoirhat",
+      "districtSlug": "naogaon",
+      "name": {
+        "en": "Jagaddala Mahavihara & Altadighi Shal Forest",
+        "bn": "জগদ্দল মহাবিহার ও আলতাদীঘি শালবন"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 25.1712,
+        "lng": 88.8852
+      },
+      "upazila": {
+        "en": "Dhamoirhat",
+        "bn": "Dhamoirhat"
+      },
+      "howToReachFromSadar": {
+        "en": "1 hr north from Naogaon via Patnitala–Dhamoirhat road.",
+        "bn": "পত্নীতলা–ধামইরহাট সড়ক হয়ে উত্তরে ১ ঘণ্টা।"
+      },
+      "recommendedDurationMin": {
+        "min": 90,
+        "max": 150
+      },
+      "story": {
+        "en": "Late-Pala monastery of scholar Bibhutichandra paired with North Bengal's tranquil Altadighi national shal woodland.",
+        "bn": "পাল আমলের প্রাচীন জগদ্দল বৌদ্ধ বিহার এবং আলতাদীঘি জাতীয় উদ্যানের শালবন।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/paharpur-somapura.webp",
+          "alt": {
+            "en": "Jagaddala Mahavihara & Altadighi Shal Forest",
+            "bn": "জগদ্দল মহাবিহার ও আলতাদীঘি শালবন"
+          },
+          "credit": "Rangan Datta Wiki (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paharpur_Museum_3.jpg",
+          "width": 1080,
+          "height": 1345
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "naogaon",
+        "jagaddala mahavihara dhamoirhat",
+        "jagaddala mahavihara & altadighi shal forest",
+        "জগদ্দল মহাবিহার ও আলতাদীঘি শালবন"
+      ]
+    },
+    {
+      "slug": "halud-vihara-and-barind-orchards",
+      "districtSlug": "naogaon",
+      "name": {
+        "en": "Halud Vihara Stupa & Sapahar Mango Terraces",
+        "bn": "হলুদ বিহার ও সাপাহার আমবাগান"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 24.9482,
+        "lng": 88.9408
+      },
+      "upazila": {
+        "en": "Badalgachhi / Sapahar",
+        "bn": "Badalgachhi / Sapahar"
+      },
+      "howToReachFromSadar": {
+        "en": "25 min north to Halud Vihara (between Sadar & Paharpur) or west toward Sapahar uplands.",
+        "bn": "পাহাড়পুর সড়কে ২৫ মিনিটে হলুদ বিহার; পশ্চিমে সাপাহার আম্রপালি উদ্যান।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 120
+      },
+      "story": {
+        "en": "8th-century Buddhist stupa contemporary with Somapura alongside undulating red-clay Barind terraces producing Bangladesh's biggest Amrapali mango crop.",
+        "bn": "সোমপুর বিহারের সমসাময়িক হলুদ বিহার ঢিবি এবং দেশের অন্যতম বৃহৎ আম্রপালি আমবাগান।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/khirsapat-mango.webp",
+          "alt": {
+            "en": "Halud Vihara Stupa & Sapahar Mango Terraces",
+            "bn": "হলুদ বিহার ও সাপাহার আমবাগান"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "naogaon",
+        "halud vihara and barind orchards",
+        "halud vihara stupa & sapahar mango terraces",
+        "হলুদ বিহার ও সাপাহার আমবাগান"
+      ]
     }
   ],
   "foods": [
@@ -213,85 +471,142 @@
       "slug": "naogaon-pera-sondesh",
       "districtSlug": "naogaon",
       "name": {
-        "en": "Naogaon Pera Sondesh",
-        "bn": "নওগাঁর প্যারা সন্দেশ"
+        "en": "Naogaon Heritage Pera Sondesh",
+        "bn": "নওগাঁর ঐতিহ্যবাহী প্যারা সন্দেশ"
       },
       "description": {
-        "en": "Dense caramel-toned milk fudge shaped into flat ovals using slow-reduced local dairy and light sugar—Naogaon's signature heritage sweet.",
-        "bn": "দুধ দীর্ঘ সময় জ্বাল দিয়ে ঘন করে তৈরি হালকা মিষ্টি ও স্বাদু নওগাঁর ঐতিহ্যবাহী প্যারা সন্দেশ।"
+        "en": "Century-old caramel-milk squares pressed dry with wooden molds — first crafted near Kalitala Temple for lasting travel freshness.",
+        "bn": "কালীতলা মন্দির সংলগ্ন শতবর্ষী খাঁটি দুধ-চিনির গাঢ় প্যারা সন্দেশ, যা দীর্ঘদিন নষ্ট হয় না।"
       },
       "priceRangeBdt": {
-        "min": 350,
+        "min": 450,
         "max": 650
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Ma Sweetmeat (Kalitola)",
-            "bn": "মা সুইটমিট (কালীতলা)"
+            "en": "Ma Kali Mistanna (Kalitala Original)",
+            "bn": "মা কালী মিষ্টান্ন ভাণ্ডার"
           },
           "area": {
-            "en": "Kalitola, Naogaon Town",
-            "bn": "কালীতলা, নওগাঁ শহর"
+            "en": "Kalitala Mor",
+            "bn": "কালীতলা"
           }
         }
       ],
       "media": {
         "url": "/images/photos/naogaon-pera-sondesh.webp",
         "alt": {
-          "en": "Neat rows of amber milk-fudge pera sondesh sweets on banana leaf",
-          "bn": "কলাপাতায় সাজানো নওগাঁর ঐতিহ্যবাহী প্যারা সন্দেশ"
+          "en": "Naogaon Heritage Pera Sondesh",
+          "bn": "নওগাঁর ঐতিহ্যবাহী প্যারা সন্দেশ"
         },
-        "credit": "Drmray (Wikimedia Commons)",
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
-        "width": 960,
-        "height": 720,
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bengali_Sweet_dish_(Sandesh).JPG"
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-15",
-      "searchAliases": ["pera sondesh", "প্যারা সন্দেশ"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "naogaon",
+        "naogaon pera sondesh",
+        "naogaon heritage pera sondesh",
+        "নওগাঁর ঐতিহ্যবাহী প্যারা সন্দেশ"
+      ]
     },
     {
-      "slug": "barind-duck-curry",
+      "slug": "sapahar-amrapali-mango",
       "districtSlug": "naogaon",
       "name": {
-        "en": "Winter Hasher Mangsho (Duck Curry)",
-        "bn": "বরেন্দ্র হাঁসের মাংস ভুনা"
+        "en": "Sapahar Amrapali & Nakfazli Mango (GI)",
+        "bn": "সাপাহারের আম্রপালি ও বদলগাছির নাকফজলি আম"
       },
       "description": {
-        "en": "Country duck slow-cooked in mustard oil with crushed garlic, ginger, and roasted spices—paired with steamed aromatic atap rice.",
-        "bn": "সরিষার তেল, আদা-রসুন ও ভাজা মশলায় ধীর আঁচে রান্না করা শীতের জনপ্রিয় হাঁসের মাংস।"
+        "en": "Honey-dense fiberless golden Barind mangoes harvested May–July — Nakfazli is Naogaon's pride alongside giant Sapahar markets.",
+        "bn": "বদলগাছির নাকফজলি এবং সাপাহারের আঁশবিহীন মধুরস আম্রপালি আম।"
       },
       "priceRangeBdt": {
-        "min": 180,
-        "max": 400
+        "min": 100,
+        "max": 250
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Naogaon Sadar Highway Kitchens",
-            "bn": "নওগাঁ শহরের স্থানীয় রেস্তোরাঁ"
+            "en": "Sapahar / Badalgachhi Mango Markets",
+            "bn": "সাপাহার আমের হাট"
           },
           "area": {
-            "en": "Bridge More, Naogaon",
-            "bn": "ব্রিজ মোড়, নওগাঁ"
+            "en": "Sapahar",
+            "bn": "সাপাহার"
           }
         }
       ],
       "media": {
-        "url": "/images/photos/barind-duck-curry.webp",
+        "url": "/images/photos/khirsapat-mango.webp",
         "alt": {
-          "en": "Dark spiced Bengal duck curry served beside steaming rice",
-          "bn": "গরম ভাতের সাথে ঝাল হাঁসের মাংস ভুনা"
+          "en": "Sapahar Amrapali & Nakfazli Mango (GI)",
+          "bn": "সাপাহারের আম্রপালি ও বদলগাছির নাকফজলি আম"
         },
-        "credit": "Ferdous (Wikimedia Commons)",
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
-        "width": 960,
-        "height": 720,
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meat_with_chuijhal.jpg"
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-15",
-      "searchAliases": ["hasher mangsho", "হাঁসের মাংস"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "naogaon",
+        "sapahar amrapali mango",
+        "sapahar amrapali & nakfazli mango (gi)",
+        "সাপাহারের আম্রপালি ও বদলগাছির নাকফজলি আম"
+      ]
+    },
+    {
+      "slug": "naogaon-kataribhog-bhuna-rice",
+      "districtSlug": "naogaon",
+      "name": {
+        "en": "Naogaon Fine Katari Rice & Choto Jamuna Fish",
+        "bn": "নওগাঁর কাটারিভোগ চালের ভাত ও ছোট যমুনার মাছ"
+      },
+      "description": {
+        "en": "Aromatic slender rice milled across Naogaon's paddy plains served with mustard-fried pabda and lentil bharta.",
+        "bn": "সুগন্ধি কাটারিভোগ চালের ভাতের সাথে ছোট যমুনার তাজা পাবদা-বাটা ভুনা।"
+      },
+      "priceRangeBdt": {
+        "min": 180,
+        "max": 380
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Mallika Inn Dining",
+            "bn": "মল্লিকা ইন রেস্তোরাঁ"
+          },
+          "area": {
+            "en": "Mukterpara",
+            "bn": "মুক্তির মোড়"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/naogaon-katari-rice.webp",
+        "alt": {
+          "en": "Naogaon Fine Katari Rice & Choto Jamuna Fish",
+          "bn": "নওগাঁর কাটারিভোগ চালের ভাত ও ছোট যমুনার মাছ"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "naogaon",
+        "naogaon kataribhog bhuna rice",
+        "naogaon fine katari rice & choto jamuna fish",
+        "নওগাঁর কাটারিভোগ চালের ভাত ও ছোট যমুনার মাছ"
+      ]
     }
   ],
   "products": [
@@ -333,127 +648,158 @@
   ],
   "routes": [
     {
-      "id": "dhaka-to-naogaon-bus",
+      "id": "dhaka-naogaon-bus-1",
       "districtSlug": "naogaon",
       "origin": "dhaka",
       "summaryMode": "bus",
       "easiestBadge": true,
-      "totalDistanceKm": 260,
+      "totalDistanceKm": 256,
       "totalDurationMin": {
-        "min": 345,
-        "max": 420
+        "min": 360,
+        "max": 414
       },
       "totalFareBdt": {
         "min": 650,
-        "max": 1450
+        "max": 1350
       },
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Non-AC Coach (Hanif / SR / Shyamoli)",
+            "bn": "নন-এসি কোচ"
+          },
+          "fareBdt": {
+            "min": 680,
+            "max": 680
+          }
+        },
+        {
+          "className": {
+            "en": "AC Coach (Hanif / SR Travels)",
+            "bn": "এসি কোচ"
+          },
+          "fareBdt": {
+            "min": 1250,
+            "max": 1250
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Morning (07:30) and Overnight (22:00–23:30) coaches from Kalyanpur & Gabtoli",
+        "bn": "কল্যাণপুর ও গাবতলী থেকে সকাল ও রাতের সরাসরি বাস বালুডাঙ্গায় নামে"
+      },
+      "localLastMile": {
+        "en": "Drop at Baludanga Stand -> CNG 45 min directly north to Paharpur or Town",
+        "bn": "বালুডাঙ্গা নেমে ৪৫ মিনিটে সিএনজিতে পাহাড়পুর বা শহর"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "bus",
           "fromHub": {
-            "en": "Gabtoli & Mohakhali Bus Terminal, Dhaka",
-            "bn": "গাবতলী ও মহাখালী বাস টার্মিনাল, ঢাকা"
+            "en": "Dhaka (Kalyanpur/Gabtoli)",
+            "bn": "ঢাকা (কল্যাণপুর)"
           },
           "toHub": {
-            "en": "Naogaon Baludanga Bus Terminal",
-            "bn": "নওগাঁ বালুডাঙ্গা বাস টার্মিনাল"
+            "en": "Naogaon (Baludanga)",
+            "bn": "নওগাঁ (বালুডাঙ্গা)"
           },
-          "operators": ["SR Travels", "Hanif Enterprise", "Shyamoli Paribahan", "TR Travels"],
+          "operators": ["SR Travels", "Hanif Enterprise", "Shyamoli NR"],
           "durationMin": {
-            "min": 345,
-            "max": 420
+            "min": 360,
+            "max": 414
           },
           "fareBdt": {
             "min": 650,
-            "max": 1450
+            "max": 1350
           }
         }
       ],
-      "lastVerified": "2026-12-15",
-      "searchAliases": ["dhaka naogaon bus", "নওগাঁ বাস"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["naogaon", "dhaka", "bus", "dhaka to naogaon"]
     },
     {
-      "id": "dhaka-to-paharpur-train-multi",
+      "id": "dhaka-naogaon-train-2",
       "districtSlug": "naogaon",
       "origin": "dhaka",
-      "summaryMode": "multi",
+      "summaryMode": "train",
       "easiestBadge": false,
       "totalDistanceKm": 295,
       "totalDurationMin": {
-        "min": 390,
-        "max": 465
+        "min": 340,
+        "max": 391
       },
       "totalFareBdt": {
-        "min": 450,
-        "max": 1550
+        "min": 390,
+        "max": 1100
       },
-      "tips": {
-        "en": "Take a train from Kamalapur to Santahar Junction (or Jamalganj Station), then catch a local auto-rickshaw/bus straight to Paharpur.",
-        "bn": "কমলাপুর থেকে ট্রেনে সান্তাহার বা জামালগঞ্জ নেমে অটোরিকশা বা বাসে সহজেই পাহাড়পুর যাওয়া যায়।"
-      },
-      "bookingLinks": [
+      "fareClasses": [
         {
-          "label": {
-            "en": "Bangladesh Railway e-Ticket",
-            "bn": "বাংলাদেশ রেলওয়ে ই-টিকিট"
+          "className": {
+            "en": "Shovon Chair (to Santahar Junction)",
+            "bn": "শোভন চেয়ার (সান্তাহার)"
           },
-          "url": "https://eticket.railway.gov.bd/"
+          "fareBdt": {
+            "min": 390,
+            "max": 390
+          }
+        },
+        {
+          "className": {
+            "en": "Snigdha (AC Chair)",
+            "bn": "স্নিগ্ধা (এসি)"
+          },
+          "fareBdt": {
+            "min": 750,
+            "max": 750
+          }
         }
       ],
+      "departureWindow": {
+        "en": "Drutojan, Ekota, Nilsagar, Chilahati & Panchagarh Expresses stop at Santahar (or Jamalganj closest to Paharpur)",
+        "bn": "দ্রুতযান, একতা, নীলসাগর ও চিলাহাটি এক্সপ্রেস সান্তাহারে থামে; পাহাড়পুরের জন্য জামালগঞ্জ স্টেশন সবচেয়ে কাছে"
+      },
+      "localLastMile": {
+        "en": "Santahar Station sits 15 min by CNG/auto from Naogaon Town; Jamalganj is 20 min from Paharpur",
+        "bn": "সান্তাহার থেকে নওগাঁ শহর ১৫ মিনিট ও জামালগঞ্জ থেকে পাহাড়পুর ২০ মিনিট"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "train",
           "fromHub": {
-            "en": "Kamalapur Railway Station, Dhaka",
-            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+            "en": "Dhaka Kamalapur",
+            "bn": "ঢাকা কমলাপুর"
           },
           "toHub": {
-            "en": "Santahar Junction / Jamalganj Station",
-            "bn": "সান্তাহার জংশন / জামালগঞ্জ স্টেশন"
+            "en": "Santahar / Jamalganj",
+            "bn": "সান্তাহার / জামালগঞ্জ"
           },
           "operators": [
             "Drutojan Express",
             "Ekota Express",
             "Nilsagar Express",
-            "Kurigram Express"
+            "Panchagarh Express"
           ],
           "durationMin": {
-            "min": 330,
-            "max": 390
+            "min": 340,
+            "max": 391
           },
           "fareBdt": {
             "min": 390,
-            "max": 1250
-          }
-        },
-        {
-          "mode": "bus",
-          "fromHub": {
-            "en": "Santahar / Jamalganj Station",
-            "bn": "সান্তাহার / জামালগঞ্জ স্টেশন"
-          },
-          "toHub": {
-            "en": "Paharpur (Somapura Mahavihara Gate)",
-            "bn": "পাহাড়পুর বৌদ্ধ বিহার ফটক"
-          },
-          "operators": ["Local Auto-rickshaw / CNG"],
-          "durationMin": {
-            "min": 60,
-            "max": 75
-          },
-          "fareBdt": {
-            "min": 60,
-            "max": 300
+            "max": 1100
           }
         }
       ],
-      "lastVerified": "2026-12-15",
-      "searchAliases": ["dhaka paharpur train", "santahar paharpur", "পাহাড়পুর যাওয়ার উপায়"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["naogaon", "dhaka", "train", "dhaka to naogaon"]
     }
   ],
   "stays": [
     {
-      "id": "naogaon-mallika-inn",
+      "id": "stay-naogaon-1",
       "districtSlug": "naogaon",
       "name": {
         "en": "Hotel Mallika Inn",
@@ -461,207 +807,449 @@
       },
       "tier": "mid",
       "area": {
-        "en": "Naogaon Sadar",
-        "bn": "নওগাঁ সদর"
+        "en": "Muktir Mor",
+        "bn": "মুক্তির মোড়"
       },
+      "address": {
+        "en": "Station–Muktir Mor Rd, Naogaon",
+        "bn": "মুক্তির মোড়, নওগাঁ"
+      },
+      "amenities": ["ac", "wifi", "restaurant", "parking"],
       "priceBandBdt": {
-        "min": 2400,
-        "max": 5500
+        "min": 2200,
+        "max": 4500
       },
       "isSponsored": false,
-      "lastVerified": "2026-12-15",
-      "searchAliases": ["mallika inn naogaon"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["naogaon", "hotel mallika inn", "হোটেল মল্লিকা ইন"]
     },
     {
-      "id": "naogaon-paharpur-rest",
+      "id": "stay-naogaon-2",
       "districtSlug": "naogaon",
       "name": {
-        "en": "Paharpur Parjatan Motel",
-        "bn": "পাহাড়পুর পর্যটন মোটেল"
+        "en": "Parjatan Motel Paharpur",
+        "bn": "পর্যটন মোটেল পাহাড়পুর"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Paharpur",
+        "bn": "পাহাড়পুর"
+      },
+      "address": {
+        "en": "Beside Somapura Mahavihara Complex, Badalgachhi",
+        "bn": "সোমপুর বিহার সংলগ্ন, পাহাড়পুর"
+      },
+      "amenities": ["ac", "wifi", "parking", "garden"],
+      "priceBandBdt": {
+        "min": 2000,
+        "max": 4200
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["naogaon", "parjatan motel paharpur", "পর্যটন মোটেল পাহাড়পুর"]
+    },
+    {
+      "id": "stay-naogaon-3",
+      "districtSlug": "naogaon",
+      "name": {
+        "en": "Hotel Abakash & Plaban International",
+        "bn": "হোটেল অবকাশ ও প্লাবন আবাসিক"
       },
       "tier": "budget",
       "area": {
-        "en": "Badalgachhi, near Paharpur Gate",
-        "bn": "বদলগাছী, পাহাড়পুর"
+        "en": "Baludanga / Sadar",
+        "bn": "বালুডাঙ্গা"
       },
+      "address": {
+        "en": "Sadar Hospital Road, Naogaon",
+        "bn": "হাসপাতাল রোড, নওগাঁ"
+      },
+      "amenities": ["ac", "wifi"],
       "priceBandBdt": {
-        "min": 1500,
-        "max": 3200
+        "min": 1000,
+        "max": 2200
       },
       "isSponsored": false,
-      "lastVerified": "2026-12-15",
-      "searchAliases": ["paharpur rest house"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "naogaon",
+        "hotel abakash & plaban international",
+        "হোটেল অবকাশ ও প্লাবন আবাসিক"
+      ]
     }
   ],
   "heritages": [
     {
-      "slug": "ruins-buddhist-vihara-paharpur",
+      "slug": "naogaon-heritage-1",
       "districtSlug": "naogaon",
       "name": {
         "en": "Ruins of the Buddhist Vihara at Paharpur",
-        "bn": "পাহাড়পুর বৌদ্ধ বিহারের ধ্বংসাবশেষ"
+        "bn": "পাহাড়পুর বৌদ্ধ বিহার (ইউনেস্কো বিশ্ব ঐতিহ্য)"
       },
       "heritageType": "unesco",
       "summary": {
-        "en": "UNESCO Cultural World Heritage Site (1985) showcasing an 8th-century Pala architectural masterpiece.",
-        "bn": "১৯৮৫ সালে ইউনেস্কো বিশ্ব ঐতিহ্য ঘোষিত অষ্টম শতকের পাল স্থাপত্যের অন্যতম নিদর্শন।"
+        "en": "UNESCO World Heritage Site — 8th-century monastic courtyard with over 2,000 surviving terracotta plaques.",
+        "bn": "ইউনেস্কো বিশ্ব ঐতিহ্য — ৮ম শতকের সোমপুর মহাবিহার ও পোড়ামাটির ফলক।"
+      },
+      "period": {
+        "en": "UNESCO Inscribed 1985 (8th century CE)",
+        "bn": "ইউনেস্কো ১৯৮৫ (৮ম শতক)"
       },
       "unescoFlag": true,
-      "coordinates": {
-        "lat": 25.0312,
-        "lng": 88.9768
-      },
-      "updatedAt": "2026-12-15",
-      "searchAliases": ["paharpur unesco", "somapura unesco"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "naogaon",
+        "ruins of the buddhist vihara at paharpur",
+        "পাহাড়পুর বৌদ্ধ বিহার (ইউনেস্কো বিশ্ব ঐতিহ্য)"
+      ]
     }
   ],
   "itineraries": [
     {
-      "slug": "naogaon-2-day-barind",
+      "slug": "naogaon-itinerary-1",
       "districtSlug": "naogaon",
       "title": {
-        "en": "2-Day Naogaon: Paharpur, Kusumba & Patisar",
-        "bn": "নওগাঁয় ২ দিন: পাহাড়পুর, কুসুম্বা ও পতিসর"
+        "en": "UNESCO Paharpur, Kusumba Mosque & Patisar 2-Day Trail",
+        "bn": "পাহাড়পুর, কুসুম্বা মসজিদ ও পতিসর ২ দিনের ভ্রমণ"
       },
       "durationDays": 2,
       "summary": {
-        "en": "Discover UNESCO Buddhist heritage, basalt Sultanate carvings, and Tagore's river estate.",
-        "bn": "পাহাড়পুর মহাবিহার, কুসুম্বা মসজিদ ও পতিসর কাচারি বাড়ি ভ্রমণের পরিকল্পনা।"
+        "en": "Day 1 Santahar -> UNESCO Paharpur & Halud Vihara; Day 2 Kusumba black-stone Mosque, Patisar & Kalitala Pera tasting.",
+        "bn": "১ম দিন ইউনেস্কো পাহাড়পুর ও হলুদ বিহার; ২য় দিন কুসুম্বা মসজিদ, পতিসর ও প্যারা সন্দেশ।"
       },
       "days": [
         {
           "dayNumber": 1,
           "title": {
-            "en": "Somapura Mahavihara",
-            "bn": "সোমপুর মহাবিহার"
+            "en": "UNESCO Somapura Mahavihara & Halud Vihara",
+            "bn": "পাহাড়পুর বিহার ও হলুদ বিহার"
           },
-          "placeSlugs": ["somapura-mahavihara-paharpur"],
+          "placeSlugs": ["paharpur-somapura-mahavihara", "halud-vihara-and-barind-orchards"],
           "summary": {
-            "en": "Morning museum & quadrangle tour; evening pera sondesh in town.",
-            "bn": "সকালে পাহাড়পুর ঘুরে সন্ধ্যায় শহরে প্যারা সন্দেশ।"
+            "en": "UNESCO Somapura Mahavihara & Halud Vihara",
+            "bn": "পাহাড়পুর বিহার ও হলুদ বিহার"
           }
         },
         {
           "dayNumber": 2,
           "title": {
-            "en": "Kusumba & Patisar",
-            "bn": "কুসুম্বা ও পতিসর"
+            "en": "Kusumba Mosque, Patisar & Dubalhati",
+            "bn": "কুসুম্বা মসজিদ, পতিসর ও দুবলহাটি"
           },
-          "placeSlugs": ["kusumba-mosque", "patisar-rabindra-kachari"],
+          "placeSlugs": [
+            "kusumba-shahi-mosque",
+            "patisar-rabindra-kachari-bari",
+            "dubalhati-zamindar-palace"
+          ],
           "summary": {
-            "en": "Split the day between dark stone arches and Tagore's riverside manor.",
-            "bn": "কুসুম্বা মসজিদ ও পতিসর রবীন্দ্র কাচারি বাড়ি দর্শন।"
+            "en": "Kusumba Mosque, Patisar & Dubalhati",
+            "bn": "কুসুম্বা মসজিদ, পতিসর ও দুবলহাটি"
           }
         }
       ],
-      "updatedAt": "2026-12-15",
-      "searchAliases": ["naogaon 2 day"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "naogaon",
+        "itinerary",
+        "unesco paharpur, kusumba mosque & patisar 2-day trail",
+        "পাহাড়পুর, কুসুম্বা মসজিদ ও পতিসর ২ দিনের ভ্রমণ"
+      ]
     }
   ],
   "traditions": [
     {
-      "slug": "pala-monastic-terracotta-heritage",
+      "slug": "naogaon-tradition-1",
       "districtSlug": "naogaon",
       "name": {
-        "en": "Pala Dynasty Monastic & Terracotta Heritage",
-        "bn": "পাল আমলের বৌদ্ধ বিহার ও টেরাকোটা ঐতিহ্য"
+        "en": "Terracotta Plaque Art & Nakfazli Orchard Craft",
+        "bn": "পাল যুগের টেরাকোটা ও বরেন্দ্র আমচাষ"
       },
       "description": {
-        "en": "Naogaon's Paharpur Somapura Mahavihara preserves over 2,000 surviving 8th-century terracotta plaques depicting everyday Bengali flora, river boats, musicians, and Buddhist lore from the golden age of the Pala Empire.",
-        "bn": "নওগাঁর পাহাড়পুর সোমপুর মহাবিহারের দেওয়ালে অষ্টম শতকের দুই হাজারের বেশি পোড়ামাটির ফলকে প্রাচীন বাংলার প্রকৃতি, নৌকা ও জনজীবন ফুটে উঠেছে।"
+        "en": "Sculptural terracotta plaques depicting Bengal flora, folk tales, and dancers ring Somapura's basement just as local orchards guard Nakfazli mangoes.",
+        "bn": "পাহাড়পুর বিহারের দেয়ালগাত্রের দুই সহস্রাধিক পোড়ামাটির ফলক বাংলার হাজার বছরের শৈল্পিক পরিচয়।"
       },
-      "seasonality": {
-        "en": "Best explored November–February",
-        "bn": "নভেম্বর থেকে ফেব্রুয়ারি ভ্রমণের সেরা সময়"
-      },
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["pala dynasty", "somapura", "terracotta plaques", "পাল আমল", "পাহাড়পুর"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "naogaon",
+        "terracotta plaque art & nakfazli orchard craft",
+        "পাল যুগের টেরাকোটা ও বরেন্দ্র আমচাষ"
+      ]
     },
     {
-      "slug": "barind-nabanna-harvest-festival",
+      "slug": "naogaon-tradition-2",
       "districtSlug": "naogaon",
       "name": {
-        "en": "Barind Tract Nabanna Rice Harvest Festival",
-        "bn": "বরেন্দ্র অঞ্চলের নবান্ন উৎসব"
+        "en": "Patisar Rabindra Cooperative Heritage",
+        "bn": "পতিসর কৃষি ও সমবায় ঐতিহ্য"
       },
       "description": {
-        "en": "Known as Bangladesh's rice granary, Naogaon celebrates the autumn Aman paddy harvest with Nabanna feasts of newly milled aromatic rice, steamed pitha, duck curry, and village folk music.",
-        "bn": "বাংলাদেশের শস্যভাণ্ডার খ্যাত নওগাঁয় হেমন্তের নতুন আমন ধান কাটার পর নতুন চালের পিঠা, হাঁসের মাংস ও লোকসংগীতের মাধ্যমে নবান্ন উদযাপিত হয়।"
+        "en": "Tagore launched one of South Asia's earliest rural cooperative credit banks here in 1905 using his Nobel prize proceeds.",
+        "bn": "১৯০৫ সালে পতিসরে রবীন্দ্রনাথ নোবেল পুরস্কারের অর্থ থেকে ক্ষুদ্র কৃষি সমবায় ব্যাংক প্রতিষ্ঠা করেছিলেন।"
       },
-      "seasonality": {
-        "en": "Mid-November (1st Agrahayan)",
-        "bn": "নভেম্বরের মাঝামাঝি (১লা অগ্রহায়ণ)"
-      },
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["nabanna", "rice harvest", "barind", "নবান্ন", "বরেন্দ্র"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "naogaon",
+        "patisar rabindra cooperative heritage",
+        "পতিসর কৃষি ও সমবায় ঐতিহ্য"
+      ]
     }
   ],
   "stories": [
     {
-      "slug": "dharmapala-somapura-golden-age",
+      "slug": "naogaon-story-1",
       "districtSlug": "naogaon",
       "title": {
-        "en": "Emperor Dharmapala & the Pala Monastic Golden Age",
-        "bn": "সম্রাট ধর্মপাল ও পাল আমলের স্বর্ণযুগ"
+        "en": "How Paharpur Inspired Ancient Asian Architecture",
+        "bn": "পাহাড়পুর সোমপুর বিহার যেভাবে এশিয়ার স্থাপত্যে প্রভাব ফেলেছে"
       },
       "summary": {
-        "en": "Why Paharpur's 8th-century Somapura Mahavihara influenced temple architecture from Bengal to Java.",
-        "bn": "অষ্টম শতকের পাহাড়পুর সোমপুর মহাবিহার কীভাবে বাংলা থেকে জাভা পর্যন্ত স্থাপত্যকলাকে প্রভাবিত করেছিল।"
+        "en": "Terraced cruciform design echoed centuries later at Pagan and Borobudur.",
+        "bn": "ধর্মপালের তৈরি ক্রুশাকৃতির কেন্দ্রীয় মন্দির মিয়ানমার ও জাভার বৌদ্ধ স্থাপত্যে অনুপ্রেরণা দেয়।"
       },
       "body": {
-        "en": "Built under second Pala emperor Dharmapala (781–821 CE), Naogaon's Somapura Mahavihara was the largest Buddhist monastery south of the Himalayas, housing 177 monk cells around a towering cruciform brick stupa. Scholars such as Atisa Dipankara studied here before carrying Bengal's learning to Tibet and Southeast Asia.",
-        "bn": "দ্বিতীয় পাল সম্রাট ধর্মপালের (৭৮১–৮২১ খ্রি.) আমলে নির্মিত সোমপুর মহাবিহার ছিল হিমালয়ের দক্ষিণে বৃহত্তম বৌদ্ধ বিহার। ১৭৭টি ভিক্ষুকক্ষবিশিষ্ট এই কেন্দ্রে অতীশ দীপঙ্কর শ্রীজ্ঞানের মতো পণ্ডিতরা অধ্যয়ন করেছিলেন, যা তিব্বত ও দক্ষিণ-পূর্ব এশিয়ার স্থাপত্যে প্রভাব ফেলে।"
+        "en": "Built by King Dharmapala around 780 CE, Somapura Mahavihara taught Buddhist philosophy to scholars across Tibet, China, and Southeast Asia — earning UNESCO status in 1985.",
+        "bn": "৭৮০ খ্রিষ্টাব্দের দিকে নির্মিত এই মহাবিহার ১৯৮৫ সালে ইউনেস্কো বিশ্ব ঐতিহ্য তালিকায় স্থান পায়।"
       },
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["dharmapala", "atisa", "paharpur history", "ধর্মপাল", "নওগাঁর ইতিহাস"]
-    },
-    {
-      "slug": "naogaon-dibor-dighi-kaivarta-revolt",
-      "title": {
-        "en": "Dibor Dighi Victory Pillar & the 11th-Century Kaivarta Revolt",
-        "bn": "দিবর দিঘির বিজয়স্তম্ভ ও একাদশ শতকের কৈবর্ত বিদ্রোহ"
-      },
-      "summary": {
-        "en": "How local leader Divya led an independent Varendra kingdom commemorated in stone in Patnitala.",
-        "bn": "পত্নীতলার দিবর দিঘির মাঝখানে থাকা স্তম্ভ ও বরেন্দ্র অঞ্চলের ঐতিহাসিক কৈবর্ত বিদ্রোহ।"
-      },
-      "body": {
-        "en": "Rising above the waters of Dibor Dighi in Patnitala stands a nine-cornered monolithic granite pillar linked to King Divya, who led the famous 11th-century Kaivarta uprising in Varendra.",
-        "bn": "পত্নীতলার দিবর দিঘির জলে মাথা তুলে থাকা গ্রানাইট পাথরের স্তম্ভটি একাদশ শতকের বরেন্দ্র বিদ্রোহের নেতা রাজা দিব্যের স্মৃতি বহন করে।"
-      },
-      "districtSlug": "naogaon",
-      "updatedAt": "2026-12-26",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "naogaon",
-        "naogaon dibor dighi kaivarta revolt",
-        "dibor dighi victory pillar & the 11th-century kaivarta revolt",
-        "দিবর দিঘির বিজয়স্তম্ভ ও একাদশ শতকের কৈবর্ত বিদ্রোহ"
+        "history",
+        "how paharpur inspired ancient asian architecture",
+        "পাহাড়পুর সোমপুর বিহার যেভাবে এশিয়ার স্থাপত্যে প্রভাব ফেলেছে"
+      ]
+    },
+    {
+      "slug": "naogaon-story-2",
+      "districtSlug": "naogaon",
+      "title": {
+        "en": "Kalitala's Travel-Proof Pera Sondesh",
+        "bn": "ভ্রমণবান্ধব প্যারা সন্দেশের জন্মকথা"
+      },
+      "summary": {
+        "en": "Born as temple prasad engineered to stay rich across multi-day bullock journeys.",
+        "bn": "মন্দিরের ভোগ থেকে নওগাঁর ঘরে ঘরে জনপ্রিয় দীর্ঘস্থায়ী প্যারা সন্দেশ।"
+      },
+      "body": {
+        "en": "Mahendra Das invented the slow-caramelized moisture-free sweet technique in Kalitala over a century ago.",
+        "bn": "এক শতাব্দীরও আগে কালীতলায় মহেন্দ্র দাস এই ঘন শুকনো প্যারা সন্দেশ তৈরি শুরু করেন।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "naogaon",
+        "history",
+        "kalitala's travel-proof pera sondesh",
+        "ভ্রমণবান্ধব প্যারা সন্দেশের জন্মকথা"
       ]
     }
   ],
   "events": [
     {
-      "slug": "naogaon-annual-festival",
+      "slug": "naogaon-event-1",
       "districtSlug": "naogaon",
       "name": {
-        "en": "Paharpur Winter Heritage & Nabanna Fair",
-        "bn": "পাহাড়পুর শীতকালীন ঐতিহ্য ও নবান্ন মেলা"
+        "en": "Rabindra Janmo-Joyanti & Mango Harvest Fair",
+        "bn": "পতিসর রবীন্দ্র জন্মজয়ন্তী ও সাপাহার আমমেলা"
       },
       "description": {
-        "en": "Post-harvest rice-flour pitha festivals and folk fairs near Somapura Mahavihara.",
-        "bn": "সোমপুর মহাবিহারের পাশে নতুন ধানের নবান্ন ও শীতকালীন লোকমেলা।"
+        "en": "25 Boishakh cultural stage at Patisar Estate and summer mango trading festivals across Sapahar.",
+        "bn": "২৫শে বৈশাখে পতিসরে রবীন্দ্র জন্মজয়ন্তী এবং গ্রীষ্মে সাপাহারে আমের উৎসব।"
       },
-      "months": [11, 12],
-      "banglaCalendarNote": {
-        "en": "Agrahayan",
-        "bn": "অগ্রহায়ণ"
-      },
+      "months": [5, 6, 7],
       "location": {
-        "en": "Paharpur, Badalgachhi",
-        "bn": "পাহাড়পুর, বদলগাছী"
+        "en": "Patisar & Sapahar",
+        "bn": "পতিসর ও সাপাহার"
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["naogaon", "festival", "mela", "naogaon"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "naogaon",
+        "festival",
+        "rabindra janmo-joyanti & mango harvest fair",
+        "পতিসর রবীন্দ্র জন্মজয়ন্তী ও সাপাহার আমমেলা"
+      ]
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest-naogaon-1",
+      "districtSlug": "naogaon",
+      "name": {
+        "en": "Ma Kali Mistanna Bhandar (Original Pera)",
+        "bn": "মা কালী মিষ্টান্ন ভাণ্ডার (প্যারা)"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "Kalitala",
+        "bn": "কালীতলা"
+      },
+      "address": {
+        "en": "Kalitala Temple Rd, Naogaon Sadar",
+        "bn": "কালীতলা মন্দির রোড, নওগাঁ"
+      },
+      "signatureDishes": [
+        {
+          "en": "Authentic Naogaon Pera Sondesh",
+          "bn": "আসল নওগাঁর প্যারা সন্দেশ"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 150,
+        "max": 450
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "naogaon",
+        "ma kali mistanna bhandar (original pera)",
+        "মা কালী মিষ্টান্ন ভাণ্ডার (প্যারা)"
+      ]
+    },
+    {
+      "id": "rest-naogaon-2",
+      "districtSlug": "naogaon",
+      "name": {
+        "en": "Radha Madhab Mistanna Bhandar",
+        "bn": "রাধামাধব মিষ্টান্ন ভাণ্ডার"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "Kalitala",
+        "bn": "কালীতলা"
+      },
+      "address": {
+        "en": "Kalitala Bazar, Naogaon Sadar",
+        "bn": "কালীতলা বাজার, নওগাঁ"
+      },
+      "signatureDishes": [
+        {
+          "en": "Traditional Pera & Malai Curry",
+          "bn": "প্যারা সন্দেশ ও মালাই"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 140,
+        "max": 380
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["naogaon", "radha madhab mistanna bhandar", "রাধামাধব মিষ্টান্ন ভাণ্ডার"]
+    },
+    {
+      "id": "rest-naogaon-3",
+      "districtSlug": "naogaon",
+      "name": {
+        "en": "Mallika Inn Restaurant",
+        "bn": "মল্লিকা ইন রেস্তোরাঁ"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Muktir Mor",
+        "bn": "মুক্তির মোড়"
+      },
+      "address": {
+        "en": "Muktir Mor Central Road, Naogaon",
+        "bn": "মুক্তির মোড়, নওগাঁ"
+      },
+      "signatureDishes": [
+        {
+          "en": "Katari Polao, Chicken Roast & Pabda",
+          "bn": "পোলাও-রোস্ট ও যমুনার মাছ"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 250,
+        "max": 580
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["naogaon", "mallika inn restaurant", "মল্লিকা ইন রেস্তোরাঁ"]
+    },
+    {
+      "id": "rest-naogaon-4",
+      "districtSlug": "naogaon",
+      "name": {
+        "en": "Paharpur Parjatan Cafeteria",
+        "bn": "পাহাড়পুর পর্যটন ক্যাফেটেরিয়া"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Paharpur Gate",
+        "bn": "পাহাড়পুর গেট"
+      },
+      "address": {
+        "en": "Opposite Somapura Museum Gate, Badalgachhi",
+        "bn": "পাহাড়পুর জাদুঘর গেট, বদলগাছি"
+      },
+      "signatureDishes": [
+        {
+          "en": "Bengali Lunch Thali & Khichuri",
+          "bn": "বাঙালি লাঞ্চ ও খিচুড়ি"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 220,
+        "max": 480
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["naogaon", "paharpur parjatan cafeteria", "পাহাড়পুর পর্যটন ক্যাফেটেরিয়া"]
+    },
+    {
+      "id": "rest-naogaon-5",
+      "districtSlug": "naogaon",
+      "name": {
+        "en": "Plaban / Hotel Jamuna Dining",
+        "bn": "হোটেল যমুনা ও প্লাবন রেস্টুরেন্ট"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Baludanga / Bridge Mor",
+        "bn": "ব্রিজ মোড়"
+      },
+      "address": {
+        "en": "Kajir Mor, Naogaon Sadar",
+        "bn": "কাজির মোড়, নওগাঁ"
+      },
+      "signatureDishes": [
+        {
+          "en": "Local Fish & Bharta Platter",
+          "bn": "দেশি মাছ-ভর্তা ও ভাত"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 180,
+        "max": 400
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["naogaon", "plaban / hotel jamuna dining", "হোটেল যমুনা ও প্লাবন রেস্টুরেন্ট"]
     }
   ]
 }

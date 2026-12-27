@@ -8,21 +8,13 @@
     "division": "rajshahi",
     "tier": "preview",
     "tagline": {
-      "en": "Jamuna Bridge gateway lined with loom villages and Shahjadpur Tagore heritage",
-      "bn": "যমুনা সেতুর তীরে তাঁতপল্লী ও রবীন্দ্রস্মৃতিবিজড়িত শাহজাদপুরের জেলা"
+      "en": "Jamuna Bridge & Eco Park, Hatikumrul nine-spired Navaratna Temple, Tagore's Shahjadpur & Milk Vita",
+      "bn": "যমুনা সেতু ও ইকোপার্ক, হাটিকুমরুল নবরত্ন মন্দির, শাহজাদপুর রবীন্দ্র কাছারিবাড়ি ও বাঘাবাড়ী দুগ্ধ অঞ্চল"
     },
     "knownFor": [
       {
-        "en": "Shahjadpur Rabindra Kachari Bari",
-        "bn": "শাহজাদপুর রবীন্দ্র কাচারি বাড়ি"
-      },
-      {
-        "en": "Navaratna Temple & China Badh",
-        "bn": "নবরত্ন মন্দির ও চায়না বাঁধ"
-      },
-      {
-        "en": "Enayetpur & Belkuchi handlooms",
-        "bn": "বেলকুচি ও এনায়েতপুর তাঁত"
+        "en": "Jamuna Bridge Eco Park, Hatikumrul Navaratna Temple, Shahjadpur Rabindra Kachari & Baghabari Curd/Ghee",
+        "bn": "যমুনা সেতু ইকোপার্ক, হাটিকুমরুল নবরত্ন মন্দির, শাহজাদপুর কাছারিবাড়ি ও বাঘাবাড়ী দই-ঘি"
       }
     ],
     "distanceFromDhakaKm": 135,
@@ -33,8 +25,8 @@
     "heroMedia": {
       "url": "/images/photos/sirajganj-hero.webp",
       "alt": {
-        "en": "Editorial vector vista representing Sirajganj district in rajshahi division",
-        "bn": "রাজশাহী বিভাগের সিরাজগঞ্জ জেলার দৃশ্যপট"
+        "en": "Scenic landmark and cultural heritage of Sirajganj District",
+        "bn": "সিরাজগঞ্জ জেলার ঐতিহাসিক ও প্রাকৃতিক দৃশ্যপট"
       },
       "credit": "Rohul Amin Khan (Wikimedia Commons)",
       "license": "cc-by-sa",
@@ -42,431 +34,1117 @@
       "height": 720,
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%AC%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A7%E0%A7%81_%E0%A6%B8%E0%A7%87%E0%A6%A4%E0%A7%816.jpg"
     },
-    "bestMonths": [10, 11, 12, 1, 2],
+    "bestMonths": [11, 12, 1, 2, 3],
     "nearbyDistrictSlugs": ["tangail", "bogura", "natore", "pabna"],
-    "updatedAt": "2026-12-15",
-    "searchAliases": ["sirajganj", "সিরাজগঞ্জ", "shahjadpur", "jamuna"]
+    "updatedAt": "2026-12-27",
+    "searchAliases": ["sirajganj", "সিরাজগঞ্জ", "shahjadpur", "jamuna"],
+    "introStory": {
+      "en": "Gateway across the mighty Jamuna Bridge linking Dhaka to all of Northern Bengal, Sirajganj preserves the soaring 18th-century nine-pinnacled Navaratna Temple at Hatikumrul, Rabindranath Tagore's grand zamindari palace in Shahjadpur, China Bandh river sunsets, and Baghabari dairy pastures.",
+      "bn": "যমুনা সেতু দিয়ে উত্তরবঙ্গের প্রবেশদ্বার সিরাজগঞ্জ—এখানে আছে ১৮শ শতকের নবরত্ন মন্দির, শাহজাদপুরের রবীন্দ্র কাছারিবাড়ি, এলিয়েট ব্রিজ, চায়না বাঁধ এবং বাঘাবাড়ী-এনায়েতপুরের খাঁটি দুধ-ঘি-পান্তোয়া ঐতিহ্য।"
+    },
+    "climateSummary": {
+      "en": "Cool crisp winter along China Bandh & Jamuna charlands; monsoon brings wide silver river vistas.",
+      "bn": "শীতকালে চায়না বাঁধ ও যমুনার চরে মনোরম পরিবেশ; বর্ষায় নদী থাকে কানায় কানায় পূর্ণ।"
+    },
+    "upazilas": [
+      {
+        "en": "Sirajganj Sadar",
+        "bn": "Sirajganj Sadar"
+      },
+      {
+        "en": "Shahjadpur",
+        "bn": "Shahjadpur"
+      },
+      {
+        "en": "Ullapara (Hatikumrul)",
+        "bn": "Ullapara (Hatikumrul)"
+      },
+      {
+        "en": "Belkuchi",
+        "bn": "Belkuchi"
+      },
+      {
+        "en": "Chauhali (Enayetpur)",
+        "bn": "Chauhali (Enayetpur)"
+      },
+      {
+        "en": "Kamarkhanda",
+        "bn": "Kamarkhanda"
+      },
+      {
+        "en": "Kazipur",
+        "bn": "Kazipur"
+      },
+      {
+        "en": "Raiganj",
+        "bn": "Raiganj"
+      },
+      {
+        "en": "Tarash",
+        "bn": "Tarash"
+      }
+    ],
+    "localTransportGuide": {
+      "en": "CNGs from Kodda Mor or Sirajganj Bazar reach China Bandh (Hardpoint) & Elliot Bridge in 10 min (BDT 20–30); Hatikumrul Navaratna Temple sits 10 min off Hatikumrul Highway Roundabout; Shahjadpur lies 40 min south along Pabna highway.",
+      "bn": "শহর থেকে চায়না বাঁধ ও এলিয়েট ব্রিজ মাত্র ১০ মিনিট; হাটিকুমরুল গোলচত্বর থেকে নবরত্ন মন্দির ১০ মিনিট ও শাহজাদপুর রবীন্দ্র কাছারিবাড়ি দক্ষিণে ৪০ মিনিট।"
+    },
+    "dailyBudgetBdt": {
+      "budget": {
+        "min": 910,
+        "max": 1300
+      },
+      "mid": {
+        "min": 2320,
+        "max": 3770
+      },
+      "luxury": {
+        "min": 4930,
+        "max": 9280
+      }
+    },
+    "emergencyContacts": {
+      "touristPolice": "01320-163000 / 999",
+      "districtHospital": "Sheikh Fazilatunnesa Mujib 250 Bed General Hospital (0751-62441)",
+      "fireService": "16163 / 999"
+    },
+    "foreignVisitorInfo": {
+      "permitRequired": false,
+      "atmAndCashNote": {
+        "en": "ATMs operate in Sirajganj Sadar; carry BDT cash for local rickshaws, boats, and village eateries.",
+        "bn": "সিরাজগঞ্জ সদরে এটিএম সুবিধা রয়েছে; স্থানীয় রিকশা, নৌকা ও বাজারের জন্য নগদ টাকা রাখুন।"
+      },
+      "networkCoverage": {
+        "en": "Reliable 4G mobile coverage across Sirajganj Sadar and main tourist highways.",
+        "bn": "সিরাজগঞ্জ সদর ও প্রধান সড়কে ভালো ৪জি নেটওয়ার্ক পাওয়া যায়।"
+      },
+      "etiquetteAndSafety": {
+        "en": "Easy 3-hour day trip directly off the Dhaka–North Bengal expressway with Sirajganj Express direct rail service.",
+        "bn": "ঢাকা থেকে মাত্র ৩ ঘণ্টার যাত্রাপথে সহজেই ভ্রমণযোগ্য; কোনো অনুমতি লাগে না।"
+      },
+      "touristPoliceContact": "01320-163000 / 999"
+    },
+    "directoryTags": ["heritage", "nature", "craft", "food", "day-trip"]
   },
   "places": [
     {
-      "slug": "rabindra-kachari-bari-shahjadpur",
+      "slug": "shahjadpur-rabindra-kachari-bari",
       "districtSlug": "sirajganj",
       "name": {
         "en": "Rabindra Kachari Bari (Shahjadpur)",
-        "bn": "রবীন্দ্র কাছারিবাড়ি (শাহজাদপুর)"
+        "bn": "শাহজাদপুর রবীন্দ্র কাছারিবাড়ি"
       },
-      "category": "heritage",
+      "category": "museum",
       "coordinates": {
-        "lat": 24.4534,
-        "lng": 89.7007
+        "lat": 24.1704,
+        "lng": 89.5934
+      },
+      "upazila": {
+        "en": "Shahjadpur",
+        "bn": "Shahjadpur"
+      },
+      "howToReachFromSadar": {
+        "en": "40 min bus/CNG south along Hatikumrul–Pabna highway -> drop at Boro Bazar -> 5 min rickshaw.",
+        "bn": "হাটিকুমরুল-পাবনা মহাসড়ক ধরে শাহজাদপুর বাজারে নেমে রিকশায় ৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 75,
+        "max": 120
       },
       "story": {
-        "en": "Tagore family estate where Rabindranath Tagore wrote Chitra, Sonar Tori poems, and Postmaster while managing zamindari affairs.",
-        "bn": "শাহজাদপুরে অবস্থিত রবীন্দ্রনাথ ঠাকুরের স্মৃতিবিজড়িত কাছারিবাড়ি—যেখানে তিনি 'পোস্টমাস্টার' ও বহু কবিতা রচনা করেন।"
+        "en": "Indo-European two-story manor where Rabindranath Tagore stayed between 1890–1896 writing timeless short stories ('Chhuti', 'Postmaster') and sections of Sonar Tori.",
+        "bn": "১৮৯০–১৮৯৬ সালে রবীন্দ্রনাথ ঠাকুরের জমিদারি বাসভবন; এখানেই তিনি 'পোস্টমাস্টার', 'ছুটি' ও 'সোনার তরী'-র বহু অংশ রচনা করেন।"
+      },
+      "entryFeeBdt": {
+        "min": 20,
+        "max": 200
       },
       "openingHours": {
-        "en": "09:00–17:00 (Closed Sun)",
-        "bn": "সকাল ৯:০০–বিকাল ৫:০০ (রবিবার বন্ধ)"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
-      "bestMonths": [10, 11, 12, 1, 2],
+      "bestMonths": [11, 12, 1, 2, 3],
       "unescoFlag": false,
       "media": [
         {
-          "url": "/images/photos/sirajganj-hero.webp",
+          "url": "/images/photos/shahjadpur-rabindra-kachari.webp",
           "alt": {
             "en": "Rabindra Kachari Bari (Shahjadpur)",
-            "bn": "রবীন্দ্র কাছারিবাড়ি (শাহজাদপুর)"
+            "bn": "শাহজাদপুর রবীন্দ্র কাছারিবাড়ি"
           },
-          "credit": "Rohul Amin Khan (Wikimedia Commons)",
+          "credit": "Khalidrahman (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%AC%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A7%E0%A7%81_%E0%A6%B8%E0%A7%87%E0%A6%A4%E0%A7%816.jpg",
-          "width": 1280,
-          "height": 720
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rabindra_Kachari_Bari_(Shahzadpur)_01.jpg",
+          "width": 1200,
+          "height": 795
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "sirajganj",
-        "rabindra kachari bari shahjadpur",
+        "shahjadpur rabindra kachari bari",
         "rabindra kachari bari (shahjadpur)",
-        "রবীন্দ্র কাছারিবাড়ি (শাহজাদপুর)"
+        "শাহজাদপুর রবীন্দ্র কাছারিবাড়ি"
       ]
     },
     {
-      "slug": "jamuna-bridge-eco-park-navaratna",
+      "slug": "hatikumrul-navaratna-temple",
       "districtSlug": "sirajganj",
       "name": {
-        "en": "Jamuna Bridge Eco Park & Hatikumrul Navaratna Temple",
-        "bn": "যমুনা সেতু ইকো পার্ক ও হাটিকুমরুল নবরত্ন মন্দির"
+        "en": "Hatikumrul Navaratna Temple (Nine-Spired)",
+        "bn": "হাটিকুমরুল নবরত্ন মন্দির"
       },
       "category": "heritage",
       "coordinates": {
-        "lat": 24.4674,
-        "lng": 89.7147
+        "lat": 24.3318,
+        "lng": 89.5204
+      },
+      "upazila": {
+        "en": "Ullapara (Hatikumrul)",
+        "bn": "Ullapara (Hatikumrul)"
+      },
+      "howToReachFromSadar": {
+        "en": "10 min auto south of Hatikumrul Highway Roundabout into Nobogram village.",
+        "bn": "হাটিকুমরুল গোলচত্বর থেকে দক্ষিণ-পশ্চিমে মাত্র ২ কিমি (অটোতে ১০ মিনিট)।"
+      },
+      "recommendedDurationMin": {
+        "min": 45,
+        "max": 75
       },
       "story": {
-        "en": "Nine-spired 18th-century terracotta temple in Ullapara alongside Jamuna River viewpoints and Crossbar embankments.",
-        "bn": "উল্লাপাড়ার অষ্টাদশ শতকের নবরত্ন মন্দির এবং যমুনার তীরে ইকো পার্ক ও চায়না বাঁধ।"
+        "en": "Early 18th-century three-tiered terracotta temple topped by nine distinct spires (similar to Dinajpur's Kantajew Temple), framed by calm rural greenery.",
+        "bn": "১৮শ শতকের তিনতলা ও নয়টি চূড়াবিশিষ্ট পোড়ামাটির কারুকাজময় মন্দির—বাংলার স্থাপত্যের অনন্য নিদর্শন।"
       },
       "openingHours": {
-        "en": "08:00–17:30",
-        "bn": "সকাল ৮:০০–বিকাল ৫:৩০"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
-      "bestMonths": [10, 11, 12, 1, 2],
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/hatikumrul-navaratna-temple.webp",
+          "alt": {
+            "en": "Hatikumrul Navaratna Temple (Nine-Spired)",
+            "bn": "হাটিকুমরুল নবরত্ন মন্দির"
+          },
+          "credit": "Kazi Rashed Abdallah (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shirajganj_NabaratnaMondir_16Oct16_60D_MG_4340.CR2_Pabna%26Shirajganj_3775.jpg",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "sirajganj",
+        "hatikumrul navaratna temple",
+        "hatikumrul navaratna temple (nine-spired)",
+        "হাটিকুমরুল নবরত্ন মন্দির"
+      ]
+    },
+    {
+      "slug": "jamuna-bridge-eco-park",
+      "districtSlug": "sirajganj",
+      "name": {
+        "en": "Jamuna Bridge & Bangabandhu Eco Park",
+        "bn": "যমুনা সেতু ও ইকোপার্ক"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 24.3982,
+        "lng": 89.7545
+      },
+      "upazila": {
+        "en": "Sadar / Sayedabad",
+        "bn": "Sadar / Sayedabad"
+      },
+      "howToReachFromSadar": {
+        "en": "20 min CNG east along Bridge Approach Rd at western abutment of Jamuna Bridge.",
+        "bn": "সিরাজগঞ্জ শহর থেকে পূর্বে যমুনা সেতুর পশ্চিম পাড়ে সিএনজিতে ২০ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 90,
+        "max": 140
+      },
+      "story": {
+        "en": "62-hectare forested wildlife & orchard sanctuary tucked cleanly at the western bridge approach overlooking the 4.8-km Jamuna River crossing.",
+        "bn": "৪.৮ কিমি দীর্ঘ যমুনা সেতুর পশ্চিম প্রান্তে অবস্থিত সবুজ ইকোপার্ক, মিনি চিড়িয়াখানা ও নদী-সেতু দৃশ্যপট।"
+      },
+      "entryFeeBdt": {
+        "min": 30,
+        "max": 30
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
       "unescoFlag": false,
       "media": [
         {
           "url": "/images/photos/sirajganj-hero.webp",
           "alt": {
-            "en": "Jamuna Bridge Eco Park & Hatikumrul Navaratna Temple",
-            "bn": "যমুনা সেতু ইকো পার্ক ও হাটিকুমরুল নবরত্ন মন্দির"
+            "en": "Jamuna Bridge & Bangabandhu Eco Park",
+            "bn": "যমুনা সেতু ও ইকোপার্ক"
           },
-          "credit": "Rohul Amin Khan (Wikimedia Commons)",
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%AC%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A7%E0%A7%81_%E0%A6%B8%E0%A7%87%E0%A6%A4%E0%A7%816.jpg",
-          "width": 1280,
-          "height": 720
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "sirajganj",
-        "jamuna bridge eco park navaratna",
-        "jamuna bridge eco park & hatikumrul navaratna temple",
-        "যমুনা সেতু ইকো পার্ক ও হাটিকুমরুল নবরত্ন মন্দির"
+        "jamuna bridge eco park",
+        "jamuna bridge & bangabandhu eco park",
+        "যমুনা সেতু ও ইকোপার্ক"
+      ]
+    },
+    {
+      "slug": "elliot-bridge-and-china-bandh",
+      "districtSlug": "sirajganj",
+      "name": {
+        "en": "China Bandh Sunset Point & 1892 Elliot Bridge",
+        "bn": "চায়না বাঁধ ও ১৮৯২ সালের এলিয়েট ব্রিজ"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 24.4628,
+        "lng": 89.7185
+      },
+      "upazila": {
+        "en": "Sirajganj Sadar",
+        "bn": "Sirajganj Sadar"
+      },
+      "howToReachFromSadar": {
+        "en": "10 min rickshaw/CNG east of Bazar Station to Jamuna No. 3 Cross-Bar (China Bandh).",
+        "bn": "বাজার স্টেশন থেকে রিকশায় মাত্র ১০ মিনিটে যমুনা ক্রসবার-৩ (চায়না বাঁধ) ও এলিয়েট ব্রিজ।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 120
+      },
+      "story": {
+        "en": "Pillar-free 1892 Victorian steel arch bridge (Boro Pul) over Katakhali beside Sirajganj's two-kilometer Jamuna Cross-Bar pier jutting into wide waves.",
+        "bn": "কাটাখালীর ওপর ১৮৯২ সালের পিলারবিহীন লোহার সেতু ও যমুনা নদীর ভেতরে ২ কিমি দীর্ঘ চায়না বাঁধ প্রমোদতীর।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/dhaka.webp",
+          "alt": {
+            "en": "China Bandh Sunset Point & 1892 Elliot Bridge",
+            "bn": "চায়না বাঁধ ও ১৮৯২ সালের এলিয়েট ব্রিজ"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "sirajganj",
+        "elliot bridge and china bandh",
+        "china bandh sunset point & 1892 elliot bridge",
+        "চায়না বাঁধ ও ১৮৯২ সালের এলিয়েট ব্রিজ"
+      ]
+    },
+    {
+      "slug": "enayetpur-handloom-shrine",
+      "districtSlug": "sirajganj",
+      "name": {
+        "en": "Enayetpur Khwaja Yunus Ali Shrine & Tant Villages",
+        "bn": "এনায়েতপুর মাজার শরীফ ও তাঁতপল্লী"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 24.2122,
+        "lng": 89.6805
+      },
+      "upazila": {
+        "en": "Chauhali / Belkuchi",
+        "bn": "Chauhali / Belkuchi"
+      },
+      "howToReachFromSadar": {
+        "en": "35 min south via Belkuchi along Jamuna western highway.",
+        "bn": "বেলকুচি হয়ে সিরাজগঞ্জ–এনায়েতপুর সড়কে ৩৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 110
+      },
+      "story": {
+        "en": "Famed handloom saree/lungi weaving center beside the serene riverbank hospice, university campus, and 20th-century Sufi dargah at Enayetpur.",
+        "bn": "দেশের অন্যতম প্রধান শাড়ি-লুঙ্গি তাঁতশিল্প কেন্দ্র এবং যমুনা তীরের শান্ত এনায়েতপুর দরবার শরীফ।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/tangail-tant-saree.webp",
+          "alt": {
+            "en": "Enayetpur Khwaja Yunus Ali Shrine & Tant Villages",
+            "bn": "এনায়েতপুর মাজার শরীফ ও তাঁতপল্লী"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "sirajganj",
+        "enayetpur handloom shrine",
+        "enayetpur khwaja yunus ali shrine & tant villages",
+        "এনায়েতপুর মাজার শরীফ ও তাঁতপল্লী"
       ]
     }
   ],
   "foods": [
     {
-      "slug": "sirajganj-doi-shanir-ghee",
+      "slug": "shahjadpur-baghabari-doi-ghee",
       "districtSlug": "sirajganj",
       "name": {
-        "en": "Shahjadpur Ghee, Chhana & Baghabari Curd",
-        "bn": "বাঘাবাড়ীর ঘি, ছানা ও দই"
+        "en": "Shahjadpur Baghabari Shahi Doi & Pure Milk Ghee",
+        "bn": "শাহজাদপুর-বাঘাবাড়ীর খাঁটি দুধ, দই ও ঘি"
       },
       "description": {
-        "en": "Pure Baghabari dairy ghee, fresh milk sweets, and traditional Sirajganj rice-flour pitha.",
-        "bn": "বাঘাবাড়ীর খাঁটি গাওয়া ঘি, ছানার মিষ্টি ও সিরাজগঞ্জের ঐতিহ্যবাহী দই।"
+        "en": "Rich grass-fed cow milk curd and golden clarified ghee from Bangladesh's historic Milk Vita dairy basin.",
+        "bn": "মিল্কভিটা ও বাঘাবাড়ীর গো-চারণভূমির খাঁটি দুধের তৈরি বিশ্বস্ত দই, মাখন ও ঘি।"
       },
       "priceRangeBdt": {
         "min": 250,
-        "max": 800
+        "max": 1400
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Sirajganj Heritage Kitchen",
-            "bn": "সিরাজগঞ্জ ঐতিহ্যবাহী খাবার"
+            "en": "Baghabari & Shahjadpur Dairy Shops",
+            "bn": "বাঘাবাড়ী ও শাহজাদপুর মিষ্টান্ন"
           },
           "area": {
-            "en": "Shahjadpur & Sirajganj Bazar",
-            "bn": "শাহজাদপুর ও সিরাজগঞ্জ বাজার"
+            "en": "Shahjadpur",
+            "bn": "শাহজাদপুর"
           }
         }
       ],
       "media": {
         "url": "/images/photos/bogurar-doi-gi.webp",
         "alt": {
-          "en": "Shahjadpur Ghee, Chhana & Baghabari Curd",
-          "bn": "বাঘাবাড়ীর ঘি, ছানা ও দই"
+          "en": "Shahjadpur Baghabari Shahi Doi & Pure Milk Ghee",
+          "bn": "শাহজাদপুর-বাঘাবাড়ীর খাঁটি দুধ, দই ও ঘি"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "sirajganj",
-        "sirajganj doi shanir ghee",
-        "shahjadpur ghee, chhana & baghabari curd",
-        "বাঘাবাড়ীর ঘি, ছানা ও দই"
+        "shahjadpur baghabari doi ghee",
+        "shahjadpur baghabari shahi doi & pure milk ghee",
+        "শাহজাদপুর-বাঘাবাড়ীর খাঁটি দুধ, দই ও ঘি"
       ]
     },
     {
-      "slug": "sirajganj-signature-specialty",
+      "slug": "enayetpur-pantoa-sweets",
       "districtSlug": "sirajganj",
       "name": {
-        "en": "Barind Duck Curry & Puffed Rice",
-        "bn": "বরেন্দ্র অঞ্চলের হাঁসের মাংস ও মুড়ি"
+        "en": "Enayetpur Pantoa & Dhan-Chira Sweets",
+        "bn": "এনায়েতপুরের বিখ্যাত পান্তোয়া ও ধানের মিষ্টি"
       },
       "description": {
-        "en": "Winter village delicacy of spicy slow-cooked duck curry paired with crisp rice flatbread or muri.",
-        "bn": "শীতের সন্ধ্যায় ঝাল হাঁসের মাংস ভুনা, চালের রুটি ও মচমচে মুড়ি।"
+        "en": "Deep-fried caramel milk-dumpling pantoa steeped lightly in rose-cardamom syrup around Enayetpur & Belkuchi.",
+        "bn": "খাঁটি ছানা-মাওয়ায় ভাজা এনায়েতপুরের শতবর্ষী রসালো পান্তোয়া মিষ্টি।"
       },
       "priceRangeBdt": {
-        "min": 200,
-        "max": 450
+        "min": 150,
+        "max": 350
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Sirajganj Central Bazaar & Heritage Hotels",
-            "bn": "সিরাজগঞ্জ কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+            "en": "Enayetpur Bazar Sweet Shops",
+            "bn": "এনায়েতপুর বাজার মিষ্টি ঘর"
           },
           "area": {
-            "en": "Sirajganj Sadar",
-            "bn": "সিরাজগঞ্জ সদর"
+            "en": "Enayetpur",
+            "bn": "এনায়েতপুর"
           }
         }
       ],
       "media": {
-        "url": "/images/photos/barind-duck-curry.webp",
+        "url": "/images/photos/cumilla-rasmalai.webp",
         "alt": {
-          "en": "Barind Duck Curry & Puffed Rice",
-          "bn": "বরেন্দ্র অঞ্চলের হাঁসের মাংস ও মুড়ি"
+          "en": "Enayetpur Pantoa & Dhan-Chira Sweets",
+          "bn": "এনায়েতপুরের বিখ্যাত পান্তোয়া ও ধানের মিষ্টি"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-26",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "sirajganj",
-        "barind duck curry & puffed rice",
-        "বরেন্দ্র অঞ্চলের হাঁসের মাংস ও মুড়ি"
+        "enayetpur pantoa sweets",
+        "enayetpur pantoa & dhan-chira sweets",
+        "এনায়েতপুরের বিখ্যাত পান্তোয়া ও ধানের মিষ্টি"
+      ]
+    },
+    {
+      "slug": "jamuna-chital-boal-highway",
+      "districtSlug": "sirajganj",
+      "name": {
+        "en": "Hatikumrul Food Village & Jamuna Boal Curry",
+        "bn": "যমুনা নদীর তাজা বোয়াল ও ফুড ভিলেজ খাবার"
+      },
+      "description": {
+        "en": "Fresh Jamuna river chital kofta, fried ilish, and hot khichuri prized along the North Bengal highway plaza.",
+        "bn": "হাটিকুমরুল ফুড ভিলেজ ও চায়না বাঁধ এলাকার তাজা যমুনা মাছ ও ভুনা খিচুড়ি।"
+      },
+      "priceRangeBdt": {
+        "min": 250,
+        "max": 580
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Food Village / Ariyan Highway Dine",
+            "bn": "ফুড ভিলেজ হাইওয়ে"
+          },
+          "area": {
+            "en": "Hatikumrul",
+            "bn": "হাটিকুমরুল"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/bangladesh-hilsa-ilish.webp",
+        "alt": {
+          "en": "Hatikumrul Food Village & Jamuna Boal Curry",
+          "bn": "যমুনা নদীর তাজা বোয়াল ও ফুড ভিলেজ খাবার"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "sirajganj",
+        "jamuna chital boal highway",
+        "hatikumrul food village & jamuna boal curry",
+        "যমুনা নদীর তাজা বোয়াল ও ফুড ভিলেজ খাবার"
       ]
     }
   ],
   "products": [],
   "routes": [
     {
-      "id": "dhaka-sirajganj-bus",
+      "id": "dhaka-sirajganj-bus-1",
       "districtSlug": "sirajganj",
       "origin": "dhaka",
       "summaryMode": "bus",
       "easiestBadge": true,
-      "totalDistanceKm": 135,
+      "totalDistanceKm": 138,
       "totalDurationMin": {
-        "min": 153,
+        "min": 180,
         "max": 207
       },
       "totalFareBdt": {
         "min": 350,
-        "max": 600
+        "max": 650
       },
-      "tips": {
-        "en": "SI Enterprise and Abhi buses cross Jamuna Bridge in ~3 hours.",
-        "bn": "মহাখালী থেকে যমুনা সেতু হয়ে ৩ ঘণ্টায় সিরাজগঞ্জ বা শাহজাদপুর যাওয়া যায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Direct Coach (SI Enterprise / Seba Line / Dhaka Express)",
+            "bn": "সরাসরি চেয়ার কোচ (এসআই / সেবা লাইন)"
+          },
+          "fareBdt": {
+            "min": 380,
+            "max": 380
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Every 20 min 06:00–22:30 from Mohakhali & Kalyanpur directly across Jamuna Bridge into Sirajganj Town",
+        "bn": "মহাখালী ও কল্যাণপুর থেকে প্রতি ২০ মিনিটে সরাসরি বাস"
       },
+      "localLastMile": {
+        "en": "Drop at Town Stand or Hatikumrul Roundabout for Shahjadpur/Navaratna Temple links",
+        "bn": "শহর বা হাটিকুমরুল নেমে অটোতে নবরত্ন ও শাহজাদপুর যাওয়া যায়"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "bus",
           "fromHub": {
-            "en": "Mohakhali / Gabtoli, Dhaka",
-            "bn": "মহাখালী / গাবতলী, ঢাকা"
+            "en": "Dhaka (Mohakhali/Kalyanpur)",
+            "bn": "ঢাকা (মহাখালী)"
           },
           "toHub": {
-            "en": "Sirajganj Sadar",
-            "bn": "সিরাজগঞ্জ সদর"
+            "en": "Sirajganj Town / Hatikumrul",
+            "bn": "সিরাজগঞ্জ"
           },
-          "operators": [],
+          "operators": ["SI Enterprise", "Seba Line", "Dhaka Express", "Jenin"],
           "durationMin": {
-            "min": 153,
+            "min": 180,
             "max": 207
           },
           "fareBdt": {
             "min": 350,
-            "max": 600
-          },
-          "note": {
-            "en": "SI Enterprise and Abhi buses cross Jamuna Bridge in ~3 hours.",
-            "bn": "মহাখালী থেকে যমুনা সেতু হয়ে ৩ ঘণ্টায় সিরাজগঞ্জ বা শাহজাদপুর যাওয়া যায়।"
+            "max": 650
           }
         }
       ],
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["sirajganj", "dhaka", "bus", "dhaka to sirajganj"]
     },
     {
-      "id": "dhaka-sirajganj-train-alt",
+      "id": "dhaka-sirajganj-train-2",
       "districtSlug": "sirajganj",
       "origin": "dhaka",
       "summaryMode": "train",
       "easiestBadge": false,
-      "totalDistanceKm": 135,
+      "totalDistanceKm": 198,
       "totalDurationMin": {
-        "min": 146,
-        "max": 194
+        "min": 210,
+        "max": 241
       },
       "totalFareBdt": {
-        "min": 189,
-        "max": 608
+        "min": 250,
+        "max": 680
       },
-      "tips": {
-        "en": "Intercity rail services connect Kamalapur/Airport stations toward the Sirajganj corridor; verify seat availability on eticket.railway.gov.bd.",
-        "bn": "কমলাপুর ও বিমানবন্দর স্টেশন থেকে এই রুটে আন্তঃনগর ট্রেন চলাচল করে; ভ্রমণের আগে বাংলাদেশ রেলওয়ে ই-টিকিটে আসন যাচাই করুন।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Shovon Chair (Sirajganj Express / Dhumketu / Silkcity)",
+            "bn": "শোভন চেয়ার"
+          },
+          "fareBdt": {
+            "min": 255,
+            "max": 255
+          }
+        },
+        {
+          "className": {
+            "en": "Snigdha (AC Chair)",
+            "bn": "স্নিগ্ধা (এসি)"
+          },
+          "fareBdt": {
+            "min": 490,
+            "max": 490
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Sirajganj Express connects directly into Sirajganj Bazar; most North Bengal expresses stop at Shaheed M. Mansur Ali / Ullapara",
+        "bn": "সিরাজগঞ্জ এক্সপ্রেস সরাসরি বাজার স্টেশনে এবং অন্যান্য উত্তরবঙ্গ ট্রেন মনসুর আলী ও উল্লাপাড়ায় থামে"
       },
+      "localLastMile": {
+        "en": "Sirajganj Bazar Station sits centrally; Mansur Ali Station lies 15 min west at Kodda",
+        "bn": "বাজার স্টেশন শহরের মাঝখানে; মনসুর আলী স্টেশন থেকে সিএনজিতে ১৫ মিনিট"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "train",
           "fromHub": {
-            "en": "Kamalapur Railway Station, Dhaka",
-            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+            "en": "Dhaka Kamalapur",
+            "bn": "ঢাকা কমলাপুর"
           },
           "toHub": {
-            "en": "Sirajganj Railway Corridor",
-            "bn": "সিরাজগঞ্জ রেলওয়ে করিডোর"
+            "en": "Sirajganj Bazar / Mansur Ali",
+            "bn": "সিরাজগঞ্জ বাজার"
           },
-          "operators": [],
+          "operators": ["Sirajganj Express", "Dhumketu Express", "Silkcity Express"],
           "durationMin": {
-            "min": 146,
-            "max": 194
+            "min": 210,
+            "max": 241
           },
           "fareBdt": {
-            "min": 189,
-            "max": 608
-          },
-          "note": {
-            "en": "Comfortable rail option; take a local CNG from the nearest junction station if required.",
-            "bn": "আরামদায়ক রেল রুট; প্রয়োজনে নিকটবর্তী জংশন স্টেশন থেকে সিএনজিতে সদরে যাওয়া যায়।"
+            "min": 250,
+            "max": 680
           }
         }
       ],
-      "lastVerified": "2026-12-26",
-      "updatedAt": "2026-12-26",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["sirajganj", "dhaka", "train", "dhaka to sirajganj"]
     }
   ],
   "stays": [
     {
-      "id": "stay-sirajganj-primary",
+      "id": "stay-sirajganj-1",
       "districtSlug": "sirajganj",
       "name": {
-        "en": "Jamuna Resort / Hotel Alisha Sirajganj",
-        "bn": "যমুনা রিসোর্ট / হোটেল আলিশা"
+        "en": "Jamuna Resort (Bridge West)",
+        "bn": "যমুনা রিসোর্ট"
+      },
+      "tier": "luxury",
+      "area": {
+        "en": "Jamuna Bridge West / Kalihati",
+        "bn": "যমুনা সেতু"
+      },
+      "address": {
+        "en": "Jamuna Bridge Approach Complex",
+        "bn": "যমুনা সেতু সংলগ্ন"
+      },
+      "amenities": ["ac", "wifi", "pool", "riverview", "restaurant"],
+      "priceBandBdt": {
+        "min": 6500,
+        "max": 14000
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["sirajganj", "jamuna resort (bridge west)", "যমুনা রিসোর্ট"]
+    },
+    {
+      "id": "stay-sirajganj-2",
+      "districtSlug": "sirajganj",
+      "name": {
+        "en": "Hotel Alisha & Onirban Residential",
+        "bn": "হোটেল আলিশা ও অনির্বাণ আবাসিক"
       },
       "tier": "mid",
       "area": {
-        "en": "Jamuna Bridge West & Sadar",
-        "bn": "যমুনা সেতুর পশ্চিম পাড় ও সদর"
+        "en": "SS Road / Bazar",
+        "bn": "এসএস রোড"
       },
+      "address": {
+        "en": "SS Road, Sirajganj Sadar",
+        "bn": "এসএস রোড, সিরাজগঞ্জ"
+      },
+      "amenities": ["ac", "wifi", "restaurant"],
       "priceBandBdt": {
-        "min": 1500,
-        "max": 7500
+        "min": 1600,
+        "max": 3500
       },
       "isSponsored": false,
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["sirajganj", "jamuna resort / hotel alisha sirajganj"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "sirajganj",
+        "hotel alisha & onirban residential",
+        "হোটেল আলিশা ও অনির্বাণ আবাসিক"
+      ]
+    },
+    {
+      "id": "stay-sirajganj-3",
+      "districtSlug": "sirajganj",
+      "name": {
+        "en": "Hotel Joy & Ambar Budget Inns",
+        "bn": "হোটেল জয় আবাসিক"
+      },
+      "tier": "budget",
+      "area": {
+        "en": "Mujib Sarak",
+        "bn": "মুজিব সড়ক"
+      },
+      "address": {
+        "en": "Mujib Sarak, Sirajganj Sadar",
+        "bn": "মুজিব সড়ক, সিরাজগঞ্জ"
+      },
+      "amenities": ["ac", "wifi"],
+      "priceBandBdt": {
+        "min": 950,
+        "max": 2000
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["sirajganj", "hotel joy & ambar budget inns", "হোটেল জয় আবাসিক"]
     }
   ],
   "traditions": [
     {
-      "slug": "sirajganj-living-tradition",
+      "slug": "sirajganj-tradition-1",
       "districtSlug": "sirajganj",
       "name": {
-        "en": "Belkuchi & Enayetpur Tant Weaving",
-        "bn": "বেলকুচি ও এনায়েতপুরের তাঁতশিল্প"
+        "en": "Belkuchi & Shahjadpur Handloom Saree Weaving",
+        "bn": "বেলকুচি ও শাহজাদপুরের ঐতিহ্যবাহী তাঁতশিল্প"
       },
       "description": {
-        "en": "Famous powerloom and handloom jamdani-cotton sarees woven along the Jamuna banks.",
-        "bn": "বেলকুচি ও এনায়েতপুরের শতবর্ষী তাঁতশিল্প ও শাড়ি বুনন।"
+        "en": "Clatter of jacquard and pit looms echoes across Belkuchi weaving crisp Jamdani-patterned cotton sarees and lungis.",
+        "bn": "বেলকুচি-শাহজাদপুরের হাজারো পরিবারের জীবিকা ও শৈল্পিক শাড়ি-লুঙ্গি বুনন।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "sirajganj",
-        "belkuchi & enayetpur tant weaving",
-        "বেলকুচি ও এনায়েতপুরের তাঁতশিল্প"
+        "belkuchi & shahjadpur handloom saree weaving",
+        "বেলকুচি ও শাহজাদপুরের ঐতিহ্যবাহী তাঁতশিল্প"
+      ]
+    },
+    {
+      "slug": "sirajganj-tradition-2",
+      "districtSlug": "sirajganj",
+      "name": {
+        "en": "Bathans Seasonal Char Dairy Grazing",
+        "bn": "চলনবিল-বাঘাবাড়ীর বাথান গো-চারণ ঐতিহ্য"
+      },
+      "description": {
+        "en": "Post-monsoon winter cattle herds graze lush char meadows along Boroal & Jamuna rivers — the soul of Baghabari dairy.",
+        "bn": "শরৎ-শীতে সবুজ বাথানে গরু পালনের ঐতিহ্য থেকে আসে দেশের অন্যতম সেরা দুধ ও ঘি।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "sirajganj",
+        "bathans seasonal char dairy grazing",
+        "চলনবিল-বাঘাবাড়ীর বাথান গো-চারণ ঐতিহ্য"
       ]
     }
   ],
   "stories": [
     {
-      "slug": "sirajganj-short-history",
+      "slug": "sirajganj-story-1",
       "districtSlug": "sirajganj",
       "title": {
-        "en": "Tagore on the Padma–Jamuna & Weaver Towns",
-        "bn": "শাহজাদপুরে রবীন্দ্রনাথ ও তাঁতশিল্পের সিরাজগঞ্জ"
+        "en": "Tagore's Creative Years at Shahjadpur",
+        "bn": "শাহজাদপুরে রবীন্দ্রনাথের অমর সৃষ্টি"
       },
       "summary": {
-        "en": "Where Tagore's river boat anchored and Bengal's handlooms hummed.",
-        "bn": "রবীন্দ্রনাথের পদ্মা-যমুনা ভ্রমণ ও তাঁত ঐতিহ্য।"
+        "en": "Palki rides and flooded boat journeys birthed his greatest rural stories.",
+        "bn": "শাহজাদপুর কাছারিবাড়িতে বসেই রবীন্দ্রনাথ লিখেছিলেন 'পোস্টমাস্টার' ও 'ছুটি'-র মতো কালজয়ী গল্প।"
       },
       "body": {
-        "en": "Visiting Shahjadpur in the 1890s, Rabindranath Tagore drew inspiration from rural life for his short stories, while Belkuchi and Ullapara grew into northern Bengal's handloom heartland.",
-        "bn": "১৮৯০-এর দশকে শাহজাদপুর কাছারিবাড়িতে অবস্থানকালে রবীন্দ্রনাথ গ্রামবাংলার জীবন নিয়ে বহু কালজয়ী গল্প রচনা করেন।"
+        "en": "Writing affectionately of Jamuna canals and country postmasters, Rabindranath cherished Shahjadpur's two-story estate far into old age.",
+        "bn": "করতোয়া-হুরাসাগর তীরের এই কুঠিবাড়ি আজও রবীন্দ্র ভক্তদের কাছে তীর্থস্থান।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "sirajganj",
-        "sirajganj history",
-        "tagore on the padma–jamuna & weaver towns",
-        "শাহজাদপুরে রবীন্দ্রনাথ ও তাঁতশিল্পের সিরাজগঞ্জ"
+        "history",
+        "tagore's creative years at shahjadpur",
+        "শাহজাদপুরে রবীন্দ্রনাথের অমর সৃষ্টি"
+      ]
+    },
+    {
+      "slug": "sirajganj-story-2",
+      "districtSlug": "sirajganj",
+      "title": {
+        "en": "An 1892 Bridge Without River Pillars",
+        "bn": "১৮৯২ সালের পিলারবিহীন এলিয়েট ব্রিজ"
+      },
+      "summary": {
+        "en": "180-foot single steel bow-arch spanning Katakhali undisturbed since Queen Victoria's era.",
+        "bn": "ব্রিটিশ আমলে তৈরি ১৮০ ফুট দীর্ঘ লোহার খিলান সেতু, যা আজও শহরের প্রধান ঐতিহ্য।"
+      },
+      "body": {
+        "en": "Named after Bengal Lieutenant Governor Sir Charles Elliot, the slender riveted arch stays busy every evening.",
+        "bn": "বড় পুল নামে পরিচিত এই সেতু আজও দর্শনার্থীদের অন্যতম প্রিয় স্থান।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "sirajganj",
+        "history",
+        "an 1892 bridge without river pillars",
+        "১৮৯২ সালের পিলারবিহীন এলিয়েট ব্রিজ"
       ]
     }
   ],
   "events": [
     {
-      "slug": "sirajganj-annual-festival",
+      "slug": "sirajganj-event-1",
       "districtSlug": "sirajganj",
       "name": {
-        "en": "Sirajganj Baishakhi & Winter Folk Fair",
-        "bn": "সিরাজগঞ্জ বৈশাখী ও শীতকালীন লোকমেলা"
+        "en": "Shahjadpur 25 Boishakh Rabindra Festival",
+        "bn": "শাহজাদপুর রবীন্দ্র জন্মজয়ন্তী উৎসব"
       },
       "description": {
-        "en": "Seasonal cultural fair in Sirajganj featuring local artisans, pitha stalls, folk music, and riverside gatherings.",
-        "bn": "সিরাজগঞ্জ জেলার ঐতিহ্যবাহী হস্তশিল্প, পিঠা উৎসব ও লোকসংগীতের বার্ষিক মেলা।"
+        "en": "National 3-day cultural festival staging Tagore plays and Baul recitals inside Kachari Bari lawns.",
+        "bn": "প্রতি ২৫শে বৈশাখে ৩ দিনব্যাপী রবীন্দ্র জন্মজয়ন্তী ও সাংস্কৃতিক উৎসব।"
       },
-      "months": [4, 11, 12],
-      "banglaCalendarNote": {
-        "en": "1st Boishakh & Agrahayan",
-        "bn": "১লা বৈশাখ ও অগ্রহায়ণ"
-      },
+      "months": [5],
       "location": {
-        "en": "Sirajganj Sadar Town",
-        "bn": "সিরাজগঞ্জ সদর"
+        "en": "Shahjadpur Kachari Bari",
+        "bn": "শাহজাদপুর কাছারিবাড়ি"
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["sirajganj", "festival", "mela", "sirajganj"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "sirajganj",
+        "festival",
+        "shahjadpur 25 boishakh rabindra festival",
+        "শাহজাদপুর রবীন্দ্র জন্মজয়ন্তী উৎসব"
+      ]
     }
   ],
   "itineraries": [
     {
-      "slug": "sirajganj-weekend-itinerary",
+      "slug": "sirajganj-itinerary-1",
       "districtSlug": "sirajganj",
       "title": {
-        "en": "2-Day Sirajganj Explorer Plan",
-        "bn": "সিরাজগঞ্জ ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+        "en": "Navaratna Temple, Shahjadpur Tagore & China Bandh Day Trip",
+        "bn": "নবরত্ন মন্দির, শাহজাদপুর কাছারিবাড়ি ও চায়না বাঁধ ভ্রমণ"
       },
-      "durationDays": 2,
+      "durationDays": 1,
       "summary": {
-        "en": "A balanced two-day route from Dhaka covering Rabindra Kachari Bari (Shahjadpur), signature local dishes, and cultural landmarks.",
-        "bn": "ঢাকা থেকে যাতায়াতসহ রবীন্দ্র কাছারিবাড়ি (শাহজাদপুর), স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+        "en": "Easy day trip from Dhaka covering Hatikumrul Navaratna, Shahjadpur Kachari, Baghabari ghee, and China Bandh sunset.",
+        "bn": "একদিনেই নবরত্ন মন্দির, শাহজাদপুর কাছারিবাড়ি, বাঘাবাড়ী দই ও চায়না বাঁধ সূর্যাস্ত।"
       },
       "days": [
         {
           "dayNumber": 1,
           "title": {
-            "en": "Arrival & Rabindra Kachari Bari (Shahjadpur)",
-            "bn": "আগমন ও রবীন্দ্র কাছারিবাড়ি (শাহজাদপুর)"
+            "en": "Hatikumrul Temple to Jamuna China Bandh",
+            "bn": "নবরত্ন থেকে চায়না বাঁধ"
           },
-          "placeSlugs": ["rabindra-kachari-bari-shahjadpur"],
+          "placeSlugs": [
+            "hatikumrul-navaratna-temple",
+            "shahjadpur-rabindra-kachari-bari",
+            "jamuna-bridge-eco-park",
+            "elliot-bridge-and-china-bandh"
+          ],
           "summary": {
-            "en": "Arrive from Dhaka, check into your local stay, explore Rabindra Kachari Bari (Shahjadpur), and enjoy Shahjadpur Ghee, Chhana & Baghabari Curd for dinner.",
-            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে রবীন্দ্র কাছারিবাড়ি (শাহজাদপুর) ঘুরে দেখুন এবং রাতে বাঘাবাড়ীর ঘি, ছানা ও দই উপভোগ করুন।"
-          }
-        },
-        {
-          "dayNumber": 2,
-          "title": {
-            "en": "Jamuna Bridge Eco Park & Hatikumrul Navaratna Temple & Return to Dhaka",
-            "bn": "যমুনা সেতু ইকো পার্ক ও হাটিকুমরুল নবরত্ন মন্দির ও ঢাকায় ফেরা"
-          },
-          "placeSlugs": ["jamuna-bridge-eco-park-navaratna"],
-          "summary": {
-            "en": "Morning visit to Jamuna Bridge Eco Park & Hatikumrul Navaratna Temple, pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
-            "bn": "সকালে যমুনা সেতু ইকো পার্ক ও হাটিকুমরুল নবরত্ন মন্দির ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+            "en": "Hatikumrul Temple to Jamuna China Bandh",
+            "bn": "নবরত্ন থেকে চায়না বাঁধ"
           }
         }
       ],
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["sirajganj", "itinerary", "2 day plan", "sirajganj"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "sirajganj",
+        "itinerary",
+        "navaratna temple, shahjadpur tagore & china bandh day trip",
+        "নবরত্ন মন্দির, শাহজাদপুর কাছারিবাড়ি ও চায়না বাঁধ ভ্রমণ"
+      ]
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest-sirajganj-1",
+      "districtSlug": "sirajganj",
+      "name": {
+        "en": "Food Village Highway Resort",
+        "bn": "ফুড ভিলেজ রেস্তোরাঁ (হাটিকুমরুল)"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Hatikumrul Highway",
+        "bn": "হাটিকুমরুল"
+      },
+      "address": {
+        "en": "Bogra–Dhaka Highway, Chariya Kali Bari, Hatikumrul",
+        "bn": "চড়িয়া কালীবড়ি, হাটিকুমরুল"
+      },
+      "signatureDishes": [
+        {
+          "en": "Jamuna Boal, Kacchi & Bengali Set",
+          "bn": "যমুনার বোয়াল, কাচ্চি ও বাঙালি থালি"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 280,
+        "max": 650
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["sirajganj", "food village highway resort", "ফুড ভিলেজ রেস্তোরাঁ (হাটিকুমরুল)"]
+    },
+    {
+      "id": "rest-sirajganj-2",
+      "districtSlug": "sirajganj",
+      "name": {
+        "en": "Hotel Alisha & Dhanbandhi Kitchen",
+        "bn": "হোটেল আলিশা অ্যান্ড রেস্টুরেন্ট"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Mujib Sarak / Sadar",
+        "bn": "মুজিব সড়ক, সদর"
+      },
+      "address": {
+        "en": "SS Road, Sirajganj Sadar",
+        "bn": "এসএস রোড, সিরাজগঞ্জ"
+      },
+      "signatureDishes": [
+        {
+          "en": "Jamuna Chital, Roast & Duck Curry",
+          "bn": "চিতল মাছ, রোস্ট ও হাঁস ভুনা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 200,
+        "max": 480
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "sirajganj",
+        "hotel alisha & dhanbandhi kitchen",
+        "হোটেল আলিশা অ্যান্ড রেস্টুরেন্ট"
+      ]
+    },
+    {
+      "id": "rest-sirajganj-3",
+      "districtSlug": "sirajganj",
+      "name": {
+        "en": "Royal Heritage Restaurant & Cafe",
+        "bn": "রয়েল হেরিটেজ রেস্তোরাঁ"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Elliot Bridge / Town",
+        "bn": "এলিয়েট ব্রিজ"
+      },
+      "address": {
+        "en": "Mujib Sarak, Near Boro Pul, Sirajganj",
+        "bn": "বড় পুল সংলগ্ন, সিরাজগঞ্জ"
+      },
+      "signatureDishes": [
+        {
+          "en": "Grilled Chicken Platter & Rice",
+          "bn": "গ্রিল চিকেন প্ল্যাটার ও বাংলা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 260,
+        "max": 580
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["sirajganj", "royal heritage restaurant & cafe", "রয়েল হেরিটেজ রেস্তোরাঁ"]
+    },
+    {
+      "id": "rest-sirajganj-4",
+      "districtSlug": "sirajganj",
+      "name": {
+        "en": "Baghabari Ghee & Mistanna Bhandar",
+        "bn": "বাঘাবাড়ী মিষ্টান্ন ও দই-ঘি ঘর"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "Shahjadpur / Baghabari",
+        "bn": "শাহজাদপুর"
+      },
+      "address": {
+        "en": "Main Bazar Road, Shahjadpur",
+        "bn": "শাহজাদপুর বাজার, সিরাজগঞ্জ"
+      },
+      "signatureDishes": [
+        {
+          "en": "Baghabari Shahi Doi, Ghee & Kachagolla",
+          "bn": "বাঘাবাড়ী দই, ঘি ও কাঁচাগোল্লা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 140,
+        "max": 450
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "sirajganj",
+        "baghabari ghee & mistanna bhandar",
+        "বাঘাবাড়ী মিষ্টান্ন ও দই-ঘি ঘর"
+      ]
+    },
+    {
+      "id": "rest-sirajganj-5",
+      "districtSlug": "sirajganj",
+      "name": {
+        "en": "China Bandh Riverfront Tea & Fish Stalls",
+        "bn": "চায়না বাঁধ নদীতীর স্টল"
+      },
+      "type": "street-food",
+      "area": {
+        "en": "Jamuna Cross-Bar 3",
+        "bn": "চায়না বাঁধ"
+      },
+      "address": {
+        "en": "China Bandh Road, Sirajganj Sadar",
+        "bn": "চায়না বাঁধ, সিরাজগঞ্জ"
+      },
+      "signatureDishes": [
+        {
+          "en": "Crispy Jamuna Fry, Piyaju & Milk Tea",
+          "bn": "মচমচে মাছ ভাজা, পেঁয়াজু ও চা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 60,
+        "max": 200
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "sirajganj",
+        "china bandh riverfront tea & fish stalls",
+        "চায়না বাঁধ নদীতীর স্টল"
+      ]
+    }
+  ],
+  "heritages": [
+    {
+      "slug": "sirajganj-heritage-1",
+      "districtSlug": "sirajganj",
+      "name": {
+        "en": "Hatikumrul Navaratna & Shahjadpur Rabindra Estate",
+        "bn": "হাটিকুমরুল নবরত্ন ও শাহজাদপুর রবীন্দ্র কাছারিবাড়ি"
+      },
+      "heritageType": "architectural",
+      "summary": {
+        "en": "18th-century nine-spired temple and Tagore's protected two-story estate.",
+        "bn": "১৮শ শতকের নবরত্ন মন্দির স্থাপত্য ও রবীন্দ্র স্মৃতি জাদুঘর।"
+      },
+      "period": {
+        "en": "1704–1896 CE",
+        "bn": "১৭০৪–১৮৯৬"
+      },
+      "unescoFlag": false,
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "sirajganj",
+        "hatikumrul navaratna & shahjadpur rabindra estate",
+        "হাটিকুমরুল নবরত্ন ও শাহজাদপুর রবীন্দ্র কাছারিবাড়ি"
+      ]
     }
   ]
 }
