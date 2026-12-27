@@ -384,12 +384,13 @@ async function resolveFx(env: WorkerEnvBase, nowMs: number): Promise<FxPayload |
 }
 
 /**
- * Cloudflare Pages Function handler for `GET /api/live?district=<slug>`.
- * Serves 3h-cached Open-Meteo weather and 12h-cached BDT FX rates with stale-while-error KV fallback.
+ * Shared handler for `GET /api/live?district=<slug>` across Cloudflare Pages Functions and Astro SSR.
  */
-export async function onRequest(context: PagesContext<WorkerEnvBase>): Promise<Response> {
-  const { request, env } = context;
-
+export async function handleLiveLookup(
+  request: Request,
+  env: WorkerEnvBase,
+  checkLimit: (clientIp: string) => Promise<{ allowed: boolean; retryAfterSeconds: number }>,
+): Promise<Response> {
   if (request.method !== "GET") {
     return jsonResponse({ available: false, error: "Method not allowed" }, 405, {
       Allow: "GET",
@@ -410,11 +411,7 @@ export async function onRequest(context: PagesContext<WorkerEnvBase>): Promise<R
     return jsonResponse({ available: false, district, error: "Unknown district" }, 404);
   }
 
-  const rateLimitKv = env.RATE_LIMIT_KV ?? env.CACHE_KV;
-  const rateLimit = await checkRateLimit(rateLimitKv, `live:${getClientIp(request)}`, {
-    limit: 60,
-    windowSeconds: 60,
-  });
+  const rateLimit = await checkLimit(getClientIp(request));
   if (!rateLimit.allowed) {
     return jsonResponse({ available: false, district, error: "Rate limit exceeded" }, 429, {
       "Retry-After": String(rateLimit.retryAfterSeconds),
@@ -447,6 +444,21 @@ export async function onRequest(context: PagesContext<WorkerEnvBase>): Promise<R
         ? "public, max-age=60, s-maxage=60"
         : "public, max-age=300, s-maxage=1800",
     },
+  );
+}
+
+/**
+ * Cloudflare Pages Function handler for `GET /api/live?district=<slug>`.
+ * Serves 3h-cached Open-Meteo weather and 12h-cached BDT FX rates with stale-while-error KV fallback.
+ */
+export async function onRequest(context: PagesContext<WorkerEnvBase>): Promise<Response> {
+  const { request, env } = context;
+  const rateLimitKv = env.RATE_LIMIT_KV ?? env.CACHE_KV;
+  return handleLiveLookup(request, env, (clientIp) =>
+    checkRateLimit(rateLimitKv, `live:${clientIp}`, {
+      limit: 60,
+      windowSeconds: 60,
+    }),
   );
 }
 

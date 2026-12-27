@@ -234,11 +234,126 @@ export async function verifyTurnstile(
   }
 }
 
-function generateSubmissionId(): string {
+export function generateSubmissionId(): string {
   if (typeof crypto !== "undefined" && typeof crypto.randomUUID === "function") {
     return crypto.randomUUID();
   }
   return `${Date.now()}-${Math.random().toString(36).slice(2, 10)}`;
+}
+
+export type SubmissionPayload = z.infer<ReturnType<typeof createSubmissionSchema>>;
+
+export type ParsedSubmissionResult =
+  { ok: true; data: SubmissionPayload; clientIp: string } | { ok: false; response: Response };
+
+/**
+ * Parses JSON or form submission bodies, rejects non-POST / honeypot traps, and validates via Zod.
+ */
+export async function parseAndValidateSubmission(
+  request: Request,
+  kind: "contact" | "report",
+): Promise<ParsedSubmissionResult> {
+  if (request.method !== "POST") {
+    return {
+      ok: false,
+      response: jsonResponse({ ok: false, error: "Method not allowed" }, 405, {
+        Allow: "POST",
+      }),
+    };
+  }
+
+  let rawBody: unknown;
+  const contentType = (request.headers.get("content-type") ?? "").toLowerCase();
+  if (
+    contentType.includes("application/x-www-form-urlencoded") ||
+    contentType.includes("multipart/form-data")
+  ) {
+    try {
+      const formData = await request.formData();
+      const formRecord: Record<string, unknown> = {};
+      formData.forEach((value, key) => {
+        if (typeof value === "string") {
+          formRecord[key] = value;
+        }
+      });
+      if (
+        formRecord.turnstileToken === undefined &&
+        typeof formRecord["cf-turnstile-response"] === "string"
+      ) {
+        formRecord.turnstileToken = formRecord["cf-turnstile-response"];
+      }
+      rawBody = formRecord;
+    } catch {
+      return { ok: false, response: jsonResponse({ ok: false, error: "Invalid form body" }, 400) };
+    }
+  } else {
+    try {
+      rawBody = await request.json();
+    } catch {
+      return { ok: false, response: jsonResponse({ ok: false, error: "Invalid JSON body" }, 400) };
+    }
+  }
+
+  if (typeof rawBody !== "object" || rawBody === null || Array.isArray(rawBody)) {
+    return {
+      ok: false,
+      response: jsonResponse({ ok: false, error: "Request body must be a JSON object" }, 400),
+    };
+  }
+
+  const record = rawBody as Record<string, unknown>;
+  if (typeof record.website === "string" && record.website.trim() !== "") {
+    return { ok: false, response: jsonResponse({ ok: false, error: "Submission rejected" }, 400) };
+  }
+
+  const schema = createSubmissionSchema(kind);
+  const parsed = schema.safeParse(record);
+  if (!parsed.success) {
+    return {
+      ok: false,
+      response: jsonResponse(
+        {
+          ok: false,
+          error: "Validation failed",
+          issues: parsed.error.issues.map((issue) => ({
+            path: issue.path.join("."),
+            message: issue.message,
+          })),
+        },
+        400,
+      ),
+    };
+  }
+
+  return {
+    ok: true,
+    data: parsed.data,
+    clientIp: getClientIp(request),
+  };
+}
+
+/**
+ * Verifies Turnstile token when `TURNSTILE_SECRET_KEY` is configured, returning a 403 Response on failure.
+ */
+export async function verifyTurnstileIfConfigured(
+  token: string | undefined,
+  clientIp: string,
+  env: Pick<WorkerEnvBase, "TURNSTILE_SECRET_KEY" | "TURNSTILE_VERIFY_URL">,
+): Promise<Response | null> {
+  const turnstileSecret = env.TURNSTILE_SECRET_KEY?.trim();
+  if (!turnstileSecret) {
+    return null;
+  }
+  const verified = await verifyTurnstile(
+    token,
+    turnstileSecret,
+    clientIp,
+    env.TURNSTILE_VERIFY_URL,
+  );
+  if (!verified) {
+    return jsonResponse({ ok: false, error: "Bot verification failed" }, 403);
+  }
+  return null;
 }
 
 export interface HandleSubmissionOptions {
@@ -258,70 +373,12 @@ export async function handleSubmission(
 ): Promise<Response> {
   const { request, env } = context;
 
-  if (request.method !== "POST") {
-    return jsonResponse({ ok: false, error: "Method not allowed" }, 405, {
-      Allow: "POST",
-    });
+  const parsedResult = await parseAndValidateSubmission(request, options.kind);
+  if (!parsedResult.ok) {
+    return parsedResult.response;
   }
 
-  let rawBody: unknown;
-  const contentType = (request.headers.get("content-type") ?? "").toLowerCase();
-  if (
-    contentType.includes("application/x-www-form-urlencoded") ||
-    contentType.includes("multipart/form-data")
-  ) {
-    try {
-      const formData = await request.formData();
-      const formRecord: Record<string, unknown> = {};
-      for (const [key, value] of formData.entries()) {
-        if (typeof value === "string") {
-          formRecord[key] = value;
-        }
-      }
-      if (
-        formRecord.turnstileToken === undefined &&
-        typeof formRecord["cf-turnstile-response"] === "string"
-      ) {
-        formRecord.turnstileToken = formRecord["cf-turnstile-response"];
-      }
-      rawBody = formRecord;
-    } catch {
-      return jsonResponse({ ok: false, error: "Invalid form body" }, 400);
-    }
-  } else {
-    try {
-      rawBody = await request.json();
-    } catch {
-      return jsonResponse({ ok: false, error: "Invalid JSON body" }, 400);
-    }
-  }
-
-  if (typeof rawBody !== "object" || rawBody === null || Array.isArray(rawBody)) {
-    return jsonResponse({ ok: false, error: "Request body must be a JSON object" }, 400);
-  }
-
-  const record = rawBody as Record<string, unknown>;
-  if (typeof record.website === "string" && record.website.trim() !== "") {
-    return jsonResponse({ ok: false, error: "Submission rejected" }, 400);
-  }
-
-  const schema = createSubmissionSchema(options.kind);
-  const parsed = schema.safeParse(record);
-  if (!parsed.success) {
-    return jsonResponse(
-      {
-        ok: false,
-        error: "Validation failed",
-        issues: parsed.error.issues.map((issue) => ({
-          path: issue.path.join("."),
-          message: issue.message,
-        })),
-      },
-      400,
-    );
-  }
-
-  const clientIp = getClientIp(request);
+  const { data, clientIp } = parsedResult;
   const rateLimitKv = env.RATE_LIMIT_KV ?? env.CACHE_KV;
   const rateLimit = await checkRateLimit(rateLimitKv, `${options.kind}:${clientIp}`, {
     limit: options.rateLimitMax ?? 10,
@@ -334,17 +391,9 @@ export async function handleSubmission(
     });
   }
 
-  const turnstileSecret = env.TURNSTILE_SECRET_KEY?.trim();
-  if (turnstileSecret) {
-    const verified = await verifyTurnstile(
-      parsed.data.turnstileToken,
-      turnstileSecret,
-      clientIp,
-      env.TURNSTILE_VERIFY_URL,
-    );
-    if (!verified) {
-      return jsonResponse({ ok: false, error: "Bot verification failed" }, 403);
-    }
+  const turnstileFailure = await verifyTurnstileIfConfigured(data.turnstileToken, clientIp, env);
+  if (turnstileFailure) {
+    return turnstileFailure;
   }
 
   const id = generateSubmissionId();
@@ -352,12 +401,12 @@ export async function handleSubmission(
   const storedRecord = {
     id,
     kind: options.kind,
-    topic: parsed.data.topic,
-    ...(parsed.data.district ? { district: parsed.data.district } : {}),
-    ...(parsed.data.route ? { route: parsed.data.route } : {}),
-    name: parsed.data.name,
-    email: parsed.data.email,
-    message: parsed.data.message,
+    topic: data.topic,
+    ...(data.district ? { district: data.district } : {}),
+    ...(data.route ? { route: data.route } : {}),
+    name: data.name,
+    email: data.email,
+    message: data.message,
     createdAt,
   };
 

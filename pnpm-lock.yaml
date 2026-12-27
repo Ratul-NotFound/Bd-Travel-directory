@@ -240,6 +240,9 @@ importers:
       '@64places/config':
         specifier: workspace:*
         version: link:../../packages/config
+      '@64places/db':
+        specifier: workspace:*
+        version: link:../../packages/db
       '@64places/schema':
         specifier: workspace:*
         version: link:../../packages/schema

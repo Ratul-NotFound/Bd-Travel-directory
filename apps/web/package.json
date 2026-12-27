@@ -5,6 +5,7 @@
   "type": "module",
   "dependencies": {
     "@64places/config": "workspace:*",
+    "@64places/db": "workspace:*",
     "@64places/schema": "workspace:*",
     "@astrojs/node": "9.5.5",
     "@astrojs/sitemap": "^3.7.8",
