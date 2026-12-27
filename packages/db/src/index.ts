@@ -99,4 +99,20 @@ export {
   type SafeAdminUser,
 } from "./repos/auth.js";
 
+export {
+  computeExecutiveMetrics,
+  getAdminNavCounts,
+  getExecutiveKpis,
+  writeAuditLog,
+  type AdminNavCounts,
+  type ComputeExecutiveMetricsInput,
+  type ExecutiveCampaignInput,
+  type ExecutiveEventInput,
+  type ExecutiveKpis,
+  type ExecutivePaymentInput,
+  type RecentAuditLogEntry,
+  type TopDistrictKpi,
+  type WriteAuditLogInput,
+} from "./repos/admin-ops.js";
+
 export { seedDatabase, type SeedDatabaseOptions, type SeedDatabaseSummary } from "./seed.js";

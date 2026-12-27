@@ -1,0 +1,242 @@
+---
+import { BRAND_NAME } from "@64places/config";
+import { isDbConfigured } from "@64places/db";
+import "@fontsource-variable/fraunces";
+import "@fontsource-variable/plus-jakarta-sans";
+import "../../styles/global.css";
+
+export const prerender = false;
+
+Astro.response.headers.set("X-Robots-Tag", "noindex, nofollow, noarchive");
+Astro.response.headers.set("Cache-Control", "no-store");
+
+if (Astro.locals.adminUser) {
+  return Astro.redirect("/admin", 302);
+}
+
+const dbConfigured = isDbConfigured();
+---
+
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{`Admin Sign In · ${BRAND_NAME}`}</title>
+    <meta
+      name="description"
+      content="Protected administrator sign-in for 64 Places operations and monetization management."
+    />
+    <meta name="robots" content="noindex, nofollow, noarchive" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#0f766e" />
+    <link rel="icon" type="image/svg+xml" href="/icons/icon-192.svg" />
+  </head>
+  <body class="paper-grid flex min-h-dvh flex-col justify-center bg-app px-4 py-10 text-ink antialiased">
+    <main id="main-content" class="mx-auto w-full max-w-md">
+      <div class="mb-6 text-center">
+        <a
+          href="/en/"
+          class="inline-flex items-center gap-2 rounded-full border border-border-subtle bg-card px-3.5 py-1.5 text-xs font-semibold text-ink-secondary no-underline shadow-sm hover:border-border-strong hover:text-ink"
+        >
+          <span class="h-2 w-2 rounded-full bg-river"></span>
+          <span>{BRAND_NAME} · Public Site</span>
+        </a>
+        <h1 class="mt-4 font-display text-3xl font-bold tracking-tight text-ink">
+          Operations Console
+        </h1>
+        <p class="mt-1.5 text-sm text-ink-secondary">
+          Sign in with your administrator account to manage partner boosts, payments, and 64
+          district overrides.
+        </p>
+      </div>
+
+      {
+        !dbConfigured && (
+          <div
+            role="status"
+            class="mb-5 rounded-lg border border-brass/30 bg-brass-soft p-4 text-sm text-ink"
+          >
+            <p class="font-semibold text-brass">Database not configured</p>
+            <p class="mt-1 text-xs leading-relaxed text-ink-secondary">
+              <code class="font-mono font-semibold">DATABASE_URL</code> is not set in the current
+              environment. Configure your Neon PostgreSQL connection string, run{" "}
+              <code class="font-mono">pnpm db:migrate</code>, and create an admin via{" "}
+              <code class="font-mono">pnpm db:seed-admin</code> before signing in.
+            </p>
+          </div>
+        )
+      }
+
+      <section
+        aria-label="Administrator sign in"
+        class="rounded-lg border border-border-subtle bg-card p-6 shadow-card sm:p-8"
+      >
+        <div
+          id="login-alert"
+          role="alert"
+          aria-live="assertive"
+          hidden
+          class="mb-5 rounded-md border border-terracotta/30 bg-terracotta-soft px-4 py-3 text-sm font-medium text-terracotta"
+        >
+        </div>
+
+        <form id="admin-login-form" method="post" action="/api/v1/admin/login" class="space-y-5">
+          <div>
+            <label for="admin-email" class="block text-sm font-semibold text-ink">
+              Email address
+            </label>
+            <input
+              id="admin-email"
+              name="email"
+              type="email"
+              autocomplete="email"
+              required
+              placeholder="operator@64places.bd"
+              class="mt-1.5 block min-h-[44px] w-full rounded-md border border-border-strong bg-app px-3.5 py-2 text-base text-ink placeholder:text-ink-muted focus:border-river focus:outline-none"
+            />
+          </div>
+
+          <div>
+            <label for="admin-password" class="block text-sm font-semibold text-ink">
+              Password
+            </label>
+            <input
+              id="admin-password"
+              name="password"
+              type="password"
+              autocomplete="current-password"
+              required
+              placeholder="Enter your password"
+              class="mt-1.5 block min-h-[44px] w-full rounded-md border border-border-strong bg-app px-3.5 py-2 text-base text-ink placeholder:text-ink-muted focus:border-river focus:outline-none"
+            />
+          </div>
+
+          <button
+            id="login-submit"
+            type="submit"
+            disabled={!dbConfigured}
+            class="flex min-h-[46px] w-full items-center justify-center rounded-md bg-river px-4 py-2.5 text-sm font-semibold text-on-accent transition-colors hover:bg-river-hover disabled:cursor-not-allowed disabled:opacity-55"
+          >
+            Sign in to Admin Console
+          </button>
+        </form>
+
+        <p class="mt-5 border-t border-border-subtle pt-4 text-xs leading-relaxed text-ink-muted">
+          Protected by session cookies, CSRF origin verification, and automatic 15-minute lockout
+          after 5 failed sign-in attempts.
+        </p>
+      </section>
+    </main>
+
+    <script>
+      const root = document.documentElement;
+      try {
+        const saved = window.localStorage.getItem("64places-theme");
+        root.dataset.theme = saved === "dark" ? "dark" : "light";
+      } catch {
+        root.dataset.theme = "light";
+      }
+
+      const form = document.querySelector<HTMLFormElement>("#admin-login-form");
+      const emailInput = document.querySelector<HTMLInputElement>("#admin-email");
+      const passwordInput = document.querySelector<HTMLInputElement>("#admin-password");
+      const submitBtn = document.querySelector<HTMLButtonElement>("#login-submit");
+      const alertBox = document.querySelector<HTMLElement>("#login-alert");
+
+      function showAlert(message: string): void {
+        if (!alertBox) {
+          return;
+        }
+        alertBox.textContent = message;
+        alertBox.hidden = false;
+      }
+
+      function clearAlert(): void {
+        if (!alertBox) {
+          return;
+        }
+        alertBox.textContent = "";
+        alertBox.hidden = true;
+      }
+
+      function formatLockoutMessage(payload: {
+        code?: string;
+        message?: string;
+        lockedUntil?: string | null;
+      }): string {
+        if (payload.code === "LOCKED" && payload.lockedUntil) {
+          const untilMs = Date.parse(payload.lockedUntil);
+          if (Number.isFinite(untilMs)) {
+            const remainingMins = Math.max(1, Math.ceil((untilMs - Date.now()) / 60_000));
+            return `Account temporarily locked due to too many failed attempts. Please try again in about ${remainingMins} minute${remainingMins === 1 ? "" : "s"}.`;
+          }
+        }
+        return (
+          payload.message ||
+          "Too many sign-in attempts. Please wait a few minutes and try again."
+        );
+      }
+
+      form?.addEventListener("submit", async (event) => {
+        event.preventDefault();
+        if (!emailInput || !passwordInput || !submitBtn || submitBtn.disabled) {
+          return;
+        }
+
+        clearAlert();
+        const email = emailInput.value.trim();
+        const password = passwordInput.value;
+
+        if (!email || !password) {
+          showAlert("Please enter both your email address and password.");
+          return;
+        }
+
+        submitBtn.disabled = true;
+        const originalText = submitBtn.textContent ?? "Sign in to Admin Console";
+        submitBtn.textContent = "Signing in...";
+
+        try {
+          const response = await fetch("/api/v1/admin/login", {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json",
+            },
+            body: JSON.stringify({ email, password }),
+          });
+
+          if (response.ok) {
+            window.location.assign("/admin");
+            return;
+          }
+
+          let payload: { code?: string; message?: string; lockedUntil?: string | null } = {};
+          try {
+            payload = (await response.json()) as typeof payload;
+          } catch {
+            payload = {};
+          }
+
+          if (response.status === 429) {
+            showAlert(formatLockoutMessage(payload));
+          } else if (response.status === 401) {
+            showAlert(payload.message || "Invalid email or password.");
+          } else if (response.status === 503) {
+            showAlert(
+              payload.message ||
+                "Database connection is currently unavailable. Please verify DATABASE_URL.",
+            );
+          } else {
+            showAlert(payload.message || "Unable to sign in. Please check your credentials.");
+          }
+        } catch {
+          showAlert("Network error while contacting the server. Please try again.");
+        } finally {
+          submitBtn.disabled = false;
+          submitBtn.textContent = originalText;
+        }
+      });
+    </script>
+  </body>
+</html>
