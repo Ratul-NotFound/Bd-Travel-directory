@@ -25,8 +25,18 @@ function makeSampleEntries(): DirectoryIndexEntry[] {
         luxury: { min: 8500, max: 18000 },
       },
       routes: [
-        { mode: "train", easiest: true, durationMin: { min: 360, max: 420 }, fareBdt: { min: 320, max: 1100 } },
-        { mode: "air", easiest: false, durationMin: { min: 55, max: 60 }, fareBdt: { min: 4500, max: 9000 } },
+        {
+          mode: "train",
+          easiest: true,
+          durationMin: { min: 360, max: 420 },
+          fareBdt: { min: 320, max: 1100 },
+        },
+        {
+          mode: "air",
+          easiest: false,
+          durationMin: { min: 55, max: 60 },
+          fareBdt: { min: 4500, max: 9000 },
+        },
       ],
       counts: { places: 6, foods: 4, restaurants: 6, stays: 4 },
       heroUrl: "/images/photos/sylhet.webp",
@@ -48,7 +58,12 @@ function makeSampleEntries(): DirectoryIndexEntry[] {
         luxury: { min: 10000, max: 24000 },
       },
       routes: [
-        { mode: "bus", easiest: true, durationMin: { min: 480, max: 600 }, fareBdt: { min: 900, max: 2000 } },
+        {
+          mode: "bus",
+          easiest: true,
+          durationMin: { min: 480, max: 600 },
+          fareBdt: { min: 900, max: 2000 },
+        },
       ],
       counts: { places: 6, foods: 4, restaurants: 5, stays: 4 },
       heroUrl: "/images/photos/bandarban.webp",
@@ -70,7 +85,12 @@ function makeSampleEntries(): DirectoryIndexEntry[] {
         luxury: { min: 4500, max: 8500 },
       },
       routes: [
-        { mode: "bus", easiest: true, durationMin: { min: 60, max: 95 }, fareBdt: { min: 60, max: 120 } },
+        {
+          mode: "bus",
+          easiest: true,
+          durationMin: { min: 60, max: 95 },
+          fareBdt: { min: 60, max: 120 },
+        },
       ],
       counts: { places: 5, foods: 3, restaurants: 5, stays: 3 },
       heroUrl: "/images/photos/narayanganj-hero.webp",
@@ -81,7 +101,7 @@ function makeSampleEntries(): DirectoryIndexEntry[] {
 
 describe("intelligence engine", () => {
   it("normalizes Banglish and colonial district spellings cleanly", () => {
-    expect(normalizeBanglishQuery("Chittagong")) .toContain("chattogram");
+    expect(normalizeBanglishQuery("Chittagong")).toContain("chattogram");
     expect(normalizeBanglishQuery("Comilla rasmalai")).toContain("cumilla");
     expect(normalizeBanglishQuery("Jessore flower")).toContain("jashore");
     expect(normalizeBanglishQuery("Bogra doi")).toContain("bogura");

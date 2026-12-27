@@ -304,11 +304,50 @@ test.describe("64 Places Phase 1 MVP Release Gate", () => {
   const a11yRoutes = [
     "/en/",
     "/bn/",
+    "/en/discover/",
+    "/en/plan/",
     "/en/districts/sylhet/",
     "/bn/districts/sylhet/",
     "/en/bangladesh-essentials/",
     "/en/search/",
   ];
+
+  test("smart discovery engine (/en/discover/) filters by Banglish, permit-free, and travel style with zero errors", async ({
+    page,
+  }) => {
+    const { pageErrors, consoleErrors } = trackConsoleAndPageErrors(page);
+    await enforceProductionHeaders(page);
+
+    await page.goto("/en/discover/", { waitUntil: "networkidle" });
+    await page.fill("[data-discover-query]", "Chittagong");
+    await expect(page.locator('[data-discover-card="chattogram"]')).toBeVisible();
+    await expect(page.locator('[data-discover-card="dhaka"]')).toBeHidden();
+
+    await page.click("[data-discover-reset]");
+    await expect(page.locator("[data-discover-status]")).toContainText("Matched: 64 districts");
+
+    await page.check("[data-discover-permit]");
+    await expect(page.locator('[data-discover-card="bandarban"]')).toBeHidden();
+    await expect(page.locator('[data-discover-card="sylhet"]')).toBeVisible();
+
+    expect(pageErrors).toEqual([]);
+    expect(consoleErrors).toEqual([]);
+  });
+
+  test("/en/plan/ calculates itemized trip cost dynamically when adding a flagship district", async ({
+    page,
+  }) => {
+    const { pageErrors, consoleErrors } = trackConsoleAndPageErrors(page);
+    await enforceProductionHeaders(page);
+
+    await page.goto("/en/plan/", { waitUntil: "networkidle" });
+    await page.click('[data-quick-add="sylhet"]');
+    await expect(page.locator("[data-cost-calculator]")).toBeVisible();
+    await expect(page.locator("[data-calc-out-total]")).toContainText("৳");
+
+    expect(pageErrors).toEqual([]);
+    expect(consoleErrors).toEqual([]);
+  });
 
   for (const routePath of a11yRoutes) {
     test(`axe-core reports 0 critical or serious violations on ${routePath}`, async ({ page }) => {

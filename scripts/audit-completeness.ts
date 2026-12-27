@@ -49,7 +49,12 @@ function collectTextValues(input: unknown, out: string[] = []): string[] {
   return out;
 }
 
-function isSyntheticOffset(lat: number, lng: number, centerLat?: number, centerLng?: number): boolean {
+function isSyntheticOffset(
+  lat: number,
+  lng: number,
+  centerLat?: number,
+  centerLng?: number,
+): boolean {
   if (centerLat === undefined || centerLng === undefined) {
     return false;
   }
@@ -121,7 +126,9 @@ export function scoreDistrictBundle(
   );
   if (syntheticPlaces.length === 0 && bundle.places.length > 0) p2 += 3;
   else if (syntheticPlaces.length > 0) {
-    gaps.push(`Places with synthetic coordinate offsets: ${syntheticPlaces.map((p) => p.slug).join(", ")}`);
+    gaps.push(
+      `Places with synthetic coordinate offsets: ${syntheticPlaces.map((p) => p.slug).join(", ")}`,
+    );
   }
   pillarScores.places = p2;
 
@@ -239,12 +246,14 @@ export function scoreDistrictBundle(
   };
 }
 
-export async function auditSeedDirectory(options: {
-  seedDir?: string;
-  district?: string;
-  division?: string;
-  minScore?: number;
-} = {}): Promise<DistrictAuditResult[]> {
+export async function auditSeedDirectory(
+  options: {
+    seedDir?: string;
+    district?: string;
+    division?: string;
+    minScore?: number;
+  } = {},
+): Promise<DistrictAuditResult[]> {
   const seedDir = options.seedDir ?? DEFAULT_SEED_DIR;
   const files = (await readdir(seedDir)).filter((f) => f.endsWith(".json")).sort();
   const results: DistrictAuditResult[] = [];

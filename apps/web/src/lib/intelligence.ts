@@ -138,13 +138,19 @@ export function buildDirectoryIndexEntry(bundle: DistrictBundle): DirectoryIndex
   const tagSet = new Set<string>(district.directoryTags ?? []);
   for (const pl of bundle.places) {
     if (pl.category === "beach" || pl.category === "island") tagSet.add(pl.category);
-    if (pl.category === "hill" || pl.category === "haor" || pl.category === "heritage" || pl.category === "nature") {
+    if (
+      pl.category === "hill" ||
+      pl.category === "haor" ||
+      pl.category === "heritage" ||
+      pl.category === "nature"
+    ) {
       tagSet.add(pl.category);
     }
   }
   if (bundle.foods.length > 0) tagSet.add("food");
   if (bundle.products.length > 0) tagSet.add("craft");
-  if (district.distanceFromDhakaKm > 0 && district.distanceFromDhakaKm <= 120) tagSet.add("day-trip");
+  if (district.distanceFromDhakaKm > 0 && district.distanceFromDhakaKm <= 120)
+    tagSet.add("day-trip");
 
   const aliasSet = new Set<string>([
     district.slug,
@@ -167,7 +173,8 @@ export function buildDirectoryIndexEntry(bundle: DistrictBundle): DirectoryIndex
     tags: Array.from(tagSet).sort(),
     permitRequired: Boolean(district.foreignVisitorInfo?.permitRequired),
     dailyBudgetBdt:
-      district.dailyBudgetBdt ?? deriveDefaultDailyBudget(district.distanceFromDhakaKm, district.tier),
+      district.dailyBudgetBdt ??
+      deriveDefaultDailyBudget(district.distanceFromDhakaKm, district.tier),
     routes: bundle.routes.map((r) => ({
       mode: r.summaryMode,
       easiest: r.easiestBadge,
@@ -180,7 +187,8 @@ export function buildDirectoryIndexEntry(bundle: DistrictBundle): DirectoryIndex
       restaurants: bundle.restaurants?.length ?? 0,
       stays: bundle.stays.length,
     },
-    heroUrl: district.heroMedia?.url ?? bundle.places[0]?.media[0]?.url ?? "/images/photos/dhaka.webp",
+    heroUrl:
+      district.heroMedia?.url ?? bundle.places[0]?.media[0]?.url ?? "/images/photos/dhaka.webp",
     aliases: Array.from(aliasSet).slice(0, 14),
   };
 }
@@ -225,7 +233,8 @@ export function recommendDistricts(
     }
 
     if (queryTerms.length > 0) {
-      const haystack = `${entry.slug} ${entry.name.en} ${entry.name.bn} ${entry.tagline.en} ${entry.tagline.bn} ${entry.aliases.join(" ")}`.toLowerCase();
+      const haystack =
+        `${entry.slug} ${entry.name.en} ${entry.name.bn} ${entry.tagline.en} ${entry.tagline.bn} ${entry.aliases.join(" ")}`.toLowerCase();
       const anyMatch = queryTerms.some((term) => haystack.includes(term));
       if (!anyMatch) continue;
     }

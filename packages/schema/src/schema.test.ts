@@ -688,10 +688,19 @@ describe("@64places/schema validators", () => {
       routes: [
         makeValidRoute({
           fareClasses: [
-            { className: { en: "Shovon Chair", bn: "শোভন চেয়ার" }, fareBdt: { min: 320, max: 375 } },
-            { className: { en: "Snigdha (AC)", bn: "স্নিগ্ধা (এসি)" }, fareBdt: { min: 610, max: 730 } },
+            {
+              className: { en: "Shovon Chair", bn: "শোভন চেয়ার" },
+              fareBdt: { min: 320, max: 375 },
+            },
+            {
+              className: { en: "Snigdha (AC)", bn: "স্নিগ্ধা (এসি)" },
+              fareBdt: { min: 610, max: 730 },
+            },
           ],
-          departureWindow: { en: "06:30, 11:15, 15:20, 21:50", bn: "সকাল ৬:৩০, ১১:১৫, বিকাল ৩:২০, রাত ৯:৫০" },
+          departureWindow: {
+            en: "06:30, 11:15, 15:20, 21:50",
+            bn: "সকাল ৬:৩০, ১১:১৫, বিকাল ৩:২০, রাত ৯:৫০",
+          },
           localLastMile: {
             en: "Take shared CNG from Sylhet Railway Station to Bandarbazar (BDT 20–30).",
             bn: "সিলেট রেলস্টেশন থেকে বন্দরবাজার সিএনজি ভাড়া ২০–৩০ টাকা।",

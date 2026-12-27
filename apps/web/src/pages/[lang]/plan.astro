@@ -77,6 +77,15 @@ const copy = isBangla
       capNotice: "একটি পরিকল্পনায় সর্বোচ্চ ১২টি জেলা রাখা যায়।",
       loadedFromShare: "শেয়ার করা লিংক থেকে ভ্রমণ পরিকল্পনাটি খোলা হয়েছে এবং আপনার ব্রাউজারে সংরক্ষিত হয়েছে।",
       permitBadge: "পারমিট আবশ্যক",
+      calcHeading: "ভ্রমণ ব্যয় ক্যালকুলেটর (লাইভ BDT ও FX)",
+      calcTravelers: "ভ্রমণকারী",
+      calcDays: "প্রতি জেলায় দিন",
+      calcTier: "থাকার মান",
+      calcMode: "যাতায়াতের ধরন",
+      calcTransport: "যাওয়া-আসা যাতায়াত",
+      calcStay: "হোটেল ও থাকা",
+      calcFoodLocal: "খাবার ও স্থানীয় যানবাহন",
+      calcTotal: "সম্ভাব্য মোট খরচ",
     }
   : {
       title: `Trip Planner & Saved Bangladesh Itinerary | ${BRAND_NAME}`,
@@ -112,6 +121,15 @@ const copy = isBangla
       capNotice: "Trip plans support up to 12 saved districts.",
       loadedFromShare: "Loaded from a shared link and synced to your browser.",
       permitBadge: "Permit Required",
+      calcHeading: "Live Trip Cost Calculator",
+      calcTravelers: "Travelers",
+      calcDays: "Days / Zilla",
+      calcTier: "Stay Tier",
+      calcMode: "Route Mode",
+      calcTransport: "Round-Trip Transport",
+      calcStay: "Hotels & Stays",
+      calcFoodLocal: "Food & Local Transport",
+      calcTotal: "Estimated Group Total",
     };
 ---
 
@@ -197,6 +215,91 @@ const copy = isBangla
           {copy.permitLink}
         </Button>
       </div>
+
+      <!-- Intelligent Trip Cost Calculator -->
+      <section
+        data-cost-calculator
+        hidden
+        aria-label={copy.calcHeading}
+        class="flex flex-col gap-4 rounded-lg border border-border-subtle bg-card p-5 shadow-card sm:p-6"
+      >
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h2 class="m-0 text-lg font-bold text-ink">{copy.calcHeading}</h2>
+          <span data-fx-badge class="text-xs font-semibold text-river" hidden></span>
+        </div>
+
+        <div class="grid gap-3 sm:grid-cols-4">
+          <div class="flex flex-col gap-1">
+            <label for="calc-travelers" class="text-xs font-bold text-ink-muted">{copy.calcTravelers}</label>
+            <input
+              id="calc-travelers"
+              data-calc-travelers
+              type="number"
+              min="1"
+              max="20"
+              value="2"
+              class="min-h-[42px] rounded-md border border-border-strong bg-surface-muted px-3 text-sm font-semibold text-ink"
+            />
+          </div>
+          <div class="flex flex-col gap-1">
+            <label for="calc-days" class="text-xs font-bold text-ink-muted">{copy.calcDays}</label>
+            <input
+              id="calc-days"
+              data-calc-days
+              type="number"
+              min="1"
+              max="14"
+              value="2"
+              class="min-h-[42px] rounded-md border border-border-strong bg-surface-muted px-3 text-sm font-semibold text-ink"
+            />
+          </div>
+          <div class="flex flex-col gap-1">
+            <label for="calc-tier" class="text-xs font-bold text-ink-muted">{copy.calcTier}</label>
+            <select
+              id="calc-tier"
+              data-calc-tier
+              class="min-h-[42px] rounded-md border border-border-strong bg-card px-3 text-sm font-semibold text-ink"
+            >
+              <option value="budget">{isBangla ? "বাজেট" : "Budget"}</option>
+              <option value="mid" selected>{isBangla ? "মাঝারি" : "Mid-Range"}</option>
+              <option value="luxury">{isBangla ? "বিলাসবহুল" : "Luxury"}</option>
+            </select>
+          </div>
+          <div class="flex flex-col gap-1">
+            <label for="calc-mode" class="text-xs font-bold text-ink-muted">{copy.calcMode}</label>
+            <select
+              id="calc-mode"
+              data-calc-mode
+              class="min-h-[42px] rounded-md border border-border-strong bg-card px-3 text-sm font-semibold text-ink"
+            >
+              <option value="">{isBangla ? "সবচেয়ে সহজ পথ" : "Easiest (Auto)"}</option>
+              <option value="bus">{isBangla ? "বাস" : "Bus"}</option>
+              <option value="train">{isBangla ? "ট্রেন" : "Train"}</option>
+              <option value="launch">{isBangla ? "লঞ্চ" : "Launch"}</option>
+              <option value="air">{isBangla ? "বিমান" : "Air"}</option>
+            </select>
+          </div>
+        </div>
+
+        <dl class="m-0 grid gap-3 border-t border-border-subtle pt-4 sm:grid-cols-4">
+          <div>
+            <dt class="text-xs font-semibold text-ink-muted">{copy.calcTransport}</dt>
+            <dd data-calc-out-transport class="m-0 mt-0.5 text-sm font-bold text-ink">—</dd>
+          </div>
+          <div>
+            <dt class="text-xs font-semibold text-ink-muted">{copy.calcStay}</dt>
+            <dd data-calc-out-stay class="m-0 mt-0.5 text-sm font-bold text-ink">—</dd>
+          </div>
+          <div>
+            <dt class="text-xs font-semibold text-ink-muted">{copy.calcFoodLocal}</dt>
+            <dd data-calc-out-food class="m-0 mt-0.5 text-sm font-bold text-ink">—</dd>
+          </div>
+          <div>
+            <dt class="text-xs font-semibold text-ink-muted">{copy.calcTotal}</dt>
+            <dd data-calc-out-total class="m-0 mt-0.5 text-base font-bold text-river">—</dd>
+          </div>
+        </dl>
+      </section>
 
       <!-- Controls: Add & Share -->
       <section class="flex flex-col gap-5 rounded-lg border border-border-subtle bg-card p-5 shadow-card sm:p-6">
@@ -385,6 +488,10 @@ const copy = isBangla
 
 <script>
   import {
+    estimateTripBudget,
+    type DirectoryIndexEntry,
+  } from "../../lib/intelligence.js";
+  import {
     DEFAULT_MAX_TRIP_ITEMS,
     SAVED_TRIP_STORAGE_KEY,
     parseSavedTrip,
@@ -436,6 +543,61 @@ const copy = isBangla
       const slug = el.dataset.tripCard;
       if (slug) cardBySlug.set(slug, el);
     }
+
+    const calcSection = root.querySelector<HTMLElement>("[data-cost-calculator]");
+    const travelersInput = root.querySelector<HTMLInputElement>("[data-calc-travelers]");
+    const daysInput = root.querySelector<HTMLInputElement>("[data-calc-days]");
+    const tierSelect = root.querySelector<HTMLSelectElement>("[data-calc-tier]");
+    const modeSelect = root.querySelector<HTMLSelectElement>("[data-calc-mode]");
+    const fxBadgeEl = root.querySelector<HTMLElement>("[data-fx-badge]");
+    const outTransportEl = root.querySelector<HTMLElement>("[data-calc-out-transport]");
+    const outStayEl = root.querySelector<HTMLElement>("[data-calc-out-stay]");
+    const outFoodEl = root.querySelector<HTMLElement>("[data-calc-out-food]");
+    const outTotalEl = root.querySelector<HTMLElement>("[data-calc-out-total]");
+
+    let indexBySlug = new Map<string, DirectoryIndexEntry>();
+    let liveFxRates: { USD: number; EUR: number; GBP: number } | undefined;
+
+    const formatBdtRange = (min: number, max: number): string =>
+      `৳${fmt(Math.round(min), lang)}–৳${fmt(Math.round(max), lang)}`;
+
+    const renderCostCalculator = () => {
+      if (!calcSection) return;
+      if (savedSlugs.length === 0 || indexBySlug.size === 0) {
+        calcSection.hidden = true;
+        return;
+      }
+      calcSection.hidden = false;
+      const travelers = Math.max(1, Number(travelersInput?.value ?? "2") || 2);
+      const days = Math.max(1, Number(daysInput?.value ?? "2") || 2);
+      const stayTier = (tierSelect?.value || "mid") as "budget" | "mid" | "luxury";
+      const routeMode = modeSelect?.value || undefined;
+
+      let trMin = 0, trMax = 0, stMin = 0, stMax = 0, fdMin = 0, fdMax = 0;
+      for (const slug of savedSlugs) {
+        const entry = indexBySlug.get(slug);
+        if (!entry) continue;
+        const c = estimateTripBudget(entry, { days, travelers, stayTier, routeMode, fxRates: liveFxRates });
+        trMin += c.transportBdt.min;
+        trMax += c.transportBdt.max;
+        stMin += c.stayBdt.min;
+        stMax += c.stayBdt.max;
+        fdMin += c.foodAndLocalBdt.min;
+        fdMax += c.foodAndLocalBdt.max;
+      }
+      const totMin = trMin + stMin + fdMin;
+      const totMax = trMax + stMax + fdMax;
+
+      if (outTransportEl) outTransportEl.textContent = formatBdtRange(trMin, trMax);
+      if (outStayEl) outStayEl.textContent = formatBdtRange(stMin, stMax);
+      if (outFoodEl) outFoodEl.textContent = formatBdtRange(fdMin, fdMax);
+      if (outTotalEl) {
+        const bdtText = formatBdtRange(totMin, totMax);
+        outTotalEl.textContent = liveFxRates
+          ? `${bdtText} (~$${fmt(Math.round(totMin * liveFxRates.USD), lang)}–$${fmt(Math.round(totMax * liveFxRates.USD), lang)})`
+          : bdtText;
+      }
+    };
 
     const showStatus = (msg: string) => {
       if (!statusEl) return;
@@ -518,6 +680,7 @@ const copy = isBangla
         const slug = btn.dataset.quickAdd ?? "";
         btn.setAttribute("aria-pressed", savedSet.has(slug) ? "true" : "false");
       }
+      renderCostCalculator();
     };
 
     const addSlug = (slug: string) => {
@@ -582,5 +745,39 @@ const copy = isBangla
     });
 
     render();
+
+    [travelersInput, daysInput, tierSelect, modeSelect].forEach((el) => {
+      el?.addEventListener("input", renderCostCalculator);
+      el?.addEventListener("change", renderCostCalculator);
+    });
+
+    fetch("/data/directory-index.json", { headers: { Accept: "application/json" } })
+      .then((res) => (res.ok ? res.json() : null))
+      .then((payload: { districts?: DirectoryIndexEntry[] } | null) => {
+        if (payload?.districts && Array.isArray(payload.districts)) {
+          indexBySlug = new Map(payload.districts.map((e) => [e.slug, e]));
+          renderCostCalculator();
+        }
+      })
+      .catch(() => {});
+
+    fetch("/api/live?district=dhaka", { headers: { Accept: "application/json" } })
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data: { available?: boolean; fx?: { rates?: { USD?: number; EUR?: number; GBP?: number } } } | null) => {
+        const rates = data?.fx?.rates;
+        if (data?.available !== false && rates && typeof rates.USD === "number") {
+          liveFxRates = {
+            USD: rates.USD,
+            EUR: typeof rates.EUR === "number" ? rates.EUR : rates.USD * 0.92,
+            GBP: typeof rates.GBP === "number" ? rates.GBP : rates.USD * 0.79,
+          };
+          if (fxBadgeEl) {
+            fxBadgeEl.textContent = `1 USD ≈ ৳${fmt(Math.round(1 / rates.USD), lang)}`;
+            fxBadgeEl.hidden = false;
+          }
+          renderCostCalculator();
+        }
+      })
+      .catch(() => {});
   }
 </script>

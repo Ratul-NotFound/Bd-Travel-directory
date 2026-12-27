@@ -1,0 +1,433 @@
+---
+import { BRAND_NAME, SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
+import Badge from "../../components/ui/Badge.astro";
+import Breadcrumb from "../../components/ui/Breadcrumb.astro";
+import Card from "../../components/ui/Card.astro";
+import { DIVISION_CODES, DIVISION_META } from "../../data/bangladesh-map-paths.js";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { getContentSource } from "../../lib/content/index.js";
+import { isSupportedLocale, localizedPath, pickText } from "../../lib/i18n.js";
+import { buildDirectoryIndexEntry } from "../../lib/intelligence.js";
+import { formatLocaleNumber } from "../../lib/labels.js";
+import { formatFareRange, formatMonthsLabel } from "../../lib/routes.js";
+
+export function getStaticPaths() {
+  return SUPPORTED_LOCALES.map((lang) => ({ params: { lang } }));
+}
+
+const langParam = Astro.params.lang ?? "en";
+const lang: SupportedLocale = isSupportedLocale(langParam) ? langParam : "en";
+const isBangla = lang === "bn";
+
+const source = getContentSource();
+const districts = await source.listDistricts();
+const bundles = await Promise.all(districts.map((d) => source.getDistrictBundle(d.slug)));
+const entries = bundles
+  .filter((b): b is NonNullable<typeof b> => b !== null)
+  .map((b) => buildDirectoryIndexEntry(b));
+const entryBySlug = new Map(entries.map((e) => [e.slug, e]));
+
+const months = isBangla
+  ? ["সব মাস", "জানুয়ারি", "ফেব্রুয়ারি", "মার্চ", "এপ্রিল", "মে", "জুন", "জুলাই", "আগস্ট", "সেপ্টেম্বর", "অক্টোবর", "নভেম্বর", "ডিসেম্বর"]
+  : ["Any Month", "January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+
+const tagFilters = [
+  { id: "nature", en: "Nature", bn: "প্রকৃতি" },
+  { id: "heritage", en: "Heritage", bn: "ঐতিহ্য" },
+  { id: "hill", en: "Hills", bn: "পাহাড়" },
+  { id: "beach", en: "Beach", bn: "সৈকত" },
+  { id: "haor", en: "Haor", bn: "হাওর" },
+  { id: "island", en: "Island", bn: "দ্বীপ" },
+  { id: "food", en: "Food Tour", bn: "খাবার" },
+  { id: "day-trip", en: "Day Trip", bn: "একদিনের ভ্রমণ" },
+] as const;
+
+const copy = isBangla
+  ? {
+      title: `স্মার্ট ভ্রমণ অনুসন্ধান — কোথায় যাবেন | ${BRAND_NAME}`,
+      description: "মাস, বাজেট, যাতায়াতের সময় ও পছন্দ অনুযায়ী ৬৪ জেলার সেরা ভ্রমণ গন্তব্য খুঁজে নিন।",
+      eyebrow: "স্মার্ট ভ্রমণ সুপারিশ",
+      heading: "আপনার জন্য উপযুক্ত জেলা খুঁজে নিন",
+      lead: "ভ্রমণের মাস, ঢাকা থেকে সময়, দৈনিক বাজেট, বাংলিশ বা বাংলা নাম এবং পছন্দ অনুযায়ী ৬৪ জেলার তাৎক্ষণিক র‍্যাংকিং দেখুন।",
+      queryLabel: "গন্তব্য বা খাবার খুঁজুন (বাংলিশ ও বাংলা সমর্থিত)",
+      queryPlaceholder: "যেমন: Chittagong, কুমিল্লা রসমালাই, ilish, হাওর...",
+      monthLabel: "ভ্রমণের মাস",
+      hoursLabel: "ঢাকা থেকে সর্বোচ্চ সময়",
+      budgetLabel: "সর্বোচ্চ দৈনিক বাজেট",
+      divLabel: "বিভাগ",
+      permitFreeLabel: "শুধুমাত্র পারমিট-মুক্ত জেলা",
+      surfaceOnlyLabel: "শুধু সড়ক/রেল (বিমান বাদে)",
+      styleLabel: "ভ্রমণের ধরন",
+      resetLabel: "সব ফিল্টার মুছুন",
+      showingPrefix: "মিলছে:",
+      ofSuffix: "টি জেলা",
+      openGuide: "পূর্ণাঙ্গ ডিরেক্টরি খুলুন",
+      permitTag: "পারমিট আবশ্যক",
+      budgetPrefix: "দৈনিক বাজেট",
+      distSuffix: "কিমি",
+      placesSuffix: "স্থান",
+      emptyTitle: "এই শর্তে কোনো জেলা পাওয়া যায়নি",
+      emptyBody: "সময় বা বাজেটের সীমা বাড়িয়ে অথবা কিছু ফিল্টার সরিয়ে আবার চেষ্টা করুন।",
+    }
+  : {
+      title: `Smart Destination Finder — Where Should I Go? | ${BRAND_NAME}`,
+      description: "Rank and discover all 64 Bangladesh districts by season, transit hours from Dhaka, daily budget, and travel style.",
+      eyebrow: "Intelligent Discovery Engine",
+      heading: "Where Should You Go in Bangladesh?",
+      lead: "Filter and rank all 64 zillas dynamically by best travel month, hours from Dhaka, daily budget, permit requirements, and Banglish or Bangla queries.",
+      queryLabel: "Search place, food, or Banglish spelling",
+      queryPlaceholder: "e.g., Chittagong, Comilla rasmalai, ilish, Tanguar haor...",
+      monthLabel: "Travel Month",
+      hoursLabel: "Max Travel Time from Dhaka",
+      budgetLabel: "Max Daily Budget (BDT)",
+      divLabel: "Division",
+      permitFreeLabel: "Permit-free districts only",
+      surfaceOnlyLabel: "Surface routes only (Bus / Train / Launch)",
+      styleLabel: "Travel Style",
+      resetLabel: "Reset Filters",
+      showingPrefix: "Matched:",
+      ofSuffix: "districts",
+      openGuide: "Open Full Zilla Directory",
+      permitTag: "Permit Required",
+      budgetPrefix: "Budget/day from",
+      distSuffix: "km",
+      placesSuffix: "places",
+      emptyTitle: "No zillas match this filter combination",
+      emptyBody: "Increase your transit window or daily budget, or clear one of the style tags.",
+    };
+---
+
+<BaseLayout
+  title={copy.title}
+  description={copy.description}
+  lang={lang}
+  alternatePaths={{ en: "/en/discover", bn: "/bn/discover" }}
+  canonicalPath={`/${lang}/discover`}
+>
+  <div class="flex flex-col gap-8 pb-16" data-discover-root data-lang={lang} data-showing={copy.showingPrefix} data-suffix={copy.ofSuffix}>
+    <header class="hub-hero border-b border-border-subtle">
+      <div class="mx-auto flex max-w-6xl flex-col gap-4 px-4 py-8 sm:px-6 sm:py-10">
+        <Breadcrumb
+          lang={lang}
+          items={[
+            { label: isBangla ? "হোম" : "Home", href: localizedPath(lang, "/") },
+            { label: isBangla ? "কোথায় যাবেন" : "Discover" },
+          ]}
+        />
+        <Badge variant="paddy" class="w-fit">{copy.eyebrow}</Badge>
+        <h1 class="type-display m-0 font-bold text-ink">{copy.heading}</h1>
+        <p class="m-0 max-w-3xl text-base text-ink-secondary sm:text-lg">{copy.lead}</p>
+      </div>
+    </header>
+
+    <div class="mx-auto flex w-full max-w-6xl flex-col gap-6 px-4 sm:px-6">
+      <section class="flex flex-col gap-4 rounded-xl border border-border-subtle bg-card p-5 shadow-card">
+        <div class="grid gap-4 md:grid-cols-2 lg:grid-cols-5">
+          <div class="flex flex-col gap-1.5 lg:col-span-2">
+            <label for="discover-query" class="text-xs font-bold uppercase tracking-wide text-ink-muted">
+              {copy.queryLabel}
+            </label>
+            <input
+              id="discover-query"
+              data-discover-query
+              type="search"
+              placeholder={copy.queryPlaceholder}
+              class="min-h-[44px] w-full rounded-md border border-border-strong bg-surface-muted px-3 text-sm text-ink"
+            />
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <label for="discover-month" class="text-xs font-bold uppercase tracking-wide text-ink-muted">
+              {copy.monthLabel}
+            </label>
+            <select
+              id="discover-month"
+              data-discover-month
+              class="min-h-[44px] rounded-md border border-border-strong bg-card px-3 text-sm text-ink"
+            >
+              {months.map((m, idx) => <option value={idx}>{m}</option>)}
+            </select>
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <label for="discover-hours" class="text-xs font-bold uppercase tracking-wide text-ink-muted">
+              {copy.hoursLabel}
+            </label>
+            <select
+              id="discover-hours"
+              data-discover-hours
+              class="min-h-[44px] rounded-md border border-border-strong bg-card px-3 text-sm text-ink"
+            >
+              <option value="0">{isBangla ? "যেকোনো সময়" : "Any duration"}</option>
+              <option value="3">{isBangla ? "৩ ঘণ্টা (একদিনের ভ্রমণ)" : "<= 3 hrs (Day trip)"}</option>
+              <option value="6">{isBangla ? "৬ ঘণ্টা (উইকএন্ড)" : "<= 6 hrs (Weekend)"}</option>
+              <option value="9">{isBangla ? "৯ ঘণ্টা পর্যন্ত" : "<= 9 hrs"}</option>
+            </select>
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <label for="discover-budget" class="text-xs font-bold uppercase tracking-wide text-ink-muted">
+              {copy.budgetLabel}
+            </label>
+            <select
+              id="discover-budget"
+              data-discover-budget
+              class="min-h-[44px] rounded-md border border-border-strong bg-card px-3 text-sm text-ink"
+            >
+              <option value="0">{isBangla ? "যেকোনো বাজেট" : "Any budget"}</option>
+              <option value="1500">{isBangla ? "৳১,৫০০ পর্যন্ত (বাজেট)" : "<= ৳1,500 / day"}</option>
+              <option value="2500">{isBangla ? "৳২,৫০০ পর্যন্ত (মাঝারি)" : "<= ৳2,500 / day"}</option>
+              <option value="5000">{isBangla ? "৳৫,০০০ পর্যন্ত" : "<= ৳5,000 / day"}</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-4 border-t border-border-subtle pt-3">
+          <div class="flex items-center gap-2">
+            <label for="discover-div" class="text-xs font-bold text-ink-muted">{copy.divLabel}:</label>
+            <select
+              id="discover-div"
+              data-discover-div
+              class="min-h-[38px] rounded-md border border-border-strong bg-card px-2.5 text-xs font-semibold text-ink"
+            >
+              <option value="">{isBangla ? "সকল বিভাগ" : "All 8 Divisions"}</option>
+              {DIVISION_CODES.map((c) => <option value={c}>{pickText(DIVISION_META[c].name, lang)}</option>)}
+            </select>
+          </div>
+
+          <label class="inline-flex cursor-pointer items-center gap-2 text-xs font-semibold text-ink">
+            <input type="checkbox" data-discover-permit class="h-4 w-4 accent-river" />
+            {copy.permitFreeLabel}
+          </label>
+
+          <label class="inline-flex cursor-pointer items-center gap-2 text-xs font-semibold text-ink">
+            <input type="checkbox" data-discover-surface class="h-4 w-4 accent-river" />
+            {copy.surfaceOnlyLabel}
+          </label>
+
+          <button
+            type="button"
+            data-discover-reset
+            class="ml-auto rounded-md border border-border-strong bg-card px-3 py-1.5 text-xs font-semibold text-terracotta hover:bg-terracotta-soft"
+          >
+            {copy.resetLabel}
+          </button>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="text-xs font-bold uppercase tracking-wide text-ink-muted">{copy.styleLabel}:</span>
+          {
+            tagFilters.map((tf) => (
+              <button
+                type="button"
+                data-discover-tag={tf.id}
+                aria-pressed="false"
+                class="rounded-full border border-border-strong bg-card px-3 py-1 text-xs font-semibold text-ink hover:bg-surface-muted"
+              >
+                {isBangla ? tf.bn : tf.en}
+              </button>
+            ))
+          }
+        </div>
+      </section>
+
+      <p data-discover-status aria-live="polite" class="m-0 text-sm font-bold text-river">
+        {copy.showingPrefix} {formatLocaleNumber(entries.length, lang)} {copy.ofSuffix}
+      </p>
+
+      <div data-discover-empty hidden class="rounded-lg border border-border-subtle bg-card p-8 text-center">
+        <h2 class="m-0 text-lg font-bold text-ink">{copy.emptyTitle}</h2>
+        <p class="m-0 mt-1 text-sm text-ink-secondary">{copy.emptyBody}</p>
+      </div>
+
+      <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3" data-discover-grid>
+        {
+          districts.map((d) => {
+            const entry = entryBySlug.get(d.slug);
+            const divMeta = DIVISION_META[d.division];
+            const name = pickText(d.name, lang);
+            const best = d.bestMonths ? formatMonthsLabel(d.bestMonths, lang) : "";
+            return (
+              <div data-discover-card={d.slug} class="flex">
+                <Card padding="md" class="flex-1">
+                  <div class="flex flex-wrap items-center gap-2">
+                    <Badge variant={divMeta.badgeVariant}>{pickText(divMeta.name, lang)}</Badge>
+                    <Badge variant={d.tier === "flagship" ? "paddy" : "neutral"}>
+                      {d.tier === "flagship" ? (isBangla ? "ফ্ল্যাগশিপ" : "Flagship") : (isBangla ? "ডিরেক্টরি" : "Directory")}
+                    </Badge>
+                    {entry?.permitRequired && <Badge variant="terracotta">{copy.permitTag}</Badge>}
+                  </div>
+                  <div class="flex items-baseline justify-between gap-2">
+                    <h2 class="m-0 text-xl font-bold text-ink">
+                      <a href={localizedPath(lang, `/districts/${d.slug}`)} class="text-ink no-underline hover:text-river">
+                        {name}
+                      </a>
+                    </h2>
+                    <span class="type-caption shrink-0 font-semibold text-ink-muted">
+                      {formatLocaleNumber(d.distanceFromDhakaKm, lang)} {copy.distSuffix}
+                    </span>
+                  </div>
+                  {d.tagline && (
+                    <p class="m-0 line-clamp-2 text-sm text-ink-secondary">{pickText(d.tagline, lang)}</p>
+                  )}
+                  {entry && (
+                    <div class="flex flex-wrap items-center gap-2 text-xs text-ink-muted">
+                      <span class="font-semibold text-river">
+                        {copy.budgetPrefix}: {formatFareRange(entry.dailyBudgetBdt.budget, lang)}
+                      </span>
+                      <span>· {formatLocaleNumber(entry.counts.places, lang)} {copy.placesSuffix}</span>
+                    </div>
+                  )}
+                  {best && <p class="type-caption m-0 text-ink-muted">{best}</p>}
+                  <div slot="footer" class="flex items-center justify-between gap-2">
+                    <a
+                      href={localizedPath(lang, `/districts/${d.slug}`)}
+                      class="text-sm font-semibold text-river no-underline hover:underline"
+                    >
+                      {copy.openGuide} →
+                    </a>
+                  </div>
+                </Card>
+              </div>
+            );
+          })
+        }
+      </div>
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .hub-hero {
+    background-color: color-mix(in srgb, var(--bg-card) 68%, var(--bg-app));
+  }
+</style>
+
+<script>
+  import type { Division } from "@64places/schema";
+  import { recommendDistricts, type DirectoryIndexEntry } from "../../lib/intelligence.js";
+
+  const BANGLA_DIGITS = ["০", "১", "২", "৩", "৪", "৫", "৬", "৭", "৮", "৯"];
+  const fmt = (val: number, lang: "en" | "bn"): string => {
+    const str = val.toLocaleString("en-US");
+    return lang === "bn" ? str.replace(/\d/g, (d) => BANGLA_DIGITS[Number(d)] ?? d) : str;
+  };
+
+  const root = document.querySelector<HTMLElement>("[data-discover-root]");
+  if (root) {
+    const lang = root.dataset.lang === "bn" ? "bn" : "en";
+    const showingPrefix = root.dataset.showing ?? "Matched:";
+    const suffix = root.dataset.suffix ?? "districts";
+
+    const queryInput = root.querySelector<HTMLInputElement>("[data-discover-query]");
+    const monthSelect = root.querySelector<HTMLSelectElement>("[data-discover-month]");
+    const hoursSelect = root.querySelector<HTMLSelectElement>("[data-discover-hours]");
+    const budgetSelect = root.querySelector<HTMLSelectElement>("[data-discover-budget]");
+    const divSelect = root.querySelector<HTMLSelectElement>("[data-discover-div]");
+    const permitCheck = root.querySelector<HTMLInputElement>("[data-discover-permit]");
+    const surfaceCheck = root.querySelector<HTMLInputElement>("[data-discover-surface]");
+    const resetBtn = root.querySelector<HTMLButtonElement>("[data-discover-reset]");
+    const statusEl = root.querySelector<HTMLElement>("[data-discover-status]");
+    const emptyEl = root.querySelector<HTMLElement>("[data-discover-empty]");
+    const grid = root.querySelector<HTMLElement>("[data-discover-grid]");
+    const tagBtns = Array.from(root.querySelectorAll<HTMLButtonElement>("[data-discover-tag]"));
+
+    const cardMap = new Map<string, HTMLElement>();
+    for (const el of Array.from(root.querySelectorAll<HTMLElement>("[data-discover-card]"))) {
+      const slug = el.dataset.discoverCard;
+      if (slug) cardMap.set(slug, el);
+    }
+
+    let indexEntries: DirectoryIndexEntry[] = [];
+    const activeTags = new Set<string>();
+
+    const applyFilters = () => {
+      if (indexEntries.length === 0) return;
+      const month = Number(monthSelect?.value ?? "0") || undefined;
+      const maxHours = Number(hoursSelect?.value ?? "0") || undefined;
+      const maxDailyBudgetBdt = Number(budgetSelect?.value ?? "0") || undefined;
+      const division = (divSelect?.value || undefined) as Division | undefined;
+      const permitFreeOnly = Boolean(permitCheck?.checked);
+      const surfaceOnly = Boolean(surfaceCheck?.checked);
+      const query = queryInput?.value.trim() || undefined;
+
+      const ranked = recommendDistricts(indexEntries, {
+        month,
+        maxHours,
+        surfaceOnly,
+        maxDailyBudgetBdt,
+        division,
+        permitFreeOnly,
+        tags: activeTags.size > 0 ? Array.from(activeTags) : undefined,
+        query,
+      });
+
+      const visibleSlugs = new Set(ranked.map((r) => r.entry.slug));
+      for (const [slug, card] of cardMap.entries()) {
+        card.hidden = !visibleSlugs.has(slug);
+      }
+      if (grid) {
+        for (const r of ranked) {
+          const card = cardMap.get(r.entry.slug);
+          if (card) grid.appendChild(card);
+        }
+      }
+      if (statusEl) {
+        statusEl.textContent = `${showingPrefix} ${fmt(ranked.length, lang)} ${suffix}`;
+      }
+      if (emptyEl) {
+        emptyEl.hidden = ranked.length > 0;
+      }
+    };
+
+    tagBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const tag = btn.dataset.discoverTag ?? "";
+        if (!tag) return;
+        if (activeTags.has(tag)) {
+          activeTags.delete(tag);
+          btn.setAttribute("aria-pressed", "false");
+          btn.className = "rounded-full border border-border-strong bg-card px-3 py-1 text-xs font-semibold text-ink hover:bg-surface-muted";
+        } else {
+          activeTags.add(tag);
+          btn.setAttribute("aria-pressed", "true");
+          btn.className = "rounded-full border border-river bg-river px-3 py-1 text-xs font-semibold text-white";
+        }
+        applyFilters();
+      });
+    });
+
+    [queryInput, monthSelect, hoursSelect, budgetSelect, divSelect, permitCheck, surfaceCheck].forEach((el) => {
+      el?.addEventListener("input", applyFilters);
+      el?.addEventListener("change", applyFilters);
+    });
+
+    resetBtn?.addEventListener("click", () => {
+      if (queryInput) queryInput.value = "";
+      if (monthSelect) monthSelect.value = "0";
+      if (hoursSelect) hoursSelect.value = "0";
+      if (budgetSelect) budgetSelect.value = "0";
+      if (divSelect) divSelect.value = "";
+      if (permitCheck) permitCheck.checked = false;
+      if (surfaceCheck) surfaceCheck.checked = false;
+      activeTags.clear();
+      tagBtns.forEach((btn) => {
+        btn.setAttribute("aria-pressed", "false");
+        btn.className = "rounded-full border border-border-strong bg-card px-3 py-1 text-xs font-semibold text-ink hover:bg-surface-muted";
+      });
+      applyFilters();
+    });
+
+    fetch("/data/directory-index.json", { headers: { Accept: "application/json" } })
+      .then((res) => (res.ok ? res.json() : null))
+      .then((payload: { districts?: DirectoryIndexEntry[] } | null) => {
+        if (payload?.districts && Array.isArray(payload.districts)) {
+          indexEntries = payload.districts;
+          applyFilters();
+        }
+      })
+      .catch(() => {
+        // Static pre-rendered cards remain visible cleanly when offline without index cache.
+      });
+  }
+</script>
