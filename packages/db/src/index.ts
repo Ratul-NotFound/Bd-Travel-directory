@@ -160,4 +160,14 @@ export {
   type WriteAuditLogInput,
 } from "./repos/admin-ops.js";
 
+export {
+  CRON_TRIGGER_SOURCES,
+  runLifecycleSweep,
+  type CronTriggerSource,
+  type LifecycleNotificationEvent,
+  type LifecycleNotifier,
+  type LifecycleSweepResult,
+  type RunLifecycleSweepOptions,
+} from "./repos/autonomy.js";
+
 export { seedDatabase, type SeedDatabaseOptions, type SeedDatabaseSummary } from "./seed.js";
