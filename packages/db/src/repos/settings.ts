@@ -1,0 +1,266 @@
+import {
+  BOOST_DURATION_DAYS,
+  BOOST_SLOTS,
+  DEFAULT_MONETIZATION_PUBLIC_CONFIG,
+  DISTRICT_PRICING_TIERS,
+  SLOT_MAX_CAPACITY,
+  getPackagePriceBdt,
+  type BoostDurationDays,
+  type BoostSlot,
+  type DistrictPricingTier,
+  type MonetizationPublicConfig,
+} from "@64places/config";
+import { MonetizationSettingsSchema, type MonetizationSettings } from "@64places/schema";
+import { asc } from "drizzle-orm";
+import type { DbLike } from "../client.js";
+import { monetizationSettings, pricingPackages, type PricingPackageRow } from "../schema.js";
+
+export interface SeedPricingPackage {
+  slug: string;
+  nameEn: string;
+  nameBn: string;
+  districtTier: DistrictPricingTier;
+  slot: BoostSlot;
+  durationDays: BoostDurationDays;
+  priceBdt: number;
+  maxSlotsPerDistrict: number;
+  featuresJson: string[];
+  isActive: boolean;
+}
+
+const TIER_LABELS: Record<DistrictPricingTier, { en: string; bn: string }> = {
+  tier_a: { en: "Tier A Flagship", bn: "টিয়ার এ ফ্ল্যাগশিপ" },
+  tier_b: { en: "Tier B Regional Hub", bn: "টিয়ার বি আঞ্চলিক হাব" },
+  tier_c: { en: "Tier C Emerging", bn: "টিয়ার সি উদীয়মান" },
+};
+
+const SLOT_LABELS: Record<BoostSlot, { en: string; bn: string }> = {
+  "stay-slot": { en: "Stay Boost", bn: "আবাসন বুস্ট" },
+  "food-slot": { en: "Food Boost", bn: "খাবার বুস্ট" },
+  "shop-slot": { en: "Shop Boost", bn: "দোকান বুস্ট" },
+  "hero-banner": { en: "Hero Banner", bn: "হিরো ব্যানার" },
+};
+
+const DURATION_BN: Record<BoostDurationDays, string> = {
+  30: "৩০",
+  90: "৯০",
+  180: "১৮০",
+};
+
+/**
+ * Generates the canonical package slug for a tier, slot, and duration combination.
+ */
+export function buildPackageSlug(
+  tier: DistrictPricingTier,
+  slot: BoostSlot,
+  durationDays: BoostDurationDays,
+): string {
+  return `${tier}:${slot}:${durationDays}`;
+}
+
+/**
+ * Builds the canonical 30 Tier A/B/C pricing package definitions matching `TIER_PACKAGE_MATRIX`.
+ */
+export function buildSeedPricingPackages(): SeedPricingPackage[] {
+  const packages: SeedPricingPackage[] = [];
+  for (const tier of DISTRICT_PRICING_TIERS) {
+    for (const slot of BOOST_SLOTS) {
+      for (const durationDays of BOOST_DURATION_DAYS) {
+        const priceBdt = getPackagePriceBdt(tier, slot, durationDays);
+        if (priceBdt === null) {
+          continue;
+        }
+        packages.push({
+          slug: buildPackageSlug(tier, slot, durationDays),
+          nameEn: `${TIER_LABELS[tier].en} · ${SLOT_LABELS[slot].en} (${durationDays} Days)`,
+          nameBn: `${TIER_LABELS[tier].bn} · ${SLOT_LABELS[slot].bn} (${DURATION_BN[durationDays]} দিন)`,
+          districtTier: tier,
+          slot,
+          durationDays,
+          priceBdt,
+          maxSlotsPerDistrict: SLOT_MAX_CAPACITY[slot],
+          featuresJson: [
+            "Pinned Featured Partner disclosure badge",
+            "Direct Call, WhatsApp & Google Maps CTA",
+            "Live daily impression & click tracking",
+          ],
+          isActive: true,
+        });
+      }
+    }
+  }
+  return packages;
+}
+
+function asRecord(value: unknown): Record<string, unknown> {
+  return value && typeof value === "object" && !Array.isArray(value)
+    ? (value as Record<string, unknown>)
+    : {};
+}
+
+function asString(value: unknown, fallback: string): string {
+  return typeof value === "string" ? value : fallback;
+}
+
+function asBoolean(value: unknown, fallback: boolean): boolean {
+  return typeof value === "boolean" ? value : fallback;
+}
+
+function asStringRecord(value: unknown): Record<string, string> {
+  const obj = asRecord(value);
+  const out: Record<string, string> = {};
+  for (const [k, v] of Object.entries(obj)) {
+    if (typeof v === "string") {
+      out[k] = v;
+    }
+  }
+  return out;
+}
+
+/**
+ * Extracts strictly the public-safe monetization configuration, stripping any secret or unknown keys.
+ */
+export function stripMonetizationSecrets(rawMap: Record<string, unknown>): MonetizationSettings {
+  const defaults = DEFAULT_MONETIZATION_PUBLIC_CONFIG;
+  const rawAdsense = asRecord(rawMap.adsense);
+  const rawAffiliates = asRecord(rawMap.affiliates);
+  const rawPayments = asRecord(rawMap.payments);
+  const rawSeasonal = asRecord(rawMap.seasonalSpotlight ?? rawMap.seasonal_spotlight);
+
+  const density =
+    rawAdsense.density === "minimal" ||
+    rawAdsense.density === "balanced" ||
+    rawAdsense.density === "high"
+      ? rawAdsense.density
+      : defaults.adsense.density;
+
+  const bkashType =
+    rawPayments.bkashType === "personal" ||
+    rawPayments.bkashType === "merchant" ||
+    rawPayments.bkashType === "agent"
+      ? rawPayments.bkashType
+      : defaults.payments.bkashType;
+
+  const nagadType =
+    rawPayments.nagadType === "personal" ||
+    rawPayments.nagadType === "merchant" ||
+    rawPayments.nagadType === "agent"
+      ? rawPayments.nagadType
+      : defaults.payments.nagadType;
+
+  const month =
+    typeof rawSeasonal.month === "number" &&
+    Number.isInteger(rawSeasonal.month) &&
+    rawSeasonal.month >= 1 &&
+    rawSeasonal.month <= 12
+      ? rawSeasonal.month
+      : defaults.seasonalSpotlight.month;
+
+  const featuredDistrictSlugs = Array.isArray(rawSeasonal.featuredDistrictSlugs)
+    ? rawSeasonal.featuredDistrictSlugs.filter((item): item is string => typeof item === "string")
+    : [...defaults.seasonalSpotlight.featuredDistrictSlugs];
+
+  const candidate: MonetizationPublicConfig = {
+    adsense: {
+      enabled: asBoolean(rawAdsense.enabled, defaults.adsense.enabled),
+      publisherId: asString(rawAdsense.publisherId, defaults.adsense.publisherId),
+      density,
+      slotIds: asStringRecord(rawAdsense.slotIds),
+    },
+    affiliates: {
+      enabled: asBoolean(rawAffiliates.enabled, defaults.affiliates.enabled),
+      bookingAid: asString(rawAffiliates.bookingAid, defaults.affiliates.bookingAid),
+      agodaCid: asString(rawAffiliates.agodaCid, defaults.affiliates.agodaCid),
+      gozayaanRef: asString(rawAffiliates.gozayaanRef, defaults.affiliates.gozayaanRef),
+      sharetripRef: asString(rawAffiliates.sharetripRef, defaults.affiliates.sharetripRef),
+      shohozRef: asString(rawAffiliates.shohozRef, defaults.affiliates.shohozRef),
+    },
+    payments: {
+      bkashNumber: asString(rawPayments.bkashNumber, defaults.payments.bkashNumber),
+      bkashType,
+      nagadNumber: asString(rawPayments.nagadNumber, defaults.payments.nagadNumber),
+      nagadType,
+      sslcommerzEnabled: asBoolean(
+        rawPayments.sslcommerzEnabled,
+        defaults.payments.sslcommerzEnabled,
+      ),
+      sslcommerzSandbox: asBoolean(
+        rawPayments.sslcommerzSandbox,
+        defaults.payments.sslcommerzSandbox,
+      ),
+    },
+    seasonalSpotlight: {
+      month,
+      featuredDistrictSlugs,
+      autoRotate: asBoolean(rawSeasonal.autoRotate, defaults.seasonalSpotlight.autoRotate),
+    },
+  };
+
+  const validated = MonetizationSettingsSchema.safeParse(candidate);
+  if (validated.success) {
+    return validated.data;
+  }
+
+  return MonetizationSettingsSchema.parse({
+    ...candidate,
+    adsense: {
+      ...candidate.adsense,
+      enabled: false,
+      publisherId: "",
+    },
+    seasonalSpotlight: {
+      ...defaults.seasonalSpotlight,
+      featuredDistrictSlugs: [],
+    },
+  });
+}
+
+/**
+ * Loads raw `monetization_settings` key-value rows as a record map (for Admin use).
+ */
+export async function getFullMonetizationSettings(db: DbLike): Promise<Record<string, unknown>> {
+  const rows = await db.select().from(monetizationSettings);
+  const map: Record<string, unknown> = {};
+  for (const row of rows) {
+    map[row.key] = row.valueJson;
+  }
+  return map;
+}
+
+/**
+ * Loads `monetization_settings` and returns only public-safe configuration, falling back to safe defaults.
+ */
+export async function getPublicMonetizationSettings(db: DbLike): Promise<MonetizationSettings> {
+  const rawMap = await getFullMonetizationSettings(db);
+  return stripMonetizationSecrets(rawMap);
+}
+
+/**
+ * Lists active pricing packages from DB, falling back cleanly to canonical Tier A/B/C defaults when unseeded.
+ */
+export async function listPricingPackages(db: DbLike): Promise<PricingPackageRow[]> {
+  const rows = await db
+    .select()
+    .from(pricingPackages)
+    .orderBy(asc(pricingPackages.districtTier), asc(pricingPackages.priceBdt));
+
+  if (rows.length > 0) {
+    return rows;
+  }
+
+  const now = new Date();
+  return buildSeedPricingPackages().map((pkg, idx) => ({
+    id: `00000000-0000-4000-9000-${String(idx + 1).padStart(12, "0")}`,
+    slug: pkg.slug,
+    nameEn: pkg.nameEn,
+    nameBn: pkg.nameBn,
+    districtTier: pkg.districtTier,
+    slot: pkg.slot,
+    durationDays: pkg.durationDays,
+    priceBdt: pkg.priceBdt,
+    maxSlotsPerDistrict: pkg.maxSlotsPerDistrict,
+    featuresJson: pkg.featuresJson,
+    isActive: pkg.isActive,
+    updatedAt: now,
+  }));
+}
