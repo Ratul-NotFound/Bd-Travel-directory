@@ -812,8 +812,8 @@
         {
           "mode": "air",
           "fromHub": {
-            "en": "Dhaka Airport (DAC)",
-            "bn": "ঢাকা বিমানবন্দর (DAC)"
+            "en": "Dhaka HSIA Airport (DAC)",
+            "bn": "ঢাকা হযরত শাহজালাল বিমানবন্দর (HSIA/DAC)"
           },
           "toHub": {
             "en": "Osmani Int'l Airport (ZYL)",
@@ -872,8 +872,8 @@
         }
       ],
       "departureWindow": {
-        "en": "Every 20 min 24/7 from Sayedabad, Mohakhali, Fakirapul & Uttara to Kadamtoli Terminal",
-        "bn": "সায়দাবাদ, মহাখালী ও ফকিরাপুল থেকে দিন-রাত প্রতি ২০ মিনিটে কদমতলী"
+        "en": "Every 20 min 24/7 from Sayedabad, Gabtoli, Mohakhali, Fakirapul & Uttara to Kadamtoli Terminal",
+        "bn": "সায়দাবাদ, গাবতলী, মহাখালী ও ফকিরাপুল থেকে দিন-রাত প্রতি ২০ মিনিটে কদমতলী"
       },
       "localLastMile": {
         "en": "Kadamtoli Terminal lies just south of Surma Bridge; CNG BDT 80 to Dargah Gate",
@@ -884,8 +884,8 @@
         {
           "mode": "bus",
           "fromHub": {
-            "en": "Dhaka (Sayedabad/Fakirapul)",
-            "bn": "ঢাকা (সায়দাবাদ)"
+            "en": "Dhaka (Sayedabad/Gabtoli/Fakirapul)",
+            "bn": "ঢাকা (সায়দাবাদ/গাবতলী)"
           },
           "toHub": {
             "en": "Sylhet (Kadamtoli/Humayun Rashid Chattar)",
