@@ -226,6 +226,35 @@ describe("@64places/schema monetization contracts", () => {
     expect(
       PartnerApplyInputSchema.safeParse(
         makeValidPartnerPayload({
+          paymentProvider: "manual_bkash",
+          senderNumber: "abcdefghij",
+        }),
+      ).success,
+    ).toBe(false);
+
+    expect(
+      PartnerApplyInputSchema.safeParse(
+        makeValidPartnerPayload({
+          paymentProvider: "manual_nagad",
+          senderNumber: "01711-abc-000",
+        }),
+      ).success,
+    ).toBe(false);
+
+    const dashedSender = PartnerApplyInputSchema.safeParse(
+      makeValidPartnerPayload({
+        paymentProvider: "manual_bkash",
+        senderNumber: "+880 1711-000000",
+      }),
+    );
+    expect(dashedSender.success).toBe(true);
+    if (dashedSender.success) {
+      expect(dashedSender.data.senderNumber).toBe("+8801711000000");
+    }
+
+    expect(
+      PartnerApplyInputSchema.safeParse(
+        makeValidPartnerPayload({
           paymentProvider: "sslcommerz",
           trxId: undefined,
           senderNumber: undefined,

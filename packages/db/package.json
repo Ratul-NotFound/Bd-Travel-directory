@@ -15,10 +15,12 @@
     "@64places/config": "workspace:*",
     "@64places/schema": "workspace:*",
     "@neondatabase/serverless": "^1.2.2",
-    "drizzle-orm": "^0.45.4"
+    "drizzle-orm": "^0.45.4",
+    "ws": "^8.23.4"
   },
   "devDependencies": {
     "@types/node": "^20.17.19",
+    "@types/ws": "^8.18.2",
     "drizzle-kit": "^0.31.11",
     "tsx": "^4.19.2"
   },

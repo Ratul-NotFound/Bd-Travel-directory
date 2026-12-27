@@ -1,5 +1,5 @@
 const CACHE_PREFIX = "64places-";
-const CACHE_NAME = `${CACHE_PREFIX}v1`;
+const CACHE_NAME = `${CACHE_PREFIX}v2`;
 const PRECACHE_URLS = ["/en/offline/", "/bn/offline/", "/manifest.webmanifest"];
 
 self.addEventListener("install", (event) => {
@@ -37,10 +37,26 @@ function isNavigationRequest(request) {
 function isStaticAssetPath(pathname) {
   return (
     pathname.startsWith("/_astro/") ||
-    pathname.startsWith("/images/seed/") ||
-    pathname.startsWith("/images/photos/") ||
+    pathname.startsWith("/images/") ||
     pathname.startsWith("/icons/")
   );
+}
+
+function isBypassedPath(pathname) {
+  return (
+    pathname === "/admin" ||
+    pathname.startsWith("/admin/") ||
+    pathname.startsWith("/api/") ||
+    /^\/(?:en|bn)\/partner\/status(?:\/|$)/.test(pathname)
+  );
+}
+
+function isCacheableResponse(response) {
+  if (response.status !== 200) {
+    return false;
+  }
+  const cacheControl = (response.headers.get("cache-control") || "").toLowerCase();
+  return !cacheControl.includes("no-store") && !cacheControl.includes("private");
 }
 
 self.addEventListener("fetch", (event) => {
@@ -54,7 +70,7 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
-  if (url.pathname.startsWith("/api/")) {
+  if (isBypassedPath(url.pathname)) {
     return;
   }
 
@@ -62,7 +78,7 @@ self.addEventListener("fetch", (event) => {
     event.respondWith(
       fetch(request)
         .then((response) => {
-          if (response.status === 200) {
+          if (isCacheableResponse(response)) {
             const copy = response.clone();
             caches
               .open(CACHE_NAME)
@@ -102,7 +118,7 @@ self.addEventListener("fetch", (event) => {
         const cached = await cache.match(request);
         const networkPromise = fetch(request)
           .then((response) => {
-            if (response.status === 200) {
+            if (isCacheableResponse(response)) {
               cache.put(request, response.clone()).catch(() => {});
             }
             return response;

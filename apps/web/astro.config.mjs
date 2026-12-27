@@ -13,6 +13,7 @@ export default defineConfig({
   output: "static",
   adapter: useVercelAdapter ? vercel() : node({ mode: "standalone" }),
   security: {
+    checkOrigin: false,
     allowedDomains: [
       { hostname: "64places.bd", protocol: "https" },
       { hostname: "**.64places.bd", protocol: "https" },

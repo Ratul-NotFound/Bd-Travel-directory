@@ -131,7 +131,12 @@ export const PartnerApplyInputSchema = z
       .string()
       .transform((value) => normalizeTrxId(value))
       .optional(),
-    senderNumber: z.string().trim().max(24).optional(),
+    senderNumber: z
+      .string()
+      .trim()
+      .max(24)
+      .transform((value) => value.replace(/[\s-]+/g, ""))
+      .optional(),
   })
   .superRefine((data, ctx) => {
     requireAtLeastOneLocaleText(data.nameEn, data.nameBn, "Business name", "nameEn", ctx);
@@ -158,11 +163,12 @@ export const PartnerApplyInputSchema = z
           path: ["trxId"],
         });
       }
-      const digitsOnlyLength = data.senderNumber?.replace(/[\s-]+/g, "").length ?? 0;
-      if (digitsOnlyLength < 10) {
+      const normalizedSender = data.senderNumber?.replace(/[\s-]+/g, "") ?? "";
+      if (!/^\+?\d{10,15}$/.test(normalizedSender)) {
         ctx.addIssue({
           code: z.ZodIssueCode.custom,
-          message: "Sender mobile number must be at least 10 characters for bKash/Nagad",
+          message:
+            "Sender mobile number must be 10 to 15 digits (optional leading +) for bKash/Nagad",
           path: ["senderNumber"],
         });
       }

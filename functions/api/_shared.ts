@@ -107,18 +107,41 @@ export function jsonResponse(body: unknown, status = 200, extraHeaders?: Headers
   return new Response(JSON.stringify(body), { status, headers });
 }
 
-export function getClientIp(request: Request): string {
-  const cfIp = request.headers.get("cf-connecting-ip")?.trim();
-  if (cfIp) {
-    return cfIp;
+function firstForwardedIp(value: string | null): string | null {
+  if (!value) {
+    return null;
   }
-  const forwarded = request.headers.get("x-forwarded-for");
-  if (forwarded) {
-    const first = forwarded.split(",")[0]?.trim();
-    if (first) {
-      return first;
+  const first = value.split(",")[0]?.trim();
+  return first || null;
+}
+
+export function getClientIp(request: Request): string {
+  const vercelIp = firstForwardedIp(request.headers.get("x-vercel-forwarded-for"));
+  if (vercelIp) {
+    return vercelIp;
+  }
+
+  const isVercel = typeof process !== "undefined" && process.env?.VERCEL === "1";
+  const hasCfRay = request.headers.has("cf-ray");
+  if (!isVercel || hasCfRay) {
+    const cfIp = request.headers.get("cf-connecting-ip")?.trim();
+    if (cfIp) {
+      return cfIp;
     }
   }
+
+  if (!hasCfRay) {
+    const realIp = request.headers.get("x-real-ip")?.trim();
+    if (realIp) {
+      return realIp;
+    }
+  }
+
+  const forwarded = firstForwardedIp(request.headers.get("x-forwarded-for"));
+  if (forwarded) {
+    return forwarded;
+  }
+
   return "unknown";
 }
 

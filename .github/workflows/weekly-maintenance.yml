@@ -99,5 +99,6 @@ jobs:
           TARGET_URL="${PRODUCTION_SITE_URL%/}/api/cron/freshness"
           curl -fsS --max-time 30 -X POST \
             -H "Authorization: Bearer ${CRON_SECRET}" \
+            -H "x-cron-source: github_actions" \
             "${TARGET_URL}"
           echo "Triggered live freshness sentinel at ${TARGET_URL}" >> "$GITHUB_STEP_SUMMARY"

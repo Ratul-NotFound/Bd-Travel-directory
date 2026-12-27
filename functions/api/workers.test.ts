@@ -2,7 +2,7 @@ import { afterEach, describe, expect, it, vi } from "vitest";
 import { onRequest as contactOnRequest } from "./contact.js";
 import { onRequest as liveOnRequest } from "./live.js";
 import { onRequest as reportOnRequest } from "./report.js";
-import type { KVNamespaceLike, WorkerEnvBase } from "./_shared.js";
+import { getClientIp, type KVNamespaceLike, type WorkerEnvBase } from "./_shared.js";
 
 function createMockKv() {
   const store = new Map<string, { value: string; expirationTtl?: number }>();
@@ -27,6 +27,7 @@ function makeJsonResponse(payload: unknown, status = 200): Response {
 afterEach(() => {
   vi.restoreAllMocks();
   vi.unstubAllGlobals();
+  vi.unstubAllEnvs();
 });
 
 describe("/api/live", () => {
@@ -577,5 +578,41 @@ describe("/api/contact & /api/report", () => {
 
     expect(statuses.slice(0, 10)).toEqual(Array(10).fill(201));
     expect(statuses[10]).toBe(429);
+  });
+});
+
+describe("getClientIp spoof protection", () => {
+  it("prefers x-vercel-forwarded-for over spoofed cf-connecting-ip", () => {
+    const req = new Request("https://64places.bd/api/v1/partner/apply", {
+      headers: {
+        "x-vercel-forwarded-for": "198.51.100.25, 10.0.0.1",
+        "cf-connecting-ip": "203.0.113.99",
+        "x-real-ip": "192.0.2.10",
+      },
+    });
+    expect(getClientIp(req)).toBe("198.51.100.25");
+  });
+
+  it("ignores bare cf-connecting-ip on Vercel when cf-ray is absent and falls back to x-real-ip", () => {
+    vi.stubEnv("VERCEL", "1");
+    const req = new Request("https://64places.bd/api/v1/partner/apply", {
+      headers: {
+        "cf-connecting-ip": "203.0.113.99",
+        "x-real-ip": "192.0.2.10",
+      },
+    });
+    expect(getClientIp(req)).toBe("192.0.2.10");
+  });
+
+  it("trusts cf-connecting-ip when cf-ray is present and x-vercel-forwarded-for is absent", () => {
+    vi.stubEnv("VERCEL", "1");
+    const req = new Request("https://64places.bd/api/live", {
+      headers: {
+        "cf-ray": "8c1234567890abcd-DAC",
+        "cf-connecting-ip": "203.0.113.55",
+        "x-real-ip": "192.0.2.10",
+      },
+    });
+    expect(getClientIp(req)).toBe("203.0.113.55");
   });
 });

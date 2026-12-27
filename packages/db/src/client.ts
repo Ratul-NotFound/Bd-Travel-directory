@@ -1,7 +1,12 @@
 import { randomBytes } from "node:crypto";
-import { Pool } from "@neondatabase/serverless";
+import { neonConfig, Pool } from "@neondatabase/serverless";
 import { drizzle, type NeonDatabase } from "drizzle-orm/neon-serverless";
+import WebSocket from "ws";
 import * as schema from "./schema.js";
+
+if (typeof globalThis.WebSocket === "undefined") {
+  neonConfig.webSocketConstructor = WebSocket;
+}
 
 export type DbClient = NeonDatabase<typeof schema> & { $client: Pool };
 export type DbTransaction = Parameters<Parameters<DbClient["transaction"]>[0]>[0];
