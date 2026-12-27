@@ -170,6 +170,16 @@ export class LocalJsonContentSource implements ContentSource {
     return bundles.get(slug) ?? null;
   }
 
+  async listAllDistrictBundles(): Promise<DistrictBundle[]> {
+    const bundles = await this.loadBundles();
+    return Array.from(bundles.values()).sort((a, b) => {
+      if (a.district.tier !== b.district.tier) {
+        return a.district.tier === "flagship" ? -1 : 1;
+      }
+      return a.district.slug.localeCompare(b.district.slug);
+    });
+  }
+
   async listAllPlaces(): Promise<Place[]> {
     const bundles = await this.loadBundles();
     return Array.from(bundles.values()).flatMap((bundle) => bundle.places);

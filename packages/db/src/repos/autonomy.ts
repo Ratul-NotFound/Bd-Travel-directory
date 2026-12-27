@@ -1,11 +1,15 @@
-import { and, eq, gt, inArray, isNotNull, lte } from "drizzle-orm";
+import type { DistrictBundle } from "@64places/schema";
+import { and, desc, eq, gt, inArray, isNotNull, isNull, lte } from "drizzle-orm";
 import type { DbLike } from "../client.js";
 import {
   adminSessions,
+  autonomousProposals,
   boostCampaigns,
   cronRuns,
   districtLiveOverrides,
+  monetizationSettings,
   partners,
+  type AutonomousProposalRow,
   type PartnerRow,
 } from "../schema.js";
 
@@ -13,6 +17,62 @@ const MS_PER_DAY = 86_400_000;
 
 export const CRON_TRIGGER_SOURCES = ["vercel_cron", "github_actions", "admin_manual"] as const;
 export type CronTriggerSource = (typeof CRON_TRIGGER_SOURCES)[number];
+export type CronRunStatus = "success" | "partial" | "failed";
+export type ProposalSource = "user_report" | "freshness_cron" | "link_checker" | "ai_drafter";
+export type ProposalSeverity = "low" | "medium" | "high";
+export type ProposalStatus = "open" | "approved" | "dismissed";
+
+export interface RecordCronRunInput {
+  jobName: string;
+  triggerSource: CronTriggerSource;
+  status: CronRunStatus;
+  metricsJson?: Record<string, unknown>;
+  errorMessage?: string | null;
+  startedAt?: Date;
+  finishedAt?: Date | null;
+}
+
+export interface UpsertProposalInput {
+  source: ProposalSource;
+  districtSlug?: string | null;
+  entityRef?: string | null;
+  severity?: ProposalSeverity;
+  title: string;
+  summary: string;
+  proposedPayloadJson?: Record<string, unknown>;
+}
+
+export interface UpsertProposalResult {
+  id: string;
+  created: boolean;
+}
+
+const AI_DRAFT_ENTITY_PREFIX = "ai-draft:";
+const AI_REFRESH_SOURCE_KINDS: readonly ProposalSource[] = [
+  "user_report",
+  "freshness_cron",
+  "link_checker",
+];
+const SEVERITY_RANK: Record<string, number> = {
+  high: 3,
+  medium: 2,
+  low: 1,
+};
+
+/**
+ * Records structured execution telemetry into `cron_runs`.
+ */
+export async function recordCronRun(db: DbLike, entry: RecordCronRunInput): Promise<void> {
+  await db.insert(cronRuns).values({
+    jobName: entry.jobName,
+    triggerSource: entry.triggerSource,
+    status: entry.status,
+    metricsJson: entry.metricsJson ?? {},
+    errorMessage: entry.errorMessage ?? null,
+    startedAt: entry.startedAt ?? new Date(),
+    finishedAt: entry.finishedAt === undefined ? new Date() : entry.finishedAt,
+  });
+}
 
 export interface LifecycleSweepResult {
   expiredCampaigns: number;
@@ -210,7 +270,7 @@ export async function runLifecycleSweep(
       .returning({ id: districtLiveOverrides.id });
     metrics.deactivatedOverrides = deactivatedOverrideRows.length;
 
-    await db.insert(cronRuns).values({
+    await recordCronRun(db, {
       jobName: "lifecycle",
       triggerSource,
       status: "success",
@@ -224,7 +284,7 @@ export async function runLifecycleSweep(
   } catch (error) {
     const errorMessage = error instanceof Error ? error.message : String(error);
     try {
-      await db.insert(cronRuns).values({
+      await recordCronRun(db, {
         jobName: "lifecycle",
         triggerSource,
         status: "failed",
@@ -238,4 +298,383 @@ export async function runLifecycleSweep(
     }
     throw error;
   }
+}
+
+function compareProposalsNewestAndSeverity(
+  a: AutonomousProposalRow,
+  b: AutonomousProposalRow,
+): number {
+  const timeDiff = b.createdAt.getTime() - a.createdAt.getTime();
+  if (timeDiff !== 0) {
+    return timeDiff;
+  }
+  const severityDiff = (SEVERITY_RANK[b.severity] ?? 0) - (SEVERITY_RANK[a.severity] ?? 0);
+  if (severityDiff !== 0) {
+    return severityDiff;
+  }
+  return a.id.localeCompare(b.id);
+}
+
+/**
+ * Idempotently creates or updates an `open` proposal keyed by `(source, districtSlug, entityRef)`.
+ */
+export async function upsertOpenProposal(
+  db: DbLike,
+  input: UpsertProposalInput,
+): Promise<UpsertProposalResult> {
+  const districtSlug = input.districtSlug?.trim() || null;
+  const entityRef = input.entityRef?.trim() || null;
+  const severity: ProposalSeverity = input.severity ?? "medium";
+  const proposedPayloadJson = input.proposedPayloadJson ?? {};
+
+  const candidates = await db
+    .select()
+    .from(autonomousProposals)
+    .where(
+      and(
+        eq(autonomousProposals.status, "open"),
+        eq(autonomousProposals.source, input.source),
+        districtSlug === null
+          ? isNull(autonomousProposals.districtSlug)
+          : eq(autonomousProposals.districtSlug, districtSlug),
+        entityRef === null
+          ? isNull(autonomousProposals.entityRef)
+          : eq(autonomousProposals.entityRef, entityRef),
+      ),
+    );
+
+  const existing = candidates.find(
+    (row) =>
+      row.status === "open" &&
+      row.source === input.source &&
+      (row.districtSlug ?? null) === districtSlug &&
+      (row.entityRef ?? null) === entityRef,
+  );
+
+  if (existing) {
+    await db
+      .update(autonomousProposals)
+      .set({
+        title: input.title,
+        summary: input.summary,
+        severity,
+        proposedPayloadJson,
+      })
+      .where(eq(autonomousProposals.id, existing.id));
+    return { id: existing.id, created: false };
+  }
+
+  const inserted = await db
+    .insert(autonomousProposals)
+    .values({
+      source: input.source,
+      districtSlug,
+      entityRef,
+      severity,
+      title: input.title,
+      summary: input.summary,
+      proposedPayloadJson,
+      status: "open",
+    })
+    .returning({ id: autonomousProposals.id });
+
+  const createdRow = inserted[0];
+  if (!createdRow) {
+    throw new Error("Failed to insert autonomous proposal");
+  }
+  return { id: createdRow.id, created: true };
+}
+
+/**
+ * Lists autonomous proposals filtered by status, ordered newest and highest severity first.
+ */
+export async function listProposals(
+  db: DbLike,
+  statusFilter: ProposalStatus | "all" = "all",
+  limit = 100,
+): Promise<AutonomousProposalRow[]> {
+  const safeLimit = Math.max(1, Math.min(500, Math.floor(limit)));
+  const baseQuery = db.select().from(autonomousProposals);
+  const rows =
+    statusFilter === "all"
+      ? await baseQuery.orderBy(desc(autonomousProposals.createdAt)).limit(safeLimit)
+      : await baseQuery
+          .where(eq(autonomousProposals.status, statusFilter))
+          .orderBy(desc(autonomousProposals.createdAt))
+          .limit(safeLimit);
+
+  return rows
+    .filter((row) => statusFilter === "all" || row.status === statusFilter)
+    .sort(compareProposalsNewestAndSeverity)
+    .slice(0, safeLimit);
+}
+
+/**
+ * Returns up to `limit` open source tickets (`user_report`, `freshness_cron`, `link_checker`)
+ * that do not yet have an `ai_drafter` child proposal (`entityRef = "ai-draft:<id>"`).
+ */
+export async function listOpenProposalsForAiRefresh(
+  db: DbLike,
+  limit = 5,
+): Promise<AutonomousProposalRow[]> {
+  const safeLimit = Math.max(1, Math.min(50, Math.floor(limit)));
+  const [candidates, aiDrafts] = await Promise.all([
+    db
+      .select()
+      .from(autonomousProposals)
+      .where(
+        and(
+          eq(autonomousProposals.status, "open"),
+          inArray(autonomousProposals.source, [...AI_REFRESH_SOURCE_KINDS]),
+        ),
+      ),
+    db
+      .select({
+        source: autonomousProposals.source,
+        entityRef: autonomousProposals.entityRef,
+      })
+      .from(autonomousProposals)
+      .where(eq(autonomousProposals.source, "ai_drafter")),
+  ]);
+
+  const draftedSourceIds = new Set<string>();
+  for (const draft of aiDrafts) {
+    if (
+      draft.source === "ai_drafter" &&
+      typeof draft.entityRef === "string" &&
+      draft.entityRef.startsWith(AI_DRAFT_ENTITY_PREFIX)
+    ) {
+      draftedSourceIds.add(draft.entityRef.slice(AI_DRAFT_ENTITY_PREFIX.length));
+    }
+  }
+
+  return candidates
+    .filter(
+      (row) =>
+        row.status === "open" &&
+        AI_REFRESH_SOURCE_KINDS.includes(row.source as ProposalSource) &&
+        !draftedSourceIds.has(row.id),
+    )
+    .sort(compareProposalsNewestAndSeverity)
+    .slice(0, safeLimit);
+}
+
+function collectDivisionalVarietySlugs(
+  items: ReadonlyArray<{ slug: string; division: string }>,
+  alreadySelected: Set<string>,
+  remainingSlots: number,
+): string[] {
+  if (remainingSlots <= 0 || items.length === 0) {
+    return [];
+  }
+  const byDivision = new Map<string, string[]>();
+  for (const item of items) {
+    if (alreadySelected.has(item.slug)) {
+      continue;
+    }
+    const bucket = byDivision.get(item.division) ?? [];
+    if (!bucket.includes(item.slug)) {
+      bucket.push(item.slug);
+    }
+    byDivision.set(item.division, bucket);
+  }
+
+  const divisions = Array.from(byDivision.keys()).sort((a, b) => a.localeCompare(b));
+  for (const division of divisions) {
+    byDivision.get(division)?.sort((a, b) => a.localeCompare(b));
+  }
+
+  const picked: string[] = [];
+  let cursor = 0;
+  while (picked.length < remainingSlots) {
+    let addedInRound = false;
+    for (const division of divisions) {
+      if (picked.length >= remainingSlots) {
+        break;
+      }
+      const slug = byDivision.get(division)?.[cursor];
+      if (slug && !alreadySelected.has(slug)) {
+        alreadySelected.add(slug);
+        picked.push(slug);
+        addedInRound = true;
+      }
+    }
+    if (!addedInRound) {
+      break;
+    }
+    cursor += 1;
+  }
+
+  return picked;
+}
+
+/**
+ * Deterministically picks up to `maxCount` district slugs whose `bestMonths` includes `month`,
+ * prioritizing `flagship` tier first and rotating across divisions alphabetically for variety.
+ */
+export function getSeasonalDistrictsForMonth(
+  bundles: readonly DistrictBundle[],
+  month: number,
+  maxCount = 8,
+): string[] {
+  if (!Number.isInteger(month) || month < 1 || month > 12 || maxCount <= 0) {
+    return [];
+  }
+  const targetCount = Math.floor(maxCount);
+  const matching = bundles.filter(
+    (bundle) =>
+      Array.isArray(bundle.district.bestMonths) && bundle.district.bestMonths.includes(month),
+  );
+
+  const flagshipItems = matching
+    .filter((bundle) => bundle.district.tier === "flagship")
+    .map((bundle) => ({ slug: bundle.district.slug, division: bundle.district.division }));
+  const previewItems = matching
+    .filter((bundle) => bundle.district.tier !== "flagship")
+    .map((bundle) => ({ slug: bundle.district.slug, division: bundle.district.division }));
+
+  const selected = new Set<string>();
+  const ordered: string[] = [];
+
+  for (const slug of collectDivisionalVarietySlugs(flagshipItems, selected, targetCount)) {
+    ordered.push(slug);
+  }
+  if (ordered.length < targetCount) {
+    for (const slug of collectDivisionalVarietySlugs(
+      previewItems,
+      selected,
+      targetCount - ordered.length,
+    )) {
+      ordered.push(slug);
+    }
+  }
+
+  return ordered;
+}
+
+export interface ActivePartnerWebsite {
+  id: string;
+  districtSlug: string;
+  nameEn: string;
+  websiteUrl: string;
+}
+
+export interface SeasonalSpotlightSettingValue {
+  month?: number;
+  featuredDistrictSlugs?: string[];
+  autoRotate?: boolean;
+}
+
+const SEASONAL_SETTINGS_KEY = "seasonal_spotlight";
+
+/**
+ * Lists distinct currently-active partners (backed by a live `active` boost campaign) that
+ * have a non-empty `websiteUrl` configured.
+ */
+export async function listActivePartnerWebsites(
+  db: DbLike,
+  now: Date = new Date(),
+): Promise<ActivePartnerWebsite[]> {
+  const activeCampaignRows = await db
+    .select({
+      partnerId: boostCampaigns.partnerId,
+      status: boostCampaigns.status,
+      startsAt: boostCampaigns.startsAt,
+      endsAt: boostCampaigns.endsAt,
+    })
+    .from(boostCampaigns)
+    .where(eq(boostCampaigns.status, "active"));
+
+  const nowMs = now.getTime();
+  const activePartnerIds = Array.from(
+    new Set(
+      activeCampaignRows
+        .filter(
+          (c) =>
+            c.status === "active" &&
+            (!c.startsAt || c.startsAt.getTime() <= nowMs) &&
+            (!c.endsAt || c.endsAt.getTime() > nowMs),
+        )
+        .map((c) => c.partnerId),
+    ),
+  );
+
+  if (activePartnerIds.length === 0) {
+    return [];
+  }
+
+  const partnerRows = await db
+    .select()
+    .from(partners)
+    .where(inArray(partners.id, activePartnerIds));
+
+  const activeIdSet = new Set(activePartnerIds);
+  return partnerRows
+    .filter(
+      (p): p is PartnerRow & { websiteUrl: string } =>
+        activeIdSet.has(p.id) && typeof p.websiteUrl === "string" && p.websiteUrl.trim().length > 0,
+    )
+    .map((p) => ({
+      id: p.id,
+      districtSlug: p.districtSlug,
+      nameEn: p.nameEn,
+      websiteUrl: p.websiteUrl,
+    }));
+}
+
+/**
+ * Reads the `seasonal_spotlight` entry from `monetization_settings`, or `null` if unset.
+ */
+export async function getSeasonalSpotlightSetting(
+  db: DbLike,
+): Promise<SeasonalSpotlightSettingValue | null> {
+  const rows = await db
+    .select()
+    .from(monetizationSettings)
+    .where(eq(monetizationSettings.key, SEASONAL_SETTINGS_KEY));
+  const row = rows.find((r) => r.key === SEASONAL_SETTINGS_KEY);
+  if (!row) {
+    return null;
+  }
+  const raw = row.valueJson ?? {};
+  return {
+    month: typeof raw.month === "number" ? raw.month : undefined,
+    featuredDistrictSlugs: Array.isArray(raw.featuredDistrictSlugs)
+      ? raw.featuredDistrictSlugs.filter((slug): slug is string => typeof slug === "string")
+      : undefined,
+    autoRotate: typeof raw.autoRotate === "boolean" ? raw.autoRotate : undefined,
+  };
+}
+
+/**
+ * Upserts the `seasonal_spotlight` entry in `monetization_settings`.
+ */
+export async function upsertSeasonalSpotlightSetting(
+  db: DbLike,
+  valueJson: { month: number; featuredDistrictSlugs: string[]; autoRotate: boolean },
+  now: Date = new Date(),
+): Promise<void> {
+  const existingRows = await db
+    .select({ key: monetizationSettings.key })
+    .from(monetizationSettings)
+    .where(eq(monetizationSettings.key, SEASONAL_SETTINGS_KEY));
+  const existing = existingRows.find((r) => r.key === SEASONAL_SETTINGS_KEY);
+
+  if (existing) {
+    await db
+      .update(monetizationSettings)
+      .set({
+        valueJson,
+        updatedAt: now,
+      })
+      .where(eq(monetizationSettings.key, SEASONAL_SETTINGS_KEY));
+    return;
+  }
+
+  await db.insert(monetizationSettings).values({
+    key: SEASONAL_SETTINGS_KEY,
+    valueJson,
+    updatedBy: null,
+    updatedAt: now,
+  });
 }

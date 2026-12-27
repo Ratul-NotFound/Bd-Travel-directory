@@ -162,12 +162,29 @@ export {
 
 export {
   CRON_TRIGGER_SOURCES,
+  getSeasonalDistrictsForMonth,
+  getSeasonalSpotlightSetting,
+  listActivePartnerWebsites,
+  listOpenProposalsForAiRefresh,
+  listProposals,
+  recordCronRun,
   runLifecycleSweep,
+  upsertOpenProposal,
+  upsertSeasonalSpotlightSetting,
+  type ActivePartnerWebsite,
+  type CronRunStatus,
   type CronTriggerSource,
   type LifecycleNotificationEvent,
   type LifecycleNotifier,
   type LifecycleSweepResult,
+  type ProposalSeverity,
+  type ProposalSource,
+  type ProposalStatus,
+  type RecordCronRunInput,
   type RunLifecycleSweepOptions,
+  type SeasonalSpotlightSettingValue,
+  type UpsertProposalInput,
+  type UpsertProposalResult,
 } from "./repos/autonomy.js";
 
 export { seedDatabase, type SeedDatabaseOptions, type SeedDatabaseSummary } from "./seed.js";
