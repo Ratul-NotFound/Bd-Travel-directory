@@ -1,0 +1,124 @@
+---
+import type { SupportedLocale } from "@64places/config";
+import type { DailyBudget, EmergencyContacts, LocalizedText } from "@64places/schema";
+import { pickText } from "../../lib/i18n.js";
+import { formatFareRange } from "../../lib/routes.js";
+import Badge from "../ui/Badge.astro";
+import Card from "../ui/Card.astro";
+
+export interface Props {
+  districtName: string;
+  localTransportGuide?: LocalizedText;
+  dailyBudgetBdt?: DailyBudget;
+  emergencyContacts?: EmergencyContacts;
+  lang: SupportedLocale;
+}
+
+const { districtName, localTransportGuide, dailyBudgetBdt, emergencyContacts, lang } = Astro.props;
+const isBangla = lang === "bn";
+const hasAny = Boolean(localTransportGuide || dailyBudgetBdt || emergencyContacts);
+
+const copy = isBangla
+  ? {
+      eyebrow: "স্থানীয় যাতায়াত, বাজেট ও জরুরি নম্বর",
+      heading: `${districtName} ভ্রমণের ব্যবহারিক ডিরেক্টরি`,
+      localTitle: "জেলা অভ্যন্তরীণ যানবাহন ও ভাড়া",
+      budgetTitle: "দৈনিক সম্ভাব্য খরচ (থাকা ও খাওয়া)",
+      budgetLabel: "বাজেট",
+      midLabel: "মাঝারি",
+      luxuryLabel: "বিলাসবহুল",
+      emergencyTitle: "জরুরি যোগাযোগ",
+      policeLabel: "ট্যুরিস্ট পুলিশ / হেল্পলাইন",
+      hospitalLabel: "সদর হাসপাতাল",
+      fireLabel: "ফায়ার সার্ভিস",
+    }
+  : {
+      eyebrow: "Local Transport, Daily Budget & Emergency Directory",
+      heading: `Getting Around Inside ${districtName}`,
+      localTitle: "Intra-Zilla Local Vehicles & Typical Fares",
+      budgetTitle: "Estimated Daily Cost Per Traveler",
+      budgetLabel: "Budget",
+      midLabel: "Mid-Range",
+      luxuryLabel: "Luxury",
+      emergencyTitle: "Emergency & Safety Contacts",
+      policeLabel: "Tourist Police",
+      hospitalLabel: "District Hospital",
+      fireLabel: "Fire / National Emergency",
+    };
+---
+
+{
+  hasAny && (
+    <section
+      id="local-directory"
+      aria-labelledby="local-dir-heading"
+      class="flex flex-col gap-5 scroll-mt-24"
+    >
+      <div class="flex flex-col gap-2">
+        <Badge variant="brass" class="w-fit">{copy.eyebrow}</Badge>
+        <h2 id="local-dir-heading" class="m-0 font-bold text-ink">{copy.heading}</h2>
+      </div>
+
+      <div class="grid gap-5 md:grid-cols-3">
+        {localTransportGuide && (
+          <Card padding="md">
+            <h3 class="m-0 text-base font-bold text-ink">{copy.localTitle}</h3>
+            <p class="m-0 text-sm leading-relaxed text-ink-secondary">
+              {pickText(localTransportGuide, lang)}
+            </p>
+          </Card>
+        )}
+
+        {dailyBudgetBdt && (
+          <Card padding="md">
+            <h3 class="m-0 text-base font-bold text-ink">{copy.budgetTitle}</h3>
+            <dl class="m-0 flex flex-col gap-2 text-sm">
+              <div class="flex items-center justify-between gap-2 border-b border-border-subtle pb-1.5">
+                <dt class="text-ink-secondary">{copy.budgetLabel}</dt>
+                <dd class="m-0 font-bold text-ink">{formatFareRange(dailyBudgetBdt.budget, lang)}</dd>
+              </div>
+              <div class="flex items-center justify-between gap-2 border-b border-border-subtle pb-1.5">
+                <dt class="text-ink-secondary">{copy.midLabel}</dt>
+                <dd class="m-0 font-bold text-river">{formatFareRange(dailyBudgetBdt.mid, lang)}</dd>
+              </div>
+              <div class="flex items-center justify-between gap-2">
+                <dt class="text-ink-secondary">{copy.luxuryLabel}</dt>
+                <dd class="m-0 font-bold text-ink">{formatFareRange(dailyBudgetBdt.luxury, lang)}</dd>
+              </div>
+            </dl>
+          </Card>
+        )}
+
+        {emergencyContacts && (
+          <Card padding="md">
+            <h3 class="m-0 text-base font-bold text-ink">{copy.emergencyTitle}</h3>
+            <dl class="m-0 flex flex-col gap-2 text-sm">
+              <div class="flex flex-col gap-0.5">
+                <dt class="text-xs font-semibold text-ink-muted">{copy.policeLabel}</dt>
+                <dd class="m-0 font-mono font-bold text-terracotta">
+                  {emergencyContacts.touristPolice}
+                </dd>
+              </div>
+              {emergencyContacts.districtHospital && (
+                <div class="flex flex-col gap-0.5">
+                  <dt class="text-xs font-semibold text-ink-muted">{copy.hospitalLabel}</dt>
+                  <dd class="m-0 font-mono font-semibold text-ink">
+                    {emergencyContacts.districtHospital}
+                  </dd>
+                </div>
+              )}
+              {emergencyContacts.fireService && (
+                <div class="flex flex-col gap-0.5">
+                  <dt class="text-xs font-semibold text-ink-muted">{copy.fireLabel}</dt>
+                  <dd class="m-0 font-mono font-semibold text-ink">
+                    {emergencyContacts.fireService}
+                  </dd>
+                </div>
+              )}
+            </dl>
+          </Card>
+        )}
+      </div>
+    </section>
+  )
+}

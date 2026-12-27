@@ -6,6 +6,8 @@ import { localizedPath, pickText, toBanglaDigits } from "../../lib/i18n.js";
 import { filterActivePromotions } from "../../lib/promotions.js";
 import { formatFareRange, formatMonthsLabel } from "../../lib/routes.js";
 import PromoSlot from "../promo/PromoSlot.astro";
+import LocalTransportCard from "../directory/LocalTransportCard.astro";
+import RestaurantsSection from "../directory/RestaurantsSection.astro";
 import ForeignEssentialsBox from "../route/ForeignEssentialsBox.astro";
 import RouteSection from "../route/RouteSection.astro";
 import Badge from "../ui/Badge.astro";
@@ -31,7 +33,10 @@ const bestMonthsText = district.bestMonths ? formatMonthsLabel(district.bestMont
 const placeBySlug = new Map(bundle.places.map((p) => [p.slug, p]));
 const traditions = bundle.traditions ?? [];
 const stories = bundle.stories ?? [];
+const restaurants = bundle.restaurants ?? [];
 const events = bundle.events ?? [];
+const upazilas = district.upazilas ?? [];
+const presentPlaceCategories = Array.from(new Set(bundle.places.map((p) => p.category)));
 const hasCulture = traditions.length > 0 || stories.length > 0 || events.length > 0;
 const heritages = bundle.heritages ?? [];
 const itineraries = bundle.itineraries ?? [];
@@ -88,8 +93,11 @@ const copy = isBangla
       whyGoEyebrow: "কেন যাবেন",
       whyGoHeading: `${pickText(district.name, lang)} ভ্রমণের পরিচিতি`,
       knownForHeading: "যেসব কারণে বিখ্যাত",
+      upazilasHeading: "প্রধান উপজেলাসমূহ",
       placesEyebrow: "দর্শনীয় স্থান",
       placesHeading: "অবশ্যই যা দেখবেন",
+      allPlacesFilter: "সব স্থান",
+      reachFromSadarLabel: "সদর থেকে যাওয়ার উপায়:",
       unescoBadge: "ইউনেস্কো বিশ্ব ঐতিহ্য",
       entryFeeLabel: "প্রবেশ ফি:",
       freeEntry: "বিনামূল্যে",
@@ -138,8 +146,11 @@ const copy = isBangla
       whyGoEyebrow: "Why Go",
       whyGoHeading: `Inside ${pickText(district.name, lang)}`,
       knownForHeading: "Known For",
+      upazilasHeading: "Key Upazilas",
       placesEyebrow: "Must-See",
       placesHeading: "Places Worth the Journey",
+      allPlacesFilter: "All Places",
+      reachFromSadarLabel: "From Sadar:",
       unescoBadge: "UNESCO World Heritage",
       entryFeeLabel: "Entry:",
       freeEntry: "Free",
@@ -410,6 +421,22 @@ const searchAliasText = Array.from(
           }
         </ul>
       </div>
+      {
+        upazilas.length > 0 && (
+          <div class="flex flex-col gap-2">
+            <h3 class="m-0 text-sm font-bold uppercase tracking-wide text-ink-muted">
+              {copy.upazilasHeading}
+            </h3>
+            <ul class="m-0 flex list-none flex-wrap gap-1.5 p-0">
+              {upazilas.map((uz) => (
+                <li class="rounded-md border border-border-subtle bg-card px-2.5 py-1 text-xs font-medium text-ink-secondary">
+                  {pickText(uz, lang)}
+                </li>
+              ))}
+            </ul>
+          </div>
+        )
+      }
     </section>
 
     <!-- 4. Foreign Visitor Permit / Essentials -->
@@ -423,9 +450,33 @@ const searchAliasText = Array.from(
     {
       bundle.places.length > 0 && (
         <section id="places" aria-labelledby="places-heading" class="flex flex-col gap-6">
-          <div class="flex flex-col gap-2">
-            <Badge variant="paddy" class="w-fit">{copy.placesEyebrow}</Badge>
-            <h2 id="places-heading" class="m-0 font-bold text-ink">{copy.placesHeading}</h2>
+          <div class="flex flex-wrap items-end justify-between gap-3">
+            <div class="flex flex-col gap-2">
+              <Badge variant="paddy" class="w-fit">{copy.placesEyebrow}</Badge>
+              <h2 id="places-heading" class="m-0 font-bold text-ink">{copy.placesHeading}</h2>
+            </div>
+            {presentPlaceCategories.length > 1 && (
+              <div class="flex flex-wrap gap-2" role="group" aria-label={copy.placesEyebrow}>
+                <button
+                  type="button"
+                  data-place-filter="all"
+                  aria-pressed="true"
+                  class="place-chip rounded-full border border-paddy bg-paddy px-3 py-1 text-xs font-semibold text-white"
+                >
+                  {copy.allPlacesFilter} ({bundle.places.length})
+                </button>
+                {presentPlaceCategories.map((cat) => (
+                  <button
+                    type="button"
+                    data-place-filter={cat}
+                    aria-pressed="false"
+                    class="place-chip rounded-full border border-border-strong bg-card px-3 py-1 text-xs font-semibold text-ink hover:bg-surface-muted"
+                  >
+                    {pickText(categoryLabels[cat], lang)}
+                  </button>
+                ))}
+              </div>
+            )}
           </div>
           <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {bundle.places.map((place) => {
@@ -433,7 +484,12 @@ const searchAliasText = Array.from(
               const isFree =
                 place.entryFeeBdt && place.entryFeeBdt.min === 0 && place.entryFeeBdt.max === 0;
               return (
-                <div id={`place-${place.slug}`} class="reveal flex scroll-mt-24">
+                <div
+                  id={`place-${place.slug}`}
+                  data-place-card
+                  data-place-category={place.category}
+                  class="reveal flex scroll-mt-24"
+                >
                   <Card padding="md" class="flex-1">
                     {media && (
                       <div slot="media" class="aspect-[3/2] w-full bg-surface-muted">
@@ -450,10 +506,19 @@ const searchAliasText = Array.from(
                     )}
                     <div class="flex flex-wrap items-center gap-2">
                       <Badge variant="paddy">{pickText(categoryLabels[place.category], lang)}</Badge>
+                      {place.upazila && (
+                        <Badge variant="neutral">{pickText(place.upazila, lang)}</Badge>
+                      )}
                       {place.unescoFlag && <Badge variant="terracotta">{copy.unescoBadge}</Badge>}
                     </div>
                     <h3 class="m-0 text-xl font-bold text-ink">{pickText(place.name, lang)}</h3>
                     <p class="m-0 text-sm text-ink-secondary">{pickText(place.story, lang)}</p>
+                    {place.howToReachFromSadar && (
+                      <p class="m-0 text-xs text-ink-secondary">
+                        <strong class="text-river">{copy.reachFromSadarLabel}</strong>{" "}
+                        {pickText(place.howToReachFromSadar, lang)}
+                      </p>
+                    )}
                     {place.safetyNote && (
                       <p class="safety-chip m-0 rounded-sm border px-3 py-2 text-xs text-ink">
                         <strong class="text-terracotta">{copy.safetyPrefix}</strong>{" "}
@@ -544,6 +609,12 @@ const searchAliasText = Array.from(
               </div>
             ))}
           </div>
+
+          <RestaurantsSection
+            restaurants={restaurants}
+            districtName={districtName}
+            lang={lang}
+          />
         </section>
       )
     }
@@ -587,6 +658,12 @@ const searchAliasText = Array.from(
               </Card>
             ))}
           </div>
+
+          <RestaurantsSection
+            restaurants={restaurants}
+            districtName={districtName}
+            lang={lang}
+          />
         </section>
       )
     }
@@ -694,9 +771,21 @@ const searchAliasText = Array.from(
                   </div>
                   <h3 class="m-0 text-lg font-bold text-ink">{pickText(stay.name, lang)}</h3>
                   <p class="m-0 text-sm text-ink-secondary">{pickText(stay.area, lang)}</p>
+                  {stay.address && (
+                    <p class="m-0 text-xs text-ink-muted">{pickText(stay.address, lang)}</p>
+                  )}
                   <p class="m-0 text-sm font-bold text-river">
                     {formatFareRange(stay.priceBandBdt, lang)}
                   </p>
+                  {stay.amenities && stay.amenities.length > 0 && (
+                    <div class="flex flex-wrap gap-1 pt-1">
+                      {stay.amenities.slice(0, 4).map((am) => (
+                        <span class="rounded bg-surface-muted px-2 py-0.5 text-[11px] font-medium text-ink-secondary">
+                          {am}
+                        </span>
+                      ))}
+                    </div>
+                  )}
                   <div
                     slot="footer"
                     class="flex flex-wrap items-center justify-between gap-2 text-xs text-ink-muted"
@@ -731,6 +820,14 @@ const searchAliasText = Array.from(
       routes={bundle.routes}
       districtSlug={district.slug}
       districtName={districtName}
+      lang={lang}
+    />
+
+    <LocalTransportCard
+      districtName={districtName}
+      localTransportGuide={district.localTransportGuide}
+      dailyBudgetBdt={district.dailyBudgetBdt}
+      emergencyContacts={district.emergencyContacts}
       lang={lang}
     />
 
@@ -781,6 +878,12 @@ const searchAliasText = Array.from(
               </Card>
             ))}
           </div>
+
+          <RestaurantsSection
+            restaurants={restaurants}
+            districtName={districtName}
+            lang={lang}
+          />
         </section>
       )
     }
@@ -949,5 +1052,25 @@ const searchAliasText = Array.from(
           window.clearTimeout(timeoutId);
         });
     }
+  }
+
+  const placeButtons = document.querySelectorAll<HTMLButtonElement>("[data-place-filter]");
+  const placeCards = document.querySelectorAll<HTMLElement>("[data-place-card]");
+  if (placeButtons.length > 0 && placeCards.length > 0) {
+    placeButtons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const selected = btn.dataset.placeFilter ?? "all";
+        placeButtons.forEach((b) => {
+          const active = b === btn;
+          b.setAttribute("aria-pressed", active ? "true" : "false");
+          b.className = active
+            ? "place-chip rounded-full border border-paddy bg-paddy px-3 py-1 text-xs font-semibold text-white"
+            : "place-chip rounded-full border border-border-strong bg-card px-3 py-1 text-xs font-semibold text-ink hover:bg-surface-muted";
+        });
+        placeCards.forEach((card) => {
+          card.hidden = selected !== "all" && card.dataset.placeCategory !== selected;
+        });
+      });
+    });
   }
 </script>

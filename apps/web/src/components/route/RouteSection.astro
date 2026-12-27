@@ -58,6 +58,9 @@ const copy = isBangla
       legLabel: "ধাপ",
       operatorsLabel: "অপারেটর:",
       tipsLabel: "যাত্রা টিপস:",
+      fareClassesLabel: "শ্রেণিভিত্তিক ভাড়া:",
+      departuresLabel: "সম্ভাব্য সময়সূচি:",
+      lastMileLabel: "স্টেশন থেকে দর্শনীয় স্থান:",
       bookingLabel: "অফিসিয়াল বুকিং লিংক",
       verifiedLabel: "সর্বশেষ যাচাই:",
       reportLabel: "পুরোনো তথ্য জানান",
@@ -81,6 +84,9 @@ const copy = isBangla
       legLabel: "Leg",
       operatorsLabel: "Operators:",
       tipsLabel: "Travel tip:",
+      fareClassesLabel: "Class-Wise Fares:",
+      departuresLabel: "Departures:",
+      lastMileLabel: "Local Last-Mile:",
       bookingLabel: "Official Booking",
       verifiedLabel: "Last verified:",
       reportLabel: "Report outdated info",
@@ -296,6 +302,31 @@ const copy = isBangla
               {route.tips && (
                 <p class="route-tip m-0 rounded-md border border-border-subtle px-3.5 py-2.5 text-sm text-ink-secondary">
                   <strong class="text-river">{copy.tipsLabel}</strong> {pickText(route.tips, lang)}
+                </p>
+              )}
+
+              {route.fareClasses && route.fareClasses.length > 0 && (
+                <div class="flex flex-wrap items-center gap-2 rounded-md border border-border-subtle bg-surface-muted/40 px-3.5 py-2.5">
+                  <span class="text-xs font-bold text-ink">{copy.fareClassesLabel}</span>
+                  {route.fareClasses.map((fc) => (
+                    <Badge variant="neutral">
+                      {pickText(fc.className, lang)}: {formatFareRange(fc.fareBdt, lang)}
+                    </Badge>
+                  ))}
+                </div>
+              )}
+
+              {route.departureWindow && (
+                <p class="m-0 text-xs text-ink-secondary">
+                  <strong class="text-ink">{copy.departuresLabel}</strong>{" "}
+                  {pickText(route.departureWindow, lang)}
+                </p>
+              )}
+
+              {route.localLastMile && (
+                <p class="m-0 text-xs text-ink-secondary">
+                  <strong class="text-ink">{copy.lastMileLabel}</strong>{" "}
+                  {pickText(route.localLastMile, lang)}
                 </p>
               )}
 

@@ -1,0 +1,147 @@
+---
+import type { SupportedLocale } from "@64places/config";
+import type { Restaurant, RestaurantType } from "@64places/schema";
+import { pickText } from "../../lib/i18n.js";
+import { formatFareRange } from "../../lib/routes.js";
+import Badge from "../ui/Badge.astro";
+import Card from "../ui/Card.astro";
+import DisclosureBadge from "../ui/DisclosureBadge.astro";
+
+export interface Props {
+  restaurants: readonly Restaurant[];
+  districtName: string;
+  lang: SupportedLocale;
+}
+
+const { restaurants, districtName, lang } = Astro.props;
+const isBangla = lang === "bn";
+
+const typeLabels: Record<RestaurantType, { en: string; bn: string }> = {
+  restaurant: { en: "Restaurant", bn: "রেস্তোরাঁ" },
+  "sweet-shop": { en: "Sweet Shop", bn: "মিষ্টির দোকান" },
+  "street-food": { en: "Street Food", bn: "স্ট্রিট ফুড" },
+  "tea-cabin": { en: "Tea Cabin", bn: "টি কেবিন" },
+  "local-bazaar": { en: "Local Bazaar", bn: "ঐতিহ্যবাহী বাজার" },
+};
+
+const presentTypes = Array.from(new Set(restaurants.map((r) => r.type)));
+
+const copy = isBangla
+  ? {
+      eyebrow: "রেস্তোরাঁ ও মিষ্টির দোকান",
+      heading: `${districtName} জেলার জনপ্রিয় খাবারের জায়গা`,
+      allFilter: "সব ধরন",
+      dishesLabel: "বিখ্যাত পদ:",
+      addressLabel: "ঠিকানা:",
+      hoursLabel: "সময়:",
+      perPersonSuffix: "জনপ্রতি",
+    }
+  : {
+      eyebrow: "Restaurants & Sweet Shops Directory",
+      heading: `Verified Dining, Sweet Shops & Tea Cabins in ${districtName}`,
+      allFilter: "All Venues",
+      dishesLabel: "Must-Order:",
+      addressLabel: "Address:",
+      hoursLabel: "Hours:",
+      perPersonSuffix: "per person",
+    };
+---
+
+{
+  restaurants.length > 0 && (
+    <div id="restaurants" class="flex flex-col gap-5 border-t border-border-subtle pt-6 scroll-mt-24">
+      <div class="flex flex-wrap items-end justify-between gap-3">
+        <div class="flex flex-col gap-1.5">
+          <Badge variant="terracotta" class="w-fit">{copy.eyebrow}</Badge>
+          <h3 class="m-0 text-xl font-bold text-ink">{copy.heading}</h3>
+        </div>
+        {presentTypes.length > 1 && (
+          <div class="flex flex-wrap gap-2" role="group" aria-label={copy.eyebrow}>
+            <button
+              type="button"
+              data-rest-filter="all"
+              aria-pressed="true"
+              class="rest-chip rounded-full border border-river bg-river px-3 py-1 text-xs font-semibold text-white"
+            >
+              {copy.allFilter} ({restaurants.length})
+            </button>
+            {presentTypes.map((t) => (
+              <button
+                type="button"
+                data-rest-filter={t}
+                aria-pressed="false"
+                class="rest-chip rounded-full border border-border-strong bg-card px-3 py-1 text-xs font-semibold text-ink hover:bg-surface-muted"
+              >
+                {pickText(typeLabels[t], lang)}
+              </button>
+            ))}
+          </div>
+        )}
+      </div>
+
+      <div class="grid gap-4 md:grid-cols-2 lg:grid-cols-3" data-restaurants-grid>
+        {restaurants.map((rest) => (
+          <div data-restaurant-card data-rest-type={rest.type} class="flex">
+            <Card padding="md" class="flex-1">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <Badge variant="brass">{pickText(typeLabels[rest.type], lang)}</Badge>
+                <div class="flex items-center gap-1.5">
+                  {rest.isSponsored && <DisclosureBadge lang={lang} />}
+                  <Badge variant="river">
+                    {formatFareRange(rest.pricePerPersonBdt, lang)} / {copy.perPersonSuffix}
+                  </Badge>
+                </div>
+              </div>
+              <h4 class="m-0 text-lg font-bold text-ink">{pickText(rest.name, lang)}</h4>
+              <p class="m-0 text-xs font-semibold text-river">{pickText(rest.area, lang)}</p>
+              {rest.address && (
+                <p class="m-0 text-xs text-ink-secondary">
+                  <strong class="text-ink">{copy.addressLabel}</strong>{" "}
+                  {pickText(rest.address, lang)}
+                </p>
+              )}
+              <div class="flex flex-wrap gap-1.5 pt-1">
+                <span class="w-full text-[11px] font-bold uppercase tracking-wide text-ink-muted">
+                  {copy.dishesLabel}
+                </span>
+                {rest.signatureDishes.map((dish) => (
+                  <span class="rounded-full bg-surface-muted px-2.5 py-0.5 text-xs font-medium text-ink">
+                    {pickText(dish, lang)}
+                  </span>
+                ))}
+              </div>
+              {rest.openingHours && (
+                <div slot="footer" class="text-xs text-ink-muted">
+                  <strong class="text-ink">{copy.hoursLabel}</strong>{" "}
+                  {pickText(rest.openingHours, lang)}
+                </div>
+              )}
+            </Card>
+          </div>
+        ))}
+      </div>
+    </div>
+  )
+}
+
+<script>
+  const buttons = document.querySelectorAll<HTMLButtonElement>("[data-rest-filter]");
+  const cards = document.querySelectorAll<HTMLElement>("[data-restaurant-card]");
+  if (buttons.length > 0 && cards.length > 0) {
+    buttons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const selected = btn.dataset.restFilter ?? "all";
+        buttons.forEach((b) => {
+          const active = b === btn;
+          b.setAttribute("aria-pressed", active ? "true" : "false");
+          b.className = active
+            ? "rest-chip rounded-full border border-river bg-river px-3 py-1 text-xs font-semibold text-white"
+            : "rest-chip rounded-full border border-border-strong bg-card px-3 py-1 text-xs font-semibold text-ink hover:bg-surface-muted";
+        });
+        cards.forEach((card) => {
+          card.hidden = selected !== "all" && card.dataset.restType !== selected;
+        });
+      });
+    });
+  }
+</script>
