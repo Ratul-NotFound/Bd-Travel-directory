@@ -8,25 +8,13 @@
     "division": "khulna",
     "tier": "flagship",
     "tagline": {
-      "en": "Medieval terracotta mosque city of Khan Jahan Ali and eastern gate to the Sundarbans",
-      "bn": "খানজাহান আলীর ঐতিহাসিক মসজিদের শহর ও পূর্ব সুন্দরবনের প্রবেশদ্বার"
+      "en": "UNESCO Historic Mosque City of Khalifatabad: 15th-c Shat Gombuj, Kodla Math & Bagda Shrimp",
+      "bn": "ইউনেস্কো বিশ্ব ঐতিহ্য ষাট গম্বুজ মসজিদ (খলিফাতাবাদ), খানজাহান আলী মাজার, অযোধ্যা মঠ ও বাগদা চিংড়ির বাগেরহাট"
     },
     "knownFor": [
       {
-        "en": "Sixty Dome Mosque (UNESCO World Heritage)",
-        "bn": "ষাট গম্বুজ মসজিদ (ইউনেস্কো বিশ্ব ঐতিহ্য)"
-      },
-      {
-        "en": "Nine Dome Mosque & Khan Jahan Ali Tomb",
-        "bn": "নয় গম্বুজ মসজিদ ও খানজাহান আলীর মাজার"
-      },
-      {
-        "en": "Karamjal Sundarbans Eco-Center (Mongla)",
-        "bn": "করমজল ইকো-ট্যুরিজম কেন্দ্র (মংলা)"
-      },
-      {
-        "en": "Bagerhat coconut & wetland shrimp",
-        "bn": "বাগেরহাটের নারিকেল ও বাগদা চিংড়ি"
+        "en": "UNESCO Sixty Dome (Shat Gombuj) Mosque, Khan Jahan Ali Shrine, Nine-Dome Mosque & GI Bagda Shrimp",
+        "bn": "ইউনেস্কো ষাট গম্বুজ মসজিদ, খানজাহান আলীর মাজার, নয় গম্বুজ মসজিদ ও জিআই বাগদা চিংড়ি"
       }
     ],
     "distanceFromDhakaKm": 224,
@@ -46,36 +34,32 @@
       "height": 720
     },
     "introStory": {
-      "en": "Founded in the 15th century by saint-general Khan Jahan Ali as Khalifatabad, Bagerhat holds one of South Asia's most remarkable ensembles of early Bengal Sultanate brick architecture. Just south via Mongla lies Karamjal, an accessible eastern doorway into the Sundarbans.",
-      "bn": "পঞ্চদশ শতকে হযরত খানজাহান আলী প্রতিষ্ঠিত খলিফাতাবাদ বা আজকের বাগেরহাটে রয়েছে বাংলার সুলতানি আমলের অসাধারণ পোড়ামাটির মসজিদ স্থাপত্য। দক্ষিণে মংলা হয়ে সহজেই পৌঁছানো যায় পূর্ব সুন্দরবনের করমজল কেন্দ্রে।"
+      "en": "Founded amidst Sundarbans mangrove creeks in the 1450s by warrior-saint Ulugh Khan Jahan as medieval Khalifatabad, Bagerhat holds Bangladesh's UNESCO Historic Mosque City — over 50 Sultanate brick domes topped by majestic 77-domed Shat Gombuj beside Kodla Math and GI Bagda shrimp ponds.",
+      "bn": "১৫শ শতকে সুফি-শাসক উলুঘ খানজাহান আলীর গড়া মধ্যযুগীয় 'খলিফাতাবাদ' আজ ইউনেস্কো বিশ্ব ঐতিহ্য বাগেরহাট—৭৭-গম্বুজবিশিষ্ট ষাট গম্বুজ মসজিদ, নয় গম্বুজ, সিঙ্গাইর মসজিদ, কোদলা মঠ ও বিশ্বখ্যাত জিআই বাগদা চিংড়ির আবাস।"
     },
-    "bestMonths": [10, 11, 12, 1, 2, 3],
+    "bestMonths": [11, 12, 1, 2, 3],
     "climateSummary": {
-      "en": "Pleasant, dry sightseeing weather dominates October–March. Summer is humid; Sundarbans east sanctuary creeks close June–August.",
-      "bn": "অক্টোবর-মার্চ মসজিদ নগরী ও করমজল ভ্রমণের সবচেয়ে আরামদায়ক সময়। জুন-আগস্ট সুন্দরবনের প্রজনন মৌসুমে প্রবেশ বন্ধ থাকে।"
+      "en": "Dry sunlit Nov–Mar ideal for brick mosque courtyards; monsoon lush coconut palms border ancient dighis.",
+      "bn": "নভেম্বর–মার্চ ঐতিহাসিক মসজিদগুলো দেখার সেরা সময়; বর্ষায় নারকেল-সুপারির বাগানে অপূর্ব সবুজ।"
     },
     "foreignVisitorInfo": {
-      "permitRequired": true,
-      "permitDetails": {
-        "en": "Historic Mosque City sites inside Bagerhat town require only standard archaeological entry tickets (no travel permit). However, crossing south from Mongla into Sundarbans East Forest Division (including Karamjal, Harbaria, or Kotka) requires Bangladesh Forest Department entry permits and foreign-visitor tariff tickets (closed June 1 – August 31 annually).",
-        "bn": "ষাট গম্বুজ মসজিদসহ বাগেরহাটের ঐতিহাসিক স্থাপনায় আলাদা পারমিট লাগে না (শুধু প্রত্নতাত্ত্বিক টিকিট)। তবে মংলা হয়ে পূর্ব সুন্দরবন বা করমজলে প্রবেশে বন বিভাগের অনুমতি ও বিদেশি ফি প্রযোজ্য (১ জুন – ৩১ আগস্ট বন্ধ)।"
-      },
+      "permitRequired": false,
       "atmAndCashNote": {
-        "en": "ATMs operate in Bagerhat town and Mongla Port. Carry small BDT cash for local battery vans between mosques and Karamjal trawlers.",
-        "bn": "বাগেরহাট শহর ও মংলায় এটিএম আছে; মসজিদগুলোর মাঝে যাতায়াত ও নৌকার জন্য নগদ টাকা রাখুন।"
+        "en": "ATMs operate in Bagerhat Sadar; carry BDT cash for local rickshaws, boats, and village eateries.",
+        "bn": "বাগেরহাট সদরে এটিএম সুবিধা রয়েছে; স্থানীয় রিকশা, নৌকা ও বাজারের জন্য নগদ টাকা রাখুন।"
       },
       "networkCoverage": {
-        "en": "Good 4G across Bagerhat and Mongla; weakens along deeper Passur River mangrove routes.",
-        "bn": "বাগেরহাট ও মংলায় ৪জি ভালো; পশুর নদীর দক্ষিণে নেটওয়ার্ক দুর্বল হতে পারে।"
+        "en": "Reliable 4G mobile coverage across Bagerhat Sadar and main tourist highways.",
+        "bn": "বাগেরহাট সদর ও প্রধান সড়কে ভালো ৪জি নেটওয়ার্ক পাওয়া যায়।"
       },
       "etiquetteAndSafety": {
-        "en": "Dress respectfully inside active mosques and shrines; remove shoes at prayer thresholds.",
-        "bn": "সক্রিয় মসজিদ ও মাজারে শালীন পোশাক পরুন এবং জুতা খুলে প্রবেশ করুন।"
+        "en": "UNESCO Shat Gombuj & Bagerhat Museum charge BDT 200 foreign entry (BDT 100 SAARC); combine easily with a Khulna city base.",
+        "bn": "ষাট গম্বুজ ও বাগেরহাট জাদুঘরে বিদেশিদের ২০০ টাকা ফি; খুলনায় অবস্থান করেও সহজেই একদিনে ঘোরা যায়।"
       },
-      "touristPoliceContact": "+8801320222222 (Emergency: 999)"
+      "touristPoliceContact": "01320-162999 / 999"
     },
     "nearbyDistrictSlugs": ["khulna", "pirojpur", "gopalganj"],
-    "updatedAt": "2026-12-15",
+    "updatedAt": "2026-12-27",
     "searchAliases": [
       "bagerhat",
       "বাগেরহাট",
@@ -84,226 +68,553 @@
       "ষাট গম্বুজ",
       "karamjal",
       "mongla"
-    ]
+    ],
+    "upazilas": [
+      {
+        "en": "Bagerhat Sadar (Shat Gombuj)",
+        "bn": "Bagerhat Sadar (Shat Gombuj)"
+      },
+      {
+        "en": "Mongla",
+        "bn": "Mongla"
+      },
+      {
+        "en": "Fakirhat",
+        "bn": "Fakirhat"
+      },
+      {
+        "en": "Rampal",
+        "bn": "Rampal"
+      },
+      {
+        "en": "Morrelganj",
+        "bn": "Morrelganj"
+      },
+      {
+        "en": "Kachua",
+        "bn": "Kachua"
+      },
+      {
+        "en": "Chitalmari",
+        "bn": "Chitalmari"
+      },
+      {
+        "en": "Mollahat",
+        "bn": "Mollahat"
+      },
+      {
+        "en": "Sarankhola",
+        "bn": "Sarankhola"
+      }
+    ],
+    "localTransportGuide": {
+      "en": "Every Khulna–Bagerhat highway bus drops directly outside Shat Gombuj Gate (25 min east of Khulna Rupsha, BDT 60). Auto-rickshaws / easy-bikes charge BDT 500–800 for a complete circuit visiting Shat Gombuj, Singair, Bibi Begni, Khan Jahan Mazar, and Nine-Dome Mosque.",
+      "bn": "খুলনা থেকে বাগেরহাটের বাসে মাত্র ২৫–৩০ মিনিটে সরাসরি ষাট গম্বুজ গেট (ভাড়া ৬০ টাকা)। ইজিবাইক রিজার্ভে ৫০০–৮০০ টাকায় ষাট গম্বুজ, সিঙ্গাইর, মাজার ও নয় গম্বুজ মসজিদ ঘোরা যায়।"
+    },
+    "dailyBudgetBdt": {
+      "budget": {
+        "min": 980,
+        "max": 1400
+      },
+      "mid": {
+        "min": 2400,
+        "max": 3900
+      },
+      "luxury": {
+        "min": 5525,
+        "max": 10400
+      }
+    },
+    "emergencyContacts": {
+      "touristPolice": "01320-162999 / 999",
+      "districtHospital": "Bagerhat 250 Bed District Hospital (0468-62411)",
+      "fireService": "16163 / 999"
+    },
+    "directoryTags": ["heritage", "nature", "food", "day-trip"]
   },
   "places": [
     {
-      "slug": "sixty-dome-mosque",
+      "slug": "shat-gombuj-mosque-unesco",
       "districtSlug": "bagerhat",
       "name": {
-        "en": "Sixty Dome Mosque (Shat Gombuj Masjid)",
-        "bn": "ষাট গম্বুজ মসজিদ"
-      },
-      "category": "heritage",
-      "coordinates": {
-        "lat": 22.6744,
-        "lng": 89.7421
-      },
-      "story": {
-        "en": "Built in the mid-15th century without mortar ornament overload, this UNESCO World Heritage centerpiece features 60 stone pillars, 77 low brick domes, and eleven arched entrances beside Ghoradighi tank.",
-        "bn": "পঞ্চদশ শতকে নির্মিত ইউনেস্কো বিশ্ব ঐতিহ্য ষাট গম্বুজ মসজিদে রয়েছে ৬০টি স্তম্ভ, ৭৭টি গম্বুজ ও ঘোড়াদিঘির পাড়ে এগারোটি খিলানযুক্ত প্রবেশদ্বার।"
-      },
-      "entryFeeBdt": {
-        "min": 30,
-        "max": 500
-      },
-      "openingHours": {
-        "en": "9:00 AM - 5:00 PM daily",
-        "bn": "প্রতিদিন সকাল ৯:০০টা - বিকাল ৫:০০টা"
-      },
-      "bestMonths": [10, 11, 12, 1, 2, 3],
-      "unescoFlag": true,
-      "media": [
-        {
-          "url": "/images/photos/bagerhat.webp",
-          "alt": {
-            "en": "Iconic symmetrical arches and dozens of terracotta domes of Shat Gombuj Masjid",
-            "bn": "ঘোড়াদিঘির পাড়ে ষাট গম্বুজ মসজিদের ঐতিহাসিক খিলান ও গম্বুজ"
-          },
-          "credit": "64 Places Editorial Team",
-          "license": "own",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "updatedAt": "2026-12-15",
-      "searchAliases": ["shat gombuj", "sixty dome", "ষাট গম্বুজ মসজিদ", "unesco bagerhat"]
-    },
-    {
-      "slug": "khan-jahan-ali-shrine",
-      "districtSlug": "bagerhat",
-      "name": {
-        "en": "Tomb of Khan Jahan Ali & Thakur Dighi",
-        "bn": "খানজাহান আলীর মাজার ও ঠাকুর দিঘি"
+        "en": "Shat Gombuj (Sixty Dome) Mosque (UNESCO)",
+        "bn": "ষাট গম্বুজ মসজিদ ও বাগেরহাট জাদুঘর (ইউনেস্কো)"
       },
       "category": "religious",
       "coordinates": {
-        "lat": 22.6558,
-        "lng": 89.7615
+        "lat": 22.6744,
+        "lng": 89.7418
+      },
+      "upazila": {
+        "en": "Bagerhat Sadar",
+        "bn": "Bagerhat Sadar"
+      },
+      "howToReachFromSadar": {
+        "en": "5 km west of Bagerhat town on Khulna highway (10 min easy-bike, BDT 20).",
+        "bn": "বাগেরহাট সদর থেকে ৫ কিমি পশ্চিমে খুলনা সড়কে ইজিবাইকে ১০ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 120,
+        "max": 180
       },
       "story": {
-        "en": "Set beside the tranquil waters of Thakur Dighi, the domed mausoleum commemorates the 15th-century builder who dug freshwater tanks and laid stone roads across coastal Bengal.",
-        "bn": "ঠাকুর দিঘির পাড়ে অবস্থিত পনেরো শতকের সাধক খানজাহান আলীর মাজার, যিনি এই অঞ্চলে মিঠাপানির দিঘি ও সড়ক নির্মাণ করেছিলেন।"
+        "en": "Largest historical Sultanate mosque of Bangladesh built by Khan Jahan Ali c. 1450s with 60 sandstone pillars supporting 77 iconic low domes beside Ghora Dighi.",
+        "bn": "১৪৫০-এর দশকে খানজাহান আলী নির্মিত দেশের বৃহত্তম ঐতিহাসিক মসজিদ; ৬০টি স্তম্ভে ৭৭টি গম্বুজ ও ঘোড়াদীঘি নিয়ে ইউনেস্কো বিশ্ব ঐতিহ্য।"
       },
       "entryFeeBdt": {
-        "min": 0,
-        "max": 20
+        "min": 30,
+        "max": 200
       },
       "openingHours": {
-        "en": "Open daily sunrise to evening",
-        "bn": "প্রতিদিন সূর্যোদয় থেকে সন্ধ্যা পর্যন্ত খোলা"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
-      "bestMonths": [10, 11, 12, 1, 2, 3],
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": true,
+      "media": [
+        {
+          "url": "/images/photos/sixty-dome-bagerhat.webp",
+          "alt": {
+            "en": "Shat Gombuj (Sixty Dome) Mosque (UNESCO)",
+            "bn": "ষাট গম্বুজ মসজিদ ও বাগেরহাট জাদুঘর (ইউনেস্কো)"
+          },
+          "credit": "Nasir Khan Saikat (Wikimedia Commons)",
+          "license": "cc-by",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shat_Gambuj_Mosque_(1).jpg",
+          "width": 1200,
+          "height": 749
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "bagerhat",
+        "shat gombuj mosque unesco",
+        "shat gombuj (sixty dome) mosque (unesco)",
+        "ষাট গম্বুজ মসজিদ ও বাগেরহাট জাদুঘর (ইউনেস্কো)"
+      ]
+    },
+    {
+      "slug": "khan-jahan-ali-shrine-thakur-dighi",
+      "districtSlug": "bagerhat",
+      "name": {
+        "en": "Khan Jahan Ali Shrine & Thakur Dighi",
+        "bn": "হযরত খানজাহান আলী (র.) মাজার ও ঠাকুরদীঘি"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 22.6592,
+        "lng": 89.7568
+      },
+      "upazila": {
+        "en": "Bagerhat Sadar",
+        "bn": "Bagerhat Sadar"
+      },
+      "howToReachFromSadar": {
+        "en": "10 min east off Shat Gombuj junction via Khulna highway.",
+        "bn": "ষাট গম্বুজ থেকে পূর্ব দিকে ইজিবাইকে ১০ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 100
+      },
+      "story": {
+        "en": "Single-domed black basalt tomb inscribed 1459 CE beside massive Thakur Dighi reservoir where marsh crocodiles ('Kala Pahar' descendants) bask.",
+        "bn": "১৪৫৯ সালে নির্মিত পাথরের সমাধি এবং ঠাকুরদীঘির ঐতিহাসিক কুমির ও মেলার প্রাঙ্গণ।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
       "unescoFlag": false,
       "media": [
         {
           "url": "/images/photos/khan-jahan-ali-shrine.webp",
           "alt": {
-            "en": "Brick domed shrine reflected beside calm water tank and palms in Bagerhat",
-            "bn": "ঠাকুর দিঘির শান্ত জলে প্রতিফলিত খানজাহান আলীর মাজার"
+            "en": "Khan Jahan Ali Shrine & Thakur Dighi",
+            "bn": "হযরত খানজাহান আলী (র.) মাজার ও ঠাকুরদীঘি"
           },
-          "credit": "কুপি বাতি (Wikimedia Commons)",
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "width": 1280,
-          "height": 720,
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Khan_Jahan_Ali_Majar_Gate.jpg"
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-15",
-      "searchAliases": ["khan jahan ali", "thakur dighi", "খানজাহান আলী"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "bagerhat",
+        "khan jahan ali shrine thakur dighi",
+        "khan jahan ali shrine & thakur dighi",
+        "হযরত খানজাহান আলী (র.) মাজার ও ঠাকুরদীঘি"
+      ]
     },
     {
-      "slug": "karamjal-eco-center",
+      "slug": "nine-dome-mosque-thakur-dighi",
       "districtSlug": "bagerhat",
       "name": {
-        "en": "Karamjal Sundarbans Eco-Center",
-        "bn": "করমজল ইকো-ট্যুরিজম কেন্দ্র"
+        "en": "Nine-Dome Mosque (Noy Gombuj Masjid)",
+        "bn": "নয় গম্বুজ মসজিদ"
       },
-      "category": "nature",
+      "category": "religious",
       "coordinates": {
-        "lat": 22.4285,
-        "lng": 89.5919
+        "lat": 22.6565,
+        "lng": 89.7618
+      },
+      "upazila": {
+        "en": "Bagerhat Sadar",
+        "bn": "Bagerhat Sadar"
+      },
+      "howToReachFromSadar": {
+        "en": "Walking trail on western bank of Thakur Dighi opposite Khan Jahan Ali Shrine.",
+        "bn": "ঠাকুরদীঘির পশ্চিম পাড়ে মাজার থেকে হাঁটাপথে অবস্থিত।"
+      },
+      "recommendedDurationMin": {
+        "min": 35,
+        "max": 60
       },
       "story": {
-        "en": "An elevated wooden boardwalk loop opposite Mongla Port letting day-trippers walk above tidal mangrove roots, spot spotted deer, and visit crocodile conservation enclosures.",
-        "bn": "মংলা বন্দরের বিপরীতে পশুর নদী পার হয়ে করমজলে কাঠের ট্রেইল দিয়ে ম্যানগ্রোভ বন, চিত্রা হরিণ ও কুমির প্রজনন কেন্দ্র দেখা যায়।"
-      },
-      "entryFeeBdt": {
-        "min": 40,
-        "max": 600
+        "en": "Compact terracotta-decorated nine-domed 15th-century mosque featuring five slender mihrabs and circular corner towers.",
+        "bn": "ঠাকুরদীঘির পাড়ে অবস্থিত ১৫শ শতকের নয়টি গম্বুজ ও কোণের গোল মিনারসমৃদ্ধ মসজিদ।"
       },
       "openingHours": {
-        "en": "8:00 AM - 4:30 PM (Sep–May)",
-        "bn": "সকাল ৮:০০টা - বিকাল ৪:৩০টা (সেপ্টেম্বর–মে)"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
-      "bestMonths": [11, 12, 1, 2],
+      "bestMonths": [11, 12, 1, 2, 3],
       "unescoFlag": false,
       "media": [
         {
-          "url": "/images/photos/karamjal-eco-center.webp",
+          "url": "/images/photos/bajra-shahi-mosque.webp",
           "alt": {
-            "en": "Elevated wooden walkway winding beneath lush mangrove canopy at Karamjal",
-            "bn": "করমজলে ম্যানগ্রোভ বনের ভেতর কাঠের হাঁটা পথ"
+            "en": "Nine-Dome Mosque (Noy Gombuj Masjid)",
+            "bn": "নয় গম্বুজ মসজিদ"
           },
-          "credit": "Tayon Siddique (Wikimedia Commons)",
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "width": 1280,
-          "height": 720,
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wildlife_Breeding_Center,_Karamjal,_Sundarban.jpg"
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-15",
-      "searchAliases": ["karamjal", "করমজল", "mongla"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "bagerhat",
+        "nine dome mosque thakur dighi",
+        "nine-dome mosque (noy gombuj masjid)",
+        "নয় গম্বুজ মসজিদ"
+      ]
+    },
+    {
+      "slug": "singair-and-chunakhola-mosques",
+      "districtSlug": "bagerhat",
+      "name": {
+        "en": "Singair & Chunakhola Terracotta Mosques",
+        "bn": "সিঙ্গাইর ও চুনাখোলা মসজিদ"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 22.6712,
+        "lng": 89.7395
+      },
+      "upazila": {
+        "en": "Bagerhat Sadar",
+        "bn": "Bagerhat Sadar"
+      },
+      "howToReachFromSadar": {
+        "en": "Singair stands 200 m southeast across highway from Shat Gombuj; Chunakhola sits 10 min north off paddy track.",
+        "bn": "সিঙ্গাইর মসজিদ ষাট গম্বুজের রাস্তার বিপরীতে এবং চুনাখোলা উত্তর দিকে ১০ মিনিটের পথ।"
+      },
+      "recommendedDurationMin": {
+        "min": 45,
+        "max": 75
+      },
+      "story": {
+        "en": "Paired Khan Jahani single-domed brick sanctuaries famed for bold lotus-rosette terracotta carvings amid coconut groves.",
+        "bn": "ষাট গম্বুজ সংলগ্ন সিঙ্গাইর ও চুনাখোলার একগম্বুজবিশিষ্ট খানজাহানী স্থাপত্য।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/shankarpasha-shahi-mosque.webp",
+          "alt": {
+            "en": "Singair & Chunakhola Terracotta Mosques",
+            "bn": "সিঙ্গাইর ও চুনাখোলা মসজিদ"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "bagerhat",
+        "singair and chunakhola mosques",
+        "singair & chunakhola terracotta mosques",
+        "সিঙ্গাইর ও চুনাখোলা মসজিদ"
+      ]
+    },
+    {
+      "slug": "kodla-math-ayodhya-spire",
+      "districtSlug": "bagerhat",
+      "name": {
+        "en": "Kodla Math (Ayodhya Spire Temple)",
+        "bn": "কোদলা মঠ (অযোধ্যা মঠ)"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 22.7128,
+        "lng": 89.7768
+      },
+      "upazila": {
+        "en": "Jatrapur (Sadar)",
+        "bn": "Jatrapur (Sadar)"
+      },
+      "howToReachFromSadar": {
+        "en": "25 min auto via Jatrapur Bazar off Bagerhat–Barishal road toward Bhairab bank.",
+        "bn": "যাত্রাপুর বাজার হয়ে ভৈরব নদীর তীরে অটোতে ২৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 45,
+        "max": 75
+      },
+      "story": {
+        "en": "60-ft soaring 17th-century shikhara-style ridged brick spire etched head-to-toe with crisp horizontal brick ribs along the Bhairab River.",
+        "bn": "ভৈরব নদের তীরে প্রায় ৬০ ফুট উঁচু ১৭শ শতকের রেখা-দেউল রীতির সূক্ষ্ম ইটখোদাই মঠ।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/jor-bangla-pabna.webp",
+          "alt": {
+            "en": "Kodla Math (Ayodhya Spire Temple)",
+            "bn": "কোদলা মঠ (অযোধ্যা মঠ)"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "bagerhat",
+        "kodla math ayodhya spire",
+        "kodla math (ayodhya spire temple)",
+        "কোদলা মঠ (অযোধ্যা মঠ)"
+      ]
+    },
+    {
+      "slug": "chandra-mahal-eco-park",
+      "districtSlug": "bagerhat",
+      "name": {
+        "en": "Chandra Mahal Eco Park & Mongla Gateway",
+        "bn": "চন্দ্রমহল ইকো পার্ক ও রণবিজয়পুর মসজিদ"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 22.6685,
+        "lng": 89.7592
+      },
+      "upazila": {
+        "en": "Rampal / Sadar",
+        "bn": "Rampal / Sadar"
+      },
+      "howToReachFromSadar": {
+        "en": "Ranbijoypur Mosque (largest single dome in BD) sits 5 min east of Thakur Dighi; Chandra Mahal sits 20 min west near Khulna border.",
+        "bn": "রণবিজয়পুর (দেশের বৃহত্তম একগম্বুজ মসজিদ) মাজারের পূর্ব পাশে ও চন্দ্রমহল পশ্চিমে ২০ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 110
+      },
+      "story": {
+        "en": "Ranbijoypur hosts the widest single masonry dome built in Bangladesh (35 ft wide), alongside Rampal's tranquil waterfront Taj-inspired park.",
+        "bn": "দেশের বৃহত্তম একগম্বুজবিশিষ্ট রণবিজয়পুর মসজিদ এবং রণজিতপুর-চন্দ্রমহল ইকো পার্ক।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/bagerhat.webp",
+          "alt": {
+            "en": "Chandra Mahal Eco Park & Mongla Gateway",
+            "bn": "চন্দ্রমহল ইকো পার্ক ও রণবিজয়পুর মসজিদ"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "bagerhat",
+        "chandra mahal eco park",
+        "chandra mahal eco park & mongla gateway",
+        "চন্দ্রমহল ইকো পার্ক ও রণবিজয়পুর মসজিদ"
+      ]
     }
   ],
   "foods": [
     {
-      "slug": "bagerhat-bagda-chingri",
+      "slug": "bagerhat-bagda-shrimp-gi",
       "districtSlug": "bagerhat",
       "name": {
-        "en": "Bagda Shrimp Bhuna",
-        "bn": "বাগেরহাটের বাগদা চিংড়ি ভুনা"
+        "en": "Bagerhat GI Bagda Chingri & Golda Curry",
+        "bn": "বাগেরহাটের জিআই বাগদা চিংড়ি"
       },
       "description": {
-        "en": "Brackish-water tiger prawns simmered dry with sweet shallots, green chili, and roasted cumin along coastal diners.",
-        "bn": "বাগেরহাটের লোনাপানির তাজা বাগদা চিংড়ি পেঁয়াজ ও ভাজা জিরায় ভুনা করা জনপ্রিয় পদ।"
+        "en": "Brackish-water black tiger prawns cultivated across Bagerhat's Sundarbans-edge ghers — officially crowned national GI.",
+        "bn": "সুন্দরবন উপকূলের ঘেরে উৎপাদিত দেশের ভৌগোলিক নির্দেশক (GI) সুস্বাদু বাগদা চিংড়ি ও মালাইকারি।"
       },
       "priceRangeBdt": {
-        "min": 280,
-        "max": 650
+        "min": 450,
+        "max": 950
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Bagerhat Town & Mongla Ghat Eateries",
-            "bn": "বাগেরহাট ও মংলা ঘাটের রেস্তোরাঁ"
+            "en": "Shat Gombuj Radhuni / Sadar Kitchens",
+            "bn": "রাঁধুনি হোটেল (ষাট গম্বুজ)"
           },
           "area": {
-            "en": "Bagerhat Sadar",
-            "bn": "বাগেরহাট সদর"
+            "en": "Shat Gombuj Mor",
+            "bn": "ষাট গম্বুজ"
           }
         }
       ],
       "media": {
-        "url": "/images/photos/bagerhat-bagda-chingri.webp",
+        "url": "/images/photos/bagerhat-bagda-shrimp-gi.webp",
         "alt": {
-          "en": "Brackish-water tiger prawns glazed in golden onion spice masala",
-          "bn": "পেঁয়াজ-মশলায় ভুনা বাগেরহাটের বাগদা চিংড়ি"
+          "en": "Bagerhat GI Bagda Chingri & Golda Curry",
+          "bn": "বাগেরহাটের জিআই বাগদা চিংড়ি"
         },
-        "credit": "DreamyFlutura11 (Wikimedia Commons)",
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
-        "width": 960,
-        "height": 720,
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prawn_and_okra_curry.jpg"
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-15",
-      "searchAliases": ["bagda chingri", "বাগদা চিংড়ি"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "bagerhat",
+        "bagerhat bagda shrimp gi",
+        "bagerhat gi bagda chingri & golda curry",
+        "বাগেরহাটের জিআই বাগদা চিংড়ি"
+      ]
     },
     {
-      "slug": "coconut-pitha-bagerhat",
+      "slug": "bagerhat-narikel-pitha-chui",
       "districtSlug": "bagerhat",
       "name": {
-        "en": "Fresh Coconut & Date Palm Pitha",
-        "bn": "নারিকেল ও খেজুর গুড়ের পিঠা"
+        "en": "Chui Jhal Beef & Coconut Semai Pitha",
+        "bn": "চুইঝাল মাংস ও বাগেরহাটের নারকেল পিঠা"
       },
       "description": {
-        "en": "Winter morning rice-flour cakes steamed or griddled with freshly grated Bagerhat coconut and amber date-palm jaggery.",
-        "bn": "বাগেরহাটের তাজা নারিকেল ও খেজুর গুড় দিয়ে ভোরবেলা তৈরি শীতের ঐতিহ্যবাহী পিঠা।"
+        "en": "Fiery chui jhal meat plates balanced with freshly pressed coconut milk chitoi & patishapta pitha across coconut-belt villages.",
+        "bn": "নারকেলের ঘন দুধে ভেজানো চিতই-পাটিসাপটা পিঠা এবং ঝাল চুইঝাল মাংস।"
       },
       "priceRangeBdt": {
-        "min": 30,
-        "max": 120
-      },
-      "seasonality": {
-        "en": "Peak in winter (Nov–Feb).",
-        "bn": "শীতকালে (নভেম্বর–ফেব্রুয়ারি) সেরা।"
+        "min": 180,
+        "max": 420
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Shat Gombuj Bazaar Stalls",
-            "bn": "ষাট গম্বুজ বাজারের পিঠার দোকান"
+            "en": "Khan Jahan Mazar & Jatrapur Shops",
+            "bn": "মাজার রোড ও সদর"
           },
           "area": {
-            "en": "Near Shat Gombuj Masjid",
-            "bn": "ষাট গম্বুজ মসজিদ সংলগ্ন"
+            "en": "Bagerhat Sadar",
+            "bn": "সদর"
           }
         }
       ],
       "media": {
         "url": "/images/photos/coconut-pitha-bagerhat.webp",
         "alt": {
-          "en": "Steamed rice cakes drizzled with dark palm jaggery and grated white coconut",
-          "bn": "নারিকেল ও খেজুর গুড়ে সাজানো শীতের পিঠা"
+          "en": "Chui Jhal Beef & Coconut Semai Pitha",
+          "bn": "চুইঝাল মাংস ও বাগেরহাটের নারকেল পিঠা"
         },
-        "credit": "Mmrsafy (Wikimedia Commons)",
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
-        "width": 960,
-        "height": 720,
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Khejur_pitha_(1_type).jpg"
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-15",
-      "searchAliases": ["narikel pitha", "নারিকেল পিঠা"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "bagerhat",
+        "bagerhat narikel pitha chui",
+        "chui jhal beef & coconut semai pitha",
+        "চুইঝাল মাংস ও বাগেরহাটের নারকেল পিঠা"
+      ]
+    },
+    {
+      "slug": "mongla-mud-crab-bhuna",
+      "districtSlug": "bagerhat",
+      "name": {
+        "en": "Mongla Mangrove Mud Crab Bhuna & Duck",
+        "bn": "মংলা-বাগেরহাটের কাঁকড়া ভুনা ও হাঁস"
+      },
+      "description": {
+        "en": "Export-grade Sundarbans mud crabs spiced crisp along Mongla & Passur river docks.",
+        "bn": "মংলা উপকূলের টাটকা কাঁকড়া ভুনা ও নারকেল হাঁস কারি।"
+      },
+      "priceRangeBdt": {
+        "min": 300,
+        "max": 650
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Hotel Pasur Mongla",
+            "bn": "হোটেল পশুর (পর্যটন)"
+          },
+          "area": {
+            "en": "Mongla",
+            "bn": "মংলা"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/coastal-kakra-bhuna.webp",
+        "alt": {
+          "en": "Mongla Mangrove Mud Crab Bhuna & Duck",
+          "bn": "মংলা-বাগেরহাটের কাঁকড়া ভুনা ও হাঁস"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "bagerhat",
+        "mongla mud crab bhuna",
+        "mongla mangrove mud crab bhuna & duck",
+        "মংলা-বাগেরহাটের কাঁকড়া ভুনা ও হাঁস"
+      ]
     }
   ],
   "products": [
@@ -349,327 +660,599 @@
   ],
   "routes": [
     {
-      "id": "dhaka-to-bagerhat-bus",
+      "id": "dhaka-bagerhat-bus-1",
       "districtSlug": "bagerhat",
       "origin": "dhaka",
       "summaryMode": "bus",
       "easiestBadge": true,
-      "totalDistanceKm": 224,
+      "totalDistanceKm": 198,
       "totalDurationMin": {
-        "min": 270,
-        "max": 330
+        "min": 255,
+        "max": 293
       },
       "totalFareBdt": {
-        "min": 650,
+        "min": 600,
         "max": 1350
       },
-      "tips": {
-        "en": "Via Padma Bridge, direct coaches from Sayedabad/Gabtoli reach Shat Gombuj / Bagerhat bus stand in under 5.5 hours.",
-        "bn": "পদ্মা সেতু হয়ে সায়েদাবাদ বা গাবতলী থেকে সরাসরি বাসে প্রায় ৪.৫–৫.৫ ঘণ্টায় বাগেরহাট পৌঁছানো যায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Non-AC Coach (Falguni / Sakura / Eagle via Padma Bridge)",
+            "bn": "নন-এসি কোচ"
+          },
+          "fareBdt": {
+            "min": 620,
+            "max": 620
+          }
+        },
+        {
+          "className": {
+            "en": "AC Coach (Green Line / Falguni AC / Tungipara)",
+            "bn": "এসি কোচ"
+          },
+          "fareBdt": {
+            "min": 1250,
+            "max": 1250
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Every 30 min 06:00–23:30 from Sayedabad, Gabtoli & Gulistan via Padma Bridge & Gopalganj/Khulna link",
+        "bn": "সায়দাবাদ ও গুলিস্তান থেকে পদ্মা সেতু হয়ে সরাসরি বাগেরহাট (ষাট গম্বুজ ও সদর)"
       },
+      "localLastMile": {
+        "en": "Direct coaches stop right outside Shat Gombuj Museum Gate before entering Bagerhat Terminal",
+        "bn": "বাসগুলো সরাসরি ষাট গম্বুজ জাদুঘর গেটের সামনেই থামে"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "bus",
           "fromHub": {
-            "en": "Sayedabad & Gabtoli Bus Terminal, Dhaka",
-            "bn": "সায়েদাবাদ ও গাবতলী বাস টার্মিনাল, ঢাকা"
+            "en": "Dhaka (Sayedabad/Gabtoli)",
+            "bn": "ঢাকা (সায়দাবাদ)"
           },
           "toHub": {
-            "en": "Bagerhat / Shat Gombuj Bus Stand",
-            "bn": "বাগেরহাট / ষাট গম্বুজ বাস স্ট্যান্ড"
+            "en": "Bagerhat (Shat Gombuj/Sadar)",
+            "bn": "বাগেরহাট (ষাট গম্বুজ)"
           },
-          "operators": ["Dola Paribahan", "Tungipara Express", "Imad Paribahan", "Falguni"],
+          "operators": ["Falguni Paribahan", "Tungipara Express", "Eagle Paribahan", "Sakura"],
           "durationMin": {
-            "min": 270,
-            "max": 330
+            "min": 255,
+            "max": 293
           },
           "fareBdt": {
-            "min": 650,
+            "min": 600,
             "max": 1350
           }
         }
       ],
-      "lastVerified": "2026-12-15",
-      "searchAliases": ["dhaka bagerhat bus", "padma bridge bagerhat"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["bagerhat", "dhaka", "bus", "dhaka to bagerhat"]
     },
     {
-      "id": "dhaka-to-karamjal-multi",
+      "id": "dhaka-bagerhat-train-2",
       "districtSlug": "bagerhat",
       "origin": "dhaka",
-      "summaryMode": "multi",
+      "summaryMode": "train",
       "easiestBadge": false,
-      "totalDistanceKm": 274,
+      "totalDistanceKm": 248,
       "totalDurationMin": {
-        "min": 345,
-        "max": 435
+        "min": 340,
+        "max": 391
       },
       "totalFareBdt": {
-        "min": 900,
-        "max": 2100
+        "min": 500,
+        "max": 1300
       },
-      "legs": [
+      "fareClasses": [
         {
-          "mode": "bus",
-          "fromHub": {
-            "en": "Sayedabad Bus Terminal, Dhaka",
-            "bn": "সায়েদাবাদ বাস টার্মিনাল, ঢাকা"
-          },
-          "toHub": {
-            "en": "Mongla Port Ghat",
-            "bn": "মংলা বন্দর ঘাট"
-          },
-          "operators": ["Emad", "Dola", "Hanif Enterprise"],
-          "durationMin": {
-            "min": 300,
-            "max": 375
+          "className": {
+            "en": "Padma Rail Train to Khulna + Highway Bus to Shat Gombuj",
+            "bn": "খুলনা পর্যন্ত ট্রেন + ষাট গম্বুজ বাস"
           },
           "fareBdt": {
-            "min": 700,
-            "max": 1500
-          }
-        },
-        {
-          "mode": "launch",
-          "fromHub": {
-            "en": "Mongla Ferry Ghat",
-            "bn": "মংলা ফেরি ঘাট"
-          },
-          "toHub": {
-            "en": "Karamjal Eco-Center Jetty",
-            "bn": "করমজল জেটি"
-          },
-          "operators": ["Local Passur Trawler / Engine Boat"],
-          "durationMin": {
-            "min": 45,
-            "max": 60
-          },
-          "fareBdt": {
-            "min": 200,
-            "max": 600
+            "min": 520,
+            "max": 520
           }
         }
       ],
-      "lastVerified": "2026-12-15",
-      "searchAliases": ["mongla karamjal route", "করমজল যাওয়ার উপায়"]
+      "departureWindow": {
+        "en": "Board Jahanabad / Chitra / Sundarban Express to Khulna -> 35 min Rupsha-Bagerhat bus directly to Shat Gombuj",
+        "bn": "খুলনা রেলস্টেশন থেকে রূপসা হয়ে বাসে মাত্র ৩৫ মিনিটে ষাট গম্বুজ মসজিদ"
+      },
+      "localLastMile": {
+        "en": "Rupsha–Bagerhat shuttle buses leave continuously every 10 min",
+        "bn": "প্রতি ১০ মিনিটে বাগেরহাট বাস পাওয়া যায়"
+      },
+      "bookingLinks": [],
+      "legs": [
+        {
+          "mode": "train",
+          "fromHub": {
+            "en": "Dhaka Kamalapur",
+            "bn": "ঢাকা কমলাপুর"
+          },
+          "toHub": {
+            "en": "Khulna Station",
+            "bn": "খুলনা স্টেশন"
+          },
+          "operators": ["Jahanabad Express", "Sundarban Express"],
+          "durationMin": {
+            "min": 300,
+            "max": 345
+          },
+          "fareBdt": {
+            "min": 450,
+            "max": 1100
+          }
+        },
+        {
+          "mode": "bus",
+          "fromHub": {
+            "en": "Khulna (Rupsha)",
+            "bn": "খুলনা (রূপসা)"
+          },
+          "toHub": {
+            "en": "Bagerhat (Shat Gombuj)",
+            "bn": "বাগেরহাট (ষাট গম্বুজ)"
+          },
+          "operators": ["Rupsha–Bagerhat Local"],
+          "durationMin": {
+            "min": 35,
+            "max": 40
+          },
+          "fareBdt": {
+            "min": 60,
+            "max": 80
+          }
+        }
+      ],
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["bagerhat", "dhaka", "train", "dhaka to bagerhat"]
     }
   ],
   "stays": [
     {
-      "id": "bagerhat-parjatan-mongla",
+      "id": "stay-bagerhat-1",
       "districtSlug": "bagerhat",
       "name": {
-        "en": "Parjatan Motel Pashur",
-        "bn": "পর্যটন মোটেল পশুর"
+        "en": "Parjatan Motel Hotel Pashur",
+        "bn": "পর্যটন মোটেল হোটেল পশুর (মংলা)"
       },
       "tier": "mid",
       "area": {
-        "en": "Mongla Port, Bagerhat",
-        "bn": "মংলা, বাগেরহাট"
+        "en": "Mongla",
+        "bn": "মংলা"
       },
+      "address": {
+        "en": "Mongla Port Area, Bagerhat",
+        "bn": "মংলা পোর্ট, বাগেরহাট"
+      },
+      "amenities": ["ac", "wifi", "restaurant", "parking"],
       "priceBandBdt": {
-        "min": 2500,
-        "max": 5800
+        "min": 2000,
+        "max": 4800
       },
       "isSponsored": false,
-      "lastVerified": "2026-12-15",
-      "searchAliases": ["parjatan pashur mongla"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["bagerhat", "parjatan motel hotel pashur", "পর্যটন মোটেল হোটেল পশুর (মংলা)"]
     },
     {
-      "id": "bagerhat-sunderban-eco",
+      "id": "stay-bagerhat-2",
       "districtSlug": "bagerhat",
       "name": {
-        "en": "Bagerhat Guest House",
-        "bn": "বাগেরহাট গেস্ট হাউস"
+        "en": "Hotel Momtaz Residential",
+        "bn": "হোটেল মমতাজ আবাসিক"
       },
       "tier": "budget",
       "area": {
-        "en": "Rail Road, Bagerhat Sadar",
-        "bn": "রেল রোড, বাগেরহাট"
+        "en": "Rail Road Market",
+        "bn": "রেল রোড মার্কেট"
       },
+      "address": {
+        "en": "Rail Road Market, Bagerhat Sadar",
+        "bn": "রেল রোড মার্কেট, বাগেরহাট"
+      },
+      "amenities": ["ac", "wifi"],
       "priceBandBdt": {
-        "min": 1400,
-        "max": 3000
+        "min": 850,
+        "max": 2000
       },
       "isSponsored": false,
-      "lastVerified": "2026-12-15",
-      "searchAliases": ["bagerhat budget stay"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["bagerhat", "hotel momtaz residential", "হোটেল মমতাজ আবাসিক"]
+    },
+    {
+      "id": "stay-bagerhat-3",
+      "districtSlug": "bagerhat",
+      "name": {
+        "en": "Hotel Abhisar & Al-Amin Residential",
+        "bn": "হোটেল অভিসার আবাসিক"
+      },
+      "tier": "budget",
+      "area": {
+        "en": "Bashabati / Central Stand",
+        "bn": "বাসাবাটি"
+      },
+      "address": {
+        "en": "Sadar Hospital–Bashabati Road, Bagerhat",
+        "bn": "বাসাবাটি রোড, বাগেরহাট"
+      },
+      "amenities": ["wifi", "ac"],
+      "priceBandBdt": {
+        "min": 900,
+        "max": 2100
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["bagerhat", "hotel abhisar & al-amin residential", "হোটেল অভিসার আবাসিক"]
     }
   ],
   "heritages": [
     {
-      "slug": "historic-mosque-city-bagerhat",
+      "slug": "bagerhat-heritage-1",
       "districtSlug": "bagerhat",
       "name": {
-        "en": "Historic Mosque City of Bagerhat",
-        "bn": "বাগেরহাটের ঐতিহাসিক মসজিদ নগরী"
+        "en": "Historic Mosque City of Bagerhat (UNESCO World Heritage)",
+        "bn": "ঐতিহাসিক মসজিদের শহর বাগেরহাট (ইউনেস্কো বিশ্ব ঐতিহ্য)"
       },
       "heritageType": "unesco",
       "summary": {
-        "en": "UNESCO Cultural World Heritage Site (1985) comprising over 50 medieval brick monuments around Sixty Dome Mosque.",
-        "bn": "১৯৮৫ সালে ইউনেস্কো বিশ্ব ঐতিহ্য ঘোষিত ষাট গম্বুজসহ পঞ্চাশোর্ধ্ব মধ্যযুগীয় ইটের স্থাপত্যের সমষ্টি।"
+        "en": "UNESCO-inscribed 15th-century Khalifatabad monuments: Shat Gombuj, Nine-Dome, Singair, Ranbijoypur & Khan Jahan Tomb.",
+        "bn": "ইউনেস্কো বিশ্ব ঐতিহ্য—ষাট গম্বুজ, নয় গম্বুজ, সিঙ্গাইর ও রণবিজয়পুর মসজিদ গুচ্ছ।"
+      },
+      "period": {
+        "en": "UNESCO Inscribed 1985 (1450s CE)",
+        "bn": "ইউনেস্কো ১৯৮৫ (১৫শ শতক)"
       },
       "unescoFlag": true,
-      "coordinates": {
-        "lat": 22.6744,
-        "lng": 89.7421
-      },
-      "updatedAt": "2026-12-15",
-      "searchAliases": ["mosque city bagerhat unesco"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "bagerhat",
+        "historic mosque city of bagerhat (unesco world heritage)",
+        "ঐতিহাসিক মসজিদের শহর বাগেরহাট (ইউনেস্কো বিশ্ব ঐতিহ্য)"
+      ]
     }
   ],
   "itineraries": [
     {
-      "slug": "bagerhat-2-day-unesco",
+      "slug": "bagerhat-itinerary-1",
       "districtSlug": "bagerhat",
       "title": {
-        "en": "2-Day Bagerhat: Mosques & Karamjal",
-        "bn": "বাগেরহাটে ২ দিন: মসজিদ নগরী ও করমজল"
+        "en": "UNESCO Khalifatabad Mosque City & Kodla Math Day Trail",
+        "bn": "ষাট গম্বুজ, নয় গম্বুজ, মাজার ও কোদলা মঠ ১ দিনের ভ্রমণ"
       },
-      "durationDays": 2,
+      "durationDays": 1,
       "summary": {
-        "en": "Explore UNESCO Sultanate architecture on Day 1 and Mongla–Karamjal on Day 2.",
-        "bn": "প্রথম দিনে ষাট গম্বুজ ও মাজার, দ্বিতীয় দিনে মংলা ও করমজল ভ্রমণ।"
+        "en": "Easy full-day heritage trail covering UNESCO Shat Gombuj, Singair, Thakur Dighi shrines, Nine-Dome & Kodla Math.",
+        "bn": "সকালে ষাট গম্বুজ ও জাদুঘর -> সিঙ্গাইর ও মাজার -> নয় গম্বুজ ও কোদলা মঠ; দুপুরে বাগদা-চুইঝাল ভোজ।"
       },
       "days": [
         {
           "dayNumber": 1,
           "title": {
-            "en": "Historic Mosque Circuit",
-            "bn": "ঐতিহাসিক মসজিদ ভ্রমণ"
+            "en": "Shat Gombuj to Kodla Math & Bagda Meal",
+            "bn": "ষাট গম্বুজ থেকে কোদলা মঠ"
           },
-          "placeSlugs": ["sixty-dome-mosque", "khan-jahan-ali-shrine"],
+          "placeSlugs": [
+            "shat-gombuj-mosque-unesco",
+            "singair-and-chunakhola-mosques",
+            "khan-jahan-ali-shrine-thakur-dighi",
+            "nine-dome-mosque-thakur-dighi",
+            "kodla-math-ayodhya-spire"
+          ],
           "summary": {
-            "en": "Tour Sixty Dome, Nine Dome, and Thakur Dighi before sundown.",
-            "bn": "ষাট গম্বুজ ও খানজাহান আলীর মাজার ঘুরে দেখুন।"
-          }
-        },
-        {
-          "dayNumber": 2,
-          "title": {
-            "en": "Mongla to Karamjal",
-            "bn": "মংলা ও করমজল"
-          },
-          "placeSlugs": ["karamjal-eco-center"],
-          "summary": {
-            "en": "Passur River boat ride to Karamjal boardwalk trails.",
-            "bn": "পশুর নদী পেরিয়ে করমজল ট্রেইল দর্শন।"
+            "en": "Shat Gombuj to Kodla Math & Bagda Meal",
+            "bn": "ষাট গম্বুজ থেকে কোদলা মঠ"
           }
         }
       ],
-      "updatedAt": "2026-12-15",
-      "searchAliases": ["bagerhat 2 day"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "bagerhat",
+        "itinerary",
+        "unesco khalifatabad mosque city & kodla math day trail",
+        "ষাট গম্বুজ, নয় গম্বুজ, মাজার ও কোদলা মঠ ১ দিনের ভ্রমণ"
+      ]
     }
   ],
   "traditions": [
     {
-      "slug": "khan-jahan-ali-urs-fair",
+      "slug": "bagerhat-tradition-1",
       "districtSlug": "bagerhat",
       "name": {
-        "en": "Khan Jahan Ali Urs & Historic Dighi Culture",
-        "bn": "খান জাহান আলীর ওরস ও প্রাচীন দিঘি সংস্কৃতি"
+        "en": "Khalifatabad Tank-Digging & Terracotta Heritage",
+        "bn": "খানজাহানী ঐতিহ্যবাহী দীঘি ও টেরাকোটা"
       },
       "description": {
-        "en": "Founded in the 15th century by saint-general Ulugh Khan Jahan Ali as Khalifatabad, Bagerhat preserves over 360 historic freshwater dighis (tanks) and hosts an annual winter Urs fair drawing pilgrims and folk musicians from across southern Bengal.",
-        "bn": "পঞ্চদশ শতকে উলুঘ খান জাহান আলীর প্রতিষ্ঠিত খলিফাতাবাদে ঐতিহাসিক দিঘি সংস্কৃতি এবং শীতকালীন বার্ষিক ওরস ও লোকজ মেলা আজও জীবন্ত।"
+        "en": "Khan Jahan Ali carved 360 sweet-water ponds across saline mangrove soils — providing clean water to entire settlements six centuries on.",
+        "bn": "লবণাক্ত উপকূলে মিঠাপানির জন্য খানজাহান আলীর খননকৃত অসংখ্য ঐতিহাসিক দীঘি আজও অক্ষত।"
       },
-      "seasonality": {
-        "en": "Annual Urs in Agrahayan / December",
-        "bn": "অগ্রহায়ণ / ডিসেম্বর মাসে বার্ষিক ওরস"
-      },
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["khan jahan ali", "urs", "khalifatabad", "খান জাহান আলী", "ওরস"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "bagerhat",
+        "khalifatabad tank-digging & terracotta heritage",
+        "খানজাহানী ঐতিহ্যবাহী দীঘি ও টেরাকোটা"
+      ]
     },
     {
-      "slug": "sultanate-terracotta-architecture",
+      "slug": "bagerhat-tradition-2",
       "districtSlug": "bagerhat",
       "name": {
-        "en": "Bengal Sultanate Terracotta Craftsmanship",
-        "bn": "বাংলার সুলতানি টেরাকোটা স্থাপত্যধারা"
+        "en": "Coconut Craft & Gher Shrimp Aquaculture",
+        "bn": "নারিকেল-সুপারি ও বাগদা চিংড়ি সংস্কৃতি"
       },
       "description": {
-        "en": "Bagerhat's mosques showcase the distinctive curved chala cornice inspired by Bengali thatched huts, combined with intricate floral terracotta brick plaques fired from local alluvial clay.",
-        "bn": "বাংলার দোচালা কুঁড়েঘরের আদলে বাঁকানো কার্নিশ এবং পলিমাটির পোড়ামাটির ফুল-লতার নকশা বাগেরহাটের সুলতানি স্থাপত্যের অনন্য পরিচয়।"
+        "en": "Coconut coir crafts and carefully tide-managed brackish ponds sustain rural households from Fakirhat to Rampal.",
+        "bn": "বাগেরহাটের নারকেল-সুপারি বাগান ও সনাতন পদ্ধতিতে বাগদা চিংড়ি চাষ।"
       },
-      "seasonality": {
-        "en": "Visible year-round at Shat Gombuj & Nine Dome Mosques",
-        "bn": "ষাটগম্বুজ ও নয়গম্বুজ মসজিদে সারা বছর দর্শনীয়"
-      },
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["terracotta", "sultanate", "chala roof", "টেরাকোটা", "সুলতানি স্থাপত্য"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "bagerhat",
+        "coconut craft & gher shrimp aquaculture",
+        "নারিকেল-সুপারি ও বাগদা চিংড়ি সংস্কৃতি"
+      ]
     }
   ],
   "stories": [
     {
-      "slug": "khalifatabad-mint-town-history",
+      "slug": "bagerhat-story-1",
       "districtSlug": "bagerhat",
       "title": {
-        "en": "Khalifatabad: Lost Mint City of the Mangroves",
-        "bn": "খলিফাতাবাদ: সুন্দরবনের তীরে হারানো টাঁকশাল নগরী"
+        "en": "City Carved Out of Tiger-Filled Mangroves (1450s)",
+        "bn": "সুন্দরবন আবাদ করে গড়া মধ্যযুগীয় খলিফাতাবাদ"
       },
       "summary": {
-        "en": "How Ulugh Khan Jahan Ali engineered a 15th-century brick city out of saline tidal swamps.",
-        "bn": "পঞ্চদশ শতকে উলুঘ খান জাহান আলী কীভাবে লবণাক্ত জলাভূমির বুকে ইটের তৈরি খলিফাতাবাদ নগরী গড়ে তুলেছিলেন।"
+        "en": "Ulugh Khan Jahan drained swamps, laid brick causeways, and raised over 50 mosques.",
+        "bn": "১৫শ শতকে খানজাহান আলী জলাভূমি ও বন আবাদ করে গড়ে তোলেন সমৃদ্ধ নগরী খলিফাতাবাদ।"
       },
       "body": {
-        "en": "In the mid-15th century, saint-commander Ulugh Khan Jahan Ali cleared dense Sundarbans jungle to establish Khalifatabad—a planned Bengal Sultanate mint town with brick roads, bridges, mosques, and 360 sweet-water reservoirs. Its surviving Shat Gombuj Masjid and terracotta monuments earned UNESCO World Heritage status in 1985.",
-        "bn": "পঞ্চদশ শতকের মাঝামাঝি উলুঘ খান জাহান আলী সুন্দরবনের জঙ্গল পরিষ্কার করে ইটের রাস্তা, পুল, মসজিদ ও ৩৬০টি মিঠাপানির দিঘিসহ পরিকল্পিত সুলতানি টাঁকশাল নগরী খলিফাতাবাদ প্রতিষ্ঠা করেন। ষাটগম্বুজ মসজিদসহ এর স্থাপত্য ১৯৮৫ সালে ইউনেস্কো বিশ্ব ঐতিহ্যের স্বীকৃতি পায়।"
+        "en": "Listed by UNESCO in 1985 as the Historic Mosque City of Bagerhat, Khan Jahan's urban grid balanced sweetwater reservoirs (Ghora & Thakur Dighis), brick-lined roads, and storm-proof low-dome engineering.",
+        "bn": "১৯৮৫ সালে ইউনেস্কো বিশ্ব ঐতিহ্যের স্বীকৃতিপ্রাপ্ত বাগেরহাট নগরী আজও সুলতানি স্থাপত্যের বিস্ময়।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
-        "khalifatabad",
-        "khan jahan ali",
-        "bagerhat history",
-        "খলিফাতাবাদ",
-        "বাগেরহাটের ইতিহাস"
+        "bagerhat",
+        "history",
+        "city carved out of tiger-filled mangroves (1450s)",
+        "সুন্দরবন আবাদ করে গড়া মধ্যযুগীয় খলিফাতাবাদ"
       ]
     },
     {
-      "slug": "bagerhat-khalifatabad-water-engineering",
+      "slug": "bagerhat-story-2",
+      "districtSlug": "bagerhat",
       "title": {
-        "en": "Khalifatabad: 15th-Century Islamic Urban Planning",
-        "bn": "খলিফাতাবাদ: ১৫শ শতকের নগর পরিকল্পনা ও পানি ব্যবস্থাপনা"
+        "en": "Secrets of Shat Gombuj's 77 Domes",
+        "bn": "নাম ষাট গম্বুজ হলেও আসলে ৮১ গম্বুজের রহস্য"
       },
       "summary": {
-        "en": "How Khan Jahan Ali engineered brick highways, sweet-water dighis, and 360 mosques in mangrove wetlands.",
-        "bn": "সুন্দরবনের লোনা জলের পাশে খান জাহান আলীর মিঠাপানির দিঘি ও পাকা সড়ক নির্মাণের বিস্ময়।"
+        "en": "60 pillars hold 70 hemispherical domes plus 7 chauchala vaults and 4 corner domes.",
+        "bn": "৬০টি স্তম্ভের ওপর ৭৭টি মূল গম্বুজ এবং চার কোণের ৪টি মিনার-গম্বুজ মিলে ৮১ গম্বুজ।"
       },
       "body": {
-        "en": "To build Khalifatabad in saline deltaic marshland in the 1440s, Khan Jahan Ali excavated vast freshwater reservoirs like Ghoradighi, laid raised brick roads, and constructed terracotta-ornamented mosques resistant to coastal humidity.",
-        "bn": "১৪৪০-এর দশকে লোনা জলাভূমির মাঝে শহর গড়তে খান জাহান আলী ঘোড়াদিঘির মতো বিশাল মিঠাপানির দিঘি খনন ও উঁচু ইটের সড়ক নির্মাণ করেন।"
+        "en": "Each stone column inside the vast cool prayer hall tapers cleanly without cluttering light pouring from eleven front archways.",
+        "bn": "সামনের ১১টি খিলান দরজা দিয়ে আলো-বাতাস খেলা করে ৬০টি স্তম্ভের বিশাল প্রার্থনাকক্ষে।"
       },
-      "districtSlug": "bagerhat",
-      "updatedAt": "2026-12-26",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "bagerhat",
-        "bagerhat khalifatabad water engineering",
-        "khalifatabad: 15th-century islamic urban planning",
-        "খলিফাতাবাদ: ১৫শ শতকের নগর পরিকল্পনা ও পানি ব্যবস্থাপনা"
+        "history",
+        "secrets of shat gombuj's 77 domes",
+        "নাম ষাট গম্বুজ হলেও আসলে ৮১ গম্বুজের রহস্য"
       ]
     }
   ],
   "events": [
     {
-      "slug": "bagerhat-annual-festival",
+      "slug": "bagerhat-event-1",
       "districtSlug": "bagerhat",
       "name": {
-        "en": "Khan Jahan Ali Urs & Winter Dighi Fair",
-        "bn": "খান জাহান আলীর ওরস ও মেলা"
+        "en": "Khan Jahan Ali Urs & Winter Mela",
+        "bn": "খানজাহান আলীর বাৎসরিক ওরস ও পৌষ মেলা"
       },
       "description": {
-        "en": "Annual spiritual gathering beside the Sixty Dome Mosque and Thakur Dighi.",
-        "bn": "ষাট গম্বুজ মসজিদ ও ঠাকুর দিঘির পাড়ে বার্ষিক ওরস ও লোকজ মেলা।"
+        "en": "Annual late-winter Urs and sprawling heritage mela around Thakur Dighi.",
+        "bn": "অগ্রহায়ণ-পৌষ মাসে ঠাকুরদীঘি পাড়ে ঐতিহ্যবাহী ওরস ও বিশাল মেলা।"
       },
       "months": [12, 3],
-      "banglaCalendarNote": {
-        "en": "Agrahayan–Chaitra",
-        "bn": "অগ্রহায়ণ-চৈত্র"
-      },
       "location": {
-        "en": "Thakur Dighi, Bagerhat",
-        "bn": "ঠাকুর দিঘি, বাগেরহাট"
+        "en": "Khan Jahan Ali Mazar, Bagerhat",
+        "bn": "খানজাহান আলী মাজার, বাগেরহাট"
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["bagerhat", "festival", "mela", "bagerhat"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "bagerhat",
+        "festival",
+        "khan jahan ali urs & winter mela",
+        "খানজাহান আলীর বাৎসরিক ওরস ও পৌষ মেলা"
+      ]
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest-bagerhat-1",
+      "districtSlug": "bagerhat",
+      "name": {
+        "en": "Radhuni Hotel & Restaurant",
+        "bn": "রাঁধুনি হোটেল অ্যান্ড রেস্টুরেন্ট"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Shat Gombuj Gate",
+        "bn": "ষাট গম্বুজ"
+      },
+      "address": {
+        "en": "Opposite Shat Gombuj Museum Gate, Bagerhat",
+        "bn": "ষাট গম্বুজ জাদুঘর গেটের বিপরীতে"
+      },
+      "signatureDishes": [
+        {
+          "en": "Bagda Chingri, Chui Jhal & Bhorta",
+          "bn": "বাগদা চিংড়ি ও চুইঝাল"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 240,
+        "max": 550
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["bagerhat", "radhuni hotel & restaurant", "রাঁধুনি হোটেল অ্যান্ড রেস্টুরেন্ট"]
+    },
+    {
+      "id": "rest-bagerhat-2",
+      "districtSlug": "bagerhat",
+      "name": {
+        "en": "Hotel Al-Amin & Bagerhat Kitchen",
+        "bn": "হোটেল আল-আমিন ও বাগেরহাট কিচেন"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Bashabati / Muniganj",
+        "bn": "বাসাবাটি"
+      },
+      "address": {
+        "en": "Main Bazar Road, Bagerhat Sadar",
+        "bn": "মেইন বাজার রোড, বাগেরহাট"
+      },
+      "signatureDishes": [
+        {
+          "en": "Country Chicken, River Koi & Dal",
+          "bn": "দেশি মুরগি ও নদীর কই"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 180,
+        "max": 420
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "bagerhat",
+        "hotel al-amin & bagerhat kitchen",
+        "হোটেল আল-আমিন ও বাগেরহাট কিচেন"
+      ]
+    },
+    {
+      "id": "rest-bagerhat-3",
+      "districtSlug": "bagerhat",
+      "name": {
+        "en": "Majar Sharif Highway Hotel",
+        "bn": "মাজার শরীফ হাইওয়ে হোটেল"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Thakur Dighi",
+        "bn": "ঠাকুরদীঘি"
+      },
+      "address": {
+        "en": "Khan Jahan Mazar Gate, Bagerhat",
+        "bn": "খানজাহান আলী মাজার গেট"
+      },
+      "signatureDishes": [
+        {
+          "en": "Khichuri, Duck Curry & Chui Mutton",
+          "bn": "খিচুড়ি ও হাঁস ভুনা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 200,
+        "max": 450
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["bagerhat", "majar sharif highway hotel", "মাজার শরীফ হাইওয়ে হোটেল"]
+    },
+    {
+      "id": "rest-bagerhat-4",
+      "districtSlug": "bagerhat",
+      "name": {
+        "en": "Parjatan Hotel Pashur Dining",
+        "bn": "পর্যটন হোটেল পশুর"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Mongla Port",
+        "bn": "মংলা"
+      },
+      "address": {
+        "en": "Mongla Port Town, Bagerhat",
+        "bn": "মংলা বন্দর, বাগেরহাট"
+      },
+      "signatureDishes": [
+        {
+          "en": "Grilled Koral, Bagda & Bangla Meal",
+          "bn": "কোরাল গ্রিল ও বাগদা চিংড়ি"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 320,
+        "max": 750
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["bagerhat", "parjatan hotel pashur dining", "পর্যটন হোটেল পশুর"]
+    },
+    {
+      "id": "rest-bagerhat-5",
+      "districtSlug": "bagerhat",
+      "name": {
+        "en": "Adhunik / Gopal Sweets",
+        "bn": "গোপাল সুইটস বাগেরহাট"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "Sadar Road",
+        "bn": "সদর রোড"
+      },
+      "address": {
+        "en": "Kachari / Sadar Market, Bagerhat",
+        "bn": "কাছারি বাজার, বাগেরহাট"
+      },
+      "signatureDishes": [
+        {
+          "en": "Coconut Sandesh, Pera & Curd",
+          "bn": "নারকেল সন্দেশ ও দই"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 90,
+        "max": 240
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["bagerhat", "adhunik / gopal sweets", "গোপাল সুইটস বাগেরহাট"]
     }
   ]
 }

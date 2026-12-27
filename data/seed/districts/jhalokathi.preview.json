@@ -8,21 +8,13 @@
     "division": "barishal",
     "tier": "preview",
     "tagline": {
-      "en": "Famous floating guava markets of Bhimruli weaving through monsoon canal networks",
-      "bn": "ভিমরুলি ভাসমান পেয়ারা বাজার ও সবুজ খাল-বিলের জেলা ঝালকাঠি"
+      "en": "Asia-famed Bhimruli Floating Guava Market, Kirtipasha Rajbari & Gabkhan 'Suez' Channel",
+      "bn": "বিখ্যাত ভিমরুলি ভাসমান পেয়ারা বাজার, কীর্তিপাশা জমিদার বাড়ি ও গাবখান চ্যানেলের ঝালকাঠি"
     },
     "knownFor": [
       {
-        "en": "Bhimruli floating guava market",
-        "bn": "ভিমরুলি ভাসমান পেয়ারা বাজার"
-      },
-      {
-        "en": "Shital Pati weaving cottages",
-        "bn": "ঝালকাঠির শীতল পাটি"
-      },
-      {
-        "en": "Kirtipasha zamindar heritage",
-        "bn": "কীর্তিপাশা জমিদার বাড়ি"
+        "en": "Bhimruli Floating Guava Market, Kirtipasha Zamindar Bari, Gabkhan Bridge & Shital Pati",
+        "bn": "ভিমরুলি ভাসমান পেয়ারা বাজার, কীর্তিপাশা জমিদার বাড়ি, গাবখান ব্রিজ ও শীতলপাটি"
       }
     ],
     "distanceFromDhakaKm": 196,
@@ -33,8 +25,8 @@
     "heroMedia": {
       "url": "/images/photos/jhalokathi-hero.webp",
       "alt": {
-        "en": "Editorial vector vista representing Jhalokathi district in barishal division",
-        "bn": "বরিশাল বিভাগের ঝালকাঠি জেলার দৃশ্যপট"
+        "en": "Scenic landmark and cultural heritage of Jhalokathi District",
+        "bn": "ঝালকাঠি জেলার ঐতিহাসিক ও প্রাকৃতিক দৃশ্যপট"
       },
       "credit": "Lonely Explorer (Wikimedia Commons)",
       "license": "cc-by-sa",
@@ -42,10 +34,76 @@
       "height": 720,
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bhimruli_Floating_Guava_Market,_Jhalokathi_(2).jpg"
     },
-    "bestMonths": [7, 8, 9, 11, 12, 1],
+    "bestMonths": [7, 8, 9, 11, 12, 1, 2],
     "nearbyDistrictSlugs": ["barishal", "pirojpur", "barguna"],
-    "updatedAt": "2026-12-15",
-    "searchAliases": ["jhalokathi", "ঝালকাঠি", "bhimruli", "guava market"]
+    "updatedAt": "2026-12-27",
+    "searchAliases": ["jhalokathi", "ঝালকাঠি", "bhimruli", "guava market"],
+    "introStory": {
+      "en": "Home to the wide, dazzling canal junction of Bhimruli — focal point of Bangladesh's floating guava trade every Jul–Sep — Jhalokathi also preserves architectural arches at Kirtipasha Rajbari, historic 17th-century Sujabad mud forts, and Bengal's famed man-made Gabkhan navigation channel.",
+      "bn": "বাংলাদেশের বৃহত্তম ভাসমান পেয়ারার হাট ভিমরুলির জেলা ঝালকাঠি—এখানে আরও আছে কীর্তিপাশা জমিদার বাড়ি, বাংলার সুয়েজ খাল খ্যাত গাবখান চ্যানেল-সেতু এবং সুজাবাদ মুঘল দুর্গ।"
+    },
+    "climateSummary": {
+      "en": "Jul–Sep peak Bhimruli monsoon guava harvest from 07:30–11:30 AM daily; Nov–Feb great for Kirtipasha & Shital Pati crafts.",
+      "bn": "জুলাই–সেপ্টেম্বরে প্রতিদিন সকাল ৭:৩০–১১:৩০ ভিমরুলি ভাসমান বাজার জমজমাট; নভেম্বর–ফেব্রুয়ারিতে জমিদার বাড়ি ভ্রমণের সেরা সময়।"
+    },
+    "upazilas": [
+      {
+        "en": "Jhalokathi Sadar (Bhimruli/Kirtipasha)",
+        "bn": "Jhalokathi Sadar (Bhimruli/Kirtipasha)"
+      },
+      {
+        "en": "Nalchity",
+        "bn": "Nalchity"
+      },
+      {
+        "en": "Rajapur",
+        "bn": "Rajapur"
+      },
+      {
+        "en": "Kathalia",
+        "bn": "Kathalia"
+      }
+    ],
+    "localTransportGuide": {
+      "en": "From Jhalokathi Sadar or Barishal Banaripara Stand, reach Bhimruli Bridge directly in 25–30 min by auto/CNG (BDT 40 shared) -> step down onto wooden dinghy boats (BDT 600–900/2h) linking Bhimruli directly across Kirtipasha canals.",
+      "bn": "ঝালকাঠি শহর থেকে ভিমরুলি সেতু অটো/সিএনজিতে ২৫–৩০ মিনিট (৪০ টাকা) — সেখান থেকেই নৌকায় ভিমরুলি ও কীর্তিপাশা খাল ঘোরা যায়।"
+    },
+    "dailyBudgetBdt": {
+      "budget": {
+        "min": 980,
+        "max": 1400
+      },
+      "mid": {
+        "min": 2320,
+        "max": 3770
+      },
+      "luxury": {
+        "min": 4420,
+        "max": 8320
+      }
+    },
+    "emergencyContacts": {
+      "touristPolice": "01320-165999 / 999",
+      "districtHospital": "Jhalokathi 100 Bed Sadar Hospital (0498-62411)",
+      "fireService": "16163 / 999"
+    },
+    "foreignVisitorInfo": {
+      "permitRequired": false,
+      "atmAndCashNote": {
+        "en": "ATMs operate in Jhalokathi Sadar; carry BDT cash for local rickshaws, boats, and village eateries.",
+        "bn": "ঝালকাঠি সদরে এটিএম সুবিধা রয়েছে; স্থানীয় রিকশা, নৌকা ও বাজারের জন্য নগদ টাকা রাখুন।"
+      },
+      "networkCoverage": {
+        "en": "Reliable 4G mobile coverage across Jhalokathi Sadar and main tourist highways.",
+        "bn": "ঝালকাঠি সদর ও প্রধান সড়কে ভালো ৪জি নেটওয়ার্ক পাওয়া যায়।"
+      },
+      "etiquetteAndSafety": {
+        "en": "Most visitors combine Bhimruli seamlessly alongside Barishal city hotels (35 min apart) or arrive aboard Jhalokathi overnight Sadarghat launches.",
+        "bn": "অনেকেই বরিশাল শহরে থেকে মাত্র ৩৫ মিনিটে ভিমরুলি ভ্রমণ করেন; আবার সরাসরি ঝালকাঠি লঞ্চেও আসা যায়।"
+      },
+      "touristPoliceContact": "01320-165999 / 999"
+    },
+    "directoryTags": ["river-cruise", "nature", "heritage", "craft", "day-trip"]
   },
   "places": [
     {
@@ -57,22 +115,34 @@
       },
       "category": "nature",
       "coordinates": {
-        "lat": 22.6406,
-        "lng": 90.1987
+        "lat": 22.7102,
+        "lng": 90.1518
+      },
+      "upazila": {
+        "en": "Jhalokathi Sadar (Kirtipasha Union)",
+        "bn": "Jhalokathi Sadar (Kirtipasha Union)"
+      },
+      "howToReachFromSadar": {
+        "en": "25 min north via Kirtipasha–Bhimruli village track from Jhalokathi (or 35 min from Barishal via Charkawna).",
+        "bn": "ঝালকাঠি শহর থেকে উত্তরে কীর্তিপাশা হয়ে ২৫ মিনিট বা বরিশাল থেকে ৩৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 150,
+        "max": 240
       },
       "story": {
-        "en": "Vibrant monsoon canal market where hundreds of wooden dinghies piled with ripe guavas gather at dawn.",
-        "bn": "বর্ষায় শত শত নৌকায় সতেজ পেয়ারা নিয়ে ভিমরুলি খালের মোহনায় জমে ওঠা ঐতিহ্যবাহী ভাসমান বাজার।"
+        "en": "Widest three-canal intersection anchoring Bangladesh's iconic monsoon floating market — shimmering with hundreds of green guava dinghies from 07:30 to 11:30 AM.",
+        "bn": "তিনটি খালের মোহনায় জমে ওঠা দেশের সবচেয়ে বড় ও দৃষ্টিনন্দন ভাসমান পেয়ারা ও আমড়ার বাজার।"
       },
       "openingHours": {
-        "en": "06:30–12:00 (Jul–Sep peak)",
-        "bn": "সকাল ৬:৩০–দুপুর ১২:০০ (জুলাই–সেপ্টেম্বর)"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
-      "bestMonths": [7, 8, 9, 11, 12, 1],
+      "bestMonths": [7, 8, 9, 11, 12, 1, 2],
       "unescoFlag": false,
       "media": [
         {
-          "url": "/images/photos/jhalokathi-hero.webp",
+          "url": "/images/photos/barishal-amra-guava-snacks.webp",
           "alt": {
             "en": "Bhimruli Floating Guava Market",
             "bn": "ভিমরুলি ভাসমান পেয়ারা বাজার"
@@ -80,11 +150,11 @@
           "credit": "Lonely Explorer (Wikimedia Commons)",
           "license": "cc-by-sa",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bhimruli_Floating_Guava_Market,_Jhalokathi_(2).jpg",
-          "width": 1280,
+          "width": 960,
           "height": 720
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "jhalokathi",
         "bhimruli floating guava market",
@@ -93,380 +163,978 @@
       ]
     },
     {
-      "slug": "kirtipasha-zamindar-bari-sujabad",
+      "slug": "kirtipasha-zamindar-bari",
       "districtSlug": "jhalokathi",
       "name": {
-        "en": "Kirtipasha Zamindar Bari & Galua Paka Mosque",
-        "bn": "কীর্তিপাশা জমিদার বাড়ি ও গালুয়া পাকা মসজিদ"
+        "en": "Kirtipasha Zamindar Estate & Dighi",
+        "bn": "কীর্তিপাশা জমিদার বাড়ি"
       },
       "category": "heritage",
       "coordinates": {
-        "lat": 22.6546,
-        "lng": 90.2127
+        "lat": 22.6812,
+        "lng": 90.1842
+      },
+      "upazila": {
+        "en": "Jhalokathi Sadar",
+        "bn": "Jhalokathi Sadar"
+      },
+      "howToReachFromSadar": {
+        "en": "15 min north of Town en route directly toward Bhimruli Market.",
+        "bn": "ভিমরুলি যাওয়ার পথেই ঝালকাঠি থেকে ১৫ মিনিট উত্তরে।"
+      },
+      "recommendedDurationMin": {
+        "min": 50,
+        "max": 85
       },
       "story": {
-        "en": "Banyan-draped 19th-century manor ruins in Kirtipasha alongside the 1716 Galua Paka Mosque in Rajapur.",
-        "bn": "বটবৃক্ষে আচ্ছাদিত কীর্তিপাশা জমিদার বাড়ি ও রাজাপুরের ১৭১৬ সালের গালুয়া পাকা মসজিদ।"
+        "en": "19th-century two-story zamindar estate complex famed for delicate courtyard pillars, Durga mandap, and historic theatrical stages.",
+        "bn": "১৯শ শতকের ঐতিহ্যবাহী কীর্তিপাশা জমিদার বাড়ি, দুর্গামণ্ডপ ও প্রাচীন নাট্যশালা।"
       },
       "openingHours": {
-        "en": "08:00–17:00",
-        "bn": "সকাল ৮:০০–বিকাল ৫:০০"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
-      "bestMonths": [7, 8, 9, 11, 12, 1],
+      "bestMonths": [7, 8, 9, 11, 12, 1, 2],
       "unescoFlag": false,
       "media": [
         {
-          "url": "/images/photos/jhalokathi-hero.webp",
+          "url": "/images/photos/haripur-zamindar-bari.webp",
           "alt": {
-            "en": "Kirtipasha Zamindar Bari & Galua Paka Mosque",
-            "bn": "কীর্তিপাশা জমিদার বাড়ি ও গালুয়া পাকা মসজিদ"
+            "en": "Kirtipasha Zamindar Estate & Dighi",
+            "bn": "কীর্তিপাশা জমিদার বাড়ি"
           },
-          "credit": "Lonely Explorer (Wikimedia Commons)",
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bhimruli_Floating_Guava_Market,_Jhalokathi_(2).jpg",
-          "width": 1280,
-          "height": 720
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "jhalokathi",
-        "kirtipasha zamindar bari sujabad",
-        "kirtipasha zamindar bari & galua paka mosque",
-        "কীর্তিপাশা জমিদার বাড়ি ও গালুয়া পাকা মসজিদ"
+        "kirtipasha zamindar bari",
+        "kirtipasha zamindar estate & dighi",
+        "কীর্তিপাশা জমিদার বাড়ি"
+      ]
+    },
+    {
+      "slug": "gabkhan-bridge-suez-channel",
+      "districtSlug": "jhalokathi",
+      "name": {
+        "en": "Gabkhan Bridge & 'Suez Canal of Bengal'",
+        "bn": "গাবখান সেতু ও গাবখান চ্যানেল"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 22.6428,
+        "lng": 90.1652
+      },
+      "upazila": {
+        "en": "Jhalokathi Sadar",
+        "bn": "Jhalokathi Sadar"
+      },
+      "howToReachFromSadar": {
+        "en": "10 min auto west along Khulna Highway to the soaring 5th Bangladesh-China Friendship Bridge.",
+        "bn": "খুলনা মহাসড়ক ধরে শহরের পশ্চিম প্রান্তে অটোতে ১০ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 45,
+        "max": 75
+      },
+      "story": {
+        "en": "18-km dug navigation shortcut excavated in 1918 linking Kirtankhola & Bishkhali waterways beneath Bangladesh's soaring high-clearance concrete arch.",
+        "bn": "১৯১৮ সালে খননকৃত ১৮ কিমি 'বাংলার সুয়েজ খাল' এবং এর ওপর অবস্থিত সুউচ্চ গাবখান সেতু।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [7, 8, 9, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/rupsha-riverfront-bridge.webp",
+          "alt": {
+            "en": "Gabkhan Bridge & 'Suez Canal of Bengal'",
+            "bn": "গাবখান সেতু ও গাবখান চ্যানেল"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "jhalokathi",
+        "gabkhan bridge suez channel",
+        "gabkhan bridge & 'suez canal of bengal'",
+        "গাবখান সেতু ও গাবখান চ্যানেল"
+      ]
+    },
+    {
+      "slug": "sujabad-kella-mughal-fort",
+      "districtSlug": "jhalokathi",
+      "name": {
+        "en": "Sujabad Mughal Fort Ruins & Galua Paka Mosque",
+        "bn": "সুজাবাদ কেল্লা ও গালুয়া পাকা মসজিদ"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 22.6152,
+        "lng": 90.2218
+      },
+      "upazila": {
+        "en": "Sadar / Rajapur",
+        "bn": "Sadar / Rajapur"
+      },
+      "howToReachFromSadar": {
+        "en": "15 min east along Sugandha edge to Sujabad village; Galua Paka 1716 Mosque lies 30 min southwest in Rajapur.",
+        "bn": "সুগন্ধা পাড় হয়ে সুজাবাদ কেল্লা ১৫ মিনিট এবং রাজাপুর গালুয়া মসজিদ ৩০ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 45,
+        "max": 80
+      },
+      "story": {
+        "en": "1654 defensive brick citadel raised by Bengal Governor Shah Shuja against Magh-Arakan river pirates plus 1716 single-domed Galua Mosque.",
+        "bn": "১৬৫৪ সালে শাহ সুজার নির্মিত সুজাবাদ দুর্গ এবং ১৭১৬ সালের ঐতিহাসিক গালুয়া পাকা মসজিদ।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [7, 8, 9, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/hajiganj-boro-mosque.webp",
+          "alt": {
+            "en": "Sujabad Mughal Fort Ruins & Galua Paka Mosque",
+            "bn": "সুজাবাদ কেল্লা ও গালুয়া পাকা মসজিদ"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "jhalokathi",
+        "sujabad kella mughal fort",
+        "sujabad mughal fort ruins & galua paka mosque",
+        "সুজাবাদ কেল্লা ও গালুয়া পাকা মসজিদ"
+      ]
+    },
+    {
+      "slug": "shital-pati-village-rajapur-satir",
+      "districtSlug": "jhalokathi",
+      "name": {
+        "en": "Satirakathi / Rajapur Shital Pati Weaving Hub",
+        "bn": "ঝালকাঠির ঐতিহ্যবাহী শীতলপাটি পল্লী (নলছিটি-রাজাপুর)"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 22.6252,
+        "lng": 90.1252
+      },
+      "upazila": {
+        "en": "Nalchity / Rajapur",
+        "bn": "Nalchity / Rajapur"
+      },
+      "howToReachFromSadar": {
+        "en": "25 min CNG south toward Nalchity–Kamdevpur where artisan cane weavers craft traditional mats.",
+        "bn": "নলছিটি ও রাজাপুর সড়কে সিএনজিতে ২৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 45,
+        "max": 75
+      },
+      "story": {
+        "en": "Generations of artisan patiyals weaving delicate cool-cane mats beside Jhalokathi's famous Hogla-mat and Sugandha river crafts.",
+        "bn": "হোগলা পাতা ও মুর্তা বেতের সূক্ষ্ম বুননে ঝালকাঠির ঐতিহ্যবাহী শীতলপাটি কারিগর পল্লী।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [7, 8, 9, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/shital-pati.webp",
+          "alt": {
+            "en": "Satirakathi / Rajapur Shital Pati Weaving Hub",
+            "bn": "ঝালকাঠির ঐতিহ্যবাহী শীতলপাটি পল্লী (নলছিটি-রাজাপুর)"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "jhalokathi",
+        "shital pati village rajapur satir",
+        "satirakathi / rajapur shital pati weaving hub",
+        "ঝালকাঠির ঐতিহ্যবাহী শীতলপাটি পল্লী (নলছিটি-রাজাপুর)"
       ]
     }
   ],
   "foods": [
     {
-      "slug": "jhalokathi-guava-amra-shitalpati",
+      "slug": "bhimruli-guava-and-amra",
       "districtSlug": "jhalokathi",
       "name": {
-        "en": "Bhimruli Guava, Hog-Plum & Chhena",
-        "bn": "ভিমরুলির পেয়ারা, আমড়া ও ছানার সন্দেশ"
+        "en": "Bhimruli Boat-Fresh Amra (Hog-Plum) & Guava",
+        "bn": "ভিমরুলির তাজা আমড়া ও পেয়ারা"
       },
       "description": {
-        "en": "Crisp orchard-fresh guavas and tangy hog-plum (amra) spiced with mustard-chili salt on canal boats.",
-        "bn": "নৌকায় বসেই খাওয়া ভিমরুলির টাটকা পেয়ারা ও কাসুন্দি-মরিচ মাখানো আমড়া।"
+        "en": "Giant crisp-sour Jhalokathi hog plums and monsoon white guavas served right aboard Bhimruli Market boats.",
+        "bn": "ভিমরুলির নৌ-ভ্রমণে সদ্য পাড়া মচমচে আমড়া ও রসালো পেয়ারা।"
       },
       "priceRangeBdt": {
-        "min": 60,
-        "max": 220
+        "min": 40,
+        "max": 140
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Jhalokathi Heritage Kitchen",
-            "bn": "ঝালকাঠি ঐতিহ্যবাহী খাবার"
+            "en": "Bhimruli Floating Stalls",
+            "bn": "ভিমরুলি বাজার"
           },
           "area": {
-            "en": "Bhimruli & Nalchity",
-            "bn": "ভিমরুলি ও নলছিটি"
+            "en": "Bhimruli",
+            "bn": "ভিমরুলি"
           }
         }
       ],
       "media": {
         "url": "/images/photos/barishal-amra-guava-snacks.webp",
         "alt": {
-          "en": "Bhimruli Guava, Hog-Plum & Chhena",
-          "bn": "ভিমরুলির পেয়ারা, আমড়া ও ছানার সন্দেশ"
+          "en": "Bhimruli Boat-Fresh Amra (Hog-Plum) & Guava",
+          "bn": "ভিমরুলির তাজা আমড়া ও পেয়ারা"
         },
-        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "credit": "Lonely Explorer (Wikimedia Commons)",
         "license": "cc-by-sa",
-        "sourceUrl": "https://commons.wikimedia.org/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bhimruli_Floating_Guava_Market,_Jhalokathi_(2).jpg",
         "width": 960,
         "height": 720
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "jhalokathi",
-        "jhalokathi guava amra shitalpati",
-        "bhimruli guava, hog-plum & chhena",
-        "ভিমরুলির পেয়ারা, আমড়া ও ছানার সন্দেশ"
+        "bhimruli guava and amra",
+        "bhimruli boat-fresh amra (hog-plum) & guava",
+        "ভিমরুলির তাজা আমড়া ও পেয়ারা"
       ]
     },
     {
-      "slug": "jhalokathi-signature-specialty",
+      "slug": "jhalokathi-sugandha-ilish",
       "districtSlug": "jhalokathi",
       "name": {
-        "en": "Coconut Pitha & Estuary Crab Bhuna",
-        "bn": "নারিকেলের দুধ-পিঠা ও কাঁকড়া ভুনা"
+        "en": "Sugandha & Bishkhali River Silver Ilish Curry",
+        "bn": "সুগন্ধা ও বিষখালী নদীর টাটকা ইলিশ"
       },
       "description": {
-        "en": "Steamed coconut-filled pitha soaked in sweet date milk alongside spiced coastal crab bhuna.",
-        "bn": "রসে ভেজানো নারিকেলের পিঠা ও উপকূলীয় মসলাদার কাঁকড়া ভুনা।"
+        "en": "Fresh catch directly from the Sugandha–Bishkhali channel prepared with mustard oil or winter cauliflower.",
+        "bn": "সুগন্ধা-বিষখালীর রূপালি ইলিশ ভাজা ও সরিষা-ইলিশ।"
       },
       "priceRangeBdt": {
-        "min": 180,
-        "max": 480
+        "min": 280,
+        "max": 600
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Jhalokathi Central Bazaar & Heritage Hotels",
-            "bn": "ঝালকাঠি কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+            "en": "Bhimruli Stilt Dine / Sadar Kitchens",
+            "bn": "ভিমরুলি ও সদর হোটেল"
           },
           "area": {
-            "en": "Jhalokathi Sadar",
-            "bn": "ঝালকাঠি সদর"
+            "en": "Sadar / Bhimruli",
+            "bn": "সদর"
           }
         }
       ],
       "media": {
-        "url": "/images/photos/coconut-pitha-bagerhat.webp",
+        "url": "/images/photos/bangladesh-hilsa-ilish.webp",
         "alt": {
-          "en": "Coconut Pitha & Estuary Crab Bhuna",
-          "bn": "নারিকেলের দুধ-পিঠা ও কাঁকড়া ভুনা"
+          "en": "Sugandha & Bishkhali River Silver Ilish Curry",
+          "bn": "সুগন্ধা ও বিষখালী নদীর টাটকা ইলিশ"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-26",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "jhalokathi",
-        "coconut pitha & estuary crab bhuna",
-        "নারিকেলের দুধ-পিঠা ও কাঁকড়া ভুনা"
+        "jhalokathi sugandha ilish",
+        "sugandha & bishkhali river silver ilish curry",
+        "সুগন্ধা ও বিষখালী নদীর টাটকা ইলিশ"
+      ]
+    },
+    {
+      "slug": "jhalokathi-doi-patali-ghee",
+      "districtSlug": "jhalokathi",
+      "name": {
+        "en": "Jhalokathi Kalojam, Buffalo Curd & Hogla Pitha",
+        "bn": "ঝালকাঠির কালোজাম ও মহিষের দই"
+      },
+      "description": {
+        "en": "Dense buffalo curd and sugar-glazed sweets enjoyed cleanly beside Launch Terminal.",
+        "bn": "লঞ্চঘাট সংলগ্ন মিষ্টান্ন দোকানের দই ও গরম কালোজাম।"
+      },
+      "priceRangeBdt": {
+        "min": 90,
+        "max": 250
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Sadar Ghosh Mistanna",
+            "bn": "ঘোষ মিষ্টান্ন ভাণ্ডার"
+          },
+          "area": {
+            "en": "Station / Port Rd",
+            "bn": "বন্দর রোড"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/cumilla-rasmalai.webp",
+        "alt": {
+          "en": "Jhalokathi Kalojam, Buffalo Curd & Hogla Pitha",
+          "bn": "ঝালকাঠির কালোজাম ও মহিষের দই"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "jhalokathi",
+        "jhalokathi doi patali ghee",
+        "jhalokathi kalojam, buffalo curd & hogla pitha",
+        "ঝালকাঠির কালোজাম ও মহিষের দই"
       ]
     }
   ],
   "products": [],
   "routes": [
     {
-      "id": "dhaka-jhalokathi-bus",
+      "id": "dhaka-jhalokathi-bus-1",
       "districtSlug": "jhalokathi",
       "origin": "dhaka",
       "summaryMode": "bus",
       "easiestBadge": true,
-      "totalDistanceKm": 196,
+      "totalDistanceKm": 180,
       "totalDurationMin": {
-        "min": 230,
-        "max": 311
+        "min": 215,
+        "max": 247
       },
       "totalFareBdt": {
-        "min": 550,
-        "max": 900
+        "min": 520,
+        "max": 1050
       },
-      "tips": {
-        "en": "Padma Bridge buses reach Jhalokathi via Barishal in ~4.5 hours; overnight launches also serve the town.",
-        "bn": "পদ্মা সেতু দিয়ে বরিশাল হয়ে সাড়ে ৪ ঘণ্টায় বাসে বা সদরঘাট থেকে লঞ্চে যাওয়া যায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Non-AC Coach (Sakura / Hanif / Sugandha via Padma Bridge)",
+            "bn": "নন-এসি কোচ (পদ্মা সেতু)"
+          },
+          "fareBdt": {
+            "min": 550,
+            "max": 550
+          }
+        },
+        {
+          "className": {
+            "en": "AC Coach (Sakura / Hanif)",
+            "bn": "এসি কোচ"
+          },
+          "fareBdt": {
+            "min": 1000,
+            "max": 1000
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "06:00–23:30 frequent coaches from Sayedabad & Gabtoli via Padma Bridge & Barishal directly into Jhalokathi College Mor (3.5 hrs)",
+        "bn": "সায়দাবাদ-গাবতলী থেকে পদ্মা সেতু হয়ে মাত্র সাড়ে ৩ ঘণ্টায় ঝালকাঠি"
       },
+      "localLastMile": {
+        "en": "College Mor -> 25 min auto north cleanly to Bhimruli Market or 10 min west to Gabkhan Bridge",
+        "bn": "কলেজ মোড় থেকে ভিমরুলি ২৫ মিনিট এবং গাবখান ১০ মিনিট"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "bus",
           "fromHub": {
-            "en": "Gabtoli / Sadarghat, Dhaka",
-            "bn": "গাবতলী / সদরঘাট, ঢাকা"
+            "en": "Dhaka (Sayedabad/Gabtoli)",
+            "bn": "ঢাকা (সায়দাবাদ)"
           },
           "toHub": {
-            "en": "Jhalokathi Sadar",
-            "bn": "ঝালকাঠি সদর"
+            "en": "Jhalokathi (College Mor)",
+            "bn": "ঝালকাঠি (কলেজ মোড়)"
           },
-          "operators": [],
+          "operators": ["Sakura Paribahan", "Hanif Enterprise", "Sugandha Express", "Surovi"],
           "durationMin": {
-            "min": 230,
-            "max": 311
+            "min": 215,
+            "max": 247
           },
           "fareBdt": {
-            "min": 550,
-            "max": 900
-          },
-          "note": {
-            "en": "Padma Bridge buses reach Jhalokathi via Barishal in ~4.5 hours; overnight launches also serve the town.",
-            "bn": "পদ্মা সেতু দিয়ে বরিশাল হয়ে সাড়ে ৪ ঘণ্টায় বাসে বা সদরঘাট থেকে লঞ্চে যাওয়া যায়।"
+            "min": 520,
+            "max": 1050
           }
         }
       ],
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["jhalokathi", "dhaka", "bus", "dhaka to jhalokathi"]
     },
     {
-      "id": "dhaka-jhalokathi-train-alt",
+      "id": "dhaka-jhalokathi-launch-2",
       "districtSlug": "jhalokathi",
       "origin": "dhaka",
-      "summaryMode": "train",
+      "summaryMode": "launch",
       "easiestBadge": false,
-      "totalDistanceKm": 196,
+      "totalDistanceKm": 205,
       "totalDurationMin": {
-        "min": 212,
-        "max": 282
+        "min": 540,
+        "max": 621
       },
       "totalFareBdt": {
-        "min": 274,
-        "max": 882
+        "min": 320,
+        "max": 2400
       },
-      "tips": {
-        "en": "Intercity rail services connect Kamalapur/Airport stations toward the Jhalokathi corridor; verify seat availability on eticket.railway.gov.bd.",
-        "bn": "কমলাপুর ও বিমানবন্দর স্টেশন থেকে এই রুটে আন্তঃনগর ট্রেন চলাচল করে; ভ্রমণের আগে বাংলাদেশ রেলওয়ে ই-টিকিটে আসন যাচাই করুন।"
-      },
-      "legs": [
+      "fareClasses": [
         {
-          "mode": "train",
-          "fromHub": {
-            "en": "Kamalapur Railway Station, Dhaka",
-            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
-          },
-          "toHub": {
-            "en": "Jhalokathi Railway Corridor",
-            "bn": "ঝালকাঠি রেলওয়ে করিডোর"
-          },
-          "operators": [],
-          "durationMin": {
-            "min": 212,
-            "max": 282
+          "className": {
+            "en": "Deck Class (Sadarghat -> Jhalokathi Launch Ghat)",
+            "bn": "ডেক শ্রেণি"
           },
           "fareBdt": {
-            "min": 274,
-            "max": 882
+            "min": 320,
+            "max": 320
+          }
+        },
+        {
+          "className": {
+            "en": "Single Cabin (MV Farhan / Sundarban / Sundorbon)",
+            "bn": "সিঙ্গেল কেবিন"
           },
-          "note": {
-            "en": "Comfortable rail option; take a local CNG from the nearest junction station if required.",
-            "bn": "আরামদায়ক রেল রুট; প্রয়োজনে নিকটবর্তী জংশন স্টেশন থেকে সিএনজিতে সদরে যাওয়া যায়।"
+          "fareBdt": {
+            "min": 1300,
+            "max": 1300
           }
         }
       ],
-      "lastVerified": "2026-12-26",
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["jhalokathi", "dhaka", "train", "dhaka to jhalokathi"]
+      "departureWindow": {
+        "en": "18:00–19:30 evening overnight launches from Sadarghat to Jhalokathi along Sugandha River (arrives dawn 05:30 right in time for morning guava market!)",
+        "bn": "সদরঘাট থেকে সন্ধ্যা ৬–৭:৩০ লঞ্চে ভোরে ঝালকাঠি নেমেই সরাসরি ভিমরুলি ভাসমান হাটে যাওয়া যায়!"
+      },
+      "localLastMile": {
+        "en": "Auto-rickshaws wait outside Jhalokathi Ghat for 25-min direct run to Bhimruli",
+        "bn": "ঘাটে নেমে অটোতে মাত্র ২৫ মিনিটে ভিমরুলি বাজার"
+      },
+      "bookingLinks": [],
+      "legs": [
+        {
+          "mode": "launch",
+          "fromHub": {
+            "en": "Dhaka Sadarghat",
+            "bn": "ঢাকা সদরঘাট"
+          },
+          "toHub": {
+            "en": "Jhalokathi Launch Ghat",
+            "bn": "ঝালকাঠি লঞ্চঘাট"
+          },
+          "operators": ["MV Farhan", "MV Sundarban", "BIWTC Route"],
+          "durationMin": {
+            "min": 540,
+            "max": 621
+          },
+          "fareBdt": {
+            "min": 320,
+            "max": 2400
+          }
+        }
+      ],
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["jhalokathi", "dhaka", "launch", "dhaka to jhalokathi"]
     }
   ],
   "stays": [
     {
-      "id": "stay-jhalokathi-primary",
+      "id": "stay-jhalokathi-1",
       "districtSlug": "jhalokathi",
       "name": {
-        "en": "Hotel Dhanshiri / Stay in Barishal City",
-        "bn": "হোটেল ধানসিঁড়ি, ঝালকাঠি"
+        "en": "Hotel Dhanshiri Residential & Arambagh",
+        "bn": "হোটেল ধানসিঁড়ি আবাসিক"
       },
       "tier": "budget",
       "area": {
-        "en": "Kalibari Road, Jhalokathi",
-        "bn": "কালীবাড়ি রোড, ঝালকাঠি"
+        "en": "Doctorpatti / Station Rd",
+        "bn": "ডাক্তারপট্টি"
       },
+      "address": {
+        "en": "Doctorpatti Main Rd, Jhalokathi Sadar",
+        "bn": "ডাক্তারপট্টি, ঝালকাঠি"
+      },
+      "amenities": ["ac", "wifi"],
       "priceBandBdt": {
-        "min": 1000,
-        "max": 2600
+        "min": 950,
+        "max": 2200
       },
       "isSponsored": false,
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["jhalokathi", "hotel dhanshiri / stay in barishal city"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "jhalokathi",
+        "hotel dhanshiri residential & arambagh",
+        "হোটেল ধানসিঁড়ি আবাসিক"
+      ]
+    },
+    {
+      "id": "stay-jhalokathi-2",
+      "districtSlug": "jhalokathi",
+      "name": {
+        "en": "Jhalokathi Circuit House & Zila Dak Bungalow",
+        "bn": "ঝালকাঠি সার্কিট হাউস"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Collectorate Area",
+        "bn": "কালেক্টরেট"
+      },
+      "address": {
+        "en": "Circuit House Road, Jhalokathi",
+        "bn": "সার্কিট হাউস রোড"
+      },
+      "amenities": ["ac", "garden", "security"],
+      "priceBandBdt": {
+        "min": 1800,
+        "max": 3500
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "jhalokathi",
+        "jhalokathi circuit house & zila dak bungalow",
+        "ঝালকাঠি সার্কিট হাউস"
+      ]
+    },
+    {
+      "id": "stay-jhalokathi-3",
+      "districtSlug": "jhalokathi",
+      "name": {
+        "en": "Hotel Taj & Nalchity Budget Inns",
+        "bn": "হোটেল তাজ আবাসিক"
+      },
+      "tier": "budget",
+      "area": {
+        "en": "Launch Ghat Rd",
+        "bn": "লঞ্চঘাট রোড"
+      },
+      "address": {
+        "en": "Launch Terminal Road, Jhalokathi",
+        "bn": "লঞ্চঘাট রোড, ঝালকাঠি"
+      },
+      "amenities": ["wifi", "fan/ac"],
+      "priceBandBdt": {
+        "min": 800,
+        "max": 1800
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["jhalokathi", "hotel taj & nalchity budget inns", "হোটেল তাজ আবাসিক"]
     }
   ],
   "traditions": [
     {
-      "slug": "jhalokathi-living-tradition",
+      "slug": "jhalokathi-tradition-1",
       "districtSlug": "jhalokathi",
       "name": {
-        "en": "Jhalokathi Shital Pati & Dinghy Boat Building",
-        "bn": "ঝালকাঠির শীতলপাটি ও ডিঙি নৌকা"
+        "en": "Suez Canal of Bengal & Bhimruli Boat Guilds",
+        "bn": "গাবখান চ্যানেল ও ভিমরুলি নৌ-বাণিজ্য"
       },
       "description": {
-        "en": "Renowned cooling cane-mat weaving in Rajapur and traditional wooden boat yards in Gabkhan.",
-        "bn": "রাজাপুরের বিশ্বখ্যাত শীতলপাটি ও গাবখান চ্যানেলের কাঠের নৌকা শিল্প।"
+        "en": "Nearly two hundred years of orchard-to-wholesale canal navigation using sleek open dinghies across 26 villages.",
+        "bn": "২৬টি গ্রামের পেয়ারা ও আমড়া বাগান থেকে ছোট ডিঙিতে করে ভিমরুলি হাটে আনার ঐতিহ্য।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "jhalokathi",
-        "jhalokathi shital pati & dinghy boat building",
-        "ঝালকাঠির শীতলপাটি ও ডিঙি নৌকা"
+        "suez canal of bengal & bhimruli boat guilds",
+        "গাবখান চ্যানেল ও ভিমরুলি নৌ-বাণিজ্য"
+      ]
+    },
+    {
+      "slug": "jhalokathi-tradition-2",
+      "districtSlug": "jhalokathi",
+      "name": {
+        "en": "Dhanshiri Riverbank Poetic Heritage",
+        "bn": "কবি জীবনানন্দের 'ধানসিঁড়ি নদী' ঐতিহ্য"
+      },
+      "description": {
+        "en": "'Abar asibo phire Dhanshirir tire, ei Banglay' immortalized Rajapur's Dhanshiri stream across Bengali poetry.",
+        "bn": "'আবার আসিব ফিরে ধানসিঁড়িটির তীরে'—ঝালকাঠির রাজাপুরের ধানসিঁড়ি নদী বাংলা কাব্যে অমর।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "jhalokathi",
+        "dhanshiri riverbank poetic heritage",
+        "কবি জীবনানন্দের 'ধানসিঁড়ি নদী' ঐতিহ্য"
       ]
     }
   ],
   "stories": [
     {
-      "slug": "jhalokathi-short-history",
+      "slug": "jhalokathi-story-1",
       "districtSlug": "jhalokathi",
       "title": {
-        "en": "Dhanshiri River & Bengal's Floating Orchards",
-        "bn": "ধানসিঁড়ি নদী ও ভাসমান পেয়ারা বাগানের ইতিহাস"
+        "en": "Why Jhalokathi Was Once Called 'Second Kolkata'",
+        "bn": "বাণিজ্য-নগরী ঝালকাঠির 'দ্বিতীয় কলকাতা' উপাখ্যান"
       },
       "summary": {
-        "en": "Immortalized by Jibanananda Das's poem 'Abar Ashibo Phire'.",
-        "bn": "জীবনানন্দ দাশের 'আবার আসিব ফিরে' কবিতার ধানসিঁড়ি নদী।"
+        "en": "Salt, timber, betel nut, and river steamers made 19th-century Jhalokathi a booming commercial mart.",
+        "bn": "ব্রিটিশ আমলে লবণ, সুপারি ও কাঠ বাণিজ্যের কারণে ঝালকাঠিকে 'দ্বিতীয় কলকাতা' বলা হতো।"
       },
       "body": {
-        "en": "Along the poetic Dhanshiri and Gabkhan channels, Jhalokathi's canal farmers developed raised orchard beds (kandi) two centuries ago, creating South Asia's iconic floating guava markets.",
-        "bn": "জীবনানন্দ দাশের স্মৃতিবিজড়িত ধানসিঁড়ি নদী ও কন্দি পদ্ধতিতে চাষকৃত শতবর্ষী পেয়ারা বাগান ঝালকাঠিকে অনন্য করেছে।"
+        "en": "Strategically cut into a navigable shortcut via the 1918 Gabkhan Canal, Jhalokathi anchored European & Marwari trading firms across southern Bengal.",
+        "bn": "গাবখান চ্যানেল খননের পর দক্ষিণাঞ্চলের প্রধান নদীবন্দর ও বাণিজ্যকেন্দ্রে পরিণত হয় ঝালকাঠি।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "jhalokathi",
-        "jhalokathi history",
-        "dhanshiri river & bengal's floating orchards",
-        "ধানসিঁড়ি নদী ও ভাসমান পেয়ারা বাগানের ইতিহাস"
+        "history",
+        "why jhalokathi was once called 'second kolkata'",
+        "বাণিজ্য-নগরী ঝালকাঠির 'দ্বিতীয় কলকাতা' উপাখ্যান"
+      ]
+    },
+    {
+      "slug": "jhalokathi-story-2",
+      "districtSlug": "jhalokathi",
+      "title": {
+        "en": "Returning to the Banks of Dhanshiri",
+        "bn": "ধানসিঁড়ি নদীর তীরে জীবনানন্দের স্মৃতি"
+      },
+      "summary": {
+        "en": "Just south along Rajapur winds the slender river immortalized by Jibanananda Das.",
+        "bn": "ঝালকাঠির রাজাপুর দিয়ে বয়ে চলা ছোট্ট ধানসিঁড়ি নদী বাংলার প্রকৃতিপ্রেমীদের প্রিয় তীর্থ।"
+      },
+      "body": {
+        "en": "Today visitors ride out to Rajapur & Bhimruli reciting the iconic lines praising Bengal's monsoon rivers and green groves.",
+        "bn": "ভিমরুলির নৌভ্রমণ শেষে অনেক ভ্রমণপ্রেমী ধানসিঁড়ির পাড়েও ছুটে যান।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "jhalokathi",
+        "history",
+        "returning to the banks of dhanshiri",
+        "ধানসিঁড়ি নদীর তীরে জীবনানন্দের স্মৃতি"
       ]
     }
   ],
   "events": [
     {
-      "slug": "jhalokathi-annual-festival",
+      "slug": "jhalokathi-event-1",
       "districtSlug": "jhalokathi",
       "name": {
-        "en": "Jhalokathi Baishakhi & Winter Folk Fair",
-        "bn": "ঝালকাঠি বৈশাখী ও শীতকালীন লোকমেলা"
+        "en": "Bhimruli Guava Peak & Winter Crafts Fair",
+        "bn": "ভিমরুলি পেয়ারা মৌসুম ও শীতকালীন মেলা"
       },
       "description": {
-        "en": "Seasonal cultural fair in Jhalokathi featuring local artisans, pitha stalls, folk music, and riverside gatherings.",
-        "bn": "ঝালকাঠি জেলার ঐতিহ্যবাহী হস্তশিল্প, পিঠা উৎসব ও লোকসংগীতের বার্ষিক মেলা।"
+        "en": "Mid-monsoon July–September canal markets alongside winter Sugandha bank melas.",
+        "bn": "জুলাই–সেপ্টেম্বর ভিমরুলি ভাসমান হাট উৎসব ও শীতকালীন লোকজ মেলা।"
       },
-      "months": [4, 11, 12],
-      "banglaCalendarNote": {
-        "en": "1st Boishakh & Agrahayan",
-        "bn": "১লা বৈশাখ ও অগ্রহায়ণ"
-      },
+      "months": [7, 8, 9],
       "location": {
-        "en": "Jhalokathi Sadar Town",
-        "bn": "ঝালকাঠি সদর"
+        "en": "Bhimruli & Kirtipasha",
+        "bn": "ভিমরুলি ও কীর্তিপাশা"
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["jhalokathi", "festival", "mela", "jhalokathi"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "jhalokathi",
+        "festival",
+        "bhimruli guava peak & winter crafts fair",
+        "ভিমরুলি পেয়ারা মৌসুম ও শীতকালীন মেলা"
+      ]
     }
   ],
   "itineraries": [
     {
-      "slug": "jhalokathi-weekend-itinerary",
+      "slug": "jhalokathi-itinerary-1",
       "districtSlug": "jhalokathi",
       "title": {
-        "en": "2-Day Jhalokathi Explorer Plan",
-        "bn": "ঝালকাঠি ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+        "en": "Bhimruli Dawn Guava Market, Kirtipasha & Gabkhan Day Loop",
+        "bn": "ভিমরুলি ভাসমান পেয়ারা হাট, কীর্তিপাশা ও গাবখান সেতু ভ্রমণ"
       },
-      "durationDays": 2,
+      "durationDays": 1,
       "summary": {
-        "en": "A balanced two-day route from Dhaka covering Bhimruli Floating Guava Market, signature local dishes, and cultural landmarks.",
-        "bn": "ঢাকা থেকে যাতায়াতসহ ভিমরুলি ভাসমান পেয়ারা বাজার, স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+        "en": "Overnight launch into Jhalokathi -> 07:30 AM Bhimruli floating boats -> Kirtipasha Rajbari -> Gabkhan Bridge sunset.",
+        "bn": "ভোরে লঞ্চে ঝালকাঠি নেমে সকাল ৭:৩০-এ ভিমরুলি ভাসমান বাজার -> কীর্তিপাশা ও গাবখান সেতু।"
       },
       "days": [
         {
           "dayNumber": 1,
           "title": {
-            "en": "Arrival & Bhimruli Floating Guava Market",
-            "bn": "আগমন ও ভিমরুলি ভাসমান পেয়ারা বাজার"
+            "en": "Bhimruli Boats to Kirtipasha & Gabkhan",
+            "bn": "ভিমরুলি থেকে কীর্তিপাশা ও গাবখান"
           },
-          "placeSlugs": ["bhimruli-floating-guava-market"],
+          "placeSlugs": [
+            "bhimruli-floating-guava-market",
+            "kirtipasha-zamindar-bari",
+            "gabkhan-bridge-suez-channel",
+            "sujabad-kella-mughal-fort"
+          ],
           "summary": {
-            "en": "Arrive from Dhaka, check into your local stay, explore Bhimruli Floating Guava Market, and enjoy Bhimruli Guava, Hog-Plum & Chhena for dinner.",
-            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে ভিমরুলি ভাসমান পেয়ারা বাজার ঘুরে দেখুন এবং রাতে ভিমরুলির পেয়ারা, আমড়া ও ছানার সন্দেশ উপভোগ করুন।"
-          }
-        },
-        {
-          "dayNumber": 2,
-          "title": {
-            "en": "Kirtipasha Zamindar Bari & Galua Paka Mosque & Return to Dhaka",
-            "bn": "কীর্তিপাশা জমিদার বাড়ি ও গালুয়া পাকা মসজিদ ও ঢাকায় ফেরা"
-          },
-          "placeSlugs": ["kirtipasha-zamindar-bari-sujabad"],
-          "summary": {
-            "en": "Morning visit to Kirtipasha Zamindar Bari & Galua Paka Mosque, pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
-            "bn": "সকালে কীর্তিপাশা জমিদার বাড়ি ও গালুয়া পাকা মসজিদ ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+            "en": "Bhimruli Boats to Kirtipasha & Gabkhan",
+            "bn": "ভিমরুলি থেকে কীর্তিপাশা ও গাবখান"
           }
         }
       ],
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["jhalokathi", "itinerary", "2 day plan", "jhalokathi"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "jhalokathi",
+        "itinerary",
+        "bhimruli dawn guava market, kirtipasha & gabkhan day loop",
+        "ভিমরুলি ভাসমান পেয়ারা হাট, কীর্তিপাশা ও গাবখান সেতু ভ্রমণ"
+      ]
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest-jhalokathi-1",
+      "districtSlug": "jhalokathi",
+      "name": {
+        "en": "Bhimruli CanalFloating/Pier Kitchen",
+        "bn": "ভিমরুলি ঘাট নৌ-রেস্তোরাঁ"
+      },
+      "type": "local-bazaar",
+      "area": {
+        "en": "Bhimruli Bridge",
+        "bn": "ভিমরুলি"
+      },
+      "address": {
+        "en": "Bhimruli Floating Market Canal Pier, Jhalokathi",
+        "bn": "ভিমরুলি বাজার ঘাট"
+      },
+      "signatureDishes": [
+        {
+          "en": "Deshi Duck Curry, River Koi & Fresh Guava Juice",
+          "bn": "দেশি হাঁস, কই ভাজা ও পেয়ারা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 200,
+        "max": 450
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "jhalokathi",
+        "bhimruli canalfloating/pier kitchen",
+        "ভিমরুলি ঘাট নৌ-রেস্তোরাঁ"
+      ]
+    },
+    {
+      "id": "rest-jhalokathi-2",
+      "districtSlug": "jhalokathi",
+      "name": {
+        "en": "Hotel Al-Amin & Sugandha Dine",
+        "bn": "হোটেল সুগন্ধা ও আল-আমিন রেস্তোরাঁ"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Fire Service / Station Rd",
+        "bn": "স্টেশন রোড"
+      },
+      "address": {
+        "en": "Doctorpatti / Station Rd, Jhalokathi Sadar",
+        "bn": "ডাক্তারপট্টি, ঝালকাঠি"
+      },
+      "signatureDishes": [
+        {
+          "en": "Sugandha Ilish, Kacchi & Bengali Thali",
+          "bn": "সুগন্ধার ইলিশ ও বাঙালি থালি"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 200,
+        "max": 450
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "jhalokathi",
+        "hotel al-amin & sugandha dine",
+        "হোটেল সুগন্ধা ও আল-আমিন রেস্তোরাঁ"
+      ]
+    },
+    {
+      "id": "rest-jhalokathi-3",
+      "districtSlug": "jhalokathi",
+      "name": {
+        "en": "Food Village / Spice Lounge Jhalokathi",
+        "bn": "স্পাইস লাউঞ্জ ঝালকাঠি"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "College Mor",
+        "bn": "কলেজ মোড়"
+      },
+      "address": {
+        "en": "Barishal–Khulna Rd, College Mor, Jhalokathi",
+        "bn": "কলেজ মোড়, ঝালকাঠি"
+      },
+      "signatureDishes": [
+        {
+          "en": "Tandoori Chicken & Bangla Platter",
+          "bn": "তন্দুরি চিকেন ও বাংলা খাবার"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 240,
+        "max": 520
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "jhalokathi",
+        "food village / spice lounge jhalokathi",
+        "স্পাইস লাউঞ্জ ঝালকাঠি"
+      ]
+    },
+    {
+      "id": "rest-jhalokathi-4",
+      "districtSlug": "jhalokathi",
+      "name": {
+        "en": "Adarsha / Ghosh Mistanna Bhandar",
+        "bn": "ঘোষ মিষ্টান্ন ভাণ্ডার ঝালকাঠি"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "Kumarpatti",
+        "bn": "কুমারপট্টি"
+      },
+      "address": {
+        "en": "Kumarpatti Main Rd, Jhalokathi Sadar",
+        "bn": "কুমারপট্টি, ঝালকাঠি"
+      },
+      "signatureDishes": [
+        {
+          "en": "Kalojam, Buffalo Curd & Sandesh",
+          "bn": "কালোজাম, দই ও সন্দেশ"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 90,
+        "max": 250
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "jhalokathi",
+        "adarsha / ghosh mistanna bhandar",
+        "ঘোষ মিষ্টান্ন ভাণ্ডার ঝালকাঠি"
+      ]
+    },
+    {
+      "id": "rest-jhalokathi-5",
+      "districtSlug": "jhalokathi",
+      "name": {
+        "en": "Gabkhan Bridge Sunset Snack Corner",
+        "bn": "গাবখান ব্রিজ তীরের স্টল"
+      },
+      "type": "street-food",
+      "area": {
+        "en": "Gabkhan",
+        "bn": "গাবখান"
+      },
+      "address": {
+        "en": "East Approach, Gabkhan Bridge, Jhalokathi",
+        "bn": "গাবখান ব্রিজ পাড়, ঝালকাঠি"
+      },
+      "signatureDishes": [
+        {
+          "en": "Chotpoti, Fuchka & Amra Salad",
+          "bn": "আমড়া মাখা, চটপটি ও চা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 60,
+        "max": 180
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["jhalokathi", "gabkhan bridge sunset snack corner", "গাবখান ব্রিজ তীরের স্টল"]
+    }
+  ],
+  "heritages": [
+    {
+      "slug": "jhalokathi-heritage-1",
+      "districtSlug": "jhalokathi",
+      "name": {
+        "en": "Kirtipasha Estate, Sujabad Fort & Gabkhan Channel",
+        "bn": "কীর্তিপাশা রাজবাড়ি, সুজাবাদ কেল্লা ও গাবখান চ্যানেল"
+      },
+      "heritageType": "architectural",
+      "summary": {
+        "en": "17th-century Mughal river fort ruins alongside 1918 Gabkhan navigation channel and Kirtipasha shrines.",
+        "bn": "শাহ সুজার সুজাবাদ দুর্গ, ১৯১৮ সালের গাবখান চ্যানেল ও কীর্তিপাশা জমিদার বাড়ি।"
+      },
+      "period": {
+        "en": "1654–1918 CE",
+        "bn": "১৬৫৪–১৯১৮"
+      },
+      "unescoFlag": false,
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "jhalokathi",
+        "kirtipasha estate, sujabad fort & gabkhan channel",
+        "কীর্তিপাশা রাজবাড়ি, সুজাবাদ কেল্লা ও গাবখান চ্যানেল"
+      ]
     }
   ]
 }

@@ -8,21 +8,13 @@
     "division": "barishal",
     "tier": "preview",
     "tagline": {
-      "en": "Harinaghat mangroves, Bibichini Mosque, and southern Payra–Bishkhali estuaries",
-      "bn": "হরিণঘাটা ইকোপার্ক, বিবিচিনি মসজিদ ও পায়রা-বিষখালী মোহনার উপকূলীয় জেলা"
+      "en": "Tengragiri 'Second Sundarbans' mangroves, Haringhata trails, Bibi Chini Mosque & Chuiya Fish",
+      "bn": "টেংরাগিরি 'দ্বিতীয় সুন্দরবন' ম্যানগ্রোভ, হরিণঘাটা ইকোপার্ক, বিবিচিনি মসজিদ ও চুঁইয়া মাছের বরগুনা"
     },
     "knownFor": [
       {
-        "en": "Haringhata mangrove boardwalk",
-        "bn": "হরিণঘাটা বন ও সৈকত"
-      },
-      {
-        "en": "Bibichini Shahi Mosque",
-        "bn": "বিবিচিনি শাহী মসজিদ"
-      },
-      {
-        "en": "Sonakata coastal shore",
-        "bn": "সোনাকাটা সৈকত"
+        "en": "Tengragiri (Fatrar Bon) Mangrove, Haringhata Eco-Park & Laldia Beach, Bibi Chini Shahi Mosque & Chuiya/Hilsha",
+        "bn": "টেংরাগিরি বনাঞ্চল, হরিণঘাটা ইকোপার্ক ও লালদিয়া সৈকত, বিবিচিনি শাহী মসজিদ এবং ইলিশ-হাঁস"
       }
     ],
     "distanceFromDhakaKm": 248,
@@ -33,8 +25,8 @@
     "heroMedia": {
       "url": "/images/photos/barguna-hero.webp",
       "alt": {
-        "en": "Editorial vector vista representing Barguna district in barishal division",
-        "bn": "বরিশাল বিভাগের বরগুনা জেলার দৃশ্যপট"
+        "en": "Scenic landmark and cultural heritage of Barguna District",
+        "bn": "বরগুনা জেলার ঐতিহাসিক ও প্রাকৃতিক দৃশ্যপট"
       },
       "credit": "Saad Faruque from Bangalore, India (Wikimedia Commons)",
       "license": "cc-by-sa",
@@ -44,73 +36,343 @@
     },
     "bestMonths": [11, 12, 1, 2, 3],
     "nearbyDistrictSlugs": ["patuakhali", "pirojpur", "jhalokathi"],
-    "updatedAt": "2026-12-15",
-    "searchAliases": ["barguna", "বরগুনা", "haringhata", "bibichini"]
+    "updatedAt": "2026-12-27",
+    "searchAliases": ["barguna", "বরগুনা", "haringhata", "bibichini"],
+    "introStory": {
+      "en": "Perched along the Payra–Bishkhali Bay estuary right beside Kuakata, eco-rich Barguna cradles Tengragiri Wildlife Sanctuary (known as the Second Sundarbans), elevated wooden forest boardwalks to virgin Laldia & Shuvo Sandhya beaches at Haringhata, and 17th-century Mughal Bibi Chini Shahi Mosque.",
+      "bn": "পায়রা ও বিষখালী মোহনার উপকূলীয় জেলা বরগুনা—'দ্বিতীয় সুন্দরবন' খ্যাত টেংরাগিরি বনাঞ্চল, হরিণঘাটা ইকোপার্ক ও লালদিয়া সৈকত, শুভসন্ধ্যা বিচ এবং ১৭শ শতকের ঐতিহাসিক বিবিচিনি শাহী মসজিদে অনন্য।"
+    },
+    "climateSummary": {
+      "en": "Nov–Feb brings clear Bay sunsets at Shuvo Sandhya & dry Haringhata mangrove trails; monsoon fills river creeks lush green.",
+      "bn": "নভেম্বর–ফেব্রুয়ারি শুভসন্ধ্যা সৈকত ও হরিণঘাটা বনে হাঁটার শ্রেষ্ঠ সময়।"
+    },
+    "upazilas": [
+      {
+        "en": "Barguna Sadar",
+        "bn": "Barguna Sadar"
+      },
+      {
+        "en": "Taltali (Tengragiri/Shuvo Sandhya)",
+        "bn": "Taltali (Tengragiri/Shuvo Sandhya)"
+      },
+      {
+        "en": "Patharghata (Haringhata)",
+        "bn": "Patharghata (Haringhata)"
+      },
+      {
+        "en": "Amtali",
+        "bn": "Amtali"
+      },
+      {
+        "en": "Betagi (Bibi Chini)",
+        "bn": "Betagi (Bibi Chini)"
+      },
+      {
+        "en": "Bamna",
+        "bn": "Bamna"
+      }
+    ],
+    "localTransportGuide": {
+      "en": "Shuvo Sandhya Beach & Tengragiri Sanctuary lie cleanly along Taltali peninsula (45 min bike/auto from Amtali across Payra, BDT 150). Patharghata Haringhata Eco-Park lies 1 hr west via Bishkhali ferry/bus; Bibi Chini Shahi Mosque sits beside Betagi road en route from Barishal.",
+      "bn": "আমতলী থেকে তালতলীর শুভসন্ধ্যা সৈকত ও টেংরাগিরি বন ৪৫ মিনিট; পাথরঘাটার হরিণঘাটা ১ ঘণ্টা এবং বেতাগীতে বিবিচিনি শাহী মসজিদ।"
+    },
+    "dailyBudgetBdt": {
+      "budget": {
+        "min": 980,
+        "max": 1400
+      },
+      "mid": {
+        "min": 2400,
+        "max": 3900
+      },
+      "luxury": {
+        "min": 4675,
+        "max": 8800
+      }
+    },
+    "emergencyContacts": {
+      "touristPolice": "01320-165999 / 999",
+      "districtHospital": "Barguna 250 Bed General Hospital (0448-62411)",
+      "fireService": "16163 / 999"
+    },
+    "foreignVisitorInfo": {
+      "permitRequired": false,
+      "atmAndCashNote": {
+        "en": "ATMs operate in Barguna Sadar; carry BDT cash for local rickshaws, boats, and village eateries.",
+        "bn": "বরগুনা সদরে এটিএম সুবিধা রয়েছে; স্থানীয় রিকশা, নৌকা ও বাজারের জন্য নগদ টাকা রাখুন।"
+      },
+      "networkCoverage": {
+        "en": "Reliable 4G mobile coverage across Barguna Sadar and main tourist highways.",
+        "bn": "বরগুনা সদর ও প্রধান সড়কে ভালো ৪জি নেটওয়ার্ক পাওয়া যায়।"
+      },
+      "etiquetteAndSafety": {
+        "en": "Both Tengragiri and Haringhata eco-parks welcome travelers openly without hill permits; carry cash for coastal boatmen & local resorts.",
+        "bn": "টেংরাগিরি ও হরিণঘাটা বনে অনুমতির প্রয়োজন হয় না; উপকূলের জন্য নগদ টাকা সঙ্গে রাখুন।"
+      },
+      "touristPoliceContact": "01320-165999 / 999"
+    },
+    "directoryTags": ["nature", "beach", "heritage", "river-cruise", "food"]
   },
   "places": [
     {
-      "slug": "taltali-tengragiri-subhoshondha",
+      "slug": "tengragiri-wildlife-sanctuary-taltali",
       "districtSlug": "barguna",
       "name": {
-        "en": "Subhoshondha Sea Beach & Tengragiri Forest",
-        "bn": "শুভসন্ধ্যা সমুদ্র সৈকত ও টেংরাগিরি বন"
+        "en": "Tengragiri Eco-Park & Fatrar Bon Mangroves",
+        "bn": "টেংরাগিরি অভয়ারণ্য ও ফাতরার বন (দ্বিতীয় সুন্দরবন)"
       },
-      "category": "beach",
+      "category": "nature",
       "coordinates": {
-        "lat": 22.1592,
-        "lng": 90.1256
+        "lat": 21.8552,
+        "lng": 89.9922
+      },
+      "upazila": {
+        "en": "Taltali (Sokhina)",
+        "bn": "Taltali (Sokhina)"
+      },
+      "howToReachFromSadar": {
+        "en": "1 hr road/motorbike south via Amtali–Taltali to Sokhina Mangrove Gate (or 30 min west off Kuakata).",
+        "bn": "আমতলী-তালতলী হয়ে সখিনা ফরেস্ট গেটে ১ ঘণ্টা (কুয়াকাটা থেকে মাত্র ৩০ মিনিট পশ্চিমে)।"
+      },
+      "recommendedDurationMin": {
+        "min": 150,
+        "max": 240
       },
       "story": {
-        "en": "Peaceful mangrove-lined beach at the confluence of the Payra, Bishkhali, and Baleshwar rivers in Taltali.",
-        "bn": "পায়রা, বিষখালী ও বলেশ্বর নদীর মোহনায় ম্যানগ্রোভ বনঘেরা শুভসন্ধ্যা সমুদ্র সৈকত ও টেংরাগিরি।"
+        "en": "Bangladesh's second-largest natural Sundarbans mangrove reserve spanning Sokhina & Fatrar beaches lined with wild deer, monkeys, and peaceful creek trails.",
+        "bn": "সখিনা ও ফাতরার বন নিয়ে দেশের দ্বিতীয় বৃহত্তম প্রাকৃতিক ম্যানগ্রোভ বনাঞ্চল; হরিণ, বানর ও নিরিবিলি ঝাউবনের সংযোগ।"
       },
       "openingHours": {
-        "en": "Open all day",
-        "bn": "সারা দিন খোলা"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
       "bestMonths": [11, 12, 1, 2, 3],
       "unescoFlag": false,
       "media": [
         {
-          "url": "/images/photos/barguna-hero.webp",
+          "url": "/images/photos/fatrar-char.webp",
           "alt": {
-            "en": "Subhoshondha Sea Beach & Tengragiri Forest",
-            "bn": "শুভসন্ধ্যা সমুদ্র সৈকত ও টেংরাগিরি বন"
+            "en": "Tengragiri Eco-Park & Fatrar Bon Mangroves",
+            "bn": "টেংরাগিরি অভয়ারণ্য ও ফাতরার বন (দ্বিতীয় সুন্দরবন)"
           },
-          "credit": "Saad Faruque from Bangalore, India (Wikimedia Commons)",
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cottage_in_Barguna_Coastal_area,_Bangladesh_(2).jpg",
-          "width": 1280,
-          "height": 720
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "barguna",
-        "taltali tengragiri subhoshondha",
-        "subhoshondha sea beach & tengragiri forest",
-        "শুভসন্ধ্যা সমুদ্র সৈকত ও টেংরাগিরি বন"
+        "tengragiri wildlife sanctuary taltali",
+        "tengragiri eco-park & fatrar bon mangroves",
+        "টেংরাগিরি অভয়ারণ্য ও ফাতরার বন (দ্বিতীয় সুন্দরবন)"
       ]
     },
     {
-      "slug": "bibichini-shahi-mosque",
+      "slug": "haringhata-eco-park-laldia-beach",
       "districtSlug": "barguna",
       "name": {
-        "en": "Bibichini Shahi Mosque (Betagi)",
-        "bn": "বিবিচিনি শাহী মসজিদ (বেতাগী)"
+        "en": "Haringhata Mangrove Boardwalk & Laldia Sea Beach",
+        "bn": "হরিণঘাটা ইকোপার্ক ও লালদিয়া সমুদ্র সৈকত"
+      },
+      "category": "beach",
+      "coordinates": {
+        "lat": 21.9542,
+        "lng": 89.9612
+      },
+      "upazila": {
+        "en": "Patharghata",
+        "bn": "Patharghata"
+      },
+      "howToReachFromSadar": {
+        "en": "1 hr southwest across Bishkhali via Patharghata Bazar -> 15 min auto to Haringhata Forest Gate.",
+        "bn": "পাথরঘাটা বাজার থেকে অটোতে ১৫ মিনিটে হরিণঘাটা ফরেস্ট গেট।"
+      },
+      "recommendedDurationMin": {
+        "min": 120,
+        "max": 210
+      },
+      "story": {
+        "en": "Half-kilometer elevated timber footbridge threading deep keora forest straight onto untouched Laldia Sea Beach beside the Baleshwar-Bishkhali estuary.",
+        "bn": "আধা কিমি দীর্ঘ কাঠের সেতুপথ পেরিয়ে বনের গহীন ভেদ করে সরাসরি পৌঁছে যাওয়া যায় নির্জন লালদিয়া সমুদ্র সৈকতে।"
+      },
+      "entryFeeBdt": {
+        "min": 20,
+        "max": 20
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/inani-beach.webp",
+          "alt": {
+            "en": "Haringhata Mangrove Boardwalk & Laldia Sea Beach",
+            "bn": "হরিণঘাটা ইকোপার্ক ও লালদিয়া সমুদ্র সৈকত"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "barguna",
+        "haringhata eco park laldia beach",
+        "haringhata mangrove boardwalk & laldia sea beach",
+        "হরিণঘাটা ইকোপার্ক ও লালদিয়া সমুদ্র সৈকত"
+      ]
+    },
+    {
+      "slug": "shuvo-sandhya-taltali-sea-beach",
+      "districtSlug": "barguna",
+      "name": {
+        "en": "Shuvo Sandhya Sea Beach (Payra Estuary)",
+        "bn": "শুভসন্ধ্যা সমুদ্র সৈকত, তালতলী"
+      },
+      "category": "beach",
+      "coordinates": {
+        "lat": 22.0252,
+        "lng": 90.0725
+      },
+      "upazila": {
+        "en": "Taltali (Nidra-Sokhina)",
+        "bn": "Taltali (Nidra-Sokhina)"
+      },
+      "howToReachFromSadar": {
+        "en": "45 min southwest from Amtali or 20 min north of Taltali Bazar to Nishanbaria beach.",
+        "bn": "তালতলী বাজার থেকে মাত্র ২০ মিনিটে পায়রা-বিষখালী মোহনার শুভসন্ধ্যা সৈকত।"
+      },
+      "recommendedDurationMin": {
+        "min": 90,
+        "max": 150
+      },
+      "story": {
+        "en": "Sweeping 4-km casuarina-framed estuarine beach famous nationwide for annual 'Jochhna Utsab' full-moon coastal camping.",
+        "bn": "৪ কিমি দীর্ঘ ঝাউবন ঘেরা সৈকত; প্রতি বছর পূর্ণিমায় 'জোছনা উৎসব' ও রাতের ক্যাম্পিংয়ের জন্য খ্যাত।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/patenga-beach.webp",
+          "alt": {
+            "en": "Shuvo Sandhya Sea Beach (Payra Estuary)",
+            "bn": "শুভসন্ধ্যা সমুদ্র সৈকত, তালতলী"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "barguna",
+        "shuvo sandhya taltali sea beach",
+        "shuvo sandhya sea beach (payra estuary)",
+        "শুভসন্ধ্যা সমুদ্র সৈকত, তালতলী"
+      ]
+    },
+    {
+      "slug": "bibi-chini-shahi-mosque",
+      "districtSlug": "barguna",
+      "name": {
+        "en": "Bibi Chini Shahi Mosque (17th Century CE)",
+        "bn": "বিবিচিনি শাহী মসজিদ (১৭শ শতক)"
       },
       "category": "religious",
       "coordinates": {
-        "lat": 22.1732,
-        "lng": 90.1396
+        "lat": 22.3922,
+        "lng": 90.1652
+      },
+      "upazila": {
+        "en": "Betagi",
+        "bn": "Betagi"
+      },
+      "howToReachFromSadar": {
+        "en": "1 hr north along Bishkhali riverbank highway in Betagi Upazila.",
+        "bn": "বরগুনা বা বরিশাল থেকে বেতাগীর বিবিচিনি গ্রামে বাস/সিএনজিতে পৌঁছানো যায়।"
+      },
+      "recommendedDurationMin": {
+        "min": 45,
+        "max": 75
       },
       "story": {
-        "en": "17th-century Mughal single-domed hilltop mosque built by saint Shah Niamatullah in 1659.",
-        "bn": "১৬৫৯ সালে মোগল আমলে নির্মিত বেতাগীর ঐতিহাসিক বিবিচিনি শাহী মসজিদ।"
+        "en": "Built in the 1650s atop a 30-ft earthen hillock by Sufi missionary Shah Neyamatullah with single-domed arched brick masonry overlooking wide Bishkhali fields.",
+        "bn": "১৭শ শতকে সুফি সাধক শাহ নেয়ামতুল্লাহ কর্তৃক ৩০ ফুট উঁচু মাটির টিলার ওপর নির্মিত প্রাচীন এক গম্বুজ শাহী মসজিদ।"
       },
       "openingHours": {
-        "en": "08:00–17:00",
-        "bn": "সকাল ৮:০০–বিকাল ৫:০০"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/shankarpasha-shahi-mosque.webp",
+          "alt": {
+            "en": "Bibi Chini Shahi Mosque (17th Century CE)",
+            "bn": "বিবিচিনি শাহী মসজিদ (১৭শ শতক)"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "barguna",
+        "bibi chini shahi mosque",
+        "bibi chini shahi mosque (17th century ce)",
+        "বিবিচিনি শাহী মসজিদ (১৭শ শতক)"
+      ]
+    },
+    {
+      "slug": "sonakata-and-patharghata-bfdc",
+      "districtSlug": "barguna",
+      "name": {
+        "en": "Patharghata Marine Fish Center & Ashar Char",
+        "bn": "পাথরঘাটা বৃহৎ মৎস্য বন্দর ও আশার চর"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 22.0442,
+        "lng": 89.9685
+      },
+      "upazila": {
+        "en": "Patharghata",
+        "bn": "Patharghata"
+      },
+      "howToReachFromSadar": {
+        "en": "Located right along Bishkhali bank beside Patharghata Bazar.",
+        "bn": "পাথরঘাটা বাজার সংলগ্ন বিষখালী নদীর পাড়ে অবস্থিত।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 110
+      },
+      "story": {
+        "en": "Country's second-largest Bay of Bengal sea-fish wholesale port bustling with deep-sea trawlers unloading silver hilsa, pomfret, and red snappers.",
+        "bn": "দেশের দ্বিতীয় বৃহত্তম সামুদ্রিক মৎস্য অবতরণ কেন্দ্র; প্রতিদিন ভোরবেলায় শত শত ট্রলারে সাগরের ইলিশ-রূপচাঁদা নামে।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
       "bestMonths": [11, 12, 1, 2, 3],
       "unescoFlag": false,
@@ -118,355 +380,776 @@
         {
           "url": "/images/photos/barguna-hero.webp",
           "alt": {
-            "en": "Bibichini Shahi Mosque (Betagi)",
-            "bn": "বিবিচিনি শাহী মসজিদ (বেতাগী)"
+            "en": "Patharghata Marine Fish Center & Ashar Char",
+            "bn": "পাথরঘাটা বৃহৎ মৎস্য বন্দর ও আশার চর"
           },
-          "credit": "Saad Faruque from Bangalore, India (Wikimedia Commons)",
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cottage_in_Barguna_Coastal_area,_Bangladesh_(2).jpg",
-          "width": 1280,
-          "height": 720
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "barguna",
-        "bibichini shahi mosque",
-        "bibichini shahi mosque (betagi)",
-        "বিবিচিনি শাহী মসজিদ (বেতাগী)"
+        "sonakata and patharghata bfdc",
+        "patharghata marine fish center & ashar char",
+        "পাথরঘাটা বৃহৎ মৎস্য বন্দর ও আশার চর"
       ]
     }
   ],
   "foods": [
     {
-      "slug": "barguna-chui-ilish-rakhaine-pitha",
+      "slug": "barguna-chuiya-pitha-hilsa",
       "districtSlug": "barguna",
       "name": {
-        "en": "Payra River Ilish & Rakhaine Mundi Noodles",
-        "bn": "পায়রার ইলিশ ও রাখাইন মুন্ডি"
+        "en": "Patharghata Deep-Sea Ilish & Chuiya Pitha",
+        "bn": "পাথরঘাটার সাগরের ইলিশ ও চুঁইয়া পিঠা"
       },
       "description": {
-        "en": "Fresh silver hilsa from the Payra–Bishkhali estuary alongside Taltali Rakhaine community noodles.",
-        "bn": "পায়রা-বিষখালী মোহনার তাজা ইলিশ ও তালতলীর রাখাইন ঐতিহ্যবাহী মুন্ডি খাবার।"
+        "en": "Hand-rolled vermicelli-like chuiya rice pitha steamed over coconut milk & nolen gur alongside fresh Patharghata sea ilish.",
+        "bn": "হাতে কাটা চালের চুঁইয়া পিঠা নারকেল দুধ ও খেজুর গুড়ে রান্না করা হয়, সাথে পাথরঘাটার সাগরের তাজা ইলিশ।"
       },
       "priceRangeBdt": {
-        "min": 180,
-        "max": 520
+        "min": 220,
+        "max": 580
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Barguna Heritage Kitchen",
-            "bn": "বরগুনা ঐতিহ্যবাহী খাবার"
+            "en": "Tajbin / Patharghata Port Kitchens",
+            "bn": "তাজবীন ও পাথরঘাটা মৎস্যঘাট হোটেল"
           },
           "area": {
-            "en": "Barguna Sadar & Taltali",
-            "bn": "বরগুনা সদর ও তালতলী"
+            "en": "Sadar / Patharghata",
+            "bn": "সদর / পাথরঘাটা"
           }
         }
       ],
       "media": {
         "url": "/images/photos/bangladesh-hilsa-ilish.webp",
         "alt": {
-          "en": "Payra River Ilish & Rakhaine Mundi Noodles",
-          "bn": "পায়রার ইলিশ ও রাখাইন মুন্ডি"
+          "en": "Patharghata Deep-Sea Ilish & Chuiya Pitha",
+          "bn": "পাথরঘাটার সাগরের ইলিশ ও চুঁইয়া পিঠা"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "barguna",
-        "barguna chui ilish rakhaine pitha",
-        "payra river ilish & rakhaine mundi noodles",
-        "পায়রার ইলিশ ও রাখাইন মুন্ডি"
+        "barguna chuiya pitha hilsa",
+        "patharghata deep-sea ilish & chuiya pitha",
+        "পাথরঘাটার সাগরের ইলিশ ও চুঁইয়া পিঠা"
       ]
     },
     {
-      "slug": "barguna-signature-specialty",
+      "slug": "taltali-rakhaine-shutki-kakra",
       "districtSlug": "barguna",
       "name": {
-        "en": "Coconut Pitha & Estuary Crab Bhuna",
-        "bn": "নারিকেলের দুধ-পিঠা ও কাঁকড়া ভুনা"
+        "en": "Taltali Mud Crab & Rakhaine Pork/Seafood",
+        "bn": "তালতলীর কাঁকড়া ভুনা ও রাখাইন ঐতিহ্যবাহী খাবার"
       },
       "description": {
-        "en": "Steamed coconut-filled pitha soaked in sweet date milk alongside spiced coastal crab bhuna.",
-        "bn": "রসে ভেজানো নারিকেলের পিঠা ও উপকূলীয় মসলাদার কাঁকড়া ভুনা।"
+        "en": "Spicy Bay mud crab, rupchanda fries, and Rakhaine bamboo-herb dishes along Sokhina & Taltali fishing settlements.",
+        "bn": "তালতলী রাখাইন পল্লীর তাজা কাঁকড়া ভুনা ও শুঁটকি ভর্তা।"
       },
       "priceRangeBdt": {
-        "min": 180,
-        "max": 480
+        "min": 250,
+        "max": 550
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Barguna Central Bazaar & Heritage Hotels",
-            "bn": "বরগুনা কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+            "en": "Taltali / Shuvo Sandhya Stalls",
+            "bn": "তালতলী বাজার"
           },
           "area": {
-            "en": "Barguna Sadar",
-            "bn": "বরগুনা সদর"
+            "en": "Taltali",
+            "bn": "তালতলী"
           }
         }
       ],
       "media": {
-        "url": "/images/photos/coconut-pitha-bagerhat.webp",
+        "url": "/images/photos/coastal-kakra-bhuna.webp",
         "alt": {
-          "en": "Coconut Pitha & Estuary Crab Bhuna",
-          "bn": "নারিকেলের দুধ-পিঠা ও কাঁকড়া ভুনা"
+          "en": "Taltali Mud Crab & Rakhaine Pork/Seafood",
+          "bn": "তালতলীর কাঁকড়া ভুনা ও রাখাইন ঐতিহ্যবাহী খাবার"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-26",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "barguna",
-        "coconut pitha & estuary crab bhuna",
-        "নারিকেলের দুধ-পিঠা ও কাঁকড়া ভুনা"
+        "taltali rakhaine shutki kakra",
+        "taltali mud crab & rakhaine pork/seafood",
+        "তালতলীর কাঁকড়া ভুনা ও রাখাইন ঐতিহ্যবাহী খাবার"
+      ]
+    },
+    {
+      "slug": "barguna-mahish-doi-molida",
+      "districtSlug": "barguna",
+      "name": {
+        "en": "Barguna Char Mahish Doi & Kheer Sandesh",
+        "bn": "বরগুনার চরাঞ্চলের মহিষের দই ও সন্দেশ"
+      },
+      "description": {
+        "en": "Thick charland buffalo yogurt enjoyed with parathas and coastal sweetmeats at Sadar Zero Point.",
+        "bn": "বরগুনা শহরের খাঁটি মহিষের দই ও রসগোল্লা।"
+      },
+      "priceRangeBdt": {
+        "min": 90,
+        "max": 240
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Ghosh Mistanna Barguna",
+            "bn": "ঘোষ মিষ্টান্ন ভাণ্ডার"
+          },
+          "area": {
+            "en": "Sadar Rd",
+            "bn": "সদর রোড"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/bogurar-doi-gi.webp",
+        "alt": {
+          "en": "Barguna Char Mahish Doi & Kheer Sandesh",
+          "bn": "বরগুনার চরাঞ্চলের মহিষের দই ও সন্দেশ"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "barguna",
+        "barguna mahish doi molida",
+        "barguna char mahish doi & kheer sandesh",
+        "বরগুনার চরাঞ্চলের মহিষের দই ও সন্দেশ"
       ]
     }
   ],
   "products": [],
   "routes": [
     {
-      "id": "dhaka-barguna-launch",
-      "districtSlug": "barguna",
-      "origin": "dhaka",
-      "summaryMode": "launch",
-      "easiestBadge": true,
-      "totalDistanceKm": 248,
-      "totalDurationMin": {
-        "min": 510,
-        "max": 690
-      },
-      "totalFareBdt": {
-        "min": 400,
-        "max": 2400
-      },
-      "tips": {
-        "en": "Overnight passenger launches depart Sadarghat daily; Padma Bridge buses take ~6.5 hours.",
-        "bn": "সদরঘাট থেকে রাতের লঞ্চ অথবা পদ্মা সেতু হয়ে সাড়ে ৬ ঘণ্টায় বাসে বরগুনা যাওয়া যায়।"
-      },
-      "legs": [
-        {
-          "mode": "launch",
-          "fromHub": {
-            "en": "Sadarghat Launch Terminal, Dhaka",
-            "bn": "সদরঘাট লঞ্চ টার্মিনাল, ঢাকা"
-          },
-          "toHub": {
-            "en": "Barguna Sadar",
-            "bn": "বরগুনা সদর"
-          },
-          "operators": [],
-          "durationMin": {
-            "min": 510,
-            "max": 690
-          },
-          "fareBdt": {
-            "min": 400,
-            "max": 2400
-          },
-          "note": {
-            "en": "Overnight passenger launches depart Sadarghat daily; Padma Bridge buses take ~6.5 hours.",
-            "bn": "সদরঘাট থেকে রাতের লঞ্চ অথবা পদ্মা সেতু হয়ে সাড়ে ৬ ঘণ্টায় বাসে বরগুনা যাওয়া যায়।"
-          }
-        }
-      ],
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["barguna", "dhaka", "launch", "dhaka to barguna"]
-    },
-    {
-      "id": "dhaka-barguna-bus-alt",
+      "id": "dhaka-barguna-bus-1",
       "districtSlug": "barguna",
       "origin": "dhaka",
       "summaryMode": "bus",
-      "easiestBadge": false,
+      "easiestBadge": true,
       "totalDistanceKm": 248,
       "totalDurationMin": {
-        "min": 298,
-        "max": 397
+        "min": 315,
+        "max": 362
       },
       "totalFareBdt": {
-        "min": 546,
-        "max": 1042
+        "min": 700,
+        "max": 1300
       },
-      "tips": {
-        "en": "Frequent AC and non-AC coaches depart Gabtoli, Mohakhali, or Sayedabad for Barguna throughout the day.",
-        "bn": "ঢাকার গাবতলী, মহাখালী বা সায়েদাবাদ থেকে সারা দিন বরগুনা-গামী এসি ও নন-এসি বাস পাওয়া যায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Non-AC Coach (Sakura / Hanif / Gold Line via Padma & Payra Bridges)",
+            "bn": "নন-এসি কোচ (পদ্মা-পায়রা সেতু)"
+          },
+          "fareBdt": {
+            "min": 750,
+            "max": 750
+          }
+        },
+        {
+          "className": {
+            "en": "AC Coach (Sakura / Shyamoli)",
+            "bn": "এসি কোচ"
+          },
+          "fareBdt": {
+            "min": 1200,
+            "max": 1200
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "06:30–23:30 frequent coaches from Sayedabad & Gabtoli via Padma Bridge–Barishal–Payra Bridge to Amtali/Barguna & Patharghata",
+        "bn": "সায়দাবাদ-গাবতলী থেকে পদ্মা ও পায়রা সেতু হয়ে আমতলী-বরগুনা ও পাথরঘাটায় সরাসরি বাস চলে"
       },
+      "localLastMile": {
+        "en": "Board coaches directly toward Amtali/Taltali for Shuvo Sandhya Beach or straight to Barguna Town",
+        "bn": "তালতলী-শুভসন্ধ্যা যেতে আমতলী বা সরাসরি তালতলী-পাথরঘাটার বাসে নামুন"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "bus",
           "fromHub": {
-            "en": "Gabtoli / Sayedabad / Mohakhali Terminal, Dhaka",
-            "bn": "গাবতলী / সায়েদাবাদ / মহাখালী টার্মিনাল, ঢাকা"
+            "en": "Dhaka (Sayedabad/Gabtoli)",
+            "bn": "ঢাকা (সায়দাবাদ)"
           },
           "toHub": {
-            "en": "Barguna Bus Stand",
-            "bn": "বরগুনা বাস স্ট্যান্ড"
+            "en": "Barguna / Amtali / Patharghata",
+            "bn": "বরগুনা / আমতলী"
           },
-          "operators": [],
+          "operators": ["Sakura Paribahan", "Hanif Enterprise", "Eagle Paribahan", "Imad"],
           "durationMin": {
-            "min": 298,
-            "max": 397
+            "min": 315,
+            "max": 362
           },
           "fareBdt": {
-            "min": 546,
-            "max": 1042
-          },
-          "note": {
-            "en": "Direct highway coach option with flexible departure times.",
-            "bn": "সরাসরি মহাসড়ক বাস রুট; সুবিধাজনক সময়ে ছাড়ে।"
+            "min": 700,
+            "max": 1300
           }
         }
       ],
-      "lastVerified": "2026-12-26",
-      "updatedAt": "2026-12-26",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["barguna", "dhaka", "bus", "dhaka to barguna"]
+    },
+    {
+      "id": "dhaka-barguna-launch-2",
+      "districtSlug": "barguna",
+      "origin": "dhaka",
+      "summaryMode": "launch",
+      "easiestBadge": false,
+      "totalDistanceKm": 270,
+      "totalDurationMin": {
+        "min": 660,
+        "max": 759
+      },
+      "totalFareBdt": {
+        "min": 400,
+        "max": 2800
+      },
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Deck Passenger (Sadarghat -> Barguna / Amtali / Patharghata)",
+            "bn": "ডেক শ্রেণি"
+          },
+          "fareBdt": {
+            "min": 400,
+            "max": 400
+          }
+        },
+        {
+          "className": {
+            "en": "Single Cabin (MV Rajhansa / Shahrukh / Pubali)",
+            "bn": "সিঙ্গেল কেবিন"
+          },
+          "fareBdt": {
+            "min": 1400,
+            "max": 1400
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "17:30–18:30 evening overnight launches from Sadarghat to Barguna, Betagi, Amtali & Kakchira/Patharghata",
+        "bn": "সদরঘাট থেকে বিকেল ৫:৩০–৬:৩০ সরাসরি বরগুনা, বেতাগী, আমতলী ও পাথরঘাটার লঞ্চ"
+      },
+      "localLastMile": {
+        "en": "Amtali/Barguna Launch Ghats connect straight to motorbike/CNG stands",
+        "bn": "ঘাট থেকেই মোটরসাইকেল ও অটো মেলে"
+      },
+      "bookingLinks": [],
+      "legs": [
+        {
+          "mode": "launch",
+          "fromHub": {
+            "en": "Dhaka Sadarghat",
+            "bn": "ঢাকা সদরঘাট"
+          },
+          "toHub": {
+            "en": "Barguna / Patharghata Ghat",
+            "bn": "বরগুনা / পাথরঘাটা"
+          },
+          "operators": ["MV Shahrukh", "MV Rajhansa", "MV Pubali"],
+          "durationMin": {
+            "min": 660,
+            "max": 759
+          },
+          "fareBdt": {
+            "min": 400,
+            "max": 2800
+          }
+        }
+      ],
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["barguna", "dhaka", "launch", "dhaka to barguna"]
     }
   ],
   "stays": [
     {
-      "id": "stay-barguna-primary",
+      "id": "stay-barguna-1",
       "districtSlug": "barguna",
       "name": {
-        "en": "Hotel Taj / Barguna Parjatan Rest House",
-        "bn": "হোটেল তাজ, বরগুনা"
+        "en": "Hotel Green View International & Tajbin",
+        "bn": "হোটেল গ্রীন ভিউ ও তাজবীন"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Sadar Road",
+        "bn": "সদর রোড"
+      },
+      "address": {
+        "en": "Sadar Road, Barguna Town",
+        "bn": "সদর রোড, বরগুনা"
+      },
+      "amenities": ["ac", "wifi", "restaurant"],
+      "priceBandBdt": {
+        "min": 1600,
+        "max": 3500
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "barguna",
+        "hotel green view international & tajbin",
+        "হোটেল গ্রীন ভিউ ও তাজবীন"
+      ]
+    },
+    {
+      "id": "stay-barguna-2",
+      "districtSlug": "barguna",
+      "name": {
+        "en": "Hotel Sagar & Patharghata Budget Inns",
+        "bn": "হোটেল সাগর ও পাথরঘাটা আবাসিক"
       },
       "tier": "budget",
       "area": {
-        "en": "Sadar Road, Barguna",
-        "bn": "সদর রোড, বরগুনা"
+        "en": "Launch Ghat / Patharghata",
+        "bn": "লঞ্চঘাট / পাথরঘাটা"
       },
+      "address": {
+        "en": "Launch Ghat Road, Barguna / Patharghata",
+        "bn": "লঞ্চঘাট রোড, বরগুনা"
+      },
+      "amenities": ["ac", "wifi"],
       "priceBandBdt": {
-        "min": 1000,
-        "max": 2800
+        "min": 850,
+        "max": 1900
       },
       "isSponsored": false,
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["barguna", "hotel taj / barguna parjatan rest house"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "barguna",
+        "hotel sagar & patharghata budget inns",
+        "হোটেল সাগর ও পাথরঘাটা আবাসিক"
+      ]
+    },
+    {
+      "id": "stay-barguna-3",
+      "districtSlug": "barguna",
+      "name": {
+        "en": "Barguna Circuit House & Tengragiri Forest Rest House",
+        "bn": "বরগুনা সার্কিট হাউস ও ফরেস্ট রেস্ট হাউস"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Collectorate / Sokhina",
+        "bn": "কালেক্টরেট / সখিনা"
+      },
+      "address": {
+        "en": "Circuit House Rd, Barguna / Taltali",
+        "bn": "সার্কিট হাউস রোড"
+      },
+      "amenities": ["ac", "garden", "security"],
+      "priceBandBdt": {
+        "min": 1800,
+        "max": 3500
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "barguna",
+        "barguna circuit house & tengragiri forest rest house",
+        "বরগুনা সার্কিট হাউস ও ফরেস্ট রেস্ট হাউস"
+      ]
     }
   ],
   "traditions": [
     {
-      "slug": "barguna-living-tradition",
+      "slug": "barguna-tradition-1",
       "districtSlug": "barguna",
       "name": {
-        "en": "Taltali Rakhaine Weaving & Estuary Boatmen",
-        "bn": "তালতলীর রাখাইন তাঁত ও উপকূলীয় সংস্কৃতি"
+        "en": "Full-Moon Jochhna Utsab Camping on Payra Sands",
+        "bn": "শুভসন্ধ্যা সৈকতের ঐতিহ্যবাহী জোছনা উৎসব"
       },
       "description": {
-        "en": "200-year-old Rakhaine Buddhist villages in Taltali weaving vibrant handloom lungis and shawls.",
-        "bn": "তালতলীর রাখাইন পল্লীর ঐতিহ্যবাহী তাঁতবস্ত্র ও জলকেলি উৎসব।"
+        "en": "Thousands pitch coastal tents under Kartik–Agrahayan full moons celebrating local folk music beside casuarina forests.",
+        "bn": "কার্তিক–অগ্রহায়ণের ভরা পূর্ণিমায় শুভসন্ধ্যা সৈকতে লাখো মানুষের মিলনমেলা ও জোছনা উৎসব।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "barguna",
-        "taltali rakhaine weaving & estuary boatmen",
-        "তালতলীর রাখাইন তাঁত ও উপকূলীয় সংস্কৃতি"
+        "full-moon jochhna utsab camping on payra sands",
+        "শুভসন্ধ্যা সৈকতের ঐতিহ্যবাহী জোছনা উৎসব"
+      ]
+    },
+    {
+      "slug": "barguna-tradition-2",
+      "districtSlug": "barguna",
+      "name": {
+        "en": "Chuiya Vermicelli Pitha & Rakhaine Weaving",
+        "bn": "ঐতিহ্যবাহী চুঁইয়া পিঠা ও তালতলীর রাখাইন বুনন"
+      },
+      "description": {
+        "en": "Hand-spun tapered rice noodles cooked inside sweet coconut-jaggery broth remain a coastal winter ritual across Barguna villages.",
+        "bn": "হাতে কাটা চালের চুঁইয়া পিঠা এবং তালতলীর রাখাইন পল্লীর ঐতিহ্যবাহী তাঁতবুনন।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "barguna",
+        "chuiya vermicelli pitha & rakhaine weaving",
+        "ঐতিহ্যবাহী চুঁইয়া পিঠা ও তালতলীর রাখাইন বুনন"
       ]
     }
   ],
   "stories": [
     {
-      "slug": "barguna-short-history",
+      "slug": "barguna-story-1",
       "districtSlug": "barguna",
       "title": {
-        "en": "Estuary Mangrove Frontier & Rakhaine Settlement",
-        "bn": "তিন নদীর মোহনা ও রাখাইন বসতির ইতিহাস"
+        "en": "From Sokhina Beach to the 'Second Sundarbans'",
+        "bn": "টেংরাগিরি: কালের সাক্ষী বাংলাদেশের দ্বিতীয় সুন্দরবন"
       },
       "summary": {
-        "en": "Where the Payra and Bishkhali meet the Bay of Bengal.",
-        "bn": "পায়রা-বিষখালীর মোহনা ও রাখাইন জনগোষ্ঠীর ইতিহাস।"
+        "en": "Separated by just a creek from Patuakhali's Kuakata sits wild coastal Tengragiri Sanctuary.",
+        "bn": "কুয়াকাটা থেকে খালের ওপারেই সবুজ ম্যানগ্রোভের অভয়ারণ্য টেংরাগিরি ও সখিনা সৈকত।"
       },
       "body": {
-        "en": "Cleared by Arakanese Rakhaine settlers and Bengali river farmers in the late 18th century, Barguna's coastal forests shelter Bangladesh's quietest estuarine beaches.",
-        "bn": "১৮শ শতকের শেষে রাখাইন ও বাঙালি বসতি স্থাপনকারীদের হাত ধরে গড়ে ওঠা বরগুনা আজ শান্ত উপকূলীয় পর্যটন গন্তব্য।"
+        "en": "Protecting dense coastal mangrove buffers against cyclones since the 1960s, Tengragiri and adjacent Haringhata give quiet eco-travelers wooden forest trails ending straight at deserted sandy surf.",
+        "bn": "ঘূর্ণিঝড় প্রতিরক্ষী ঢাল হিসেবে গড়ে ওঠা টেংরাগিরি ও হরিণঘাটা আজ উপকূলের অন্যতম সেরা ইকো-ট্যুরিজম কেন্দ্র।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "barguna",
-        "barguna history",
-        "estuary mangrove frontier & rakhaine settlement",
-        "তিন নদীর মোহনা ও রাখাইন বসতির ইতিহাস"
+        "history",
+        "from sokhina beach to the 'second sundarbans'",
+        "টেংরাগিরি: কালের সাক্ষী বাংলাদেশের দ্বিতীয় সুন্দরবন"
+      ]
+    },
+    {
+      "slug": "barguna-story-2",
+      "districtSlug": "barguna",
+      "title": {
+        "en": "A 17th-Century Sufi Beacon Above the Bishkhali",
+        "bn": "বিষখালী পাড়ের ৩৫০ বছরের প্রাচীন বিবিচিনি মসজিদ"
+      },
+      "summary": {
+        "en": "Erected atop a 30-ft hillock, Bibi Chini Shahi Mosque guided river sailors for centuries.",
+        "bn": "বেতাগীর উঁচু টিলার ওপর নির্মিত মুঘল আমলের বিবিচিনি শাহী মসজিদের ইতিহাস।"
+      },
+      "body": {
+        "en": "Named after Shah Neyamatullah's devoted daughter Bibi Chini, the thick lime-mortar walls stand intact above green paddy horizons.",
+        "bn": "সতেরো শতকের চুন-সুরকির নির্মিত পুরু দেয়াল ও এক গম্বুজ স্থাপত্য আজও অক্ষত রয়েছে।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "barguna",
+        "history",
+        "a 17th-century sufi beacon above the bishkhali",
+        "বিষখালী পাড়ের ৩৫০ বছরের প্রাচীন বিবিচিনি মসজিদ"
       ]
     }
   ],
   "events": [
     {
-      "slug": "barguna-annual-festival",
+      "slug": "barguna-event-1",
       "districtSlug": "barguna",
       "name": {
-        "en": "Barguna Baishakhi & Winter Folk Fair",
-        "bn": "বরগুনা বৈশাখী ও শীতকালীন লোকমেলা"
+        "en": "Barguna Shuvo Sandhya Jochhna Utsab (Full Moon Festival)",
+        "bn": "বরগুনা শুভসন্ধ্যা জোছনা উৎসব"
       },
       "description": {
-        "en": "Seasonal cultural fair in Barguna featuring local artisans, pitha stalls, folk music, and riverside gatherings.",
-        "bn": "বরগুনা জেলার ঐতিহ্যবাহী হস্তশিল্প, পিঠা উৎসব ও লোকসংগীতের বার্ষিক মেলা।"
+        "en": "Signature late-autumn full-moon camping festival with baul songs, dry-fish culinary fairs, and coastal sports at Shuvo Sandhya.",
+        "bn": "শরৎ-হেমন্তের ভরা পূর্ণিমায় শুভসন্ধ্যা সৈকতে ক্যাম্পিং, বাউল গান ও গ্রামীণ মেলা।"
       },
-      "months": [4, 11, 12],
-      "banglaCalendarNote": {
-        "en": "1st Boishakh & Agrahayan",
-        "bn": "১লা বৈশাখ ও অগ্রহায়ণ"
-      },
+      "months": [11, 12],
       "location": {
-        "en": "Barguna Sadar Town",
-        "bn": "বরগুনা সদর"
+        "en": "Shuvo Sandhya Beach, Taltali",
+        "bn": "শুভসন্ধ্যা সৈকত, তালতলী"
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["barguna", "festival", "mela", "barguna"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "barguna",
+        "festival",
+        "barguna shuvo sandhya jochhna utsab (full moon festival)",
+        "বরগুনা শুভসন্ধ্যা জোছনা উৎসব"
+      ]
     }
   ],
   "itineraries": [
     {
-      "slug": "barguna-weekend-itinerary",
+      "slug": "barguna-itinerary-1",
       "districtSlug": "barguna",
       "title": {
-        "en": "2-Day Barguna Explorer Plan",
-        "bn": "বরগুনা ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+        "en": "Tengragiri, Shuvo Sandhya Sunset & Haringhata Laldia 2-Day Eco-Trip",
+        "bn": "টেংরাগিরি, শুভসন্ধ্যা ও হরিণঘাটা-লালদিয়া ২ দিনের ভ্রমণ"
       },
       "durationDays": 2,
       "summary": {
-        "en": "A balanced two-day route from Dhaka covering Subhoshondha Sea Beach & Tengragiri Forest, signature local dishes, and cultural landmarks.",
-        "bn": "ঢাকা থেকে যাতায়াতসহ শুভসন্ধ্যা সমুদ্র সৈকত ও টেংরাগিরি বন, স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+        "en": "Day 1 Bibi Chini Mosque -> Taltali Tengragiri & Shuvo Sandhya beach; Day 2 Patharghata Port -> Haringhata boardwalk & Laldia Beach.",
+        "bn": "১ম দিন বিবিচিনি মসজিদ ও শুভসন্ধ্যা-টেংরাগিরি; ২য় দিন হরিণঘাটা বন ও লালদিয়া সমুদ্র সৈকত।"
       },
       "days": [
         {
           "dayNumber": 1,
           "title": {
-            "en": "Arrival & Subhoshondha Sea Beach & Tengragiri Forest",
-            "bn": "আগমন ও শুভসন্ধ্যা সমুদ্র সৈকত ও টেংরাগিরি বন"
+            "en": "Bibi Chini to Tengragiri & Shuvo Sandhya",
+            "bn": "বিবিচিনি থেকে টেংরাগিরি ও শুভসন্ধ্যা"
           },
-          "placeSlugs": ["taltali-tengragiri-subhoshondha"],
+          "placeSlugs": [
+            "bibi-chini-shahi-mosque",
+            "tengragiri-wildlife-sanctuary-taltali",
+            "shuvo-sandhya-taltali-sea-beach"
+          ],
           "summary": {
-            "en": "Arrive from Dhaka, check into your local stay, explore Subhoshondha Sea Beach & Tengragiri Forest, and enjoy Payra River Ilish & Rakhaine Mundi Noodles for dinner.",
-            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে শুভসন্ধ্যা সমুদ্র সৈকত ও টেংরাগিরি বন ঘুরে দেখুন এবং রাতে পায়রার ইলিশ ও রাখাইন মুন্ডি উপভোগ করুন।"
+            "en": "Bibi Chini to Tengragiri & Shuvo Sandhya",
+            "bn": "বিবিচিনি থেকে টেংরাগিরি ও শুভসন্ধ্যা"
           }
         },
         {
           "dayNumber": 2,
           "title": {
-            "en": "Bibichini Shahi Mosque (Betagi) & Return to Dhaka",
-            "bn": "বিবিচিনি শাহী মসজিদ (বেতাগী) ও ঢাকায় ফেরা"
+            "en": "Haringhata Boardwalk & Laldia Coast",
+            "bn": "হরিণঘাটা ইকোপার্ক ও লালদিয়া"
           },
-          "placeSlugs": ["bibichini-shahi-mosque"],
+          "placeSlugs": ["haringhata-eco-park-laldia-beach", "sonakata-and-patharghata-bfdc"],
           "summary": {
-            "en": "Morning visit to Bibichini Shahi Mosque (Betagi), pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
-            "bn": "সকালে বিবিচিনি শাহী মসজিদ (বেতাগী) ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+            "en": "Haringhata Boardwalk & Laldia Coast",
+            "bn": "হরিণঘাটা ইকোপার্ক ও লালদিয়া"
           }
         }
       ],
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["barguna", "itinerary", "2 day plan", "barguna"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "barguna",
+        "itinerary",
+        "tengragiri, shuvo sandhya sunset & haringhata laldia 2-day eco-trip",
+        "টেংরাগিরি, শুভসন্ধ্যা ও হরিণঘাটা-লালদিয়া ২ দিনের ভ্রমণ"
+      ]
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest-barguna-1",
+      "districtSlug": "barguna",
+      "name": {
+        "en": "Hotel Tajbin & Sea Food Kitchen",
+        "bn": "হোটেল তাজবীন ও রেস্তোরাঁ"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Sadar Road",
+        "bn": "সদর রোড"
+      },
+      "address": {
+        "en": "Main Bazar–Hospital Road, Barguna Sadar",
+        "bn": "সদর রোড, বরগুনা"
+      },
+      "signatureDishes": [
+        {
+          "en": "Patharghata Ilish, Coral Curry & Kacchi",
+          "bn": "পাথরঘাটার ইলিশ ও কোরাল"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 220,
+        "max": 520
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["barguna", "hotel tajbin & sea food kitchen", "হোটেল তাজবীন ও রেস্তোরাঁ"]
+    },
+    {
+      "id": "rest-barguna-2",
+      "districtSlug": "barguna",
+      "name": {
+        "en": "Patharghata Marine Port Mess & Grill",
+        "bn": "পাথরঘাটা মৎস্যঘাট ভাত-মাছ ঘর"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Patharghata Port",
+        "bn": "পাথরঘাটা বন্দর"
+      },
+      "address": {
+        "en": "BFDC Fish Landing Center Rd, Patharghata",
+        "bn": "মৎস্য অবতরণ কেন্দ্র, পাথরঘাটা"
+      },
+      "signatureDishes": [
+        {
+          "en": "Whole Fried Sea Pomfret & Chingri",
+          "bn": "সামুদ্রিক রূপচাঁদা ও চিংড়ি"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 250,
+        "max": 600
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "barguna",
+        "patharghata marine port mess & grill",
+        "পাথরঘাটা মৎস্যঘাট ভাত-মাছ ঘর"
+      ]
+    },
+    {
+      "id": "rest-barguna-3",
+      "districtSlug": "barguna",
+      "name": {
+        "en": "Taltali Rakhaine Market Kitchen",
+        "bn": "তালতলী বাজার হোটেল"
+      },
+      "type": "local-bazaar",
+      "area": {
+        "en": "Taltali Bazar",
+        "bn": "তালতলী বাজার"
+      },
+      "address": {
+        "en": "Taltali–Sokhina Rd, Barguna",
+        "bn": "তালতলী বাজার, বরগুনা"
+      },
+      "signatureDishes": [
+        {
+          "en": "Estuary Fish, Mud Crab & Duck",
+          "bn": "কাঁকড়া, মাছ ও হাঁস ভুনা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 200,
+        "max": 450
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["barguna", "taltali rakhaine market kitchen", "তালতলী বাজার হোটেল"]
+    },
+    {
+      "id": "rest-barguna-4",
+      "districtSlug": "barguna",
+      "name": {
+        "en": "Hotel Green View Dining",
+        "bn": "হোটেল গ্রীন ভিউ রেস্তোরাঁ"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Court Road",
+        "bn": "কোর্ট রোড"
+      },
+      "address": {
+        "en": "College–Court Road, Barguna Sadar",
+        "bn": "কোর্ট রোড, বরগুনা"
+      },
+      "signatureDishes": [
+        {
+          "en": "Bangla Set Thali & Roast",
+          "bn": "বাঙালি থালি ও রোস্ট"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 180,
+        "max": 420
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["barguna", "hotel green view dining", "হোটেল গ্রীন ভিউ রেস্তোরাঁ"]
+    },
+    {
+      "id": "rest-barguna-5",
+      "districtSlug": "barguna",
+      "name": {
+        "en": "Ghosh & Boro Bazar Mistanna",
+        "bn": "ঘোষ মিষ্টান্ন ভাণ্ডার"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "Boro Bazar",
+        "bn": "বড় বাজার"
+      },
+      "address": {
+        "en": "Boro Bazar Lane, Barguna Sadar",
+        "bn": "বড় বাজার, বরগুনা"
+      },
+      "signatureDishes": [
+        {
+          "en": "Buffalo Curd, Kalojam & Sandesh",
+          "bn": "মহিষের দই ও কালোজাম"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 90,
+        "max": 240
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["barguna", "ghosh & boro bazar mistanna", "ঘোষ মিষ্টান্ন ভাণ্ডার"]
+    }
+  ],
+  "heritages": [
+    {
+      "slug": "barguna-heritage-1",
+      "districtSlug": "barguna",
+      "name": {
+        "en": "Bibi Chini Mosque & Tengragiri Coastal Reserve",
+        "bn": "বিবিচিনি শাহী মসজিদ ও টেংরাগিরি সংরক্ষিত বন"
+      },
+      "heritageType": "archaeological",
+      "summary": {
+        "en": "17th-century Mughal hillock mosque paired with Bangladesh's second-largest natural mangrove ecosystem.",
+        "bn": "১৭শ শতকের বিবিচিনি মসজিদ ও টেংরাগিরি-হরিণঘাটা ম্যানগ্রোভ বনাঞ্চল।"
+      },
+      "period": {
+        "en": "1650s CE – Present",
+        "bn": "১৬৫০ খ্রি.–বর্তমান"
+      },
+      "unescoFlag": false,
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "barguna",
+        "bibi chini mosque & tengragiri coastal reserve",
+        "বিবিচিনি শাহী মসজিদ ও টেংরাগিরি সংরক্ষিত বন"
+      ]
     }
   ]
 }

@@ -8,21 +8,13 @@
     "division": "khulna",
     "tier": "preview",
     "tagline": {
-      "en": "Western border railway town near Darshana and quiet Mathabhanga riverbanks",
-      "bn": "দর্শনা রেলবন্দর ও মাথাভাঙ্গা নদীর তীরে শান্ত পশ্চিমাঞ্চলীয় জেলা"
+      "en": "Historic 1938 Carew & Co Darshana sugar estate, Gholdari 1006 mosque & Mathabhanga river",
+      "bn": "১৯৩৮ সালের ঐতিহাসিক কেরু অ্যান্ড কোং দর্শনা, ঘোলদাড়ি প্রাচীন মসজিদ ও মাথাভাঙ্গা নদীর চুয়াডাঙ্গা"
     },
     "knownFor": [
       {
-        "en": "Carew & Co. historic sugar estate",
-        "bn": "কেরু অ্যান্ড কোং চিনিকল"
-      },
-      {
-        "en": "Mathabhanga riverside",
-        "bn": "মাথাভাঙ্গা নদী তীর"
-      },
-      {
-        "en": "Winter date-palm juice harvest",
-        "bn": "শীতের খেজুর রস"
+        "en": "Carew & Co (1938) Darshana, Gholdari Shahi Mosque, Karpashdanga Nazrul House & Tiler Khaja/Dates",
+        "bn": "কেরু অ্যান্ড কোং দর্শনা, ঘোলদাড়ি মসজিদ, কার্পাসডাঙ্গায় নজরুল স্মৃতি ও আখ-খেজুর গুড়"
       }
     ],
     "distanceFromDhakaKm": 215,
@@ -33,8 +25,8 @@
     "heroMedia": {
       "url": "/images/photos/chuadanga-hero.webp",
       "alt": {
-        "en": "Editorial vector vista representing Chuadanga district in khulna division",
-        "bn": "খুলনা বিভাগের চুয়াডাঙ্গা জেলার দৃশ্যপট"
+        "en": "Scenic landmark and cultural heritage of Chuadanga District",
+        "bn": "চুয়াডাঙ্গা জেলার ঐতিহাসিক ও প্রাকৃতিক দৃশ্যপট"
       },
       "credit": "CDC Global (Wikimedia Commons)",
       "license": "cc-by",
@@ -44,73 +36,163 @@
     },
     "bestMonths": [11, 12, 1, 2],
     "nearbyDistrictSlugs": ["meherpur", "kushtia", "jhenaidah"],
-    "updatedAt": "2026-12-15",
-    "searchAliases": ["chuadanga", "চুয়াডাঙ্গা", "darshana"]
+    "updatedAt": "2026-12-27",
+    "searchAliases": ["chuadanga", "চুয়াডাঙ্গা", "darshana"],
+    "introStory": {
+      "en": "Home to Bangladesh's historic cross-border railway gateway at Darshana and the sprawling 1938 British-era Carew & Co. sugar estate gardens, Chuadanga spans poet Kazi Nazrul Islam's serene Karpashdanga cottage beside Bhairab River and centuries-old brick mosques in Gholdari.",
+      "bn": "দর্শনা রেলসীমান্ত ও ১৯৩৮ সালে প্রতিষ্ঠিত ঐতিহাসিক কেরু অ্যান্ড কোং চিনিকলখ্যাত চুয়াডাঙ্গা—এখানে ভৈরব তীরের কার্পাসডাঙ্গায় রয়েছে বিদ্রোহী কবি নজরুলের স্মৃতিবাহী আটচালা ঘর এবং ঘোলদাড়ির প্রাচীন মসজিদ।"
+    },
+    "climateSummary": {
+      "en": "Known for dramatic seasonal extremes — crisp cold Jan nights (lowest winter temps in BD) and warm bright sugarcane harvests Nov–Feb.",
+      "bn": "শীতকালে দেশের সর্বনিম্ন তাপমাত্রা ও কুয়াশার জন্য পরিচিত; নভেম্বর–ফেব্রুয়ারি আখ মাড়াই ও খেজুর রসের মৌসুম।"
+    },
+    "upazilas": [
+      {
+        "en": "Chuadanga Sadar",
+        "bn": "Chuadanga Sadar"
+      },
+      {
+        "en": "Damurhuda (Darshana/Karpashdanga)",
+        "bn": "Damurhuda (Darshana/Karpashdanga)"
+      },
+      {
+        "en": "Alamdanga",
+        "bn": "Alamdanga"
+      },
+      {
+        "en": "Jibannagar",
+        "bn": "Jibannagar"
+      }
+    ],
+    "localTransportGuide": {
+      "en": "Chuadanga Railway Station sits centrally in Sadar; local commuter trains or CNGs run south 25 min to Darshana (Carew & Co, BDT 35) and west 35 min to Karpashdanga Nazrul Cottage.",
+      "bn": "চুয়াডাঙ্গা রেলস্টেশন শহরের মাঝখানে; সিএনজি বা ট্রেনে ২৫ মিনিটে দর্শনা কেরু অ্যান্ড কোং এবং ৩৫ মিনিটে কার্পাসডাঙ্গা নজরুল স্মৃতি ঘর।"
+    },
+    "dailyBudgetBdt": {
+      "budget": {
+        "min": 840,
+        "max": 1200
+      },
+      "mid": {
+        "min": 2080,
+        "max": 3380
+      },
+      "luxury": {
+        "min": 4080,
+        "max": 7680
+      }
+    },
+    "emergencyContacts": {
+      "touristPolice": "01320-162999 / 999",
+      "districtHospital": "Chuadanga Sadar Hospital (0761-62411)",
+      "fireService": "16163 / 999"
+    },
+    "foreignVisitorInfo": {
+      "permitRequired": false,
+      "atmAndCashNote": {
+        "en": "ATMs operate in Chuadanga Sadar; carry BDT cash for local rickshaws, boats, and village eateries.",
+        "bn": "চুয়াডাঙ্গা সদরে এটিএম সুবিধা রয়েছে; স্থানীয় রিকশা, নৌকা ও বাজারের জন্য নগদ টাকা রাখুন।"
+      },
+      "networkCoverage": {
+        "en": "Reliable 4G mobile coverage across Chuadanga Sadar and main tourist highways.",
+        "bn": "চুয়াডাঙ্গা সদর ও প্রধান সড়কে ভালো ৪জি নেটওয়ার্ক পাওয়া যায়।"
+      },
+      "etiquetteAndSafety": {
+        "en": "Darshana Station links international Maitree Express rail routes toward Kolkata; touring Carew Heritage Estate grounds needs advance guest-house permission.",
+        "bn": "দর্শনা আন্তর্জাতিক রেলবন্দর হয়ে মৈত্রী এক্সপ্রেস চলাচল করে; কেরু চিনিকল প্রাঙ্গণ দর্শনে পূর্বানুমতি নেওয়া উত্তম।"
+      },
+      "touristPoliceContact": "01320-162999 / 999"
+    },
+    "directoryTags": ["heritage", "nature", "day-trip", "food"]
   },
   "places": [
     {
-      "slug": "carew-co-heritage-darshana",
+      "slug": "carew-sugar-estate-darshana",
       "districtSlug": "chuadanga",
       "name": {
-        "en": "Carew & Co. Heritage Complex & Ghuldari Mosque",
-        "bn": "দর্শনা কেরু অ্যান্ড কোং ও ঘোলদাড়ি মসজিদ"
+        "en": "Carew & Co. Colonial Sugar Estate (Est. 1938)",
+        "bn": "কেরু অ্যান্ড কোং (বাংলাদেশ) লিমিটেড, দর্শনা"
       },
       "category": "heritage",
       "coordinates": {
-        "lat": 23.6402,
-        "lng": 88.8418
+        "lat": 23.5245,
+        "lng": 88.7885
+      },
+      "upazila": {
+        "en": "Damurhuda (Darshana)",
+        "bn": "Damurhuda (Darshana)"
+      },
+      "howToReachFromSadar": {
+        "en": "25 min south by highway CNG or train directly to Darshana Halt Station.",
+        "bn": "চুয়াডাঙ্গা থেকে বাস, সিএনজি বা ট্রেনে ২৫ মিনিটে দর্শনা।"
+      },
+      "recommendedDurationMin": {
+        "min": 75,
+        "max": 120
       },
       "story": {
-        "en": "1938 historic sugar-mill campus in Darshana with vintage steam locomotives alongside the 1006 AH Ghuldari Mughal mosque.",
-        "bn": "দর্শনায় ১৯৩৮ সালে প্রতিষ্ঠিত ঐতিহাসিক কেরু অ্যান্ড কোং চিনিকল ও প্রাচীন ঘোলদাড়ি মসজিদ।"
+        "en": "Colonial red-brick factory quarters, tree-canopied cane railway lawns, and Bangladesh's oldest active sugarcane mill founded in 1938.",
+        "bn": "১৯৩৮ সালে প্রতিষ্ঠিত ঐতিহাসিক ব্রিটিশ আমলের চিনিকল, ছায়াঘেরা বাগান ও ন্যারোগেজ ইক্ষু রেল ঐতিহ্য।"
       },
       "openingHours": {
-        "en": "09:00–17:00",
-        "bn": "সকাল ৯:০০–বিকাল ৫:০০"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
       "bestMonths": [11, 12, 1, 2],
       "unescoFlag": false,
       "media": [
         {
-          "url": "/images/photos/chuadanga-hero.webp",
+          "url": "/images/photos/carew-sugar-darshana.webp",
           "alt": {
-            "en": "Carew & Co. Heritage Complex & Ghuldari Mosque",
-            "bn": "দর্শনা কেরু অ্যান্ড কোং ও ঘোলদাড়ি মসজিদ"
+            "en": "Carew & Co. Colonial Sugar Estate (Est. 1938)",
+            "bn": "কেরু অ্যান্ড কোং (বাংলাদেশ) লিমিটেড, দর্শনা"
           },
-          "credit": "CDC Global (Wikimedia Commons)",
-          "license": "cc-by",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_doctor_interviews_a_patient_during_a_cholera_outbreak_in_Chuadanga,_Bangladesh_in_2013.jpg",
-          "width": 1280,
-          "height": 720
+          "credit": "Press Information Department (Wikimedia Commons)",
+          "license": "cc0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Speech_at_Sugarcane_Crushing_Inauguration_Carew_and_Co_Bangladesh_Ltd_Darshana_Chuadanga_2025-12-05.jpg",
+          "width": 1200,
+          "height": 897
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "chuadanga",
-        "carew co heritage darshana",
-        "carew & co. heritage complex & ghuldari mosque",
-        "দর্শনা কেরু অ্যান্ড কোং ও ঘোলদাড়ি মসজিদ"
+        "carew sugar estate darshana",
+        "carew & co. colonial sugar estate (est. 1938)",
+        "কেরু অ্যান্ড কোং (বাংলাদেশ) লিমিটেড, দর্শনা"
       ]
     },
     {
-      "slug": "mathabhanga-river-karimpur-park",
+      "slug": "karpashdanga-nazrul-kuthir",
       "districtSlug": "chuadanga",
       "name": {
-        "en": "Mathabhanga Riverfront & Dhatri Bazar",
-        "bn": "মাথাভাঙ্গা নদীর পাড় ও আলমডাঙ্গা"
+        "en": "Karpashdanga Kazi Nazrul Islam Aatchala & Nilkuthi",
+        "bn": "কার্পাসডাঙ্গা নজরুলের আটচালা ঘর ও নীলকুঠি"
       },
-      "category": "nature",
+      "category": "museum",
       "coordinates": {
-        "lat": 23.6542,
-        "lng": 88.8558
+        "lat": 23.5752,
+        "lng": 88.6852
+      },
+      "upazila": {
+        "en": "Damurhuda",
+        "bn": "Damurhuda"
+      },
+      "howToReachFromSadar": {
+        "en": "35 min southwest via Damurhuda–Mujibnagar road to Karpashdanga Bhairab Bank.",
+        "bn": "দামুড়হুদা হয়ে ভৈরব নদীর তীরে কার্পাসডাঙ্গা ৩৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 95
       },
       "story": {
-        "en": "Quiet meandering Mathabhanga river bends and colonial-era railway stations.",
-        "bn": "শান্ত মাথাভাঙ্গা নদীর বাঁক ও ব্রিটিশ আমলের পুরনো রেলস্টেশন।"
+        "en": "Thatched village cottage and century-old indigo manor beside the Bhairab where National Poet Kazi Nazrul Islam composed 'Lichu Chor' & 'Padma Gokhra' in 1926–27.",
+        "bn": "১৯২৬–২৭ সালে কাজী নজরুল ইসলাম কার্পাসডাঙ্গায় অবস্থান করে রচনা করেছিলেন 'লিচু চোর' ও 'পদ্মগোখরা'-র মতো সৃষ্টি।"
       },
       "openingHours": {
-        "en": "Open all day",
-        "bn": "সারা দিন খোলা"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
       "bestMonths": [11, 12, 1, 2],
       "unescoFlag": false,
@@ -118,355 +200,929 @@
         {
           "url": "/images/photos/chuadanga-hero.webp",
           "alt": {
-            "en": "Mathabhanga Riverfront & Dhatri Bazar",
-            "bn": "মাথাভাঙ্গা নদীর পাড় ও আলমডাঙ্গা"
+            "en": "Karpashdanga Kazi Nazrul Islam Aatchala & Nilkuthi",
+            "bn": "কার্পাসডাঙ্গা নজরুলের আটচালা ঘর ও নীলকুঠি"
           },
-          "credit": "CDC Global (Wikimedia Commons)",
-          "license": "cc-by",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_doctor_interviews_a_patient_during_a_cholera_outbreak_in_Chuadanga,_Bangladesh_in_2013.jpg",
-          "width": 1280,
-          "height": 720
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "chuadanga",
-        "mathabhanga river karimpur park",
-        "mathabhanga riverfront & dhatri bazar",
-        "মাথাভাঙ্গা নদীর পাড় ও আলমডাঙ্গা"
+        "karpashdanga nazrul kuthir",
+        "karpashdanga kazi nazrul islam aatchala & nilkuthi",
+        "কার্পাসডাঙ্গা নজরুলের আটচালা ঘর ও নীলকুঠি"
+      ]
+    },
+    {
+      "slug": "gholdari-shahi-mosque",
+      "districtSlug": "chuadanga",
+      "name": {
+        "en": "Gholdari Ancient Shahi Mosque",
+        "bn": "ঘোলদাড়ি শাহী মসজিদ"
+      },
+      "category": "religious",
+      "coordinates": {
+        "lat": 23.7022,
+        "lng": 88.9182
+      },
+      "upazila": {
+        "en": "Alamdanga",
+        "bn": "Alamdanga"
+      },
+      "howToReachFromSadar": {
+        "en": "30 min northeast via Alamdanga–Gholdari Bazar link road.",
+        "bn": "আলমডাঙ্গা হয়ে ঘোলদাড়ি গ্রামে সিএনজিতে ৩০ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 40,
+        "max": 65
+      },
+      "story": {
+        "en": "Restored early-brick multi-arched sanctuary adorned with delicate terracotta plaques traditionally dated in local lore to Sultanate/early-Islamic Bengal.",
+        "bn": "আলমডাঙ্গার ঘোলদাড়িতে অবস্থিত পোড়ামাটির নকশা ও সূক্ষ্ম কারুকার্যসমৃদ্ধ প্রাচীন শাহী মসজিদ।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/bajra-shahi-mosque.webp",
+          "alt": {
+            "en": "Gholdari Ancient Shahi Mosque",
+            "bn": "ঘোলদাড়ি শাহী মসজিদ"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "chuadanga",
+        "gholdari shahi mosque",
+        "gholdari ancient shahi mosque",
+        "ঘোলদাড়ি শাহী মসজিদ"
+      ]
+    },
+    {
+      "slug": "mathabhanga-and-dholdholi-gorge",
+      "districtSlug": "chuadanga",
+      "name": {
+        "en": "Mathabhanga Riverfront & Dholdholi Ghat",
+        "bn": "মাথাভাঙ্গা নদী তীর ও ডৌলতদিয়া ঘাট"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 23.6435,
+        "lng": 88.8312
+      },
+      "upazila": {
+        "en": "Chuadanga Sadar",
+        "bn": "Chuadanga Sadar"
+      },
+      "howToReachFromSadar": {
+        "en": "5 min rickshaw west from Boro Bazar Zero Point to Mathabhanga Promenade.",
+        "bn": "বড় বাজার জিরো পয়েন্ট থেকে রিকশায় মাত্র ৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 45,
+        "max": 75
+      },
+      "story": {
+        "en": "Scenic cross-border Mathabhanga bend flowing through Sadar town lined with winter lotus blooms and evening riverside parks.",
+        "bn": "চুয়াডাঙ্গা শহরের গা ঘেঁষে প্রবাহিত মাথাভাঙ্গা নদীর শান্ত ঘাট ও সূর্যাস্ত কেন্দ্র।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/hardinge-bridge-pabna.webp",
+          "alt": {
+            "en": "Mathabhanga Riverfront & Dholdholi Ghat",
+            "bn": "মাথাভাঙ্গা নদী তীর ও ডৌলতদিয়া ঘাট"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "chuadanga",
+        "mathabhanga and dholdholi gorge",
+        "mathabhanga riverfront & dholdholi ghat",
+        "মাথাভাঙ্গা নদী তীর ও ডৌলতদিয়া ঘাট"
+      ]
+    },
+    {
+      "slug": "alamdanga-lal-bridge-1971",
+      "districtSlug": "chuadanga",
+      "name": {
+        "en": "Alamdanga Lal Bridge (1912) & Kumar Bank",
+        "bn": "আলমডাঙ্গা লাল ব্রিজ ও কুমার নদ"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 23.7582,
+        "lng": 88.9482
+      },
+      "upazila": {
+        "en": "Alamdanga",
+        "bn": "Alamdanga"
+      },
+      "howToReachFromSadar": {
+        "en": "25 min north by bus/train to Alamdanga Junction.",
+        "bn": "চুয়াডাঙ্গা থেকে ট্রেনে বা বাসে ২৫ মিনিটে আলমডাঙ্গা।"
+      },
+      "recommendedDurationMin": {
+        "min": 45,
+        "max": 70
+      },
+      "story": {
+        "en": "1912 red-painted British railway truss bridge arching cleanly over Pangasi/Kumar canal alongside 1971 liberation memorials.",
+        "bn": "১৯১২ সালের ব্রিটিশ আমলের লাল লোহার রেলসেতু ও ১৯৭১ মুক্তিযুদ্ধের স্মৃতিস্তম্ভ।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/carew-sugar-darshana.webp",
+          "alt": {
+            "en": "Alamdanga Lal Bridge (1912) & Kumar Bank",
+            "bn": "আলমডাঙ্গা লাল ব্রিজ ও কুমার নদ"
+          },
+          "credit": "Press Information Department (Wikimedia Commons)",
+          "license": "cc0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Speech_at_Sugarcane_Crushing_Inauguration_Carew_and_Co_Bangladesh_Ltd_Darshana_Chuadanga_2025-12-05.jpg",
+          "width": 1200,
+          "height": 897
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "chuadanga",
+        "alamdanga lal bridge 1971",
+        "alamdanga lal bridge (1912) & kumar bank",
+        "আলমডাঙ্গা লাল ব্রিজ ও কুমার নদ"
       ]
     }
   ],
   "foods": [
     {
-      "slug": "chuadanga-khejur-gur-black-bengal",
+      "slug": "chuadanga-patali-gur-ras",
       "districtSlug": "chuadanga",
       "name": {
-        "en": "Chuadanga Khejur Gur & Black Bengal Goat Roast",
-        "bn": "চুয়াডাঙ্গার খেজুর গুড় ও খাসির মাংস"
+        "en": "Sarajganj Date-Palm Patali Gur & Fresh Cane Juice",
+        "bn": "সরোজগঞ্জের খেজুর পাটালি ও তাজা আখের রস"
       },
       "description": {
-        "en": "Pure winter date-palm jaggery and tender slow-cooked Black Bengal goat curry.",
-        "bn": "শীতের খাঁটি খেজুরের গুড় ও চুয়াডাঙ্গার বিখ্যাত ব্ল্যাক বেঙ্গল ছাগলের মাংস ভুনা।"
+        "en": "Fresh winter sugarcane sweets and solid Sarajganj Hat date-palm jaggery blocks traded across Bangladesh.",
+        "bn": "সরোজগঞ্জ ঐতিহ্যবাহী হাটের খাঁটি খেজুর পাটালি গুড় এবং তাজা আখের গরম গুড়।"
       },
       "priceRangeBdt": {
-        "min": 220,
-        "max": 500
+        "min": 150,
+        "max": 350
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Chuadanga Heritage Kitchen",
-            "bn": "চুয়াডাঙ্গা ঐতিহ্যবাহী খাবার"
+            "en": "Sarajganj Winter Gur Haat",
+            "bn": "সরোজগঞ্জ খেজুর গুড় হাট"
           },
           "area": {
-            "en": "Shaheed Hasan Chattar & Darshana",
-            "bn": "শহীদ হাসান চত্বর ও দর্শনা"
+            "en": "Sarajganj",
+            "bn": "সরোজগঞ্জ"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/natore-kachagolla.webp",
+        "alt": {
+          "en": "Sarajganj Date-Palm Patali Gur & Fresh Cane Juice",
+          "bn": "সরোজগঞ্জের খেজুর পাটালি ও তাজা আখের রস"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "chuadanga",
+        "chuadanga patali gur ras",
+        "sarajganj date-palm patali gur & fresh cane juice",
+        "সরোজগঞ্জের খেজুর পাটালি ও তাজা আখের রস"
+      ]
+    },
+    {
+      "slug": "chuadanga-kalojam-malai",
+      "districtSlug": "chuadanga",
+      "name": {
+        "en": "Chuadanga Boro Bazar Shahi Kalojam & Curd",
+        "bn": "বড় বাজারের শাহী কালোজাম ও মালাই দই"
+      },
+      "description": {
+        "en": "Caramel-dark traditional kalojams soaked in saffron-cardamom syrup paired with warm milk parathas.",
+        "bn": "বড় বাজারের শতবর্ষী খাঁটি ছানার কালোজাম ও ঘন দই।"
+      },
+      "priceRangeBdt": {
+        "min": 90,
+        "max": 240
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Mouchak / Boro Bazar Sweets",
+            "bn": "বড় বাজার মিষ্টান্ন ভাণ্ডার"
+          },
+          "area": {
+            "en": "Boro Bazar",
+            "bn": "বড় বাজার"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/cumilla-rasmalai.webp",
+        "alt": {
+          "en": "Chuadanga Boro Bazar Shahi Kalojam & Curd",
+          "bn": "বড় বাজারের শাহী কালোজাম ও মালাই দই"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "chuadanga",
+        "chuadanga kalojam malai",
+        "chuadanga boro bazar shahi kalojam & curd",
+        "বড় বাজারের শাহী কালোজাম ও মালাই দই"
+      ]
+    },
+    {
+      "slug": "darshana-mathabhanga-duck-chui",
+      "districtSlug": "chuadanga",
+      "name": {
+        "en": "Darshana Spicy Duck Bhuna & Chui Beef",
+        "bn": "দর্শনার ঝাল হাঁস ভুনা ও চুইঝাল মাংস"
+      },
+      "description": {
+        "en": "Local rice plates cooked cleanly with duck curry, chui-jhal garlic beef, and Mathabhanga koi.",
+        "bn": "স্থানীয় চুইঝাল মাংস ও মাথাভাঙ্গা নদীর কই-পাবদা।"
+      },
+      "priceRangeBdt": {
+        "min": 200,
+        "max": 450
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Alpona / Hotel Shahid Palace",
+            "bn": "হোটেল শহিদ প্যালেস রেস্তোরাঁ"
+          },
+          "area": {
+            "en": "Shaheed Hasan Chattar",
+            "bn": "শহীদ হাসান চত্বর"
           }
         }
       ],
       "media": {
         "url": "/images/photos/khulna-chui-jhal-beef.webp",
         "alt": {
-          "en": "Chuadanga Khejur Gur & Black Bengal Goat Roast",
-          "bn": "চুয়াডাঙ্গার খেজুর গুড় ও খাসির মাংস"
+          "en": "Darshana Spicy Duck Bhuna & Chui Beef",
+          "bn": "দর্শনার ঝাল হাঁস ভুনা ও চুইঝাল মাংস"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "chuadanga",
-        "chuadanga khejur gur black bengal",
-        "chuadanga khejur gur & black bengal goat roast",
-        "চুয়াডাঙ্গার খেজুর গুড় ও খাসির মাংস"
-      ]
-    },
-    {
-      "slug": "chuadanga-signature-specialty",
-      "districtSlug": "chuadanga",
-      "name": {
-        "en": "Chui Jhal Beef & Golda Chingri",
-        "bn": "চুইঝাল গরুর মাংস ও গলদা চিংড়ি"
-      },
-      "description": {
-        "en": "Southwestern specialty spiced with aromatic piper chaba stems (chui jhal) and creamy prawn curry.",
-        "bn": "দক্ষিণ-পশ্চিমাঞ্চলের বিখ্যাত চুইঝাল গরুর মাংস ও নারিকেল দুধে গলদা চিংড়ি।"
-      },
-      "priceRangeBdt": {
-        "min": 260,
-        "max": 650
-      },
-      "whereToTry": [
-        {
-          "name": {
-            "en": "Chuadanga Central Bazaar & Heritage Hotels",
-            "bn": "চুয়াডাঙ্গা কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
-          },
-          "area": {
-            "en": "Chuadanga Sadar",
-            "bn": "চুয়াডাঙ্গা সদর"
-          }
-        }
-      ],
-      "media": {
-        "url": "/images/photos/golda-chingri-malai.webp",
-        "alt": {
-          "en": "Chui Jhal Beef & Golda Chingri",
-          "bn": "চুইঝাল গরুর মাংস ও গলদা চিংড়ি"
-        },
-        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
-        "license": "cc-by-sa",
-        "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
-      },
-      "updatedAt": "2026-12-26",
-      "searchAliases": [
-        "chuadanga",
-        "chui jhal beef & golda chingri",
-        "চুইঝাল গরুর মাংস ও গলদা চিংড়ি"
+        "darshana mathabhanga duck chui",
+        "darshana spicy duck bhuna & chui beef",
+        "দর্শনার ঝাল হাঁস ভুনা ও চুইঝাল মাংস"
       ]
     }
   ],
   "products": [],
   "routes": [
     {
-      "id": "dhaka-chuadanga-train",
+      "id": "dhaka-chuadanga-train-1",
       "districtSlug": "chuadanga",
       "origin": "dhaka",
       "summaryMode": "train",
       "easiestBadge": true,
-      "totalDistanceKm": 215,
+      "totalDistanceKm": 256,
       "totalDurationMin": {
-        "min": 230,
-        "max": 311
+        "min": 295,
+        "max": 339
       },
       "totalFareBdt": {
-        "min": 320,
-        "max": 980
+        "min": 410,
+        "max": 1200
       },
-      "tips": {
-        "en": "Sundarban & Chitra Express reach Chuadanga directly via Padma/Jamuna routes.",
-        "bn": "সুন্দরবন ও চিত্রা এক্সপ্রেস ট্রেনে সরাসরি চুয়াডাঙ্গা যাওয়া যায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Shovon Chair (Chitra / Sundarban / Benapole / Kapotaksha)",
+            "bn": "শোভন চেয়ার"
+          },
+          "fareBdt": {
+            "min": 415,
+            "max": 415
+          }
+        },
+        {
+          "className": {
+            "en": "Snigdha (AC Chair)",
+            "bn": "স্নিগ্ধা (এসি)"
+          },
+          "fareBdt": {
+            "min": 795,
+            "max": 795
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Daily express trains Chitra, Sundarban & Madhumati links stop directly at Chuadanga & Darshana Halt",
+        "bn": "চিত্রা ও সুন্দরবন এক্সপ্রেস সরাসরি চুয়াডাঙ্গা এবং দর্শনায় থামে"
       },
+      "localLastMile": {
+        "en": "Chuadanga Station sits centrally beside Boro Bazar & Hasan Chattar",
+        "bn": "স্টেশন থেকে বড় বাজার হাঁটাপথ"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "train",
           "fromHub": {
-            "en": "Kamalapur Railway Station, Dhaka",
-            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+            "en": "Dhaka Kamalapur",
+            "bn": "ঢাকা কমলাপুর"
           },
           "toHub": {
-            "en": "Chuadanga Sadar",
-            "bn": "চুয়াডাঙ্গা সদর"
+            "en": "Chuadanga / Darshana Halt",
+            "bn": "চুয়াডাঙ্গা / দর্শনা"
           },
-          "operators": [],
+          "operators": ["Chitra Express", "Sundarban Express", "Sagardari Express"],
           "durationMin": {
-            "min": 230,
-            "max": 311
+            "min": 295,
+            "max": 339
           },
           "fareBdt": {
-            "min": 320,
-            "max": 980
-          },
-          "note": {
-            "en": "Sundarban & Chitra Express reach Chuadanga directly via Padma/Jamuna routes.",
-            "bn": "সুন্দরবন ও চিত্রা এক্সপ্রেস ট্রেনে সরাসরি চুয়াডাঙ্গা যাওয়া যায়।"
+            "min": 410,
+            "max": 1200
           }
         }
       ],
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["chuadanga", "dhaka", "train", "dhaka to chuadanga"]
     },
     {
-      "id": "dhaka-chuadanga-bus-alt",
+      "id": "dhaka-chuadanga-bus-2",
       "districtSlug": "chuadanga",
       "origin": "dhaka",
       "summaryMode": "bus",
       "easiestBadge": false,
-      "totalDistanceKm": 215,
+      "totalDistanceKm": 235,
       "totalDurationMin": {
-        "min": 258,
-        "max": 344
+        "min": 300,
+        "max": 345
       },
       "totalFareBdt": {
-        "min": 473,
-        "max": 903
+        "min": 650,
+        "max": 1250
       },
-      "tips": {
-        "en": "Frequent AC and non-AC coaches depart Gabtoli, Mohakhali, or Sayedabad for Chuadanga throughout the day.",
-        "bn": "ঢাকার গাবতলী, মহাখালী বা সায়েদাবাদ থেকে সারা দিন চুয়াডাঙ্গা-গামী এসি ও নন-এসি বাস পাওয়া যায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Non-AC Coach (SB Super / Royal / Purbasha)",
+            "bn": "নন-এসি কোচ"
+          },
+          "fareBdt": {
+            "min": 680,
+            "max": 680
+          }
+        },
+        {
+          "className": {
+            "en": "AC Coach (Royal / SB / Hanif)",
+            "bn": "এসি কোচ"
+          },
+          "fareBdt": {
+            "min": 1200,
+            "max": 1200
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "06:00–23:30 frequent coaches from Gabtoli & Kalyanpur via Padma Bridge–Jhenaidah",
+        "bn": "গাবতলী-কল্যাণপুর থেকে পদ্মা সেতু ও ঝিনাইদহ হয়ে সরাসরি চুয়াডাঙ্গা"
       },
+      "localLastMile": {
+        "en": "Coaches drop at Shaheed Hasan Chattar and continue west to Darshana",
+        "bn": "শহীদ হাসান চত্বরে নেমে দর্শনা-কার্পাসডাঙ্গা বাস মেলে"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "bus",
           "fromHub": {
-            "en": "Gabtoli / Sayedabad / Mohakhali Terminal, Dhaka",
-            "bn": "গাবতলী / সায়েদাবাদ / মহাখালী টার্মিনাল, ঢাকা"
+            "en": "Dhaka (Gabtoli/Kalyanpur)",
+            "bn": "ঢাকা (গাবতলী/কল্যাণপুর)"
           },
           "toHub": {
-            "en": "Chuadanga Bus Stand",
-            "bn": "চুয়াডাঙ্গা বাস স্ট্যান্ড"
+            "en": "Chuadanga (Hasan Chattar)",
+            "bn": "চুয়াডাঙ্গা (হাসান চত্বর)"
           },
-          "operators": [],
+          "operators": ["Royal Express", "SB Super Deluxe", "Purbasha", "Hanif"],
           "durationMin": {
-            "min": 258,
-            "max": 344
+            "min": 300,
+            "max": 345
           },
           "fareBdt": {
-            "min": 473,
-            "max": 903
-          },
-          "note": {
-            "en": "Direct highway coach option with flexible departure times.",
-            "bn": "সরাসরি মহাসড়ক বাস রুট; সুবিধাজনক সময়ে ছাড়ে।"
+            "min": 650,
+            "max": 1250
           }
         }
       ],
-      "lastVerified": "2026-12-26",
-      "updatedAt": "2026-12-26",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["chuadanga", "dhaka", "bus", "dhaka to chuadanga"]
     }
   ],
   "stays": [
     {
-      "id": "stay-chuadanga-primary",
+      "id": "stay-chuadanga-1",
       "districtSlug": "chuadanga",
       "name": {
-        "en": "Hotel Antor / Chuadanga Town Guest Houses",
-        "bn": "হোটেল অন্তর, চুয়াডাঙ্গা"
+        "en": "Hotel Shahid Palace",
+        "bn": "হোটেল শহিদ প্যালেস"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Hasan Chattar",
+        "bn": "হাসান চত্বর"
+      },
+      "address": {
+        "en": "Court Road, Shaheed Hasan Chattar, Chuadanga",
+        "bn": "শহীদ হাসান চত্বর, চুয়াডাঙ্গা"
+      },
+      "amenities": ["ac", "wifi", "restaurant", "parking"],
+      "priceBandBdt": {
+        "min": 2200,
+        "max": 4800
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["chuadanga", "hotel shahid palace", "হোটেল শহিদ প্যালেস"]
+    },
+    {
+      "id": "stay-chuadanga-2",
+      "districtSlug": "chuadanga",
+      "name": {
+        "en": "Hotel VIP & Hotel Azad Residential",
+        "bn": "হোটেল ভিআইপি ও আজাদ আবাসিক"
       },
       "tier": "budget",
       "area": {
-        "en": "Boro Bazar, Chuadanga",
-        "bn": "বড় বাজার, চুয়াডাঙ্গা"
+        "en": "Boro Bazar",
+        "bn": "বড় বাজার"
       },
+      "address": {
+        "en": "Station–Boro Bazar Road, Chuadanga",
+        "bn": "স্টেশন রোড, চুয়াডাঙ্গা"
+      },
+      "amenities": ["ac", "wifi"],
       "priceBandBdt": {
-        "min": 1000,
-        "max": 2800
+        "min": 850,
+        "max": 1900
       },
       "isSponsored": false,
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["chuadanga", "hotel antor / chuadanga town guest houses"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "chuadanga",
+        "hotel vip & hotel azad residential",
+        "হোটেল ভিআইপি ও আজাদ আবাসিক"
+      ]
+    },
+    {
+      "id": "stay-chuadanga-3",
+      "districtSlug": "chuadanga",
+      "name": {
+        "en": "Chuadanga Circuit House & Carew Guest House",
+        "bn": "চুয়াডাঙ্গা সার্কিট হাউস"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Collectorate / Darshana",
+        "bn": "কালেক্টরেট / দর্শনা"
+      },
+      "address": {
+        "en": "DC Office Road / Darshana",
+        "bn": "ডিসি অফিস রোড"
+      },
+      "amenities": ["ac", "garden", "security"],
+      "priceBandBdt": {
+        "min": 1800,
+        "max": 3500
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "chuadanga",
+        "chuadanga circuit house & carew guest house",
+        "চুয়াডাঙ্গা সার্কিট হাউস"
+      ]
     }
   ],
   "traditions": [
     {
-      "slug": "chuadanga-living-tradition",
+      "slug": "chuadanga-tradition-1",
       "districtSlug": "chuadanga",
       "name": {
-        "en": "Black Bengal Goat Husbandry & Baul Music",
-        "bn": "ব্ল্যাক বেঙ্গল ছাগল পালন ও বাউল গান"
+        "en": "Sarajganj Date-Palm Jaggery Hat Heritage",
+        "bn": "সরোজগঞ্জের শতবর্ষী খেজুর গুড় হাট"
       },
       "description": {
-        "en": "World-renowned Black Bengal goat breeding heritage and rural Baul akhras.",
-        "bn": "বিশ্বখ্যাত ব্ল্যাক বেঙ্গল ছাগল পালন ও গ্রামীণ বাউল আসর।"
+        "en": "Largest specialized winter date-palm molasses market in southwest Bengal convening bi-weekly in Kutubpur/Sarajganj.",
+        "bn": "সপ্তাহে দুদিন সরোজগঞ্জে বসা দক্ষিণ-পশ্চিমাঞ্চলের বৃহত্তম খেজুর গুড়ের হাট।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "chuadanga",
-        "black bengal goat husbandry & baul music",
-        "ব্ল্যাক বেঙ্গল ছাগল পালন ও বাউল গান"
+        "sarajganj date-palm jaggery hat heritage",
+        "সরোজগঞ্জের শতবর্ষী খেজুর গুড় হাট"
+      ]
+    },
+    {
+      "slug": "chuadanga-tradition-2",
+      "districtSlug": "chuadanga",
+      "name": {
+        "en": "1862 First Railway Line of Bengal",
+        "bn": "১৮৬২ সালের পূর্ব বাংলার প্রথম রেলপথ"
+      },
+      "description": {
+        "en": "The historic 1862 Eastern Bengal Railway line entered modern Bangladesh cleanly via Darshana–Chuadanga–Jagati.",
+        "bn": "১৮৬২ সালে দর্শনা–চুয়াডাঙ্গা–জগতি দিয়েই সূচিত হয়েছিল বাংলার প্রথম রেলযাত্রা।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "chuadanga",
+        "1862 first railway line of bengal",
+        "১৮৬২ সালের পূর্ব বাংলার প্রথম রেলপথ"
       ]
     }
   ],
   "stories": [
     {
-      "slug": "chuadanga-short-history",
+      "slug": "chuadanga-story-1",
       "districtSlug": "chuadanga",
       "title": {
-        "en": "1862 Eastern Bengal Railway & First Provisional Capital Link",
-        "bn": "১৮৬২ সালের রেলপথ ও মুক্তিযুদ্ধের স্মৃতিবিজড়িত চুয়াডাঙ্গা"
+        "en": "Where Bengal's First Trains Rolled in 1862",
+        "bn": "১৮৬২: দর্শনা–চুয়াডাঙ্গা দিয়ে বাংলায় রেলের যাত্রা"
       },
       "summary": {
-        "en": "One of Bengal's earliest 1862 railway towns.",
-        "bn": "উপমহাদেশের প্রাচীনতম রেলস্টেশনগুলোর একটি চুয়াডাঙ্গা।"
+        "en": "November 15, 1862 marked the maiden passenger run from Kolkata through Darshana to Jagati.",
+        "bn": "১৮৬২ সালের ১৫ নভেম্বর দর্শনা-চুয়াডাঙ্গা হয়েই জগতিতে পৌঁছায় বাংলার প্রথম ট্রেন।"
       },
       "body": {
-        "en": "Connected by the Eastern Bengal Railway in 1862, Chuadanga later served as a vital base during the early weeks of the 1971 Liberation War.",
-        "bn": "১৮৬২ সালে কলকাতা-কুষ্টিয়া রেলপথের মাধ্যমে যুক্ত হওয়া চুয়াডাঙ্গা ১৯৭১ সালের মুক্তিযুদ্ধের প্রথম পর্বে গুরুত্বপূর্ণ ভূমিকা পালন করে।"
+        "en": "British engineers laid broad-gauge tracks straight through Darshana, turning Chuadanga into one of Bengal's earliest rail trading towns.",
+        "bn": "দর্শনা-চুয়াডাঙ্গা-আলমডাঙ্গা রেললাইন দেশের প্রাচীনতম ও ঐতিহ্যবাহী রেলপথ।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "chuadanga",
-        "chuadanga history",
-        "1862 eastern bengal railway & first provisional capital link",
-        "১৮৬২ সালের রেলপথ ও মুক্তিযুদ্ধের স্মৃতিবিজড়িত চুয়াডাঙ্গা"
+        "history",
+        "where bengal's first trains rolled in 1862",
+        "১৮৬২: দর্শনা–চুয়াডাঙ্গা দিয়ে বাংলায় রেলের যাত্রা"
+      ]
+    },
+    {
+      "slug": "chuadanga-story-2",
+      "districtSlug": "chuadanga",
+      "title": {
+        "en": "Poet Nazrul's Days in Karpashdanga",
+        "bn": "কার্পাসডাঙ্গায় বিদ্রোহী কবি নজরুলের দিনগুলো"
+      },
+      "summary": {
+        "en": "Beneath thatched eaves beside Bhairab River, Kazi Nazrul penned famous poems in 1926.",
+        "bn": "ভৈরব নদের পাড়ে কার্পাসডাঙ্গায় বসে নজরুল লিখেছেন বহু কালজয়ী কবিতা।"
+      },
+      "body": {
+        "en": "Visiting freedom-activist friends in Karpashdanga, Nazrul cherished rural cotton-town evenings still honored with an annual festival.",
+        "bn": "আজও সেখানে নজরুলের ব্যবহৃত স্মৃতিচিহ্ন ও আটচালা ঘর সযত্নে সংরক্ষিত।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "chuadanga",
+        "history",
+        "poet nazrul's days in karpashdanga",
+        "কার্পাসডাঙ্গায় বিদ্রোহী কবি নজরুলের দিনগুলো"
       ]
     }
   ],
   "events": [
     {
-      "slug": "chuadanga-annual-festival",
+      "slug": "chuadanga-event-1",
       "districtSlug": "chuadanga",
       "name": {
-        "en": "Chuadanga Baishakhi & Winter Folk Fair",
-        "bn": "চুয়াডাঙ্গা বৈশাখী ও শীতকালীন লোকমেলা"
+        "en": "Karpashdanga Nazrul Mela & Sarajganj Gur Season",
+        "bn": "কার্পাসডাঙ্গা নজরুল জয়ন্তী মেলা"
       },
       "description": {
-        "en": "Seasonal cultural fair in Chuadanga featuring local artisans, pitha stalls, folk music, and riverside gatherings.",
-        "bn": "চুয়াডাঙ্গা জেলার ঐতিহ্যবাহী হস্তশিল্প, পিঠা উৎসব ও লোকসংগীতের বার্ষিক মেলা।"
+        "en": "Annual late-May Jyeshtha 11 cultural celebration honoring Nazrul Islam alongside winter jaggery fairs.",
+        "bn": "১১ জ্যৈষ্ঠে কার্পাসডাঙ্গায় জাতীয় কবি নজরুল জয়ন্তী ও লোকমেলা।"
       },
-      "months": [4, 11, 12],
-      "banglaCalendarNote": {
-        "en": "1st Boishakh & Agrahayan",
-        "bn": "১লা বৈশাখ ও অগ্রহায়ণ"
-      },
+      "months": [5, 1],
       "location": {
-        "en": "Chuadanga Sadar Town",
-        "bn": "চুয়াডাঙ্গা সদর"
+        "en": "Karpashdanga & Sadar",
+        "bn": "কার্পাসডাঙ্গা ও সদর"
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["chuadanga", "festival", "mela", "chuadanga"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "chuadanga",
+        "festival",
+        "karpashdanga nazrul mela & sarajganj gur season",
+        "কার্পাসডাঙ্গা নজরুল জয়ন্তী মেলা"
+      ]
     }
   ],
   "itineraries": [
     {
-      "slug": "chuadanga-weekend-itinerary",
+      "slug": "chuadanga-itinerary-1",
       "districtSlug": "chuadanga",
       "title": {
-        "en": "2-Day Chuadanga Explorer Plan",
-        "bn": "চুয়াডাঙ্গা ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+        "en": "Carew Darshana, Karpashdanga Nazrul & Gholdari Loop",
+        "bn": "দর্শনা কেরু, কার্পাসডাঙ্গা নজরুল ঘর ও ঘোলদাড়ি ভ্রমণ"
       },
-      "durationDays": 2,
+      "durationDays": 1,
       "summary": {
-        "en": "A balanced two-day route from Dhaka covering Carew & Co. Heritage Complex & Ghuldari Mosque, signature local dishes, and cultural landmarks.",
-        "bn": "ঢাকা থেকে যাতায়াতসহ দর্শনা কেরু অ্যান্ড কোং ও ঘোলদাড়ি মসজিদ, স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+        "en": "Day trip covering Alamdanga Lal Bridge & Gholdari -> Mathabhanga -> Carew Darshana & Karpashdanga.",
+        "bn": "আলমডাঙ্গা ও ঘোলদাড়ি মসজিদ ঘুরে দর্শনা কেরু ও কার্পাসডাঙ্গা নজরুল আটচালা ঘর।"
       },
       "days": [
         {
           "dayNumber": 1,
           "title": {
-            "en": "Arrival & Carew & Co. Heritage Complex & Ghuldari Mosque",
-            "bn": "আগমন ও দর্শনা কেরু অ্যান্ড কোং ও ঘোলদাড়ি মসজিদ"
+            "en": "Gholdari Mosque to Carew & Karpashdanga",
+            "bn": "ঘোলদাড়ি থেকে দর্শনা ও কার্পাসডাঙ্গা"
           },
-          "placeSlugs": ["carew-co-heritage-darshana"],
+          "placeSlugs": [
+            "gholdari-shahi-mosque",
+            "alamdanga-lal-bridge-1971",
+            "carew-sugar-estate-darshana",
+            "karpashdanga-nazrul-kuthir"
+          ],
           "summary": {
-            "en": "Arrive from Dhaka, check into your local stay, explore Carew & Co. Heritage Complex & Ghuldari Mosque, and enjoy Chuadanga Khejur Gur & Black Bengal Goat Roast for dinner.",
-            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে দর্শনা কেরু অ্যান্ড কোং ও ঘোলদাড়ি মসজিদ ঘুরে দেখুন এবং রাতে চুয়াডাঙ্গার খেজুর গুড় ও খাসির মাংস উপভোগ করুন।"
-          }
-        },
-        {
-          "dayNumber": 2,
-          "title": {
-            "en": "Mathabhanga Riverfront & Dhatri Bazar & Return to Dhaka",
-            "bn": "মাথাভাঙ্গা নদীর পাড় ও আলমডাঙ্গা ও ঢাকায় ফেরা"
-          },
-          "placeSlugs": ["mathabhanga-river-karimpur-park"],
-          "summary": {
-            "en": "Morning visit to Mathabhanga Riverfront & Dhatri Bazar, pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
-            "bn": "সকালে মাথাভাঙ্গা নদীর পাড় ও আলমডাঙ্গা ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+            "en": "Gholdari Mosque to Carew & Karpashdanga",
+            "bn": "ঘোলদাড়ি থেকে দর্শনা ও কার্পাসডাঙ্গা"
           }
         }
       ],
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["chuadanga", "itinerary", "2 day plan", "chuadanga"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "chuadanga",
+        "itinerary",
+        "carew darshana, karpashdanga nazrul & gholdari loop",
+        "দর্শনা কেরু, কার্পাসডাঙ্গা নজরুল ঘর ও ঘোলদাড়ি ভ্রমণ"
+      ]
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest-chuadanga-1",
+      "districtSlug": "chuadanga",
+      "name": {
+        "en": "Hotel Shahid Palace Dining",
+        "bn": "হোটেল শহিদ প্যালেস রেস্তোরাঁ"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Shaheed Hasan Chattar",
+        "bn": "শহীদ হাসান চত্বর"
+      },
+      "address": {
+        "en": "Court Road, Near Hasan Chattar, Chuadanga",
+        "bn": "কোর্ট রোড, চুয়াডাঙ্গা"
+      },
+      "signatureDishes": [
+        {
+          "en": "Kacchi Biryani, Chui Beef & Bangla Platter",
+          "bn": "কাচ্চি, চুই মাংস ও বাংলা থালি"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 260,
+        "max": 600
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["chuadanga", "hotel shahid palace dining", "হোটেল শহিদ প্যালেস রেস্তোরাঁ"]
+    },
+    {
+      "id": "rest-chuadanga-2",
+      "districtSlug": "chuadanga",
+      "name": {
+        "en": "Alpona Restaurant & Grill",
+        "bn": "আলপনা রেস্তোরাঁ"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Boro Bazar",
+        "bn": "বড় বাজার"
+      },
+      "address": {
+        "en": "Boro Bazar Main Rd, Chuadanga Sadar",
+        "bn": "বড় বাজার, চুয়াডাঙ্গা"
+      },
+      "signatureDishes": [
+        {
+          "en": "Mathabhanga Fish, Roast & Khichuri",
+          "bn": "মাথাভাঙ্গার মাছ, রোস্ট ও খিচুড়ি"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 200,
+        "max": 450
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["chuadanga", "alpona restaurant & grill", "আলপনা রেস্তোরাঁ"]
+    },
+    {
+      "id": "rest-chuadanga-3",
+      "districtSlug": "chuadanga",
+      "name": {
+        "en": "Darshana Railway Station Kitchen",
+        "bn": "দর্শনা রেলওয়ে স্টেশন খাবার ঘর"
+      },
+      "type": "local-bazaar",
+      "area": {
+        "en": "Darshana",
+        "bn": "দর্শনা"
+      },
+      "address": {
+        "en": "Opposite Darshana Halt Crossing, Damurhuda",
+        "bn": "দর্শনা হল্ট, দামুড়হুদা"
+      },
+      "signatureDishes": [
+        {
+          "en": "Mutton Curry, Paratha & Sweet Tea",
+          "bn": "খাসির মাংস, পরোটা ও চা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 140,
+        "max": 320
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "chuadanga",
+        "darshana railway station kitchen",
+        "দর্শনা রেলওয়ে স্টেশন খাবার ঘর"
+      ]
+    },
+    {
+      "id": "rest-chuadanga-4",
+      "districtSlug": "chuadanga",
+      "name": {
+        "en": "Mouchak & Boro Bazar Mistanna",
+        "bn": "মৌচাক ও বড় বাজার মিষ্টান্ন"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "Boro Bazar",
+        "bn": "বড় বাজার"
+      },
+      "address": {
+        "en": "Sadar Road, Boro Bazar, Chuadanga",
+        "bn": "সদর রোড, বড় বাজার"
+      },
+      "signatureDishes": [
+        {
+          "en": "Kalojam, Curd & Patali Sandesh",
+          "bn": "কালোজাম, দই ও গুড় সন্দেশ"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 90,
+        "max": 240
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["chuadanga", "mouchak & boro bazar mistanna", "মৌচাক ও বড় বাজার মিষ্টান্ন"]
+    },
+    {
+      "id": "rest-chuadanga-5",
+      "districtSlug": "chuadanga",
+      "name": {
+        "en": "Tripto Food & Cafe Lounge",
+        "bn": "তৃপ্ত ফুড অ্যান্ড ক্যাফে"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "College Road",
+        "bn": "কলেজ রোড"
+      },
+      "address": {
+        "en": "College–Hospital Rd, Chuadanga",
+        "bn": "কলেজ রোড, চুয়াডাঙ্গা"
+      },
+      "signatureDishes": [
+        {
+          "en": "Chicken Platter & Coffee",
+          "bn": "গ্রিল চিকেন ও কফি"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 220,
+        "max": 480
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["chuadanga", "tripto food & cafe lounge", "তৃপ্ত ফুড অ্যান্ড ক্যাফে"]
+    }
+  ],
+  "heritages": [
+    {
+      "slug": "chuadanga-heritage-1",
+      "districtSlug": "chuadanga",
+      "name": {
+        "en": "1862 Broad-Gauge Rail & Darshana Sugar Estate",
+        "bn": "১৮৬২ সালের রেল ঐতিহ্য ও কেরু দর্শনা"
+      },
+      "heritageType": "architectural",
+      "summary": {
+        "en": "Site of Bangladesh's oldest railway entry plus 1938 Carew estate & Nazrul's Karpashdanga hut.",
+        "bn": "প্রাচীনতম রেলপথ, ১৯৩৮ সালের কেরু চিনিকল এবং নজরুলের কার্পাসডাঙ্গা স্মৃতি।"
+      },
+      "period": {
+        "en": "1862–1938 CE",
+        "bn": "১৮৬২–১৯৩৮"
+      },
+      "unescoFlag": false,
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "chuadanga",
+        "1862 broad-gauge rail & darshana sugar estate",
+        "১৮৬২ সালের রেল ঐতিহ্য ও কেরু দর্শনা"
+      ]
     }
   ]
 }

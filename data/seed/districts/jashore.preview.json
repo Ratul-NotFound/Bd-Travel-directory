@@ -8,21 +8,13 @@
     "division": "khulna",
     "tier": "preview",
     "tagline": {
-      "en": "Flower capital of Godkhali, historic Benapole gate, and Nakshi stitching",
-      "bn": "গদখালীর ফুলের রাজ্য, বেনাপোল স্থলবন্দর ও খেজুর গুড়ের জেলা"
+      "en": "Poet Michael Madhusudan's Sagardari, Chanchra terracotta temple, Gadkhali flowers & Jamtola Roshogolla",
+      "bn": "কবি মাইকেল মধুসূদন দত্তের সাগরদাঁড়ি, চাঁচড়া শিবমন্দির, গদখালী ফুলের রাজ্য ও জামতলার রসগোল্লার যশোর"
     },
     "knownFor": [
       {
-        "en": "Godkhali wholesale flower fields",
-        "bn": "গদখালী ফুলের বাজার"
-      },
-      {
-        "en": "Michael Madhusudan Dutt home",
-        "bn": "সাগরদাঁড়ি (মধুসূদন দত্ত)"
-      },
-      {
-        "en": "Date-palm patali gur",
-        "bn": "যশোরের পাটালি গুড়"
+        "en": "Sagardari Michael Madhusudan Estate, Gadkhali Flower Valley, Chanchra Temple & Jamtola Roshogolla",
+        "bn": "সাগরদাঁড়ি মধুপল্লী, গদখালী ফুলের রাজধানী, চাঁচড়া মন্দির ও জামতলার রসগোল্লা"
       }
     ],
     "distanceFromDhakaKm": 192,
@@ -33,8 +25,8 @@
     "heroMedia": {
       "url": "/images/photos/jashore-hero.webp",
       "alt": {
-        "en": "Editorial vector vista representing Jashore district in khulna division",
-        "bn": "খুলনা বিভাগের যশোর জেলার দৃশ্যপট"
+        "en": "Scenic landmark and cultural heritage of Jashore District",
+        "bn": "যশোর জেলার ঐতিহাসিক ও প্রাকৃতিক দৃশ্যপট"
       },
       "credit": "Munir Uddin Shamim (Wikimedia Commons)",
       "license": "cc-by-sa",
@@ -42,427 +34,1183 @@
       "height": 720,
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Michael_Madhusudan_Dutta_Home_1.jpg"
     },
-    "bestMonths": [11, 12, 1, 2],
+    "bestMonths": [11, 12, 1, 2, 3],
     "nearbyDistrictSlugs": ["khulna", "satkhira", "jhenaidah", "narail"],
-    "updatedAt": "2026-12-15",
-    "searchAliases": ["jashore", "jessore", "যশোর", "godkhali", "sagardari"]
+    "updatedAt": "2026-12-27",
+    "searchAliases": ["jashore", "jessore", "যশোর", "godkhali", "sagardari"],
+    "introStory": {
+      "en": "First liberated district of Bangladesh (Dec 6, 1971) and home to the country's oldest 1801 Collectorate town, Jashore blooms bright with Gadkhali marigold plantations, poet Michael Madhusudan Dutt's Kopotakkho manor at Sagardari, Chanchra's 1696 Shiva spire, and syrup-drenched Jamtola Roshogolla.",
+      "bn": "মুক্তিযুদ্ধের প্রথম শত্রুমুক্ত জেলা যশোর—কপোতাক্ষ তীরের সাগরদাঁড়ি মধুপল্লী, গদখালীর বিস্তীর্ণ ফুলের বাগান, ১৬৯৬ সালের চাঁচড়া শিবমন্দির এবং বিখ্যাত জামতলার রসগোল্লা ও খেজুর গুড়ের দেশ।"
+    },
+    "climateSummary": {
+      "en": "Jan–Feb showcases blooming Gadkhali flower fields and steaming Jamtola/date-palm jaggery; Nov–Feb cool & clear.",
+      "bn": "জানুয়ারি–ফেব্রুয়ারিতে গদখালীর ফুল ও খেজুর রসের ভরা মৌসুম।"
+    },
+    "upazilas": [
+      {
+        "en": "Jashore Sadar",
+        "bn": "Jashore Sadar"
+      },
+      {
+        "en": "Jhikargachha (Gadkhali)",
+        "bn": "Jhikargachha (Gadkhali)"
+      },
+      {
+        "en": "Sharsha (Benapole)",
+        "bn": "Sharsha (Benapole)"
+      },
+      {
+        "en": "Keshabpur (Sagardari)",
+        "bn": "Keshabpur (Sagardari)"
+      },
+      {
+        "en": "Abhaynagar",
+        "bn": "Abhaynagar"
+      },
+      {
+        "en": "Manirampur",
+        "bn": "Manirampur"
+      },
+      {
+        "en": "Chaugachha",
+        "bn": "Chaugachha"
+      },
+      {
+        "en": "Bagharpara",
+        "bn": "Bagharpara"
+      }
+    ],
+    "localTransportGuide": {
+      "en": "Chanchra Shiva Temple sits 10 min south off Chanchra Mor (BDT 25); Gadkhali Flower Fields lie 30 min west on Benapole highway (bus BDT 35); Sagardari Madhusudan Complex takes 1 hr south via Keshabpur (bus BDT 80).",
+      "bn": "চাঁচড়া শিবমন্দির শহর থেকে ১০ মিনিট, গদখালী ফুলের রাজ্য বেনাপোল সড়কে ৩০ মিনিট (ভাড়া ৩৫ টাকা) এবং কেশবপুর হয়ে সাগরদাঁড়ি ১ ঘণ্টা।"
+    },
+    "dailyBudgetBdt": {
+      "budget": {
+        "min": 1050,
+        "max": 1500
+      },
+      "mid": {
+        "min": 2880,
+        "max": 4680
+      },
+      "luxury": {
+        "min": 7225,
+        "max": 13600
+      }
+    },
+    "emergencyContacts": {
+      "touristPolice": "01320-162999 / 999",
+      "districtHospital": "Jashore 250 Bed General Hospital (0421-68844)",
+      "fireService": "16163 / 999"
+    },
+    "foreignVisitorInfo": {
+      "permitRequired": false,
+      "atmAndCashNote": {
+        "en": "ATMs operate in Jashore Sadar; carry BDT cash for local rickshaws, boats, and village eateries.",
+        "bn": "যশোর সদরে এটিএম সুবিধা রয়েছে; স্থানীয় রিকশা, নৌকা ও বাজারের জন্য নগদ টাকা রাখুন।"
+      },
+      "networkCoverage": {
+        "en": "Reliable 4G mobile coverage across Jashore Sadar and main tourist highways.",
+        "bn": "যশোর সদর ও প্রধান সড়কে ভালো ৪জি নেটওয়ার্ক পাওয়া যায়।"
+      },
+      "etiquetteAndSafety": {
+        "en": "Jashore Airport (JSR) runs 40-min domestic flights from Dhaka DAC; Benapole Land Port sits 1 hr west along clean wide expressway.",
+        "bn": "যশোর বিমানবন্দর (JSR) থেকে ঢাকায় ৪০ মিনিটের ফ্লাইট এবং ১ ঘণ্টায় বেনাপোল স্থলবন্দর।"
+      },
+      "touristPoliceContact": "01320-162999 / 999"
+    },
+    "directoryTags": ["heritage", "nature", "food", "day-trip"]
   },
   "places": [
     {
-      "slug": "sagardari-madhusudan-dutt-home",
+      "slug": "sagardari-madhusudan-dutt-complex",
       "districtSlug": "jashore",
       "name": {
-        "en": "Sagardari (Michael Madhusudan Dutt's Home)",
-        "bn": "সাগরদাঁড়ি (মাইকেল মধুসূদন দত্তের বাড়ি)"
+        "en": "Sagardari Madhupalli (Michael Madhusudan House)",
+        "bn": "সাগরদাঁড়ি মধুপল্লী (মাইকেল মধুসূদন বাড়ি)"
       },
-      "category": "heritage",
+      "category": "museum",
       "coordinates": {
-        "lat": 23.1634,
-        "lng": 89.2182
+        "lat": 22.8492,
+        "lng": 89.2082
+      },
+      "upazila": {
+        "en": "Keshabpur",
+        "bn": "Keshabpur"
+      },
+      "howToReachFromSadar": {
+        "en": "1 hr bus south to Keshabpur -> 20 min CNG west to Kopotakkho riverbank (BDT 100 total).",
+        "bn": "যশোর থেকে কেশবপুর হয়ে কপোতাক্ষ পাড়ে মোট সোয়া ১ ঘণ্টা।"
+      },
+      "recommendedDurationMin": {
+        "min": 90,
+        "max": 140
       },
       "story": {
-        "en": "Riverside ancestral estate in Keshabpur on the Kopotakkho River celebrating Bengal's pioneering sonnet poet.",
-        "bn": "কপোতাক্ষ নদের তীরে কেশবপুরের সাগরদাঁড়িতে মহাকবি মাইকেল মধুসূদন দত্তের পৈতৃক ভিটা ও জাদুঘর।"
+        "en": "Heritage riverfront estate overlooking tranquil Kopotakkho River where pioneer sonneteer Michael Madhusudan Dutt spent childhood years.",
+        "bn": "কপোতাক্ষ নদের তীরে বাংলা অমিত্রাক্ষর ছন্দের প্রবর্তক মহাকবি মাইকেল মধুসূদন দত্তের জন্মভিটা ও জাদুঘর।"
+      },
+      "entryFeeBdt": {
+        "min": 20,
+        "max": 200
       },
       "openingHours": {
-        "en": "09:00–17:00",
-        "bn": "সকাল ৯:০০–বিকাল ৫:০০"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
-      "bestMonths": [11, 12, 1, 2],
+      "bestMonths": [11, 12, 1, 2, 3],
       "unescoFlag": false,
       "media": [
         {
-          "url": "/images/photos/jashore-hero.webp",
+          "url": "/images/photos/sagardari-madhusudan-jashore.webp",
           "alt": {
-            "en": "Sagardari (Michael Madhusudan Dutt's Home)",
-            "bn": "সাগরদাঁড়ি (মাইকেল মধুসূদন দত্তের বাড়ি)"
+            "en": "Sagardari Madhupalli (Michael Madhusudan House)",
+            "bn": "সাগরদাঁড়ি মধুপল্লী (মাইকেল মধুসূদন বাড়ি)"
           },
           "credit": "Munir Uddin Shamim (Wikimedia Commons)",
           "license": "cc-by-sa",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Michael_Madhusudan_Dutta_Home_1.jpg",
-          "width": 1280,
-          "height": 720
+          "width": 1200,
+          "height": 900
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "jashore",
-        "sagardari madhusudan dutt home",
-        "sagardari (michael madhusudan dutt's home)",
-        "সাগরদাঁড়ি (মাইকেল মধুসূদন দত্তের বাড়ি)"
+        "sagardari madhusudan dutt complex",
+        "sagardari madhupalli (michael madhusudan house)",
+        "সাগরদাঁড়ি মধুপল্লী (মাইকেল মধুসূদন বাড়ি)"
       ]
     },
     {
-      "slug": "goddakhali-flower-fields-chachra",
+      "slug": "gadkhali-flower-valley",
       "districtSlug": "jashore",
       "name": {
-        "en": "Gadkhali Flower Gardens & Eleven-Shiva Temple",
-        "bn": "গদখালী ফুলের রাজ্য ও এগারো শিবমন্দির"
+        "en": "Gadkhali Flower Capital (Paniisara Gardens)",
+        "bn": "গদখালী ফুলের বাগান (ফুলের রাজধানী)"
       },
       "category": "nature",
       "coordinates": {
-        "lat": 23.1774,
-        "lng": 89.2322
+        "lat": 23.1128,
+        "lng": 89.0762
+      },
+      "upazila": {
+        "en": "Jhikargachha",
+        "bn": "Jhikargachha"
+      },
+      "howToReachFromSadar": {
+        "en": "30 min west along Jashore–Benapole highway to Gadkhali Bazar -> auto north into Paniisara flower lanes.",
+        "bn": "বেনাপোল সড়কে ৩০ মিনিটে গদখালী বাজার -> অটোতে পানিসারা ফুলের বাগান।"
+      },
+      "recommendedDurationMin": {
+        "min": 90,
+        "max": 150
       },
       "story": {
-        "en": "Hundreds of acres of marigold, rose, and gladiolus fields in Jhikargacha alongside the historic Abhaynagar Shiva temple cluster.",
-        "bn": "ঝিকরগাছার গদখালীর রঙিন ফুলের বাগান এবং অভয়নগরের ঐতিহাসিক এগারো শিবমন্দির।"
+        "en": "Over 4,000 hectares of blazing red roses, golden marigolds, gerberas, and tuberoses blooming across village lanes — supplying ~70% of Bangladesh's cut flowers.",
+        "bn": "দেশের প্রায় ৭০% ফুলের জোগানদাতা গদখালী; শীতে গোলাপ, গাঁদা, রজনীগন্ধা ও জারবেরা ক্ষেতে ভরে ওঠে দিগন্ত।"
       },
       "openingHours": {
-        "en": "07:00–17:00",
-        "bn": "সকাল ৭:০০–বিকাল ৫:০০"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
-      "bestMonths": [11, 12, 1, 2],
+      "bestMonths": [11, 12, 1, 2, 3],
       "unescoFlag": false,
       "media": [
         {
           "url": "/images/photos/jashore-hero.webp",
           "alt": {
-            "en": "Gadkhali Flower Gardens & Eleven-Shiva Temple",
-            "bn": "গদখালী ফুলের রাজ্য ও এগারো শিবমন্দির"
+            "en": "Gadkhali Flower Capital (Paniisara Gardens)",
+            "bn": "গদখালী ফুলের বাগান (ফুলের রাজধানী)"
           },
-          "credit": "Munir Uddin Shamim (Wikimedia Commons)",
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Michael_Madhusudan_Dutta_Home_1.jpg",
-          "width": 1280,
-          "height": 720
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "jashore",
-        "goddakhali flower fields chachra",
-        "gadkhali flower gardens & eleven-shiva temple",
-        "গদখালী ফুলের রাজ্য ও এগারো শিবমন্দির"
+        "gadkhali flower valley",
+        "gadkhali flower capital (paniisara gardens)",
+        "গদখালী ফুলের বাগান (ফুলের রাজধানী)"
+      ]
+    },
+    {
+      "slug": "chanchra-shiva-temple",
+      "districtSlug": "jashore",
+      "name": {
+        "en": "Chanchra Shiva Temple (1696 CE)",
+        "bn": "চাঁচড়া শিবমন্দির (১৬৯৬ খ্রি.)"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 23.1538,
+        "lng": 89.2005
+      },
+      "upazila": {
+        "en": "Jashore Sadar",
+        "bn": "Jashore Sadar"
+      },
+      "howToReachFromSadar": {
+        "en": "10 min auto south from Daratana Mor past Chanchra Checkpost.",
+        "bn": "দড়াটানা মোড় থেকে চাঁচড়া চেকপোস্ট সংলগ্ন ১০ মিনিটের পথ।"
+      },
+      "recommendedDurationMin": {
+        "min": 35,
+        "max": 60
+      },
+      "story": {
+        "en": "Aat-chala eight-spired brick temple built in 1696 by Raja Manohar Roy etched with mythological terracotta reliefs beside Dus-mahavidya shrine.",
+        "bn": "১৬৯৬ সালে রাজা মনোহর রায় নির্মিত প্রাচীন আটচালা ও পোড়ামাটির নকশাখচিত ঐতিহাসিক শিবমন্দির।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/chanchra-shiva-temple-jashore.webp",
+          "alt": {
+            "en": "Chanchra Shiva Temple (1696 CE)",
+            "bn": "চাঁচড়া শিবমন্দির (১৬৯৬ খ্রি.)"
+          },
+          "credit": "MSK BADHAN (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%9A%E0%A6%BE%E0%A6%81%E0%A6%9A%E0%A6%A1%E0%A6%BC%E0%A6%BE_%E0%A6%B6%E0%A6%BF%E0%A6%AC_%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%B0_(%E0%A7%A8).jpg",
+          "width": 1080,
+          "height": 1569
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "jashore",
+        "chanchra shiva temple",
+        "chanchra shiva temple (1696 ce)",
+        "চাঁচড়া শিবমন্দির (১৬৯৬ খ্রি.)"
+      ]
+    },
+    {
+      "slug": "jashore-collectorate-and-benapole",
+      "districtSlug": "jashore",
+      "name": {
+        "en": "Historic Jashore Collectorate (1801) & Benapole Gate",
+        "bn": "যশোর কালেক্টরেট ভবন ও বেনাপোল স্থলবন্দর"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 23.1682,
+        "lng": 89.2118
+      },
+      "upazila": {
+        "en": "Sadar / Sharsha",
+        "bn": "Sadar / Sharsha"
+      },
+      "howToReachFromSadar": {
+        "en": "Collectorate Park sits at Sadar center; Benapole Port is 50 min west along highway.",
+        "bn": "কালেক্টরেট পার্ক শহরের প্রাণকেন্দ্রে; বেনাপোল বন্দর ৫০ মিনিট পশ্চিমে।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 110
+      },
+      "story": {
+        "en": "Subcontinent-era 1781 Bengal administrative seat centered at Collectorate Bhaban Park alongside iconic Jashore Road rain-trees leading to Benapole.",
+        "bn": "শতবর্ষী যশোর রোডের বিশাল রেইনট্রি বৃক্ষরাজি এবং দেশের প্রাচীনতম জেলা কালেক্টরেট প্রাঙ্গণ।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/jashore-hero.webp",
+          "alt": {
+            "en": "Historic Jashore Collectorate (1801) & Benapole Gate",
+            "bn": "যশোর কালেক্টরেট ভবন ও বেনাপোল স্থলবন্দর"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "jashore",
+        "jashore collectorate and benapole",
+        "historic jashore collectorate (1801) & benapole gate",
+        "যশোর কালেক্টরেট ভবন ও বেনাপোল স্থলবন্দর"
+      ]
+    },
+    {
+      "slug": "bharat-bhayna-and-keshabpur-hanuman",
+      "districtSlug": "jashore",
+      "name": {
+        "en": "Bharat Bhayna Stupa & Keshabpur Monkeys",
+        "bn": "ভরত ভায়না বৌদ্ধ স্তূপ ও কেশবপুর কালোমুখো হনুমান"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 22.8785,
+        "lng": 89.2792
+      },
+      "upazila": {
+        "en": "Keshabpur",
+        "bn": "Keshabpur"
+      },
+      "howToReachFromSadar": {
+        "en": "1 hr south to Keshabpur Bazar for Hanuman viewing & 20 min east across Harihar to Bharat Bhayna 5th-c Gupta stupa.",
+        "bn": "কেশবপুর বাজারে বিরল কালোমুখো হনুমান ও ২০ মিনিট পূর্বে প্রাচীন ভরত ভায়না ঢিবি।"
+      },
+      "recommendedDurationMin": {
+        "min": 75,
+        "max": 130
+      },
+      "story": {
+        "en": "5th-century Gupta-period cruciform brick mound alongside rare northern plains langurs (Hanuman) thriving freely in Keshabpur town canopies.",
+        "bn": "৫ম শতকের গুপ্তযুগীয় ভরত ভায়না প্রত্নঢিবি এবং কেশবপুর বাজারের মুক্ত বিরল কালোমুখো হনুমান।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/paharpur-somapura.webp",
+          "alt": {
+            "en": "Bharat Bhayna Stupa & Keshabpur Monkeys",
+            "bn": "ভরত ভায়না বৌদ্ধ স্তূপ ও কেশবপুর কালোমুখো হনুমান"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "jashore",
+        "bharat bhayna and keshabpur hanuman",
+        "bharat bhayna stupa & keshabpur monkeys",
+        "ভরত ভায়না বৌদ্ধ স্তূপ ও কেশবপুর কালোমুখো হনুমান"
       ]
     }
   ],
   "foods": [
     {
-      "slug": "jashore-jamtolla-rosogolla-nolen-gur",
+      "slug": "jamtola-sadek-roshogolla",
       "districtSlug": "jashore",
       "name": {
-        "en": "Jamtola Sada Chomchom & Jashore Nolen Gur",
-        "bn": "জামতলার সাদেক গোল্লা ও যশোরের নলেন গুড়"
+        "en": "Jamtola's Authentic Sadek Golla (Roshogolla)",
+        "bn": "যশোর জামতলার বিখ্যাত সাদেক গোল্লা"
       },
       "description": {
-        "en": "Famous light-syrup rasogolla from Jamtola Bazaar paired with aromatic winter date-palm jaggery.",
-        "bn": "শার্শার জামতলার বিশ্বখ্যাত সাদেক গোল্লা ও যশোরের সুগন্ধি খেজুর গুড়।"
+        "en": "Featherlight golden chhena sponges steeped mildly in clear syrup — served famously off Jashore–Satkhira Road at Jamtola since 1955.",
+        "bn": "১৯৫৫ সাল থেকে শার্শার জামতলায় তৈরি হালকা চিনি-রসের নরম ও তুলতুলে আসল সাদেক গোল্লা।"
       },
       "priceRangeBdt": {
-        "min": 180,
-        "max": 420
+        "min": 280,
+        "max": 450
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Jashore Heritage Kitchen",
-            "bn": "যশোর ঐতিহ্যবাহী খাবার"
+            "en": "Sadek Mistanna Bhandar (Jamtola)",
+            "bn": "আসল সাদেক গোল্লা (জামতলা)"
           },
           "area": {
-            "en": "Jamtola & Daratana",
-            "bn": "জামতলা ও দড়াটানা"
+            "en": "Jamtola, Sharsha",
+            "bn": "জামতলা, শার্শা"
           }
         }
       ],
       "media": {
         "url": "/images/photos/cumilla-rasmalai.webp",
         "alt": {
-          "en": "Jamtola Sada Chomchom & Jashore Nolen Gur",
-          "bn": "জামতলার সাদেক গোল্লা ও যশোরের নলেন গুড়"
+          "en": "Jamtola's Authentic Sadek Golla (Roshogolla)",
+          "bn": "যশোর জামতলার বিখ্যাত সাদেক গোল্লা"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "jashore",
-        "jashore jamtolla rosogolla nolen gur",
-        "jamtola sada chomchom & jashore nolen gur",
-        "জামতলার সাদেক গোল্লা ও যশোরের নলেন গুড়"
+        "jamtola sadek roshogolla",
+        "jamtola's authentic sadek golla (roshogolla)",
+        "যশোর জামতলার বিখ্যাত সাদেক গোল্লা"
       ]
     },
     {
-      "slug": "jashore-signature-specialty",
+      "slug": "jashore-khejurer-patali-gur",
       "districtSlug": "jashore",
       "name": {
-        "en": "Chui Jhal Beef & Golda Chingri",
-        "bn": "চুইঝাল গরুর মাংস ও গলদা চিংড়ি"
+        "en": "Jashore Pure Khejurer Ras & Patali Gur (GI)",
+        "bn": "যশোরের খাঁটি খেজুরের রস ও পাটালি গুড়"
       },
       "description": {
-        "en": "Southwestern specialty spiced with aromatic piper chaba stems (chui jhal) and creamy prawn curry.",
-        "bn": "দক্ষিণ-পশ্চিমাঞ্চলের বিখ্যাত চুইঝাল গরুর মাংস ও নারিকেল দুধে গলদা চিংড়ি।"
+        "en": "Winter date-palm sap harvested cleanly in earthen clay pots and boiled down into fragrant liquid Nolen Gur and solid Patali discs.",
+        "bn": "শীতের সকালে গাছিদের সংগৃহীত মিষ্টি খেজুরের রস, ঝোলা গুড় ও খাঁটি পাটালি।"
       },
       "priceRangeBdt": {
-        "min": 260,
-        "max": 650
+        "min": 250,
+        "max": 550
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Jashore Central Bazaar & Heritage Hotels",
-            "bn": "যশোর কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+            "en": "Khajura & Bagharpara Winter Gur Haat",
+            "bn": "খাজুরা ও বাঘারপাড়া গুড় বাজার"
           },
           "area": {
-            "en": "Jashore Sadar",
-            "bn": "যশোর সদর"
+            "en": "Bagharpara / Khajura",
+            "bn": "খাজুরা"
           }
         }
       ],
       "media": {
-        "url": "/images/photos/golda-chingri-malai.webp",
+        "url": "/images/photos/natore-kachagolla.webp",
         "alt": {
-          "en": "Chui Jhal Beef & Golda Chingri",
-          "bn": "চুইঝাল গরুর মাংস ও গলদা চিংড়ি"
+          "en": "Jashore Pure Khejurer Ras & Patali Gur (GI)",
+          "bn": "যশোরের খাঁটি খেজুরের রস ও পাটালি গুড়"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["jashore", "chui jhal beef & golda chingri", "চুইঝাল গরুর মাংস ও গলদা চিংড়ি"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "jashore",
+        "jashore khejurer patali gur",
+        "jashore pure khejurer ras & patali gur (gi)",
+        "যশোরের খাঁটি খেজুরের রস ও পাটালি গুড়"
+      ]
+    },
+    {
+      "slug": "jashore-chui-jhal-and-golda",
+      "districtSlug": "jashore",
+      "name": {
+        "en": "Jashore Chui Jhal Beef & Bhairab Fried Fish",
+        "bn": "যশোরের চুইঝাল মাংস ও কপোতাক্ষ-ভৈরবের মাছ"
+      },
+      "description": {
+        "en": "Slow-braised pepper-stem beef with garlic and fresh rui/pabda meals along Daratana & Chanchra roads.",
+        "bn": "চুইঝাল ও আস্ত রসুনে কষানো গরুর মাংস এবং তাজা ভৈরব নদীর মাছ।"
+      },
+      "priceRangeBdt": {
+        "min": 240,
+        "max": 520
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Jashore Café / Hotel Hasan Intl",
+            "bn": "দড়াটানা বাঙালি হোটেল"
+          },
+          "area": {
+            "en": "Daratana",
+            "bn": "দড়াটানা"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/khulna-chui-jhal-beef.webp",
+        "alt": {
+          "en": "Jashore Chui Jhal Beef & Bhairab Fried Fish",
+          "bn": "যশোরের চুইঝাল মাংস ও কপোতাক্ষ-ভৈরবের মাছ"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "jashore",
+        "jashore chui jhal and golda",
+        "jashore chui jhal beef & bhairab fried fish",
+        "যশোরের চুইঝাল মাংস ও কপোতাক্ষ-ভৈরবের মাছ"
+      ]
     }
   ],
   "products": [],
   "routes": [
     {
-      "id": "dhaka-jashore-air",
-      "districtSlug": "jashore",
-      "origin": "dhaka",
-      "summaryMode": "air",
-      "easiestBadge": true,
-      "totalDistanceKm": 192,
-      "totalDurationMin": {
-        "min": 43,
-        "max": 57
-      },
-      "totalFareBdt": {
-        "min": 3500,
-        "max": 6000
-      },
-      "tips": {
-        "en": "45-minute flights land at Jashore Airport; Benapole Express crosses Padma Bridge in 4 hours.",
-        "bn": "ঢাকা থেকে ৪৫ মিনিটে বিমান অথবা পদ্মা সেতু হয়ে বেনাপোল এক্সপ্রেসে ৪ ঘণ্টায় যশোর যাওয়া যায়।"
-      },
-      "legs": [
-        {
-          "mode": "air",
-          "fromHub": {
-            "en": "Hazrat Shahjalal Airport, Dhaka",
-            "bn": "হযরত শাহজালাল বিমানবন্দর, ঢাকা"
-          },
-          "toHub": {
-            "en": "Jashore Sadar",
-            "bn": "যশোর সদর"
-          },
-          "operators": [],
-          "durationMin": {
-            "min": 43,
-            "max": 57
-          },
-          "fareBdt": {
-            "min": 3500,
-            "max": 6000
-          },
-          "note": {
-            "en": "45-minute flights land at Jashore Airport; Benapole Express crosses Padma Bridge in 4 hours.",
-            "bn": "ঢাকা থেকে ৪৫ মিনিটে বিমান অথবা পদ্মা সেতু হয়ে বেনাপোল এক্সপ্রেসে ৪ ঘণ্টায় যশোর যাওয়া যায়।"
-          }
-        }
-      ],
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["jashore", "dhaka", "air", "dhaka to jashore"]
-    },
-    {
-      "id": "dhaka-jashore-bus-alt",
+      "id": "dhaka-jashore-bus-1",
       "districtSlug": "jashore",
       "origin": "dhaka",
       "summaryMode": "bus",
-      "easiestBadge": false,
-      "totalDistanceKm": 192,
+      "easiestBadge": true,
+      "totalDistanceKm": 184,
       "totalDurationMin": {
-        "min": 230,
-        "max": 307
+        "min": 225,
+        "max": 259
       },
       "totalFareBdt": {
-        "min": 422,
-        "max": 806
+        "min": 550,
+        "max": 1400
       },
-      "tips": {
-        "en": "Frequent AC and non-AC coaches depart Gabtoli, Mohakhali, or Sayedabad for Jashore throughout the day.",
-        "bn": "ঢাকার গাবতলী, মহাখালী বা সায়েদাবাদ থেকে সারা দিন যশোর-গামী এসি ও নন-এসি বাস পাওয়া যায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Non-AC Coach via Padma Bridge",
+            "bn": "নন-এসি কোচ (পদ্মা সেতু)"
+          },
+          "fareBdt": {
+            "min": 600,
+            "max": 600
+          }
+        },
+        {
+          "className": {
+            "en": "AC Coach (Green Line / Sohag / Hanif)",
+            "bn": "এসি কোচ (গ্রীন লাইন / সোহাগ)"
+          },
+          "fareBdt": {
+            "min": 1300,
+            "max": 1300
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Every 15 min 05:30–23:30 via Padma Bridge–Narail/Kalna Bridge directly to Monihar Terminal",
+        "bn": "সায়দাবাদ-গাবতলী থেকে পদ্মা সেতু ও কালনা ব্রিজ হয়ে মাত্র ৩.৫–৪ ঘণ্টায় যশোর"
       },
+      "localLastMile": {
+        "en": "Monihar Terminal stands 5 min rickshaw from Daratana & Chitra Mor hotels",
+        "bn": "মনিহার মোড় থেকে শহর মাত্র ৫ মিনিট"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "bus",
           "fromHub": {
-            "en": "Gabtoli / Sayedabad / Mohakhali Terminal, Dhaka",
-            "bn": "গাবতলী / সায়েদাবাদ / মহাখালী টার্মিনাল, ঢাকা"
+            "en": "Dhaka (Sayedabad/Gabtoli)",
+            "bn": "ঢাকা (সায়দাবাদ/গাবতলী)"
           },
           "toHub": {
-            "en": "Jashore Bus Stand",
-            "bn": "যশোর বাস স্ট্যান্ড"
+            "en": "Jashore (Monihar/Palbari)",
+            "bn": "যশোর (মনিহার)"
           },
-          "operators": [],
+          "operators": ["Green Line", "Sohag Paribahan", "Hanif Enterprise", "Eagle Paribahan"],
           "durationMin": {
-            "min": 230,
-            "max": 307
+            "min": 225,
+            "max": 259
           },
           "fareBdt": {
-            "min": 422,
-            "max": 806
-          },
-          "note": {
-            "en": "Direct highway coach option with flexible departure times.",
-            "bn": "সরাসরি মহাসড়ক বাস রুট; সুবিধাজনক সময়ে ছাড়ে।"
+            "min": 550,
+            "max": 1400
           }
         }
       ],
-      "lastVerified": "2026-12-26",
-      "updatedAt": "2026-12-26",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["jashore", "dhaka", "bus", "dhaka to jashore"]
+    },
+    {
+      "id": "dhaka-jashore-air-2",
+      "districtSlug": "jashore",
+      "origin": "dhaka",
+      "summaryMode": "air",
+      "easiestBadge": false,
+      "totalDistanceKm": 145,
+      "totalDurationMin": {
+        "min": 40,
+        "max": 46
+      },
+      "totalFareBdt": {
+        "min": 3400,
+        "max": 6200
+      },
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Economy Flight (DAC -> JSR)",
+            "bn": "ইকোনমি ফ্লাইট (JSR)"
+          },
+          "fareBdt": {
+            "min": 3900,
+            "max": 3900
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "8+ daily flights DAC -> Jashore Airport (JSR), connecting Khulna & Jashore seamlessly",
+        "bn": "ঢাকা থেকে প্রতিদিন ৮টির বেশি ফ্লাইট যশোর বিমানবন্দরে (JSR)"
+      },
+      "localLastMile": {
+        "en": "JSR Terminal lies 15 min by CNG/cab from Chitra Mor",
+        "bn": "বিমানবন্দর থেকে শহর মাত্র ১৫ মিনিট"
+      },
+      "bookingLinks": [],
+      "legs": [
+        {
+          "mode": "air",
+          "fromHub": {
+            "en": "Dhaka Airport (DAC)",
+            "bn": "ঢাকা বিমানবন্দর (DAC)"
+          },
+          "toHub": {
+            "en": "Jashore Airport (JSR)",
+            "bn": "যশোর বিমানবন্দর (JSR)"
+          },
+          "operators": ["Biman Bangladesh", "US-Bangla Airlines", "Novoair", "Air Astra"],
+          "durationMin": {
+            "min": 40,
+            "max": 46
+          },
+          "fareBdt": {
+            "min": 3400,
+            "max": 6200
+          }
+        }
+      ],
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["jashore", "dhaka", "air", "dhaka to jashore"]
+    },
+    {
+      "id": "dhaka-jashore-train-3",
+      "districtSlug": "jashore",
+      "origin": "dhaka",
+      "summaryMode": "train",
+      "easiestBadge": false,
+      "totalDistanceKm": 205,
+      "totalDurationMin": {
+        "min": 240,
+        "max": 276
+      },
+      "totalFareBdt": {
+        "min": 400,
+        "max": 1300
+      },
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Shovon Chair (Ruposhi Bangla / Jahanabad / Benapole Express)",
+            "bn": "শোভন চেয়ার"
+          },
+          "fareBdt": {
+            "min": 400,
+            "max": 400
+          }
+        },
+        {
+          "className": {
+            "en": "Snigdha (AC Chair)",
+            "bn": "স্নিগ্ধা (এসি)"
+          },
+          "fareBdt": {
+            "min": 760,
+            "max": 760
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Padma-bridge expresses (Benapole, Ruposhi Bangla, Jahanabad, Chitra, Sundarban) serve Jashore Junction daily",
+        "bn": "বেনাপোল, রূপসী বাংলা ও জাহানাবাদ এক্সপ্রেস পদ্মা সেতু হয়ে যশোর পৌঁছায়"
+      },
+      "localLastMile": {
+        "en": "Jashore Junction lies centrally 5 min from Daratana & Collectorate Park",
+        "bn": "রেলস্টেশন শহরের প্রাণকেন্দ্রে অবস্থিত"
+      },
+      "bookingLinks": [],
+      "legs": [
+        {
+          "mode": "train",
+          "fromHub": {
+            "en": "Dhaka Kamalapur",
+            "bn": "ঢাকা কমলাপুর"
+          },
+          "toHub": {
+            "en": "Jashore Junction",
+            "bn": "যশোর জংশন"
+          },
+          "operators": [
+            "Benapole Express",
+            "Ruposhi Bangla Express",
+            "Jahanabad Express",
+            "Chitra Express"
+          ],
+          "durationMin": {
+            "min": 240,
+            "max": 276
+          },
+          "fareBdt": {
+            "min": 400,
+            "max": 1300
+          }
+        }
+      ],
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["jashore", "dhaka", "train", "dhaka to jashore"]
     }
   ],
   "stays": [
     {
-      "id": "stay-jashore-primary",
+      "id": "stay-jashore-1",
       "districtSlug": "jashore",
       "name": {
-        "en": "Zabeer Hotel International / Jashore IT Park Resort",
-        "bn": "জাবির হোটেল ইন্টারন্যাশনাল, যশোর"
+        "en": "Hotel Zabir International",
+        "bn": "হোটেল জাবির ইন্টারন্যাশনাল"
       },
       "tier": "luxury",
       "area": {
-        "en": "Chitra More & Jail Road",
-        "bn": "চিত্রা মোড় ও জেল রোড"
+        "en": "Chitra Mor, M.K. Rd",
+        "bn": "চিত্রা মোড়"
       },
+      "address": {
+        "en": "1231 M.K. Road, Chitra Mor, Jashore",
+        "bn": "চিত্রা মোড়, যশোর"
+      },
+      "amenities": ["ac", "wifi", "pool", "gym", "restaurant"],
       "priceBandBdt": {
-        "min": 2200,
-        "max": 9500
+        "min": 6500,
+        "max": 16000
       },
       "isSponsored": false,
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["jashore", "zabeer hotel international / jashore it park resort"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["jashore", "hotel zabir international", "হোটেল জাবির ইন্টারন্যাশনাল"]
+    },
+    {
+      "id": "stay-jashore-2",
+      "districtSlug": "jashore",
+      "name": {
+        "en": "Hotel Orion International & Hasan Intl",
+        "bn": "হোটেল ওরিয়ন ইন্টারন্যাশনাল"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Gari Khana / RN Rd",
+        "bn": "গাড়িখানা রোড"
+      },
+      "address": {
+        "en": "Gari Khana Road, Jashore Sadar",
+        "bn": "গাড়িখানা রোড, যশোর"
+      },
+      "amenities": ["ac", "wifi", "restaurant"],
+      "priceBandBdt": {
+        "min": 2200,
+        "max": 5200
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "jashore",
+        "hotel orion international & hasan intl",
+        "হোটেল ওরিয়ন ইন্টারন্যাশনাল"
+      ]
+    },
+    {
+      "id": "stay-jashore-3",
+      "districtSlug": "jashore",
+      "name": {
+        "en": "Jashore IT Park / Hotel City Plaza Budget",
+        "bn": "হোটেল সিটি প্লাজা ও সদর আবাসিক"
+      },
+      "tier": "budget",
+      "area": {
+        "en": "Monihar / Station Rd",
+        "bn": "মনিহার মোড়"
+      },
+      "address": {
+        "en": "Station Road / RN Road, Jashore",
+        "bn": "স্টেশন রোড, যশোর"
+      },
+      "amenities": ["ac", "wifi"],
+      "priceBandBdt": {
+        "min": 1000,
+        "max": 2400
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "jashore",
+        "jashore it park / hotel city plaza budget",
+        "হোটেল সিটি প্লাজা ও সদর আবাসিক"
+      ]
     }
   ],
   "traditions": [
     {
-      "slug": "jashore-living-tradition",
+      "slug": "jashore-tradition-1",
       "districtSlug": "jashore",
       "name": {
-        "en": "Jashore Stitch Nakshi Kantha & Madhu Mela",
-        "bn": "যশোরের স্টিচ নকশীকাঁথা ও মধুমেলা"
+        "en": "Gadkhali Commercial Flower Farming",
+        "bn": "গদখালী বাণিজ্যিক ফুল চাষ ঐতিহ্য"
       },
       "description": {
-        "en": "Signature fine-needle Jashore Stitch embroidery and the annual Sagardari Madhu Mela.",
-        "bn": "দেশবিখ্যাত যশোর স্টিচ নকশীকাঁথা ও সাগরদাঁড়ির বার্ষিক মধুমেলা।"
+        "en": "Pioneered in Paniisara during the 1980s, family flower terraces supply 70% of Bangladesh's Ekushey Feb & Pohela Boishakh blooms.",
+        "bn": "আশির দশকে পানিসারায় শুরু হওয়া ফুল চাষ আজ দেশের বৃহত্তম ফুলের বাজার।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "jashore",
-        "jashore stitch nakshi kantha & madhu mela",
-        "যশোরের স্টিচ নকশীকাঁথা ও মধুমেলা"
+        "gadkhali commercial flower farming",
+        "গদখালী বাণিজ্যিক ফুল চাষ ঐতিহ্য"
+      ]
+    },
+    {
+      "slug": "jashore-tradition-2",
+      "districtSlug": "jashore",
+      "name": {
+        "en": "Gachi Date-Palm Sap Harvesting (Nolen Gur)",
+        "bn": "যশোরের ঐতিহ্যবাহী গাছি ও নলেন গুড়"
+      },
+      "description": {
+        "en": "Artisan tappers ascend date-palm trunks before dawn in Chaugachha & Bagharpara to tap sweet winter sap.",
+        "bn": "চৌগাছা-বাঘারপাড়ার গাছিদের খেজুর গাছ কাটা ও খাঁটি পাটালি গুড় তৈরির শতবর্ষী দক্ষতা।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "jashore",
+        "gachi date-palm sap harvesting (nolen gur)",
+        "যশোরের ঐতিহ্যবাহী গাছি ও নলেন গুড়"
       ]
     }
   ],
   "stories": [
     {
-      "slug": "jashore-short-history",
+      "slug": "jashore-story-1",
       "districtSlug": "jashore",
       "title": {
-        "en": "Kopotakkho's Poet & Bengal's Flower Capital",
-        "bn": "কপোতাক্ষের কবি মধুসূদন ও ফুলের রাজধানী যশোর"
+        "en": "First District Freed on Dec 6, 1971",
+        "bn": "১৯৭১-এর ৬ ডিসেম্বর: প্রথম শত্রুমুক্ত জেলা যশোর"
       },
       "summary": {
-        "en": "Oldest district of Bengal (1781) and birthplace of Bengali blank verse.",
-        "bn": "১৭৮১ সালে গঠিত প্রাচীনতম জেলা ও বাংলা অমিত্রাক্ষর ছন্দের জন্মভূমি।"
+        "en": "Ten days before Victory Day, Mukti Bahini & allied columns raised Bangladesh's flag over Jashore Town.",
+        "bn": "বিজয়ের ১০ দিন আগেই ৬ ডিসেম্বর স্বাধীন বাংলাদেশের প্রথম জেলা হিসেবে মুক্ত হয় যশোর।"
       },
       "body": {
-        "en": "Established in 1781 as one of Bengal's earliest districts, Jashore gave Bengali literature Michael Madhusudan Dutt and today supplies most of Bangladesh's fresh flowers from Gadkhali.",
-        "bn": "১৭৮১ সালে প্রতিষ্ঠিত যশোর জেলা মাইকেল মধুসূদন দত্তের কাব্যসাধনা ও গদখালীর ফুলচাষের জন্য অনন্য।"
+        "en": "Following fierce sector-8 resistance around Chaugachha and Benapole, Jashore's administrative town declared full liberation on December 6, 1971.",
+        "bn": "৮ নম্বর সেক্টরের অকুতোভয় যোদ্ধাদের অভিযানে ৬ ডিসেম্বর যশোর সম্পূর্ণভাবে মুক্ত হয়।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "jashore",
-        "jashore history",
-        "kopotakkho's poet & bengal's flower capital",
-        "কপোতাক্ষের কবি মধুসূদন ও ফুলের রাজধানী যশোর"
+        "history",
+        "first district freed on dec 6, 1971",
+        "১৯৭১-এর ৬ ডিসেম্বর: প্রথম শত্রুমুক্ত জেলা যশোর"
+      ]
+    },
+    {
+      "slug": "jashore-story-2",
+      "districtSlug": "jashore",
+      "title": {
+        "en": "Kopotakkho's Unforgettable Sonnet",
+        "bn": "কপোতাক্ষ নদের তীরে মধুসূদনের অমর সনেট"
+      },
+      "summary": {
+        "en": "'Satata, he nad, tumi poro mor mone' echoes through Sagardari.",
+        "bn": "সুদূর ফ্রান্সের ভার্সাইয়ে বসেও সাগরদাঁড়ির কপোতাক্ষকে ভুলতে পারেননি মহাকবি।"
+      },
+      "body": {
+        "en": "Born in Sagardari beside the winding Kopotakkho River in 1824, Michael Madhusudan Dutt ushered blank verse and modern drama into Bengali letters.",
+        "bn": "১৮২৪ সালে সাগরদাঁড়িতে জন্ম নেওয়া মধুসূদন বাংলা সনেট ও অমিত্রাক্ষর ছন্দের জনক।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "jashore",
+        "history",
+        "kopotakkho's unforgettable sonnet",
+        "কপোতাক্ষ নদের তীরে মধুসূদনের অমর সনেট"
       ]
     }
   ],
   "events": [
     {
-      "slug": "jashore-annual-festival",
+      "slug": "jashore-event-1",
       "districtSlug": "jashore",
       "name": {
-        "en": "Sagardari Madhu Mela",
-        "bn": "সাগরদাঁড়ির মধুমেলা"
+        "en": "Madhumela (Jan) & Gadkhali Flower Season",
+        "bn": "সাগরদাঁড়ি মধুমেলা ও গদখালী বসন্ত উৎসব"
       },
       "description": {
-        "en": "Week-long January literary fair honoring Michael Madhusudan Dutt along the Kopotakkho River.",
-        "bn": "মহাকবি মাইকেল মধুসূদন দত্তের জন্মবার্ষিকী উপলক্ষে কপোতাক্ষ তীরে সপ্তাহব্যাপী মধুমেলা।"
+        "en": "Seven-day cultural literary fair celebrating Michael's Jan 25 birth anniversary alongside Feb flower fairs.",
+        "bn": "২৫ জানুয়ারি মধুসূদনের জন্মবার্ষিকী উপলক্ষে সাগরদাঁড়িতে সপ্তাহব্যাপী ঐতিহ্যবাহী মধুমেলা।"
       },
-      "months": [1],
-      "banglaCalendarNote": {
-        "en": "Magh",
-        "bn": "মাঘ"
-      },
+      "months": [1, 2],
       "location": {
-        "en": "Sagardari, Keshabpur",
-        "bn": "সাগরদাঁড়ি, কেশবপুর"
+        "en": "Sagardari & Gadkhali",
+        "bn": "সাগরদাঁড়ি ও গদখালী"
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["jashore", "festival", "mela", "jashore"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "jashore",
+        "festival",
+        "madhumela (jan) & gadkhali flower season",
+        "সাগরদাঁড়ি মধুমেলা ও গদখালী বসন্ত উৎসব"
+      ]
     }
   ],
   "itineraries": [
     {
-      "slug": "jashore-weekend-itinerary",
+      "slug": "jashore-itinerary-1",
       "districtSlug": "jashore",
       "title": {
-        "en": "2-Day Jashore Explorer Plan",
-        "bn": "যশোর ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+        "en": "Gadkhali Flower Valley, Sagardari & Jamtola Sweets Day/Weekend",
+        "bn": "গদখালী ফুল, সাগরদাঁড়ি মধুপল্লী ও জামতলার রসগোল্লা ভ্রমণ"
       },
-      "durationDays": 2,
+      "durationDays": 1,
       "summary": {
-        "en": "A balanced two-day route from Dhaka covering Sagardari (Michael Madhusudan Dutt's Home), signature local dishes, and cultural landmarks.",
-        "bn": "ঢাকা থেকে যাতায়াতসহ সাগরদাঁড়ি (মাইকেল মধুসূদন দত্তের বাড়ি), স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+        "en": "Dawn Gadkhali flower garden -> Jamtola Sadek Golla tasting -> afternoon Sagardari Kopotakkho manor.",
+        "bn": "সকালে গদখালী ফুলের বাগান -> জামতলার রসগোল্লা -> বিকালে সাগরদাঁড়ি মধুপল্লী ও চাঁচড়া।"
       },
       "days": [
         {
           "dayNumber": 1,
           "title": {
-            "en": "Arrival & Sagardari (Michael Madhusudan Dutt's Home)",
-            "bn": "আগমন ও সাগরদাঁড়ি (মাইকেল মধুসূদন দত্তের বাড়ি)"
+            "en": "Flowers, Sweets & Kopotakkho Heritage",
+            "bn": "গদখালী, জামতলা ও সাগরদাঁড়ি"
           },
-          "placeSlugs": ["sagardari-madhusudan-dutt-home"],
+          "placeSlugs": [
+            "gadkhali-flower-valley",
+            "jashore-collectorate-and-benapole",
+            "chanchra-shiva-temple",
+            "sagardari-madhusudan-dutt-complex",
+            "bharat-bhayna-and-keshabpur-hanuman"
+          ],
           "summary": {
-            "en": "Arrive from Dhaka, check into your local stay, explore Sagardari (Michael Madhusudan Dutt's Home), and enjoy Jamtola Sada Chomchom & Jashore Nolen Gur for dinner.",
-            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে সাগরদাঁড়ি (মাইকেল মধুসূদন দত্তের বাড়ি) ঘুরে দেখুন এবং রাতে জামতলার সাদেক গোল্লা ও যশোরের নলেন গুড় উপভোগ করুন।"
-          }
-        },
-        {
-          "dayNumber": 2,
-          "title": {
-            "en": "Gadkhali Flower Gardens & Eleven-Shiva Temple & Return to Dhaka",
-            "bn": "গদখালী ফুলের রাজ্য ও এগারো শিবমন্দির ও ঢাকায় ফেরা"
-          },
-          "placeSlugs": ["goddakhali-flower-fields-chachra"],
-          "summary": {
-            "en": "Morning visit to Gadkhali Flower Gardens & Eleven-Shiva Temple, pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
-            "bn": "সকালে গদখালী ফুলের রাজ্য ও এগারো শিবমন্দির ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+            "en": "Flowers, Sweets & Kopotakkho Heritage",
+            "bn": "গদখালী, জামতলা ও সাগরদাঁড়ি"
           }
         }
       ],
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["jashore", "itinerary", "2 day plan", "jashore"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "jashore",
+        "itinerary",
+        "gadkhali flower valley, sagardari & jamtola sweets day/weekend",
+        "গদখালী ফুল, সাগরদাঁড়ি মধুপল্লী ও জামতলার রসগোল্লা ভ্রমণ"
+      ]
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest-jashore-1",
+      "districtSlug": "jashore",
+      "name": {
+        "en": "Sadek Mistanna Bhandar (Jamtola Original)",
+        "bn": "সাদেক মিষ্টান্ন ভাণ্ডার (জামতলা)"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "Jamtola, Sharsha",
+        "bn": "জামতলা, শার্শা"
+      },
+      "address": {
+        "en": "Navaron–Satkhira Highway, Jamtola, Jashore",
+        "bn": "নাভারণ–সাতক্ষীরা রোড, জামতলা"
+      },
+      "signatureDishes": [
+        {
+          "en": "Authentic Sadek Golla & Khira",
+          "bn": "আসল সাদেক গোল্লা (রসগোল্লা)"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 100,
+        "max": 300
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "jashore",
+        "sadek mistanna bhandar (jamtola original)",
+        "সাদেক মিষ্টান্ন ভাণ্ডার (জামতলা)"
+      ]
+    },
+    {
+      "id": "rest-jashore-2",
+      "districtSlug": "jashore",
+      "name": {
+        "en": "Johnny Hotel & Daratana Kitchen",
+        "bn": "জনি হোটেল (দড়াটানা)"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Daratana",
+        "bn": "দড়াটানা"
+      },
+      "address": {
+        "en": "Daratana Zero Point, Jashore Sadar",
+        "bn": "দড়াটানা মোড়, যশোর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Chui Jhal Mutton, Roast & Fish Curry",
+          "bn": "চুইঝাল খাসি ও বাংলা খাবার"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 220,
+        "max": 480
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["jashore", "johnny hotel & daratana kitchen", "জনি হোটেল (দড়াটানা)"]
+    },
+    {
+      "id": "rest-jashore-3",
+      "districtSlug": "jashore",
+      "name": {
+        "en": "Cafe Jashore & Zabir Dining",
+        "bn": "জাবির ডাইনিং ও ক্যাফে যশোর"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Chitra Mor / RN Road",
+        "bn": "চিত্রা মোড়"
+      },
+      "address": {
+        "en": "1231 M.K. Road / RN Road, Jashore",
+        "bn": "চিত্রা মোড়, এমকে রোড"
+      },
+      "signatureDishes": [
+        {
+          "en": "Kacchi, Mughlai Platter & Buffet",
+          "bn": "কাচ্চি ও মুঘলাই প্ল্যাটার"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 450,
+        "max": 1100
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["jashore", "cafe jashore & zabir dining", "জাবির ডাইনিং ও ক্যাফে যশোর"]
+    },
+    {
+      "id": "rest-jashore-4",
+      "districtSlug": "jashore",
+      "name": {
+        "en": "Monihara / Food Court Jashore",
+        "bn": "ফুড ভিলেজ যশোর"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Monihar Circle",
+        "bn": "মনিহার মোড়"
+      },
+      "address": {
+        "en": "Monihar Bus Terminal Approach, Jashore",
+        "bn": "মনিহার মোড়, যশোর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Quick Bengali Thali & Kababs",
+          "bn": "বাঙালি থালি ও কাবাব"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 200,
+        "max": 450
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["jashore", "monihara / food court jashore", "ফুড ভিলেজ যশোর"]
+    },
+    {
+      "id": "rest-jashore-5",
+      "districtSlug": "jashore",
+      "name": {
+        "en": "Ghosh Mistanna & Gur House",
+        "bn": "ঘোষ মিষ্টান্ন ভাণ্ডার"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "Boro Bazar",
+        "bn": "বড় বাজার"
+      },
+      "address": {
+        "en": "Boro Bazar Chowrasta, Jashore",
+        "bn": "বড় বাজার, যশোর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Nolen Gur Sandesh & Curd",
+          "bn": "নলেন গুড়ের সন্দেশ ও দই"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 100,
+        "max": 280
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["jashore", "ghosh mistanna & gur house", "ঘোষ মিষ্টান্ন ভাণ্ডার"]
+    }
+  ],
+  "heritages": [
+    {
+      "slug": "jashore-heritage-1",
+      "districtSlug": "jashore",
+      "name": {
+        "en": "Sagardari Poet Estate & Chanchra Temple",
+        "bn": "সাগরদাঁড়ি মধুপল্লী ও চাঁচড়া শিবমন্দির"
+      },
+      "heritageType": "architectural",
+      "summary": {
+        "en": "18th–19th century terracotta temple spire alongside Michael Madhusudan Dutt's museum manor.",
+        "bn": "১৬৯৬ সালের চাঁচড়া মন্দির এবং মহাকবি মাইকেল মধুসূদন দত্তের স্মৃতিস্তম্ভ।"
+      },
+      "period": {
+        "en": "1696–1873 CE",
+        "bn": "১৬৯৬–১৮৭৩"
+      },
+      "unescoFlag": false,
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "jashore",
+        "sagardari poet estate & chanchra temple",
+        "সাগরদাঁড়ি মধুপল্লী ও চাঁচড়া শিবমন্দির"
+      ]
     }
   ]
 }

@@ -8,21 +8,13 @@
     "division": "khulna",
     "tier": "preview",
     "tagline": {
-      "en": "Quiet agricultural district between Nabaganga and Gorai known for Raja Sitaram ruins",
-      "bn": "নবগঙ্গা ও গড়াই তীরের শান্ত জনপদ ও রাজা সীতারামের ঐতিহাসিক স্থাপনা"
+      "en": "Raja Sitaram Roy's 17th-c Muhammadpur fort, Nabaganga banks & Grand Katyayani Puja",
+      "bn": "রাজা সীতারাম রায়ের মহম্মদপুর দুর্গ-প্রাসাদ, নবগঙ্গা নদী ও ঐতিহ্যবাহী কাত্যায়নী পূজার মাগুরা"
     },
     "knownFor": [
       {
-        "en": "Raja Sitaram Ray's Palace",
-        "bn": "রাজা সীতারাম রায়ের বাড়ি"
-      },
-      {
-        "en": "Katyayani Puja autumn fair",
-        "bn": "কাত্যায়নী পূজা উৎসব"
-      },
-      {
-        "en": "Nabaganga riverbanks",
-        "bn": "নবগঙ্গা নদী"
+        "en": "Raja Sitaram Roy Palace (Muhammadpur), Grand Katyayani Puja, Nabaganga River & Channa Sandesh",
+        "bn": "রাজা সীতারাম রায়ের রাজবাড়ি, মহা ধুমধামের কাত্যায়নী পূজা, নবগঙ্গা ও ছানা সন্দেশ"
       }
     ],
     "distanceFromDhakaKm": 156,
@@ -33,8 +25,8 @@
     "heroMedia": {
       "url": "/images/photos/magura-hero.webp",
       "alt": {
-        "en": "Editorial vector vista representing Magura district in khulna division",
-        "bn": "খুলনা বিভাগের মাগুরা জেলার দৃশ্যপট"
+        "en": "Scenic landmark and cultural heritage of Magura District",
+        "bn": "মাগুরা জেলার ঐতিহাসিক ও প্রাকৃতিক দৃশ্যপট"
       },
       "credit": "মোঃ সাকিবুল হাসান (Wikimedia Commons)",
       "license": "cc0",
@@ -44,73 +36,163 @@
     },
     "bestMonths": [10, 11, 12, 1, 2],
     "nearbyDistrictSlugs": ["jhenaidah", "faridpur", "narail", "jashore"],
-    "updatedAt": "2026-12-15",
-    "searchAliases": ["magura", "মাগুরা", "sitaram"]
+    "updatedAt": "2026-12-27",
+    "searchAliases": ["magura", "মাগুরা", "sitaram"],
+    "introStory": {
+      "en": "Crossroads linking Dhaka via Padma Bridge and Faridpur straight toward Jashore and Khulna, Magura shelters 17th-century ruler Raja Sitaram Roy's moated citadel in Muhammadpur alongside autumn's dazzling nationwide-famous Katyayani Puja pavilions.",
+      "bn": "পদ্মা সেতু ও ফরিদপুরের পরই দক্ষিণ-পশ্চিমের প্রবেশদ্বার মাগুরা—মহম্মদপুরে ১৭শ শতকের স্বাধীন নৃপতি রাজা সীতারাম রায়ের দুর্গ-প্রাসাদ এবং শরতে দেশের বৃহত্তম কাত্যায়নী পূজা উৎসবের জন্য সুপরিচিত।"
+    },
+    "climateSummary": {
+      "en": "Oct–Nov erupts with Katyayani illuminations; Nov–Feb ideal dry weather for Muhammadpur forts.",
+      "bn": "অক্টোবর–নভেম্বরে আলোকিত কাত্যায়নী পূজা; নভেম্বর–ফেব্রুয়ারি মহম্মদপুর প্রাসাদ ভ্রমণের শ্রেষ্ঠ সময়।"
+    },
+    "upazilas": [
+      {
+        "en": "Magura Sadar",
+        "bn": "Magura Sadar"
+      },
+      {
+        "en": "Mohammadpur",
+        "bn": "Mohammadpur"
+      },
+      {
+        "en": "Shalikha",
+        "bn": "Shalikha"
+      },
+      {
+        "en": "Sreepur",
+        "bn": "Sreepur"
+      }
+    ],
+    "localTransportGuide": {
+      "en": "From Vayna Mor or Dhaka Road Stand, local buses & CNGs run southeast 40 min across Nabaganga bridges to Muhammadpur (BDT 60) where Raja Sitaram Palace, Dashabhuja Temple, and Ramsagar Dighi sit together cleanly.",
+      "bn": "ভায়না মোড় বা ঢাকা রোড থেকে বাস/সিএনজিতে ৪০ মিনিটে মহম্মদপুর বাজারে নেমে রাজা সীতারামের রাজবাড়ি, দশভুজা মন্দির ও রামসাগর দেখা যায়।"
+    },
+    "dailyBudgetBdt": {
+      "budget": {
+        "min": 770,
+        "max": 1100
+      },
+      "mid": {
+        "min": 1920,
+        "max": 3120
+      },
+      "luxury": {
+        "min": 3825,
+        "max": 7200
+      }
+    },
+    "emergencyContacts": {
+      "touristPolice": "01320-162999 / 999",
+      "districtHospital": "Magura 250 Bed General Hospital (0488-62411)",
+      "fireService": "16163 / 999"
+    },
+    "foreignVisitorInfo": {
+      "permitRequired": false,
+      "atmAndCashNote": {
+        "en": "ATMs operate in Magura Sadar; carry BDT cash for local rickshaws, boats, and village eateries.",
+        "bn": "মাগুরা সদরে এটিএম সুবিধা রয়েছে; স্থানীয় রিকশা, নৌকা ও বাজারের জন্য নগদ টাকা রাখুন।"
+      },
+      "networkCoverage": {
+        "en": "Reliable 4G mobile coverage across Magura Sadar and main tourist highways.",
+        "bn": "মাগুরা সদর ও প্রধান সড়কে ভালো ৪জি নেটওয়ার্ক পাওয়া যায়।"
+      },
+      "etiquetteAndSafety": {
+        "en": "Smooth 3-hour highway drive from Dhaka across the Padma Bridge; zero restrictions or fees at heritage ruins.",
+        "bn": "পদ্মা সেতু হয়ে মাত্র ৩ ঘণ্টার যাত্রা; ঐতিহাসিক স্থাপনাগুলোতে প্রবেশ বিনামূল্যে।"
+      },
+      "touristPoliceContact": "01320-162999 / 999"
+    },
+    "directoryTags": ["heritage", "nature", "day-trip", "food"]
   },
   "places": [
     {
       "slug": "raja-sitaram-roy-palace",
       "districtSlug": "magura",
       "name": {
-        "en": "Raja Sitaram Roy's Palace (Muhammadpur)",
-        "bn": "রাজা সীতারাম রায়ের প্রাসাদ (মহম্মদপুর)"
+        "en": "Raja Sitaram Roy Fort & Dashabhuja Complex",
+        "bn": "রাজা সীতারাম রায়ের প্রাসাদ ও দশভুজা মন্দির"
       },
       "category": "heritage",
       "coordinates": {
-        "lat": 23.4873,
-        "lng": 89.4199
+        "lat": 23.4002,
+        "lng": 89.6052
+      },
+      "upazila": {
+        "en": "Mohammadpur",
+        "bn": "Mohammadpur"
+      },
+      "howToReachFromSadar": {
+        "en": "28 km southeast via Magura–Mohammadpur highway (40 min CNG/bus).",
+        "bn": "মাগুরা থেকে মহম্মদপুর সড়কে ৪০ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 75,
+        "max": 120
       },
       "story": {
-        "en": "17th-century fortified palace complex, Dolmancha, and brick temples built by Raja Sitaram Roy in Muhammadpur.",
-        "bn": "মহম্মদপুরে ১৭শ শতকের রাজা সীতারাম রায়ের দুর্গ-প্রাসাদ, দোলমঞ্চ ও দশভুজা মন্দির।"
+        "en": "Built in 1690s by independent Bengal chieftain Sitaram Roy — encompassing brick Kachari arches, three sacred domes, Dashabhuja shrine, and moated Ram Sagar & Krishna Sagar tanks.",
+        "bn": "১৬৯০-এর দশকে বীর নৃপতি সীতারাম রায়ের নির্মিত দুর্গ-কাছারি, দশভুজা মন্দির ও বিশাল রামসাগর-কৃষ্ণসাগর দীঘি।"
       },
       "openingHours": {
-        "en": "08:00–17:00",
-        "bn": "সকাল ৮:০০–বিকাল ৫:০০"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
       "bestMonths": [10, 11, 12, 1, 2],
       "unescoFlag": false,
       "media": [
         {
-          "url": "/images/photos/magura-hero.webp",
+          "url": "/images/photos/puthia-temple-complex.webp",
           "alt": {
-            "en": "Raja Sitaram Roy's Palace (Muhammadpur)",
-            "bn": "রাজা সীতারাম রায়ের প্রাসাদ (মহম্মদপুর)"
+            "en": "Raja Sitaram Roy Fort & Dashabhuja Complex",
+            "bn": "রাজা সীতারাম রায়ের প্রাসাদ ও দশভুজা মন্দির"
           },
-          "credit": "মোঃ সাকিবুল হাসান (Wikimedia Commons)",
-          "license": "cc0",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gorai_Bridge_34.jpg",
+          "credit": "Tanweer Morshed (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shiva_temple_at_Puthia,_Rajshahi.JPG",
           "width": 1280,
           "height": 720
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "magura",
         "raja sitaram roy palace",
-        "raja sitaram roy's palace (muhammadpur)",
-        "রাজা সীতারাম রায়ের প্রাসাদ (মহম্মদপুর)"
+        "raja sitaram roy fort & dashabhuja complex",
+        "রাজা সীতারাম রায়ের প্রাসাদ ও দশভুজা মন্দির"
       ]
     },
     {
-      "slug": "nobogonga-riverfront-kazi-kader",
+      "slug": "shatrujitpur-pir-mokarram-dargah",
       "districtSlug": "magura",
       "name": {
-        "en": "Nabaganga Riverfront & Siddheshwari Math",
-        "bn": "নবগঙ্গা নদীর তীর ও সিদ্ধেশ্বরী মঠ"
+        "en": "Shatrujitpur Dargah & Navaganga Park",
+        "bn": "নবগঙ্গা নদীতীর ও শত্রুজিৎপুর ঐতিহ্য"
       },
       "category": "nature",
       "coordinates": {
-        "lat": 23.5013,
-        "lng": 89.4339
+        "lat": 23.4892,
+        "lng": 89.4252
+      },
+      "upazila": {
+        "en": "Magura Sadar",
+        "bn": "Magura Sadar"
+      },
+      "howToReachFromSadar": {
+        "en": "5 min rickshaw from Chourangi Mor along Nabaganga bank.",
+        "bn": "চৌরঙ্গী মোড় থেকে নবগঙ্গার পাড়ে রিকশায় ৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 45,
+        "max": 75
       },
       "story": {
-        "en": "Quiet riverside ghats on the Nabaganga and the historic Siddheshwari temple spire in Atharakhada.",
-        "bn": "নবগঙ্গা নদীর শান্ত ঘাট ও আঠারোখাদার প্রাচীন সিদ্ধেশ্বরী মঠ।"
+        "en": "Calm green river promenade along the winding Nabaganga River anchoring Magura Sadar's central banyan bazaar & festival avenues.",
+        "bn": "মাগুরা শহরের বুক চিরে বয়ে চলা নবগঙ্গা নদীর সবুজ পাড় ও শত্রুজিৎপুরের প্রাচীন নিদর্শন।"
       },
       "openingHours": {
-        "en": "Open all day",
-        "bn": "সারা দিন খোলা"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
       "bestMonths": [10, 11, 12, 1, 2],
       "unescoFlag": false,
@@ -118,351 +200,931 @@
         {
           "url": "/images/photos/magura-hero.webp",
           "alt": {
-            "en": "Nabaganga Riverfront & Siddheshwari Math",
-            "bn": "নবগঙ্গা নদীর তীর ও সিদ্ধেশ্বরী মঠ"
+            "en": "Shatrujitpur Dargah & Navaganga Park",
+            "bn": "নবগঙ্গা নদীতীর ও শত্রুজিৎপুর ঐতিহ্য"
           },
-          "credit": "মোঃ সাকিবুল হাসান (Wikimedia Commons)",
-          "license": "cc0",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gorai_Bridge_34.jpg",
-          "width": 1280,
-          "height": 720
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "magura",
-        "nobogonga riverfront kazi kader",
-        "nabaganga riverfront & siddheshwari math",
-        "নবগঙ্গা নদীর তীর ও সিদ্ধেশ্বরী মঠ"
+        "shatrujitpur pir mokarram dargah",
+        "shatrujitpur dargah & navaganga park",
+        "নবগঙ্গা নদীতীর ও শত্রুজিৎপুর ঐতিহ্য"
+      ]
+    },
+    {
+      "slug": "sreepur-zamindar-bari-kumar",
+      "districtSlug": "magura",
+      "name": {
+        "en": "Sreepur Zamindar Estate & Gorai-Kumar Bend",
+        "bn": "শ্রীপুর জমিদার বাড়ি ও গড়াই-কুমার পাড়"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 23.6005,
+        "lng": 89.3885
+      },
+      "upazila": {
+        "en": "Sreepur",
+        "bn": "Sreepur"
+      },
+      "howToReachFromSadar": {
+        "en": "25 min north via Sreepur Bazar road.",
+        "bn": "মাগুরা সদর থেকে উত্তরে শ্রীপুর বাজারে ২৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 45,
+        "max": 70
+      },
+      "story": {
+        "en": "19th-century brick zamindari archways and rural temples overlooking the peaceful Kumar river loop.",
+        "bn": "১৯শ শতকের জমিদার বাড়ির ভগ্নাবশেষ ও কুমার নদের নির্মল পরিবেশ।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/haripur-zamindar-bari.webp",
+          "alt": {
+            "en": "Sreepur Zamindar Estate & Gorai-Kumar Bend",
+            "bn": "শ্রীপুর জমিদার বাড়ি ও গড়াই-কুমার পাড়"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "magura",
+        "sreepur zamindar bari kumar",
+        "sreepur zamindar estate & gorai-kumar bend",
+        "শ্রীপুর জমিদার বাড়ি ও গড়াই-কুমার পাড়"
+      ]
+    },
+    {
+      "slug": "shalikha-kobi-kader-heritage",
+      "districtSlug": "magura",
+      "name": {
+        "en": "Shalikha Chitra River & Siddheshwari Temple",
+        "bn": "শালিখা চিত্রা নদ ও সিদ্ধেশ্বরী মঠ"
+      },
+      "category": "religious",
+      "coordinates": {
+        "lat": 23.3412,
+        "lng": 89.3652
+      },
+      "upazila": {
+        "en": "Shalikha (Atopara)",
+        "bn": "Shalikha (Atopara)"
+      },
+      "howToReachFromSadar": {
+        "en": "25 min south along Jashore Highway to Arpara / Shalikha.",
+        "bn": "মাগুরা–যশোর মহাসড়কে ২৫ মিনিটে আড়পাড়া-শালিখা।"
+      },
+      "recommendedDurationMin": {
+        "min": 45,
+        "max": 70
+      },
+      "story": {
+        "en": "Historic 19th-century Siddheshwari brick shrine standing calmly beside lush Chitra waters.",
+        "bn": "চিত্রা নদের তীরে ঐতিহাসিক সিদ্ধেশ্বরী মঠ ও সবুজ গ্রামীণ জনপদ।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/chanchra-shiva-temple-jashore.webp",
+          "alt": {
+            "en": "Shalikha Chitra River & Siddheshwari Temple",
+            "bn": "শালিখা চিত্রা নদ ও সিদ্ধেশ্বরী মঠ"
+          },
+          "credit": "MSK BADHAN (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%9A%E0%A6%BE%E0%A6%81%E0%A6%9A%E0%A6%A1%E0%A6%BC%E0%A6%BE_%E0%A6%B6%E0%A6%BF%E0%A6%AC_%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%B0_(%E0%A7%A8).jpg",
+          "width": 1080,
+          "height": 1569
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "magura",
+        "shalikha kobi kader heritage",
+        "shalikha chitra river & siddheshwari temple",
+        "শালিখা চিত্রা নদ ও সিদ্ধেশ্বরী মঠ"
+      ]
+    },
+    {
+      "slug": "chhana-bagan-and-katyayani-temple",
+      "districtSlug": "magura",
+      "name": {
+        "en": "Chhanar Bot-tola & Katyayani Cultural Quarter",
+        "bn": "ছানার বটতলা ও কাত্যায়নী উৎসব অঞ্চল"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 23.4852,
+        "lng": 89.4192
+      },
+      "upazila": {
+        "en": "Magura Sadar",
+        "bn": "Magura Sadar"
+      },
+      "howToReachFromSadar": {
+        "en": "Heart of Magura Sadar around Jamrul Tola & Chourangi Mor.",
+        "bn": "মাগুরা শহরের জামরুলতলা ও চৌরঙ্গী মোড় সংলগ্ন।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 110
+      },
+      "story": {
+        "en": "Central cultural street transformed every Kartik–Agrahayan month into towering multi-story glowing Katyayani Puja pandals welcoming half a million visitors.",
+        "bn": "শরতে দুর্গাপূজার এক মাস পর কার্তিকে আলোর ঝলকানিতে সেজে ওঠা ঐতিহ্যবাহী কাত্যায়নী পূজা অঞ্চল।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/magura-hero.webp",
+          "alt": {
+            "en": "Chhanar Bot-tola & Katyayani Cultural Quarter",
+            "bn": "ছানার বটতলা ও কাত্যায়নী উৎসব অঞ্চল"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "magura",
+        "chhana bagan and katyayani temple",
+        "chhanar bot-tola & katyayani cultural quarter",
+        "ছানার বটতলা ও কাত্যায়নী উৎসব অঞ্চল"
       ]
     }
   ],
   "foods": [
     {
-      "slug": "magura-nabaganga-chhena-pitha",
+      "slug": "magura-chhanar-sandesh",
       "districtSlug": "magura",
       "name": {
-        "en": "Magura Rosmalai & Nabaganga River Fish",
-        "bn": "মাগুরার রসমালাই ও নবগঙ্গার মাছ"
+        "en": "Magura Khirsha & Fresh Chhana Sandesh",
+        "bn": "মাগুরার খাঁটি ছানার সন্দেশ ও ক্ষীরসা"
       },
       "description": {
-        "en": "Thick milk-cream rosmalai and seasonal hilsa-ruhi fish dishes in Dhaka Road eateries.",
-        "bn": "মাগুরা শহরের খাঁটি দুধের রসমালাই ও নবগঙ্গা নদীর তাজা মাছ।"
+        "en": "Rich soft cottage cheese sweets crafted daily in Chourangi Mor & Natun Bazar kitchens.",
+        "bn": "নতুন বাজার ও চৌরঙ্গীর খাঁটি দুধের নরম ছানা সন্দেশ ও ক্ষীর।"
       },
       "priceRangeBdt": {
-        "min": 150,
-        "max": 380
+        "min": 140,
+        "max": 350
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Magura Heritage Kitchen",
-            "bn": "মাগুরা ঐতিহ্যবাহী খাবার"
+            "en": "Chhanar Bot-tola / Ghosh Sweets",
+            "bn": "ঘোষ মিষ্টান্ন ও ছানার বটতলা"
           },
           "area": {
-            "en": "Vaina More & Chourangi",
-            "bn": "ভায়না মোড় ও চৌরঙ্গী"
+            "en": "Chourangi Mor",
+            "bn": "চৌরঙ্গী"
           }
         }
       ],
       "media": {
         "url": "/images/photos/cumilla-rasmalai.webp",
         "alt": {
-          "en": "Magura Rosmalai & Nabaganga River Fish",
-          "bn": "মাগুরার রসমালাই ও নবগঙ্গার মাছ"
+          "en": "Magura Khirsha & Fresh Chhana Sandesh",
+          "bn": "মাগুরার খাঁটি ছানার সন্দেশ ও ক্ষীরসা"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "magura",
-        "magura nabaganga chhena pitha",
-        "magura rosmalai & nabaganga river fish",
-        "মাগুরার রসমালাই ও নবগঙ্গার মাছ"
+        "magura chhanar sandesh",
+        "magura khirsha & fresh chhana sandesh",
+        "মাগুরার খাঁটি ছানার সন্দেশ ও ক্ষীরসা"
       ]
     },
     {
-      "slug": "magura-signature-specialty",
+      "slug": "magura-modhumati-ilish-boal",
       "districtSlug": "magura",
       "name": {
-        "en": "Chui Jhal Beef & Golda Chingri",
-        "bn": "চুইঝাল গরুর মাংস ও গলদা চিংড়ি"
+        "en": "Madhumati-Nabaganga Fresh Boal & Rui Meal",
+        "bn": "মধুমতী-নবগঙ্গার তাজা বোয়াল ও রুই মাছ ভাত"
       },
       "description": {
-        "en": "Southwestern specialty spiced with aromatic piper chaba stems (chui jhal) and creamy prawn curry.",
-        "bn": "দক্ষিণ-পশ্চিমাঞ্চলের বিখ্যাত চুইঝাল গরুর মাংস ও নারিকেল দুধে গলদা চিংড়ি।"
+        "en": "River catfish and country chicken spiced mild with mustard oil along Vayna Mor traveler kitchens.",
+        "bn": "মধুমতী ও নবগঙ্গার তাজা মাছ ভুনা ও ভায়না মোড়ের বাঙালি খাবার।"
       },
       "priceRangeBdt": {
-        "min": 260,
-        "max": 650
+        "min": 200,
+        "max": 420
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Magura Central Bazaar & Heritage Hotels",
-            "bn": "মাগুরা কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+            "en": "Vayna Highway Hotels",
+            "bn": "ভায়না মোড় হোটেল"
           },
           "area": {
-            "en": "Magura Sadar",
-            "bn": "মাগুরা সদর"
+            "en": "Vayna Mor",
+            "bn": "ভায়না মোড়"
           }
         }
       ],
       "media": {
-        "url": "/images/photos/golda-chingri-malai.webp",
+        "url": "/images/photos/bangladesh-hilsa-ilish.webp",
         "alt": {
-          "en": "Chui Jhal Beef & Golda Chingri",
-          "bn": "চুইঝাল গরুর মাংস ও গলদা চিংড়ি"
+          "en": "Madhumati-Nabaganga Fresh Boal & Rui Meal",
+          "bn": "মধুমতী-নবগঙ্গার তাজা বোয়াল ও রুই মাছ ভাত"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["magura", "chui jhal beef & golda chingri", "চুইঝাল গরুর মাংস ও গলদা চিংড়ি"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "magura",
+        "magura modhumati ilish boal",
+        "madhumati-nabaganga fresh boal & rui meal",
+        "মধুমতী-নবগঙ্গার তাজা বোয়াল ও রুই মাছ ভাত"
+      ]
+    },
+    {
+      "slug": "magura-kalojam-malai",
+      "districtSlug": "magura",
+      "name": {
+        "en": "Mohammadpur Kheer Doi & Winter Pitha",
+        "bn": "মহম্মদপুরের ক্ষীর দই ও গুড়ের পিঠা"
+      },
+      "description": {
+        "en": "Creamy slow-reduced clay curd paired with warm date-palm molasses winter sweets.",
+        "bn": "মহম্মদপুরের ঘন দই ও খেজুর গুড়ের সন্দেশ।"
+      },
+      "priceRangeBdt": {
+        "min": 90,
+        "max": 220
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Mohammadpur Bazar Stalls",
+            "bn": "মহম্মদপুর বাজার"
+          },
+          "area": {
+            "en": "Mohammadpur",
+            "bn": "মহম্মদপুর"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/bogurar-doi-gi.webp",
+        "alt": {
+          "en": "Mohammadpur Kheer Doi & Winter Pitha",
+          "bn": "মহম্মদপুরের ক্ষীর দই ও গুড়ের পিঠা"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "magura",
+        "magura kalojam malai",
+        "mohammadpur kheer doi & winter pitha",
+        "মহম্মদপুরের ক্ষীর দই ও গুড়ের পিঠা"
+      ]
     }
   ],
   "products": [],
   "routes": [
     {
-      "id": "dhaka-magura-bus",
+      "id": "dhaka-magura-bus-1",
       "districtSlug": "magura",
       "origin": "dhaka",
       "summaryMode": "bus",
       "easiestBadge": true,
-      "totalDistanceKm": 156,
+      "totalDistanceKm": 152,
       "totalDurationMin": {
-        "min": 179,
-        "max": 241
+        "min": 185,
+        "max": 213
       },
       "totalFareBdt": {
         "min": 450,
-        "max": 750
+        "max": 950
       },
-      "tips": {
-        "en": "Padma Bridge coaches via Faridpur reach Magura in ~3.5 hours.",
-        "bn": "পদ্মা সেতু দিয়ে ফরিদপুর হয়ে সাড়ে ৩ ঘণ্টায় মাগুরা যাওয়া যায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Non-AC Coach (Hanif / Purbasha / Sohag via Padma Bridge)",
+            "bn": "নন-এসি কোচ (পদ্মা সেতু)"
+          },
+          "fareBdt": {
+            "min": 480,
+            "max": 480
+          }
+        },
+        {
+          "className": {
+            "en": "AC Coach (Sohag / Eagle / Hanif)",
+            "bn": "এসি কোচ"
+          },
+          "fareBdt": {
+            "min": 900,
+            "max": 900
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Every 15 min 05:30–23:30 via Padma Bridge–Faridpur–Kamarkhali straight into Vayna Mor (just 3 hrs)",
+        "bn": "গাবতলী ও সায়দাবাদ থেকে পদ্মা সেতু হয়ে মাত্র ৩ ঘণ্টায় মাগুরা ভায়না মোড়"
       },
+      "localLastMile": {
+        "en": "Vayna Mor & Dhaka Road hubs link directly to Chourangi hotels & Mohammadpur buses",
+        "bn": "ভায়না মোড় থেকে শহর ও মহম্মদপুরের সব গাড়ি মেলে"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "bus",
           "fromHub": {
-            "en": "Gabtoli / Sayedabad, Dhaka",
-            "bn": "গাবতলী / সায়েদাবাদ, ঢাকা"
+            "en": "Dhaka (Gabtoli/Sayedabad)",
+            "bn": "ঢাকা (গাবতলী/সায়দাবাদ)"
           },
           "toHub": {
-            "en": "Magura Sadar",
-            "bn": "মাগুরা সদর"
+            "en": "Magura (Vayna Mor)",
+            "bn": "মাগুরা (ভায়না মোড়)"
           },
-          "operators": [],
+          "operators": ["Sohag Paribahan", "Hanif Enterprise", "Eagle Paribahan", "Purbasha"],
           "durationMin": {
-            "min": 179,
-            "max": 241
+            "min": 185,
+            "max": 213
           },
           "fareBdt": {
             "min": 450,
-            "max": 750
-          },
-          "note": {
-            "en": "Padma Bridge coaches via Faridpur reach Magura in ~3.5 hours.",
-            "bn": "পদ্মা সেতু দিয়ে ফরিদপুর হয়ে সাড়ে ৩ ঘণ্টায় মাগুরা যাওয়া যায়।"
+            "max": 950
           }
         }
       ],
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["magura", "dhaka", "bus", "dhaka to magura"]
     },
     {
-      "id": "dhaka-magura-train-alt",
+      "id": "dhaka-magura-train-2",
       "districtSlug": "magura",
       "origin": "dhaka",
       "summaryMode": "train",
       "easiestBadge": false,
-      "totalDistanceKm": 156,
+      "totalDistanceKm": 178,
       "totalDurationMin": {
-        "min": 168,
-        "max": 224
+        "min": 215,
+        "max": 247
       },
       "totalFareBdt": {
-        "min": 218,
-        "max": 702
+        "min": 310,
+        "max": 800
       },
-      "tips": {
-        "en": "Intercity rail services connect Kamalapur/Airport stations toward the Magura corridor; verify seat availability on eticket.railway.gov.bd.",
-        "bn": "কমলাপুর ও বিমানবন্দর স্টেশন থেকে এই রুটে আন্তঃনগর ট্রেন চলাচল করে; ভ্রমণের আগে বাংলাদেশ রেলওয়ে ই-টিকিটে আসন যাচাই করুন।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Train to Faridpur / Kashiani + 45m Highway Bus",
+            "bn": "ফরিদপুর বা কাশিয়ানী ট্রেন + বাস"
+          },
+          "fareBdt": {
+            "min": 350,
+            "max": 350
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Take Madhumati / Sundarban / Benapole Express across Padma Bridge to Faridpur/Bhanga/Kashiani -> 45 min highway bus west into Magura",
+        "bn": "পদ্মা সেতু হয়ে ফরিদপুর বা ভাঙ্গা নেমে ৪৫ মিনিটের বাসে মাগুরা"
       },
+      "localLastMile": {
+        "en": "Faridpur–Magura buses run continuously along Asian Highway",
+        "bn": "ফরিদপুর–মাগুরা বাস প্রতি ১০ মিনিটে চলে"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "train",
           "fromHub": {
-            "en": "Kamalapur Railway Station, Dhaka",
-            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+            "en": "Dhaka Kamalapur",
+            "bn": "ঢাকা কমলাপুর"
           },
           "toHub": {
-            "en": "Magura Railway Corridor",
-            "bn": "মাগুরা রেলওয়ে করিডোর"
+            "en": "Faridpur / Bhanga",
+            "bn": "ফরিদপুর / ভাঙ্গা"
           },
-          "operators": [],
+          "operators": ["Madhumati Express", "Benapole Express"],
           "durationMin": {
-            "min": 168,
-            "max": 224
+            "min": 145,
+            "max": 167
           },
           "fareBdt": {
-            "min": 218,
-            "max": 702
+            "min": 250,
+            "max": 650
+          }
+        },
+        {
+          "mode": "bus",
+          "fromHub": {
+            "en": "Faridpur / Bhanga",
+            "bn": "ফরিদপুর"
           },
-          "note": {
-            "en": "Comfortable rail option; take a local CNG from the nearest junction station if required.",
-            "bn": "আরামদায়ক রেল রুট; প্রয়োজনে নিকটবর্তী জংশন স্টেশন থেকে সিএনজিতে সদরে যাওয়া যায়।"
+          "toHub": {
+            "en": "Magura (Vayna Mor)",
+            "bn": "মাগুরা"
+          },
+          "operators": ["Faridpur–Magura Local"],
+          "durationMin": {
+            "min": 70,
+            "max": 81
+          },
+          "fareBdt": {
+            "min": 80,
+            "max": 110
           }
         }
       ],
-      "lastVerified": "2026-12-26",
-      "updatedAt": "2026-12-26",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["magura", "dhaka", "train", "dhaka to magura"]
     }
   ],
   "stays": [
     {
-      "id": "stay-magura-primary",
+      "id": "stay-magura-1",
       "districtSlug": "magura",
       "name": {
-        "en": "Hotel Chhayabithi / Magura Circuit House Area",
-        "bn": "হোটেল ছায়াবীথি, মাগুরা"
+        "en": "Hotel Chhaya Neer International",
+        "bn": "হোটেল ছায়ানীড় ইন্টারন্যাশনাল"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Vayna Mor",
+        "bn": "ভায়না মোড়"
+      },
+      "address": {
+        "en": "Dhaka Road, Vayna Mor, Magura",
+        "bn": "ঢাকা রোড, ভায়না মোড়"
+      },
+      "amenities": ["ac", "wifi", "restaurant", "parking"],
+      "priceBandBdt": {
+        "min": 1600,
+        "max": 3400
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["magura", "hotel chhaya neer international", "হোটেল ছায়ানীড় ইন্টারন্যাশনাল"]
+    },
+    {
+      "id": "stay-magura-2",
+      "districtSlug": "magura",
+      "name": {
+        "en": "Hotel Choity & Magura Residential",
+        "bn": "হোটেল চৈতি ও মাগুরা আবাসিক"
       },
       "tier": "budget",
       "area": {
-        "en": "Vaina More, Magura",
-        "bn": "ভায়না মোড়, মাগুরা"
+        "en": "Chourangi Mor",
+        "bn": "চৌরঙ্গী মোড়"
       },
+      "address": {
+        "en": "Syed Ator Ali Road, Magura Sadar",
+        "bn": "সৈয়দ আতর আলী রোড, মাগুরা"
+      },
+      "amenities": ["ac", "wifi"],
       "priceBandBdt": {
-        "min": 1000,
-        "max": 2800
+        "min": 850,
+        "max": 1900
       },
       "isSponsored": false,
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["magura", "hotel chhayabithi / magura circuit house area"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["magura", "hotel choity & magura residential", "হোটেল চৈতি ও মাগুরা আবাসিক"]
+    },
+    {
+      "id": "stay-magura-3",
+      "districtSlug": "magura",
+      "name": {
+        "en": "Magura Circuit House",
+        "bn": "মাগুরা সার্কিট হাউস"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Collectorate Area",
+        "bn": "কালেক্টরেট"
+      },
+      "address": {
+        "en": "Circuit House Rd, Magura",
+        "bn": "সার্কিট হাউস রোড, মাগুরা"
+      },
+      "amenities": ["ac", "garden", "security"],
+      "priceBandBdt": {
+        "min": 1800,
+        "max": 3500
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["magura", "magura circuit house", "মাগুরা সার্কিট হাউস"]
     }
   ],
   "traditions": [
     {
-      "slug": "magura-living-tradition",
+      "slug": "magura-tradition-1",
       "districtSlug": "magura",
       "name": {
-        "en": "Katyayani Puja & Rural Jatragan",
-        "bn": "মাগুরার ঐতিহ্যবাহী কাত্যায়নী পূজা"
+        "en": "Grand Autumn Katyayani Puja Illuminations",
+        "bn": "মাগুরার ঐতিহ্যবাহী কাত্যায়নী পূজা উৎসব"
       },
       "description": {
-        "en": "Grand autumn Katyayani festival celebrated across Magura with illuminated pandals and fairs.",
-        "bn": "শরতে মাগুরায় দেশবিখ্যাত ঐতিহ্যবাহী কাত্যায়নী পূজা ও মেলা অনুষ্ঠিত হয়।"
+        "en": "Started in 1950 by Satish Majhi along the Nabaganga, Magura's 5-day November Kartik Puja dazzles with miles of lighted bamboo gates.",
+        "bn": "১৯৫০ সালে সতীশ মাঝির হাতে শুরু হওয়া মাগুরার কার্তিক মাসের মহা ধুমধামের কাত্যায়নী পূজা ও মেলা।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "magura",
-        "katyayani puja & rural jatragan",
-        "মাগুরার ঐতিহ্যবাহী কাত্যায়নী পূজা"
+        "grand autumn katyayani puja illuminations",
+        "মাগুরার ঐতিহ্যবাহী কাত্যায়নী পূজা উৎসব"
+      ]
+    },
+    {
+      "slug": "magura-tradition-2",
+      "districtSlug": "magura",
+      "name": {
+        "en": "Chhana Dairy Heritage along the Nabaganga",
+        "bn": "নবগঙ্গা অববাহিকার ছানা ও মিষ্টি শিল্প"
+      },
+      "description": {
+        "en": "Village cattle farms supply creamy fresh chhana sustaining traditional sweetmakers across Natun Bazar.",
+        "bn": "নবগঙ্গা চরের খাঁটি দুধের ছানা ও ক্ষীর তৈরি।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "magura",
+        "chhana dairy heritage along the nabaganga",
+        "নবগঙ্গা অববাহিকার ছানা ও মিষ্টি শিল্প"
       ]
     }
   ],
   "stories": [
     {
-      "slug": "magura-short-history",
+      "slug": "magura-story-1",
       "districtSlug": "magura",
       "title": {
-        "en": "Raja Sitaram Roy & Poet Farrukh Ahmad's Homeland",
-        "bn": "রাজা সীতারাম রায় ও কবি ফররুখ আহমদের মাগুরা"
+        "en": "The Warrior King of Bhushana: Raja Sitaram Roy",
+        "bn": "ভূষণার বীর শাসক রাজা সীতারাম রায়ের ইতিহাস"
       },
       "summary": {
-        "en": "17th-century independent principality of Bhushna.",
-        "bn": "১৭শ শতকের ভূষণা রাজ্য ও সাহিত্য ঐতিহ্য।"
+        "en": "Fortifying Muhammadpur beside the Madhumati, Sitaram stood sovereign in late 17th-century Bengal.",
+        "bn": "মধুমতী তীরের মহম্মদপুরে দুর্গ-দীঘি গড়ে তোলা স্বাধীনচেতা রাজা সীতারামের বীরত্বগাথা।"
       },
       "body": {
-        "en": "In the late 1600s, Raja Sitaram Roy built a fortified capital at Muhammadpur before Nawab Murshid Quli Khan's forces ended his rule; centuries later Magura birthed poet Farrukh Ahmad.",
-        "bn": "১৭শ শতকের শেষভাগে রাজা সীতারাম রায় মহম্মদপুরে শক্তিশালী রাজধানী গড়ে তুলেছিলেন; পরবর্তীকালে এ মাটিতে জন্ম নেন কবি ফররুখ আহমদ।"
+        "en": "Digging vast fresh-water reservoirs Ram Sagar and Krishna Sagar beside his fortified red-brick capital, Sitaram Roy left monumental architectural ruins still standing along the Madhumati River.",
+        "bn": "রামসাগর, কৃষ্ণসাগর এবং দশভুজা মন্দির আজও রাজা সীতারাম রায়ের কীর্তির সাক্ষ্য দেয়।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "magura",
-        "magura history",
-        "raja sitaram roy & poet farrukh ahmad's homeland",
-        "রাজা সীতারাম রায় ও কবি ফররুখ আহমদের মাগুরা"
+        "history",
+        "the warrior king of bhushana: raja sitaram roy",
+        "ভূষণার বীর শাসক রাজা সীতারাম রায়ের ইতিহাস"
+      ]
+    },
+    {
+      "slug": "magura-story-2",
+      "districtSlug": "magura",
+      "title": {
+        "en": "How Katyayani Became Magura's Signature Festival",
+        "bn": "কাত্যায়নী পূজা যেভাবে মাগুরার জাতীয় পরিচয়ে পরিণত হলো"
+      },
+      "summary": {
+        "en": "Born humbly in 1950 beside Jamrul Tola, today it draws visitors from all 64 districts.",
+        "bn": "১৯৫০ সালে শুরু হওয়া ছোট উৎসবটি এখন দেশের সর্ববৃহৎ কাত্যায়নী মিলনমেলা।"
+      },
+      "body": {
+        "en": "Streets from Chourangi to Thanapara glow under intricate thematic bamboo-and-LED arches welcoming visitors regardless of faith.",
+        "bn": "কার্তিক মাসে মাগুরা শহর যেন আলোর নগরীতে রূপ নেয়; সারাদেশ থেকে মানুষ আসে এই উৎসবে।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "magura",
+        "history",
+        "how katyayani became magura's signature festival",
+        "কাত্যায়নী পূজা যেভাবে মাগুরার জাতীয় পরিচয়ে পরিণত হলো"
       ]
     }
   ],
   "events": [
     {
-      "slug": "magura-annual-festival",
+      "slug": "magura-event-1",
       "districtSlug": "magura",
       "name": {
-        "en": "Magura Baishakhi & Winter Folk Fair",
-        "bn": "মাগুরা বৈশাখী ও শীতকালীন লোকমেলা"
+        "en": "Magura Grand Katyayani Puja Festival",
+        "bn": "মাগুরার ঐতিহ্যবাহী কাত্যায়নী পূজা"
       },
       "description": {
-        "en": "Seasonal cultural fair in Magura featuring local artisans, pitha stalls, folk music, and riverside gatherings.",
-        "bn": "মাগুরা জেলার ঐতিহ্যবাহী হস্তশিল্প, পিঠা উৎসব ও লোকসংগীতের বার্ষিক মেলা।"
+        "en": "Five-day lit festival and grand fair occurring one month after Durga Puja every autumn.",
+        "bn": "দুর্গাপূজার এক মাস পর কার্তিকে ৫ দিনের বৃহৎ পূজা, তোরণ ও গ্রামীণ মেলা।"
       },
-      "months": [4, 11, 12],
-      "banglaCalendarNote": {
-        "en": "1st Boishakh & Agrahayan",
-        "bn": "১লা বৈশাখ ও অগ্রহায়ণ"
-      },
+      "months": [11],
       "location": {
-        "en": "Magura Sadar Town",
-        "bn": "মাগুরা সদর"
+        "en": "Jamrul Tola & Town",
+        "bn": "জামরুলতলা ও শহর"
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["magura", "festival", "mela", "magura"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "magura",
+        "festival",
+        "magura grand katyayani puja festival",
+        "মাগুরার ঐতিহ্যবাহী কাত্যায়নী পূজা"
+      ]
     }
   ],
   "itineraries": [
     {
-      "slug": "magura-weekend-itinerary",
+      "slug": "magura-itinerary-1",
       "districtSlug": "magura",
       "title": {
-        "en": "2-Day Magura Explorer Plan",
-        "bn": "মাগুরা ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+        "en": "Muhammadpur Raja Sitaram Fort & Magura Nabaganga Day Trip",
+        "bn": "মহম্মদপুর সীতারাম রাজবাড়ি ও মাগুরা ভ্রমণ"
       },
-      "durationDays": 2,
+      "durationDays": 1,
       "summary": {
-        "en": "A balanced two-day route from Dhaka covering Raja Sitaram Roy's Palace (Muhammadpur), signature local dishes, and cultural landmarks.",
-        "bn": "ঢাকা থেকে যাতায়াতসহ রাজা সীতারাম রায়ের প্রাসাদ (মহম্মদপুর), স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+        "en": "3-hr morning bus via Padma Bridge -> Raja Sitaram fort & reservoirs -> Sreepur estate -> Chhana sweets.",
+        "bn": "সকালে পদ্মা সেতু পেরিয়ে মহম্মদপুর রাজবাড়ি ও মন্দির -> শ্রীপুর ও নবগঙ্গা পাড়ে ছানা সন্দেশ।"
       },
       "days": [
         {
           "dayNumber": 1,
           "title": {
-            "en": "Arrival & Raja Sitaram Roy's Palace (Muhammadpur)",
-            "bn": "আগমন ও রাজা সীতারাম রায়ের প্রাসাদ (মহম্মদপুর)"
+            "en": "Muhammadpur Fort to Nabaganga Evening",
+            "bn": "সীতারাম রাজবাড়ি ও নবগঙ্গা তীর"
           },
-          "placeSlugs": ["raja-sitaram-roy-palace"],
+          "placeSlugs": [
+            "raja-sitaram-roy-palace",
+            "shalikha-kobi-kader-heritage",
+            "shatrujitpur-pir-mokarram-dargah",
+            "chhana-bagan-and-katyayani-temple"
+          ],
           "summary": {
-            "en": "Arrive from Dhaka, check into your local stay, explore Raja Sitaram Roy's Palace (Muhammadpur), and enjoy Magura Rosmalai & Nabaganga River Fish for dinner.",
-            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে রাজা সীতারাম রায়ের প্রাসাদ (মহম্মদপুর) ঘুরে দেখুন এবং রাতে মাগুরার রসমালাই ও নবগঙ্গার মাছ উপভোগ করুন।"
-          }
-        },
-        {
-          "dayNumber": 2,
-          "title": {
-            "en": "Nabaganga Riverfront & Siddheshwari Math & Return to Dhaka",
-            "bn": "নবগঙ্গা নদীর তীর ও সিদ্ধেশ্বরী মঠ ও ঢাকায় ফেরা"
-          },
-          "placeSlugs": ["nobogonga-riverfront-kazi-kader"],
-          "summary": {
-            "en": "Morning visit to Nabaganga Riverfront & Siddheshwari Math, pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
-            "bn": "সকালে নবগঙ্গা নদীর তীর ও সিদ্ধেশ্বরী মঠ ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+            "en": "Muhammadpur Fort to Nabaganga Evening",
+            "bn": "সীতারাম রাজবাড়ি ও নবগঙ্গা তীর"
           }
         }
       ],
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["magura", "itinerary", "2 day plan", "magura"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "magura",
+        "itinerary",
+        "muhammadpur raja sitaram fort & magura nabaganga day trip",
+        "মহম্মদপুর সীতারাম রাজবাড়ি ও মাগুরা ভ্রমণ"
+      ]
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest-magura-1",
+      "districtSlug": "magura",
+      "name": {
+        "en": "Chhaya Neer / Hotel Golden Dining",
+        "bn": "ছায়ানীড় ও হোটেল গোল্ডেন রেস্তোরাঁ"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Vayna Mor / Dhaka Rd",
+        "bn": "ভায়না মোড়"
+      },
+      "address": {
+        "en": "Dhaka Road, Vayna Mor, Magura",
+        "bn": "ঢাকা রোড, ভায়না মোড়, মাগুরা"
+      },
+      "signatureDishes": [
+        {
+          "en": "Nabaganga Boal, Kacchi & Chicken Roast",
+          "bn": "বোয়াল মাছ, কাচ্চি ও রোস্ট"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 220,
+        "max": 480
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "magura",
+        "chhaya neer / hotel golden dining",
+        "ছায়ানীড় ও হোটেল গোল্ডেন রেস্তোরাঁ"
+      ]
+    },
+    {
+      "id": "rest-magura-2",
+      "districtSlug": "magura",
+      "name": {
+        "en": "Hotel Al-Amin & Town Dine",
+        "bn": "হোটেল আল-আমিন ও টাউন ডাইন"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Chourangi Mor",
+        "bn": "চৌরঙ্গী মোড়"
+      },
+      "address": {
+        "en": "Syed Ator Ali Rd, Chourangi Mor, Magura",
+        "bn": "চৌরঙ্গী মোড়, মাগুরা"
+      },
+      "signatureDishes": [
+        {
+          "en": "Deshi Chicken & Fresh River Fish Thali",
+          "bn": "দেশি মুরগি ও নদীর মাছ থালি"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 180,
+        "max": 400
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["magura", "hotel al-amin & town dine", "হোটেল আল-আমিন ও টাউন ডাইন"]
+    },
+    {
+      "id": "rest-magura-3",
+      "districtSlug": "magura",
+      "name": {
+        "en": "Food Gallery / Cafe Magura",
+        "bn": "ফুড গ্যালারি মাগুরা"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "College Road",
+        "bn": "কলেজ রোড"
+      },
+      "address": {
+        "en": "College Para Crossing, Magura Sadar",
+        "bn": "কলেজপাড়া, মাগুরা"
+      },
+      "signatureDishes": [
+        {
+          "en": "Tandoori Chicken & Set Platter",
+          "bn": "তন্দুরি চিকেন ও সেট প্ল্যাটার"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 240,
+        "max": 520
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["magura", "food gallery / cafe magura", "ফুড গ্যালারি মাগুরা"]
+    },
+    {
+      "id": "rest-magura-4",
+      "districtSlug": "magura",
+      "name": {
+        "en": "Ghosh Mistanna & Chhana House",
+        "bn": "ঘোষ মিষ্টান্ন ও ছানা ঘর"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "Natun Bazar",
+        "bn": "নতুন বাজার"
+      },
+      "address": {
+        "en": "Natun Bazar Main Rd, Magura",
+        "bn": "নতুন বাজার, মাগুরা"
+      },
+      "signatureDishes": [
+        {
+          "en": "Kheer Sandesh, Doi & Rosomalai",
+          "bn": "ক্ষীর সন্দেশ ও রসমালাই"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 100,
+        "max": 280
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["magura", "ghosh mistanna & chhana house", "ঘোষ মিষ্টান্ন ও ছানা ঘর"]
+    },
+    {
+      "id": "rest-magura-5",
+      "districtSlug": "magura",
+      "name": {
+        "en": "Mohammadpur Market Bengali Kitchen",
+        "bn": "মহম্মদপুর বাজার হোটেল"
+      },
+      "type": "local-bazaar",
+      "area": {
+        "en": "Mohammadpur",
+        "bn": "মহম্মদপুর"
+      },
+      "address": {
+        "en": "Main Bazar Rd, Mohammadpur, Magura",
+        "bn": "মহম্মদপুর বাজার, মাগুরা"
+      },
+      "signatureDishes": [
+        {
+          "en": "Madhumati Fish Curry & Bhorta",
+          "bn": "মধুমতীর মাছ ও ভর্তা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 150,
+        "max": 320
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["magura", "mohammadpur market bengali kitchen", "মহম্মদপুর বাজার হোটেল"]
+    }
+  ],
+  "heritages": [
+    {
+      "slug": "magura-heritage-1",
+      "districtSlug": "magura",
+      "name": {
+        "en": "Muhammadpur Capital of Raja Sitaram Roy",
+        "bn": "মহম্মদপুর সীতারাম রাজবাড়ি ও প্রাচীন মন্দির"
+      },
+      "heritageType": "archaeological",
+      "summary": {
+        "en": "1690s brick fortifications, Dashabhuja temple, and historic reservoirs overlooking Madhumati.",
+        "bn": "১৬৯০-এর দশকের রাজবাড়ি, দশভুজা মন্দির ও রামসাগর দীঘি।"
+      },
+      "period": {
+        "en": "1690s–1714 CE",
+        "bn": "১৬৯০–১৭১৪ খ্রি."
+      },
+      "unescoFlag": false,
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "magura",
+        "muhammadpur capital of raja sitaram roy",
+        "মহম্মদপুর সীতারাম রাজবাড়ি ও প্রাচীন মন্দির"
+      ]
     }
   ]
 }

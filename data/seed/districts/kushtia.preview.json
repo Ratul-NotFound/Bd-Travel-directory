@@ -8,21 +8,13 @@
     "division": "khulna",
     "tier": "preview",
     "tagline": {
-      "en": "Mystic heart of Lalon Shah's shrine, Rabindranath's Shilaidaha Kuthibari, and Tiler Khaja",
-      "bn": "ফকির লালন শাহের আখড়া, শিলাইদহ কুঠিবাড়ি ও তিলের খাজার সাংস্কৃতিক রাজধানী"
+      "en": "Lalon Shah's Cheuria Akhra, Tagore's Shilaidaha Kuthibari, Mir Mosharraf & Tiler Khaja",
+      "bn": "ফকির লালন সাঁইয়ের ছেঁউড়িয়া আখড়াবাড়ি, শিলাইদহ রবীন্দ্র কুঠিবাড়ি ও তিলের খাজার কুষ্টিয়া"
     },
     "knownFor": [
       {
-        "en": "Lalon Shah Akhra (Chheuria)",
-        "bn": "লালন শাহের আখড়া (ছেঁউড়িয়া)"
-      },
-      {
-        "en": "Shilaidaha Rabindra Kuthibari",
-        "bn": "শিলাইদহ কুঠিবাড়ি"
-      },
-      {
-        "en": "GI-certified Tiler Khaja",
-        "bn": "কুষ্টিয়ার তিলের খাজা (জিআই)"
+        "en": "Lalon Shah Mazar (Akhra), Shilaidaha Rabindra Kuthibari, Hardinge View & Tiler Khaja",
+        "bn": "লালন শাহ আখড়া, শিলাইদহ কুঠিবাড়ি, হার্ডিঞ্জ ব্রিজ প্রান্ত ও জিআই/ঐতিহ্যবাহী তিলের খাজা"
       }
     ],
     "distanceFromDhakaKm": 186,
@@ -33,8 +25,8 @@
     "heroMedia": {
       "url": "/images/photos/kushtia-hero.webp",
       "alt": {
-        "en": "Editorial vector vista representing Kushtia district in khulna division",
-        "bn": "খুলনা বিভাগের কুষ্টিয়া জেলার দৃশ্যপট"
+        "en": "Scenic landmark and cultural heritage of Kushtia District",
+        "bn": "কুষ্টিয়া জেলার ঐতিহাসিক ও প্রাকৃতিক দৃশ্যপট"
       },
       "credit": "Armanaziz (Wikimedia Commons)",
       "license": "cc-by-sa",
@@ -44,81 +36,231 @@
     },
     "bestMonths": [10, 11, 12, 1, 2, 3],
     "nearbyDistrictSlugs": ["pabna", "rajbari", "jhenaidah", "chuadanga", "meherpur"],
-    "updatedAt": "2026-12-15",
-    "searchAliases": ["kushtia", "কুষ্টিয়া", "lalon", "shilaidaha", "tiler khaja"]
+    "updatedAt": "2026-12-27",
+    "searchAliases": ["kushtia", "কুষ্টিয়া", "lalon", "shilaidaha", "tiler khaja"],
+    "introStory": {
+      "en": "Celebrated nationwide as Bangladesh's Cultural Capital, Kushtia links mystic philosopher Fakir Lalon Shah's immortal ektara melodies at Cheuria directly with Rabindranath Tagore's creative sanctuary at Shilaidaha Kuthibari along Gorai-Padma bends.",
+      "bn": "বাংলাদেশের সাংস্কৃতিক রাজধানী কুষ্টিয়া—বাউল সম্রাট ফকির লালন শাহের ছেঁউড়িয়া আখড়া, রবীন্দ্রনাথের শিলাইদহ কুঠিবাড়ি, মীর মশাররফ হোসেন বাস্তুভিটা ও খাস্তা তিলের খাজা-কুলফি মালাইয়ের পীঠস্থান।"
+    },
+    "climateSummary": {
+      "en": "Oct (Lalon Tirodhan) & Mar (Dol Purnima) turn Cheuria vibrant; Nov–Feb ideal across Shilaidaha.",
+      "bn": "অক্টোবরে লালন স্মরণোৎসব ও মার্চে দোলপূর্ণিমা; নভেম্বর–ফেব্রুয়ারি কুঠিবাড়ি ভ্রমণের শ্রেষ্ঠ সময়।"
+    },
+    "upazilas": [
+      {
+        "en": "Kushtia Sadar",
+        "bn": "Kushtia Sadar"
+      },
+      {
+        "en": "Kumarkhali (Shilaidaha)",
+        "bn": "Kumarkhali (Shilaidaha)"
+      },
+      {
+        "en": "Bheramara",
+        "bn": "Bheramara"
+      },
+      {
+        "en": "Daulatpur",
+        "bn": "Daulatpur"
+      },
+      {
+        "en": "Khoksa",
+        "bn": "Khoksa"
+      },
+      {
+        "en": "Mirpur",
+        "bn": "Mirpur"
+      }
+    ],
+    "localTransportGuide": {
+      "en": "From Majampur Gate, easy-bikes reach Lalon Akhra (Cheuria) in 10 min (BDT 20), Shilaidaha Kuthibari in 30–35 min east via Lahini Bottola/Gorai Bridge (BDT 60–80 shared / 350 CNG), and Bheramara Lalon Shah Bridge in 35 min north.",
+      "bn": "মজমপুর গেট থেকে লালন আখড়া মাত্র ১০ মিনিট (ভাড়া ২০ টাকা); শিলাইদহ কুঠিবাড়ি গড়াই সেতু ও লাহিনী বটতলা হয়ে ৩০–৩৫ মিনিট।"
+    },
+    "dailyBudgetBdt": {
+      "budget": {
+        "min": 980,
+        "max": 1400
+      },
+      "mid": {
+        "min": 2400,
+        "max": 3900
+      },
+      "luxury": {
+        "min": 5100,
+        "max": 9600
+      }
+    },
+    "emergencyContacts": {
+      "touristPolice": "01320-162999 / 999",
+      "districtHospital": "Kushtia 250 Bed General Hospital (071-61401)",
+      "fireService": "16163 / 999"
+    },
+    "foreignVisitorInfo": {
+      "permitRequired": false,
+      "atmAndCashNote": {
+        "en": "ATMs operate in Kushtia Sadar; carry BDT cash for local rickshaws, boats, and village eateries.",
+        "bn": "কুষ্টিয়া সদরে এটিএম সুবিধা রয়েছে; স্থানীয় রিকশা, নৌকা ও বাজারের জন্য নগদ টাকা রাখুন।"
+      },
+      "networkCoverage": {
+        "en": "Reliable 4G mobile coverage across Kushtia Sadar and main tourist highways.",
+        "bn": "কুষ্টিয়া সদর ও প্রধান সড়কে ভালো ৪জি নেটওয়ার্ক পাওয়া যায়।"
+      },
+      "etiquetteAndSafety": {
+        "en": "International musicians and researchers frequently visit Lalon Academy during October Tirodhan Festival; Shilaidaha Museum has BDT 200 foreign entry.",
+        "bn": "অক্টোবরে লালন উৎসবে দেশ-বিদেশের বহু গবেষক ও ভক্ত আসেন; শিলাইদহ কুঠিবাড়িতে বিদেশি দর্শনার্থী ফি ২০০ টাকা।"
+      },
+      "touristPoliceContact": "01320-162999 / 999"
+    },
+    "directoryTags": ["heritage", "food", "day-trip", "craft"]
   },
   "places": [
     {
-      "slug": "shilaidaha-kuthibadi",
+      "slug": "lalon-akhra-cheuria",
       "districtSlug": "kushtia",
       "name": {
-        "en": "Shilaidaha Rabindra Kuthibadi",
-        "bn": "শিলাইদহ রবীন্দ্র কুঠিবাড়ী"
+        "en": "Fakir Lalon Shah Mazar (Cheuria Akhra)",
+        "bn": "ফকির লালন শাহের মাজার (ছেঁউড়িয়া আখড়া)"
       },
       "category": "heritage",
       "coordinates": {
-        "lat": 23.9013,
-        "lng": 89.1205
+        "lat": 23.8962,
+        "lng": 89.1518
+      },
+      "upazila": {
+        "en": "Kumarkhali / Sadar Edge",
+        "bn": "Kumarkhali / Sadar Edge"
+      },
+      "howToReachFromSadar": {
+        "en": "10 min auto east across Kaliganga channel from Majampur Bus Stand (BDT 20).",
+        "bn": "মজমপুর গেট থেকে কালীগঙ্গা পেরিয়ে অটোতে মাত্র ১০ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 90,
+        "max": 180
       },
       "story": {
-        "en": "Peaceful three-story mansion overlooking green Padma pastures where Nobel laureate Rabindranath Tagore wrote Gitanjali poems and Sonar Tari.",
-        "bn": "পদ্মা নদীর তীরে অবস্থিত এই তিনতলা জমিদার বাড়িতে বসেই বিশ্বকবি রবীন্দ্রনাথ ঠাকুর ‘সোনার তরী’ ও ‘গীতাঞ্জলি’র বহু কবিতা রচনা করেন।"
+        "en": "Whitewashed tomb complex and modern auditorium along Kaliganga River where live Baul minstrels sing mystic humanism verses every evening.",
+        "bn": "মরমী সাধক ফকির লালন সাঁইয়ের সমাধি ও লালন একাডেমি; যেখানে প্রতিদিন বাউল সাধকদের একতারার সুর ভাসে।"
       },
       "openingHours": {
-        "en": "09:00–17:00 (closed Sunday)",
-        "bn": "সকাল ৯:০০–বিকাল ৫:০০ (রবিবার বন্ধ)"
-      },
-      "entryFeeBdt": {
-        "min": 20,
-        "max": 200
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
       "bestMonths": [10, 11, 12, 1, 2, 3],
       "unescoFlag": false,
       "media": [
         {
-          "url": "/images/photos/kushtia-hero.webp",
+          "url": "/images/photos/lalon-akhra-kushtia.webp",
           "alt": {
-            "en": "Shilaidaha Rabindra Kuthibadi mansion in Kushtia",
-            "bn": "কুষ্টিয়ার শিলাইদহ রবীন্দ্র কুঠিবাড়ী"
+            "en": "Fakir Lalon Shah Mazar (Cheuria Akhra)",
+            "bn": "ফকির লালন শাহের মাজার (ছেঁউড়িয়া আখড়া)"
           },
-          "credit": "Armanaziz (Wikimedia Commons)",
-          "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tagore_Kuthibari.jpg",
-          "width": 1280,
-          "height": 720
+          "credit": "Hiroki Ogawa (Wikimedia Commons)",
+          "license": "cc-by",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lalon_Shah_Mazar_Kushtia_Bangladesh_-_panoramio.jpg",
+          "width": 1200,
+          "height": 900
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "kushtia",
-        "shilaidaha kuthibadi",
-        "shilaidaha rabindra kuthibadi",
-        "শিলাইদহ রবীন্দ্র কুঠিবাড়ী"
+        "lalon akhra cheuria",
+        "fakir lalon shah mazar (cheuria akhra)",
+        "ফকির লালন শাহের মাজার (ছেঁউড়িয়া আখড়া)"
       ]
     },
     {
-      "slug": "lalon-shah-akhra",
+      "slug": "shilaidaha-rabindra-kuthibari",
       "districtSlug": "kushtia",
       "name": {
-        "en": "Lalon Shah Akhra (Chheuriya)",
-        "bn": "লালন শাহের আখড়া (ছেউড়িয়া)"
+        "en": "Shilaidaha Rabindra Kuthibari",
+        "bn": "শিলাইদহ রবীন্দ্র কুঠিবাড়ি"
       },
-      "category": "heritage",
+      "category": "museum",
       "coordinates": {
-        "lat": 23.9163,
-        "lng": 89.1355
+        "lat": 23.9195,
+        "lng": 89.2225
+      },
+      "upazila": {
+        "en": "Kumarkhali",
+        "bn": "Kumarkhali"
+      },
+      "howToReachFromSadar": {
+        "en": "35 min CNG east from Majampur via Gorai Bridge -> Koya -> Shilaidaha village.",
+        "bn": "মজমপুর থেকে গড়াই সেতু ও কয়া হয়ে সিএনজিতে ৩৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 90,
+        "max": 150
       },
       "story": {
-        "en": "White-domed mausoleum and riverside courtyard of mystic philosopher Fakir Lalon Shah, echoing daily with ektara and dotara Baul music.",
-        "bn": "মরমী সাধক ফকির লালন শাহের সমাধি ও সাংস্কৃতিক কেন্দ্র, যেখানে প্রতিদিন একতারা ও দোতারার সুরে বাউল গান শোনা যায়।"
-      },
-      "openingHours": {
-        "en": "08:00–20:00 daily",
-        "bn": "প্রতিদিন সকাল ৮:০০–রাত ৮:০০"
+        "en": "Three-tiered red-brick zamindar manor built around 1891 where Rabindranath Tagore stayed between 1891–1901 penning Gitanjali translations and Sonar Tori.",
+        "bn": "১৮৯১–১৯০১ সালে রবীন্দ্রনাথের আবাসস্থল; এখানেই বসে তিনি 'সোনার তরী', 'চিত্রা', 'চৈতালী' ও গীতাঞ্জলির অনুবাদ রচনা করেন।"
       },
       "entryFeeBdt": {
-        "min": 0,
-        "max": 20
+        "min": 30,
+        "max": 200
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/shilaidaha-kuthibari.webp",
+          "alt": {
+            "en": "Shilaidaha Rabindra Kuthibari",
+            "bn": "শিলাইদহ রবীন্দ্র কুঠিবাড়ি"
+          },
+          "credit": "Armanaziz (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tagore_Kuthibari.jpg",
+          "width": 1200,
+          "height": 900
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "kushtia",
+        "shilaidaha rabindra kuthibari",
+        "shilaidaha rabindra kuthibari",
+        "শিলাইদহ রবীন্দ্র কুঠিবাড়ি"
+      ]
+    },
+    {
+      "slug": "mir-mosharraf-hossain-bastuvita",
+      "districtSlug": "kushtia",
+      "name": {
+        "en": "Mir Mosharraf Hossain Complex (Lahini Para)",
+        "bn": "মীর মশাররফ হোসেন বাস্তুভিটা ও জাদুঘর"
+      },
+      "category": "museum",
+      "coordinates": {
+        "lat": 23.8918,
+        "lng": 89.1728
+      },
+      "upazila": {
+        "en": "Kumarkhali (Lahini Para)",
+        "bn": "Kumarkhali (Lahini Para)"
+      },
+      "howToReachFromSadar": {
+        "en": "15 min east of Lalon Akhra directly en route toward Shilaidaha.",
+        "bn": "লালন আখড়া থেকে শিলাইদহ যাওয়ার পথেই লাহিনীপাড়া গ্রামে।"
+      },
+      "recommendedDurationMin": {
+        "min": 45,
+        "max": 75
+      },
+      "story": {
+        "en": "Homestead & archive honoring Bengal's pioneering 19th-century prose novelist, author of 'Bishad Sindhu'.",
+        "bn": "'বিষাদ সিন্ধু' রচয়িতা কালজয়ী কথাসাহিত্যিক মীর মশাররফ হোসেনের বাস্তুভিটা ও সংগ্রহশালা।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
       "bestMonths": [10, 11, 12, 1, 2, 3],
       "unescoFlag": false,
@@ -126,114 +268,278 @@
         {
           "url": "/images/photos/kushtia-hero.webp",
           "alt": {
-            "en": "White mausoleum of Fakir Lalon Shah in Kushtia",
-            "bn": "কুষ্টিয়ার ছেউড়িয়ায় ফকির লালন শাহের মাজার"
+            "en": "Mir Mosharraf Hossain Complex (Lahini Para)",
+            "bn": "মীর মশাররফ হোসেন বাস্তুভিটা ও জাদুঘর"
           },
-          "credit": "Armanaziz (Wikimedia Commons)",
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tagore_Kuthibari.jpg",
-          "width": 1280,
-          "height": 720
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "kushtia",
-        "lalon shah akhra",
-        "lalon shah akhra (chheuriya)",
-        "লালন শাহের আখড়া (ছেউড়িয়া)"
+        "mir mosharraf hossain bastuvita",
+        "mir mosharraf hossain complex (lahini para)",
+        "মীর মশাররফ হোসেন বাস্তুভিটা ও জাদুঘর"
+      ]
+    },
+    {
+      "slug": "lalon-shah-and-hardinge-bheramara-bank",
+      "districtSlug": "kushtia",
+      "name": {
+        "en": "Bheramara Padma Bank (Lalon & Hardinge Bridges)",
+        "bn": "ভেড়ামারা পদ্মা পাড় (লালন ও হার্ডিঞ্জ ব্রিজ)"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 24.0642,
+        "lng": 89.0272
+      },
+      "upazila": {
+        "en": "Bheramara",
+        "bn": "Bheramara"
+      },
+      "howToReachFromSadar": {
+        "en": "35 min CNG/bus north along Kushtia–Ishwardi highway to Bheramara Bridge approach.",
+        "bn": "কুষ্টিয়া থেকে উত্তরে ভেড়ামারা হাইওয়ে ধরে ৩৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 110
+      },
+      "story": {
+        "en": "Southern Padma viewpoint looking directly across both the 1915 Hardinge steel rail spans and modern Lalon Shah Road Bridge.",
+        "bn": "পদ্মার দক্ষিণ তীর থেকে হার্ডিঞ্জ ও লালন শাহ সেতুর যুগল দৃশ্য ও সূর্যাস্ত উপভোগের স্থান।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/hardinge-bridge-pabna.webp",
+          "alt": {
+            "en": "Bheramara Padma Bank (Lalon & Hardinge Bridges)",
+            "bn": "ভেড়ামারা পদ্মা পাড় (লালন ও হার্ডিঞ্জ ব্রিজ)"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "kushtia",
+        "lalon shah and hardinge bheramara bank",
+        "bheramara padma bank (lalon & hardinge bridges)",
+        "ভেড়ামারা পদ্মা পাড় (লালন ও হার্ডিঞ্জ ব্রিজ)"
+      ]
+    },
+    {
+      "slug": "kushtia-tagore-lodge-jhaudia-mosque",
+      "districtSlug": "kushtia",
+      "name": {
+        "en": "Tagore Lodge (Milpara) & Jhaudia Shahi Mosque",
+        "bn": "টেগোর লজ ও ঝাউদিয়া শাহী মসজিদ"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 23.9035,
+        "lng": 89.1312
+      },
+      "upazila": {
+        "en": "Kushtia Sadar / Jhaudia",
+        "bn": "Kushtia Sadar / Jhaudia"
+      },
+      "howToReachFromSadar": {
+        "en": "Tagore Lodge sits beside Kushtia Court Railway Station (5 min rickshaw); Jhaudia Mosque lies 45 min southwest.",
+        "bn": "টেগোর লজ কোর্ট স্টেশনের পাশেই; ঝাউদিয়া শাহী মসজিদ দক্ষিণে ৪৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 100
+      },
+      "story": {
+        "en": "Rabindranath's red-brick town office (built 1895 for Tagore & Co. business) paired with Mughal three-domed Jhaudia Shahi Mosque.",
+        "bn": "১৮৯৫ সালে শহরের মিলপাড়ায় প্রতিষ্ঠিত রবীন্দ্রনাথের ব্যবসায়িক কার্যালয় 'টেগোর লজ' ও ঝাউদিয়া মোঘল মসজিদ।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/lalon-akhra-kushtia.webp",
+          "alt": {
+            "en": "Tagore Lodge (Milpara) & Jhaudia Shahi Mosque",
+            "bn": "টেগোর লজ ও ঝাউদিয়া শাহী মসজিদ"
+          },
+          "credit": "Hiroki Ogawa (Wikimedia Commons)",
+          "license": "cc-by",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lalon_Shah_Mazar_Kushtia_Bangladesh_-_panoramio.jpg",
+          "width": 1200,
+          "height": 900
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "kushtia",
+        "kushtia tagore lodge jhaudia mosque",
+        "tagore lodge (milpara) & jhaudia shahi mosque",
+        "টেগোর লজ ও ঝাউদিয়া শাহী মসজিদ"
       ]
     }
   ],
   "foods": [
     {
-      "slug": "kushtia-tiler-khaja-kulfi",
+      "slug": "kushtia-tiler-khaja",
       "districtSlug": "kushtia",
       "name": {
-        "en": "Kushtia Tiler Khaja & Malai Kulfi",
-        "bn": "কুষ্টিয়ার তিলের খাজা ও মালাই কুলফি"
+        "en": "Kushtia Crispy Tiler Khaja (Desh Bidesh)",
+        "bn": "কুষ্টিয়ার বিখ্যাত তিলের খাজা"
       },
       "description": {
-        "en": "Crisp caramelized sesame-sugar brittle paired with clay-pot Kulfi chilled in ice and salt.",
-        "bn": "দেশখ্যাত কুষ্টিয়ার মচমচে তিলের খাজা এবং মাটির ভাঁড়ে জমাট বাঁধা ঐতিহ্যবাহী মালাই কুলফি।"
+        "en": "Hollow spun-sugar confections blistered hand-warm with toasted sesame seeds across Desh Bidesh & Char-Mill Para workshops.",
+        "bn": "শতবর্ষী ঐতিহ্যে চিনি ও রোস্টেড তিলের মচমচে কুষ্টিয়ার আসল তিলের খাজা।"
       },
       "priceRangeBdt": {
-        "min": 50,
-        "max": 200
+        "min": 220,
+        "max": 420
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Bhabanathpur & Desh Tiler Khaja",
-            "bn": "দেশ তিলের খাজা ও মজমপুর কুলফি"
+            "en": "Bhai Bhai / Desh Bidesh Tiler Khaja",
+            "bn": "দেশ বিদেশ তিলের খাজা"
           },
           "area": {
-            "en": "Mazampur Gate & NS Road, Kushtia",
-            "bn": "মজমপুর গেট ও এনএস রোড, কুষ্টিয়া"
+            "en": "Char-Mill Para",
+            "bn": "মিলপাড়া"
           }
         }
       ],
       "media": {
         "url": "/images/photos/kushtia-tiler-khaja.webp",
         "alt": {
-          "en": "Kushtia sesame Tiler Khaja sweet",
-          "bn": "কুষ্টিয়ার ঐতিহ্যবাহী তিলের খাজা"
+          "en": "Kushtia Crispy Tiler Khaja (Desh Bidesh)",
+          "bn": "কুষ্টিয়ার বিখ্যাত তিলের খাজা"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "kushtia",
-        "kushtia tiler khaja kulfi",
-        "kushtia tiler khaja & malai kulfi",
-        "কুষ্টিয়ার তিলের খাজা ও মালাই কুলফি"
+        "kushtia tiler khaja",
+        "kushtia crispy tiler khaja (desh bidesh)",
+        "কুষ্টিয়ার বিখ্যাত তিলের খাজা"
       ]
     },
     {
-      "slug": "kushtia-signature-specialty",
+      "slug": "kushtia-kulfi-malai",
       "districtSlug": "kushtia",
       "name": {
-        "en": "Chui Jhal Beef & Golda Chingri",
-        "bn": "চুইঝাল গরুর মাংস ও গলদা চিংড়ি"
+        "en": "Matir Bhar Kulfi Malai (Nizam's Legacy)",
+        "bn": "কুষ্টিয়ার মাটির ভাঁড়ের কুলফি মালাই"
       },
       "description": {
-        "en": "Southwestern specialty spiced with aromatic piper chaba stems (chui jhal) and creamy prawn curry.",
-        "bn": "দক্ষিণ-পশ্চিমাঞ্চলের বিখ্যাত চুইঝাল গরুর মাংস ও নারিকেল দুধে গলদা চিংড়ি।"
+        "en": "Rich slow-reduced milk & pistachio ice cream packed cleanly in tiny clay cups since 1965 along NS Road.",
+        "bn": "এনএস রোডের ঐতিহ্যবাহী মাটির ভাঁড়ে জমা ঘন দুধ-পেস্তার আসল কুলফি মালাই।"
       },
       "priceRangeBdt": {
-        "min": 260,
-        "max": 650
+        "min": 50,
+        "max": 120
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Kushtia Central Bazaar & Heritage Hotels",
-            "bn": "কুষ্টিয়া কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+            "en": "Al-Amin / Molla Kulfi (NS Road)",
+            "bn": "এনএস রোডের ঐতিহ্যবাহী কুলফি"
           },
           "area": {
-            "en": "Kushtia Sadar",
-            "bn": "কুষ্টিয়া সদর"
+            "en": "Thana Para / NS Rd",
+            "bn": "এনএস রোড"
           }
         }
       ],
       "media": {
-        "url": "/images/photos/golda-chingri-malai.webp",
+        "url": "/images/photos/kushtia-kulfi-khaja.webp",
         "alt": {
-          "en": "Chui Jhal Beef & Golda Chingri",
-          "bn": "চুইঝাল গরুর মাংস ও গলদা চিংড়ি"
+          "en": "Matir Bhar Kulfi Malai (Nizam's Legacy)",
+          "bn": "কুষ্টিয়ার মাটির ভাঁড়ের কুলফি মালাই"
+        },
+        "credit": "Apoorva lakshmi (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Malai_Kulfi_homemade.jpg",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "kushtia",
+        "kushtia kulfi malai",
+        "matir bhar kulfi malai (nizam's legacy)",
+        "কুষ্টিয়ার মাটির ভাঁড়ের কুলফি মালাই"
+      ]
+    },
+    {
+      "slug": "kushtia-bhuna-khichuri-duck",
+      "districtSlug": "kushtia",
+      "name": {
+        "en": "Garai-Bank Bhuna Khichuri & Chui-Spiced Beef",
+        "bn": "গড়াই তীরের ভুনা খিচুড়ি ও ঝাল গরুর মাংস"
+      },
+      "description": {
+        "en": "Aromatic moong khichuri and tender slow-braised spicy beef served at Jahangir Hotel along NS Road.",
+        "bn": "এনএস রোডের জাহাঙ্গীর হোটেলের বিখ্যাত গরু-খাসি ও ভুনা খিচুড়ি।"
+      },
+      "priceRangeBdt": {
+        "min": 200,
+        "max": 450
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Jahangir Hotel (NS Road)",
+            "bn": "জাহাঙ্গীর হোটেল"
+          },
+          "area": {
+            "en": "Majampur / NS Rd",
+            "bn": "এনএস রোড"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/kacchi-biryani.webp",
+        "alt": {
+          "en": "Garai-Bank Bhuna Khichuri & Chui-Spiced Beef",
+          "bn": "গড়াই তীরের ভুনা খিচুড়ি ও ঝাল গরুর মাংস"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["kushtia", "chui jhal beef & golda chingri", "চুইঝাল গরুর মাংস ও গলদা চিংড়ি"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "kushtia",
+        "kushtia bhuna khichuri duck",
+        "garai-bank bhuna khichuri & chui-spiced beef",
+        "গড়াই তীরের ভুনা খিচুড়ি ও ঝাল গরুর মাংস"
+      ]
     }
   ],
   "products": [
@@ -279,234 +585,606 @@
   ],
   "routes": [
     {
-      "id": "dhaka-kushtia-train",
-      "districtSlug": "kushtia",
-      "origin": "dhaka",
-      "summaryMode": "train",
-      "easiestBadge": true,
-      "totalDistanceKm": 186,
-      "totalDurationMin": {
-        "min": 230,
-        "max": 311
-      },
-      "totalFareBdt": {
-        "min": 300,
-        "max": 900
-      },
-      "tips": {
-        "en": "Lalon Smaranotsab (March) and Tirodhan Dibosh (October) attract Bauls nationwide.",
-        "bn": "দোলপূর্ণিমা ও অক্টোবর মাসে লালন স্মরণোৎসবে সারা দেশের বাউলরা সমবেত হন।"
-      },
-      "legs": [
-        {
-          "mode": "train",
-          "fromHub": {
-            "en": "Kamalapur Railway Station, Dhaka",
-            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
-          },
-          "toHub": {
-            "en": "Kushtia Sites",
-            "bn": "কুষ্টিয়া দর্শনীয় স্থান"
-          },
-          "operators": [],
-          "durationMin": {
-            "min": 230,
-            "max": 311
-          },
-          "fareBdt": {
-            "min": 300,
-            "max": 900
-          },
-          "note": {
-            "en": "Board Sundarban Express or Chitra Express via Padma Bridge / Jamuna directly to Kushtia Court or Poradaha.",
-            "bn": "কমলাপুর থেকে সুন্দরবন বা চিত্রা এক্সপ্রেস ট্রেনে সরাসরি কুষ্টিয়া কোর্ট বা পোড়াদহ স্টেশনে নামুন।"
-          }
-        }
-      ],
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["kushtia", "dhaka", "train", "dhaka to kushtia"]
-    },
-    {
-      "id": "dhaka-kushtia-bus-alt",
+      "id": "dhaka-kushtia-bus-1",
       "districtSlug": "kushtia",
       "origin": "dhaka",
       "summaryMode": "bus",
-      "easiestBadge": false,
-      "totalDistanceKm": 186,
+      "easiestBadge": true,
+      "totalDistanceKm": 185,
       "totalDurationMin": {
-        "min": 223,
-        "max": 298
+        "min": 240,
+        "max": 276
       },
       "totalFareBdt": {
-        "min": 409,
-        "max": 781
+        "min": 550,
+        "max": 1100
       },
-      "tips": {
-        "en": "Frequent AC and non-AC coaches depart Gabtoli, Mohakhali, or Sayedabad for Kushtia throughout the day.",
-        "bn": "ঢাকার গাবতলী, মহাখালী বা সায়েদাবাদ থেকে সারা দিন কুষ্টিয়া-গামী এসি ও নন-এসি বাস পাওয়া যায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Non-AC Coach (SB Super / Hanif / Shyamoli)",
+            "bn": "নন-এসি কোচ (এসবি / শ্যামলী)"
+          },
+          "fareBdt": {
+            "min": 580,
+            "max": 580
+          }
+        },
+        {
+          "className": {
+            "en": "AC Business (SB Super / Royal / Hanif)",
+            "bn": "এসি কোচ (এসবি / রয়েল)"
+          },
+          "fareBdt": {
+            "min": 1050,
+            "max": 1050
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Every 30 min 06:00–23:30 via Padma Bridge from Gabtoli, Kalyanpur & Abdullahpur (4–4.5 hrs cleanly)",
+        "bn": "গাবতলী ও কল্যাণপুর থেকে প্রতি ৩০ মিনিটে পদ্মা সেতু/পাটুরিয়া হয়ে ৪ ঘণ্টায় কুষ্টিয়া"
       },
+      "localLastMile": {
+        "en": "Majampur Gate sits centrally -> 10 min easy-bike to Lalon Akhra",
+        "bn": "মজমপুর গেট থেকে লালন আখড়া মাত্র ১০ মিনিট"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "bus",
           "fromHub": {
-            "en": "Gabtoli / Sayedabad / Mohakhali Terminal, Dhaka",
-            "bn": "গাবতলী / সায়েদাবাদ / মহাখালী টার্মিনাল, ঢাকা"
+            "en": "Dhaka (Kalyanpur/Gabtoli)",
+            "bn": "ঢাকা (কল্যাণপুর)"
           },
           "toHub": {
-            "en": "Kushtia Bus Stand",
-            "bn": "কুষ্টিয়া বাস স্ট্যান্ড"
+            "en": "Kushtia (Majampur Gate)",
+            "bn": "কুষ্টিয়া (মজমপুর)"
           },
-          "operators": [],
+          "operators": ["SB Super Deluxe", "Hanif Enterprise", "Shyamoli NR", "Jashore Express"],
           "durationMin": {
-            "min": 223,
-            "max": 298
+            "min": 240,
+            "max": 276
           },
           "fareBdt": {
-            "min": 409,
-            "max": 781
-          },
-          "note": {
-            "en": "Direct highway coach option with flexible departure times.",
-            "bn": "সরাসরি মহাসড়ক বাস রুট; সুবিধাজনক সময়ে ছাড়ে।"
+            "min": 550,
+            "max": 1100
           }
         }
       ],
-      "lastVerified": "2026-12-26",
-      "updatedAt": "2026-12-26",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["kushtia", "dhaka", "bus", "dhaka to kushtia"]
+    },
+    {
+      "id": "dhaka-kushtia-train-2",
+      "districtSlug": "kushtia",
+      "origin": "dhaka",
+      "summaryMode": "train",
+      "easiestBadge": false,
+      "totalDistanceKm": 235,
+      "totalDurationMin": {
+        "min": 300,
+        "max": 345
+      },
+      "totalFareBdt": {
+        "min": 340,
+        "max": 950
+      },
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Shovon Chair (Madhumati / Sundarban / Benapole via Poradah/Court)",
+            "bn": "শোভন চেয়ার"
+          },
+          "fareBdt": {
+            "min": 345,
+            "max": 345
+          }
+        },
+        {
+          "className": {
+            "en": "Snigdha (AC Chair)",
+            "bn": "স্নিগ্ধা (এসি)"
+          },
+          "fareBdt": {
+            "min": 660,
+            "max": 660
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Madhumati Express (via Padma Bridge stopping directly at Kushtia Court & Kumarkhali!) plus Chitra & Sundarban at Poradah",
+        "bn": "পদ্মা সেতু হয়ে মধুমতি এক্সপ্রেস সরাসরি কুষ্টিয়া কোর্ট ও কুমারখালী থামে; সুন্দরবন-চিত্রা পোড়াদহে থামে"
+      },
+      "localLastMile": {
+        "en": "Kushtia Court Station sits right inside town; Kumarkhali is 15 min south of Shilaidaha",
+        "bn": "কুষ্টিয়া কোর্ট স্টেশন শহরের মাঝখানে অবস্থিত"
+      },
+      "bookingLinks": [],
+      "legs": [
+        {
+          "mode": "train",
+          "fromHub": {
+            "en": "Dhaka Kamalapur",
+            "bn": "ঢাকা কমলাপুর"
+          },
+          "toHub": {
+            "en": "Kushtia Court / Poradah",
+            "bn": "কুষ্টিয়া কোর্ট / পোড়াদহ"
+          },
+          "operators": [
+            "Madhumati Express",
+            "Sundarban Express",
+            "Chitra Express",
+            "Benapole Express"
+          ],
+          "durationMin": {
+            "min": 300,
+            "max": 345
+          },
+          "fareBdt": {
+            "min": 340,
+            "max": 950
+          }
+        }
+      ],
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["kushtia", "dhaka", "train", "dhaka to kushtia"]
     }
   ],
   "stays": [
     {
-      "id": "stay-kushtia-desha",
+      "id": "stay-kushtia-1",
+      "districtSlug": "kushtia",
       "name": {
-        "en": "Desha Tarc / Hotel Fair",
-        "bn": "দিশা টার্ক / হোটেল ফেয়ার"
+        "en": "Hotel Desh International & Disha Guest House",
+        "bn": "দিশা গেস্ট হাউস ও হোটেল দেশ"
       },
       "tier": "mid",
       "area": {
-        "en": "Mazampur & NS Road, Kushtia",
-        "bn": "মজমপুর ও এনএস রোড, কুষ্টিয়া"
+        "en": "Upazila / Majampur",
+        "bn": "মজমপুর"
       },
+      "address": {
+        "en": "Moulvi Para / Majampur, Kushtia Sadar",
+        "bn": "মজমপুর, কুষ্টিয়া"
+      },
+      "amenities": ["ac", "wifi", "garden", "parking"],
       "priceBandBdt": {
-        "min": 1500,
+        "min": 2000,
         "max": 4500
       },
-      "districtSlug": "kushtia",
       "isSponsored": false,
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["kushtia", "desha tarc / hotel fair"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "kushtia",
+        "hotel desh international & disha guest house",
+        "দিশা গেস্ট হাউস ও হোটেল দেশ"
+      ]
+    },
+    {
+      "id": "stay-kushtia-2",
+      "districtSlug": "kushtia",
+      "name": {
+        "en": "Hotel Noor International",
+        "bn": "হোটেল নূর ইন্টারন্যাশনাল"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "NS Road",
+        "bn": "এনএস রোড"
+      },
+      "address": {
+        "en": "NS Road Zero Point, Kushtia",
+        "bn": "এনএস রোড, কুষ্টিয়া"
+      },
+      "amenities": ["ac", "wifi", "restaurant"],
+      "priceBandBdt": {
+        "min": 1800,
+        "max": 3800
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["kushtia", "hotel noor international", "হোটেল নূর ইন্টারন্যাশনাল"]
+    },
+    {
+      "id": "stay-kushtia-3",
+      "districtSlug": "kushtia",
+      "name": {
+        "en": "Hotel Padma & Majampur Budget Inns",
+        "bn": "হোটেল পদ্মা আবাসিক"
+      },
+      "tier": "budget",
+      "area": {
+        "en": "Majampur Gate",
+        "bn": "মজমপুর গেট"
+      },
+      "address": {
+        "en": "Majampur Bus Stand, Kushtia",
+        "bn": "মজমপুর গেট, কুষ্টিয়া"
+      },
+      "amenities": ["ac", "wifi"],
+      "priceBandBdt": {
+        "min": 950,
+        "max": 2100
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["kushtia", "hotel padma & majampur budget inns", "হোটেল পদ্মা আবাসিক"]
     }
   ],
   "traditions": [
     {
-      "slug": "kushtia-living-tradition",
+      "slug": "kushtia-tradition-1",
       "districtSlug": "kushtia",
       "name": {
-        "en": "UNESCO Baul Song Heritage",
-        "bn": "ইউনেস্কো স্বীকৃত বাউল সংগীত ঐতিহ্য"
+        "en": "Baul Ektara Philosophy of Fakir Lalon Shah",
+        "bn": "লালন সাঁইয়ের বাউল তত্ত্ব ও একতারার গান"
       },
       "description": {
-        "en": "Baul mystic songs honoring humanity above caste and creed earned UNESCO Intangible Cultural Heritage recognition in 2005.",
-        "bn": "জাতি-ধর্ম নির্বিশেষে মানবতার জয়গান গাওয়া ফকির লালনের বাউল গান ২০০৫ সালে ইউনেস্কোর বিশ্ব সাংস্কৃতিক ঐতিহ্যের স্বীকৃতি পায়।"
+        "en": "Centuries-old egalitarian mystic humanism rejecting caste & division, passed orally through akhra sadhus in Cheuria.",
+        "bn": "'সব লোকে কয় লালন কী জাত সংসারে'—মানবধর্মের অসাম্প্রদায়িক বাউল দর্শন ও একতারার সুর।"
       },
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["kushtia", "unesco baul song heritage", "ইউনেস্কো স্বীকৃত বাউল সংগীত ঐতিহ্য"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "kushtia",
+        "baul ektara philosophy of fakir lalon shah",
+        "লালন সাঁইয়ের বাউল তত্ত্ব ও একতারার গান"
+      ]
+    },
+    {
+      "slug": "kushtia-tradition-2",
+      "districtSlug": "kushtia",
+      "name": {
+        "en": "Kumarkhali Textile & Sesame Confectionery",
+        "bn": "কুমারখালীর তাঁতবস্ত্র ও মিলপাড়ার তিলের খাজা"
+      },
+      "description": {
+        "en": "Artisan handloom towels (gamchhas) and sugar-coated sesame crisp craftsmanship sustained across generations.",
+        "bn": "কুমারখালীর বিখ্যাত গামছা-তাঁত এবং মিলপাড়ার খাস্তা তিলের খাজা।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "kushtia",
+        "kumarkhali textile & sesame confectionery",
+        "কুমারখালীর তাঁতবস্ত্র ও মিলপাড়ার তিলের খাজা"
+      ]
     }
   ],
   "stories": [
     {
-      "slug": "kushtia-short-history",
+      "slug": "kushtia-story-1",
       "districtSlug": "kushtia",
       "title": {
-        "en": "Cradle of Bengali Literature & Mystic Philosophy",
-        "bn": "বাংলা সাহিত্য ও বাউল দর্শনের তীর্থভূমি কুষ্টিয়া"
+        "en": "Ten Years at Shilaidaha That Changed Bengali Verse",
+        "bn": "শিলাইদহের দশ বছর যেভাবে বদলে দিল রবীন্দ্র সাহিত্য"
       },
       "summary": {
-        "en": "Where Fakir Lalon Shah, Rabindranath Tagore, and Mir Mosharraf Hossain shaped modern Bengali thought.",
-        "bn": "ফকির লালন শাহ, রবীন্দ্রনাথ ঠাকুর ও মীর মশাররফ হোসেনের স্মৃতিধন্য কুষ্টিয়ার সাংস্কৃতিক ইতিহাস।"
+        "en": "Houseboat cruises on the Padma and Gorai gave Tagore his rural voice.",
+        "bn": "পদ্মায় বোট ভ্রমণ আর শিলাইদহের গ্রামবাংলা রবীন্দ্রনাথের সাহিত্যে নতুন প্রাণ আনে।"
       },
       "body": {
-        "en": "Few districts rival Kushtia's literary footprint: in the 19th century Lalon Shah's humanist Baul ballads echoed beside the Kaliganga while Tagore's river journeys along the Padma at Shilaidaha transformed Bengali prose and poetry.",
-        "bn": "উনবিংশ শতকে কালীগঙ্গা ও গড়াই তীরে ফকির লালনের মানবতাবাদী গান এবং শিলাইদহে রবীন্দ্রনাথের পদ্মাবক্ষে বসবাস আধুনিক বাংলা সাহিত্য ও সংগীতকে সমৃদ্ধ করেছে।"
+        "en": "Aboard his wooden bajra houseboat Padma, Rabindranath translated early Gitanjali verses later awarded the 1913 Nobel Prize.",
+        "bn": "শিলাইদহে অবস্থানকালেই তিনি রচনা করেন 'সোনার তরী' ও 'গীতাঞ্জলি'-র অনেক অমর পঙ্‌ক্তি।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "kushtia",
-        "kushtia history",
-        "cradle of bengali literature & mystic philosophy",
-        "বাংলা সাহিত্য ও বাউল দর্শনের তীর্থভূমি কুষ্টিয়া"
+        "history",
+        "ten years at shilaidaha that changed bengali verse",
+        "শিলাইদহের দশ বছর যেভাবে বদলে দিল রবীন্দ্র সাহিত্য"
+      ]
+    },
+    {
+      "slug": "kushtia-story-2",
+      "districtSlug": "kushtia",
+      "title": {
+        "en": "Two Nights Every Year When Cheuria Never Sleeps",
+        "bn": "লালন মেলায় একতারার সুরে রাতজাগা ছেঁউড়িয়া"
+      },
+      "summary": {
+        "en": "During Kartik Tirodhan and Dol Purnima, thousands of white-robed Bauls sing non-stop till dawn.",
+        "bn": "কার্তিকের তিরোধান দিবস ও ফাল্গুনের দোলপূর্ণিমায় হাজারো বাউলের মিলনমেলা।"
+      },
+      "body": {
+        "en": "Beneath open tents along Kaliganga River, elders debate philosophy through improvised doha lyrics over steaming clay cups of tea.",
+        "bn": "দেশ-বিদেশ থেকে আসা বাউল সাধকদের গানে ও দর্শনে মুখর থাকে সমগ্র ছেঁউড়িয়া আখড়া।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "kushtia",
+        "history",
+        "two nights every year when cheuria never sleeps",
+        "লালন মেলায় একতারার সুরে রাতজাগা ছেঁউড়িয়া"
       ]
     }
   ],
   "events": [
     {
-      "slug": "kushtia-annual-festival",
+      "slug": "kushtia-event-1",
       "districtSlug": "kushtia",
       "name": {
-        "en": "Lalon Smaranotsab & Dol Purnima",
-        "bn": "লালন স্মরণোৎসব ও দোল পূর্ণিমা"
+        "en": "Lalon Tirodhan Festival & Dol Purnima Sadhu Sanga",
+        "bn": "লালন স্মরণোৎসব (অক্টোবর) ও দোলপূর্ণিমা"
       },
       "description": {
-        "en": "Three-day gathering of Baul minstrels at Chheuria Akhra with nonstop mystic songs.",
-        "bn": "ছেঁউড়িয়ার লালন আখড়ায় দেশ-বিদেশের বাউল সাধকদের তিন দিনব্যাপী সংগীত আসর।"
+        "en": "Three-day all-night Baul music & philosophy festival in Oct (1st Kartik) and March full moon.",
+        "bn": "১লা কার্তিক (অক্টোবর) লালন তিরোধান দিবস ও মার্চে দোলপূর্ণিমা বাউল উৎসব।"
       },
       "months": [3, 10],
-      "banglaCalendarNote": {
-        "en": "Dol Purnima & 1 Kartik",
-        "bn": "দোল পূর্ণিমা ও ১ কার্তিক"
-      },
       "location": {
-        "en": "Chheuria, Kushtia",
+        "en": "Lalon Akhra, Cheuria",
         "bn": "ছেঁউড়িয়া, কুষ্টিয়া"
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["kushtia", "festival", "mela", "kushtia"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "kushtia",
+        "festival",
+        "lalon tirodhan festival & dol purnima sadhu sanga",
+        "লালন স্মরণোৎসব (অক্টোবর) ও দোলপূর্ণিমা"
+      ]
     }
   ],
   "itineraries": [
     {
-      "slug": "kushtia-weekend-itinerary",
+      "slug": "kushtia-itinerary-1",
       "districtSlug": "kushtia",
       "title": {
-        "en": "2-Day Kushtia Explorer Plan",
-        "bn": "কুষ্টিয়া ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+        "en": "Lalon Akhra, Shilaidaha Kuthibari & Bheramara Bridge Day/Weekend",
+        "bn": "লালন আখড়া, শিলাইদহ কুঠিবাড়ি ও ভেড়ামারা সেতু ভ্রমণ"
       },
-      "durationDays": 2,
+      "durationDays": 1,
       "summary": {
-        "en": "A balanced two-day route from Dhaka covering Shilaidaha Rabindra Kuthibadi, signature local dishes, and cultural landmarks.",
-        "bn": "ঢাকা থেকে যাতায়াতসহ শিলাইদহ রবীন্দ্র কুঠিবাড়ী, স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+        "en": "Morning Shilaidaha Kuthibari -> Mir Mosharraf estate -> afternoon Lalon Akhra Baul gathering & NS Road Kulfi.",
+        "bn": "সকালে শিলাইদহ ও মীর মশাররফ বাস্তুভিটা -> বিকালে লালন আখড়ায় বাউল গান ও রাতে তিলের খাজা-কুলফি।"
       },
       "days": [
         {
           "dayNumber": 1,
           "title": {
-            "en": "Arrival & Shilaidaha Rabindra Kuthibadi",
-            "bn": "আগমন ও শিলাইদহ রবীন্দ্র কুঠিবাড়ী"
+            "en": "Shilaidaha Literature to Cheuria Bauls",
+            "bn": "শিলাইদহ থেকে ছেঁউড়িয়া লালন আখড়া"
           },
-          "placeSlugs": ["shilaidaha-kuthibadi"],
+          "placeSlugs": [
+            "shilaidaha-rabindra-kuthibari",
+            "mir-mosharraf-hossain-bastuvita",
+            "lalon-akhra-cheuria",
+            "kushtia-tagore-lodge-jhaudia-mosque",
+            "lalon-shah-and-hardinge-bheramara-bank"
+          ],
           "summary": {
-            "en": "Arrive from Dhaka, check into your local stay, explore Shilaidaha Rabindra Kuthibadi, and enjoy Kushtia Tiler Khaja & Malai Kulfi for dinner.",
-            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে শিলাইদহ রবীন্দ্র কুঠিবাড়ী ঘুরে দেখুন এবং রাতে কুষ্টিয়ার তিলের খাজা ও মালাই কুলফি উপভোগ করুন।"
-          }
-        },
-        {
-          "dayNumber": 2,
-          "title": {
-            "en": "Lalon Shah Akhra (Chheuriya) & Return to Dhaka",
-            "bn": "লালন শাহের আখড়া (ছেউড়িয়া) ও ঢাকায় ফেরা"
-          },
-          "placeSlugs": ["lalon-shah-akhra"],
-          "summary": {
-            "en": "Morning visit to Lalon Shah Akhra (Chheuriya), pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
-            "bn": "সকালে লালন শাহের আখড়া (ছেউড়িয়া) ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+            "en": "Shilaidaha Literature to Cheuria Bauls",
+            "bn": "শিলাইদহ থেকে ছেঁউড়িয়া লালন আখড়া"
           }
         }
       ],
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["kushtia", "itinerary", "2 day plan", "kushtia"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "kushtia",
+        "itinerary",
+        "lalon akhra, shilaidaha kuthibari & bheramara bridge day/weekend",
+        "লালন আখড়া, শিলাইদহ কুঠিবাড়ি ও ভেড়ামারা সেতু ভ্রমণ"
+      ]
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest-kushtia-1",
+      "districtSlug": "kushtia",
+      "name": {
+        "en": "Jahangir Hotel & Restaurant",
+        "bn": "জাহাঙ্গীর হোটেল অ্যান্ড রেস্টুরেন্ট"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "NS Road",
+        "bn": "এনএস রোড"
+      },
+      "address": {
+        "en": "Nawab Sirajuddaula Road, Kushtia Sadar",
+        "bn": "এনএস রোড, কুষ্টিয়া"
+      },
+      "signatureDishes": [
+        {
+          "en": "Beef Kala Bhuna, Polao Roast & Kalai",
+          "bn": "গরু ভুনা, পোলাও-রোস্ট ও মাছ"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 220,
+        "max": 480
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["kushtia", "jahangir hotel & restaurant", "জাহাঙ্গীর হোটেল অ্যান্ড রেস্টুরেন্ট"]
+    },
+    {
+      "id": "rest-kushtia-2",
+      "districtSlug": "kushtia",
+      "name": {
+        "en": "Desh Bidesh / Bhai Bhai Tiler Khaja",
+        "bn": "দেশ বিদেশ তিলের খাজা কারখানা"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "Char-Mill Para",
+        "bn": "মিলপাড়া"
+      },
+      "address": {
+        "en": "Millpara Main Lane, Kushtia Sadar",
+        "bn": "মিলপাড়া, কুষ্টিয়া"
+      },
+      "signatureDishes": [
+        {
+          "en": "Original Sesame Tiler Khaja",
+          "bn": "আসল কুষ্টিয়ার তিলের খাজা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 150,
+        "max": 400
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "kushtia",
+        "desh bidesh / bhai bhai tiler khaja",
+        "দেশ বিদেশ তিলের খাজা কারখানা"
+      ]
+    },
+    {
+      "id": "rest-kushtia-3",
+      "districtSlug": "kushtia",
+      "name": {
+        "en": "Al-Amin / Original NS Road Kulfi Corner",
+        "bn": "আসল এনএস রোড কুলফি মালাই"
+      },
+      "type": "tea-cabin",
+      "area": {
+        "en": "NS Road",
+        "bn": "এনএস রোড"
+      },
+      "address": {
+        "en": "Opposite Public Library, NS Road, Kushtia",
+        "bn": "পাবলিক লাইব্রেরির বিপরীতে, এনএস রোড"
+      },
+      "signatureDishes": [
+        {
+          "en": "Clay-Pot Kulfi Malai & Faluda",
+          "bn": "মাটির ভাঁড়ের কুলফি ও ফালুদা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 50,
+        "max": 160
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "kushtia",
+        "al-amin / original ns road kulfi corner",
+        "আসল এনএস রোড কুলফি মালাই"
+      ]
+    },
+    {
+      "id": "rest-kushtia-4",
+      "districtSlug": "kushtia",
+      "name": {
+        "en": "Ashok / Maheswar Mistanna Bhandar",
+        "bn": "অশোক ও মহেশ্বর মিষ্টান্ন ভাণ্ডার"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "Boro Bazar",
+        "bn": "বড় বাজার"
+      },
+      "address": {
+        "en": "Boro Bazar Main Rd, Kushtia",
+        "bn": "বড় বাজার, কুষ্টিয়া"
+      },
+      "signatureDishes": [
+        {
+          "en": "Rajbhog, Curd & Chhenar Sandesh",
+          "bn": "রাজভোগ, দই ও সন্দেশ"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 100,
+        "max": 280
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "kushtia",
+        "ashok / maheswar mistanna bhandar",
+        "অশোক ও মহেশ্বর মিষ্টান্ন ভাণ্ডার"
+      ]
+    },
+    {
+      "id": "rest-kushtia-5",
+      "districtSlug": "kushtia",
+      "name": {
+        "en": "Arshi Nagar / Garai Kitchen Lounge",
+        "bn": "আরশীনগর রেস্তোরাঁ"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Majampur",
+        "bn": "মজমপুর"
+      },
+      "address": {
+        "en": "Hospital Mor, Majampur, Kushtia",
+        "bn": "মজমপুর, কুষ্টিয়া"
+      },
+      "signatureDishes": [
+        {
+          "en": "Kacchi Biryani & Tandoori",
+          "bn": "কাচ্চি বিরিয়ানি ও তন্দুরি"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 280,
+        "max": 650
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["kushtia", "arshi nagar / garai kitchen lounge", "আরশীনগর রেস্তোরাঁ"]
+    }
+  ],
+  "heritages": [
+    {
+      "slug": "kushtia-heritage-1",
+      "districtSlug": "kushtia",
+      "name": {
+        "en": "Lalon Mystic Tradition & Shilaidaha Kuthibari",
+        "bn": "ফকির লালন আখড়া ও শিলাইদহ রবীন্দ্র কুঠিবাড়ি"
+      },
+      "heritageType": "cultural",
+      "summary": {
+        "en": "Baul heritage complex paired with UNESCO-linked Tagore sanctuary and Mir Mosharraf archive.",
+        "bn": "বাউল দর্শনের মূল কেন্দ্র, রবীন্দ্রনাথের কুঠিবাড়ি ও মীর মশাররফ স্মৃতি।"
+      },
+      "period": {
+        "en": "19th century CE",
+        "bn": "১৯শ শতক"
+      },
+      "unescoFlag": false,
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "kushtia",
+        "lalon mystic tradition & shilaidaha kuthibari",
+        "ফকির লালন আখড়া ও শিলাইদহ রবীন্দ্র কুঠিবাড়ি"
+      ]
     }
   ]
 }

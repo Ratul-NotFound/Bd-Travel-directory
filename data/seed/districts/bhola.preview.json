@@ -8,21 +8,13 @@
     "division": "barishal",
     "tier": "preview",
     "tagline": {
-      "en": "Bangladesh's largest river island framing Monpura sunsets and Char Kukri-Mukri",
-      "bn": "বাংলাদেশের বৃহত্তম দ্বীপ জেলা—মনপুরা ও চর কুকরি-মুকরির প্রাকৃতিক স্বর্গ"
+      "en": "Bangladesh's largest island: Monpura grasslands, Char Kukri Mukri deer, Tarua Beach & 225-ft Jacob Tower",
+      "bn": "দেশের বৃহত্তম দ্বীপ ভোলা: মনপুরা দ্বীপ, চর কুকরি মুকরি, তারুয়া সৈকত ও ২২৫ ফুট জ্যাকব টাওয়ার"
     },
     "knownFor": [
       {
-        "en": "Monpura Island",
-        "bn": "মনপুরা দ্বীপ"
-      },
-      {
-        "en": "Char Kukri-Mukri sanctuary",
-        "bn": "চর কুকরি-মুকরি"
-      },
-      {
-        "en": "Jacob Tower (Char Fasson)",
-        "bn": "জ্যাকব টাওয়ার"
+        "en": "Monpura Island, Char Kukri Mukri Wildlife Sanctuary, Tarua Virgin Beach, Jacob Tower & Buffalo Curd",
+        "bn": "মনপুরা দ্বীপ, চর কুকরি মুকরি, তারুয়া সমুদ্র সৈকত, জ্যাকব টাওয়ার ও মহিষের দই"
       }
     ],
     "distanceFromDhakaKm": 195,
@@ -33,8 +25,8 @@
     "heroMedia": {
       "url": "/images/photos/bhola-hero.webp",
       "alt": {
-        "en": "Editorial vector vista representing Bhola district in barishal division",
-        "bn": "বরিশাল বিভাগের ভোলা জেলার দৃশ্যপট"
+        "en": "Scenic landmark and cultural heritage of Bhola District",
+        "bn": "ভোলা জেলার ঐতিহাসিক ও প্রাকৃতিক দৃশ্যপট"
       },
       "credit": "Ekramul haque shamim (Wikimedia Commons)",
       "license": "cc-by-sa",
@@ -42,427 +34,1142 @@
       "height": 720,
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%AD%E0%A7%8B%E0%A6%B2%E0%A6%BE_%E0%A6%B9%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0_%E0%A6%AC%E0%A6%9B%E0%A6%B0%E0%A7%87%E0%A6%B0_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6.jpg"
     },
-    "bestMonths": [11, 12, 1, 2],
+    "bestMonths": [11, 12, 1, 2, 3],
     "nearbyDistrictSlugs": ["lakshmipur", "barishal", "patuakhali"],
-    "updatedAt": "2026-12-15",
-    "searchAliases": ["bhola", "ভোলা", "monpura", "kukri mukri"]
+    "updatedAt": "2026-12-27",
+    "searchAliases": ["bhola", "ভোলা", "monpura", "kukri mukri"],
+    "introStory": {
+      "en": "Isolated gracefully by Meghna and Tetulia channels as Bangladesh's largest island district, Bhola hides idyllic wild deer mangroves at Char Kukri Mukri, deserted red-crab sands at Tarua Sea Beach, Char Fasson's 225-ft Jacob observation tower, lush Monpura pastures, and thick clay-pot buffalo curd.",
+      "bn": "মেঘনা-তেঁতুলিয়া ঘেরা দেশের বৃহত্তম দ্বীপজেলা ভোলা—এখানে আছে ম্যানগ্রোভ-হরিণের চর কুকরি মুকরি, নির্জন তারুয়া সমুদ্র সৈকত, চরফ্যাশনের ২২৫ ফুট জ্যাকব টাওয়ার, সবুজ মনপুরা দ্বীপ ও বিখ্যাত মহিষের দই।"
+    },
+    "climateSummary": {
+      "en": "Nov–Feb guarantees calm Lower Meghna & Bay crossings to Monpura & Char Kukri Mukri; avoid rough Jun–Sep squalls.",
+      "bn": "নভেম্বর–ফেব্রুয়ারি দ্বীপ ও সাগর মোহনা ভ্রমণের সবচেয়ে নিরাপদ ও মনোরম সময়।"
+    },
+    "upazilas": [
+      {
+        "en": "Bhola Sadar (Ilisha)",
+        "bn": "Bhola Sadar (Ilisha)"
+      },
+      {
+        "en": "Char Fasson (Kukri Mukri/Jacob Tower)",
+        "bn": "Char Fasson (Kukri Mukri/Jacob Tower)"
+      },
+      {
+        "en": "Monpura",
+        "bn": "Monpura"
+      },
+      {
+        "en": "Lalmohan",
+        "bn": "Lalmohan"
+      },
+      {
+        "en": "Borhanuddin",
+        "bn": "Borhanuddin"
+      },
+      {
+        "en": "Tazumuddin",
+        "bn": "Tazumuddin"
+      },
+      {
+        "en": "Daulatkhan",
+        "bn": "Daulatkhan"
+      }
+    ],
+    "localTransportGuide": {
+      "en": "For mainland Char Fasson (Jacob Tower, 1.5 hr bus south of Bhola Town) -> head to Kachhipia Ghat for 1 hr boat to Char Kukri Mukri & Tarua Beach. For Monpura Island, take Sadarghat overnight launches directly to Monpura Ramnewaz Ghat.",
+      "bn": "ভোলা সদর থেকে চরফ্যাশন (জ্যাকব টাওয়ার) বাসে ১.৫ ঘণ্টা -> কচ্ছপিয়া ঘাট থেকে ট্রলারে চর কুকরি মুকরি ও তারুয়া সৈকত। মনপুরা যেতে সদরঘাট থেকে সরাসরি লঞ্চে রামনেওয়াজ ঘাট নামা সহজ।"
+    },
+    "dailyBudgetBdt": {
+      "budget": {
+        "min": 1050,
+        "max": 1500
+      },
+      "mid": {
+        "min": 2720,
+        "max": 4420
+      },
+      "luxury": {
+        "min": 5525,
+        "max": 10400
+      }
+    },
+    "emergencyContacts": {
+      "touristPolice": "01320-165999 / 999",
+      "districtHospital": "Bhola 250 Bed General Hospital (0491-61401)",
+      "fireService": "16163 / 999"
+    },
+    "foreignVisitorInfo": {
+      "permitRequired": false,
+      "atmAndCashNote": {
+        "en": "ATMs operate in Bhola Sadar; carry BDT cash for local rickshaws, boats, and village eateries.",
+        "bn": "ভোলা সদরে এটিএম সুবিধা রয়েছে; স্থানীয় রিকশা, নৌকা ও বাজারের জন্য নগদ টাকা রাখুন।"
+      },
+      "networkCoverage": {
+        "en": "Reliable 4G mobile coverage across Bhola Sadar and main tourist highways.",
+        "bn": "ভোলা সদর ও প্রধান সড়কে ভালো ৪জি নেটওয়ার্ক পাওয়া যায়।"
+      },
+      "etiquetteAndSafety": {
+        "en": "Always travel to outer islands (Char Kukri Mukri / Dhal Char / Monpura) with life jackets during calm dry-season weather; zero special permits required.",
+        "bn": "বাইরের দ্বীপে নৌযাত্রায় আবহাওয়া দেখে ও লাইফ জ্যাকেট পরে যাত্রা করুন; কোনো পারমিট লাগে না।"
+      },
+      "touristPoliceContact": "01320-165999 / 999"
+    },
+    "directoryTags": ["island", "nature", "beach", "river-cruise", "food"]
   },
   "places": [
     {
-      "slug": "monpura-island-char-kukri-mukri",
+      "slug": "char-kukri-mukri-sanctuary",
       "districtSlug": "bhola",
       "name": {
-        "en": "Monpura Island & Char Kukri Mukri",
-        "bn": "মনপুরা দ্বীপ ও চর কুকরি মুকরি"
+        "en": "Char Kukri Mukri Mangrove Sanctuary & Tarua Beach",
+        "bn": "চর কুকরি মুকরি অভয়ারণ্য ও তারুয়া সৈকত"
       },
       "category": "island",
       "coordinates": {
-        "lat": 22.6859,
-        "lng": 90.6482
+        "lat": 21.9285,
+        "lng": 90.6422
+      },
+      "upazila": {
+        "en": "Char Fasson",
+        "bn": "Char Fasson"
+      },
+      "howToReachFromSadar": {
+        "en": "1.5 hr bus/bike south to Char Fasson -> 30 min to Kachhipia Ghat -> 1 hr boat across canal to Kukri Mukri -> trawler/bike to Tarua Beach.",
+        "bn": "চরফ্যাশন হয়ে কচ্ছপিয়া ঘাট থেকে ট্রলারে ১ ঘণ্টায় চর কুকরি মুকরি ও তারুয়া সমুদ্র সৈকত।"
+      },
+      "recommendedDurationMin": {
+        "min": 300,
+        "max": 1440
       },
       "story": {
-        "en": "Idyllic Meghna estuary islands ringed by mangrove forests, spotted deer, cycling paths, and golden sunsets.",
-        "bn": "মেঘনা মোহনার অপূর্ব দ্বীপ মনপুরা ও চর কুকরি মুকরি—ম্যানগ্রোভ বন, হরিণ ও সূর্যাস্তের স্বর্গ।"
+        "en": "Lush southernmost island reserve nicknamed Mini-Sundarbans, hiding herds of wild chital deer inside dense Keora forests beside golden-red-crab Tarua Virgin Beach.",
+        "bn": "দক্ষিণ প্রান্তের কেওড়া বনের ম্যানগ্রোভ দ্বীপ; বন্য হরিণ, পরিযায়ী পাখি ও লাল কাঁকড়ার নির্জন তারুয়া সমুদ্র সৈকত।"
       },
       "openingHours": {
-        "en": "Best Nov–Mar",
-        "bn": "সেরা সময় নভেম্বর–মার্চ"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
-      "bestMonths": [11, 12, 1, 2],
+      "bestMonths": [11, 12, 1, 2, 3],
       "unescoFlag": false,
       "media": [
         {
-          "url": "/images/photos/bhola-hero.webp",
+          "url": "/images/photos/saint-martins-island.webp",
           "alt": {
-            "en": "Monpura Island & Char Kukri Mukri",
-            "bn": "মনপুরা দ্বীপ ও চর কুকরি মুকরি"
+            "en": "Char Kukri Mukri Mangrove Sanctuary & Tarua Beach",
+            "bn": "চর কুকরি মুকরি অভয়ারণ্য ও তারুয়া সৈকত"
           },
-          "credit": "Ekramul haque shamim (Wikimedia Commons)",
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%AD%E0%A7%8B%E0%A6%B2%E0%A6%BE_%E0%A6%B9%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0_%E0%A6%AC%E0%A6%9B%E0%A6%B0%E0%A7%87%E0%A6%B0_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6.jpg",
-          "width": 1280,
-          "height": 720
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "bhola",
-        "monpura island char kukri mukri",
-        "monpura island & char kukri mukri",
-        "মনপুরা দ্বীপ ও চর কুকরি মুকরি"
+        "char kukri mukri sanctuary",
+        "char kukri mukri mangrove sanctuary & tarua beach",
+        "চর কুকরি মুকরি অভয়ারণ্য ও তারুয়া সৈকত"
       ]
     },
     {
-      "slug": "jacob-tower-charfasson",
+      "slug": "monpura-island-meghna",
       "districtSlug": "bhola",
       "name": {
-        "en": "Jacob Watchtower (Charfasson) & Dhal Char",
-        "bn": "জ্যাকব টাওয়ার (চরফ্যাশন) ও ঢাল চর"
+        "en": "Monpura Island (Meadows & Buffalo Pastures)",
+        "bn": "মনপুরা দ্বীপ"
       },
-      "category": "heritage",
+      "category": "island",
       "coordinates": {
-        "lat": 22.6999,
-        "lng": 90.6622
+        "lat": 22.2995,
+        "lng": 90.9612
+      },
+      "upazila": {
+        "en": "Monpura",
+        "bn": "Monpura"
+      },
+      "howToReachFromSadar": {
+        "en": "Overnight Sadarghat->Hatiya launches (MV Farhan / Tashrif) dock directly at Monpura Ramnewaz Ghat at 05:30 AM, or speedboat from Tazumuddin Ghat (45 min).",
+        "bn": "ঢাকা সদরঘাট থেকে সরাসরি হাতিয়াগামী লঞ্চে মনপুরা রামনেওয়াজ ঘাটে নামা যায়, অথবা তজুমদ্দিন ঘাট থেকে স্পিডবোটে ৪৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 240,
+        "max": 900
       },
       "story": {
-        "en": "225-foot Eiffel-inspired observation tower in Charfasson overlooking surrounding deltaic islands.",
-        "bn": "চরফ্যাশনে অবস্থিত উপমহাদেশের অন্যতম উঁচু ২২৫ ফুট জ্যাকব ওয়াচ টাওয়ার।"
+        "en": "Idyllic isolated delta island rising serenely from Lower Meghna currents, famous for emerald grazing embankments, deer groves, and buffalo milk curd.",
+        "bn": "মেঘনার বুকে জেগে ওঠা শান্ত সবুজ দ্বীপ; চৌধুরী প্রজেক্ট, ম্যানগ্রোভ বন ও খাঁটি মহিষের দইয়ের জন্য খ্যাত।"
       },
       "openingHours": {
-        "en": "09:00–17:30",
-        "bn": "সকাল ৯:০০–বিকাল ৫:৩০"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
-      "bestMonths": [11, 12, 1, 2],
+      "bestMonths": [11, 12, 1, 2, 3],
       "unescoFlag": false,
       "media": [
         {
           "url": "/images/photos/bhola-hero.webp",
           "alt": {
-            "en": "Jacob Watchtower (Charfasson) & Dhal Char",
-            "bn": "জ্যাকব টাওয়ার (চরফ্যাশন) ও ঢাল চর"
+            "en": "Monpura Island (Meadows & Buffalo Pastures)",
+            "bn": "মনপুরা দ্বীপ"
           },
-          "credit": "Ekramul haque shamim (Wikimedia Commons)",
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%AD%E0%A7%8B%E0%A6%B2%E0%A6%BE_%E0%A6%B9%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0_%E0%A6%AC%E0%A6%9B%E0%A6%B0%E0%A7%87%E0%A6%B0_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6.jpg",
-          "width": 1280,
-          "height": 720
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "bhola",
-        "jacob tower charfasson",
-        "jacob watchtower (charfasson) & dhal char",
-        "জ্যাকব টাওয়ার (চরফ্যাশন) ও ঢাল চর"
+        "monpura island meghna",
+        "monpura island (meadows & buffalo pastures)",
+        "মনপুরা দ্বীপ"
+      ]
+    },
+    {
+      "slug": "jacob-tower-char-fasson",
+      "districtSlug": "bhola",
+      "name": {
+        "en": "Jacob Watchtower (225-ft Char Fasson Sky Tower)",
+        "bn": "জ্যাকব টাওয়ার, চরফ্যাশন"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 22.1852,
+        "lng": 90.7615
+      },
+      "upazila": {
+        "en": "Char Fasson",
+        "bn": "Char Fasson"
+      },
+      "howToReachFromSadar": {
+        "en": "1.5 hr bus south directly from Bhola Town to Char Fasson Central Square.",
+        "bn": "ভোলা সদর থেকে দক্ষিণে বাসে দেড় ঘণ্টায় চরফ্যাশন জিরো পয়েন্ট।"
+      },
+      "recommendedDurationMin": {
+        "min": 45,
+        "max": 75
+      },
+      "story": {
+        "en": "Subcontinent's tallest Eiffel-inspired 18-story tourist watchtower with glass capsule elevator overlooking Bay islets, Fashion Square, and Meghna horizons.",
+        "bn": "উপমহাদেশের অন্যতম সুউচ্চ ১৮ তলা (২২৫ ফুট) ক্যাপসুল লিফটসমৃদ্ধ ওয়াচটাওয়ার ও ফ্যাশন স্কয়ার।"
+      },
+      "entryFeeBdt": {
+        "min": 100,
+        "max": 100
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/bhola-hero.webp",
+          "alt": {
+            "en": "Jacob Watchtower (225-ft Char Fasson Sky Tower)",
+            "bn": "জ্যাকব টাওয়ার, চরফ্যাশন"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "bhola",
+        "jacob tower char fasson",
+        "jacob watchtower (225-ft char fasson sky tower)",
+        "জ্যাকব টাওয়ার, চরফ্যাশন"
+      ]
+    },
+    {
+      "slug": "tuin-nadir-tuwa-sadar-tulathali",
+      "districtSlug": "bhola",
+      "name": {
+        "en": "Tulathali Meghna Eco Bank & Bir Shreshtha Mostafa Kamal Museum",
+        "bn": "তুলাতলি মেঘনা তীর ও বীরশ্রেষ্ঠ মোস্তফা কামাল জাদুঘর"
+      },
+      "category": "museum",
+      "coordinates": {
+        "lat": 22.6422,
+        "lng": 90.6925
+      },
+      "upazila": {
+        "en": "Bhola Sadar (Alinagar)",
+        "bn": "Bhola Sadar (Alinagar)"
+      },
+      "howToReachFromSadar": {
+        "en": "15 min auto east/south from Bhola Bangla School Mor to Alinagar & Tulathali Meghna Ghat.",
+        "bn": "ভোলা সদর থেকে অটোতে আলীনগর জাদুঘর ও তুলাতলি মেঘনা তীরে ১৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 110
+      },
+      "story": {
+        "en": "Memorial museum honoring 1971 hero Sipahi Mostafa Kamal beside tranquil Tulathali Meghna promenade and Shahbazpur Gas Field plains.",
+        "bn": "বীরশ্রেষ্ঠ সিপাহী মোহাম্মদ মোস্তফা কামাল জাদুঘর এবং তুলাতলিতে মেঘনার বিশাল ঢেউ ও সবুজ পাড়।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/boro-station-chandpur.webp",
+          "alt": {
+            "en": "Tulathali Meghna Eco Bank & Bir Shreshtha Mostafa Kamal Museum",
+            "bn": "তুলাতলি মেঘনা তীর ও বীরশ্রেষ্ঠ মোস্তফা কামাল জাদুঘর"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "bhola",
+        "tuin nadir tuwa sadar tulathali",
+        "tulathali meghna eco bank & bir shreshtha mostafa kamal museum",
+        "তুলাতলি মেঘনা তীর ও বীরশ্রেষ্ঠ মোস্তফা কামাল জাদুঘর"
+      ]
+    },
+    {
+      "slug": "betua-parshantika-park-lalmohan",
+      "districtSlug": "bhola",
+      "name": {
+        "en": "Betua Prashantika Eco-Riverfront & Sajib Wazed Park",
+        "bn": "বেতুয়া প্রশান্তিকা পার্ক (লালমোহন) ও চর মন্তাজ"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 22.1385,
+        "lng": 90.8052
+      },
+      "upazila": {
+        "en": "Lalmohan / Char Fasson",
+        "bn": "Lalmohan / Char Fasson"
+      },
+      "howToReachFromSadar": {
+        "en": "1.5 hr bus south to Lalmohan -> 15 min auto east to Betua Launch Ghat.",
+        "bn": "লালমোহন হয়ে বেতুয়া ঘাট পিকনিক স্পটে ১৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 110
+      },
+      "story": {
+        "en": "Scenic riverfront pier beside Betua Meghna bend framed by riverside cafes, coastal winds, and sunset fishing sails.",
+        "bn": "মেঘনার বুকে বেতুয়া ঘাট সংলগ্ন মনোরম বিনোদন ও সূর্যাস্ত দর্শন উদ্যান।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/patenga-beach.webp",
+          "alt": {
+            "en": "Betua Prashantika Eco-Riverfront & Sajib Wazed Park",
+            "bn": "বেতুয়া প্রশান্তিকা পার্ক (লালমোহন) ও চর মন্তাজ"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "bhola",
+        "betua parshantika park lalmohan",
+        "betua prashantika eco-riverfront & sajib wazed park",
+        "বেতুয়া প্রশান্তিকা পার্ক (লালমোহন) ও চর মন্তাজ"
       ]
     }
   ],
   "foods": [
     {
-      "slug": "bhola-mahish-dahi-ilish",
+      "slug": "bhola-mohisher-kachha-doi",
       "districtSlug": "bhola",
       "name": {
-        "en": "Bhola Buffalo Curd (Mahish Dahi) & Meghna Ilish",
-        "bn": "ভোলার মহিষের কাঁচা দই ও মেঘনার ইলিশ"
+        "en": "Bhola & Monpura Raw Buffalo Milk Curd (Mahish Doi)",
+        "bn": "ভোলার বিখ্যাত খাঁটি মহিষের কাঁচা দই"
       },
       "description": {
-        "en": "Legendary unboiled clay-pot buffalo curd served with warm rice or honey, alongside fresh Bhola hilsa.",
-        "bn": "ভোলার বিখ্যাত মাটির টালির মহিষের কাঁচা দই ও মেঘনা মোহনার তাজা ইলিশ।"
+        "en": "Velvety, naturally rich unboiled buffalo milk curd cultured in glazed earthen pots (tali) eaten famously with puffed rice, molasses, or sweet biscuits.",
+        "bn": "দুধ না ফুটিয়েই মাটির টালিতে পাতা ২০০ বছরের ঐতিহ্যবাহী ঘন খাঁটি মহিষের কাঁচা দই।"
       },
       "priceRangeBdt": {
-        "min": 200,
-        "max": 550
+        "min": 220,
+        "max": 380
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Bhola Heritage Kitchen",
-            "bn": "ভোলা ঐতিহ্যবাহী খাবার"
+            "en": "Ghosh Patti / Bhola Doi House",
+            "bn": "ঘোষপট্টি দই ঘর (ভোলা সদর)"
           },
           "area": {
-            "en": "Bhola Sadar & Charfasson",
-            "bn": "ভোলা সদর ও চরফ্যাশন"
+            "en": "Bangla School Mor",
+            "bn": "ঘোষপট্টি"
           }
         }
       ],
       "media": {
         "url": "/images/photos/bogurar-doi-gi.webp",
         "alt": {
-          "en": "Bhola Buffalo Curd (Mahish Dahi) & Meghna Ilish",
-          "bn": "ভোলার মহিষের কাঁচা দই ও মেঘনার ইলিশ"
+          "en": "Bhola & Monpura Raw Buffalo Milk Curd (Mahish Doi)",
+          "bn": "ভোলার বিখ্যাত খাঁটি মহিষের কাঁচা দই"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "bhola",
-        "bhola mahish dahi ilish",
-        "bhola buffalo curd (mahish dahi) & meghna ilish",
-        "ভোলার মহিষের কাঁচা দই ও মেঘনার ইলিশ"
+        "bhola mohisher kachha doi",
+        "bhola & monpura raw buffalo milk curd (mahish doi)",
+        "ভোলার বিখ্যাত খাঁটি মহিষের কাঁচা দই"
       ]
     },
     {
-      "slug": "bhola-signature-specialty",
+      "slug": "bhola-ilish-paturi-chingri",
       "districtSlug": "bhola",
       "name": {
-        "en": "Coconut Pitha & Estuary Crab Bhuna",
-        "bn": "নারিকেলের দুধ-পিঠা ও কাঁকড়া ভুনা"
+        "en": "Ilisha & Meghna Fresh Silver Ilish Fry",
+        "bn": "ভোলার মেঘনা-তেঁতুলিয়ার টাটকা ইলিশ ও ডিম"
       },
       "description": {
-        "en": "Steamed coconut-filled pitha soaked in sweet date milk alongside spiced coastal crab bhuna.",
-        "bn": "রসে ভেজানো নারিকেলের পিঠা ও উপকূলীয় মসলাদার কাঁকড়া ভুনা।"
+        "en": "Full-bodied sea-migrating Ilish caught directly off Ilisha & Monpura nets, fried golden in mustard oil.",
+        "bn": "ইলিশা ও মনপুরার মেঘনা মোহনায় ধরা পড়া চকচকে রূপালি ইলিশ ভাজা।"
       },
       "priceRangeBdt": {
-        "min": 180,
+        "min": 350,
+        "max": 850
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Char Kukri Mukri Rest House / Bhola Kitchens",
+            "bn": "ভোলা সদর ও কুকরি মুকরি হোটেল"
+          },
+          "area": {
+            "en": "Sadar / Kukri Mukri",
+            "bn": "সদর / কুকরি মুকরি"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/bangladesh-hilsa-ilish.webp",
+        "alt": {
+          "en": "Ilisha & Meghna Fresh Silver Ilish Fry",
+          "bn": "ভোলার মেঘনা-তেঁতুলিয়ার টাটকা ইলিশ ও ডিম"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "bhola",
+        "bhola ilish paturi chingri",
+        "ilisha & meghna fresh silver ilish fry",
+        "ভোলার মেঘনা-তেঁতুলিয়ার টাটকা ইলিশ ও ডিম"
+      ]
+    },
+    {
+      "slug": "bhola-khejur-ras-coconut-duck",
+      "districtSlug": "bhola",
+      "name": {
+        "en": "Monpura Char Duck Curry & Coconut Pitha",
+        "bn": "মনপুরার চরের হাঁস ভুনা ও নারকেল-গুড় পিঠা"
+      },
+      "description": {
+        "en": "Slow-braised island duck curry served warm alongside freshly tapped winter coconut milk pitha.",
+        "bn": "দ্বীপাঞ্চলের তাজা হাঁসের মাংস ভুনা ও নারকেলের দুধে ভাজা পিঠা।"
+      },
+      "priceRangeBdt": {
+        "min": 220,
         "max": 480
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Bhola Central Bazaar & Heritage Hotels",
-            "bn": "ভোলা কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+            "en": "Monpura Hazirhat Hotel / Char Fasson Dine",
+            "bn": "হাজিরহাট ও চরফ্যাশন হোটেল"
           },
           "area": {
-            "en": "Bhola Sadar",
-            "bn": "ভোলা সদর"
+            "en": "Monpura / Char Fasson",
+            "bn": "মনপুরা"
           }
         }
       ],
       "media": {
-        "url": "/images/photos/coconut-pitha-bagerhat.webp",
+        "url": "/images/photos/barind-duck-curry.webp",
         "alt": {
-          "en": "Coconut Pitha & Estuary Crab Bhuna",
-          "bn": "নারিকেলের দুধ-পিঠা ও কাঁকড়া ভুনা"
+          "en": "Monpura Char Duck Curry & Coconut Pitha",
+          "bn": "মনপুরার চরের হাঁস ভুনা ও নারকেল-গুড় পিঠা"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-26",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "bhola",
-        "coconut pitha & estuary crab bhuna",
-        "নারিকেলের দুধ-পিঠা ও কাঁকড়া ভুনা"
+        "bhola khejur ras coconut duck",
+        "monpura char duck curry & coconut pitha",
+        "মনপুরার চরের হাঁস ভুনা ও নারকেল-গুড় পিঠা"
       ]
     }
   ],
   "products": [],
   "routes": [
     {
-      "id": "dhaka-bhola-launch",
+      "id": "dhaka-bhola-launch-1",
       "districtSlug": "bhola",
       "origin": "dhaka",
       "summaryMode": "launch",
       "easiestBadge": true,
       "totalDistanceKm": 195,
       "totalDurationMin": {
-        "min": 383,
-        "max": 518
+        "min": 480,
+        "max": 552
       },
       "totalFareBdt": {
-        "min": 450,
-        "max": 2500
+        "min": 350,
+        "max": 2800
       },
-      "tips": {
-        "en": "Luxury overnight launches connect Sadarghat directly to Ilisha, Bhola, and Monpura.",
-        "bn": "সদরঘাট থেকে প্রতি রাতে বিলাসবহুল লঞ্চ ভোলা ও মনপুরার উদ্দেশ্যে ছাড়ে।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Deck Passenger (Sadarghat -> Bhola Ilisha / Betua / Monpura)",
+            "bn": "ডেক শ্রেণি"
+          },
+          "fareBdt": {
+            "min": 350,
+            "max": 350
+          }
+        },
+        {
+          "className": {
+            "en": "Single Cabin (MV Bhola / Karnaphuli / Tashrif / Farhan)",
+            "bn": "সিঙ্গেল কেবিন"
+          },
+          "fareBdt": {
+            "min": 1300,
+            "max": 1300
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Evening overnight launches (18:00–21:00) from Dhaka Sadarghat directly to Bhola, Lalmohan, Char Fasson (Betua), or Monpura (plus 4h Green Line daytime catamarans to Ilisha!)",
+        "bn": "সদরঘাট থেকে সন্ধ্যা ও রাতের লঞ্চে ভোলা ইলিশা, বেতুয়া (চরফ্যাশন) ও মনপুরা (এবং দিনে দ্রুতগতির গ্রিন লাইন ওয়াটারবাস)"
       },
+      "localLastMile": {
+        "en": "Arrive dawn at Ilisha or Betua Ghat directly onto town auto/bus hubs",
+        "bn": "ভোরে ইলিশা বা বেতুয়া ঘাটে নেমেই অটো ও বাস পাওয়া যায়"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "launch",
           "fromHub": {
-            "en": "Sadarghat Launch Terminal, Dhaka",
-            "bn": "সদরঘাট লঞ্চ টার্মিনাল, ঢাকা"
+            "en": "Dhaka Sadarghat",
+            "bn": "ঢাকা সদরঘাট"
           },
           "toHub": {
-            "en": "Bhola Sadar",
-            "bn": "ভোলা সদর"
+            "en": "Bhola (Ilisha / Betua / Monpura)",
+            "bn": "ভোলা (ইলিশা / বেতুয়া)"
           },
-          "operators": [],
+          "operators": [
+            "MV Karnaphuli",
+            "MV Bhola",
+            "MV Tashrif",
+            "MV Farhan",
+            "Green Line Waterbus"
+          ],
           "durationMin": {
-            "min": 383,
-            "max": 518
+            "min": 480,
+            "max": 552
           },
           "fareBdt": {
-            "min": 450,
-            "max": 2500
-          },
-          "note": {
-            "en": "Luxury overnight launches connect Sadarghat directly to Ilisha, Bhola, and Monpura.",
-            "bn": "সদরঘাট থেকে প্রতি রাতে বিলাসবহুল লঞ্চ ভোলা ও মনপুরার উদ্দেশ্যে ছাড়ে।"
+            "min": 350,
+            "max": 2800
           }
         }
       ],
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["bhola", "dhaka", "launch", "dhaka to bhola"]
     },
     {
-      "id": "dhaka-bhola-bus-alt",
+      "id": "dhaka-bhola-bus-2",
       "districtSlug": "bhola",
       "origin": "dhaka",
       "summaryMode": "bus",
       "easiestBadge": false,
-      "totalDistanceKm": 195,
+      "totalDistanceKm": 230,
       "totalDurationMin": {
-        "min": 234,
-        "max": 312
+        "min": 360,
+        "max": 414
       },
       "totalFareBdt": {
-        "min": 429,
-        "max": 819
+        "min": 650,
+        "max": 1100
       },
-      "tips": {
-        "en": "Frequent AC and non-AC coaches depart Gabtoli, Mohakhali, or Sayedabad for Bhola throughout the day.",
-        "bn": "ঢাকার গাবতলী, মহাখালী বা সায়েদাবাদ থেকে সারা দিন ভোলা-গামী এসি ও নন-এসি বাস পাওয়া যায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Padma-Barishal Bus + Laharhat Ferry/Speedboat + Bhola Shuttle",
+            "bn": "বরিশাল পর্যন্ত বাস + স্পিডবোট"
+          },
+          "fareBdt": {
+            "min": 720,
+            "max": 720
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Fast daytime option: 3 hr Padma-bridge bus to Barishal -> 25 min auto to Laharhat -> 20 min speedboat across Tetulia River directly to Bhola Veduria Ghat",
+        "bn": "ঢাকা থেকে ৩ ঘণ্টার বাসে বরিশাল -> লাহারহাট ঘাট থেকে ২০ মিনিটের স্পিডবোটে ভোলা ভেদুরিয়া ঘাট!"
       },
+      "localLastMile": {
+        "en": "Veduria Ghat -> 15 min CNG straight into Bhola Sadar Bangla School Mor",
+        "bn": "ভেদুরিয়া ঘাট থেকে ভোলা শহর সিএনজিতে মাত্র ১৫ মিনিট"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "bus",
           "fromHub": {
-            "en": "Gabtoli / Sayedabad / Mohakhali Terminal, Dhaka",
-            "bn": "গাবতলী / সায়েদাবাদ / মহাখালী টার্মিনাল, ঢাকা"
+            "en": "Dhaka (Sayedabad)",
+            "bn": "ঢাকা (সায়দাবাদ)"
           },
           "toHub": {
-            "en": "Bhola Bus Stand",
-            "bn": "ভোলা বাস স্ট্যান্ড"
+            "en": "Barishal / Laharhat",
+            "bn": "বরিশাল / লাহারহাট"
           },
-          "operators": [],
+          "operators": ["Sakura Paribahan", "Hanif"],
           "durationMin": {
-            "min": 234,
-            "max": 312
+            "min": 210,
+            "max": 241
           },
           "fareBdt": {
-            "min": 429,
-            "max": 819
+            "min": 500,
+            "max": 850
+          }
+        },
+        {
+          "mode": "launch",
+          "fromHub": {
+            "en": "Laharhat Ghat",
+            "bn": "লাহারহাট ঘাট"
           },
-          "note": {
-            "en": "Direct highway coach option with flexible departure times.",
-            "bn": "সরাসরি মহাসড়ক বাস রুট; সুবিধাজনক সময়ে ছাড়ে।"
+          "toHub": {
+            "en": "Bhola Veduria Ghat",
+            "bn": "ভোলা ভেদুরিয়া ঘাট"
+          },
+          "operators": ["BIWTC Ferry / Speedboat"],
+          "durationMin": {
+            "min": 45,
+            "max": 52
+          },
+          "fareBdt": {
+            "min": 150,
+            "max": 250
           }
         }
       ],
-      "lastVerified": "2026-12-26",
-      "updatedAt": "2026-12-26",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["bhola", "dhaka", "bus", "dhaka to bhola"]
     }
   ],
   "stays": [
     {
-      "id": "stay-bhola-primary",
+      "id": "stay-bhola-1",
       "districtSlug": "bhola",
       "name": {
-        "en": "Char Kukri Mukri Eco Resort / Hotel Crystal Inn",
-        "bn": "চর কুকরি মুকরি রেস্ট হাউস / ক্রিস্টাল ইন"
+        "en": "Crystal Inn & Hotel Grand Bhola",
+        "bn": "হোটেল ক্রিস্টাল ইন"
       },
       "tier": "mid",
       "area": {
-        "en": "Charfasson & Bhola Sadar",
-        "bn": "চরফ্যাশন ও ভোলা সদর"
+        "en": "Sadar Road / Ukildpara",
+        "bn": "উকিলপাড়া, সদর"
       },
+      "address": {
+        "en": "Ukildpara / Sadar Road, Bhola",
+        "bn": "উকিলপাড়া, ভোলা সদর"
+      },
+      "amenities": ["ac", "wifi", "restaurant", "parking"],
       "priceBandBdt": {
-        "min": 1400,
-        "max": 4500
+        "min": 2200,
+        "max": 4800
       },
       "isSponsored": false,
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["bhola", "char kukri mukri eco resort / hotel crystal inn"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["bhola", "crystal inn & hotel grand bhola", "হোটেল ক্রিস্টাল ইন"]
+    },
+    {
+      "id": "stay-bhola-2",
+      "districtSlug": "bhola",
+      "name": {
+        "en": "Char Kukri Mukri & Monpura Dak Bungalow / Eco Camps",
+        "bn": "চর কুকরি মুকরি ও মনপুরা ডাকবাংলো/ক্যাম্প"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Kukri Mukri / Monpura",
+        "bn": "কুকরি মুকরি / মনপুরা"
+      },
+      "address": {
+        "en": "Char Kukri Mukri Island / Hazirhat, Monpura",
+        "bn": "চর কুকরি মুকরি / মনপুরা"
+      },
+      "amenities": ["fan/ac", "campground", "dining"],
+      "priceBandBdt": {
+        "min": 1500,
+        "max": 3500
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "bhola",
+        "char kukri mukri & monpura dak bungalow / eco camps",
+        "চর কুকরি মুকরি ও মনপুরা ডাকবাংলো/ক্যাম্প"
+      ]
+    },
+    {
+      "id": "stay-bhola-3",
+      "districtSlug": "bhola",
+      "name": {
+        "en": "Hotel Agrajatra & Bhola Budget Inns",
+        "bn": "হোটেল অগ্রযাত্রা ও সদর আবাসিক"
+      },
+      "tier": "budget",
+      "area": {
+        "en": "Bangla School Mor",
+        "bn": "বাংলা স্কুল মোড়"
+      },
+      "address": {
+        "en": "Bangla School Mor, Bhola Sadar",
+        "bn": "বাংলা স্কুল মোড়, ভোলা"
+      },
+      "amenities": ["ac", "wifi"],
+      "priceBandBdt": {
+        "min": 900,
+        "max": 2000
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "bhola",
+        "hotel agrajatra & bhola budget inns",
+        "হোটেল অগ্রযাত্রা ও সদর আবাসিক"
+      ]
     }
   ],
   "traditions": [
     {
-      "slug": "bhola-living-tradition",
+      "slug": "bhola-tradition-1",
       "districtSlug": "bhola",
       "name": {
-        "en": "Char-Land Buffalo Herding & Boat Folk",
-        "bn": "বাথান সংস্কৃতি ও দই তৈরি"
+        "en": "Raw Buffalo Milk 'Mahish Doi' Curd Culture",
+        "bn": "মহিষের কাঁচা দুধের ঐতিহ্যবাহী দই"
       },
       "description": {
-        "en": "Open-island bathan buffalo herding across Bhola's grassy chars sustaining its famous curd craft.",
-        "bn": "ভোলার চরাঞ্চলের ঐতিহ্যবাহী মহিষের বাথান ও মাটির পাতিলের দই শিল্প।"
+        "en": "Unlike boiled northern curd, coastal islanders set pure raw charland buffalo milk cleanly inside baked red-clay discs (talis).",
+        "bn": "জ্বাল না দিয়েই খাঁটি কাঁচা দুধে পাতা ২০০ বছরের ঐতিহ্যবাহী ভোলার মহিষের দই।"
       },
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["bhola", "char-land buffalo herding & boat folk", "বাথান সংস্কৃতি ও দই তৈরি"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "bhola",
+        "raw buffalo milk 'mahish doi' curd culture",
+        "মহিষের কাঁচা দুধের ঐতিহ্যবাহী দই"
+      ]
+    },
+    {
+      "slug": "bhola-tradition-2",
+      "districtSlug": "bhola",
+      "name": {
+        "en": "Estuarine Ilish Sailboats & Char Homesteads",
+        "bn": "মেঘনার ইলিশ নৌকা ও চরাঞ্চলের জীবন"
+      },
+      "description": {
+        "en": "Vibrant wooden boats cast drift nets across Shahbazpur channel supplying fresh coastal catch year-round.",
+        "bn": "শাহবাজপুর চ্যানেলের বুকে জাল বেয়ে চলা রঙিন কাঠের ইলিশ-নৌকার সংস্কৃতি।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "bhola",
+        "estuarine ilish sailboats & char homesteads",
+        "মেঘনার ইলিশ নৌকা ও চরাঞ্চলের জীবন"
+      ]
     }
   ],
   "stories": [
     {
-      "slug": "bhola-short-history",
+      "slug": "bhola-story-1",
       "districtSlug": "bhola",
       "title": {
-        "en": "Bangladesh's Largest Island: Dakhin Shahbazpur",
-        "bn": "দেশের বৃহত্তম দ্বীপ জেলা দক্ষিণ শাহবাজপুর (ভোলা)"
+        "en": "Unboiled Buffalo Milk Magic",
+        "bn": "দুধ না জ্বাল দিয়েই ভোলার বিখ্যাত মহিষের দইয়ের রহস্য"
       },
       "summary": {
-        "en": "Island formed at the mighty confluence of the Meghna and Bay of Bengal.",
-        "bn": "মেঘনা ও বঙ্গোপসাগরের মোহনায় জেগে ওঠা বৃহত্তম দ্বীপ।"
+        "en": "Leaving milk fresh raw keeps cream thickness intact for days.",
+        "bn": "দুধ না ফুটিয়েই প্রাকৃতিক পদ্ধতিতে পাতা এই দইয়ের স্বাদ সারাদেশে অদ্বিতীয়।"
       },
       "body": {
-        "en": "Known historically as Dakhin Shahbazpur, Bangladesh's largest island district Bhola grew from fertile Meghna silt into a land of buffalo bathans, mangrove sanctuaries, and Bir Shreshtha Mostafa Kamal's homeland.",
-        "bn": "ঐতিহাসিক দক্ষিণ শাহবাজপুর বা আজকের ভোলা বাংলাদেশের বৃহত্তম দ্বীপ জেলা এবং বীরশ্রেষ্ঠ মোস্তফা কামালের জন্মভূমি।"
+        "en": "Resting undisturbed in shallow wide earthenware saucers for 16–20 hours yields thick snowy cream slices traditionally drizzled with khejurer patali gur or chira.",
+        "bn": "মাটির প্রশস্ত টালিতে ১৬–২০ ঘণ্টা জমিয়ে রেখে খেজুর গুড় বা চিড়ার সাথে পরিবেশিত হয় ভোলার শ্রেষ্ঠ স্বাদ।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "bhola",
-        "bhola history",
-        "bangladesh's largest island: dakhin shahbazpur",
-        "দেশের বৃহত্তম দ্বীপ জেলা দক্ষিণ শাহবাজপুর (ভোলা)"
+        "history",
+        "unboiled buffalo milk magic",
+        "দুধ না জ্বাল দিয়েই ভোলার বিখ্যাত মহিষের দইয়ের রহস্য"
+      ]
+    },
+    {
+      "slug": "bhola-story-2",
+      "districtSlug": "bhola",
+      "title": {
+        "en": "Tarua's Unspoiled Red-Crab Virgin Coast",
+        "bn": "তারুয়া: বাংলাদেশের নির্জনতম সোনালী বালির সৈকত"
+      },
+      "summary": {
+        "en": "Far off mainland roads beyond Char Kukri Mukri lies a desert-island surf line.",
+        "bn": "চর কুকরি মুকরির ওপারে লাল কাঁকড়া আর শ্বাসমূলের গহীনে এক অপূর্ব সমুদ্রসৈকত।"
+      },
+      "body": {
+        "en": "Reached strictly by small canal trawler through green Keora corridors, Tarua greets dawn campers with total silence and drifting dolphins.",
+        "bn": "শীতকালে ক্যাম্পিং ও সাগর মোহনার নিস্তব্ধ প্রকৃতির জন্য তারুয়া ভ্রমণকারীদের স্বপ্ন।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "bhola",
+        "history",
+        "tarua's unspoiled red-crab virgin coast",
+        "তারুয়া: বাংলাদেশের নির্জনতম সোনালী বালির সৈকত"
       ]
     }
   ],
   "events": [
     {
-      "slug": "bhola-annual-festival",
+      "slug": "bhola-event-1",
       "districtSlug": "bhola",
       "name": {
-        "en": "Bhola Baishakhi & Winter Folk Fair",
-        "bn": "ভোলা বৈশাখী ও শীতকালীন লোকমেলা"
+        "en": "Island Winter Eco-Camping & Ilish Season",
+        "bn": "চর কুকরি মুকরি-মনপুরা শীতকালীন ক্যাম্পিং মৌসুম"
       },
       "description": {
-        "en": "Seasonal cultural fair in Bhola featuring local artisans, pitha stalls, folk music, and riverside gatherings.",
-        "bn": "ভোলা জেলার ঐতিহ্যবাহী হস্তশিল্প, পিঠা উৎসব ও লোকসংগীতের বার্ষিক মেলা।"
+        "en": "Nov–Feb beach tent camps across Tarua & Monpura alongside Char Fasson winter fairs.",
+        "bn": "শীতকালে তারুয়া ও মনপুরা দ্বীপে ভ্রমণ উৎসব ও ক্যাম্পিং মৌসুম।"
       },
-      "months": [4, 11, 12],
-      "banglaCalendarNote": {
-        "en": "1st Boishakh & Agrahayan",
-        "bn": "১লা বৈশাখ ও অগ্রহায়ণ"
-      },
+      "months": [12, 1, 2],
       "location": {
-        "en": "Bhola Sadar Town",
-        "bn": "ভোলা সদর"
+        "en": "Char Kukri Mukri & Monpura",
+        "bn": "চর কুকরি মুকরি ও মনপুরা"
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["bhola", "festival", "mela", "bhola"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "bhola",
+        "festival",
+        "island winter eco-camping & ilish season",
+        "চর কুকরি মুকরি-মনপুরা শীতকালীন ক্যাম্পিং মৌসুম"
+      ]
     }
   ],
   "itineraries": [
     {
-      "slug": "bhola-weekend-itinerary",
+      "slug": "bhola-itinerary-1",
       "districtSlug": "bhola",
       "title": {
-        "en": "2-Day Bhola Explorer Plan",
-        "bn": "ভোলা ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+        "en": "Launch Voyage, Jacob Tower, Char Kukri Mukri & Tarua Beach (3 Days)",
+        "bn": "লঞ্চে ভোলা, জ্যাকব টাওয়ার, চর কুকরি মুকরি ও তারুয়া ৩ দিনের ভ্রমণ"
       },
       "durationDays": 2,
       "summary": {
-        "en": "A balanced two-day route from Dhaka covering Monpura Island & Char Kukri Mukri, signature local dishes, and cultural landmarks.",
-        "bn": "ঢাকা থেকে যাতায়াতসহ মনপুরা দ্বীপ ও চর কুকরি মুকরি, স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+        "en": "Overnight Sadarghat->Betua launch -> Jacob Tower -> boat to Char Kukri Mukri & Tarua Virgin Beach.",
+        "bn": "লঞ্চে বেতুয়া পৌঁছে জ্যাকব টাওয়ার দর্শন, এরপর ট্রলারে চর কুকরি মুকরি ও তারুয়া সৈকতে ক্যাম্পিং।"
       },
       "days": [
         {
           "dayNumber": 1,
           "title": {
-            "en": "Arrival & Monpura Island & Char Kukri Mukri",
-            "bn": "আগমন ও মনপুরা দ্বীপ ও চর কুকরি মুকরি"
+            "en": "Launch Landing & Char Fasson Jacob Tower",
+            "bn": "জ্যাকব টাওয়ার ও বেতুয়া পাড়"
           },
-          "placeSlugs": ["monpura-island-char-kukri-mukri"],
+          "placeSlugs": ["jacob-tower-char-fasson", "betua-parshantika-park-lalmohan"],
           "summary": {
-            "en": "Arrive from Dhaka, check into your local stay, explore Monpura Island & Char Kukri Mukri, and enjoy Bhola Buffalo Curd (Mahish Dahi) & Meghna Ilish for dinner.",
-            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে মনপুরা দ্বীপ ও চর কুকরি মুকরি ঘুরে দেখুন এবং রাতে ভোলার মহিষের কাঁচা দই ও মেঘনার ইলিশ উপভোগ করুন।"
+            "en": "Launch Landing & Char Fasson Jacob Tower",
+            "bn": "জ্যাকব টাওয়ার ও বেতুয়া পাড়"
           }
         },
         {
           "dayNumber": 2,
           "title": {
-            "en": "Jacob Watchtower (Charfasson) & Dhal Char & Return to Dhaka",
-            "bn": "জ্যাকব টাওয়ার (চরফ্যাশন) ও ঢাল চর ও ঢাকায় ফেরা"
+            "en": "Char Kukri Mukri Deer Forest & Tarua Beach",
+            "bn": "চর কুকরি মুকরি ও তারুয়া সমুদ্র সৈকত"
           },
-          "placeSlugs": ["jacob-tower-charfasson"],
+          "placeSlugs": ["char-kukri-mukri-sanctuary", "monpura-island-meghna"],
           "summary": {
-            "en": "Morning visit to Jacob Watchtower (Charfasson) & Dhal Char, pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
-            "bn": "সকালে জ্যাকব টাওয়ার (চরফ্যাশন) ও ঢাল চর ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+            "en": "Char Kukri Mukri Deer Forest & Tarua Beach",
+            "bn": "চর কুকরি মুকরি ও তারুয়া সমুদ্র সৈকত"
           }
         }
       ],
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["bhola", "itinerary", "2 day plan", "bhola"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "bhola",
+        "itinerary",
+        "launch voyage, jacob tower, char kukri mukri & tarua beach (3 days)",
+        "লঞ্চে ভোলা, জ্যাকব টাওয়ার, চর কুকরি মুকরি ও তারুয়া ৩ দিনের ভ্রমণ"
+      ]
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest-bhola-1",
+      "districtSlug": "bhola",
+      "name": {
+        "en": "Ghosh Patti Heritage Doi & Sweets",
+        "bn": "ঘোষপট্টি ঐতিহ্যবাহী দই ও মিষ্টান্ন ঘর"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "Ghosh Patti / Sadar",
+        "bn": "ঘোষপট্টি"
+      },
+      "address": {
+        "en": "Sadar Road, Ghosh Patti, Bhola",
+        "bn": "ঘোষপট্টি, ভোলা সদর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Authentic Clay-Pot Mahish Doi & Ghee",
+          "bn": "মাটির টালির মহিষের কাঁচা দই ও ঘি"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 140,
+        "max": 350
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "bhola",
+        "ghosh patti heritage doi & sweets",
+        "ঘোষপট্টি ঐতিহ্যবাহী দই ও মিষ্টান্ন ঘর"
+      ]
+    },
+    {
+      "id": "rest-bhola-2",
+      "districtSlug": "bhola",
+      "name": {
+        "en": "Bhola Jahangir / Rajmahal Kitchen",
+        "bn": "জাহাঙ্গীর ও রাজমহল রেস্তোরাঁ"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Bangla School Mor",
+        "bn": "বাংলা স্কুল মোড়"
+      },
+      "address": {
+        "en": "Bangla School–Sadar Road, Bhola",
+        "bn": "বাংলা স্কুল মোড়, ভোলা"
+      },
+      "signatureDishes": [
+        {
+          "en": "Meghna Ilish Fry, Duck Curry & Mahish Doi",
+          "bn": "মেঘনার ইলিশ, হাঁস ভুনা ও মহিষের দই"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 220,
+        "max": 520
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["bhola", "bhola jahangir / rajmahal kitchen", "জাহাঙ্গীর ও রাজমহল রেস্তোরাঁ"]
+    },
+    {
+      "id": "rest-bhola-3",
+      "districtSlug": "bhola",
+      "name": {
+        "en": "Fashion Square Culinary Lounge",
+        "bn": "ফ্যাশন স্কয়ার রেস্তোরাঁ (চরফ্যাশন)"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Char Fasson",
+        "bn": "চরফ্যাশন"
+      },
+      "address": {
+        "en": "Beside Jacob Watchtower, Char Fasson, Bhola",
+        "bn": "জ্যাকব টাওয়ার সংলগ্ন, চরফ্যাশন"
+      },
+      "signatureDishes": [
+        {
+          "en": "Island Fish Platter, Kacchi & Coffee",
+          "bn": "ইলিশ-কোরাল প্ল্যাটার ও কাচ্চি"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 260,
+        "max": 600
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["bhola", "fashion square culinary lounge", "ফ্যাশন স্কয়ার রেস্তোরাঁ (চরফ্যাশন)"]
+    },
+    {
+      "id": "rest-bhola-4",
+      "districtSlug": "bhola",
+      "name": {
+        "en": "Monpura Hazirhat Hotel & Bhola Boat Dine",
+        "bn": "হাজিরহাট দ্বীপ হোটেল (মনপুরা)"
+      },
+      "type": "local-bazaar",
+      "area": {
+        "en": "Hazirhat, Monpura",
+        "bn": "হাজিরহাট, মনপুরা"
+      },
+      "address": {
+        "en": "Hazirhat Bazar, Monpura Island, Bhola",
+        "bn": "হাজিরহাট বাজার, মনপুরা"
+      },
+      "signatureDishes": [
+        {
+          "en": "Free-Range Duck Curry, Hilsa & Curd",
+          "bn": "চরের হাঁস ভুনা, ইলিশ ও মহিষের দই"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 200,
+        "max": 450
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "bhola",
+        "monpura hazirhat hotel & bhola boat dine",
+        "হাজিরহাট দ্বীপ হোটেল (মনপুরা)"
+      ]
+    },
+    {
+      "id": "rest-bhola-5",
+      "districtSlug": "bhola",
+      "name": {
+        "en": "Char Kukri Mukri Eco-Camp Kitchen",
+        "bn": "চর কুকরি মুকরি রেস্ট হাউস রান্নাঘর"
+      },
+      "type": "local-bazaar",
+      "area": {
+        "en": "Kukri Mukri",
+        "bn": "কুকরি মুকরি"
+      },
+      "address": {
+        "en": "Main Bazar & Forest Lodge, Char Kukri Mukri",
+        "bn": "বাজার ও রেস্টহাউস, চর কুকরি মুকরি"
+      },
+      "signatureDishes": [
+        {
+          "en": "Fresh Bay Coral Fish, Crab & Duck BBQ",
+          "bn": "সাগরের কোরাল, কাঁকড়া ও হাঁস ভুনা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 240,
+        "max": 520
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "bhola",
+        "char kukri mukri eco-camp kitchen",
+        "চর কুকরি মুকরি রেস্ট হাউস রান্নাঘর"
+      ]
+    }
+  ],
+  "heritages": [
+    {
+      "slug": "bhola-heritage-1",
+      "districtSlug": "bhola",
+      "name": {
+        "en": "Char Kukri Mukri Island Reserve & Bhola Buffalo Curd",
+        "bn": "চর কুকরি মুকরি বন্যপ্রাণী অভয়ারণ্য ও দই ঐতিহ্য"
+      },
+      "heritageType": "cultural",
+      "summary": {
+        "en": "Estuarine mangrove wildlife refuge alongside centuries-old charland dairy traditions.",
+        "bn": "বাংলাদেশের বৃহত্তম দ্বীপের ম্যানগ্রোভ অভয়ারণ্য ও ২০০ বছরের মহিষের দই ঐতিহ্য।"
+      },
+      "period": {
+        "en": "18th century – Present",
+        "bn": "১৮শ শতক–বর্তমান"
+      },
+      "unescoFlag": false,
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "bhola",
+        "char kukri mukri island reserve & bhola buffalo curd",
+        "চর কুকরি মুকরি বন্যপ্রাণী অভয়ারণ্য ও দই ঐতিহ্য"
+      ]
     }
   ]
 }

@@ -8,21 +8,13 @@
     "division": "khulna",
     "tier": "preview",
     "tagline": {
-      "en": "Chitra River home of painter SM Sultan and serene rural boat landings",
-      "bn": "বরেণ্য চিত্রশিল্পী এস এম সুলতানের স্মৃতিধন্য চিত্রা পাড়ের জেলা"
+      "en": "Maestro S.M. Sultan's Chitra River gallery, Arunima Resort golf island & Pera Sandesh",
+      "bn": "শিল্পী এস এম সুলতানের চিত্রা তীরের সংগ্রহশালা, অরুণিমা রিসোর্ট ও প্যারা সন্দেশের নড়াইল"
     },
     "knownFor": [
       {
-        "en": "SM Sultan Memorial Museum",
-        "bn": "এস এম সুলতান স্মৃতি সংগ্রহশালা"
-      },
-      {
-        "en": "Chitra River embankments",
-        "bn": "চিত্রা নদী"
-      },
-      {
-        "en": "Jorabangla heritage estates",
-        "bn": "নড়াইলের গ্রামীণ ঐতিহ্য"
+        "en": "S.M. Sultan Complex (Machhimdia), Arunima Agro Resort, Chitra River & Kalia Pera Sandesh",
+        "bn": "এস এম সুলতান কমপ্লেক্স, অরুণিমা রিসোর্ট ও গলফ ক্লাব, চিত্রা নদী ও প্যারা সন্দেশ"
       }
     ],
     "distanceFromDhakaKm": 165,
@@ -33,8 +25,8 @@
     "heroMedia": {
       "url": "/images/photos/narail-hero.webp",
       "alt": {
-        "en": "Editorial vector vista representing Narail district in khulna division",
-        "bn": "খুলনা বিভাগের নড়াইল জেলার দৃশ্যপট"
+        "en": "Scenic landmark and cultural heritage of Narail District",
+        "bn": "নড়াইল জেলার ঐতিহাসিক ও প্রাকৃতিক দৃশ্যপট"
       },
       "credit": "Rounik Ghosh (Wikimedia Commons)",
       "license": "cc-by-sa",
@@ -42,427 +34,1087 @@
       "height": 720,
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Narail_House,_Cossipore.jpg"
     },
-    "bestMonths": [10, 11, 12, 1, 2],
+    "bestMonths": [11, 12, 1, 2, 3],
     "nearbyDistrictSlugs": ["magura", "jashore", "khulna", "gopalganj"],
-    "updatedAt": "2026-12-15",
-    "searchAliases": ["narail", "নড়াইল", "sm sultan", "chitra"]
+    "updatedAt": "2026-12-27",
+    "searchAliases": ["narail", "নড়াইল", "sm sultan", "chitra"],
+    "introStory": {
+      "en": "Now just 2.5 hours from Dhaka over the Padma and iconic Madhumati (Kalna) Bridges, serene Narail sits along the slow Chitra River — home to visionary painter S.M. Sultan's house-studio and floating Shishu Swarga boat, plus Kalia's 50-acre Arunima island golf resort.",
+      "bn": "পদ্মা ও মধুমতী (কালনা) সেতুর ফলে ঢাকা থেকে মাত্র আড়াই ঘণ্টায় চিত্রা নদীর শান্ত শহর নড়াইল—বরেণ্য চিত্রশিল্পী এস এম সুলতানের মাছিমদিয়া কমপ্লেক্স, শিশুস্বর্গ বজরা ও কালিয়া-পানিয়াপাড়ার অরুণিমা ইকো রিসোর্টের জেলা।"
+    },
+    "climateSummary": {
+      "en": "Dry cool winter Nov–Feb highlights migratory birds across Arunima islands and golden hour over Chitra Bandha Ghat.",
+      "bn": "নভেম্বর–ফেব্রুয়ারিতে অরুণিমা রিসোর্টের অতিথি পাখি ও চিত্রা পাড়ের শীতের বিকেল সবচেয়ে মনোমুগ্ধকর।"
+    },
+    "upazilas": [
+      {
+        "en": "Narail Sadar",
+        "bn": "Narail Sadar"
+      },
+      {
+        "en": "Lohagara",
+        "bn": "Lohagara"
+      },
+      {
+        "en": "Kalia",
+        "bn": "Kalia"
+      }
+    ],
+    "localTransportGuide": {
+      "en": "Rupganj Bazar / Chitra Bandha Ghat sit 5 min walk from town center; S.M. Sultan Complex (Machhimdia) is 10 min east by easy-bike (BDT 20); Arunima Resort (Paniapara, Kalia) lies 35 min southeast via Lohagara/Naragati road.",
+      "bn": "শহর থেকে এস এম সুলতান কমপ্লেক্স ইজিবাইকে ১০ মিনিট (২০ টাকা); কালিয়া-পানিয়াপাড়া অরুণিমা রিসোর্ট ৩৫–৪০ মিনিট।"
+    },
+    "dailyBudgetBdt": {
+      "budget": {
+        "min": 910,
+        "max": 1300
+      },
+      "mid": {
+        "min": 2560,
+        "max": 4160
+      },
+      "luxury": {
+        "min": 6375,
+        "max": 12000
+      }
+    },
+    "emergencyContacts": {
+      "touristPolice": "01320-162999 / 999",
+      "districtHospital": "Narail Adhunik Sadar Hospital (0481-62411)",
+      "fireService": "16163 / 999"
+    },
+    "foreignVisitorInfo": {
+      "permitRequired": false,
+      "atmAndCashNote": {
+        "en": "ATMs operate in Narail Sadar; carry BDT cash for local rickshaws, boats, and village eateries.",
+        "bn": "নড়াইল সদরে এটিএম সুবিধা রয়েছে; স্থানীয় রিকশা, নৌকা ও বাজারের জন্য নগদ টাকা রাখুন।"
+      },
+      "networkCoverage": {
+        "en": "Reliable 4G mobile coverage across Narail Sadar and main tourist highways.",
+        "bn": "নড়াইল সদর ও প্রধান সড়কে ভালো ৪জি নেটওয়ার্ক পাওয়া যায়।"
+      },
+      "etiquetteAndSafety": {
+        "en": "Direct Padma–Kalna Express trains and coaches reach Narail within 2.5–3 hours; Arunima Resort takes advance cottage bookings cleanly.",
+        "bn": "পদ্মা ও কালনা সেতু হয়ে মাত্র আড়াই–তিন ঘণ্টায় পৌঁছানো যায়; অরুণিমা রিসোর্টে রাত্রিযাপনের জন্য অগ্রিম বুকিং ভালো।"
+      },
+      "touristPoliceContact": "01320-162999 / 999"
+    },
+    "directoryTags": ["heritage", "nature", "day-trip", "food"]
   },
   "places": [
     {
-      "slug": "sm-sultan-complex-chitra",
+      "slug": "sm-sultan-memorial-complex",
       "districtSlug": "narail",
       "name": {
-        "en": "SM Sultan Complex & Chitra Riverfront",
-        "bn": "এস এম সুলতান স্মৃতি সংগ্রহশালা ও চিত্রা নদী"
+        "en": "S.M. Sultan Memorial Complex (Machhimdia)",
+        "bn": "এস এম সুলতান কমপ্লেক্স ও শিশুস্বর্গ"
       },
       "category": "museum",
       "coordinates": {
-        "lat": 23.1725,
-        "lng": 89.5127
+        "lat": 23.1648,
+        "lng": 89.5138
+      },
+      "upazila": {
+        "en": "Narail Sadar (Machhimdia)",
+        "bn": "Narail Sadar (Machhimdia)"
+      },
+      "howToReachFromSadar": {
+        "en": "10 min easy-bike east across Chitra Bridge to Kurigram–Machhimdia riverbank.",
+        "bn": "রূপগঞ্জ বাজার থেকে চিত্রা সেতু পেরিয়ে ইজিবাইকে ১০ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 75,
+        "max": 120
       },
       "story": {
-        "en": "Riverside studio, gallery, and iconic artist boat of legendary Bangladeshi painter SM Sultan on the Chitra River.",
-        "bn": "চিত্রা নদীর তীরে বিশ্ববরেণ্য চিত্রশিল্পী এস এম সুলতানের সংগ্রহশালা, সমাধি ও ঐতিহাসিক 'শিশুস্বর্গ' নৌকা।"
+        "en": "Peaceful riverside gallery, preserved artist studio, grave, and 60-ft wooden double-decker 'Shishu Swarga' art-boat of iconic Bengali painter Sheikh Mohammed Sultan.",
+        "bn": "বিশ্বখ্যাত চিত্রশিল্পী এস এম সুলতানের পৈতৃক ভিটা, চিত্রকর্ম গ্যালারি ও শিশুদের জন্য তৈরি ভাসমান নৌকা 'শিশুস্বর্গ'।"
+      },
+      "entryFeeBdt": {
+        "min": 20,
+        "max": 20
       },
       "openingHours": {
-        "en": "09:00–17:00 (Closed Sun)",
-        "bn": "সকাল ৯:০০–বিকাল ৫:০০ (রবিবার বন্ধ)"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
-      "bestMonths": [10, 11, 12, 1, 2],
+      "bestMonths": [11, 12, 1, 2, 3],
       "unescoFlag": false,
       "media": [
         {
           "url": "/images/photos/narail-hero.webp",
           "alt": {
-            "en": "SM Sultan Complex & Chitra Riverfront",
-            "bn": "এস এম সুলতান স্মৃতি সংগ্রহশালা ও চিত্রা নদী"
+            "en": "S.M. Sultan Memorial Complex (Machhimdia)",
+            "bn": "এস এম সুলতান কমপ্লেক্স ও শিশুস্বর্গ"
           },
-          "credit": "Rounik Ghosh (Wikimedia Commons)",
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Narail_House,_Cossipore.jpg",
-          "width": 1280,
-          "height": 720
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "narail",
-        "sm sultan complex chitra",
-        "sm sultan complex & chitra riverfront",
-        "এস এম সুলতান স্মৃতি সংগ্রহশালা ও চিত্রা নদী"
+        "sm sultan memorial complex",
+        "s.m. sultan memorial complex (machhimdia)",
+        "এস এম সুলতান কমপ্লেক্স ও শিশুস্বর্গ"
       ]
     },
     {
-      "slug": "arunima-eco-golf-resort-chitra",
+      "slug": "arunima-resort-golf-club",
       "districtSlug": "narail",
       "name": {
-        "en": "Arunima Resort Golf Club & Niribili Picnic Spot",
-        "bn": "অরুণিমা রিসোর্ট ও নিরিবিলি পিকনিক স্পট"
+        "en": "Arunima Resort & Island Golf Club (Paniapara)",
+        "bn": "অরুণিমা রিসোর্ট অ্যান্ড গলফ ক্লাব"
       },
       "category": "nature",
       "coordinates": {
-        "lat": 23.1865,
-        "lng": 89.5267
+        "lat": 23.0385,
+        "lng": 89.6412
+      },
+      "upazila": {
+        "en": "Kalia (Paniapara)",
+        "bn": "Kalia (Paniapara)"
+      },
+      "howToReachFromSadar": {
+        "en": "40 min CNG/car southeast via Naragati / Kalia bridge to Paniapara.",
+        "bn": "নড়াইল থেকে কালিয়া বা লোহাগড়া–নড়াগাতি হয়ে ৪০ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 150,
+        "max": 480
       },
       "story": {
-        "en": "Lush lakeside resort in Kalia famous for winter roosting egrets and serene village landscapes.",
-        "bn": "কালিয়ার অরুণিমা ইকো রিসোর্ট—শীতের অতিথি পাখি ও সবুজ প্রকৃতির অনন্য মিলনস্থল।"
+        "en": "50-acre lake-studded eco-resort containing a golf green, floating wooden cottages, seasonal bird sanctuary island, and Madhumati orchards.",
+        "bn": "৫০ একরের বিশাল হ্রদ-বাগান বেষ্টিত কৃষি-ইকো রিসোর্ট; গলফ কোর্স, দ্বীপ কটেজ ও শীতের পাখির অভয়াশ্রম।"
+      },
+      "entryFeeBdt": {
+        "min": 200,
+        "max": 200
       },
       "openingHours": {
-        "en": "09:00–17:30",
-        "bn": "সকাল ৯:০০–বিকাল ৫:৩০"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
-      "bestMonths": [10, 11, 12, 1, 2],
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/tanguar-haor.webp",
+          "alt": {
+            "en": "Arunima Resort & Island Golf Club (Paniapara)",
+            "bn": "অরুণিমা রিসোর্ট অ্যান্ড গলফ ক্লাব"
+          },
+          "credit": "wall-e71 (Wikimedia Commons)",
+          "license": "cc-by",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boat_in_Tanguar_haor.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "narail",
+        "arunima resort golf club",
+        "arunima resort & island golf club (paniapara)",
+        "অরুণিমা রিসোর্ট অ্যান্ড গলফ ক্লাব"
+      ]
+    },
+    {
+      "slug": "chitra-river-bandha-ghat",
+      "districtSlug": "narail",
+      "name": {
+        "en": "Chitra River & Historic Bandha Ghat",
+        "bn": "চিত্রা নদী ও ঐতিহ্যবাহী বাঁধাঘাট"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 23.1682,
+        "lng": 89.5058
+      },
+      "upazila": {
+        "en": "Narail Sadar",
+        "bn": "Narail Sadar"
+      },
+      "howToReachFromSadar": {
+        "en": "5 min walk east from Rupganj/Hospital Mor directly down to stepped Chitra brick ghat.",
+        "bn": "রূপগঞ্জ বাজারের পাশেই হাঁটাপথ দূরত্বে।"
+      },
+      "recommendedDurationMin": {
+        "min": 45,
+        "max": 80
+      },
+      "story": {
+        "en": "Tranquil brick-stepped Victorian river ghat where Sultan drew watercolors while wooden boats slip calmly under evening shade trees.",
+        "bn": "শান্ত চিত্রা নদীর সিঁড়িবাঁধা ঐতিহাসিক ঘাট—বিকেলে নৌকা ভ্রমণ ও আড্ডার প্রাণকেন্দ্র।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/zainul-abedin-museum.webp",
+          "alt": {
+            "en": "Chitra River & Historic Bandha Ghat",
+            "bn": "চিত্রা নদী ও ঐতিহ্যবাহী বাঁধাঘাট"
+          },
+          "credit": "Hermitage17 (Wikimedia Commons)",
+          "license": "cc0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jainul_Abedin_Museum.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "narail",
+        "chitra river bandha ghat",
+        "chitra river & historic bandha ghat",
+        "চিত্রা নদী ও ঐতিহ্যবাহী বাঁধাঘাট"
+      ]
+    },
+    {
+      "slug": "narail-victoria-college-mirzapur-zamindar",
+      "districtSlug": "narail",
+      "name": {
+        "en": "Mirzapur Zamindar Bari & Victoria Memorial",
+        "bn": "নড়াইল জমিদার বাড়ি ও মির্জাপুর ঐতিহ্য"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 23.1512,
+        "lng": 89.4912
+      },
+      "upazila": {
+        "en": "Sadar / Binnagati",
+        "bn": "Sadar / Binnagati"
+      },
+      "howToReachFromSadar": {
+        "en": "10 min auto west to Narail Victoria Collegiate grounds or 25 min southwest to Mirzapur.",
+        "bn": "সদর ও মির্জাপুরে অটোতে ১০–২৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 45,
+        "max": 75
+      },
+      "story": {
+        "en": "1890s zamindar heritage columns and serene lotus-pond courtyard linked to the founders of Narail's historic educational institutions.",
+        "bn": "উনিশ শতকের নড়াইল জমিদার বাড়ির প্রাঙ্গণ ও ভিক্টোরিয়া কলেজ প্রতিষ্ঠার স্মৃতি।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
       "unescoFlag": false,
       "media": [
         {
           "url": "/images/photos/narail-hero.webp",
           "alt": {
-            "en": "Arunima Resort Golf Club & Niribili Picnic Spot",
-            "bn": "অরুণিমা রিসোর্ট ও নিরিবিলি পিকনিক স্পট"
+            "en": "Mirzapur Zamindar Bari & Victoria Memorial",
+            "bn": "নড়াইল জমিদার বাড়ি ও মির্জাপুর ঐতিহ্য"
           },
-          "credit": "Rounik Ghosh (Wikimedia Commons)",
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Narail_House,_Cossipore.jpg",
-          "width": 1280,
-          "height": 720
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "narail",
-        "arunima eco golf resort chitra",
-        "arunima resort golf club & niribili picnic spot",
-        "অরুণিমা রিসোর্ট ও নিরিবিলি পিকনিক স্পট"
+        "narail victoria college mirzapur zamindar",
+        "mirzapur zamindar bari & victoria memorial",
+        "নড়াইল জমিদার বাড়ি ও মির্জাপুর ঐতিহ্য"
+      ]
+    },
+    {
+      "slug": "madhumati-kalna-bridge-riverfront",
+      "districtSlug": "narail",
+      "name": {
+        "en": "Kalna Madhumati Six-Lane Arch Bridge & Lohagara",
+        "bn": "মধুমতী (কালনা) দৃষ্টিনন্দন ব্রিজ"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 23.1922,
+        "lng": 89.6695
+      },
+      "upazila": {
+        "en": "Lohagara (Kalna Ghat)",
+        "bn": "Lohagara (Kalna Ghat)"
+      },
+      "howToReachFromSadar": {
+        "en": "25 min east along Dhaka Highway directly to Lohagara–Kalna Madhumati approach.",
+        "bn": "ঢাকা মহাসড়কে পূর্বে লোহাগড়া–কালনা ঘাট মাত্র ২৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 45,
+        "max": 75
+      },
+      "story": {
+        "en": "Bangladesh's first sleek six-lane Nielsen Lohse steel arch highway bridge spanning the Madhumati River beside lush Lohagara riverbanks.",
+        "bn": "দেশের প্রথম ছয় লেনবিশিষ্ট নেলসন লোস আর্চ প্রযুক্তির দৃষ্টিনন্দন মধুমতী (কালনা) সেতু।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/rupsha-riverfront-bridge.webp",
+          "alt": {
+            "en": "Kalna Madhumati Six-Lane Arch Bridge & Lohagara",
+            "bn": "মধুমতী (কালনা) দৃষ্টিনন্দন ব্রিজ"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "narail",
+        "madhumati kalna bridge riverfront",
+        "kalna madhumati six-lane arch bridge & lohagara",
+        "মধুমতী (কালনা) দৃষ্টিনন্দন ব্রিজ"
       ]
     }
   ],
   "foods": [
     {
-      "slug": "narail-chitra-pitha-sandesh",
+      "slug": "narail-pera-sandesh",
       "districtSlug": "narail",
       "name": {
-        "en": "Narail Pera Sandesh & Chitra River Fish",
-        "bn": "নড়াইলের প্যারা সন্দেশ ও চিত্রা নদীর মাছ"
+        "en": "Poritosh Kundu's Famous Narail Pera Sandesh",
+        "bn": "পরিতোষ কুণ্ডুর ঐতিহ্যবাহী প্যারা সন্দেশ"
       },
       "description": {
-        "en": "Rich caramel-milk pera sandesh in Rupganj alongside fresh Chitra river koi and pabda.",
-        "bn": "রূপগঞ্জ বাজারের সুস্বাদু প্যারা সন্দেশ ও চিত্রা নদীর তাজা মাছ।"
+        "en": "Velvety condensed-milk pera sandesh pressed cleanly by hand near Rupganj Bazar — Narail's beloved gift box.",
+        "bn": "নড়াইল রূপগঞ্জ বাজারের খাঁটি দুধের তৈরি অত্যন্ত সুস্বাদু প্যারা সন্দেশ ও পেড়া।"
       },
       "priceRangeBdt": {
-        "min": 180,
-        "max": 420
+        "min": 450,
+        "max": 650
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Narail Heritage Kitchen",
-            "bn": "নড়াইল ঐতিহ্যবাহী খাবার"
+            "en": "Poritosh Kundu Mistanna Bhandar",
+            "bn": "পরিতোষ কুণ্ডু মিষ্টান্ন ভাণ্ডার"
           },
           "area": {
-            "en": "Rupganj Bazar & Chitra Ghat",
-            "bn": "রূপগঞ্জ বাজার ও চিত্রা ঘাট"
+            "en": "Rupganj Bazar",
+            "bn": "রূপগঞ্জ"
           }
         }
       ],
       "media": {
         "url": "/images/photos/naogaon-pera-sondesh.webp",
         "alt": {
-          "en": "Narail Pera Sandesh & Chitra River Fish",
-          "bn": "নড়াইলের প্যারা সন্দেশ ও চিত্রা নদীর মাছ"
+          "en": "Poritosh Kundu's Famous Narail Pera Sandesh",
+          "bn": "পরিতোষ কুণ্ডুর ঐতিহ্যবাহী প্যারা সন্দেশ"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "narail",
-        "narail chitra pitha sandesh",
-        "narail pera sandesh & chitra river fish",
-        "নড়াইলের প্যারা সন্দেশ ও চিত্রা নদীর মাছ"
+        "narail pera sandesh",
+        "poritosh kundu's famous narail pera sandesh",
+        "পরিতোষ কুণ্ডুর ঐতিহ্যবাহী প্যারা সন্দেশ"
       ]
     },
     {
-      "slug": "narail-signature-specialty",
+      "slug": "narail-chitra-fish-arunima-duck",
       "districtSlug": "narail",
       "name": {
-        "en": "Chui Jhal Beef & Golda Chingri",
-        "bn": "চুইঝাল গরুর মাংস ও গলদা চিংড়ি"
+        "en": "Chitra River Koi-Boal & Arunima Orchard Duck",
+        "bn": "চিত্রা নদীর মাছ ও অরুণিমার হাঁস ভুনা"
       },
       "description": {
-        "en": "Southwestern specialty spiced with aromatic piper chaba stems (chui jhal) and creamy prawn curry.",
-        "bn": "দক্ষিণ-পশ্চিমাঞ্চলের বিখ্যাত চুইঝাল গরুর মাংস ও নারিকেল দুধে গলদা চিংড়ি।"
+        "en": "Fresh river catfish & lakeside grilled koi served inside floating pavilions at Arunima Resort and Bandha Ghat.",
+        "bn": "অরুণিমা রিসোর্ট ও চিত্রা পাড়ের তাজা নদীর মাছ ও হাঁস ভুনা।"
       },
       "priceRangeBdt": {
-        "min": 260,
+        "min": 250,
         "max": 650
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Narail Central Bazaar & Heritage Hotels",
-            "bn": "নড়াইল কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+            "en": "Arunima Floating Restaurant",
+            "bn": "অরুণিমা ভাসমান রেস্তোরাঁ"
           },
           "area": {
-            "en": "Narail Sadar",
-            "bn": "নড়াইল সদর"
+            "en": "Paniapara, Kalia",
+            "bn": "পানিয়াপাড়া"
           }
         }
       ],
       "media": {
-        "url": "/images/photos/golda-chingri-malai.webp",
+        "url": "/images/photos/bangladesh-hilsa-ilish.webp",
         "alt": {
-          "en": "Chui Jhal Beef & Golda Chingri",
-          "bn": "চুইঝাল গরুর মাংস ও গলদা চিংড়ি"
+          "en": "Chitra River Koi-Boal & Arunima Orchard Duck",
+          "bn": "চিত্রা নদীর মাছ ও অরুণিমার হাঁস ভুনা"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["narail", "chui jhal beef & golda chingri", "চুইঝাল গরুর মাংস ও গলদা চিংড়ি"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "narail",
+        "narail chitra fish arunima duck",
+        "chitra river koi-boal & arunima orchard duck",
+        "চিত্রা নদীর মাছ ও অরুণিমার হাঁস ভুনা"
+      ]
+    },
+    {
+      "slug": "narail-kalojam-malai-tea",
+      "districtSlug": "narail",
+      "name": {
+        "en": "Bandha Ghat Malai Tea & Kheer Pitha",
+        "bn": "বাঁধাঘাটের মালাই চা ও শীতের চিতই"
+      },
+      "description": {
+        "en": "Steaming clay-cup malai tea paired with crispy evening peyaju along Chitra River steps.",
+        "bn": "সন্ধ্যায় চিত্রার বাঁধাঘাটে বসে গরম মালাই চা ও মুড়ি-পেঁয়াজু।"
+      },
+      "priceRangeBdt": {
+        "min": 40,
+        "max": 140
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Bandha Ghat Tea Carts",
+            "bn": "বাঁধাঘাট চায়ের দোকান"
+          },
+          "area": {
+            "en": "Chitra Ghat",
+            "bn": "বাঁধাঘাট"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/bakarkhani.webp",
+        "alt": {
+          "en": "Bandha Ghat Malai Tea & Kheer Pitha",
+          "bn": "বাঁধাঘাটের মালাই চা ও শীতের চিতই"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "narail",
+        "narail kalojam malai tea",
+        "bandha ghat malai tea & kheer pitha",
+        "বাঁধাঘাটের মালাই চা ও শীতের চিতই"
+      ]
     }
   ],
   "products": [],
   "routes": [
     {
-      "id": "dhaka-narail-bus",
+      "id": "dhaka-narail-bus-1",
       "districtSlug": "narail",
       "origin": "dhaka",
       "summaryMode": "bus",
       "easiestBadge": true,
-      "totalDistanceKm": 165,
+      "totalDistanceKm": 138,
       "totalDurationMin": {
-        "min": 153,
-        "max": 207
+        "min": 160,
+        "max": 184
       },
       "totalFareBdt": {
-        "min": 450,
-        "max": 700
+        "min": 420,
+        "max": 850
       },
-      "tips": {
-        "en": "Direct Padma Bridge buses via Madhumati Bridge reach Narail in ~3 hours.",
-        "bn": "পদ্মা সেতু ও মধুমতী সেতু হয়ে মাত্র ৩ ঘণ্টায় সরাসরি নড়াইল যাওয়া যায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Non-AC Coach (Hanif / Eagle / Narail Express via Padma-Kalna Bridges)",
+            "bn": "নন-এসি কোচ (পদ্মা ও কালনা সেতু)"
+          },
+          "fareBdt": {
+            "min": 450,
+            "max": 450
+          }
+        },
+        {
+          "className": {
+            "en": "AC Coach (Eagle / Hanif / Sohag)",
+            "bn": "এসি কোচ"
+          },
+          "fareBdt": {
+            "min": 800,
+            "max": 800
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Every 30 min 06:00–23:30 via Padma Bridge–Bhanga–Kalna Arch Bridge straight into Rupganj Terminal (2.5–3 hrs!)",
+        "bn": "সায়দাবাদ-গাবতলী থেকে পদ্মা ও কালনা সেতু হয়ে মাত্র আড়াই–তিন ঘণ্টায় নড়াইল"
       },
+      "localLastMile": {
+        "en": "Rupganj Bus Stand sits 5 min walk from Bandha Ghat & 10 min from Sultan Complex",
+        "bn": "রূপগঞ্জ স্ট্যান্ড থেকেই সব দর্শনীয় স্থানে ১০ মিনিটে যাওয়া যায়"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "bus",
           "fromHub": {
-            "en": "Gulistan / Sayedabad, Dhaka",
-            "bn": "গুলিস্তান / সায়েদাবাদ, ঢাকা"
+            "en": "Dhaka (Sayedabad/Gabtoli)",
+            "bn": "ঢাকা (সায়দাবাদ)"
           },
           "toHub": {
-            "en": "Narail Sadar",
-            "bn": "নড়াইল সদর"
+            "en": "Narail (Rupganj/Chourangi)",
+            "bn": "নড়াইল (রূপগঞ্জ)"
           },
-          "operators": [],
+          "operators": ["Narail Express", "Eagle Paribahan", "Hanif Enterprise", "Sohag"],
           "durationMin": {
-            "min": 153,
-            "max": 207
+            "min": 160,
+            "max": 184
           },
           "fareBdt": {
-            "min": 450,
-            "max": 700
-          },
-          "note": {
-            "en": "Direct Padma Bridge buses via Madhumati Bridge reach Narail in ~3 hours.",
-            "bn": "পদ্মা সেতু ও মধুমতী সেতু হয়ে মাত্র ৩ ঘণ্টায় সরাসরি নড়াইল যাওয়া যায়।"
+            "min": 420,
+            "max": 850
           }
         }
       ],
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["narail", "dhaka", "bus", "dhaka to narail"]
     },
     {
-      "id": "dhaka-narail-train-alt",
+      "id": "dhaka-narail-train-2",
       "districtSlug": "narail",
       "origin": "dhaka",
       "summaryMode": "train",
       "easiestBadge": false,
-      "totalDistanceKm": 165,
+      "totalDistanceKm": 148,
       "totalDurationMin": {
-        "min": 178,
-        "max": 238
+        "min": 185,
+        "max": 213
       },
       "totalFareBdt": {
-        "min": 231,
-        "max": 743
+        "min": 350,
+        "max": 950
       },
-      "tips": {
-        "en": "Intercity rail services connect Kamalapur/Airport stations toward the Narail corridor; verify seat availability on eticket.railway.gov.bd.",
-        "bn": "কমলাপুর ও বিমানবন্দর স্টেশন থেকে এই রুটে আন্তঃনগর ট্রেন চলাচল করে; ভ্রমণের আগে বাংলাদেশ রেলওয়ে ই-টিকিটে আসন যাচাই করুন।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Shovon Chair (Jahanabad / Ruposhi Bangla directly via Padma-Narail Rail!)",
+            "bn": "শোভন চেয়ার (সরাসরি পদ্মা-নড়াইল রেল)"
+          },
+          "fareBdt": {
+            "min": 360,
+            "max": 360
+          }
+        },
+        {
+          "className": {
+            "en": "Snigdha (AC Chair)",
+            "bn": "স্নিগ্ধা (এসি)"
+          },
+          "fareBdt": {
+            "min": 685,
+            "max": 685
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Padma Bridge–Khulna direct rail passes directly through Narail & Lohagara Stations daily in under 3 hours!",
+        "bn": "পদ্মা সেতু–খুলনা নতুন রেললাইনে জাহানাবাদ ও রূপসী বাংলা এক্সপ্রেস সরাসরি নড়াইল ও লোহাগড়ায় থামে!"
       },
+      "localLastMile": {
+        "en": "Narail Station sits 10 min auto from S.M. Sultan Complex & Chitra Bandha Ghat",
+        "bn": "নড়াইল রেলস্টেশন থেকে সুলতান কমপ্লেক্স ১০ মিনিট"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "train",
           "fromHub": {
-            "en": "Kamalapur Railway Station, Dhaka",
-            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+            "en": "Dhaka Kamalapur",
+            "bn": "ঢাকা কমলাপুর"
           },
           "toHub": {
-            "en": "Narail Railway Corridor",
-            "bn": "নড়াইল রেলওয়ে করিডোর"
+            "en": "Narail Railway Station",
+            "bn": "নড়াইল রেলস্টেশন"
           },
-          "operators": [],
+          "operators": ["Jahanabad Express", "Ruposhi Bangla Express"],
           "durationMin": {
-            "min": 178,
-            "max": 238
+            "min": 185,
+            "max": 213
           },
           "fareBdt": {
-            "min": 231,
-            "max": 743
-          },
-          "note": {
-            "en": "Comfortable rail option; take a local CNG from the nearest junction station if required.",
-            "bn": "আরামদায়ক রেল রুট; প্রয়োজনে নিকটবর্তী জংশন স্টেশন থেকে সিএনজিতে সদরে যাওয়া যায়।"
+            "min": 350,
+            "max": 950
           }
         }
       ],
-      "lastVerified": "2026-12-26",
-      "updatedAt": "2026-12-26",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["narail", "dhaka", "train", "dhaka to narail"]
     }
   ],
   "stays": [
     {
-      "id": "stay-narail-primary",
+      "id": "stay-narail-1",
       "districtSlug": "narail",
       "name": {
-        "en": "Arunima Resort / Hotel Dolphin",
-        "bn": "অরুণিমা রিসোর্ট / হোটেল ডলফিন"
+        "en": "Arunima Resort & Golf Club",
+        "bn": "অরুণিমা রিসোর্ট অ্যান্ড গলফ ক্লাব"
       },
-      "tier": "eco-resort",
+      "tier": "luxury",
       "area": {
-        "en": "Kalia & Rupganj, Narail",
-        "bn": "কালিয়া ও রূপগঞ্জ, নড়াইল"
+        "en": "Paniapara, Kalia",
+        "bn": "পানিয়াপাড়া, কালিয়া"
       },
+      "address": {
+        "en": "Paniapara, Naragati, Kalia, Narail",
+        "bn": "পানিয়াপাড়া, কালিয়া, নড়াইল"
+      },
+      "amenities": ["ac", "wifi", "golf", "boating", "restaurant"],
       "priceBandBdt": {
-        "min": 1400,
-        "max": 8500
+        "min": 4500,
+        "max": 12000
       },
       "isSponsored": false,
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["narail", "arunima resort / hotel dolphin"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["narail", "arunima resort & golf club", "অরুণিমা রিসোর্ট অ্যান্ড গলফ ক্লাব"]
+    },
+    {
+      "id": "stay-narail-2",
+      "districtSlug": "narail",
+      "name": {
+        "en": "Chitra Resort & Doll House",
+        "bn": "চিত্রা রিসোর্ট"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Rupganj / Sadar",
+        "bn": "রূপগঞ্জ"
+      },
+      "address": {
+        "en": "Chitra Riverside Rd, Narail Sadar",
+        "bn": "চিত্রা পাড়, নড়াইল"
+      },
+      "amenities": ["ac", "wifi", "riverview"],
+      "priceBandBdt": {
+        "min": 2200,
+        "max": 4800
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["narail", "chitra resort & doll house", "চিত্রা রিসোর্ট"]
+    },
+    {
+      "id": "stay-narail-3",
+      "districtSlug": "narail",
+      "name": {
+        "en": "Hotel Samrat & Victoria Residential",
+        "bn": "হোটেল সম্রাট আবাসিক"
+      },
+      "tier": "budget",
+      "area": {
+        "en": "Rupganj / Terminal",
+        "bn": "রূপগঞ্জ"
+      },
+      "address": {
+        "en": "Main Bazar Road, Narail Sadar",
+        "bn": "প্রধান বাজার সড়ক, নড়াইল"
+      },
+      "amenities": ["ac", "wifi"],
+      "priceBandBdt": {
+        "min": 900,
+        "max": 2000
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["narail", "hotel samrat & victoria residential", "হোটেল সম্রাট আবাসিক"]
     }
   ],
   "traditions": [
     {
-      "slug": "narail-living-tradition",
+      "slug": "narail-tradition-1",
       "districtSlug": "narail",
       "name": {
-        "en": "Sultan Mela & Chitra Boat Races",
-        "bn": "সুলতান মেলা ও চিত্রা নদীর নৌকা বাইচ"
+        "en": "S.M. Sultan Boat-Studio Art Pedagogy",
+        "bn": "এস এম সুলতানের 'শিশুস্বর্গ' ভাসমান চারুকলা"
       },
       "description": {
-        "en": "Annual art fair, rural wrestling, and traditional Chitra river boat races honoring SM Sultan.",
-        "bn": "এস এম সুলতানের স্মরণে আয়োজিত সুলতান মেলা, লাঠিখেলা ও নৌকা বাইচ।"
+        "en": "Sultan launched a two-story floating river classroom in 1992 teaching village children art while sailing along Chitra & Bhairab rivers.",
+        "bn": "নদীর বুকে নৌকায় শিশুদের ছবি আঁকা শেখানোর সুলতান উদ্ভাবিত অনন্য ভাসমান পাঠশালা।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "narail",
-        "sultan mela & chitra boat races",
-        "সুলতান মেলা ও চিত্রা নদীর নৌকা বাইচ"
+        "s.m. sultan boat-studio art pedagogy",
+        "এস এম সুলতানের 'শিশুস্বর্গ' ভাসমান চারুকলা"
+      ]
+    },
+    {
+      "slug": "narail-tradition-2",
+      "districtSlug": "narail",
+      "name": {
+        "en": "Chitra River Boat Festival & Baul Fair",
+        "bn": "সুলতান মেলা ও চিত্রা নদীর নৌকাবাইচ"
+      },
+      "description": {
+        "en": "Held annually celebrating S.M. Sultan with Lathi Khela martial sticks, boat races, and rural art camps.",
+        "bn": "চিত্রা নদীতে ঐতিহ্যবাহী নৌকাবাইচ, লাঠিখেলা ও সপ্তাহব্যাপী সুলতান মেলা।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "narail",
+        "chitra river boat festival & baul fair",
+        "সুলতান মেলা ও চিত্রা নদীর নৌকাবাইচ"
       ]
     }
   ],
   "stories": [
     {
-      "slug": "narail-short-history",
+      "slug": "narail-story-1",
       "districtSlug": "narail",
       "title": {
-        "en": "SM Sultan's Chitra & Classical Arts of Narail",
-        "bn": "এস এম সুলতানের চিত্রা পাড় ও সংস্কৃতির নড়াইল"
+        "en": "Painting Giant Muscular Peasants of Bengal",
+        "bn": "বাংলার শ্রমজীবী মানুষকে মহাকাব্যিক রূপ দেওয়া শিল্পী"
       },
       "summary": {
-        "en": "Birthplace of painter SM Sultan and sitar maestro Ravi Shankar's ancestors.",
-        "bn": "চিত্রশিল্পী এস এম সুলতান ও পণ্ডিত রবিশঙ্করের পূর্বপুরুষের ভিটা।"
+        "en": "Rejecting frail colonial depictions, S.M. Sultan painted Bengal's farmers as titans.",
+        "bn": "দুর্ভিক্ষ বা দারিদ্র্য নয়—সুলতানের ক্যানভাসে বাংলার কৃষক সবসময়ই সুঠাম ও অপরাজেয়।"
       },
       "body": {
-        "en": "On the peaceful banks of the Chitra River, SM Sultan painted monumental portraits of Bengali peasants, while Kalia preserves the ancestral roots of sitar legend Ravi Shankar and dancer Uday Shankar.",
-        "bn": "চিত্রা নদীর পাড়ে এস এম সুলতানের চিত্রকলা ও কালিয়ায় উদয়শঙ্কর-রবিশঙ্করের পৈতৃক ঐতিহ্য নড়াইলকে করেছে অনন্য।"
+        "en": "Choosing Machhimdia along the quiet Chitra over Parisian galleries, Sultan lived among wandering minstrels, animals, and children painting towering canvases now preserved inside Kurigram-Narail.",
+        "bn": "প্যারিস-লন্ডনের গ্যালারি ছেড়ে নিজ গ্রাম মাছিমদিয়ায় ফিরে প্রকৃতি ও মানুষের মাঝে মিশে ছিলেন তিনি।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "narail",
-        "narail history",
-        "sm sultan's chitra & classical arts of narail",
-        "এস এম সুলতানের চিত্রা পাড় ও সংস্কৃতির নড়াইল"
+        "history",
+        "painting giant muscular peasants of bengal",
+        "বাংলার শ্রমজীবী মানুষকে মহাকাব্যিক রূপ দেওয়া শিল্পী"
+      ]
+    },
+    {
+      "slug": "narail-story-2",
+      "districtSlug": "narail",
+      "title": {
+        "en": "Twin Bridges Cut Dhaka Travel to 2.5 Hours",
+        "bn": "পদ্মা ও কালনা সেতুতে আড়াই ঘণ্টার স্বপ্নপথ"
+      },
+      "summary": {
+        "en": "Padma Bridge + Kalna Arch Bridge + direct rail transformed secluded Narail overnight.",
+        "bn": "নতুন রেল ও দুই মহাসড়ক সেতু নড়াইলকে ঢাকার সপ্তাহান্তের প্রিয় গন্তব্যে পরিণত করেছে।"
+      },
+      "body": {
+        "en": "Travelers now depart Dhaka after breakfast and arrive beside the Chitra River cleanly before lunch.",
+        "bn": "এখন সকালেও রওনা হয়ে দুপুরের আগেই সুলতান কমপ্লেক্স ও চিত্রা পাড়ে পৌঁছানো যায়।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "narail",
+        "history",
+        "twin bridges cut dhaka travel to 2.5 hours",
+        "পদ্মা ও কালনা সেতুতে আড়াই ঘণ্টার স্বপ্নপথ"
       ]
     }
   ],
   "events": [
     {
-      "slug": "narail-annual-festival",
+      "slug": "narail-event-1",
       "districtSlug": "narail",
       "name": {
-        "en": "Sultan Mela & Chitra Boat Race",
-        "bn": "সুলতান মেলা ও চিত্রা নৌকা বাইচ"
+        "en": "Sultan Mela & Chitra Boat Regatta",
+        "bn": "জাতীয় সুলতান মেলা ও নৌকাবাইচ"
       },
       "description": {
-        "en": "Ten-day art, craft, and folk festival honoring painter SM Sultan beside the Chitra River.",
-        "bn": "চিত্রা নদীর পাড়ে শিল্পী এস এম সুলতানের স্মরণে দশ দিনব্যাপী সুলতান মেলা ও নৌকা বাইচ।"
+        "en": "Annual week-long art carnival, Laathi-Khela folk sports, and boat racing on the Chitra.",
+        "bn": "প্রতি বছর সুলতান মঞ্চে চিত্রকলা প্রদর্শনী, লাঠিখেলা ও নৌকাবাইচ।"
       },
-      "months": [1, 9],
-      "banglaCalendarNote": {
-        "en": "Poush–Magh",
-        "bn": "পৌষ-মাঘ"
-      },
+      "months": [1, 2],
       "location": {
-        "en": "Victoria College Ground & Chitra",
-        "bn": "ভিক্টোরিয়া কলেজ মাঠ ও চিত্রা পাড়"
+        "en": "Victoria College Maidan & Chitra",
+        "bn": "সুলতান মঞ্চ ও চিত্রা নদী"
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["narail", "festival", "mela", "narail"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "narail",
+        "festival",
+        "sultan mela & chitra boat regatta",
+        "জাতীয় সুলতান মেলা ও নৌকাবাইচ"
+      ]
     }
   ],
   "itineraries": [
     {
-      "slug": "narail-weekend-itinerary",
+      "slug": "narail-itinerary-1",
       "districtSlug": "narail",
       "title": {
-        "en": "2-Day Narail Explorer Plan",
-        "bn": "নড়াইল ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+        "en": "S.M. Sultan Complex, Chitra Ghat & Arunima Eco-Island Loop",
+        "bn": "এস এম সুলতান কমপ্লেক্স, বাঁধাঘাট ও অরুণিমা রিসোর্ট ভ্রমণ"
       },
-      "durationDays": 2,
+      "durationDays": 1,
       "summary": {
-        "en": "A balanced two-day route from Dhaka covering SM Sultan Complex & Chitra Riverfront, signature local dishes, and cultural landmarks.",
-        "bn": "ঢাকা থেকে যাতায়াতসহ এস এম সুলতান স্মৃতি সংগ্রহশালা ও চিত্রা নদী, স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+        "en": "Day trip or 1-night escape from Dhaka: morning Sultan Complex & Bandha Ghat -> afternoon Arunima Eco-Island.",
+        "bn": "সকালে সুলতান কমপ্লেক্স ও বাঁধাঘাট -> বিকালে অরুণিমা রিসোর্টে প্রকৃতি ও নৌ-ভ্রমণ।"
       },
       "days": [
         {
           "dayNumber": 1,
           "title": {
-            "en": "Arrival & SM Sultan Complex & Chitra Riverfront",
-            "bn": "আগমন ও এস এম সুলতান স্মৃতি সংগ্রহশালা ও চিত্রা নদী"
+            "en": "Chitra Art Trail to Arunima Island",
+            "bn": "সুলতান কমপ্লেক্স থেকে অরুণিমা দ্বীপ"
           },
-          "placeSlugs": ["sm-sultan-complex-chitra"],
+          "placeSlugs": [
+            "sm-sultan-memorial-complex",
+            "chitra-river-bandha-ghat",
+            "madhumati-kalna-bridge-riverfront",
+            "arunima-resort-golf-club"
+          ],
           "summary": {
-            "en": "Arrive from Dhaka, check into your local stay, explore SM Sultan Complex & Chitra Riverfront, and enjoy Narail Pera Sandesh & Chitra River Fish for dinner.",
-            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে এস এম সুলতান স্মৃতি সংগ্রহশালা ও চিত্রা নদী ঘুরে দেখুন এবং রাতে নড়াইলের প্যারা সন্দেশ ও চিত্রা নদীর মাছ উপভোগ করুন।"
-          }
-        },
-        {
-          "dayNumber": 2,
-          "title": {
-            "en": "Arunima Resort Golf Club & Niribili Picnic Spot & Return to Dhaka",
-            "bn": "অরুণিমা রিসোর্ট ও নিরিবিলি পিকনিক স্পট ও ঢাকায় ফেরা"
-          },
-          "placeSlugs": ["arunima-eco-golf-resort-chitra"],
-          "summary": {
-            "en": "Morning visit to Arunima Resort Golf Club & Niribili Picnic Spot, pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
-            "bn": "সকালে অরুণিমা রিসোর্ট ও নিরিবিলি পিকনিক স্পট ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+            "en": "Chitra Art Trail to Arunima Island",
+            "bn": "সুলতান কমপ্লেক্স থেকে অরুণিমা দ্বীপ"
           }
         }
       ],
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["narail", "itinerary", "2 day plan", "narail"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "narail",
+        "itinerary",
+        "s.m. sultan complex, chitra ghat & arunima eco-island loop",
+        "এস এম সুলতান কমপ্লেক্স, বাঁধাঘাট ও অরুণিমা রিসোর্ট ভ্রমণ"
+      ]
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest-narail-1",
+      "districtSlug": "narail",
+      "name": {
+        "en": "Poritosh Kundu Mistanna Bhandar",
+        "bn": "পরিতোষ কুণ্ডু মিষ্টান্ন ভাণ্ডার"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "Rupganj Bazar",
+        "bn": "রূপগঞ্জ"
+      },
+      "address": {
+        "en": "Rupganj Main Market, Narail Sadar",
+        "bn": "রূপগঞ্জ বাজার, নড়াইল"
+      },
+      "signatureDishes": [
+        {
+          "en": "Authentic Narail Pera Sandesh & Doi",
+          "bn": "আসল প্যারা সন্দেশ ও দই"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 140,
+        "max": 380
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["narail", "poritosh kundu mistanna bhandar", "পরিতোষ কুণ্ডু মিষ্টান্ন ভাণ্ডার"]
+    },
+    {
+      "id": "rest-narail-2",
+      "districtSlug": "narail",
+      "name": {
+        "en": "Arunima Island Floating Kitchen",
+        "bn": "অরুণিমা ভাসমান রেস্তোরাঁ"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Paniapara, Kalia",
+        "bn": "পানিয়াপাড়া"
+      },
+      "address": {
+        "en": "Arunima Golf Resort, Paniapara, Kalia",
+        "bn": "পানিয়াপাড়া, কালিয়া, নড়াইল"
+      },
+      "signatureDishes": [
+        {
+          "en": "Lake Fish Curry, Duck Roast & Orchard Juice",
+          "bn": "লেকের মাছ, হাঁস ভুনা ও ফলের রস"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 400,
+        "max": 950
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["narail", "arunima island floating kitchen", "অরুণিমা ভাসমান রেস্তোরাঁ"]
+    },
+    {
+      "id": "rest-narail-3",
+      "districtSlug": "narail",
+      "name": {
+        "en": "Danapani / Sonargaon Hotel Dine",
+        "bn": "দানাপানি ও সোনারগাঁও হোটেল"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Rupganj / Chourangi",
+        "bn": "রূপগঞ্জ"
+      },
+      "address": {
+        "en": "Main Bazar Road, Narail Sadar",
+        "bn": "রূপগঞ্জ, নড়াইল"
+      },
+      "signatureDishes": [
+        {
+          "en": "Bengali Thali, Chui Beef & Khichuri",
+          "bn": "বাঙালি থালি ও চুই মাংস"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 200,
+        "max": 450
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["narail", "danapani / sonargaon hotel dine", "দানাপানি ও সোনারগাঁও হোটেল"]
+    },
+    {
+      "id": "rest-narail-4",
+      "districtSlug": "narail",
+      "name": {
+        "en": "Cafe Mariot / Chitra Lounge",
+        "bn": "ক্যাফে ম্যারিয়ট নড়াইল"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Court Road",
+        "bn": "কোর্ট রোড"
+      },
+      "address": {
+        "en": "Court Chattar, Narail Sadar",
+        "bn": "কোর্ট চত্বর, নড়াইল"
+      },
+      "signatureDishes": [
+        {
+          "en": "Grilled Chicken Platter & Pasta",
+          "bn": "গ্রিল চিকেন ও পাস্তা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 260,
+        "max": 580
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["narail", "cafe mariot / chitra lounge", "ক্যাফে ম্যারিয়ট নড়াইল"]
+    },
+    {
+      "id": "rest-narail-5",
+      "districtSlug": "narail",
+      "name": {
+        "en": "Lohagara Bazar Modhumati Kitchen",
+        "bn": "লোহাগড়া মধুমতী হোটেল"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Lohagara Bazar",
+        "bn": "লোহাগড়া"
+      },
+      "address": {
+        "en": "Kalna Highway Approach, Lohagara, Narail",
+        "bn": "লোহাগড়া বাজার, নড়াইল"
+      },
+      "signatureDishes": [
+        {
+          "en": "Madhumati Hilsa & Deshi Meal",
+          "bn": "মধুমতীর মাছ ভাত"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 180,
+        "max": 420
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["narail", "lohagara bazar modhumati kitchen", "লোহাগড়া মধুমতী হোটেল"]
+    }
+  ],
+  "heritages": [
+    {
+      "slug": "narail-heritage-1",
+      "districtSlug": "narail",
+      "name": {
+        "en": "S.M. Sultan Studio & Shishu Swarga Boat",
+        "bn": "এস এম সুলতান কমপ্লেক্স ও ভাসমান শিশুস্বর্গ"
+      },
+      "heritageType": "cultural",
+      "summary": {
+        "en": "National cultural complex preserving Bangladesh's pioneering modernist painter's residence, gallery, and floating boat.",
+        "bn": "চিত্রশিল্পী এস এম সুলতানের সংগ্রহশালা ও ঐতিহাসিক নৌকা।"
+      },
+      "period": {
+        "en": "1923–1994 CE",
+        "bn": "১৯২৩–১৯৯৪"
+      },
+      "unescoFlag": false,
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "narail",
+        "s.m. sultan studio & shishu swarga boat",
+        "এস এম সুলতান কমপ্লেক্স ও ভাসমান শিশুস্বর্গ"
+      ]
     }
   ]
 }

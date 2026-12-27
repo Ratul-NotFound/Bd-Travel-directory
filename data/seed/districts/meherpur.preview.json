@@ -8,21 +8,13 @@
     "division": "khulna",
     "tier": "preview",
     "tagline": {
-      "en": "Birthplace of Bangladesh's 1971 provisional government at Mujibnagar mango groves",
-      "bn": "১৯৭১ সালের ঐতিহাসিক মুজিবনগর ও আমবাগানঘেরা সীমান্ত জেলা"
+      "en": "Historic 1971 Mujibnagar Provisional Government Oath Site, Amjhupi Nilkuthi & Sabitri Sondesh",
+      "bn": "১৯৭১-এর মুজিবনগর প্রথম অস্থায়ী সরকার স্মৃতিসৌধ, আমঝুপি নীলকুঠি ও সাবিত্রী সন্দেশের মেহেরপুর"
     },
     "knownFor": [
       {
-        "en": "Mujibnagar Memorial Complex",
-        "bn": "মুজিবনগর স্মৃতিসৌধ"
-      },
-      {
-        "en": "Amjhupi historic Kuthi",
-        "bn": "আমঝুপি নীলকুঠি"
-      },
-      {
-        "en": "Himsagar & Bombai mangoes",
-        "bn": "মেহেরপুরের আম ও রসকদম"
+        "en": "Mujibnagar Memorial Complex (Baidyanathtala 1971), Amjhupi Nilkuthi, Sabitri Sondesh & Raskadamba",
+        "bn": "মুজিবনগর স্মৃতিসৌধ (বৈদ্যনাথতলা ১৯৭১), আমঝুপি নীলকুঠি ও ঐতিহ্যবাহী সাবিত্রী সন্দেশ"
       }
     ],
     "distanceFromDhakaKm": 258,
@@ -33,8 +25,8 @@
     "heroMedia": {
       "url": "/images/photos/meherpur-hero.webp",
       "alt": {
-        "en": "Editorial vector vista representing Meherpur district in khulna division",
-        "bn": "খুলনা বিভাগের মেহেরপুর জেলার দৃশ্যপট"
+        "en": "Scenic landmark and cultural heritage of Meherpur District",
+        "bn": "মেহেরপুর জেলার ঐতিহাসিক ও প্রাকৃতিক দৃশ্যপট"
       },
       "credit": "Masum-al-hasan (Wikimedia Commons)",
       "license": "cc-by-sa",
@@ -42,427 +34,1109 @@
       "height": 720,
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mujibnogor_smritisoudho_lal_monch.jpg"
     },
-    "bestMonths": [5, 6, 11, 12, 1, 2],
+    "bestMonths": [11, 12, 1, 2, 4],
     "nearbyDistrictSlugs": ["chuadanga", "kushtia"],
-    "updatedAt": "2026-12-15",
-    "searchAliases": ["meherpur", "মেহেরপুর", "mujibnagar", "amjhupi"]
+    "updatedAt": "2026-12-27",
+    "searchAliases": ["meherpur", "মেহেরপুর", "mujibnagar", "amjhupi"],
+    "introStory": {
+      "en": "Bangladesh's smallest yet historically monumental western district where the nation's first Provisional Government took oath under Baidyanathtala mango trees on April 17, 1971 — also preserving Plassey-era Amjhupi Nilkuthi riverside ruins and 160-year-old Sabitri milk sweets.",
+      "bn": "আয়তনে দেশের ক্ষুদ্রতম হলেও ইতিহাসে অন্যতম শ্রেষ্ঠ মেহেরপুর—১৯৭১ সালের ১৭ এপ্রিল বৈদ্যনাথতলার আম্রকাননে শপথ নেওয়া প্রথম মুজিবনগর সরকারের পবিত্র ভূমি; এখানে আরও আছে আমঝুপি নীলকুঠি ও শতবর্ষী সাবিত্রী মিষ্টি।"
+    },
+    "climateSummary": {
+      "en": "Nov–Feb pleasant cool breeze over Mujibnagar gardens; Apr–Jun fragrant mango blossoms across Baidyanathtala.",
+      "bn": "নভেম্বর–ফেব্রুয়ারি স্মৃতিসৌধ ও নীলকুঠি ভ্রমণের সেরা সময়; এপ্রিলে বৈদ্যনাথতলার আমবাগান থাকে সবুজ-সতেজ।"
+    },
+    "upazilas": [
+      {
+        "en": "Meherpur Sadar",
+        "bn": "Meherpur Sadar"
+      },
+      {
+        "en": "Mujibnagar (Baidyanathtala)",
+        "bn": "Mujibnagar (Baidyanathtala)"
+      },
+      {
+        "en": "Gangni",
+        "bn": "Gangni"
+      }
+    ],
+    "localTransportGuide": {
+      "en": "Battery easy-bikes and CNGs run every 10 min from Hotel Bazar / Bus Terminal east 15 min to Amjhupi Nilkuthi (BDT 25) and 25 min southwest to Mujibnagar Memorial Complex (BDT 40 shared / 250 reserved).",
+      "bn": "হোটেল বাজার বা বাসস্ট্যান্ড থেকে আমঝুপি নীলকুঠি অটোতে ১৫ মিনিট (২৫ টাকা) এবং মুজিবনগর স্মৃতিসৌধ দক্ষিণে ২৫ মিনিট (৪০ টাকা)।"
+    },
+    "dailyBudgetBdt": {
+      "budget": {
+        "min": 840,
+        "max": 1200
+      },
+      "mid": {
+        "min": 2080,
+        "max": 3380
+      },
+      "luxury": {
+        "min": 4080,
+        "max": 7680
+      }
+    },
+    "emergencyContacts": {
+      "touristPolice": "01320-162999 / 999",
+      "districtHospital": "Meherpur 250 Bed General Hospital (0791-62411)",
+      "fireService": "16163 / 999"
+    },
+    "foreignVisitorInfo": {
+      "permitRequired": false,
+      "atmAndCashNote": {
+        "en": "ATMs operate in Meherpur Sadar; carry BDT cash for local rickshaws, boats, and village eateries.",
+        "bn": "মেহেরপুর সদরে এটিএম সুবিধা রয়েছে; স্থানীয় রিকশা, নৌকা ও বাজারের জন্য নগদ টাকা রাখুন।"
+      },
+      "networkCoverage": {
+        "en": "Reliable 4G mobile coverage across Meherpur Sadar and main tourist highways.",
+        "bn": "মেহেরপুর সদর ও প্রধান সড়কে ভালো ৪জি নেটওয়ার্ক পাওয়া যায়।"
+      },
+      "etiquetteAndSafety": {
+        "en": "All Mujibnagar 1971 museum murals and open sculptural map grounds welcome visitors freely without special permits.",
+        "bn": "মুজিবনগর স্মৃতিসৌধ কমপ্লেক্স ও মুক্তিযুদ্ধ জাদুঘর সকলের জন্য উন্মুক্ত।"
+      },
+      "touristPoliceContact": "01320-162999 / 999"
+    },
+    "directoryTags": ["heritage", "nature", "food", "day-trip"]
   },
   "places": [
     {
       "slug": "mujibnagar-memorial-complex",
       "districtSlug": "meherpur",
       "name": {
-        "en": "Mujibnagar Liberation Memorial & Mango Grove",
-        "bn": "মুজিবনগর স্মৃতিসৌধ ও আম্রকানন"
+        "en": "Mujibnagar Liberation Memorial (Baidyanathtala)",
+        "bn": "মুজিবনগর মুক্তিযুদ্ধ স্মৃতিসৌধ ও আম্রকানন"
       },
       "category": "heritage",
       "coordinates": {
-        "lat": 23.7622,
-        "lng": 88.6318
+        "lat": 23.6612,
+        "lng": 88.5872
+      },
+      "upazila": {
+        "en": "Mujibnagar",
+        "bn": "Mujibnagar"
+      },
+      "howToReachFromSadar": {
+        "en": "14 km south via Kedariganj–Baidyanathtala highway (25 min CNG/bus, BDT 40).",
+        "bn": "সদর থেকে কেদারগঞ্জ হয়ে ১৪ কিমি দক্ষিণে সিএনজি/বাসে ২৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 120,
+        "max": 180
       },
       "story": {
-        "en": "Historic Baidyanathtala mango grove where Bangladesh's first provisional government took oath on 17 April 1971.",
-        "bn": "বৈদ্যনাথতলার ঐতিহাসিক আম্রকানন—যেখানে ১৯৭১ সালের ১৭ এপ্রিল বাংলাদেশের প্রথম অস্থায়ী সরকার শপথ গ্রহণ করে।"
+        "en": "Historic mango orchard where Bangladesh's first Provisional Government was sworn in on April 17, 1971 — crowned by 23 concrete sun-pillars, an outdoor Relief Map of Bangladesh, and 1971 Liberation murals.",
+        "bn": "১৯৭১ সালের ১৭ এপ্রিল শপথ নেওয়া অস্থায়ী সরকারের পবিত্র আম্রকানন; ২৩টি স্মৃতিস্তম্ভ, বাংলাদেশের বিশাল মানচিত্র ও মুক্তিযুদ্ধের ভাস্কর্য কমপ্লেক্স।"
       },
       "openingHours": {
-        "en": "08:00–17:30",
-        "bn": "সকাল ৮:০০–বিকাল ৫:৩০"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
-      "bestMonths": [5, 6, 11, 12, 1, 2],
+      "bestMonths": [11, 12, 1, 2, 4],
       "unescoFlag": false,
       "media": [
         {
-          "url": "/images/photos/meherpur-hero.webp",
+          "url": "/images/photos/mujibnagar-memorial.webp",
           "alt": {
-            "en": "Mujibnagar Liberation Memorial & Mango Grove",
-            "bn": "মুজিবনগর স্মৃতিসৌধ ও আম্রকানন"
+            "en": "Mujibnagar Liberation Memorial (Baidyanathtala)",
+            "bn": "মুজিবনগর মুক্তিযুদ্ধ স্মৃতিসৌধ ও আম্রকানন"
           },
-          "credit": "Masum-al-hasan (Wikimedia Commons)",
+          "credit": "Shsourav (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mujibnogor_smritisoudho_lal_monch.jpg",
-          "width": 1280,
-          "height": 720
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Statue_representing_the_signing_of_the_Pakistani_Instrument_of_Surrender_at_the_Mujibnagar_Memorial_Monument_and_Complex.jpg",
+          "width": 1200,
+          "height": 900
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "meherpur",
         "mujibnagar memorial complex",
-        "mujibnagar liberation memorial & mango grove",
-        "মুজিবনগর স্মৃতিসৌধ ও আম্রকানন"
+        "mujibnagar liberation memorial (baidyanathtala)",
+        "মুজিবনগর মুক্তিযুদ্ধ স্মৃতিসৌধ ও আম্রকানন"
       ]
     },
     {
-      "slug": "amjhupi-nilkuthi-bhatpara",
+      "slug": "amjhupi-nilkuthi-indigo-estate",
       "districtSlug": "meherpur",
       "name": {
-        "en": "Amjhupi Nilkuthi (Indigo Planters' Bungalow)",
+        "en": "Amjhupi Nilkuthi (Colonial Indigo Bungalow)",
         "bn": "আমঝুপি নীলকুঠি"
       },
       "category": "heritage",
       "coordinates": {
-        "lat": 23.7762,
-        "lng": 88.6458
+        "lat": 23.7582,
+        "lng": 88.6982
+      },
+      "upazila": {
+        "en": "Meherpur Sadar",
+        "bn": "Meherpur Sadar"
+      },
+      "howToReachFromSadar": {
+        "en": "7 km east on Chuadanga highway -> turn beside Kajla River directly into Amjhupi grounds (15 min auto).",
+        "bn": "মেহেরপুর–চুয়াডাঙ্গা সড়কে ৭ কিমি পূর্বে কাজলা নদীর তীরে অটোতে ১৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 100
       },
       "story": {
-        "en": "19th-century colonial indigo plantation manor beside the Kazla River, tied to Bengal's Indigo Revolt.",
-        "bn": "কাজলা নদীর তীরে অবস্থিত উনিশ শতকের ঐতিহাসিক আমঝুপি নীলকুঠি ও নীল বিদ্রোহের স্মারক।"
+        "en": "18th-century white-pillared European indigo planter house perched over the quiet Kajla River — linked in folklore to Lord Clive & Mir Jafar's pre-Plassey intrigue.",
+        "bn": "কাজলা নদীর তীরে অবস্থিত ইংরেজ নীলকরদের কুঠিবাড়ি; ঐতিহাসিকভাবে পলাশীর পূর্বাপর ষড়যন্ত্র ও নীল বিদ্রোহের স্মৃতিবাহী।"
+      },
+      "entryFeeBdt": {
+        "min": 20,
+        "max": 20
       },
       "openingHours": {
-        "en": "09:00–17:00",
-        "bn": "সকাল ৯:০০–বিকাল ৫:০০"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
-      "bestMonths": [5, 6, 11, 12, 1, 2],
+      "bestMonths": [11, 12, 1, 2, 4],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/dakshin-dihi-tagore-house.webp",
+          "alt": {
+            "en": "Amjhupi Nilkuthi (Colonial Indigo Bungalow)",
+            "bn": "আমঝুপি নীলকুঠি"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "meherpur",
+        "amjhupi nilkuthi indigo estate",
+        "amjhupi nilkuthi (colonial indigo bungalow)",
+        "আমঝুপি নীলকুঠি"
+      ]
+    },
+    {
+      "slug": "bhatpara-nilkuthi-and-kashinathpur",
+      "districtSlug": "meherpur",
+      "name": {
+        "en": "Bhatpara Nilkuthi & Kajla Riverfront",
+        "bn": "ভাটপাড়া নীলকুঠি ও ডিসি ইকোপার্ক"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 23.8295,
+        "lng": 88.7422
+      },
+      "upazila": {
+        "en": "Gangni",
+        "bn": "Gangni"
+      },
+      "howToReachFromSadar": {
+        "en": "25 min north via Gangni road overlooking the winding Kajla channel.",
+        "bn": "মেহেরপুর থেকে উত্তরে সাহারবাটি হয়ে ভাটপাড়া ২৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 45,
+        "max": 75
+      },
+      "story": {
+        "en": "Second surviving colonial brick indigo manor resting peacefully inside Gangni botanical eco-park trees.",
+        "bn": "গাংনীর ডিসি ইকোপার্ক ও ভাটপাড়া নীলকুঠির প্রাচীন ইটের খিলান ও শান্ত পরিবেশ।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 4],
       "unescoFlag": false,
       "media": [
         {
           "url": "/images/photos/meherpur-hero.webp",
           "alt": {
-            "en": "Amjhupi Nilkuthi (Indigo Planters' Bungalow)",
-            "bn": "আমঝুপি নীলকুঠি"
+            "en": "Bhatpara Nilkuthi & Kajla Riverfront",
+            "bn": "ভাটপাড়া নীলকুঠি ও ডিসি ইকোপার্ক"
           },
-          "credit": "Masum-al-hasan (Wikimedia Commons)",
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mujibnogor_smritisoudho_lal_monch.jpg",
-          "width": 1280,
-          "height": 720
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "meherpur",
-        "amjhupi nilkuthi bhatpara",
-        "amjhupi nilkuthi (indigo planters' bungalow)",
-        "আমঝুপি নীলকুঠি"
+        "bhatpara nilkuthi and kashinathpur",
+        "bhatpara nilkuthi & kajla riverfront",
+        "ভাটপাড়া নীলকুঠি ও ডিসি ইকোপার্ক"
+      ]
+    },
+    {
+      "slug": "ballavpur-churches-and-sheikh-farid-tomb",
+      "districtSlug": "meherpur",
+      "name": {
+        "en": "Ballavpur 19th-c Church & Sheikh Farid Shrine",
+        "bn": "বল্লভপুর গির্জা ও শেখ ফরিদের মাজার"
+      },
+      "category": "religious",
+      "coordinates": {
+        "lat": 23.6812,
+        "lng": 88.6108
+      },
+      "upazila": {
+        "en": "Mujibnagar",
+        "bn": "Mujibnagar"
+      },
+      "howToReachFromSadar": {
+        "en": "5 min northeast of Mujibnagar Memorial Complex along Bhairab edge.",
+        "bn": "মুজিবনগর স্মৃতিসৌধের পাশে বল্লভপুরে মাত্র ৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 40,
+        "max": 65
+      },
+      "story": {
+        "en": "Historic Protestant church community built alongside colonial medical missions near Mujibnagar plus Bhaterbhita mound antiquities.",
+        "bn": "ব্রিটিশ আমলে নির্মিত ঐতিহাসিক বল্লভপুর প্রোটেস্ট্যান্ট গির্জা, হাসপাতাল ও ভাতেরভিটা ঢিবি।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 4],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/oxford-church-barishal.webp",
+          "alt": {
+            "en": "Ballavpur 19th-c Church & Sheikh Farid Shrine",
+            "bn": "বল্লভপুর গির্জা ও শেখ ফরিদের মাজার"
+          },
+          "credit": "Jafar Cyclist (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%85%E0%A6%95%E0%A7%8D%E0%A6%B8%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A7%8D%E0%A6%A1_%E0%A6%AE%E0%A6%BF%E0%A6%B6%E0%A6%A8_%E0%A6%97%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%9C%E0%A6%BE_1.jpg",
+          "width": 1200,
+          "height": 675
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "meherpur",
+        "ballavpur churches and sheikh farid tomb",
+        "ballavpur 19th-c church & sheikh farid shrine",
+        "বল্লভপুর গির্জা ও শেখ ফরিদের মাজার"
+      ]
+    },
+    {
+      "slug": "meherpur-shaheed-smrity-hotel-bazar",
+      "districtSlug": "meherpur",
+      "name": {
+        "en": "Meherpur Bhairab Bank & Basantapur Bill",
+        "bn": "ভৈরব নদের পাড় ও বসন্তপুর বিল"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 23.7712,
+        "lng": 88.6252
+      },
+      "upazila": {
+        "en": "Meherpur Sadar",
+        "bn": "Meherpur Sadar"
+      },
+      "howToReachFromSadar": {
+        "en": "10 min walk west from Hotel Bazar Chowrasta toward Bhairab River ghats.",
+        "bn": "হোটেল বাজার থেকে পশ্চিমে ১০ মিনিটের রিকশা/হাঁটাপথ।"
+      },
+      "recommendedDurationMin": {
+        "min": 45,
+        "max": 80
+      },
+      "story": {
+        "en": "Evening stroll along the gentle Bhairab waters bordering quiet mango orchards around Meherpur town.",
+        "bn": "আমবাগান ঘেরা ভৈরব নদের তীরে বিকেলের শান্ত নৌকা ভ্রমণ ও প্রকৃতি দর্শন।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 4],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/sagardari-madhusudan-jashore.webp",
+          "alt": {
+            "en": "Meherpur Bhairab Bank & Basantapur Bill",
+            "bn": "ভৈরব নদের পাড় ও বসন্তপুর বিল"
+          },
+          "credit": "Munir Uddin Shamim (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Michael_Madhusudan_Dutta_Home_1.jpg",
+          "width": 1200,
+          "height": 900
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "meherpur",
+        "meherpur shaheed smrity hotel bazar",
+        "meherpur bhairab bank & basantapur bill",
+        "ভৈরব নদের পাড় ও বসন্তপুর বিল"
       ]
     }
   ],
   "foods": [
     {
-      "slug": "meherpur-sabri-mango-rasakadam",
+      "slug": "meherpur-sabitri-sondesh",
       "districtSlug": "meherpur",
       "name": {
-        "en": "Meherpur Rasakadam & Himsagar Mango",
-        "bn": "মেহেরপুরের রসকদম ও হিমসাগর আম"
+        "en": "Meherpur Century-Old Sabitri & Raskadamba",
+        "bn": "মেহেরপুরের শতবর্ষী সাবিত্রী সন্দেশ ও রসকদম্ব"
       },
       "description": {
-        "en": "Pear-shaped saffron Rasakadam sweets and juicy Himsagar mangoes from Baidyanathtala orchards.",
-        "bn": "মেহেরপুরের ঐতিহ্যবাহী সাবিত্রী ও রসকদম মিষ্টি এবং সুমিষ্ট হিমসাগর আম।"
+        "en": "Unique 1860-recipe caramelized cow-milk squares crafted without artificial preservatives — staying fresh over a week naturally.",
+        "bn": "১৮৬০ সাল থেকে তৈরি খাঁটি দুধ-চিনির ঐতিহ্যবাহী 'সাবিত্রী' ও রসকদম্ব; ফ্রিজে না রেখেও সপ্তাহজুড়ে তাজা থাকে।"
       },
       "priceRangeBdt": {
-        "min": 180,
-        "max": 420
+        "min": 480,
+        "max": 650
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Meherpur Heritage Kitchen",
-            "bn": "মেহেরপুর ঐতিহ্যবাহী খাবার"
+            "en": "Bashudev Mistanna (Adi Sabitri)",
+            "bn": "বাসুদেব মিষ্টান্ন ভাণ্ডার (হোটেল বাজার)"
           },
           "area": {
-            "en": "Boro Bazar & Mujibnagar Road",
-            "bn": "বড় বাজার ও মুজিবনগর রোড"
+            "en": "Hotel Bazar",
+            "bn": "হোটেল বাজার"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/naogaon-pera-sondesh.webp",
+        "alt": {
+          "en": "Meherpur Century-Old Sabitri & Raskadamba",
+          "bn": "মেহেরপুরের শতবর্ষী সাবিত্রী সন্দেশ ও রসকদম্ব"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "meherpur",
+        "meherpur sabitri sondesh",
+        "meherpur century-old sabitri & raskadamba",
+        "মেহেরপুরের শতবর্ষী সাবিত্রী সন্দেশ ও রসকদম্ব"
+      ]
+    },
+    {
+      "slug": "meherpur-himsagar-baidyanathtala-mango",
+      "districtSlug": "meherpur",
+      "name": {
+        "en": "Baidyanathtala Himsagar, Bombai & Fazli Mango",
+        "bn": "মেহেরপুরের বিখ্যাত হিমসাগর ও বোম্বাই আম"
+      },
+      "description": {
+        "en": "Century-old orchard trees at Mujibnagar yield fragrant sweet summer mangoes prized across western districts.",
+        "bn": "বৈদ্যনাথতলা আম্রকাননের সুগন্ধি হিমসাগর, ল্যাংড়া ও বোম্বাই আম।"
+      },
+      "priceRangeBdt": {
+        "min": 100,
+        "max": 240
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Boro Bazar / Mujibnagar Stalls",
+            "bn": "বড় বাজার"
+          },
+          "area": {
+            "en": "Sadar",
+            "bn": "সদর"
           }
         }
       ],
       "media": {
         "url": "/images/photos/khirsapat-mango.webp",
         "alt": {
-          "en": "Meherpur Rasakadam & Himsagar Mango",
-          "bn": "মেহেরপুরের রসকদম ও হিমসাগর আম"
+          "en": "Baidyanathtala Himsagar, Bombai & Fazli Mango",
+          "bn": "মেহেরপুরের বিখ্যাত হিমসাগর ও বোম্বাই আম"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "meherpur",
-        "meherpur sabri mango rasakadam",
-        "meherpur rasakadam & himsagar mango",
-        "মেহেরপুরের রসকদম ও হিমসাগর আম"
+        "meherpur himsagar baidyanathtala mango",
+        "baidyanathtala himsagar, bombai & fazli mango",
+        "মেহেরপুরের বিখ্যাত হিমসাগর ও বোম্বাই আম"
       ]
     },
     {
-      "slug": "meherpur-signature-specialty",
+      "slug": "meherpur-chui-duck-bhairab-fish",
       "districtSlug": "meherpur",
       "name": {
-        "en": "Chui Jhal Beef & Golda Chingri",
-        "bn": "চুইঝাল গরুর মাংস ও গলদা চিংড়ি"
+        "en": "Bhairab Fish Curry & Winter Duck Roast",
+        "bn": "ভৈরব নদের মাছ ও শীতের হাঁস ভুনা"
       },
       "description": {
-        "en": "Southwestern specialty spiced with aromatic piper chaba stems (chui jhal) and creamy prawn curry.",
-        "bn": "দক্ষিণ-পশ্চিমাঞ্চলের বিখ্যাত চুইঝাল গরুর মাংস ও নারিকেল দুধে গলদা চিংড়ি।"
+        "en": "Simple flavorful home-style freshwater koi, magur, and country duck curries served hot near Hotel Bazar.",
+        "bn": "হোটেল বাজার সংলগ্ন রেস্তোরাঁর তাজা মাছ ও ঝাল হাঁস ভুনা।"
       },
       "priceRangeBdt": {
-        "min": 260,
-        "max": 650
+        "min": 180,
+        "max": 380
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Meherpur Central Bazaar & Heritage Hotels",
-            "bn": "মেহেরপুর কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+            "en": "Hotel Shanta / Al-Amin Kitchen",
+            "bn": "হোটেল শান্তা রেস্তোরাঁ"
           },
           "area": {
-            "en": "Meherpur Sadar",
-            "bn": "মেহেরপুর সদর"
+            "en": "Hotel Bazar",
+            "bn": "হোটেল বাজার"
           }
         }
       ],
       "media": {
-        "url": "/images/photos/golda-chingri-malai.webp",
+        "url": "/images/photos/barind-duck-curry.webp",
         "alt": {
-          "en": "Chui Jhal Beef & Golda Chingri",
-          "bn": "চুইঝাল গরুর মাংস ও গলদা চিংড়ি"
+          "en": "Bhairab Fish Curry & Winter Duck Roast",
+          "bn": "ভৈরব নদের মাছ ও শীতের হাঁস ভুনা"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["meherpur", "chui jhal beef & golda chingri", "চুইঝাল গরুর মাংস ও গলদা চিংড়ি"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "meherpur",
+        "meherpur chui duck bhairab fish",
+        "bhairab fish curry & winter duck roast",
+        "ভৈরব নদের মাছ ও শীতের হাঁস ভুনা"
+      ]
     }
   ],
   "products": [],
   "routes": [
     {
-      "id": "dhaka-meherpur-bus",
+      "id": "dhaka-meherpur-bus-1",
       "districtSlug": "meherpur",
       "origin": "dhaka",
       "summaryMode": "bus",
       "easiestBadge": true,
-      "totalDistanceKm": 258,
+      "totalDistanceKm": 270,
       "totalDurationMin": {
-        "min": 281,
+        "min": 330,
         "max": 379
       },
       "totalFareBdt": {
-        "min": 650,
-        "max": 1100
+        "min": 680,
+        "max": 1350
       },
-      "tips": {
-        "en": "JR & Chuadanga Deluxe run directly from Dhaka to Meherpur.",
-        "bn": "গাবতলী থেকে সরাসরি বাসে সাড়ে ৫ ঘণ্টায় মেহেরপুর যাওয়া যায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Non-AC Coach (JR / Royal / Shyamoli / Purbasha)",
+            "bn": "নন-এসি কোচ (জেআর / শ্যামলী)"
+          },
+          "fareBdt": {
+            "min": 700,
+            "max": 700
+          }
+        },
+        {
+          "className": {
+            "en": "AC Coach (JR Paribahan / Royal Express)",
+            "bn": "এসি কোচ"
+          },
+          "fareBdt": {
+            "min": 1300,
+            "max": 1300
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "06:30–23:30 frequent departures from Gabtoli & Kalyanpur via Padma Bridge–Chuadanga directly to Mujibnagar / Meherpur",
+        "bn": "গাবতলী-কল্যাণপুর থেকে জেআর ও পূর্বাশা পরিবহন সরাসরি মেহেরপুর ও মুজিবনগরে যায়"
       },
+      "localLastMile": {
+        "en": "Many coaches extend straight from Sadar to Mujibnagar Memorial Gate",
+        "bn": "সদর থেকে মাত্র ২৫ মিনিটেই মুজিবনগর"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "bus",
           "fromHub": {
-            "en": "Gabtoli / Kalyanpur, Dhaka",
-            "bn": "গাবতলী / কল্যাণপুর, ঢাকা"
+            "en": "Dhaka (Gabtoli/Kalyanpur)",
+            "bn": "ঢাকা (গাবতলী/কল্যাণপুর)"
           },
           "toHub": {
-            "en": "Meherpur Sadar",
-            "bn": "মেহেরপুর সদর"
+            "en": "Meherpur / Mujibnagar",
+            "bn": "মেহেরপুর / মুজিবনগর"
           },
-          "operators": [],
+          "operators": ["JR Paribahan", "Royal Express", "Shyamoli NR", "Purbasha"],
           "durationMin": {
-            "min": 281,
+            "min": 330,
             "max": 379
           },
           "fareBdt": {
-            "min": 650,
-            "max": 1100
-          },
-          "note": {
-            "en": "JR & Chuadanga Deluxe run directly from Dhaka to Meherpur.",
-            "bn": "গাবতলী থেকে সরাসরি বাসে সাড়ে ৫ ঘণ্টায় মেহেরপুর যাওয়া যায়।"
+            "min": 680,
+            "max": 1350
           }
         }
       ],
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["meherpur", "dhaka", "bus", "dhaka to meherpur"]
     },
     {
-      "id": "dhaka-meherpur-train-alt",
+      "id": "dhaka-meherpur-train-2",
       "districtSlug": "meherpur",
       "origin": "dhaka",
       "summaryMode": "train",
       "easiestBadge": false,
-      "totalDistanceKm": 258,
+      "totalDistanceKm": 265,
       "totalDurationMin": {
-        "min": 279,
-        "max": 372
+        "min": 340,
+        "max": 391
       },
       "totalFareBdt": {
-        "min": 361,
-        "max": 1161
+        "min": 450,
+        "max": 1200
       },
-      "tips": {
-        "en": "Intercity rail services connect Kamalapur/Airport stations toward the Meherpur corridor; verify seat availability on eticket.railway.gov.bd.",
-        "bn": "কমলাপুর ও বিমানবন্দর স্টেশন থেকে এই রুটে আন্তঃনগর ট্রেন চলাচল করে; ভ্রমণের আগে বাংলাদেশ রেলওয়ে ই-টিকিটে আসন যাচাই করুন।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Train to Chuadanga + 40m Highway Bus",
+            "bn": "চুয়াডাঙ্গা পর্যন্ত ট্রেন + ৪০ মিনিট বাস"
+          },
+          "fareBdt": {
+            "min": 480,
+            "max": 480
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Take Chitra, Sundarban, Benapole or Kapotaksha Express to Chuadanga Station -> frequent 40 min local buses past Amjhupi Nilkuthi directly into Meherpur",
+        "bn": "চুয়াডাঙ্গা স্টেশনে নেমে আমঝুপি হয়ে ৪০ মিনিটের বাসে মেহেরপুর"
       },
+      "localLastMile": {
+        "en": "Chuadanga–Meherpur highway shuttle drops directly past Amjhupi Nilkuthi gate",
+        "bn": "আমঝুপি নীলকুঠি বাসরুটের পাশেই অবস্থিত"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "train",
           "fromHub": {
-            "en": "Kamalapur Railway Station, Dhaka",
-            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+            "en": "Dhaka Kamalapur",
+            "bn": "ঢাকা কমলাপুর"
           },
           "toHub": {
-            "en": "Meherpur Railway Corridor",
-            "bn": "মেহেরপুর রেলওয়ে করিডোর"
+            "en": "Chuadanga Station",
+            "bn": "চুয়াডাঙ্গা স্টেশন"
           },
-          "operators": [],
+          "operators": ["Chitra Express", "Sundarban Express"],
           "durationMin": {
-            "min": 279,
-            "max": 372
+            "min": 295,
+            "max": 339
           },
           "fareBdt": {
-            "min": 361,
-            "max": 1161
+            "min": 410,
+            "max": 1050
+          }
+        },
+        {
+          "mode": "bus",
+          "fromHub": {
+            "en": "Chuadanga",
+            "bn": "চুয়াডাঙ্গা"
           },
-          "note": {
-            "en": "Comfortable rail option; take a local CNG from the nearest junction station if required.",
-            "bn": "আরামদায়ক রেল রুট; প্রয়োজনে নিকটবর্তী জংশন স্টেশন থেকে সিএনজিতে সদরে যাওয়া যায়।"
+          "toHub": {
+            "en": "Meherpur",
+            "bn": "মেহেরপুর"
+          },
+          "operators": ["Chuadanga–Meherpur Local"],
+          "durationMin": {
+            "min": 45,
+            "max": 52
+          },
+          "fareBdt": {
+            "min": 50,
+            "max": 70
           }
         }
       ],
-      "lastVerified": "2026-12-26",
-      "updatedAt": "2026-12-26",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["meherpur", "dhaka", "train", "dhaka to meherpur"]
     }
   ],
   "stays": [
     {
-      "id": "stay-meherpur-primary",
+      "id": "stay-meherpur-1",
       "districtSlug": "meherpur",
       "name": {
-        "en": "Mujibnagar Tourist Motel / Hotel Fin",
-        "bn": "মুজিবনগর পর্যটন মোটেল, মেহেরপুর"
+        "en": "Mujibnagar Parjatan Motel",
+        "bn": "মুজিবনগর পর্যটন মোটেল"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Mujibnagar",
+        "bn": "মুজিবনগর"
+      },
+      "address": {
+        "en": "Mujibnagar Memorial Complex Campus, Meherpur",
+        "bn": "মুজিবনগর স্মৃতিসৌধ প্রাঙ্গণ"
+      },
+      "amenities": ["ac", "wifi", "garden", "parking"],
+      "priceBandBdt": {
+        "min": 2000,
+        "max": 4200
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["meherpur", "mujibnagar parjatan motel", "মুজিবনগর পর্যটন মোটেল"]
+    },
+    {
+      "id": "stay-meherpur-2",
+      "districtSlug": "meherpur",
+      "name": {
+        "en": "Hotel Shanta & Finix Residential",
+        "bn": "হোটেল শান্তা ও ফিনিক্স আবাসিক"
       },
       "tier": "budget",
       "area": {
-        "en": "Mujibnagar & Hotel Bazar",
-        "bn": "মুজিবনগর ও হোটেল বাজার"
+        "en": "Hotel Bazar",
+        "bn": "হোটেল বাজার"
       },
+      "address": {
+        "en": "Main Highway, Hotel Bazar, Meherpur Sadar",
+        "bn": "হোটেল বাজার, মেহেরপুর"
+      },
+      "amenities": ["ac", "wifi"],
       "priceBandBdt": {
-        "min": 1000,
-        "max": 2800
+        "min": 900,
+        "max": 2000
       },
       "isSponsored": false,
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["meherpur", "mujibnagar tourist motel / hotel fin"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "meherpur",
+        "hotel shanta & finix residential",
+        "হোটেল শান্তা ও ফিনিক্স আবাসিক"
+      ]
+    },
+    {
+      "id": "stay-meherpur-3",
+      "districtSlug": "meherpur",
+      "name": {
+        "en": "Meherpur Circuit House & Zila Parishad Rest House",
+        "bn": "মেহেরপুর সার্কিট হাউস"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Collectorate Area",
+        "bn": "কালেক্টরেট এলাকা"
+      },
+      "address": {
+        "en": "DC Office Road, Meherpur",
+        "bn": "ডিসি অফিস রোড, মেহেরপুর"
+      },
+      "amenities": ["ac", "garden", "security"],
+      "priceBandBdt": {
+        "min": 1800,
+        "max": 3500
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "meherpur",
+        "meherpur circuit house & zila parishad rest house",
+        "মেহেরপুর সার্কিট হাউস"
+      ]
     }
   ],
   "traditions": [
     {
-      "slug": "meherpur-living-tradition",
+      "slug": "meherpur-tradition-1",
       "districtSlug": "meherpur",
       "name": {
-        "en": "17 April Mujibnagar Heritage & Mango Culture",
-        "bn": "১৭ এপ্রিল মুজিবনগর দিবস ও লোকশিল্প"
+        "en": "1860-Formula Pure Sabitri Sweetmaking",
+        "bn": "১৮৬০ সাল থেকে অপরিবর্তিত সাবিত্রী মিষ্টি শিল্প"
       },
       "description": {
-        "en": "Annual national commemorations in the Baidyanathtala mango grove.",
-        "bn": "ঐতিহাসিক ১৭ এপ্রিল মুজিবনগর দিবস ও গ্রামীণ মেলা।"
+        "en": "Bashudev Saha's descendants still hand-stir whole cow milk over gentle wood stoves without preservatives to preserve a 160-year-old taste.",
+        "bn": "বাসুদেব সাহার উত্তরসূরিরা আজও চুলায় খাঁটি দুধ-চিনি জ্বাল দিয়ে আসল সাবিত্রী ও রসকদম্ব তৈরি করেন।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "meherpur",
-        "17 april mujibnagar heritage & mango culture",
-        "১৭ এপ্রিল মুজিবনগর দিবস ও লোকশিল্প"
+        "1860-formula pure sabitri sweetmaking",
+        "১৮৬০ সাল থেকে অপরিবর্তিত সাবিত্রী মিষ্টি শিল্প"
+      ]
+    },
+    {
+      "slug": "meherpur-tradition-2",
+      "districtSlug": "meherpur",
+      "name": {
+        "en": "April 17 Mujibnagar Guard of Honor Legacy",
+        "bn": "১৭ এপ্রিল ঐতিহাসিক মুজিবনগর দিবস"
+      },
+      "description": {
+        "en": "Bangladesh annually commemorates the twelve local Ansar guards who gave the Provisional Government's first Guard of Honor at Baidyanathtala.",
+        "bn": "১৯৭১-এর ১৭ এপ্রিল বৈদ্যনাথতলায় ১২ জন আনসার সদস্যের গার্ড অব অনারের ঐতিহাসিক স্মরণ।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "meherpur",
+        "april 17 mujibnagar guard of honor legacy",
+        "১৭ এপ্রিল ঐতিহাসিক মুজিবনগর দিবস"
       ]
     }
   ],
   "stories": [
     {
-      "slug": "meherpur-short-history",
+      "slug": "meherpur-story-1",
       "districtSlug": "meherpur",
       "title": {
-        "en": "From Indigo Revolt at Amjhupi to 17 April 1971",
-        "bn": "আমঝুপি নীলকুঠি থেকে ১৯৭১-এর মুজিবনগর"
+        "en": "April 17, 1971 Under Mango Trees",
+        "bn": "১৭ এপ্রিল ১৯৭১: বৈদ্যনাথতলায় বাংলাদেশের শপথ"
       },
       "summary": {
-        "en": "Where the Provisional Government of Bangladesh was sworn in.",
-        "bn": "বাংলাদেশের প্রথম সরকারের শপথগ্রহণের ঐতিহাসিক ভূমি।"
+        "en": "Beneath humble Baidyanathtala branches, foreign journalists witnessed an independent government take oath.",
+        "bn": "বিদেশি সাংবাদিকদের সামনে আম্রকাননে শপথ নেয় স্বাধীন বাংলাদেশের প্রথম সরকার।"
       },
       "body": {
-        "en": "After witnessing 19th-century peasant resistance against British indigo planters at Amjhupi, Meherpur's Baidyanathtala mango grove entered world history on 17 April 1971 as Mujibnagar.",
-        "bn": "নীল বিদ্রোহের স্মৃতিবিজড়িত আমঝুপি ও ১৯৭১ সালের ১৭ এপ্রিল বৈদ্যনাথতলায় প্রথম সরকারের শপথগ্রহণ মেহেরপুরকে চিরস্মরণীয় করেছে।"
+        "en": "Renamed Mujibnagar, Baidyanathtala orchard hosted Acting President Syed Nazrul Islam and PM Tajuddin Ahmad delivering the Proclamation of Independence before international press.",
+        "bn": "অস্থায়ী রাষ্ট্রপতি সৈয়দ নজরুল ইসলাম ও প্রধানমন্ত্রী তাজউদ্দীন আহমদের শপথ গ্রহণে বৈদ্যনাথতলা পায় মুজিবনগর নাম।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "meherpur",
-        "meherpur history",
-        "from indigo revolt at amjhupi to 17 april 1971",
-        "আমঝুপি নীলকুঠি থেকে ১৯৭১-এর মুজিবনগর"
+        "history",
+        "april 17, 1971 under mango trees",
+        "১৭ এপ্রিল ১৯৭১: বৈদ্যনাথতলায় বাংলাদেশের শপথ"
+      ]
+    },
+    {
+      "slug": "meherpur-story-2",
+      "districtSlug": "meherpur",
+      "title": {
+        "en": "Amjhupi Nilkuthi & Pre-Plassey Whispering",
+        "bn": "কাজলা তীরে আমঝুপি নীলকুঠির ইতিহাস"
+      },
+      "summary": {
+        "en": "Whitewashed colonial columns guarding memories of indigo peasants & 1757 Bengal politics.",
+        "bn": "নীলচাষিদের ওপর অত্যাচার আর পলাশী-পূর্ব চক্রান্তের নীরব সাক্ষী।"
+      },
+      "body": {
+        "en": "Set amid old shade trees above Kajla River, Amjhupi Nilkuthi today forms a tranquil heritage garden linking directly with Chuadanga road.",
+        "bn": "আজ সংরক্ষিত উদ্যান হিসেবে আমঝুপি নীলকুঠি ভ্রমণকারীদের কাছে অন্যতম প্রিয় স্থান।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "meherpur",
+        "history",
+        "amjhupi nilkuthi & pre-plassey whispering",
+        "কাজলা তীরে আমঝুপি নীলকুঠির ইতিহাস"
       ]
     }
   ],
   "events": [
     {
-      "slug": "meherpur-annual-festival",
+      "slug": "meherpur-event-1",
       "districtSlug": "meherpur",
       "name": {
-        "en": "Meherpur Baishakhi & Winter Folk Fair",
-        "bn": "মেহেরপুর বৈশাখী ও শীতকালীন লোকমেলা"
+        "en": "Historic Mujibnagar Day (April 17)",
+        "bn": "ঐতিহাসিক মুজিবনগর দিবস (১৭ এপ্রিল)"
       },
       "description": {
-        "en": "Seasonal cultural fair in Meherpur featuring local artisans, pitha stalls, folk music, and riverside gatherings.",
-        "bn": "মেহেরপুর জেলার ঐতিহ্যবাহী হস্তশিল্প, পিঠা উৎসব ও লোকসংগীতের বার্ষিক মেলা।"
+        "en": "National ceremonial parade, historical drama, and Baishakhi fair across Mujibnagar Complex lawns.",
+        "bn": "১৭ এপ্রিল মুজিবনগরে জাতীয় কুচকাওয়াজ ও মেলা।"
       },
-      "months": [4, 11, 12],
-      "banglaCalendarNote": {
-        "en": "1st Boishakh & Agrahayan",
-        "bn": "১লা বৈশাখ ও অগ্রহায়ণ"
-      },
+      "months": [4],
       "location": {
-        "en": "Meherpur Sadar Town",
-        "bn": "মেহেরপুর সদর"
+        "en": "Mujibnagar Complex",
+        "bn": "মুজিবনগর স্মৃতিসৌধ"
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["meherpur", "festival", "mela", "meherpur"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "meherpur",
+        "festival",
+        "historic mujibnagar day (april 17)",
+        "ঐতিহাসিক মুজিবনগর দিবস (১৭ এপ্রিল)"
+      ]
     }
   ],
   "itineraries": [
     {
-      "slug": "meherpur-weekend-itinerary",
+      "slug": "meherpur-itinerary-1",
       "districtSlug": "meherpur",
       "title": {
-        "en": "2-Day Meherpur Explorer Plan",
-        "bn": "মেহেরপুর ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+        "en": "Mujibnagar 1971 Orchard, Amjhupi Nilkuthi & Sabitri Day Loop",
+        "bn": "মুজিবনগর স্মৃতিসৌধ, আমঝুপি নীলকুঠি ও সাবিত্রী সন্দেশ ভ্রমণ"
       },
-      "durationDays": 2,
+      "durationDays": 1,
       "summary": {
-        "en": "A balanced two-day route from Dhaka covering Mujibnagar Liberation Memorial & Mango Grove, signature local dishes, and cultural landmarks.",
-        "bn": "ঢাকা থেকে যাতায়াতসহ মুজিবনগর স্মৃতিসৌধ ও আম্রকানন, স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+        "en": "Cover Amjhupi Nilkuthi -> Mujibnagar Memorial Museum -> Ballavpur Church -> Bashudev Sabitri sweets.",
+        "bn": "আমঝুপি নীলকুঠি ঘুরে মুজিবনগর স্মৃতিসৌধ ও জাদুঘর, বল্লভপুর গির্জা এবং বিকেলে সাবিত্রী সন্দেশ।"
       },
       "days": [
         {
           "dayNumber": 1,
           "title": {
-            "en": "Arrival & Mujibnagar Liberation Memorial & Mango Grove",
-            "bn": "আগমন ও মুজিবনগর স্মৃতিসৌধ ও আম্রকানন"
+            "en": "Amjhupi Indigo to Mujibnagar 1971",
+            "bn": "আমঝুপি নীলকুঠি থেকে মুজিবনগর"
           },
-          "placeSlugs": ["mujibnagar-memorial-complex"],
+          "placeSlugs": [
+            "amjhupi-nilkuthi-indigo-estate",
+            "mujibnagar-memorial-complex",
+            "ballavpur-churches-and-sheikh-farid-tomb",
+            "bhatpara-nilkuthi-and-kashinathpur"
+          ],
           "summary": {
-            "en": "Arrive from Dhaka, check into your local stay, explore Mujibnagar Liberation Memorial & Mango Grove, and enjoy Meherpur Rasakadam & Himsagar Mango for dinner.",
-            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে মুজিবনগর স্মৃতিসৌধ ও আম্রকানন ঘুরে দেখুন এবং রাতে মেহেরপুরের রসকদম ও হিমসাগর আম উপভোগ করুন।"
-          }
-        },
-        {
-          "dayNumber": 2,
-          "title": {
-            "en": "Amjhupi Nilkuthi (Indigo Planters' Bungalow) & Return to Dhaka",
-            "bn": "আমঝুপি নীলকুঠি ও ঢাকায় ফেরা"
-          },
-          "placeSlugs": ["amjhupi-nilkuthi-bhatpara"],
-          "summary": {
-            "en": "Morning visit to Amjhupi Nilkuthi (Indigo Planters' Bungalow), pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
-            "bn": "সকালে আমঝুপি নীলকুঠি ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+            "en": "Amjhupi Indigo to Mujibnagar 1971",
+            "bn": "আমঝুপি নীলকুঠি থেকে মুজিবনগর"
           }
         }
       ],
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["meherpur", "itinerary", "2 day plan", "meherpur"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "meherpur",
+        "itinerary",
+        "mujibnagar 1971 orchard, amjhupi nilkuthi & sabitri day loop",
+        "মুজিবনগর স্মৃতিসৌধ, আমঝুপি নীলকুঠি ও সাবিত্রী সন্দেশ ভ্রমণ"
+      ]
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest-meherpur-1",
+      "districtSlug": "meherpur",
+      "name": {
+        "en": "Bashudev Mistanna Bhandar (Original Sabitri)",
+        "bn": "বাসুদেব মিষ্টান্ন ভাণ্ডার (সাবিত্রী)"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "Hotel Bazar",
+        "bn": "হোটেল বাজার"
+      },
+      "address": {
+        "en": "Hotel Bazar Main Lane, Meherpur Sadar",
+        "bn": "হোটেল বাজার, মেহেরপুর সদর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Authentic Sabitri Sweet & Raskadamba",
+          "bn": "আসল সাবিত্রী ও রসকদম্ব"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 140,
+        "max": 400
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "meherpur",
+        "bashudev mistanna bhandar (original sabitri)",
+        "বাসুদেব মিষ্টান্ন ভাণ্ডার (সাবিত্রী)"
+      ]
+    },
+    {
+      "id": "rest-meherpur-2",
+      "districtSlug": "meherpur",
+      "name": {
+        "en": "Adi Sabitri / Boro Bazar Sweets",
+        "bn": "আদি সাবিত্রী ও ঘোষ মিষ্টান্ন"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "Boro Bazar",
+        "bn": "বড় বাজার"
+      },
+      "address": {
+        "en": "Boro Bazar Main Rd, Meherpur",
+        "bn": "বড় বাজার, মেহেরপুর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Sabitri, Chhenar Sandesh & Curd",
+          "bn": "সাবিত্রী, সন্দেশ ও দই"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 120,
+        "max": 320
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["meherpur", "adi sabitri / boro bazar sweets", "আদি সাবিত্রী ও ঘোষ মিষ্টান্ন"]
+    },
+    {
+      "id": "rest-meherpur-3",
+      "districtSlug": "meherpur",
+      "name": {
+        "en": "Mujibnagar Parjatan Motel Cafe",
+        "bn": "মুজিবনগর পর্যটন ক্যাফে"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Mujibnagar Complex",
+        "bn": "মুজিবনগর"
+      },
+      "address": {
+        "en": "Adjacent to 1971 Liberation Memorial, Mujibnagar",
+        "bn": "মুজিবনগর স্মৃতিসৌধ সংলগ্ন"
+      },
+      "signatureDishes": [
+        {
+          "en": "Bengali Thali, Fish & Khichuri",
+          "bn": "বাঙালি থালি ও খিচুড়ি"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 200,
+        "max": 450
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["meherpur", "mujibnagar parjatan motel cafe", "মুজিবনগর পর্যটন ক্যাফে"]
+    },
+    {
+      "id": "rest-meherpur-4",
+      "districtSlug": "meherpur",
+      "name": {
+        "en": "Hotel Shanta & Al-Madina Kitchen",
+        "bn": "হোটেল শান্তা অ্যান্ড আল-মদিনা"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "College / Hotel Bazar",
+        "bn": "কলেজ মোড়"
+      },
+      "address": {
+        "en": "Main Highway Rd, Meherpur Sadar",
+        "bn": "প্রধান সড়ক, মেহেরপুর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Deshi Murgi, Duck & Biryani",
+          "bn": "দেশি মুরগি, হাঁস ও বিরিয়ানি"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 180,
+        "max": 420
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "meherpur",
+        "hotel shanta & al-madina kitchen",
+        "হোটেল শান্তা অ্যান্ড আল-মদিনা"
+      ]
+    },
+    {
+      "id": "rest-meherpur-5",
+      "districtSlug": "meherpur",
+      "name": {
+        "en": "Green View / Hotel Bazar Grill",
+        "bn": "গ্রীন ভিউ কাবাব ও রেস্তোরাঁ"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Court Road",
+        "bn": "কোর্ট রোড"
+      },
+      "address": {
+        "en": "Court–College Rd, Meherpur",
+        "bn": "কোর্ট রোড, মেহেরপুর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Chicken Grill, Naan & Bangla Combo",
+          "bn": "গ্রিল চিকেন ও নান"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 220,
+        "max": 480
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["meherpur", "green view / hotel bazar grill", "গ্রীন ভিউ কাবাব ও রেস্তোরাঁ"]
+    }
+  ],
+  "heritages": [
+    {
+      "slug": "meherpur-heritage-1",
+      "districtSlug": "meherpur",
+      "name": {
+        "en": "Mujibnagar Provisional Capital & Amjhupi Indigo Heritage",
+        "bn": "মুজিবনগর স্মৃতিসৌধ ও আমঝুপি নীলকুঠি"
+      },
+      "heritageType": "architectural",
+      "summary": {
+        "en": "Site of Bangladesh's 1971 Provisional Government oath alongside 18th-century Amjhupi indigo manor.",
+        "bn": "১৯৭১ সালের প্রথম সরকারের শপথস্থান ও ১৮শ শতকের নীলকুঠি স্থাপত্য।"
+      },
+      "period": {
+        "en": "18th century & 1971 CE",
+        "bn": "১৮শ শতক ও ১৯৭১"
+      },
+      "unescoFlag": false,
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "meherpur",
+        "mujibnagar provisional capital & amjhupi indigo heritage",
+        "মুজিবনগর স্মৃতিসৌধ ও আমঝুপি নীলকুঠি"
+      ]
     }
   ]
 }

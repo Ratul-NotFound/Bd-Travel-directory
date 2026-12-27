@@ -8,21 +8,13 @@
     "division": "khulna",
     "tier": "preview",
     "tagline": {
-      "en": "Western Sundarbans edge (Munshiganj/Kalagachhia), Himsagar mangoes, and clay kilns",
-      "bn": "পশ্চিম সুন্দরবনের প্রবেশদ্বার, হিমসাগর আম ও কলাগাছিয়া ইকো-ট্যুরিজমের জেলা"
+      "en": "Western Sundarbans gateway at Munshiganj-Kalagachia, Nalta Sharif, Mozaffar Garden & Early Mangoes",
+      "bn": "মুন্সিগঞ্জ-কলাগাছিয়া সুন্দরবন ইকো-সেন্টার, নলতা শরীফ, মোজাফ্ফর গার্ডেন ও আগাম হিমসাগর আমের সাতক্ষীরা"
     },
     "knownFor": [
       {
-        "en": "Sundarbans West (Kalagachhia)",
-        "bn": "সুন্দরবন পশ্চিম (কলাগাছিয়া)"
-      },
-      {
-        "en": "Himsagar mangoes",
-        "bn": "সাতক্ষীরার হিমসাগর আম"
-      },
-      {
-        "en": "Sunderbans bagda & honey",
-        "bn": "চিংড়ি ও প্রাকৃতিক মধু"
+        "en": "Western Sundarbans (Munshiganj-Kalagachia), Nalta Sharif, Mozaffar Garden, Early Himsagar Mangoes & Ghosh Dairy",
+        "bn": "সুন্দরবন (মুন্সিগঞ্জ-কলাগাছিয়া), নলতা শরীফ, মোজাফ্ফর গার্ডেন, হিমসাগর আম ও ঘোষ ডেয়ারি"
       }
     ],
     "distanceFromDhakaKm": 262,
@@ -33,8 +25,8 @@
     "heroMedia": {
       "url": "/images/photos/satkhira-hero.webp",
       "alt": {
-        "en": "Editorial vector vista representing Satkhira district in khulna division",
-        "bn": "খুলনা বিভাগের সাতক্ষীরা জেলার দৃশ্যপট"
+        "en": "Scenic landmark and cultural heritage of Satkhira District",
+        "bn": "সাতক্ষীরা জেলার ঐতিহাসিক ও প্রাকৃতিক দৃশ্যপট"
       },
       "credit": "সাইদুর রহমান সাগর (Wikimedia Commons)",
       "license": "cc-by-sa",
@@ -44,93 +36,239 @@
     },
     "bestMonths": [11, 12, 1, 2, 5, 6],
     "foreignVisitorInfo": {
-      "permitRequired": true,
-      "permitDetails": {
-        "en": "Satkhira town requires no permit. Entering Sundarbans West Range (Munshiganj, Burigoalini, Kalagachhia, or Dobeki) requires a Bangladesh Forest Department permit, foreign-visitor tariff payment, and licensed vessel/guide (closed June 1 – August 31 annually for breeding).",
-        "bn": "সাতক্ষীরা শহরে পারমিট লাগে না; তবে মুন্সিগঞ্জ-বুড়িগোয়ালিনী হয়ে পশ্চিম সুন্দরবন (কলাগাছিয়া/দোবেকি) প্রবেশে বন বিভাগের অনুমতি ও বিদেশি ফি বাধ্যতামূলক (১ জুন – ৩১ আগস্ট বন্ধ)।"
-      },
+      "permitRequired": false,
       "atmAndCashNote": {
-        "en": "Use ATMs in Satkhira town before heading south toward Shyamnagar and Munshiganj.",
-        "bn": "শ্যামনগর ও মুন্সিগঞ্জ যাওয়ার আগে সাতক্ষীরা শহর থেকে নগদ টাকা তুলে নিন।"
+        "en": "ATMs operate in Satkhira Sadar; carry BDT cash for local rickshaws, boats, and village eateries.",
+        "bn": "সাতক্ষীরা সদরে এটিএম সুবিধা রয়েছে; স্থানীয় রিকশা, নৌকা ও বাজারের জন্য নগদ টাকা রাখুন।"
       },
       "networkCoverage": {
-        "en": "Reliable 4G in Satkhira; weak/absent inside deep Sundarbans West channels.",
-        "bn": "শহরে ৪জি থাকলেও সুন্দরবনের গহিনে নেটওয়ার্ক থাকে না।"
+        "en": "Reliable 4G mobile coverage across Satkhira Sadar and main tourist highways.",
+        "bn": "সাতক্ষীরা সদর ও প্রধান সড়কে ভালো ৪জি নেটওয়ার্ক পাওয়া যায়।"
       },
       "etiquetteAndSafety": {
-        "en": "Never wander past Forest Dept walkways without an armed forest guard.",
-        "bn": "বনরক্ষী ছাড়া নির্ধারিত ট্রেইলের বাইরে যাবেন না।"
+        "en": "Carry passport copies at Shyamnagar/Munshiganj Forest Office & BGB river checkposts; foreign day fees apply cleanly at Kalagachia.",
+        "bn": "মুন্সিগঞ্জ ও কলাগাছিয়ায় বন বিভাগ ও চেকপোস্টে এনআইডি/পাসপোর্ট কপি সঙ্গে রাখুন।"
       },
-      "touristPoliceContact": "+8801320222222 (Emergency: 999)"
+      "touristPoliceContact": "01320-162999 / 999"
     },
     "nearbyDistrictSlugs": ["khulna", "jashore"],
-    "updatedAt": "2026-12-15",
-    "searchAliases": ["satkhira", "সাতক্ষীরা", "kalagachhia", "himsagar", "sundarbans"]
+    "updatedAt": "2026-12-27",
+    "searchAliases": ["satkhira", "সাতক্ষীরা", "kalagachhia", "himsagar", "sundarbans"],
+    "introStory": {
+      "en": "Holding the largest single-district share of the UNESCO Sundarbans along Shyamnagar's Munshiganj-Kalagachia river edge, Satkhira blends peaceful boat cruises past mangrove watchtowers with revered Nalta Sharif terracotta arches, Ghosh Dairy sandesh, and Bangladesh's earliest Himsagar mangoes.",
+      "bn": "সুন্দরবনের সর্বাধিক অংশ ধারণকারী সীমান্ত জেলা সাতক্ষীরা—মুন্সিগঞ্জ-কলাগাছিয়া দিয়ে মাত্র ১৫ মিনিটেই সুন্দরবনে প্রবেশ, পীর খানবাহাদুর আহছানউল্লার নলতা শরীফ, মোজাফ্ফর গার্ডেন ও আগাম হিমসাগর আমের জন্য খ্যাত।"
+    },
+    "climateSummary": {
+      "en": "Nov–Mar smooth Kalagachia boat trips; May opens Bangladesh's earliest sweet Himsagar & Gobindabhog mango harvest.",
+      "bn": "নভেম্বর–মার্চ সুন্দরবন নৌ-ভ্রমণের শ্রেষ্ঠ সময়; মে মাসে দেশে প্রথম সাতক্ষীরার হিমসাগর আম বাজারে আসে।"
+    },
+    "upazilas": [
+      {
+        "en": "Satkhira Sadar",
+        "bn": "Satkhira Sadar"
+      },
+      {
+        "en": "Shyamnagar (Sundarbans/Munshiganj)",
+        "bn": "Shyamnagar (Sundarbans/Munshiganj)"
+      },
+      {
+        "en": "Kaliganj (Nalta)",
+        "bn": "Kaliganj (Nalta)"
+      },
+      {
+        "en": "Tala",
+        "bn": "Tala"
+      },
+      {
+        "en": "Debhata",
+        "bn": "Debhata"
+      },
+      {
+        "en": "Kalaroa",
+        "bn": "Kalaroa"
+      },
+      {
+        "en": "Assasuni",
+        "bn": "Assasuni"
+      }
+    ],
+    "localTransportGuide": {
+      "en": "Direct express buses drop right at Satkhira Sadar Terminal (Mozaffar Garden sits 15 min south at Kharibila) or run straight onward to Munshiganj Nil Dumur Ghat (1.5 hrs south), where wooden trawlers cross to Kalagachia Mangrove Eco-Center in 15 min.",
+      "bn": "সাতক্ষীরা বাসস্ট্যান্ড থেকে খড়িবিলা মোজাফ্ফর গার্ডেন ১৫ মিনিট; নলতা ৪৫ মিনিট এবং শ্যামনগরের মুন্সিগঞ্জ ঘাট দেড় ঘণ্টা—যেখান থেকে ট্রলারে ১৫ মিনিটেই কলাগাছিয়া সুন্দরবন।"
+    },
+    "dailyBudgetBdt": {
+      "budget": {
+        "min": 1050,
+        "max": 1500
+      },
+      "mid": {
+        "min": 2720,
+        "max": 4420
+      },
+      "luxury": {
+        "min": 6120,
+        "max": 11520
+      }
+    },
+    "emergencyContacts": {
+      "touristPolice": "01320-162999 / 999",
+      "districtHospital": "Satkhira Medical College Hospital (0471-63451)",
+      "fireService": "16163 / 999"
+    },
+    "directoryTags": ["nature", "heritage", "food", "day-trip"]
   },
   "places": [
     {
-      "slug": "kaliganj-tetulia-shahi-mosque",
+      "slug": "kalagachia-sundarbans-shyamnagar",
       "districtSlug": "satkhira",
       "name": {
-        "en": "Tetulia Shahi Mosque (Tala) & Prabajpur Mosque",
-        "bn": "তেঁতুলিয়া শাহী মসজিদ ও প্রবাজপুর মসজিদ"
-      },
-      "category": "heritage",
-      "coordinates": {
-        "lat": 22.7185,
-        "lng": 89.0705
-      },
-      "story": {
-        "en": "1858 six-domed Mughal-revival mosque in Tala and the 17th-century Aurangzeb-era Prabajpur mosque.",
-        "bn": "তালার ১৮৫৮ সালের ছয় গম্বুজবিশিষ্ট তেঁতুলিয়া শাহী মসজিদ ও কালিগঞ্জের প্রবাজপুর মসজিদ।"
-      },
-      "openingHours": {
-        "en": "08:00–17:00",
-        "bn": "সকাল ৮:০০–বিকাল ৫:০০"
-      },
-      "bestMonths": [11, 12, 1, 2, 5, 6],
-      "unescoFlag": false,
-      "media": [
-        {
-          "url": "/images/photos/satkhira-hero.webp",
-          "alt": {
-            "en": "Tetulia Shahi Mosque (Tala) & Prabajpur Mosque",
-            "bn": "তেঁতুলিয়া শাহী মসজিদ ও প্রবাজপুর মসজিদ"
-          },
-          "credit": "সাইদুর রহমান সাগর (Wikimedia Commons)",
-          "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Our_beautiful_Bangladesh.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "updatedAt": "2026-12-25",
-      "searchAliases": [
-        "satkhira",
-        "kaliganj tetulia shahi mosque",
-        "tetulia shahi mosque (tala) & prabajpur mosque",
-        "তেঁতুলিয়া শাহী মসজিদ ও প্রবাজপুর মসজিদ"
-      ]
-    },
-    {
-      "slug": "munshiganj-kalagachia-sundarbans",
-      "districtSlug": "satkhira",
-      "name": {
-        "en": "Kalagachia Eco-Tourism Centre (Sundarbans West)",
-        "bn": "কলাগাছিয়া ইকো-ট্যুরিজম (পশ্চিম সুন্দরবন)"
+        "en": "Kalagachia Sundarbans Eco-Center (Munshiganj)",
+        "bn": "কলাগাছিয়া সুন্দরবন ইকো-ট্যুরিজম (মুন্সিগঞ্জ)"
       },
       "category": "nature",
       "coordinates": {
-        "lat": 22.7325,
-        "lng": 89.0845
+        "lat": 22.2152,
+        "lng": 89.2422
+      },
+      "upazila": {
+        "en": "Shyamnagar",
+        "bn": "Shyamnagar"
+      },
+      "howToReachFromSadar": {
+        "en": "1.5 hr bus south to Munshiganj / Nil Dumur Ghat -> 15 min boat to Kalagachia watchtower & boardwalk.",
+        "bn": "সাতক্ষীরা থেকে বাসে দেড় ঘণ্টায় মুন্সিগঞ্জ নীলডুমুর ঘাট -> ট্রলারে মাত্র ১৫ মিনিটে কলাগাছিয়া।"
+      },
+      "recommendedDurationMin": {
+        "min": 150,
+        "max": 240
       },
       "story": {
-        "en": "Western Sundarbans mangrove boardwalks, watchtower, and estuarine river cruises departing from Shyamnagar.",
-        "bn": "শ্যামনগরের মুন্সিগঞ্জ ঘাট থেকে সুন্দরবনের পশ্চিম অংশের কলাগাছিয়া ম্যানগ্রোভ বনাঞ্চল।"
+        "en": "Closest mainland boat access directly into the western Sundarbans — featuring tall canopy watchtowers, spotted deer, rhesus monkeys, and mangrove footbridges.",
+        "bn": "সড়কপথ থেকে সবচেয়ে সহজে ও কম সময়ে সুন্দরবনের গহীনে যাওয়ার অন্যতম সেরা ঘাট; ওয়াচটাওয়ার, হরিণ ও বানর দর্শনের কেন্দ্র।"
+      },
+      "entryFeeBdt": {
+        "min": 50,
+        "max": 600
       },
       "openingHours": {
-        "en": "07:00–16:30",
-        "bn": "সকাল ৭:০০–বিকাল ৪:৩০"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 5, 6],
+      "unescoFlag": true,
+      "media": [
+        {
+          "url": "/images/photos/karamjal-eco-center.webp",
+          "alt": {
+            "en": "Kalagachia Sundarbans Eco-Center (Munshiganj)",
+            "bn": "কলাগাছিয়া সুন্দরবন ইকো-ট্যুরিজম (মুন্সিগঞ্জ)"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "satkhira",
+        "kalagachia sundarbans shyamnagar",
+        "kalagachia sundarbans eco-center (munshiganj)",
+        "কলাগাছিয়া সুন্দরবন ইকো-ট্যুরিজম (মুন্সিগঞ্জ)"
+      ]
+    },
+    {
+      "slug": "nalta-sharif-roza-mosque",
+      "districtSlug": "satkhira",
+      "name": {
+        "en": "Nalta Sharif Shrine & Historic Shahi Mosque",
+        "bn": "নলতা শরীফ (খানবাহাদুর আহছানউল্লা মাজার)"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 22.5482,
+        "lng": 89.0852
+      },
+      "upazila": {
+        "en": "Kaliganj",
+        "bn": "Kaliganj"
+      },
+      "howToReachFromSadar": {
+        "en": "45 min south along Satkhira–Kaliganj road to Nalta Chowrasta.",
+        "bn": "সাতক্ষীরা–কালীগঞ্জ সড়কে ৪৫ মিনিটে নলতা চৌরাস্তা।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 100
+      },
+      "story": {
+        "en": "Tranquil garden complex honoring education reformer Khan Bahadur Ahsanullah with grand white-and-terracotta Indo-Saracenic mosque domes.",
+        "bn": "শিক্ষাবিদ ও সাধক খানবাহাদুর আহছানউল্লা (র.)-এর মাজার কমপ্লেক্স, হাসপাতাল ও বিশাল শ্বেতশুভ্র মসজিদ।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 5, 6],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/hajiganj-boro-mosque.webp",
+          "alt": {
+            "en": "Nalta Sharif Shrine & Historic Shahi Mosque",
+            "bn": "নলতা শরীফ (খানবাহাদুর আহছানউল্লা মাজার)"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "satkhira",
+        "nalta sharif roza mosque",
+        "nalta sharif shrine & historic shahi mosque",
+        "নলতা শরীফ (খানবাহাদুর আহছানউল্লা মাজার)"
+      ]
+    },
+    {
+      "slug": "mozaffar-garden-resort",
+      "districtSlug": "satkhira",
+      "name": {
+        "en": "Mozaffar Garden & Resort (Montu Miar Baganbari)",
+        "bn": "মোজাফ্ফর গার্ডেন ও রিসোর্ট"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 22.6952,
+        "lng": 89.0838
+      },
+      "upazila": {
+        "en": "Satkhira Sadar (Kharibila)",
+        "bn": "Satkhira Sadar (Kharibila)"
+      },
+      "howToReachFromSadar": {
+        "en": "15 min auto east from Sadar Hospital Mor into Kharibila Bypass.",
+        "bn": "সাতক্ষীরা শহর থেকে মাত্র ৪ কিমি পূর্বে খড়িবিলা গ্রামে (১৫ মিনিট)।"
+      },
+      "recommendedDurationMin": {
+        "min": 90,
+        "max": 180
+      },
+      "story": {
+        "en": "40+ acre lush botanical park & family resort filled with lakes, bird aviaries, and manicured fruit gardens.",
+        "bn": "৪০ একরজুড়ে লেক, সবুজ উদ্যান ও অবকাশ যাপনের অন্যতম জনপ্রিয় পর্যটন কেন্দ্র।"
+      },
+      "entryFeeBdt": {
+        "min": 100,
+        "max": 100
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
       "bestMonths": [11, 12, 1, 2, 5, 6],
       "unescoFlag": false,
@@ -138,351 +276,890 @@
         {
           "url": "/images/photos/satkhira-hero.webp",
           "alt": {
-            "en": "Kalagachia Eco-Tourism Centre (Sundarbans West)",
-            "bn": "কলাগাছিয়া ইকো-ট্যুরিজম (পশ্চিম সুন্দরবন)"
+            "en": "Mozaffar Garden & Resort (Montu Miar Baganbari)",
+            "bn": "মোজাফ্ফর গার্ডেন ও রিসোর্ট"
           },
-          "credit": "সাইদুর রহমান সাগর (Wikimedia Commons)",
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Our_beautiful_Bangladesh.jpg",
-          "width": 1280,
-          "height": 720
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "satkhira",
-        "munshiganj kalagachia sundarbans",
-        "kalagachia eco-tourism centre (sundarbans west)",
-        "কলাগাছিয়া ইকো-ট্যুরিজম (পশ্চিম সুন্দরবন)"
+        "mozaffar garden resort",
+        "mozaffar garden & resort (montu miar baganbari)",
+        "মোজাফ্ফর গার্ডেন ও রিসোর্ট"
+      ]
+    },
+    {
+      "slug": "ishwaripur-shahi-hammam-terracotta",
+      "districtSlug": "satkhira",
+      "name": {
+        "en": "Ishwaripur Tenga Mosque, Hammam & Jessoreswari Temple",
+        "bn": "ঈশ্বরীপুর টেঙ্গা মসজিদ, হাম্মামখানা ও যশোরেশ্বরী মন্দির"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 22.3082,
+        "lng": 89.0928
+      },
+      "upazila": {
+        "en": "Shyamnagar (Ishwaripur)",
+        "bn": "Shyamnagar (Ishwaripur)"
+      },
+      "howToReachFromSadar": {
+        "en": "15 min north of Shyamnagar Bazar en route toward Munshiganj Ghat.",
+        "bn": "শ্যামনগর বাজার থেকে মুন্সিগঞ্জ যাওয়ার পথেই ১৫ মিনিটে ঈশ্বরীপুর।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 100
+      },
+      "story": {
+        "en": "16th-century Baro-Bhuyan capital ruins of Raja Pratapaditya housing brick Hammam-khana, Tenga Mosque, and historic Jessoreswari Shakti Peetha.",
+        "bn": "বারো ভূঁইয়া রাজা প্রতাপাদিত্যের ১৬শ শতকের রাজধানী ঈশ্বরীপুর; হাম্মামখানা, টেঙ্গা মসজিদ ও ঐতিহাসিক যশোরেশ্বরী কালীমন্দির।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 5, 6],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/bagerhat.webp",
+          "alt": {
+            "en": "Ishwaripur Tenga Mosque, Hammam & Jessoreswari Temple",
+            "bn": "ঈশ্বরীপুর টেঙ্গা মসজিদ, হাম্মামখানা ও যশোরেশ্বরী মন্দির"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "satkhira",
+        "ishwaripur shahi hammam terracotta",
+        "ishwaripur tenga mosque, hammam & jessoreswari temple",
+        "ঈশ্বরীপুর টেঙ্গা মসজিদ, হাম্মামখানা ও যশোরেশ্বরী মন্দির"
+      ]
+    },
+    {
+      "slug": "debhata-ichamati-ruins-and-kalaroa",
+      "districtSlug": "satkhira",
+      "name": {
+        "en": "Debhata Ichamati Riverfront & Sonabaria Math",
+        "bn": "দেবহাটা ইছামতী নদীর পাড় ও সোনা বাড়িয়া মঠ"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 22.5642,
+        "lng": 88.9585
+      },
+      "upazila": {
+        "en": "Debhata / Kalaroa",
+        "bn": "Debhata / Kalaroa"
+      },
+      "howToReachFromSadar": {
+        "en": "35 min west to Debhata Ichamati border promenade or 35 min north to Sonabaria Navaratna Math in Kalaroa.",
+        "bn": "দেবহাটা ইছামতী পাড় ৩৫ মিনিট পশ্চিমে ও কলারোয়া সোনা বাড়িয়া মঠ উত্তরে ৩৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 110
+      },
+      "story": {
+        "en": "Tree-lined Ichamati border promenade at Town Sripur alongside Kalaroa's 1767 three-story terracotta Shyamsundar Math.",
+        "bn": "দেবহাটার টাউন শ্রীপুর-ইছামতী পাড় এবং কলারোয়ার ১৭৬৭ সালের প্রাচীন সোনা বাড়িয়া শ্যামসুন্দর মঠ।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 5, 6],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/hatikumrul-navaratna-temple.webp",
+          "alt": {
+            "en": "Debhata Ichamati Riverfront & Sonabaria Math",
+            "bn": "দেবহাটা ইছামতী নদীর পাড় ও সোনা বাড়িয়া মঠ"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "satkhira",
+        "debhata ichamati ruins and kalaroa",
+        "debhata ichamati riverfront & sonabaria math",
+        "দেবহাটা ইছামতী নদীর পাড় ও সোনা বাড়িয়া মঠ"
       ]
     }
   ],
   "foods": [
     {
-      "slug": "satkhira-sandesh-bagda-honey",
+      "slug": "satkhira-himsagar-gobindabhog-mango",
       "districtSlug": "satkhira",
       "name": {
-        "en": "Satkhira Ghosh Dairy Sandesh & Sundarbans Honey",
-        "bn": "সাতক্ষীরার ঘোষের সন্দেশ ও সুন্দরবনের মধু"
+        "en": "Satkhira Early GI Himsagar & Gobindabhog Mango",
+        "bn": "সাতক্ষীরার জিআই আগাম হিমসাগর ও গোবিন্দভোগ আম"
       },
       "description": {
-        "en": "Iconic pure-chhana sandesh from Satkhira town paired with wild Sundarbans mangrove honey and bagda shrimp.",
-        "bn": "সাতক্ষীরার জগৎখ্যাত খাঁটি ছানার সন্দেশ, সুন্দরবনের মধু ও বাগদা চিংড়ি।"
+        "en": "Warm coastal salinity produces Bangladesh's earliest, sweetest fiberless mangoes hitting markets in early May.",
+        "bn": "উপকূলীয় মাটির কারণে দেশের সবচেয়ে আগে পাকা সুমিষ্ট হিমসাগর ও গোবিন্দভোগ আম (মে মাসে)।"
       },
       "priceRangeBdt": {
-        "min": 250,
-        "max": 650
+        "min": 100,
+        "max": 280
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Satkhira Heritage Kitchen",
-            "bn": "সাতক্ষীরা ঐতিহ্যবাহী খাবার"
-          },
-          "area": {
-            "en": "Pran Sayed Road & Shyamnagar",
-            "bn": "প্রাণসায়র রোড ও শ্যামনগর"
-          }
-        }
-      ],
-      "media": {
-        "url": "/images/photos/bagerhat-bagda-chingri.webp",
-        "alt": {
-          "en": "Satkhira Ghosh Dairy Sandesh & Sundarbans Honey",
-          "bn": "সাতক্ষীরার ঘোষের সন্দেশ ও সুন্দরবনের মধু"
-        },
-        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
-        "license": "cc-by-sa",
-        "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
-      },
-      "updatedAt": "2026-12-25",
-      "searchAliases": [
-        "satkhira",
-        "satkhira sandesh bagda honey",
-        "satkhira ghosh dairy sandesh & sundarbans honey",
-        "সাতক্ষীরার ঘোষের সন্দেশ ও সুন্দরবনের মধু"
-      ]
-    },
-    {
-      "slug": "satkhira-signature-specialty",
-      "districtSlug": "satkhira",
-      "name": {
-        "en": "Chui Jhal Beef & Golda Chingri",
-        "bn": "চুইঝাল গরুর মাংস ও গলদা চিংড়ি"
-      },
-      "description": {
-        "en": "Southwestern specialty spiced with aromatic piper chaba stems (chui jhal) and creamy prawn curry.",
-        "bn": "দক্ষিণ-পশ্চিমাঞ্চলের বিখ্যাত চুইঝাল গরুর মাংস ও নারিকেল দুধে গলদা চিংড়ি।"
-      },
-      "priceRangeBdt": {
-        "min": 260,
-        "max": 650
-      },
-      "whereToTry": [
-        {
-          "name": {
-            "en": "Satkhira Central Bazaar & Heritage Hotels",
-            "bn": "সাতক্ষীরা কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+            "en": "Sultanpur Boro Bazar & Kalaroa Orchards",
+            "bn": "সুলতানপুর বড় বাজার ও কলারোয়া"
           },
           "area": {
             "en": "Satkhira Sadar",
-            "bn": "সাতক্ষীরা সদর"
+            "bn": "সদর"
           }
         }
       ],
       "media": {
-        "url": "/images/photos/golda-chingri-malai.webp",
+        "url": "/images/photos/khirsapat-mango.webp",
         "alt": {
-          "en": "Chui Jhal Beef & Golda Chingri",
-          "bn": "চুইঝাল গরুর মাংস ও গলদা চিংড়ি"
+          "en": "Satkhira Early GI Himsagar & Gobindabhog Mango",
+          "bn": "সাতক্ষীরার জিআই আগাম হিমসাগর ও গোবিন্দভোগ আম"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["satkhira", "chui jhal beef & golda chingri", "চুইঝাল গরুর মাংস ও গলদা চিংড়ি"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "satkhira",
+        "satkhira himsagar gobindabhog mango",
+        "satkhira early gi himsagar & gobindabhog mango",
+        "সাতক্ষীরার জিআই আগাম হিমসাগর ও গোবিন্দভোগ আম"
+      ]
+    },
+    {
+      "slug": "satkhira-ghosh-dairy-sweets-chui",
+      "districtSlug": "satkhira",
+      "name": {
+        "en": "Satkhira Ghosh Dairy Sandesh & Chui Jhal Meat",
+        "bn": "সাতক্ষীরা ঘোষ ডেয়ারির সন্দেশ ও চুইঝাল"
+      },
+      "description": {
+        "en": "Iconic pure cow-milk sandesh, ghee, and white-milk khirsa sold under Satkhira's famous Ghosh Dairy banner plus spicy chui jhal.",
+        "bn": "সাতক্ষীরা ঘোষ ডেয়ারির বিশ্বস্ত খাঁটি সন্দেশ-দই এবং ঝাল চুইঝাল মাংস।"
+      },
+      "priceRangeBdt": {
+        "min": 180,
+        "max": 520
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Satkhira Ghosh Dairy / Sadek Hotel",
+            "bn": "সাতক্ষীরা ঘোষ ডেয়ারি"
+          },
+          "area": {
+            "en": "New Market / Sadar",
+            "bn": "নিউ মার্কেট"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/cumilla-rasmalai.webp",
+        "alt": {
+          "en": "Satkhira Ghosh Dairy Sandesh & Chui Jhal Meat",
+          "bn": "সাতক্ষীরা ঘোষ ডেয়ারির সন্দেশ ও চুইঝাল"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "satkhira",
+        "satkhira ghosh dairy sweets chui",
+        "satkhira ghosh dairy sandesh & chui jhal meat",
+        "সাতক্ষীরা ঘোষ ডেয়ারির সন্দেশ ও চুইঝাল"
+      ]
+    },
+    {
+      "slug": "sundarbans-satkhira-honey-bagda",
+      "districtSlug": "satkhira",
+      "name": {
+        "en": "Shyamnagar Gher Bagda Chingri & Wild Honey",
+        "bn": "শ্যামনগরের বাগদা চিংড়ি ও সুন্দরবনের মধু"
+      },
+      "description": {
+        "en": "Export-grade Sundarbans tiger prawns and pure spring mangrove blossom honey traded right along Munshiganj ghat.",
+        "bn": "শ্যামনগরের তাজা বাগদা চিংড়ি ও সুন্দরবনের খাঁটি মধু।"
+      },
+      "priceRangeBdt": {
+        "min": 450,
+        "max": 1100
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Barsha Resort / Shyamnagar Kitchens",
+            "bn": "বরষা রিসোর্ট ডাইনিং"
+          },
+          "area": {
+            "en": "Munshiganj / Shyamnagar",
+            "bn": "মুন্সিগঞ্জ"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/sundarbans-wild-honey.webp",
+        "alt": {
+          "en": "Shyamnagar Gher Bagda Chingri & Wild Honey",
+          "bn": "শ্যামনগরের বাগদা চিংড়ি ও সুন্দরবনের মধু"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "satkhira",
+        "sundarbans satkhira honey bagda",
+        "shyamnagar gher bagda chingri & wild honey",
+        "শ্যামনগরের বাগদা চিংড়ি ও সুন্দরবনের মধু"
+      ]
     }
   ],
   "products": [],
   "routes": [
     {
-      "id": "dhaka-satkhira-bus",
+      "id": "dhaka-satkhira-bus-1",
       "districtSlug": "satkhira",
       "origin": "dhaka",
       "summaryMode": "bus",
       "easiestBadge": true,
-      "totalDistanceKm": 262,
+      "totalDistanceKm": 245,
       "totalDurationMin": {
-        "min": 281,
-        "max": 379
+        "min": 300,
+        "max": 345
       },
       "totalFareBdt": {
         "min": 650,
-        "max": 1100
+        "max": 1450
       },
-      "tips": {
-        "en": "Direct Padma Bridge coaches reach Satkhira in ~5.5 hours.",
-        "bn": "পদ্মা সেতু হয়ে সাড়ে ৫ ঘণ্টায় সরাসরি বাসে সাতক্ষীরা যাওয়া যায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Non-AC Coach (Sohag / AK Travels / Eagle via Padma Bridge)",
+            "bn": "নন-এসি কোচ"
+          },
+          "fareBdt": {
+            "min": 700,
+            "max": 700
+          }
+        },
+        {
+          "className": {
+            "en": "AC Coach (Green Line / AK Travels / Sohag)",
+            "bn": "এসি কোচ"
+          },
+          "fareBdt": {
+            "min": 1400,
+            "max": 1400
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "06:00–23:30 frequent coaches from Gabtoli, Sayedabad & Abdullahpur via Padma Bridge–Jashore–Navaron (5 hrs); select night coaches run straight to Shyamnagar/Kaliganj",
+        "bn": "সায়দাবাদ-গাবতলী থেকে পদ্মা সেতু হয়ে সরাসরি সাতক্ষীরা ও শ্যামনগর"
       },
+      "localLastMile": {
+        "en": "Satkhira Terminal -> easy buses every 15 min south to Nalta (45m) & Munshiganj Sundarbans (1.5h)",
+        "bn": "সাতক্ষীরা টার্মিনাল থেকে প্রতি ১৫ মিনিটে শ্যামনগর-মুন্সিগঞ্জ বাস মেলে"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "bus",
           "fromHub": {
-            "en": "Gabtoli / Sayedabad, Dhaka",
-            "bn": "গাবতলী / সায়েদাবাদ, ঢাকা"
+            "en": "Dhaka (Gabtoli/Sayedabad)",
+            "bn": "ঢাকা (গাবতলী/সায়দাবাদ)"
           },
           "toHub": {
-            "en": "Satkhira Sadar",
-            "bn": "সাতক্ষীরা সদর"
+            "en": "Satkhira (Sadar/Shyamnagar)",
+            "bn": "সাতক্ষীরা (সদর/শ্যামনগর)"
           },
-          "operators": [],
+          "operators": ["AK Travels", "Sohag Paribahan", "Green Line", "Eagle", "SP Golden"],
           "durationMin": {
-            "min": 281,
-            "max": 379
+            "min": 300,
+            "max": 345
           },
           "fareBdt": {
             "min": 650,
-            "max": 1100
-          },
-          "note": {
-            "en": "Direct Padma Bridge coaches reach Satkhira in ~5.5 hours.",
-            "bn": "পদ্মা সেতু হয়ে সাড়ে ৫ ঘণ্টায় সরাসরি বাসে সাতক্ষীরা যাওয়া যায়।"
+            "max": 1450
           }
         }
       ],
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["satkhira", "dhaka", "bus", "dhaka to satkhira"]
     },
     {
-      "id": "dhaka-satkhira-train-alt",
+      "id": "dhaka-satkhira-train-2",
       "districtSlug": "satkhira",
       "origin": "dhaka",
       "summaryMode": "train",
       "easiestBadge": false,
-      "totalDistanceKm": 262,
+      "totalDistanceKm": 255,
       "totalDurationMin": {
-        "min": 283,
-        "max": 377
+        "min": 315,
+        "max": 362
       },
       "totalFareBdt": {
-        "min": 367,
-        "max": 1179
+        "min": 480,
+        "max": 1350
       },
-      "tips": {
-        "en": "Intercity rail services connect Kamalapur/Airport stations toward the Satkhira corridor; verify seat availability on eticket.railway.gov.bd.",
-        "bn": "কমলাপুর ও বিমানবন্দর স্টেশন থেকে এই রুটে আন্তঃনগর ট্রেন চলাচল করে; ভ্রমণের আগে বাংলাদেশ রেলওয়ে ই-টিকিটে আসন যাচাই করুন।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Train to Jashore + 1h Highway Bus to Satkhira",
+            "bn": "যশোর পর্যন্ত ট্রেন + সাতক্ষীরা বাস"
+          },
+          "fareBdt": {
+            "min": 520,
+            "max": 520
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Ride Benapole / Ruposhi Bangla / Jahanabad Express to Jashore Junction -> 1 hr highway bus past Jamtola straight to Satkhira",
+        "bn": "যশোর নেমে জামতলা হয়ে ১ ঘণ্টার বাসে সাতক্ষীরা পৌঁছানো যায়"
       },
+      "localLastMile": {
+        "en": "Jashore Monihar -> Satkhira express coaches pass Jamtola Sadek Golla every 10 min",
+        "bn": "মনিহার মোড় থেকে প্রতি ১০ মিনিটে জামতলা-সাতক্ষীরা বাস"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "train",
           "fromHub": {
-            "en": "Kamalapur Railway Station, Dhaka",
-            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+            "en": "Dhaka Kamalapur",
+            "bn": "ঢাকা কমলাপুর"
           },
           "toHub": {
-            "en": "Satkhira Railway Corridor",
-            "bn": "সাতক্ষীরা রেলওয়ে করিডোর"
+            "en": "Jashore Junction",
+            "bn": "যশোর জংশন"
           },
-          "operators": [],
+          "operators": ["Benapole Express", "Ruposhi Bangla Express"],
           "durationMin": {
-            "min": 283,
-            "max": 377
+            "min": 240,
+            "max": 276
           },
           "fareBdt": {
-            "min": 367,
-            "max": 1179
+            "min": 400,
+            "max": 1200
+          }
+        },
+        {
+          "mode": "bus",
+          "fromHub": {
+            "en": "Jashore (Monihar)",
+            "bn": "যশোর (মনিহার)"
           },
-          "note": {
-            "en": "Comfortable rail option; take a local CNG from the nearest junction station if required.",
-            "bn": "আরামদায়ক রেল রুট; প্রয়োজনে নিকটবর্তী জংশন স্টেশন থেকে সিএনজিতে সদরে যাওয়া যায়।"
+          "toHub": {
+            "en": "Satkhira",
+            "bn": "সাতক্ষীরা"
+          },
+          "operators": ["Jashore–Satkhira Highway"],
+          "durationMin": {
+            "min": 75,
+            "max": 86
+          },
+          "fareBdt": {
+            "min": 100,
+            "max": 130
           }
         }
       ],
-      "lastVerified": "2026-12-26",
-      "updatedAt": "2026-12-26",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["satkhira", "dhaka", "train", "dhaka to satkhira"]
     }
   ],
   "stays": [
     {
-      "id": "stay-satkhira-primary",
+      "id": "stay-satkhira-1",
       "districtSlug": "satkhira",
       "name": {
-        "en": "Mozaffar Garden & Resort / Barsa Resort",
-        "bn": "মোজাফফর গার্ডেন ও বর্ষা রিসোর্ট"
+        "en": "Mozaffar Garden & Resort",
+        "bn": "মোজাফ্ফর গার্ডেন ও রিসোর্ট"
       },
-      "tier": "eco-resort",
+      "tier": "luxury",
       "area": {
-        "en": "Kharibila & Shyamnagar",
-        "bn": "খড়িবিলা ও শ্যামনগর"
+        "en": "Kharibila",
+        "bn": "খড়িবিলা"
       },
+      "address": {
+        "en": "Kharibila Bypass, Satkhira Sadar",
+        "bn": "খড়িবিলা, সাতক্ষীরা"
+      },
+      "amenities": ["ac", "wifi", "pool", "lake", "restaurant"],
       "priceBandBdt": {
-        "min": 2000,
-        "max": 7500
+        "min": 3800,
+        "max": 9500
       },
       "isSponsored": false,
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["satkhira", "mozaffar garden & resort / barsa resort"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["satkhira", "mozaffar garden & resort", "মোজাফ্ফর গার্ডেন ও রিসোর্ট"]
+    },
+    {
+      "id": "stay-satkhira-2",
+      "districtSlug": "satkhira",
+      "name": {
+        "en": "Barsha Resort & Mangrove Eco Cottages",
+        "bn": "বরষা রিসোর্ট (সুন্দরবন গেট)"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Munshiganj / Shyamnagar",
+        "bn": "মুন্সিগঞ্জ"
+      },
+      "address": {
+        "en": "Kolbari, Munshiganj Rd, Shyamnagar",
+        "bn": "কলবাড়ি, মুন্সিগঞ্জ, শ্যামনগর"
+      },
+      "amenities": ["ac", "wifi", "boat-booking", "restaurant"],
+      "priceBandBdt": {
+        "min": 2500,
+        "max": 6000
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "satkhira",
+        "barsha resort & mangrove eco cottages",
+        "বরষা রিসোর্ট (সুন্দরবন গেট)"
+      ]
+    },
+    {
+      "id": "stay-satkhira-3",
+      "districtSlug": "satkhira",
+      "name": {
+        "en": "Hotel Sangram & Somrat International",
+        "bn": "হোটেল সংগ্রাম ও সম্রাট আবাসিক"
+      },
+      "tier": "budget",
+      "area": {
+        "en": "New Market / Terminal",
+        "bn": "নিউ মার্কেট"
+      },
+      "address": {
+        "en": "Central Terminal Road, Satkhira Sadar",
+        "bn": "টার্মিনাল রোড, সাতক্ষীরা"
+      },
+      "amenities": ["ac", "wifi"],
+      "priceBandBdt": {
+        "min": 1000,
+        "max": 2400
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "satkhira",
+        "hotel sangram & somrat international",
+        "হোটেল সংগ্রাম ও সম্রাট আবাসিক"
+      ]
     }
   ],
   "traditions": [
     {
-      "slug": "satkhira-living-tradition",
+      "slug": "satkhira-tradition-1",
       "districtSlug": "satkhira",
       "name": {
-        "en": "Mawalis Honey Gathering & Bonbibi Folk Lore",
-        "bn": "মৌয়ালদের মধু সংগ্রহ ও বনবিবি পালা"
+        "en": "Satkhira Ghosh Sweetmaking & Early Mango Harvest",
+        "bn": "ঘোষ ডেয়ারি মিষ্টান্ন ও আগাম আম উৎসব"
       },
       "description": {
-        "en": "Traditional honey-hunters entering the Sundarbans each spring after Bonbibi prayers.",
-        "bn": "বসন্তে সুন্দরবনের মৌয়ালদের মধু সংগ্রহ ও বনবিবি লোকগাথা।"
+        "en": "Warm coastal riverine climate ripens GI Himsagar mangoes three full weeks before northern orchards.",
+        "bn": "দেশের প্রথম পাকা হিমসাগর আম ও শতবর্ষী দুগ্ধজাত মিষ্টির ঐতিহ্য।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "satkhira",
-        "mawalis honey gathering & bonbibi folk lore",
-        "মৌয়ালদের মধু সংগ্রহ ও বনবিবি পালা"
+        "satkhira ghosh sweetmaking & early mango harvest",
+        "ঘোষ ডেয়ারি মিষ্টান্ন ও আগাম আম উৎসব"
+      ]
+    },
+    {
+      "slug": "satkhira-tradition-2",
+      "districtSlug": "satkhira",
+      "name": {
+        "en": "Western Sundarbans Eco-Boating & Honey Trade",
+        "bn": "শ্যামনগর মধু ও ম্যানগ্রোভ নৌকা ঐতিহ্য"
+      },
+      "description": {
+        "en": "Munshiganj villagers craft shallow creek dinghies enabling quiet mangrove observation without disturbing deer.",
+        "bn": "শব্দহীন বৈঠার নৌকায় মুন্সিগঞ্জ ও বুড়িগোয়ালিনী খাল ভ্রমণ।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "satkhira",
+        "western sundarbans eco-boating & honey trade",
+        "শ্যামনগর মধু ও ম্যানগ্রোভ নৌকা ঐতিহ্য"
       ]
     }
   ],
   "stories": [
     {
-      "slug": "satkhira-short-history",
+      "slug": "satkhira-story-1",
       "districtSlug": "satkhira",
       "title": {
-        "en": "Pratapaditya's Jessoreswari & Sundarbans Frontier",
-        "bn": "প্রতাপাদিত্যের যশোরেশ্বরী ও সুন্দরবনের পশ্চিম দুয়ার"
+        "en": "Why Satkhira Mangoes Ripen First",
+        "bn": "সাতক্ষীরার হিমসাগর আম কেন দেশে সবার আগে পাকে"
       },
       "summary": {
-        "en": "16th-century Raja Pratapaditya's island capital in Shyamnagar.",
-        "bn": "ষোড়শ শতকের মহারাজ প্রতাপাদিত্যের রাজধানী ও সুন্দরবন ঐতিহ্য।"
+        "en": "Mild winter sea breezes wake blossoms early across coastal orchards.",
+        "bn": "সাগর নিকটবর্তী উষ্ণ আবহাওয়ায় ফেব্রুয়ারিতেই আমের মুকুল দ্রুত পরিপক্ব হয়।"
       },
       "body": {
-        "en": "Raja Pratapaditya established his Baro-Bhuyan capital near Shyamnagar in the late 1500s, leaving behind the Jessoreswari Temple and Hammam Khana at the edge of the Sundarbans.",
-        "bn": "ষোড়শ শতকের শেষে রাজা প্রতাপাদিত্য শ্যামনগরের ধুমঘাটে রাজধানী ও যশোরেশ্বরী মন্দির প্রতিষ্ঠা করেন।"
+        "en": "Sitting directly above the Bay mangrove margin gives Satkhira warmer January nights, ripening honey-sweet Himsagar and Gobindabhog by early May.",
+        "bn": "ভৌগোলিক অবস্থানের কারণে মে মাসের শুরুতেই সাতক্ষীরার বাজারে প্রথম বৈধ আম নামে।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "satkhira",
-        "satkhira history",
-        "pratapaditya's jessoreswari & sundarbans frontier",
-        "প্রতাপাদিত্যের যশোরেশ্বরী ও সুন্দরবনের পশ্চিম দুয়ার"
+        "history",
+        "why satkhira mangoes ripen first",
+        "সাতক্ষীরার হিমসাগর আম কেন দেশে সবার আগে পাকে"
+      ]
+    },
+    {
+      "slug": "satkhira-story-2",
+      "districtSlug": "satkhira",
+      "title": {
+        "en": "Walking Across Pratapaditya's Forgotten Capital",
+        "bn": "রাজা প্রতাপাদিত্যের রাজধানী ঈশ্বরীপুরের চিহ্ন"
+      },
+      "summary": {
+        "en": "Mughal-era domed hammam and Tenga Mosque stand beside ancient Shyamnagar canals.",
+        "bn": "বারো ভূঁইয়া রাজা প্রতাপাদিত্যের ১৬শ শতকের হাম্মামখানা ও টেঙ্গা মসজিদ।"
+      },
+      "body": {
+        "en": "Along the winding Malancha canal leading toward Sundarbans boats sit brick ruins where Baro-Bhuyan war fleets moored in the 1590s.",
+        "bn": "সুন্দরবন যাত্রাপথেই রয়েছে প্রাচীন বাংলার ঐতিহাসিক যশোরেশ্বরী ও হাম্মামখানা।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "satkhira",
+        "history",
+        "walking across pratapaditya's forgotten capital",
+        "রাজা প্রতাপাদিত্যের রাজধানী ঈশ্বরীপুরের চিহ্ন"
       ]
     }
   ],
   "events": [
     {
-      "slug": "satkhira-annual-festival",
+      "slug": "satkhira-event-1",
       "districtSlug": "satkhira",
       "name": {
-        "en": "Satkhira Baishakhi & Winter Folk Fair",
-        "bn": "সাতক্ষীরা বৈশাখী ও শীতকালীন লোকমেলা"
+        "en": "Satkhira Mango Harvest & Rash Mela",
+        "bn": "সাতক্ষীরা আমমেলা ও ঐতিহ্যবাহী গুড়পুকুরের মেলা"
       },
       "description": {
-        "en": "Seasonal cultural fair in Satkhira featuring local artisans, pitha stalls, folk music, and riverside gatherings.",
-        "bn": "সাতক্ষীরা জেলার ঐতিহ্যবাহী হস্তশিল্প, পিঠা উৎসব ও লোকসংগীতের বার্ষিক মেলা।"
+        "en": "Century-old Gurpukurer Mela each Bhadra beside May GI Himsagar mango opening.",
+        "bn": "শতবর্ষী গুড়পুকুরের মেলা এবং মে মাসে ঐতিহ্যবাহী হিমসাগর আম উৎসব।"
       },
-      "months": [4, 11, 12],
-      "banglaCalendarNote": {
-        "en": "1st Boishakh & Agrahayan",
-        "bn": "১লা বৈশাখ ও অগ্রহায়ণ"
-      },
+      "months": [5, 9],
       "location": {
-        "en": "Satkhira Sadar Town",
-        "bn": "সাতক্ষীরা সদর"
+        "en": "Gurpukur & Sultanpur",
+        "bn": "গুড়পুকুর ও সুলতানপুর"
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["satkhira", "festival", "mela", "satkhira"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "satkhira",
+        "festival",
+        "satkhira mango harvest & rash mela",
+        "সাতক্ষীরা আমমেলা ও ঐতিহ্যবাহী গুড়পুকুরের মেলা"
+      ]
     }
   ],
   "itineraries": [
     {
-      "slug": "satkhira-weekend-itinerary",
+      "slug": "satkhira-itinerary-1",
       "districtSlug": "satkhira",
       "title": {
-        "en": "2-Day Satkhira Explorer Plan",
-        "bn": "সাতক্ষীরা ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+        "en": "Kalagachia Sundarbans, Nalta Sharif & Mozaffar 2-Day Loop",
+        "bn": "কলাগাছিয়া সুন্দরবন, নলতা শরীফ ও মোজাফ্ফর গার্ডেন ভ্রমণ"
       },
       "durationDays": 2,
       "summary": {
-        "en": "A balanced two-day route from Dhaka covering Tetulia Shahi Mosque (Tala) & Prabajpur Mosque, signature local dishes, and cultural landmarks.",
-        "bn": "ঢাকা থেকে যাতায়াতসহ তেঁতুলিয়া শাহী মসজিদ ও প্রবাজপুর মসজিদ, স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+        "en": "Day 1 Munshiganj -> Kalagachia boardwalk -> Ishwaripur; Day 2 Nalta Sharif, Mozaffar Garden & Ghosh Dairy.",
+        "bn": "১ম দিন মুন্সিগঞ্জ হয়ে কলাগাছিয়া সুন্দরবন ও ঈশ্বরীপুর; ২য় দিন নলতা শরীফ ও মোজাফ্ফর গার্ডেন।"
       },
       "days": [
         {
           "dayNumber": 1,
           "title": {
-            "en": "Arrival & Tetulia Shahi Mosque (Tala) & Prabajpur Mosque",
-            "bn": "আগমন ও তেঁতুলিয়া শাহী মসজিদ ও প্রবাজপুর মসজিদ"
+            "en": "Western Sundarbans & Ishwaripur",
+            "bn": "কলাগাছিয়া সুন্দরবন ও ঈশ্বরীপুর"
           },
-          "placeSlugs": ["kaliganj-tetulia-shahi-mosque"],
+          "placeSlugs": ["kalagachia-sundarbans-shyamnagar", "ishwaripur-shahi-hammam-terracotta"],
           "summary": {
-            "en": "Arrive from Dhaka, check into your local stay, explore Tetulia Shahi Mosque (Tala) & Prabajpur Mosque, and enjoy Satkhira Ghosh Dairy Sandesh & Sundarbans Honey for dinner.",
-            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে তেঁতুলিয়া শাহী মসজিদ ও প্রবাজপুর মসজিদ ঘুরে দেখুন এবং রাতে সাতক্ষীরার ঘোষের সন্দেশ ও সুন্দরবনের মধু উপভোগ করুন।"
+            "en": "Western Sundarbans & Ishwaripur",
+            "bn": "কলাগাছিয়া সুন্দরবন ও ঈশ্বরীপুর"
           }
         },
         {
           "dayNumber": 2,
           "title": {
-            "en": "Kalagachia Eco-Tourism Centre (Sundarbans West) & Return to Dhaka",
-            "bn": "কলাগাছিয়া ইকো-ট্যুরিজম (পশ্চিম সুন্দরবন) ও ঢাকায় ফেরা"
+            "en": "Nalta Sharif, Mozaffar & Ghosh Dairy",
+            "bn": "নলতা শরীফ ও মোজাফ্ফর গার্ডেন"
           },
-          "placeSlugs": ["munshiganj-kalagachia-sundarbans"],
+          "placeSlugs": [
+            "nalta-sharif-roza-mosque",
+            "mozaffar-garden-resort",
+            "debhata-ichamati-ruins-and-kalaroa"
+          ],
           "summary": {
-            "en": "Morning visit to Kalagachia Eco-Tourism Centre (Sundarbans West), pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
-            "bn": "সকালে কলাগাছিয়া ইকো-ট্যুরিজম (পশ্চিম সুন্দরবন) ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+            "en": "Nalta Sharif, Mozaffar & Ghosh Dairy",
+            "bn": "নলতা শরীফ ও মোজাফ্ফর গার্ডেন"
           }
         }
       ],
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["satkhira", "itinerary", "2 day plan", "satkhira"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "satkhira",
+        "itinerary",
+        "kalagachia sundarbans, nalta sharif & mozaffar 2-day loop",
+        "কলাগাছিয়া সুন্দরবন, নলতা শরীফ ও মোজাফ্ফর গার্ডেন ভ্রমণ"
+      ]
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest-satkhira-1",
+      "districtSlug": "satkhira",
+      "name": {
+        "en": "Satkhira Ghosh Dairy (Original)",
+        "bn": "সাতক্ষীরা ঘোষ ডেয়ারি (আসল)"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "Boro Bazar / Central",
+        "bn": "বড় বাজার"
+      },
+      "address": {
+        "en": "Pransayer–Boro Bazar Road, Satkhira",
+        "bn": "প্রাণসায়ের–বড় বাজার রোড, সাতক্ষীরা"
+      },
+      "signatureDishes": [
+        {
+          "en": "Kheer Sandesh, White Doi & Pure Ghee",
+          "bn": "ক্ষীর সন্দেশ, সাদা দই ও ঘি"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 120,
+        "max": 350
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["satkhira", "satkhira ghosh dairy (original)", "সাতক্ষীরা ঘোষ ডেয়ারি (আসল)"]
+    },
+    {
+      "id": "rest-satkhira-2",
+      "districtSlug": "satkhira",
+      "name": {
+        "en": "Hotel Sangram / Chui Jhal Kitchen",
+        "bn": "হোটেল সংগ্রাম ও চুইঝাল ঘর"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Satkhira New Market",
+        "bn": "নিউ মার্কেট"
+      },
+      "address": {
+        "en": "Jashore–Satkhira Highway, New Market Mor",
+        "bn": "নিউ মার্কেট মোড়, সাতক্ষীরা"
+      },
+      "signatureDishes": [
+        {
+          "en": "Chui Jhal Beef & Bagda Curry",
+          "bn": "চুইঝাল গরুর মাংস ও বাগদা চিংড়ি"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 250,
+        "max": 580
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["satkhira", "hotel sangram / chui jhal kitchen", "হোটেল সংগ্রাম ও চুইঝাল ঘর"]
+    },
+    {
+      "id": "rest-satkhira-3",
+      "districtSlug": "satkhira",
+      "name": {
+        "en": "Mozaffar Garden Lake Kitchen",
+        "bn": "মোজাফ্ফর গার্ডেন রেস্তোরাঁ"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Kharibila",
+        "bn": "খড়িবিলা"
+      },
+      "address": {
+        "en": "Mozaffar Garden Campus, Kharibila, Satkhira",
+        "bn": "মোজাফ্ফর গার্ডেন, খড়িবিলা"
+      },
+      "signatureDishes": [
+        {
+          "en": "Prawn Malai Curry & Family Set Menu",
+          "bn": "গলদা মালাইকারি ও ফ্যামিলি সেট"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 320,
+        "max": 750
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["satkhira", "mozaffar garden lake kitchen", "মোজাফ্ফর গার্ডেন রেস্তোরাঁ"]
+    },
+    {
+      "id": "rest-satkhira-4",
+      "districtSlug": "satkhira",
+      "name": {
+        "en": "Barsha Resort Sundarbans Dining",
+        "bn": "বরষা রিসোর্ট রেস্তোরাঁ"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Munshiganj / Kolbari",
+        "bn": "মুন্সিগঞ্জ / কলবাড়ি"
+      },
+      "address": {
+        "en": "Sundarbans Access Road, Shyamnagar",
+        "bn": "সুন্দরবন সড়ক, শ্যামনগর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Sundarban Bhetki, Crab & Duck Curry",
+          "bn": "ভেটকি মাছ, কাঁকড়া ও হাঁস ভুনা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 350,
+        "max": 800
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["satkhira", "barsha resort sundarbans dining", "বরষা রিসোর্ট রেস্তোরাঁ"]
+    },
+    {
+      "id": "rest-satkhira-5",
+      "districtSlug": "satkhira",
+      "name": {
+        "en": "Desh / Shuvo Mistanna & Curd",
+        "bn": "শুভ ও সাগর মিষ্টান্ন ভাণ্ডার"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "Nalta / Sadar",
+        "bn": "সদর / নলতা"
+      },
+      "address": {
+        "en": "Kaliganj–Satkhira Road, Satkhira",
+        "bn": "সাতক্ষীরা সদর রোড"
+      },
+      "signatureDishes": [
+        {
+          "en": "Kalojam, Rasmalai & Buffalo Curd",
+          "bn": "কালোজাম ও মহিষের দই"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 90,
+        "max": 250
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["satkhira", "desh / shuvo mistanna & curd", "শুভ ও সাগর মিষ্টান্ন ভাণ্ডার"]
+    }
+  ],
+  "heritages": [
+    {
+      "slug": "satkhira-heritage-1",
+      "districtSlug": "satkhira",
+      "name": {
+        "en": "Sundarbans Western Zone & Ishwaripur Antiquities",
+        "bn": "সুন্দরবন পশ্চিম অভয়ারণ্য ও ঈশ্বরীপুর পুরাকীর্তি"
+      },
+      "heritageType": "unesco",
+      "summary": {
+        "en": "Kalagachia–Sundarbans UNESCO mangrove edge paired with 16th-century Baro-Bhuyan monuments.",
+        "bn": "কলাগাছিয়া ইউনেস্কো সুন্দরবন অঞ্চল ও ঈশ্বরীপুরের প্রতাপাদিত্য-যুগের স্থাপনা।"
+      },
+      "period": {
+        "en": "1590s CE & UNESCO 1997",
+        "bn": "১৫৯০ খ্রি. ও ইউনেস্কো ১৯৯৭"
+      },
+      "unescoFlag": true,
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "satkhira",
+        "sundarbans western zone & ishwaripur antiquities",
+        "সুন্দরবন পশ্চিম অভয়ারণ্য ও ঈশ্বরীপুর পুরাকীর্তি"
+      ]
     }
   ]
 }

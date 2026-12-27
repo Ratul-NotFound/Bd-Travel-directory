@@ -8,21 +8,13 @@
     "division": "khulna",
     "tier": "preview",
     "tagline": {
-      "en": "Barobazar medieval mosque clusters and quiet baor lakes across central Khulna",
-      "bn": "বারোবাজারের প্রাচীন মসজিদসমূহ ও শান্ত বাঁওড়ের জেলা ঝিনাইদহ"
+      "en": "Sultanate Barobazar mosque city, Shailkupa Miar Dalan, Naldanga Rajbari & Chui Jhal Heritage",
+      "bn": "সুলতানি বারোবাজার মসজিদ নগরী, শৈলকুপা মিয়ার দালান, নলডাঙ্গা রাজবাড়ি ও ঝিনাইদহের ঐতিহ্য"
     },
     "knownFor": [
       {
-        "en": "Barobazar Sultanate mosque trail",
-        "bn": "বারোবাজার প্রত্নস্থল"
-      },
-      {
-        "en": "Jhapash / Marjat baor wetlands",
-        "bn": "বাঁওড় ও জলাভূমি"
-      },
-      {
-        "en": "Bhatoi traditional sweets",
-        "bn": "স্থানীয় মিষ্টি ও দই"
+        "en": "Barobazar Sultanate Mosques (Satgachhia/Gorar/Galakata), Shailkupa Mosque & Naldanga Temples",
+        "bn": "বারোবাজার সুলতানি মসজিদ গুচ্ছ, শৈলকুপা শাহী মসজিদ, মিয়ার দালান ও নলডাঙ্গা মন্দির"
       }
     ],
     "distanceFromDhakaKm": 178,
@@ -33,8 +25,8 @@
     "heroMedia": {
       "url": "/images/photos/jhenaidah-hero.webp",
       "alt": {
-        "en": "Editorial vector vista representing Jhenaidah district in khulna division",
-        "bn": "খুলনা বিভাগের ঝিনাইদহ জেলার দৃশ্যপট"
+        "en": "Scenic landmark and cultural heritage of Jhenaidah District",
+        "bn": "ঝিনাইদহ জেলার ঐতিহাসিক ও প্রাকৃতিক দৃশ্যপট"
       },
       "credit": "This work was made by Tushar Hossain and released under the license(s) (Wikimedia Commons)",
       "license": "cc0",
@@ -42,431 +34,1109 @@
       "height": 720,
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%9D%E0%A6%BF%E0%A6%A8%E0%A6%BE%E0%A6%87%E0%A6%A6%E0%A6%B9_%E0%A6%AA%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A6%B0%E0%A6%BE_%E0%A6%9A%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%AC%E0%A6%B0.jpg"
     },
-    "bestMonths": [11, 12, 1, 2],
+    "bestMonths": [11, 12, 1, 2, 3],
     "nearbyDistrictSlugs": ["kushtia", "chuadanga", "magura", "jashore"],
-    "updatedAt": "2026-12-15",
-    "searchAliases": ["jhenaidah", "ঝিনাইদহ", "barobazar"]
+    "updatedAt": "2026-12-27",
+    "searchAliases": ["jhenaidah", "ঝিনাইদহ", "barobazar"],
+    "introStory": {
+      "en": "Resting peacefully along the Nabaganga and Kumar banks between Kushtia and Jashore, Jhenaidah guards Bangladesh's densest hidden Sultanate archaeological belt at Barobazar alongside 16th-century Shailkupa brick architecture, Naldanga stone shrines, and the giant Suiyan-Gopal banyan.",
+      "bn": "নবগঙ্গা-কুমার তীরের ঝিনাইদহ জেলা প্রাচীন সুলতানি শহর 'মাহমুদাবাদ'-বারোবাজারের অসংখ্য পোড়ামাটির মসজিদ, শৈলকুপা শাহী মসজিদ ও মিয়ার দালান এবং নলডাঙ্গা মন্দিরগুচ্ছের জন্য প্রসিদ্ধ।"
+    },
+    "climateSummary": {
+      "en": "Dry crisp sunshine Nov–Feb ideal for cycling or auto-touring all 12+ Barobazar Sultanate mosques.",
+      "bn": "নভেম্বর–ফেব্রুয়ারি বারোবাজারের সুলতানি স্থাপনাগুলো ভ্রমণের সেরা সময়।"
+    },
+    "upazilas": [
+      {
+        "en": "Jhenaidah Sadar",
+        "bn": "Jhenaidah Sadar"
+      },
+      {
+        "en": "Kaliganj (Barobazar)",
+        "bn": "Kaliganj (Barobazar)"
+      },
+      {
+        "en": "Shailkupa",
+        "bn": "Shailkupa"
+      },
+      {
+        "en": "Kotchandpur",
+        "bn": "Kotchandpur"
+      },
+      {
+        "en": "Maheshpur",
+        "bn": "Maheshpur"
+      },
+      {
+        "en": "Harinakunda",
+        "bn": "Harinakunda"
+      }
+    ],
+    "localTransportGuide": {
+      "en": "Barobazar Mosques sit 25 min south of Jhenaidah Sadar along Kaliganj–Jashore highway (bus/CNG BDT 40 -> hire easy-bike at Barobazar Rail Crossing for BDT 350 to tour Satgachhia, Gorar, Galakata, Jor Bangla & Nunagola).",
+      "bn": "ঝিনাইদহ থেকে যশোর রোডে ২৫ মিনিটে কালীগঞ্জ-বারোবাজার; বারোবাজার নেমে ৩৫০ টাকার ইজিবাইকে সবগুলো সুলতানি মসজিদ ঘোরা যায়।"
+    },
+    "dailyBudgetBdt": {
+      "budget": {
+        "min": 840,
+        "max": 1200
+      },
+      "mid": {
+        "min": 2080,
+        "max": 3380
+      },
+      "luxury": {
+        "min": 4080,
+        "max": 7680
+      }
+    },
+    "emergencyContacts": {
+      "touristPolice": "01320-162999 / 999",
+      "districtHospital": "Jhenaidah Sadar Hospital (0451-62411)",
+      "fireService": "16163 / 999"
+    },
+    "foreignVisitorInfo": {
+      "permitRequired": false,
+      "atmAndCashNote": {
+        "en": "ATMs operate in Jhenaidah Sadar; carry BDT cash for local rickshaws, boats, and village eateries.",
+        "bn": "ঝিনাইদহ সদরে এটিএম সুবিধা রয়েছে; স্থানীয় রিকশা, নৌকা ও বাজারের জন্য নগদ টাকা রাখুন।"
+      },
+      "networkCoverage": {
+        "en": "Reliable 4G mobile coverage across Jhenaidah Sadar and main tourist highways.",
+        "bn": "ঝিনাইদহ সদর ও প্রধান সড়কে ভালো ৪জি নেটওয়ার্ক পাওয়া যায়।"
+      },
+      "etiquetteAndSafety": {
+        "en": "Barobazar sits conveniently midway between Kushtia Lalon Akhra (40 min north) and Jashore Airport (35 min south); zero special permits needed.",
+        "bn": "বারোবাজার কুষ্টিয়া ও যশোর বিমানবন্দরের ঠিক মাঝামাঝি; কোনো অনুমতির প্রয়োজন হয় না।"
+      },
+      "touristPoliceContact": "01320-162999 / 999"
+    },
+    "directoryTags": ["heritage", "nature", "day-trip", "food"]
   },
   "places": [
     {
       "slug": "barobazar-sultanate-mosques",
       "districtSlug": "jhenaidah",
       "name": {
-        "en": "Barobazar 15-Century Sultanate Mosques",
-        "bn": "বারোবাজারের সুলতানি আমলের মসজিদসমূহ"
+        "en": "Barobazar Mosque Cluster (Gorar & Satgachhia)",
+        "bn": "বারোবাজার সুলতানি মসজিদ নগরী (গোড়ার ও সাতগাছিয়া)"
       },
       "category": "religious",
       "coordinates": {
-        "lat": 23.5448,
-        "lng": 89.1539
+        "lat": 23.3092,
+        "lng": 89.1385
+      },
+      "upazila": {
+        "en": "Kaliganj",
+        "bn": "Kaliganj"
+      },
+      "howToReachFromSadar": {
+        "en": "25 min south along Jashore Highway to Barobazar -> easy-bike along protected Sultanate circuit.",
+        "bn": "যশোর হাইওয়ে ধরে ২৫ মিনিটে বারোবাজার -> ইজিবাইকে গোড়ার, গলাকাটা ও সাতগাছিয়া মসজিদ।"
+      },
+      "recommendedDurationMin": {
+        "min": 120,
+        "max": 180
       },
       "story": {
-        "en": "Cluster of 15th-century Sultanate mosques including Satgachhia, Golakata, and Pathagar mosques in Kaliganj.",
-        "bn": "কালীগঞ্জের বারোবাজারে ১৫শ শতকের সাতগাছিয়া, গোড়াপাড়া ও পাঠাগার মসজিদসহ প্রাচীন স্থাপনা।"
+        "en": "15th-century Mahmudabad mint-city ruins revealing 15+ restored Sultanate brick mosques (35-dome Satgachhia, floral Gorar & Galakata) unearthed from grassy mounds.",
+        "bn": "১৫শ শতকের সুলতানি টাঁকশাল শহর মাহমুদাবাদের ১৫টিরও বেশি পুনরুদ্ধারকৃত মসজিদ (সাতগাছিয়া, গোড়ার, গলাকাটা ও জোড় বাংলা মসজিদ)।"
       },
       "openingHours": {
-        "en": "08:00–17:00",
-        "bn": "সকাল ৮:০০–বিকাল ৫:০০"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
-      "bestMonths": [11, 12, 1, 2],
+      "bestMonths": [11, 12, 1, 2, 3],
       "unescoFlag": false,
       "media": [
         {
-          "url": "/images/photos/jhenaidah-hero.webp",
+          "url": "/images/photos/shankarpasha-shahi-mosque.webp",
           "alt": {
-            "en": "Barobazar 15-Century Sultanate Mosques",
-            "bn": "বারোবাজারের সুলতানি আমলের মসজিদসমূহ"
+            "en": "Barobazar Mosque Cluster (Gorar & Satgachhia)",
+            "bn": "বারোবাজার সুলতানি মসজিদ নগরী (গোড়ার ও সাতগাছিয়া)"
           },
-          "credit": "This work was made by Tushar Hossain and released under the license(s) (Wikimedia Commons)",
-          "license": "cc0",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%9D%E0%A6%BF%E0%A6%A8%E0%A6%BE%E0%A6%87%E0%A6%A6%E0%A6%B9_%E0%A6%AA%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A6%B0%E0%A6%BE_%E0%A6%9A%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%AC%E0%A6%B0.jpg",
-          "width": 1280,
-          "height": 720
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "jhenaidah",
         "barobazar sultanate mosques",
-        "barobazar 15-century sultanate mosques",
-        "বারোবাজারের সুলতানি আমলের মসজিদসমূহ"
+        "barobazar mosque cluster (gorar & satgachhia)",
+        "বারোবাজার সুলতানি মসজিদ নগরী (গোড়ার ও সাতগাছিয়া)"
       ]
     },
     {
-      "slug": "mollikpur-banyan-tree-dholsamudra",
+      "slug": "shailkupa-shahi-mosque-miar-dalan",
       "districtSlug": "jhenaidah",
       "name": {
-        "en": "Mallikpur Ancient Banyan Tree & Dholsamudra",
-        "bn": "মল্লিকপুরের শতবর্ষী বটগাছ ও ঢোলসমুদ্র দিঘি"
+        "en": "Shailkupa Shahi Mosque & Miar Dalan (1929)",
+        "bn": "শৈলকুপা শাহী মসজিদ ও মিয়ার দালান"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 23.6885,
+        "lng": 89.2422
+      },
+      "upazila": {
+        "en": "Shailkupa",
+        "bn": "Shailkupa"
+      },
+      "howToReachFromSadar": {
+        "en": "30 min north along Kushtia highway to Garaganj -> 15 min east into Shailkupa on Kumar River bank.",
+        "bn": "গাড়াগঞ্জ হয়ে কুমার নদীর তীরে শৈলকুপা ৪৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 100
+      },
+      "story": {
+        "en": "Six-domed pre-Mughal Sultani mosque erected under Nasiruddin Nusrat Shah beside colonial Miar Dalan mansion on the Kumar River.",
+        "bn": "নাসিরউদ্দিন নুসরাত শাহের আমলের ছয় গম্বুজ শাহী মসজিদ এবং কুমার তীরের ঐতিহাসিক মিয়ার দালান।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/bajra-shahi-mosque.webp",
+          "alt": {
+            "en": "Shailkupa Shahi Mosque & Miar Dalan (1929)",
+            "bn": "শৈলকুপা শাহী মসজিদ ও মিয়ার দালান"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "jhenaidah",
+        "shailkupa shahi mosque miar dalan",
+        "shailkupa shahi mosque & miar dalan (1929)",
+        "শৈলকুপা শাহী মসজিদ ও মিয়ার দালান"
+      ]
+    },
+    {
+      "slug": "naldanga-rajbari-temples",
+      "districtSlug": "jhenaidah",
+      "name": {
+        "en": "Naldanga Rajbari Temple Complex",
+        "bn": "নলডাঙ্গা রাজবাড়ি ও সিদ্ধেশ্বরী মন্দির"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 23.4385,
+        "lng": 89.1462
+      },
+      "upazila": {
+        "en": "Kaliganj",
+        "bn": "Kaliganj"
+      },
+      "howToReachFromSadar": {
+        "en": "20 min south to Naldanga Mor off highway -> 10 min east to Begumbati riverbank.",
+        "bn": "ঝিনাইদহ–যশোর সড়কের নলডাঙ্গা থেকে পূর্ব দিকে ১০ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 50,
+        "max": 90
+      },
+      "story": {
+        "en": "17th–19th century Siddheshwari Kali, Tara, and Pancha-Ratna temple shrines perched serenely beside the winding Begobati River.",
+        "bn": "বেগবতী নদীর পাড়ে নলডাঙ্গা রাজবংশের নির্মিত প্রাচীন মন্দির কমপ্লেক্স ও সিদ্ধেশ্বরী প্রাঙ্গণ।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/jor-bangla-pabna.webp",
+          "alt": {
+            "en": "Naldanga Rajbari Temple Complex",
+            "bn": "নলডাঙ্গা রাজবাড়ি ও সিদ্ধেশ্বরী মন্দির"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "jhenaidah",
+        "naldanga rajbari temples",
+        "naldanga rajbari temple complex",
+        "নলডাঙ্গা রাজবাড়ি ও সিদ্ধেশ্বরী মন্দির"
+      ]
+    },
+    {
+      "slug": "suiatala-mallickpur-giant-banyan",
+      "districtSlug": "jhenaidah",
+      "name": {
+        "en": "Mallickpur Asia-Famed Giant Banyan Tree",
+        "bn": "মল্লিকপুরের ঐতিহাসিক বিশাল বটগাছ (বেতাই)"
       },
       "category": "nature",
       "coordinates": {
-        "lat": 23.5588,
-        "lng": 89.1679
+        "lat": 23.4492,
+        "lng": 89.0352
+      },
+      "upazila": {
+        "en": "Kaliganj / Suitala",
+        "bn": "Kaliganj / Suitala"
+      },
+      "howToReachFromSadar": {
+        "en": "35 min southwest via Betai–Kaliganj road to Suitala Mallickpur.",
+        "bn": "ঝিনাইদহ থেকে কালীগঞ্জ–বেতাই সড়ক হয়ে মল্লিকপুর সুইতলায় ৩৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 45,
+        "max": 75
       },
       "story": {
-        "en": "Massive multi-trunk banyan tree sprawling over 2 acres in Kaliganj alongside the historic Dholsamudra lake.",
-        "bn": "কালীগঞ্জের মল্লিকপুরে দুই একর জুড়ে বিস্তৃত বিশাল বটগাছ ও ঢোলসমুদ্র দিঘি।"
+        "en": "Sprawling over 2.5 acres with hundreds of descending aerial trunk roots, recognized for decades as one of South Asia's grandest living banyans.",
+        "bn": "আড়াই একরের বেশি জায়গাজুড়ে ঝুরি নামা উপমহাদেশের অন্যতম বৃহত্তম ও প্রাচীন জীবন্ত বটবৃক্ষ।"
       },
       "openingHours": {
-        "en": "Open all day",
-        "bn": "সারা দিন খোলা"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
-      "bestMonths": [11, 12, 1, 2],
+      "bestMonths": [11, 12, 1, 2, 3],
       "unescoFlag": false,
       "media": [
         {
           "url": "/images/photos/jhenaidah-hero.webp",
           "alt": {
-            "en": "Mallikpur Ancient Banyan Tree & Dholsamudra",
-            "bn": "মল্লিকপুরের শতবর্ষী বটগাছ ও ঢোলসমুদ্র দিঘি"
+            "en": "Mallickpur Asia-Famed Giant Banyan Tree",
+            "bn": "মল্লিকপুরের ঐতিহাসিক বিশাল বটগাছ (বেতাই)"
           },
-          "credit": "This work was made by Tushar Hossain and released under the license(s) (Wikimedia Commons)",
-          "license": "cc0",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%9D%E0%A6%BF%E0%A6%A8%E0%A6%BE%E0%A6%87%E0%A6%A6%E0%A6%B9_%E0%A6%AA%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A6%B0%E0%A6%BE_%E0%A6%9A%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%AC%E0%A6%B0.jpg",
-          "width": 1280,
-          "height": 720
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "jhenaidah",
-        "mollikpur banyan tree dholsamudra",
-        "mallikpur ancient banyan tree & dholsamudra",
-        "মল্লিকপুরের শতবর্ষী বটগাছ ও ঢোলসমুদ্র দিঘি"
+        "suiatala mallickpur giant banyan",
+        "mallickpur asia-famed giant banyan tree",
+        "মল্লিকপুরের ঐতিহাসিক বিশাল বটগাছ (বেতাই)"
+      ]
+    },
+    {
+      "slug": "johann-park-and-kamarpara-haor",
+      "districtSlug": "jhenaidah",
+      "name": {
+        "en": "Johon Dream Valley Park & K.P. Basu Mansion",
+        "bn": "জোহান ড্রিম ভ্যালি ও কেপি বসু স্মৃতি"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 23.5625,
+        "lng": 89.1802
+      },
+      "upazila": {
+        "en": "Jhenaidah Sadar",
+        "bn": "Jhenaidah Sadar"
+      },
+      "howToReachFromSadar": {
+        "en": "10 min auto north along Chuadanga/Kushtia edge from Payra Chattar.",
+        "bn": "পায়রা চত্বর থেকে ১০ মিনিটের অটো পথ।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 110
+      },
+      "story": {
+        "en": "Family botanical park & lake combined with mathematician K.P. Basu heritage lore inside Sadar town.",
+        "bn": "পারিবারিক উদ্যান ও লেক ভ্রমণ এবং প্রখ্যাত গণিতবিদ কে.পি. বসুর স্মৃতিবিজড়িত শহর।"
+      },
+      "entryFeeBdt": {
+        "min": 50,
+        "max": 50
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/jhenaidah-hero.webp",
+          "alt": {
+            "en": "Johon Dream Valley Park & K.P. Basu Mansion",
+            "bn": "জোহান ড্রিম ভ্যালি ও কেপি বসু স্মৃতি"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "jhenaidah",
+        "johann park and kamarpara haor",
+        "johon dream valley park & k.p. basu mansion",
+        "জোহান ড্রিম ভ্যালি ও কেপি বসু স্মৃতি"
       ]
     }
   ],
   "foods": [
     {
-      "slug": "jhenaidah-kaliganj-chomchom-banana",
+      "slug": "jhenaidah-khejurer-gur-pitha",
       "districtSlug": "jhenaidah",
       "name": {
-        "en": "Jhenaidah Chhana Sweets & Country Chicken Curry",
-        "bn": "ঝিনাইদহের ছানার মিষ্টি ও দেশি খাবার"
+        "en": "Kotchandpur Khejurer Patali Gur & Shahi Payesh",
+        "bn": "কোটচাঁদপুরের খেজুর পাটালি গুড় ও পায়েস"
       },
       "description": {
-        "en": "Fresh milk sweets in Payra Chattar and Kaliganj's famous highway rice-and-mutton platters.",
-        "bn": "পায়রা চত্বরের ছানার মিষ্টি ও কালীগঞ্জের ঐতিহ্যবাহী খাবার।"
+        "en": "Kotchandpur's 200-year-old sugar & date-palm molasses trading heritage delivers pure sweet winter Nolen Patali Gur.",
+        "bn": "দুইশো বছরের চিনি-গুড় বাণিজ্য খ্যাত কোটচাঁদপুরের খাঁটি খেজুর পাটালি গুড়।"
       },
       "priceRangeBdt": {
-        "min": 150,
-        "max": 350
+        "min": 220,
+        "max": 450
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Jhenaidah Heritage Kitchen",
-            "bn": "ঝিনাইদহ ঐতিহ্যবাহী খাবার"
+            "en": "Kotchandpur & Kaliganj Gur Bazar",
+            "bn": "কোটচাঁদপুর গুড় হাট"
           },
           "area": {
-            "en": "Payra Chattar & Kaliganj",
-            "bn": "পায়রা চত্বর ও কালীগঞ্জ"
+            "en": "Kotchandpur",
+            "bn": "কোটচাঁদপুর"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/natore-kachagolla.webp",
+        "alt": {
+          "en": "Kotchandpur Khejurer Patali Gur & Shahi Payesh",
+          "bn": "কোটচাঁদপুরের খেজুর পাটালি গুড় ও পায়েস"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "jhenaidah",
+        "jhenaidah khejurer gur pitha",
+        "kotchandpur khejurer patali gur & shahi payesh",
+        "কোটচাঁদপুরের খেজুর পাটালি গুড় ও পায়েস"
+      ]
+    },
+    {
+      "slug": "jhenaidah-chui-jhal-kalai",
+      "districtSlug": "jhenaidah",
+      "name": {
+        "en": "Jhenaidah Chui Jhal Beef & Garaganj Fish",
+        "bn": "ঝিনাইদহের চুইঝাল মাংস ও নবগঙ্গার মাছ"
+      },
+      "description": {
+        "en": "Thick slow-cooked Chui Jhal spicy beef plates alongside fresh Nabaganga river koi & pabda.",
+        "bn": "ঝাল চুইঝাল মাংস ও নবগঙ্গা নদীর তাজা কই-পাবদা মাছ।"
+      },
+      "priceRangeBdt": {
+        "min": 200,
+        "max": 450
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Payra Chattar / Kutum Bari Hotels",
+            "bn": "পায়রা চত্বর হোটেল"
+          },
+          "area": {
+            "en": "Payra Chattar",
+            "bn": "পায়রা চত্বর"
           }
         }
       ],
       "media": {
         "url": "/images/photos/khulna-chui-jhal-beef.webp",
         "alt": {
-          "en": "Jhenaidah Chhana Sweets & Country Chicken Curry",
-          "bn": "ঝিনাইদহের ছানার মিষ্টি ও দেশি খাবার"
+          "en": "Jhenaidah Chui Jhal Beef & Garaganj Fish",
+          "bn": "ঝিনাইদহের চুইঝাল মাংস ও নবগঙ্গার মাছ"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "jhenaidah",
-        "jhenaidah kaliganj chomchom banana",
-        "jhenaidah chhana sweets & country chicken curry",
-        "ঝিনাইদহের ছানার মিষ্টি ও দেশি খাবার"
+        "jhenaidah chui jhal kalai",
+        "jhenaidah chui jhal beef & garaganj fish",
+        "ঝিনাইদহের চুইঝাল মাংস ও নবগঙ্গার মাছ"
       ]
     },
     {
-      "slug": "jhenaidah-signature-specialty",
+      "slug": "jhenaidah-kalojam-curd",
       "districtSlug": "jhenaidah",
       "name": {
-        "en": "Chui Jhal Beef & Golda Chingri",
-        "bn": "চুইঝাল গরুর মাংস ও গলদা চিংড়ি"
+        "en": "Kaliganj Shahi Kalojam & Sweets",
+        "bn": "কালীগঞ্জ ও ঝিনাইদহের ছানার কালোজাম"
       },
       "description": {
-        "en": "Southwestern specialty spiced with aromatic piper chaba stems (chui jhal) and creamy prawn curry.",
-        "bn": "দক্ষিণ-পশ্চিমাঞ্চলের বিখ্যাত চুইঝাল গরুর মাংস ও নারিকেল দুধে গলদা চিংড়ি।"
+        "en": "Soft dense mawa kalojam and fresh cream yogurt popular at Payra Chattar and Kaliganj Main Bazar.",
+        "bn": "খাঁটি দুধের নরম কালোজাম ও মালাই দই।"
       },
       "priceRangeBdt": {
-        "min": 260,
-        "max": 650
+        "min": 100,
+        "max": 260
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Jhenaidah Central Bazaar & Heritage Hotels",
-            "bn": "ঝিনাইদহ কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+            "en": "Sadek Sweets Jhenaidah",
+            "bn": "সাদেক সুইটস"
           },
           "area": {
-            "en": "Jhenaidah Sadar",
-            "bn": "ঝিনাইদহ সদর"
+            "en": "Post Office Mor",
+            "bn": "পোস্ট অফিস মোড়"
           }
         }
       ],
       "media": {
-        "url": "/images/photos/golda-chingri-malai.webp",
+        "url": "/images/photos/cumilla-rasmalai.webp",
         "alt": {
-          "en": "Chui Jhal Beef & Golda Chingri",
-          "bn": "চুইঝাল গরুর মাংস ও গলদা চিংড়ি"
+          "en": "Kaliganj Shahi Kalojam & Sweets",
+          "bn": "কালীগঞ্জ ও ঝিনাইদহের ছানার কালোজাম"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-26",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "jhenaidah",
-        "chui jhal beef & golda chingri",
-        "চুইঝাল গরুর মাংস ও গলদা চিংড়ি"
+        "jhenaidah kalojam curd",
+        "kaliganj shahi kalojam & sweets",
+        "কালীগঞ্জ ও ঝিনাইদহের ছানার কালোজাম"
       ]
     }
   ],
   "products": [],
   "routes": [
     {
-      "id": "dhaka-jhenaidah-bus",
+      "id": "dhaka-jhenaidah-bus-1",
       "districtSlug": "jhenaidah",
       "origin": "dhaka",
       "summaryMode": "bus",
       "easiestBadge": true,
-      "totalDistanceKm": 178,
+      "totalDistanceKm": 196,
       "totalDurationMin": {
-        "min": 204,
+        "min": 240,
         "max": 276
       },
       "totalFareBdt": {
-        "min": 500,
-        "max": 850
+        "min": 550,
+        "max": 1150
       },
-      "tips": {
-        "en": "Royal, Purbasha, and Hanif coaches run via Padma Bridge in ~4 hours.",
-        "bn": "পদ্মা সেতু হয়ে ৪ ঘণ্টায় সরাসরি বাসে ঝিনাইদহ যাওয়া যায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Non-AC Coach (Purbasha / Golden Line / Hanif via Padma Bridge)",
+            "bn": "নন-এসি কোচ (পূর্বাশা / গোল্ডেন লাইন)"
+          },
+          "fareBdt": {
+            "min": 580,
+            "max": 580
+          }
+        },
+        {
+          "className": {
+            "en": "AC Coach (Royal / Shyamoli / JR)",
+            "bn": "এসি কোচ"
+          },
+          "fareBdt": {
+            "min": 1100,
+            "max": 1100
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "06:00–23:30 every 25 min from Gabtoli, Kalyanpur & Sayedabad via Padma Bridge or Aricha",
+        "bn": "গাবতলী-কল্যাণপুর-সায়দাবাদ থেকে প্রতিদিন প্রতি ২৫ মিনিটে"
       },
+      "localLastMile": {
+        "en": "Drop at Arappur or Payra Chattar -> CNG/bus 25 min south to Barobazar",
+        "bn": "আরাপপুর বা পায়রা চত্বর নেমে বারোবাজার মাত্র ২৫ মিনিট"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "bus",
           "fromHub": {
-            "en": "Gabtoli / Sayedabad, Dhaka",
-            "bn": "গাবতলী / সায়েদাবাদ, ঢাকা"
+            "en": "Dhaka (Gabtoli/Sayedabad)",
+            "bn": "ঢাকা (গাবতলী/সায়দাবাদ)"
           },
           "toHub": {
-            "en": "Jhenaidah Sadar",
-            "bn": "ঝিনাইদহ সদর"
+            "en": "Jhenaidah (Arappur/Payra Chattar)",
+            "bn": "ঝিনাইদহ"
           },
-          "operators": [],
+          "operators": ["Purbasha Paribahan", "Royal Express", "Golden Line", "Hanif", "Shyamoli"],
           "durationMin": {
-            "min": 204,
+            "min": 240,
             "max": 276
           },
           "fareBdt": {
-            "min": 500,
-            "max": 850
-          },
-          "note": {
-            "en": "Royal, Purbasha, and Hanif coaches run via Padma Bridge in ~4 hours.",
-            "bn": "পদ্মা সেতু হয়ে ৪ ঘণ্টায় সরাসরি বাসে ঝিনাইদহ যাওয়া যায়।"
+            "min": 550,
+            "max": 1150
           }
         }
       ],
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["jhenaidah", "dhaka", "bus", "dhaka to jhenaidah"]
     },
     {
-      "id": "dhaka-jhenaidah-train-alt",
+      "id": "dhaka-jhenaidah-train-2",
       "districtSlug": "jhenaidah",
       "origin": "dhaka",
       "summaryMode": "train",
       "easiestBadge": false,
-      "totalDistanceKm": 178,
+      "totalDistanceKm": 222,
       "totalDurationMin": {
-        "min": 193,
-        "max": 257
+        "min": 280,
+        "max": 322
       },
       "totalFareBdt": {
-        "min": 249,
-        "max": 801
+        "min": 420,
+        "max": 1100
       },
-      "tips": {
-        "en": "Intercity rail services connect Kamalapur/Airport stations toward the Jhenaidah corridor; verify seat availability on eticket.railway.gov.bd.",
-        "bn": "কমলাপুর ও বিমানবন্দর স্টেশন থেকে এই রুটে আন্তঃনগর ট্রেন চলাচল করে; ভ্রমণের আগে বাংলাদেশ রেলওয়ে ই-টিকিটে আসন যাচাই করুন।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Train to Mobarakganj / Chuadanga / Jashore + 20m Bus",
+            "bn": "মোবারকগঞ্জ বা যশোর ট্রেন + বাস"
+          },
+          "fareBdt": {
+            "min": 450,
+            "max": 450
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Chitra, Sundarban & Kapotaksha serve Mobarakganj (Kaliganj); Benapole Express lands at Jashore 35 min south of Barobazar",
+        "bn": "মোবারকগঞ্জ বা যশোর জংশন নেমে ২০–৩০ মিনিটের বাসেই বারোবাজার ও ঝিনাইদহ"
       },
+      "localLastMile": {
+        "en": "Mobarakganj Rail Station sits beside Kaliganj town, 10 min north of Barobazar Mosques",
+        "bn": "মোবারকগঞ্জ স্টেশন থেকে বারোবাজার মাত্র ১০ মিনিট"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "train",
           "fromHub": {
-            "en": "Kamalapur Railway Station, Dhaka",
-            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+            "en": "Dhaka Kamalapur",
+            "bn": "ঢাকা কমলাপুর"
           },
           "toHub": {
-            "en": "Jhenaidah Railway Corridor",
-            "bn": "ঝিনাইদহ রেলওয়ে করিডোর"
+            "en": "Mobarakganj / Jashore",
+            "bn": "মোবারকগঞ্জ / যশোর"
           },
-          "operators": [],
+          "operators": ["Sundarban Express", "Chitra Express", "Benapole Express"],
           "durationMin": {
-            "min": 193,
-            "max": 257
+            "min": 250,
+            "max": 288
           },
           "fareBdt": {
-            "min": 249,
-            "max": 801
+            "min": 380,
+            "max": 950
+          }
+        },
+        {
+          "mode": "bus",
+          "fromHub": {
+            "en": "Mobarakganj / Jashore",
+            "bn": "মোবারকগঞ্জ"
           },
-          "note": {
-            "en": "Comfortable rail option; take a local CNG from the nearest junction station if required.",
-            "bn": "আরামদায়ক রেল রুট; প্রয়োজনে নিকটবর্তী জংশন স্টেশন থেকে সিএনজিতে সদরে যাওয়া যায়।"
+          "toHub": {
+            "en": "Jhenaidah / Barobazar",
+            "bn": "ঝিনাইদহ / বারোবাজার"
+          },
+          "operators": ["Jashore–Jhenaidah Bus"],
+          "durationMin": {
+            "min": 30,
+            "max": 35
+          },
+          "fareBdt": {
+            "min": 40,
+            "max": 60
           }
         }
       ],
-      "lastVerified": "2026-12-26",
-      "updatedAt": "2026-12-26",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["jhenaidah", "dhaka", "train", "dhaka to jhenaidah"]
     }
   ],
   "stays": [
     {
-      "id": "stay-jhenaidah-primary",
+      "id": "stay-jhenaidah-1",
       "districtSlug": "jhenaidah",
       "name": {
-        "en": "Hotel Dream International / Johnny's Villa",
-        "bn": "হোটেল ড্রিম ইন্টারন্যাশনাল, ঝিনাইদহ"
+        "en": "Hotel Dream Inn International",
+        "bn": "হোটেল ড্রিম ইন ইন্টারন্যাশনাল"
       },
       "tier": "mid",
       "area": {
-        "en": "Arappur & Sadar",
-        "bn": "আরাপপুর ও সদর"
+        "en": "Payra Chattar / Bypass",
+        "bn": "পায়রা চত্বর"
       },
+      "address": {
+        "en": "Sher-e-Bangla Sarak, Jhenaidah",
+        "bn": "শেরেবাংলা সড়ক, ঝিনাইদহ"
+      },
+      "amenities": ["ac", "wifi", "restaurant", "parking"],
       "priceBandBdt": {
-        "min": 1400,
+        "min": 1800,
         "max": 3800
       },
       "isSponsored": false,
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["jhenaidah", "hotel dream international / johnny's villa"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["jhenaidah", "hotel dream inn international", "হোটেল ড্রিম ইন ইন্টারন্যাশনাল"]
+    },
+    {
+      "id": "stay-jhenaidah-2",
+      "districtSlug": "jhenaidah",
+      "name": {
+        "en": "Hotel Radiation & Jhinuk Residential",
+        "bn": "হোটেল রেডিয়েশন ও ঝিনুক আবাসিক"
+      },
+      "tier": "budget",
+      "area": {
+        "en": "Arappur / Post Office",
+        "bn": "আরাপপুর"
+      },
+      "address": {
+        "en": "Arappur Highway Side, Jhenaidah Sadar",
+        "bn": "আরাপপুর, ঝিনাইদহ"
+      },
+      "amenities": ["ac", "wifi"],
+      "priceBandBdt": {
+        "min": 950,
+        "max": 2200
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "jhenaidah",
+        "hotel radiation & jhinuk residential",
+        "হোটেল রেডিয়েশন ও ঝিনুক আবাসিক"
+      ]
+    },
+    {
+      "id": "stay-jhenaidah-3",
+      "districtSlug": "jhenaidah",
+      "name": {
+        "en": "Hotel Kutum Residential & Circuit House",
+        "bn": "হোটেল কুটুম আবাসিক"
+      },
+      "tier": "budget",
+      "area": {
+        "en": "Payra Chattar",
+        "bn": "পায়রা চত্বর"
+      },
+      "address": {
+        "en": "Central Bazar Rd, Jhenaidah",
+        "bn": "সদর রোড, ঝিনাইদহ"
+      },
+      "amenities": ["ac", "wifi"],
+      "priceBandBdt": {
+        "min": 850,
+        "max": 1900
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["jhenaidah", "hotel kutum residential & circuit house", "হোটেল কুটুম আবাসিক"]
     }
   ],
   "traditions": [
     {
-      "slug": "jhenaidah-living-tradition",
+      "slug": "jhenaidah-tradition-1",
       "districtSlug": "jhenaidah",
       "name": {
-        "en": "Baul Songs of Lalon & Pagla Kanai",
-        "bn": "বাউল সম্রাট লালন ও পাগলা কানাইয়ের ধাম"
+        "en": "Medieval Mahmudabad Terracotta Architecture",
+        "bn": "মধ্যযুগীয় মাহমুদাবাদ ও বারোবাজার স্থাপত্য"
       },
       "description": {
-        "en": "Home to 19th-century mystic folk poet Pagla Kanai and deep Baul musical roots.",
-        "bn": "মরমী কবি পাগলা কানাই ও বাউল সম্রাট লালনের স্মৃতিধন্য লোকসংগীত ঐতিহ্য।"
+        "en": "Barobazar craftsmen merged Bengal chauchala curves with geometric terracotta lotus plaques across 15 Sultanate mosques.",
+        "bn": "পোড়ামাটির পদ্মফুল ও জ্যামিতিক নকশায় সাজানো বারোবাজারের সুলতানি মসজিদসমূহ।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "jhenaidah",
-        "baul songs of lalon & pagla kanai",
-        "বাউল সম্রাট লালন ও পাগলা কানাইয়ের ধাম"
+        "medieval mahmudabad terracotta architecture",
+        "মধ্যযুগীয় মাহমুদাবাদ ও বারোবাজার স্থাপত্য"
+      ]
+    },
+    {
+      "slug": "jhenaidah-tradition-2",
+      "districtSlug": "jhenaidah",
+      "name": {
+        "en": "Kabi Pagla Kanai Mystic Folk Lineage",
+        "bn": "মরমী কবি পাগলা কানাইয়ের ধুয়া ও জারিগান"
+      },
+      "description": {
+        "en": "19th-century unlettered mystic poet Pagla Kanai left treasured rural philosophy folk songs sung across Jhenaidah fairs.",
+        "bn": "ঊনবিংশ শতকের স্বভাবকবি পাগলা কানাইয়ের মরমী গান ও ধুয়া-জারিগানের ঐতিহ্য।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "jhenaidah",
+        "kabi pagla kanai mystic folk lineage",
+        "মরমী কবি পাগলা কানাইয়ের ধুয়া ও জারিগান"
       ]
     }
   ],
   "stories": [
     {
-      "slug": "jhenaidah-short-history",
+      "slug": "jhenaidah-story-1",
       "districtSlug": "jhenaidah",
       "title": {
-        "en": "Muhammadabad (Barobazar) & Pagla Kanai's Land",
-        "bn": "সুলতানি মুহম্মদাবাদ ও পাগলা কানাইয়ের ঝিনাইদহ"
+        "en": "The Lost Sultanate City Under Grassy Mounds",
+        "bn": "মাটির নিচ থেকে উদ্ধার হওয়া ১৫শ শতকের বারোবাজার"
       },
       "summary": {
-        "en": "A lost 15th-century Sultanate town uncovered under rice fields.",
-        "bn": "বারোবাজারে আবিষ্কৃত ১৫শ শতকের সুলতানি নগরী।"
+        "en": "Beneath rural vegetable mounds lay an entire walled Sultanate mint-town.",
+        "bn": "কালীগঞ্জের মাটির ঢিবি খনন করে আবিষ্কৃত হয় পুরো একটি সুলতানি আমলের শহর।"
       },
       "body": {
-        "en": "Excavations at Barobazar revealed Muhammadabad, a prosperous 15th-century Khan Jahan Ali-era town with brick streets, wells, and over a dozen terracotta mosques.",
-        "bn": "বারোবাজার খননে ১৫শ শতকের সমৃদ্ধ মুহম্মদাবাদ নগরী ও খান জাহান আলী আমলের এক ডজনের বেশি মসজিদ আবিষ্কৃত হয়েছে।"
+        "en": "Archaeologists excavating Barobazar uncovered fifteen 15th-century brick mosques, stepped ghats, and silver coins proving thriving medieval Mahmudabad.",
+        "bn": "খননে উঠে আসা সাতগাছিয়া, গোড়ার ও গলাকাটা মসজিদগুলো বাংলার সুলতানি যুগের সমৃদ্ধ নগরজীবনের সাক্ষী।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "jhenaidah",
-        "jhenaidah history",
-        "muhammadabad (barobazar) & pagla kanai's land",
-        "সুলতানি মুহম্মদাবাদ ও পাগলা কানাইয়ের ঝিনাইদহ"
+        "history",
+        "the lost sultanate city under grassy mounds",
+        "মাটির নিচ থেকে উদ্ধার হওয়া ১৫শ শতকের বারোবাজার"
+      ]
+    },
+    {
+      "slug": "jhenaidah-story-2",
+      "districtSlug": "jhenaidah",
+      "title": {
+        "en": "Mallickpur's Two-Acre Living Canopy",
+        "bn": "আড়াই একরের একক জীবন্ত বটবৃক্ষ"
+      },
+      "summary": {
+        "en": "Over a hundred aerial prop trunks form a natural forest cathedral from one single seed.",
+        "bn": "শতাধিক ঝুরি শিকড় কাণ্ডে পরিণত হয়ে তৈরি করেছে প্রকৃতির এক বিশাল ছাদ।"
+      },
+      "body": {
+        "en": "Carefully protected around Suitala village, travelers sit beneath cool interlocking limbs echoing folk legends.",
+        "bn": "বেতাই-সুইতলায় একক বীজ থেকে জন্ম নেওয়া বটগাছটি এশিয়ার অন্যতম বিশাল বটবৃক্ষ।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "jhenaidah",
+        "history",
+        "mallickpur's two-acre living canopy",
+        "আড়াই একরের একক জীবন্ত বটবৃক্ষ"
       ]
     }
   ],
   "events": [
     {
-      "slug": "jhenaidah-annual-festival",
+      "slug": "jhenaidah-event-1",
       "districtSlug": "jhenaidah",
       "name": {
-        "en": "Jhenaidah Baishakhi & Winter Folk Fair",
-        "bn": "ঝিনাইদহ বৈশাখী ও শীতকালীন লোকমেলা"
+        "en": "Pagla Kanai Folk Festival & Barobazar Heritage Day",
+        "bn": "পাগলা কানাই লোকউৎসব"
       },
       "description": {
-        "en": "Seasonal cultural fair in Jhenaidah featuring local artisans, pitha stalls, folk music, and riverside gatherings.",
-        "bn": "ঝিনাইদহ জেলার ঐতিহ্যবাহী হস্তশিল্প, পিঠা উৎসব ও লোকসংগীতের বার্ষিক মেলা।"
+        "en": "Annual Baul and Dhuwa folk gatherings at Berbari Sadar honoring Pagla Kanai.",
+        "bn": "মরমী কবি পাগলা কানাই স্মরণে জারি ও লোকসংগীত উৎসব।"
       },
-      "months": [4, 11, 12],
-      "banglaCalendarNote": {
-        "en": "1st Boishakh & Agrahayan",
-        "bn": "১লা বৈশাখ ও অগ্রহায়ণ"
-      },
+      "months": [3, 12],
       "location": {
-        "en": "Jhenaidah Sadar Town",
-        "bn": "ঝিনাইদহ সদর"
+        "en": "Berbari & Sadar",
+        "bn": "বেড়বাড়ি ও সদর"
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["jhenaidah", "festival", "mela", "jhenaidah"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "jhenaidah",
+        "festival",
+        "pagla kanai folk festival & barobazar heritage day",
+        "পাগলা কানাই লোকউৎসব"
+      ]
     }
   ],
   "itineraries": [
     {
-      "slug": "jhenaidah-weekend-itinerary",
+      "slug": "jhenaidah-itinerary-1",
       "districtSlug": "jhenaidah",
       "title": {
-        "en": "2-Day Jhenaidah Explorer Plan",
-        "bn": "ঝিনাইদহ ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+        "en": "Barobazar Mosque City, Giant Banyan & Shailkupa Circuit",
+        "bn": "বারোবাজার মসজিদ নগরী, মল্লিকপুর বটগাছ ও শৈলকুপা ভ্রমণ"
       },
-      "durationDays": 2,
+      "durationDays": 1,
       "summary": {
-        "en": "A balanced two-day route from Dhaka covering Barobazar 15-Century Sultanate Mosques, signature local dishes, and cultural landmarks.",
-        "bn": "ঢাকা থেকে যাতায়াতসহ বারোবাজারের সুলতানি আমলের মসজিদসমূহ, স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+        "en": "Explore Gorar & Satgachhia mosques at Barobazar -> Naldanga temples -> Mallickpur Giant Banyan -> Shailkupa.",
+        "bn": "সকালে বারোবাজার সুলতানি মসজিদসমূহ -> নলডাঙ্গা রাজবাড়ি -> মল্লিকপুর বটগাছ ও শৈলকুপা।"
       },
       "days": [
         {
           "dayNumber": 1,
           "title": {
-            "en": "Arrival & Barobazar 15-Century Sultanate Mosques",
-            "bn": "আগমন ও বারোবাজারের সুলতানি আমলের মসজিদসমূহ"
+            "en": "Sultanate Ruins to Shailkupa Heritage",
+            "bn": "বারোবাজার থেকে শৈলকুপা"
           },
-          "placeSlugs": ["barobazar-sultanate-mosques"],
+          "placeSlugs": [
+            "barobazar-sultanate-mosques",
+            "naldanga-rajbari-temples",
+            "suiatala-mallickpur-giant-banyan",
+            "shailkupa-shahi-mosque-miar-dalan"
+          ],
           "summary": {
-            "en": "Arrive from Dhaka, check into your local stay, explore Barobazar 15-Century Sultanate Mosques, and enjoy Jhenaidah Chhana Sweets & Country Chicken Curry for dinner.",
-            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে বারোবাজারের সুলতানি আমলের মসজিদসমূহ ঘুরে দেখুন এবং রাতে ঝিনাইদহের ছানার মিষ্টি ও দেশি খাবার উপভোগ করুন।"
-          }
-        },
-        {
-          "dayNumber": 2,
-          "title": {
-            "en": "Mallikpur Ancient Banyan Tree & Dholsamudra & Return to Dhaka",
-            "bn": "মল্লিকপুরের শতবর্ষী বটগাছ ও ঢোলসমুদ্র দিঘি ও ঢাকায় ফেরা"
-          },
-          "placeSlugs": ["mollikpur-banyan-tree-dholsamudra"],
-          "summary": {
-            "en": "Morning visit to Mallikpur Ancient Banyan Tree & Dholsamudra, pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
-            "bn": "সকালে মল্লিকপুরের শতবর্ষী বটগাছ ও ঢোলসমুদ্র দিঘি ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+            "en": "Sultanate Ruins to Shailkupa Heritage",
+            "bn": "বারোবাজার থেকে শৈলকুপা"
           }
         }
       ],
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["jhenaidah", "itinerary", "2 day plan", "jhenaidah"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "jhenaidah",
+        "itinerary",
+        "barobazar mosque city, giant banyan & shailkupa circuit",
+        "বারোবাজার মসজিদ নগরী, মল্লিকপুর বটগাছ ও শৈলকুপা ভ্রমণ"
+      ]
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest-jhenaidah-1",
+      "districtSlug": "jhenaidah",
+      "name": {
+        "en": "Hotel Kutum Bari & Foodland",
+        "bn": "কুটুমবাড়ি ও ফুডল্যান্ড রেস্টুরেন্ট"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Payra Chattar",
+        "bn": "পায়রা চত্বর"
+      },
+      "address": {
+        "en": "Hamdah–Payra Chattar Main Rd, Jhenaidah",
+        "bn": "পায়রা চত্বর, ঝিনাইদহ"
+      },
+      "signatureDishes": [
+        {
+          "en": "Chui Jhal Beef, Kacchi & Bangla Meal",
+          "bn": "চুইঝাল গরু, কাচ্চি ও বাঙালি থালি"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 220,
+        "max": 520
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["jhenaidah", "hotel kutum bari & foodland", "কুটুমবাড়ি ও ফুডল্যান্ড রেস্টুরেন্ট"]
+    },
+    {
+      "id": "rest-jhenaidah-2",
+      "districtSlug": "jhenaidah",
+      "name": {
+        "en": "Al-Amin / Royal Kitchen",
+        "bn": "রয়েল কিচেন ঝিনাইদহ"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Post Office Mor",
+        "bn": "পোস্ট অফিস মোড়"
+      },
+      "address": {
+        "en": "Sher-e-Bangla Sarak, Jhenaidah Sadar",
+        "bn": "শেরেবাংলা সড়ক, ঝিনাইদহ"
+      },
+      "signatureDishes": [
+        {
+          "en": "Country Chicken, Mutton Rezala & Fish",
+          "bn": "দেশি মুরগি ও রেজালা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 200,
+        "max": 450
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["jhenaidah", "al-amin / royal kitchen", "রয়েল কিচেন ঝিনাইদহ"]
+    },
+    {
+      "id": "rest-jhenaidah-3",
+      "districtSlug": "jhenaidah",
+      "name": {
+        "en": "Hotel Priyadarshini & Kaliganj Kitchen",
+        "bn": "হোটেল প্রিয়দর্শিনী"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Arappur",
+        "bn": "আরাপপুর"
+      },
+      "address": {
+        "en": "Arappur Bus Stand Rd, Jhenaidah",
+        "bn": "আরাপপুর, ঝিনাইদহ"
+      },
+      "signatureDishes": [
+        {
+          "en": "Bhuna Khichuri & Roast Platter",
+          "bn": "ভুনা খিচুড়ি ও রোস্ট"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 180,
+        "max": 420
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["jhenaidah", "hotel priyadarshini & kaliganj kitchen", "হোটেল প্রিয়দর্শিনী"]
+    },
+    {
+      "id": "rest-jhenaidah-4",
+      "districtSlug": "jhenaidah",
+      "name": {
+        "en": "Sadek Sweets & Ghosh Dairy",
+        "bn": "ঘোষ ডেয়ারি ও সাদেক সুইটস"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "Payra Chattar",
+        "bn": "পায়রা চত্বর"
+      },
+      "address": {
+        "en": "HS Road, Payra Chattar, Jhenaidah",
+        "bn": "এইচএস রোড, ঝিনাইদহ"
+      },
+      "signatureDishes": [
+        {
+          "en": "Roshogolla, Curd & Kalojam",
+          "bn": "রসগোল্লা, দই ও কালোজাম"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 90,
+        "max": 250
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["jhenaidah", "sadek sweets & ghosh dairy", "ঘোষ ডেয়ারি ও সাদেক সুইটস"]
+    },
+    {
+      "id": "rest-jhenaidah-5",
+      "districtSlug": "jhenaidah",
+      "name": {
+        "en": "Barobazar Highway Hotel",
+        "bn": "বারোবাজার হাইওয়ে হোটেল"
+      },
+      "type": "local-bazaar",
+      "area": {
+        "en": "Barobazar",
+        "bn": "বারোবাজার"
+      },
+      "address": {
+        "en": "Kaliganj–Jashore Rd, Barobazar",
+        "bn": "বারোবাজার, কালীগঞ্জ"
+      },
+      "signatureDishes": [
+        {
+          "en": "Fresh Rui Rice Thali & Chui Curry",
+          "bn": "রুই মাছের থালি ও চুই মাংস"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 160,
+        "max": 350
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["jhenaidah", "barobazar highway hotel", "বারোবাজার হাইওয়ে হোটেল"]
+    }
+  ],
+  "heritages": [
+    {
+      "slug": "jhenaidah-heritage-1",
+      "districtSlug": "jhenaidah",
+      "name": {
+        "en": "Barobazar Archaeological Belt & Shailkupa Mosque",
+        "bn": "বারোবাজার প্রত্নতাত্ত্বিক নগরী ও শৈলকুপা মসজিদ"
+      },
+      "heritageType": "archaeological",
+      "summary": {
+        "en": "Fifteen Sultanate brick mosques excavated in Kaliganj plus 16th-century Shailkupa Shahi Mosque.",
+        "bn": "কালীগঞ্জের ১৫টি সুলতানি আমলের মসজিদ ও শৈলকুপার ১৬শ শতকের শাহী মসজিদ।"
+      },
+      "period": {
+        "en": "15th–16th century CE",
+        "bn": "১৫শ–১৬শ শতক"
+      },
+      "unescoFlag": false,
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "jhenaidah",
+        "barobazar archaeological belt & shailkupa mosque",
+        "বারোবাজার প্রত্নতাত্ত্বিক নগরী ও শৈলকুপা মসজিদ"
+      ]
     }
   ]
 }

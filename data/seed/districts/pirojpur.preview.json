@@ -8,21 +8,13 @@
     "division": "barishal",
     "tier": "preview",
     "tagline": {
-      "en": "Atghar-Kuriana floating nurseries, timber boats, and quiet Swarupkathi canals",
-      "bn": "আটঘর-কুড়িয়ানার ভাসমান বাজার ও স্বরূপকাঠির নৌপথে সাজানো জেলা"
+      "en": "Swarupkathi-Kuriana Floating Guava Canals, Rayerkathi 17th-c Rajbari & Bekutia Bridge",
+      "bn": "স্বরূপকাঠি-কুড়িয়ানা ভাসমান পেয়ারা বাজার, রায়েরকাঠি রাজবাড়ি ও বেকুটিয়া সেতুর পিরোজপুর"
     },
     "knownFor": [
       {
-        "en": "Atghar-Kuriana floating market",
-        "bn": "আটঘর-কুড়িয়ানা ভাসমান বাজার"
-      },
-      {
-        "en": "Swarupkathi boatbuilders",
-        "bn": "স্বরূপকাঠি নৌকা শিল্প"
-      },
-      {
-        "en": "Rayerkathi estate",
-        "bn": "রায়েরকাঠি জমিদার বাড়ি"
+        "en": "Kuriana-Atghar Floating Guava Market, Rayerkathi Rajbari & Shivas, Bekutia Bridge & Hularhat Launches",
+        "bn": "কুড়িয়ানা-আটঘর ভাসমান পেয়ারা হাট, রায়েরকাঠি রাজবাড়ি-শিবমন্দির ও হুলারহাট লঞ্চ বন্দর"
       }
     ],
     "distanceFromDhakaKm": 205,
@@ -33,8 +25,8 @@
     "heroMedia": {
       "url": "/images/photos/pirojpur-hero.webp",
       "alt": {
-        "en": "Editorial vector vista representing Pirojpur district in barishal division",
-        "bn": "বরিশাল বিভাগের পিরোজপুর জেলার দৃশ্যপট"
+        "en": "Scenic landmark and cultural heritage of Pirojpur District",
+        "bn": "পিরোজপুর জেলার ঐতিহাসিক ও প্রাকৃতিক দৃশ্যপট"
       },
       "credit": "Kazi Asadullah Al Emran (Wikimedia Commons)",
       "license": "cc-by-sa",
@@ -42,431 +34,1125 @@
       "height": 720,
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Floating_markets_in_Barisal.jpg"
     },
-    "bestMonths": [7, 8, 9, 11, 12, 1],
+    "bestMonths": [7, 8, 9, 11, 12, 1, 2],
     "nearbyDistrictSlugs": ["barishal", "jhalokathi", "bagerhat", "barguna"],
-    "updatedAt": "2026-12-15",
-    "searchAliases": ["pirojpur", "পিরোজপুর", "kuriana", "swarupkathi"]
+    "updatedAt": "2026-12-27",
+    "searchAliases": ["pirojpur", "পিরোজপুর", "kuriana", "swarupkathi"],
+    "introStory": {
+      "en": "Crisscrossed by shimmering Kacha, Sandhya, and Kaliganga rivers, Pirojpur is famed nationwide for Swarupkathi (Nesarabad)'s monsoon Atghar-Kuriana floating guava canals — where farmers paddle painted timber boats brimming with emerald guavas alongside centuries-old terracotta towers at Rayerkathi Rajbari.",
+      "bn": "সন্ধ্যা ও কচা নদীর তীরে অবস্থিত পিরোজপুর—বর্ষায় স্বরূপকাঠি-কুড়িয়ানার ভাসমান পেয়ারার হাট, ১৭শ শতকের রায়েরকাঠি জমিদার বাড়ির পঞ্চরত্ন শিবমন্দির এবং নান্দনিক বেকুটিয়া সেতুর জন্য দেশজুড়ে সুপরিচিত।"
+    },
+    "climateSummary": {
+      "en": "Jul–Sep monsoon floods Atghar-Kuriana orchard canals in vivid emerald activity; Nov–Feb ideal for Rayerkathi ruins & cruises.",
+      "bn": "জুলাই–সেপ্টেম্বর ভাসমান পেয়ারার ভরা মৌসুম; নভেম্বর–ফেব্রুয়ারিতে রায়েরকাঠি রাজবাড়ি ভ্রমণ আরামদায়ক।"
+    },
+    "upazilas": [
+      {
+        "en": "Pirojpur Sadar",
+        "bn": "Pirojpur Sadar"
+      },
+      {
+        "en": "Nesarabad (Swarupkathi/Kuriana)",
+        "bn": "Nesarabad (Swarupkathi/Kuriana)"
+      },
+      {
+        "en": "Nazirpur",
+        "bn": "Nazirpur"
+      },
+      {
+        "en": "Kawkhali",
+        "bn": "Kawkhali"
+      },
+      {
+        "en": "Bhandaria",
+        "bn": "Bhandaria"
+      },
+      {
+        "en": "Mathbaria",
+        "bn": "Mathbaria"
+      },
+      {
+        "en": "Indurkani",
+        "bn": "Indurkani"
+      }
+    ],
+    "localTransportGuide": {
+      "en": "From Barishal Nathullabad or Hularhat Launch Terminal, easy-bikes/buses reach Swarupkathi (Nesarabad) Bazar in 40 min -> rent a wooden rowing/engine dinghy at Atghar or Kuriana Ghat (BDT 700–1,000 for 3 hrs) directly into guava orchards. Rayerkathi Rajbari sits 15 min north of Pirojpur Sadar.",
+      "bn": "পিরোজপুর বা বরিশাল থেকে স্বরূপকাঠি-কুড়িয়ানায় গিয়ে ট্রলার বা ডিঙি নৌকা (৭০০–১,০০০ টাকা) ভাড়া করে ভাসমান পেয়ারা বাগান ঘোরা যায়; রায়েরকাঠি রাজবাড়ি সদর থেকে মাত্র ১৫ মিনিট উত্তরে।"
+    },
+    "dailyBudgetBdt": {
+      "budget": {
+        "min": 980,
+        "max": 1400
+      },
+      "mid": {
+        "min": 2400,
+        "max": 3900
+      },
+      "luxury": {
+        "min": 4675,
+        "max": 8800
+      }
+    },
+    "emergencyContacts": {
+      "touristPolice": "01320-165999 / 999",
+      "districtHospital": "Pirojpur District Sadar Hospital (0461-62411)",
+      "fireService": "16163 / 999"
+    },
+    "foreignVisitorInfo": {
+      "permitRequired": false,
+      "atmAndCashNote": {
+        "en": "ATMs operate in Pirojpur Sadar; carry BDT cash for local rickshaws, boats, and village eateries.",
+        "bn": "পিরোজপুর সদরে এটিএম সুবিধা রয়েছে; স্থানীয় রিকশা, নৌকা ও বাজারের জন্য নগদ টাকা রাখুন।"
+      },
+      "networkCoverage": {
+        "en": "Reliable 4G mobile coverage across Pirojpur Sadar and main tourist highways.",
+        "bn": "পিরোজপুর সদর ও প্রধান সড়কে ভালো ৪জি নেটওয়ার্ক পাওয়া যায়।"
+      },
+      "etiquetteAndSafety": {
+        "en": "Hularhat Launch Ghat welcomes classic overnight Sadarghat launches straight from Dhaka; bring waterproof bags for morning July–Aug canoe excursions.",
+        "bn": "ঢাকা সদরঘাট থেকে সরাসরি হুলারহাট লঞ্চবন্দরে রাতের লঞ্চ আসে; বর্ষায় পেয়ারা বাগানে ক্যামেরার ওয়াটারপ্রুফ কভার সঙ্গে রাখুন।"
+      },
+      "touristPoliceContact": "01320-165999 / 999"
+    },
+    "directoryTags": ["river-cruise", "nature", "heritage", "food", "day-trip"]
   },
   "places": [
     {
-      "slug": "atghar-kuriana-floating-market",
+      "slug": "atghar-kuriana-floating-guava-market",
       "districtSlug": "pirojpur",
       "name": {
-        "en": "Atghar-Kuriana Floating Market & Chhayanir",
-        "bn": "আটঘর-কুড়িয়ানা ভাসমান বাজার ও পেয়ারা বাগান"
+        "en": "Atghar-Kuriana Floating Guava Canals (Swarupkathi)",
+        "bn": "আটঘর-কুড়িয়ানা ভাসমান পেয়ারা বাজার (স্বরূপকাঠি)"
       },
       "category": "nature",
       "coordinates": {
-        "lat": 22.5841,
-        "lng": 89.972
+        "lat": 22.7428,
+        "lng": 90.1552
+      },
+      "upazila": {
+        "en": "Nesarabad (Swarupkathi)",
+        "bn": "Nesarabad (Swarupkathi)"
+      },
+      "howToReachFromSadar": {
+        "en": "50 min northeast from Pirojpur Sadar (or 45 min south from Barishal) to Kuriana Bazar -> step directly onto waiting canal dinghies.",
+        "bn": "পিরোজপুর বা বরিশাল থেকে নেছারাবাদ-কুড়িয়ানা বাজারে নেমেই সরাসরি খালের নৌকায় উঠতে পারবেন।"
+      },
+      "recommendedDurationMin": {
+        "min": 150,
+        "max": 240
       },
       "story": {
-        "en": "Emerald canal network in Swarupkathi where farmers paddle wooden boats loaded with guavas, saplings, and vegetables.",
-        "bn": "স্বরূপকাঠির আটঘর-কুড়িয়ানা খালে পেয়ারা ও চারা গাছের ঐতিহ্যবাহী ভাসমান নৌ-বাজার।"
+        "en": "Centuries-old network of orchard canals around Kuriana, Adamkathi, and Atghar where hundreds of farmers trade fresh green guavas boat-to-boat from 07:00 AM.",
+        "bn": "কুড়িয়ানা ও আটঘরের খালের জলে ভোরবেলা থেকেই শত শত নৌকায় সদ্য তোলা পেয়ারার ভাসমান হাট ও বাগান ভ্রমণ।"
       },
       "openingHours": {
-        "en": "06:30–12:00",
-        "bn": "সকাল ৬:৩০–দুপুর ১২:০০"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
-      "bestMonths": [7, 8, 9, 11, 12, 1],
+      "bestMonths": [7, 8, 9, 11, 12, 1, 2],
       "unescoFlag": false,
       "media": [
         {
-          "url": "/images/photos/pirojpur-hero.webp",
+          "url": "/images/photos/barishal-amra-guava-snacks.webp",
           "alt": {
-            "en": "Atghar-Kuriana Floating Market & Chhayanir",
-            "bn": "আটঘর-কুড়িয়ানা ভাসমান বাজার ও পেয়ারা বাগান"
+            "en": "Atghar-Kuriana Floating Guava Canals (Swarupkathi)",
+            "bn": "আটঘর-কুড়িয়ানা ভাসমান পেয়ারা বাজার (স্বরূপকাঠি)"
           },
-          "credit": "Kazi Asadullah Al Emran (Wikimedia Commons)",
+          "credit": "Lonely Explorer (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Floating_markets_in_Barisal.jpg",
-          "width": 1280,
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bhimruli_Floating_Guava_Market,_Jhalokathi_(2).jpg",
+          "width": 960,
           "height": 720
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "pirojpur",
-        "atghar kuriana floating market",
-        "atghar-kuriana floating market & chhayanir",
-        "আটঘর-কুড়িয়ানা ভাসমান বাজার ও পেয়ারা বাগান"
+        "atghar kuriana floating guava market",
+        "atghar-kuriana floating guava canals (swarupkathi)",
+        "আটঘর-কুড়িয়ানা ভাসমান পেয়ারা বাজার (স্বরূপকাঠি)"
       ]
     },
     {
-      "slug": "momin-mosque-rayerkathi",
+      "slug": "rayerkathi-rajbari-pancharatna",
       "districtSlug": "pirojpur",
       "name": {
-        "en": "Momin Mosque (All-Wood) & Rayerkathi Rajbari",
-        "bn": "কাঠের তৈরি মমিন মসজিদ ও রায়েরকাঠি রাজবাড়ি"
+        "en": "Rayerkathi Rajbari & 17th-c Shiva Temples",
+        "bn": "রায়েরকাঠি জমিদার বাড়ি ও পঞ্চরত্ন শিবমন্দির"
       },
       "category": "heritage",
       "coordinates": {
-        "lat": 22.5981,
-        "lng": 89.986
+        "lat": 22.6105,
+        "lng": 89.9742
+      },
+      "upazila": {
+        "en": "Pirojpur Sadar",
+        "bn": "Pirojpur Sadar"
+      },
+      "howToReachFromSadar": {
+        "en": "15 min north by battery auto from Pirojpur Town / C&B Stand.",
+        "bn": "পিরোজপুর শহর থেকে উত্তরে অটোরিকশায় ১৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 100
       },
       "story": {
-        "en": "1913 mosque in Mathbaria constructed entirely of carved Burma teak without a single iron nail, alongside 17th-century Rayerkathi temples.",
-        "bn": "মঠবাড়িয়ায় লোহার পেরেক ছাড়াই সেগুন কাঠে নির্মিত ১৯১৩ সালের মমিন মসজিদ ও রায়েরকাঠি রাজবাড়ি।"
+        "en": "1658-founded estate of Raja Rudra Narayan Ray boasting multi-pinnacled Pancharatna brick spires, 40-ft monolithic stone Shivlinga, and mossy palace ruins.",
+        "bn": "১৬৫৮ সালে প্রতিষ্ঠিত রাজা রুদ্রনারায়ণ রায়ের প্রাসাদ, সুউচ্চ পঞ্চরত্ন মঠ ও বিশাল কষ্টিপাথরের শিবলিঙ্গ।"
       },
       "openingHours": {
-        "en": "08:00–17:00",
-        "bn": "সকাল ৮:০০–বিকাল ৫:০০"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
-      "bestMonths": [7, 8, 9, 11, 12, 1],
+      "bestMonths": [7, 8, 9, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/jor-bangla-pabna.webp",
+          "alt": {
+            "en": "Rayerkathi Rajbari & 17th-c Shiva Temples",
+            "bn": "রায়েরকাঠি জমিদার বাড়ি ও পঞ্চরত্ন শিবমন্দির"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "pirojpur",
+        "rayerkathi rajbari pancharatna",
+        "rayerkathi rajbari & 17th-c shiva temples",
+        "রায়েরকাঠি জমিদার বাড়ি ও পঞ্চরত্ন শিবমন্দির"
+      ]
+    },
+    {
+      "slug": "bekutia-kacha-bridge-and-dc-park",
+      "districtSlug": "pirojpur",
+      "name": {
+        "en": "Bangamata Bekutia Bridge & Kacha Riverfront Park",
+        "bn": "বেকুটিয়া ব্রিজ ও কচা নদীতীর ডিসি পার্ক"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 22.5812,
+        "lng": 90.0252
+      },
+      "upazila": {
+        "en": "Pirojpur Sadar / Kawkhali",
+        "bn": "Pirojpur Sadar / Kawkhali"
+      },
+      "howToReachFromSadar": {
+        "en": "10 min east from Pirojpur Bypass along Kacha River crossing.",
+        "bn": "শহর থেকে পূর্বে কচা নদীর পাড়ে মাত্র ১০ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 110
+      },
+      "story": {
+        "en": "Soaring curved concrete box-girder bridge spanning the wide Kacha channel alongside Pirojpur's riverside walking park and Hularhat port.",
+        "bn": "কচা নদীর ওপর নান্দনিক বেকুটিয়া সেতু ও নদীপাড়ের সবুজ বিনোদন উদ্যান।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [7, 8, 9, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/rupsha-riverfront-bridge.webp",
+          "alt": {
+            "en": "Bangamata Bekutia Bridge & Kacha Riverfront Park",
+            "bn": "বেকুটিয়া ব্রিজ ও কচা নদীতীর ডিসি পার্ক"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "pirojpur",
+        "bekutia kacha bridge and dc park",
+        "bangamata bekutia bridge & kacha riverfront park",
+        "বেকুটিয়া ব্রিজ ও কচা নদীতীর ডিসি পার্ক"
+      ]
+    },
+    {
+      "slug": "hularhat-launch-terminal-and-kaliganga",
+      "districtSlug": "pirojpur",
+      "name": {
+        "en": "Hularhat River Port & Nazirpur Floating Agro Beds",
+        "bn": "হুলারহাট নদীবন্দর ও নাজিরপুরের ভাসমান সবজি ধাপ"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 22.5922,
+        "lng": 90.0052
+      },
+      "upazila": {
+        "en": "Sadar / Nazirpur",
+        "bn": "Sadar / Nazirpur"
+      },
+      "howToReachFromSadar": {
+        "en": "Hularhat sits 10 min from Pirojpur; Nazirpur Gaokhali floating water-hyacinth gardens sit 30 min north.",
+        "bn": "হুলারহাট বন্দর শহরের পাশে; নাজিরপুরের বিশ্বখ্যাত ভাসমান সবজি ধাপ উত্তরে ৩০ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 75,
+        "max": 130
+      },
+      "story": {
+        "en": "UNESCO/FAO-recognized GIAHS traditional floating hydroponic agriculture across Nazirpur canals alongside historic Hularhat steamer port.",
+        "bn": "জাতিসংঘের এফএও (FAO) স্বীকৃত নাজিরপুরের ঐতিহ্যবাহী 'ভাসমান ধাপ' কৃষি পদ্ধতি ও হুলারহাট নদীবন্দর।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [7, 8, 9, 11, 12, 1, 2],
       "unescoFlag": false,
       "media": [
         {
           "url": "/images/photos/pirojpur-hero.webp",
           "alt": {
-            "en": "Momin Mosque (All-Wood) & Rayerkathi Rajbari",
-            "bn": "কাঠের তৈরি মমিন মসজিদ ও রায়েরকাঠি রাজবাড়ি"
+            "en": "Hularhat River Port & Nazirpur Floating Agro Beds",
+            "bn": "হুলারহাট নদীবন্দর ও নাজিরপুরের ভাসমান সবজি ধাপ"
           },
-          "credit": "Kazi Asadullah Al Emran (Wikimedia Commons)",
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Floating_markets_in_Barisal.jpg",
-          "width": 1280,
-          "height": 720
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "pirojpur",
-        "momin mosque rayerkathi",
-        "momin mosque (all-wood) & rayerkathi rajbari",
-        "কাঠের তৈরি মমিন মসজিদ ও রায়েরকাঠি রাজবাড়ি"
+        "hularhat launch terminal and kaliganga",
+        "hularhat river port & nazirpur floating agro beds",
+        "হুলারহাট নদীবন্দর ও নাজিরপুরের ভাসমান সবজি ধাপ"
+      ]
+    },
+    {
+      "slug": "sreeramkathi-timber-and-swarupkathi",
+      "districtSlug": "pirojpur",
+      "name": {
+        "en": "Swarupkathi River Timber Mills & Boatbuilding Yards",
+        "bn": "স্বরূপকাঠি সন্ধ্যা নদীর নৌকা-কাঠ হাট"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 22.7495,
+        "lng": 90.1052
+      },
+      "upazila": {
+        "en": "Nesarabad",
+        "bn": "Nesarabad"
+      },
+      "howToReachFromSadar": {
+        "en": "Evening stroll right along Nesarabad Sandhya riverbank next to the wooden boat bazaar.",
+        "bn": "নেছারাবাদ সন্ধ্যা নদীর ঘাট সংলগ্ন কাঠ ও নৌকা তৈরির প্রাচীন হাট।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 90
+      },
+      "story": {
+        "en": "Historic waterfront boatbuilding yards where handcrafted sundari & rainwater wooden dinghies launching into Barishal–Pirojpur canals are built.",
+        "bn": "সন্ধ্যা নদীর পাড়ে শতবর্ষী কাঠ ব্যবসা ও ভাসমান হাটের চিরচেনা ডিঙি নৌকা তৈরির কারখানা।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [7, 8, 9, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/pirojpur-hero.webp",
+          "alt": {
+            "en": "Swarupkathi River Timber Mills & Boatbuilding Yards",
+            "bn": "স্বরূপকাঠি সন্ধ্যা নদীর নৌকা-কাঠ হাট"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "pirojpur",
+        "sreeramkathi timber and swarupkathi",
+        "swarupkathi river timber mills & boatbuilding yards",
+        "স্বরূপকাঠি সন্ধ্যা নদীর নৌকা-কাঠ হাট"
       ]
     }
   ],
   "foods": [
     {
-      "slug": "pirojpur-coconut-pitha-hilsa",
+      "slug": "kuriana-guava-amra-salt-chilli",
       "districtSlug": "pirojpur",
       "name": {
-        "en": "Swarupkathi Guava & Sandhya River Hilsa",
-        "bn": "স্বরূপকাঠির পেয়ারা ও সন্ধ্যা নদীর ইলিশ"
+        "en": "Kuriana Boat-Fresh Guava & Green Amra",
+        "bn": "কুড়িয়ানার তাজা পেয়ারা ও আমড়া"
       },
       "description": {
-        "en": "Orchard-fresh guavas, coconut pitha, and silver hilsa from the Sandhya and Kacha rivers.",
-        "bn": "স্বরূপকাঠির পেয়ারা, নারিকেলের পিঠা ও সন্ধ্যা নদীর তাজা ইলিশ।"
+        "en": "Sweet pink-fleshed Mukundapuri & Kazi guavas eaten straight off canal canoes beside crunchy pickled hog plums.",
+        "bn": "বাগান থেকে সদ্য পাড়া মিষ্টি কুড়িয়ানা পেয়ারা এবং কাসুন্দি-মরিচে মাখা টাটকা আমড়া।"
       },
       "priceRangeBdt": {
-        "min": 150,
-        "max": 450
+        "min": 40,
+        "max": 140
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Pirojpur Heritage Kitchen",
-            "bn": "পিরোজপুর ঐতিহ্যবাহী খাবার"
+            "en": "Kuriana / Atghar Boat Canals",
+            "bn": "কুড়িয়ানা ভাসমান বাজার"
           },
           "area": {
-            "en": "Nesarabad & Pirojpur Sadar",
-            "bn": "নেছারাবাদ ও পিরোজপুর সদর"
+            "en": "Kuriana",
+            "bn": "কুড়িয়ানা"
           }
         }
       ],
       "media": {
         "url": "/images/photos/barishal-amra-guava-snacks.webp",
         "alt": {
-          "en": "Swarupkathi Guava & Sandhya River Hilsa",
-          "bn": "স্বরূপকাঠির পেয়ারা ও সন্ধ্যা নদীর ইলিশ"
+          "en": "Kuriana Boat-Fresh Guava & Green Amra",
+          "bn": "কুড়িয়ানার তাজা পেয়ারা ও আমড়া"
         },
-        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "credit": "Lonely Explorer (Wikimedia Commons)",
         "license": "cc-by-sa",
-        "sourceUrl": "https://commons.wikimedia.org/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bhimruli_Floating_Guava_Market,_Jhalokathi_(2).jpg",
         "width": 960,
         "height": 720
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "pirojpur",
-        "pirojpur coconut pitha hilsa",
-        "swarupkathi guava & sandhya river hilsa",
-        "স্বরূপকাঠির পেয়ারা ও সন্ধ্যা নদীর ইলিশ"
+        "kuriana guava amra salt chilli",
+        "kuriana boat-fresh guava & green amra",
+        "কুড়িয়ানার তাজা পেয়ারা ও আমড়া"
       ]
     },
     {
-      "slug": "pirojpur-signature-specialty",
+      "slug": "pirojpur-kacha-ilish-koral",
       "districtSlug": "pirojpur",
       "name": {
-        "en": "Coconut Pitha & Estuary Crab Bhuna",
-        "bn": "নারিকেলের দুধ-পিঠা ও কাঁকড়া ভুনা"
+        "en": "Kacha-Kaliganga Fresh Ilish & Pabda Curry",
+        "bn": "কচা ও কালীগঙ্গা নদীর টাটকা ইলিশ-পাবদা"
       },
       "description": {
-        "en": "Steamed coconut-filled pitha soaked in sweet date milk alongside spiced coastal crab bhuna.",
-        "bn": "রসে ভেজানো নারিকেলের পিঠা ও উপকূলীয় মসলাদার কাঁকড়া ভুনা।"
+        "en": "Tender freshwater-estuary ilish and river pangas cooked with green banana and aromatic local coriander.",
+        "bn": "কচা নদীর সুস্বাদু ইলিশ ভুনা ও তাজা চিংড়ি-মাছ ভাত।"
       },
       "priceRangeBdt": {
-        "min": 180,
-        "max": 480
+        "min": 240,
+        "max": 520
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Pirojpur Central Bazaar & Heritage Hotels",
-            "bn": "পিরোজপুর কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+            "en": "Kuriana Floating / Sadar C&B Hotels",
+            "bn": "সদর ও কুড়িয়ানা রেস্তোরাঁ"
           },
           "area": {
-            "en": "Pirojpur Sadar",
-            "bn": "পিরোজপুর সদর"
+            "en": "Sadar / Kuriana",
+            "bn": "সদর"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/bangladesh-hilsa-ilish.webp",
+        "alt": {
+          "en": "Kacha-Kaliganga Fresh Ilish & Pabda Curry",
+          "bn": "কচা ও কালীগঙ্গা নদীর টাটকা ইলিশ-পাবদা"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "pirojpur",
+        "pirojpur kacha ilish koral",
+        "kacha-kaliganga fresh ilish & pabda curry",
+        "কচা ও কালীগঙ্গা নদীর টাটকা ইলিশ-পাবদা"
+      ]
+    },
+    {
+      "slug": "pirojpur-chhenar-payesh-malai",
+      "districtSlug": "pirojpur",
+      "name": {
+        "en": "Pirojpur Chhanar Mistanna & Coconut Naru",
+        "bn": "পিরোজপুরের নারকেল নাড়ু ও ছানার মিষ্টি"
+      },
+      "description": {
+        "en": "Golden grated-coconut jaggery sweets and fresh sweet curd celebrating Pirojpur's coconut-grove coastline.",
+        "bn": "নারকেল ও খেজুর গুড়ের ঐতিহ্যবাহী নাড়ু, সন্দেশ ও দই।"
+      },
+      "priceRangeBdt": {
+        "min": 90,
+        "max": 240
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Hularhat / C&B Mor Sweet Shops",
+            "bn": "সিঅ্যান্ডবি মোড় মিষ্টান্ন ঘর"
+          },
+          "area": {
+            "en": "Sadar",
+            "bn": "সদর"
           }
         }
       ],
       "media": {
         "url": "/images/photos/coconut-pitha-bagerhat.webp",
         "alt": {
-          "en": "Coconut Pitha & Estuary Crab Bhuna",
-          "bn": "নারিকেলের দুধ-পিঠা ও কাঁকড়া ভুনা"
+          "en": "Pirojpur Chhanar Mistanna & Coconut Naru",
+          "bn": "পিরোজপুরের নারকেল নাড়ু ও ছানার মিষ্টি"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-26",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "pirojpur",
-        "coconut pitha & estuary crab bhuna",
-        "নারিকেলের দুধ-পিঠা ও কাঁকড়া ভুনা"
+        "pirojpur chhenar payesh malai",
+        "pirojpur chhanar mistanna & coconut naru",
+        "পিরোজপুরের নারকেল নাড়ু ও ছানার মিষ্টি"
       ]
     }
   ],
   "products": [],
   "routes": [
     {
-      "id": "dhaka-pirojpur-bus",
+      "id": "dhaka-pirojpur-bus-1",
       "districtSlug": "pirojpur",
       "origin": "dhaka",
       "summaryMode": "bus",
       "easiestBadge": true,
       "totalDistanceKm": 205,
       "totalDurationMin": {
-        "min": 230,
-        "max": 311
+        "min": 240,
+        "max": 276
       },
       "totalFareBdt": {
-        "min": 550,
-        "max": 900
+        "min": 600,
+        "max": 1150
       },
-      "tips": {
-        "en": "Direct Padma Bridge coaches reach Pirojpur in ~4.5 hours; launches serve Hularhat overnight.",
-        "bn": "পদ্মা সেতু দিয়ে সাড়ে ৪ ঘণ্টায় বাসে অথবা সদরঘাট থেকে লঞ্চে হুলারহাট যাওয়া যায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Non-AC Coach (Falguni / Sakura / Golden Line via Padma & Bekutia)",
+            "bn": "নন-এসি কোচ (পদ্মা-বেকুটিয়া হয়ে)"
+          },
+          "fareBdt": {
+            "min": 620,
+            "max": 620
+          }
+        },
+        {
+          "className": {
+            "en": "AC Coach (Sakura / Falguni / Welcome)",
+            "bn": "এসি কোচ"
+          },
+          "fareBdt": {
+            "min": 1100,
+            "max": 1100
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "06:00–23:30 frequent coaches from Gabtoli & Sayedabad via Padma Bridge & Bekutia Bridge straight to Pirojpur (4 hrs) — or Swarupkathi coaches via Barishal",
+        "bn": "সায়দাবাদ-গাবতলী থেকে পদ্মা ও বেকুটিয়া সেতু হয়ে মাত্র ৪ ঘণ্টায় পিরোজপুর ও স্বরূপকাঠি"
       },
+      "localLastMile": {
+        "en": "Drop at C&B Mor -> auto 15 min to Rayerkathi or 45 min east to Kuriana Floating Market",
+        "bn": "সিঅ্যান্ডবি মোড় থেকে রায়েরকাঠি ১৫ মিনিট এবং কুড়িয়ানা ৪৫ মিনিট"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "bus",
           "fromHub": {
-            "en": "Sayedabad / Sadarghat, Dhaka",
-            "bn": "সায়েদাবাদ / সদরঘাট, ঢাকা"
+            "en": "Dhaka (Sayedabad/Gabtoli)",
+            "bn": "ঢাকা (সায়দাবাদ)"
           },
           "toHub": {
-            "en": "Pirojpur Sadar",
-            "bn": "পিরোজপুর সদর"
+            "en": "Pirojpur (C&B / Swarupkathi)",
+            "bn": "পিরোজপুর / স্বরূপকাঠি"
           },
-          "operators": [],
+          "operators": ["Falguni Paribahan", "Sakura Paribahan", "Golden Line", "Imad Paribahan"],
           "durationMin": {
-            "min": 230,
-            "max": 311
+            "min": 240,
+            "max": 276
           },
           "fareBdt": {
-            "min": 550,
-            "max": 900
-          },
-          "note": {
-            "en": "Direct Padma Bridge coaches reach Pirojpur in ~4.5 hours; launches serve Hularhat overnight.",
-            "bn": "পদ্মা সেতু দিয়ে সাড়ে ৪ ঘণ্টায় বাসে অথবা সদরঘাট থেকে লঞ্চে হুলারহাট যাওয়া যায়।"
+            "min": 600,
+            "max": 1150
           }
         }
       ],
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["pirojpur", "dhaka", "bus", "dhaka to pirojpur"]
     },
     {
-      "id": "dhaka-pirojpur-train-alt",
+      "id": "dhaka-pirojpur-launch-2",
       "districtSlug": "pirojpur",
       "origin": "dhaka",
-      "summaryMode": "train",
+      "summaryMode": "launch",
       "easiestBadge": false,
-      "totalDistanceKm": 205,
+      "totalDistanceKm": 235,
       "totalDurationMin": {
-        "min": 221,
-        "max": 295
+        "min": 600,
+        "max": 690
       },
       "totalFareBdt": {
-        "min": 287,
-        "max": 923
+        "min": 350,
+        "max": 2600
       },
-      "tips": {
-        "en": "Intercity rail services connect Kamalapur/Airport stations toward the Pirojpur corridor; verify seat availability on eticket.railway.gov.bd.",
-        "bn": "কমলাপুর ও বিমানবন্দর স্টেশন থেকে এই রুটে আন্তঃনগর ট্রেন চলাচল করে; ভ্রমণের আগে বাংলাদেশ রেলওয়ে ই-টিকিটে আসন যাচাই করুন।"
-      },
-      "legs": [
+      "fareClasses": [
         {
-          "mode": "train",
-          "fromHub": {
-            "en": "Kamalapur Railway Station, Dhaka",
-            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
-          },
-          "toHub": {
-            "en": "Pirojpur Railway Corridor",
-            "bn": "পিরোজপুর রেলওয়ে করিডোর"
-          },
-          "operators": [],
-          "durationMin": {
-            "min": 221,
-            "max": 295
+          "className": {
+            "en": "Deck Class (Sadarghat -> Hularhat / Bhandaria / Swarupkathi)",
+            "bn": "ডেক শ্রেণি"
           },
           "fareBdt": {
-            "min": 287,
-            "max": 923
+            "min": 350,
+            "max": 350
+          }
+        },
+        {
+          "className": {
+            "en": "Single Cabin (MV Rajhansa / Manik / Agrajatra)",
+            "bn": "সিঙ্গেল কেবিন"
           },
-          "note": {
-            "en": "Comfortable rail option; take a local CNG from the nearest junction station if required.",
-            "bn": "আরামদায়ক রেল রুট; প্রয়োজনে নিকটবর্তী জংশন স্টেশন থেকে সিএনজিতে সদরে যাওয়া যায়।"
+          "fareBdt": {
+            "min": 1300,
+            "max": 1300
           }
         }
       ],
-      "lastVerified": "2026-12-26",
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["pirojpur", "dhaka", "train", "dhaka to pirojpur"]
+      "departureWindow": {
+        "en": "18:00–19:30 evening overnight launches from Sadarghat to Hularhat (Pirojpur) & Swarupkathi (Nesarabad)",
+        "bn": "সদরঘাট থেকে সন্ধ্যা ৬–৭:৩০ সরাসরি হুলারহাট ও স্বরূপকাঠি লঞ্চঘাট"
+      },
+      "localLastMile": {
+        "en": "Swarupkathi Ghat stands minutes away from Atghar-Kuriana canals",
+        "bn": "স্বরূপকাঠি ঘাট থেকে আটঘর-কুড়িয়ানা খাল খুব কাছেই"
+      },
+      "bookingLinks": [],
+      "legs": [
+        {
+          "mode": "launch",
+          "fromHub": {
+            "en": "Dhaka Sadarghat",
+            "bn": "ঢাকা সদরঘাট"
+          },
+          "toHub": {
+            "en": "Hularhat / Swarupkathi Ghat",
+            "bn": "হুলারহাট / স্বরূপকাঠি ঘাট"
+          },
+          "operators": ["MV Rajhansa", "MV Manik", "BIWTC Steamer Route"],
+          "durationMin": {
+            "min": 600,
+            "max": 690
+          },
+          "fareBdt": {
+            "min": 350,
+            "max": 2600
+          }
+        }
+      ],
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["pirojpur", "dhaka", "launch", "dhaka to pirojpur"]
     }
   ],
   "stays": [
     {
-      "id": "stay-pirojpur-primary",
+      "id": "stay-pirojpur-1",
       "districtSlug": "pirojpur",
       "name": {
-        "en": "Hotel Relax / Parjatan Guest House",
-        "bn": "হোটেল রিল্যাক্স, পিরোজপুর"
+        "en": "Hotel Rose Garden & Apyayon Residential",
+        "bn": "হোটেল রোজ গার্ডেন ও আপ্যায়ন"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Pirojpur Sadar",
+        "bn": "পিরোজপুর সদর"
+      },
+      "address": {
+        "en": "Sadar Hospital–Town Hall Rd, Pirojpur",
+        "bn": "সদর রোড, পিরোজপুর"
+      },
+      "amenities": ["ac", "wifi", "restaurant"],
+      "priceBandBdt": {
+        "min": 1500,
+        "max": 3200
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "pirojpur",
+        "hotel rose garden & apyayon residential",
+        "হোটেল রোজ গার্ডেন ও আপ্যায়ন"
+      ]
+    },
+    {
+      "id": "stay-pirojpur-2",
+      "districtSlug": "pirojpur",
+      "name": {
+        "en": "Nesarabad / Kuriana Boatman Stays & Budget Inns",
+        "bn": "স্বরূপকাঠি ও সদর আবাসিক"
       },
       "tier": "budget",
       "area": {
-        "en": "Hospital Road, Pirojpur",
-        "bn": "হাসপাতাল রোড, পিরোজপুর"
+        "en": "Swarupkathi / Sadar",
+        "bn": "স্বরূপকাঠি"
       },
+      "address": {
+        "en": "Nesarabad Main Road, Pirojpur",
+        "bn": "নেছারাবাদ, পিরোজপুর"
+      },
+      "amenities": ["ac", "wifi"],
       "priceBandBdt": {
-        "min": 1000,
-        "max": 2800
+        "min": 850,
+        "max": 1900
       },
       "isSponsored": false,
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["pirojpur", "hotel relax / parjatan guest house"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "pirojpur",
+        "nesarabad / kuriana boatman stays & budget inns",
+        "স্বরূপকাঠি ও সদর আবাসিক"
+      ]
+    },
+    {
+      "id": "stay-pirojpur-3",
+      "districtSlug": "pirojpur",
+      "name": {
+        "en": "Pirojpur Circuit House",
+        "bn": "পিরোজপুর সার্কিট হাউস"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Collectorate",
+        "bn": "কালেক্টরেট"
+      },
+      "address": {
+        "en": "Circuit House Road, Pirojpur",
+        "bn": "সার্কিট হাউস রোড"
+      },
+      "amenities": ["ac", "garden", "security"],
+      "priceBandBdt": {
+        "min": 1800,
+        "max": 3500
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["pirojpur", "pirojpur circuit house", "পিরোজপুর সার্কিট হাউস"]
     }
   ],
   "traditions": [
     {
-      "slug": "pirojpur-living-tradition",
+      "slug": "pirojpur-tradition-1",
       "districtSlug": "pirojpur",
       "name": {
-        "en": "Swarupkathi Floating Sapling Nursery",
-        "bn": "স্বরূপকাঠির ভাসমান চারা গাছের বাজার"
+        "en": "Atghar-Kuriana Boat-to-Boat Guava Commerce",
+        "bn": "আটঘর-কুড়িয়ানার শতবর্ষী নৌ-বাজার ঐতিহ্য"
       },
       "description": {
-        "en": "Generational canal-bed nurseries supplying millions of fruit and timber saplings nationwide.",
-        "bn": "আটঘর-কুড়িয়ানার শতবর্ষী ভাসমান নার্সারি ও নৌকা তৈরির ঐতিহ্য।"
+        "en": "Narrow water channels weave beneath orchard shade where wooden dinghies serve simultaneously as tractors, trucks, and market stalls.",
+        "bn": "বাগান থেকে সরাসরি ছোট ডিঙি নৌকায় তুলে এনে খালের জলে বেচাকেনার অনন্য জলজীবন।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "pirojpur",
-        "swarupkathi floating sapling nursery",
-        "স্বরূপকাঠির ভাসমান চারা গাছের বাজার"
+        "atghar-kuriana boat-to-boat guava commerce",
+        "আটঘর-কুড়িয়ানার শতবর্ষী নৌ-বাজার ঐতিহ্য"
+      ]
+    },
+    {
+      "slug": "pirojpur-tradition-2",
+      "districtSlug": "pirojpur",
+      "name": {
+        "en": "FAO-Listed Floating Hydroponic Beds (Bhasoman Chash)",
+        "bn": "নাজিরপুরের বিশ্ব ঐতিহ্য 'ভাসমান ধাপ' কৃষি"
+      },
+      "description": {
+        "en": "Woven water-hyacinth rafts float smoothly across monsoon wetlands growing vegetables year-round — recognized by FAO GIAHS.",
+        "bn": "কচুরিপানা পচিয়ে তৈরি ভাসমান ধাপে সারা বছর সবজি ও চারা উৎপাদনের বিশ্বস্বীকৃত প্রযুক্তি।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "pirojpur",
+        "fao-listed floating hydroponic beds (bhasoman chash)",
+        "নাজিরপুরের বিশ্ব ঐতিহ্য 'ভাসমান ধাপ' কৃষি"
       ]
     }
   ],
   "stories": [
     {
-      "slug": "pirojpur-short-history",
+      "slug": "pirojpur-story-1",
       "districtSlug": "pirojpur",
       "title": {
-        "en": "Nail-Free Timber Mosque & Canal Nurseries",
-        "bn": "পেরেকবিহীন কাঠের মসজিদ ও খালপাড়ের নার্সারি"
+        "en": "Inside Bengal's Green Guava Venice",
+        "bn": "সবুজ পেয়ারার ভাসমান রাজ্য কুড়িয়ানা-আটঘর"
       },
       "summary": {
-        "en": "Master carpenters of Mathbaria and floating orchards of Swarupkathi.",
-        "bn": "মঠবাড়িয়ার কাঠশিল্প ও স্বরূপকাঠির ভাসমান বাগান।"
+        "en": "In July dawns, wooden dinghies glide down quiet emerald canals filled chest-high with green guavas.",
+        "bn": "শ্রাবণের ভোরে খালের বুক জুড়ে কেবল সবুজ পেয়ারাভর্তি শত শত ডিঙি নৌকার দৃশ্য।"
       },
       "body": {
-        "en": "Built in 1913 by Momin Uddin Akon using interlocking teak joinery without nails, the Momin Mosque showcases Pirojpur's mastery of timber alongside Swarupkathi's century-old floating boat markets.",
-        "bn": "১৯১৩ সালে লোহার পেরেক ছাড়াই নির্মিত মমিন মসজিদ এবং স্বরূপকাঠির ভাসমান পেয়ারা বাজার পিরোজপুরের অনন্য ঐতিহ্য।"
+        "en": "For generations orchard keepers in Atghar, Kuriana, and Vimruli have hauled sweet pink-and-white guavas solely by paddle boat — drawing photographers every July–August.",
+        "bn": "আষাঢ়–শ্রাবণে শত শত কৃষক ও ক্রেতার মিলনমেলায় পরিণত হয় পিরোজপুর-ঝালকাঠির এই জলপথ।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "pirojpur",
-        "pirojpur history",
-        "nail-free timber mosque & canal nurseries",
-        "পেরেকবিহীন কাঠের মসজিদ ও খালপাড়ের নার্সারি"
+        "history",
+        "inside bengal's green guava venice",
+        "সবুজ পেয়ারার ভাসমান রাজ্য কুড়িয়ানা-আটঘর"
+      ]
+    },
+    {
+      "slug": "pirojpur-story-2",
+      "districtSlug": "pirojpur",
+      "title": {
+        "en": "Floating Farms Recognized by the UN",
+        "bn": "জাতিসংঘ স্বীকৃত নাজিরপুরের ভাসমান সবজি চাষ"
+      },
+      "summary": {
+        "en": "Adapting cleanly to four-month floods using aquatic hyacinth beds.",
+        "bn": "জলাবদ্ধ ভূমিতে কচুরিপানার ভাসমান ধাপে চাষাবাদ পৃথিবীর কাছে জলবায়ু অভিযোজনের মডেল।"
+      },
+      "body": {
+        "en": "Named a Globally Important Agricultural Heritage System (GIAHS), southern Bangladeshi Bhasoman Chash turns flooded wetlands into productive emerald gardens.",
+        "bn": "গ্লোবাল হেরিটেজ হিসেবে স্বীকৃত এই পদ্ধতি দেখার জন্য বিদেশি গবেষকরাও নাজিরপুর আসেন।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "pirojpur",
+        "history",
+        "floating farms recognized by the un",
+        "জাতিসংঘ স্বীকৃত নাজিরপুরের ভাসমান সবজি চাষ"
       ]
     }
   ],
   "events": [
     {
-      "slug": "pirojpur-annual-festival",
+      "slug": "pirojpur-event-1",
       "districtSlug": "pirojpur",
       "name": {
-        "en": "Pirojpur Baishakhi & Winter Folk Fair",
-        "bn": "পিরোজপুর বৈশাখী ও শীতকালীন লোকমেলা"
+        "en": "Monsoon Guava Carnival (July–August)",
+        "bn": "বর্ষার ভাসমান পেয়ারা উৎসব"
       },
       "description": {
-        "en": "Seasonal cultural fair in Pirojpur featuring local artisans, pitha stalls, folk music, and riverside gatherings.",
-        "bn": "পিরোজপুর জেলার ঐতিহ্যবাহী হস্তশিল্প, পিঠা উৎসব ও লোকসংগীতের বার্ষিক মেলা।"
+        "en": "Peak July–September boat excursions into emerald orchard canals across Kuriana & Atghar.",
+        "bn": "জুলাই–আগস্ট জুড়ে কুড়িয়ানা-আটঘর খালের জলে পেয়ারা ভ্রমণ মৌসুম।"
       },
-      "months": [4, 11, 12],
-      "banglaCalendarNote": {
-        "en": "1st Boishakh & Agrahayan",
-        "bn": "১লা বৈশাখ ও অগ্রহায়ণ"
-      },
+      "months": [7, 8, 9],
       "location": {
-        "en": "Pirojpur Sadar Town",
-        "bn": "পিরোজপুর সদর"
+        "en": "Kuriana & Atghar",
+        "bn": "কুড়িয়ানা ও আটঘর"
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["pirojpur", "festival", "mela", "pirojpur"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "pirojpur",
+        "festival",
+        "monsoon guava carnival (july–august)",
+        "বর্ষার ভাসমান পেয়ারা উৎসব"
+      ]
     }
   ],
   "itineraries": [
     {
-      "slug": "pirojpur-weekend-itinerary",
+      "slug": "pirojpur-itinerary-1",
       "districtSlug": "pirojpur",
       "title": {
-        "en": "2-Day Pirojpur Explorer Plan",
-        "bn": "পিরোজপুর ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+        "en": "Swarupkathi Guava Canals & Rayerkathi Heritage 2-Day Loop",
+        "bn": "কুড়িয়ানা ভাসমান পেয়ারা বাজার ও রায়েরকাঠি রাজবাড়ি ভ্রমণ"
       },
       "durationDays": 2,
       "summary": {
-        "en": "A balanced two-day route from Dhaka covering Atghar-Kuriana Floating Market & Chhayanir, signature local dishes, and cultural landmarks.",
-        "bn": "ঢাকা থেকে যাতায়াতসহ আটঘর-কুড়িয়ানা ভাসমান বাজার ও পেয়ারা বাগান, স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+        "en": "Day 1 Launch/Early bus into Kuriana–Atghar boat tour -> Swarupkathi timber ghats; Day 2 Rayerkathi & Bekutia.",
+        "bn": "১ম দিন ভোরে কুড়িয়ানা-আটঘর নৌকা ভ্রমণ ও স্বরূপকাঠি; ২য় দিন রায়েরকাঠি রাজবাড়ি ও বেকুটিয়া সেতু।"
       },
       "days": [
         {
           "dayNumber": 1,
           "title": {
-            "en": "Arrival & Atghar-Kuriana Floating Market & Chhayanir",
-            "bn": "আগমন ও আটঘর-কুড়িয়ানা ভাসমান বাজার ও পেয়ারা বাগান"
+            "en": "Atghar-Kuriana Boats & Timber Yards",
+            "bn": "কুড়িয়ানা ভাসমান বাজার ও স্বরূপকাঠি"
           },
-          "placeSlugs": ["atghar-kuriana-floating-market"],
+          "placeSlugs": [
+            "atghar-kuriana-floating-guava-market",
+            "sreeramkathi-timber-and-swarupkathi"
+          ],
           "summary": {
-            "en": "Arrive from Dhaka, check into your local stay, explore Atghar-Kuriana Floating Market & Chhayanir, and enjoy Swarupkathi Guava & Sandhya River Hilsa for dinner.",
-            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে আটঘর-কুড়িয়ানা ভাসমান বাজার ও পেয়ারা বাগান ঘুরে দেখুন এবং রাতে স্বরূপকাঠির পেয়ারা ও সন্ধ্যা নদীর ইলিশ উপভোগ করুন।"
+            "en": "Atghar-Kuriana Boats & Timber Yards",
+            "bn": "কুড়িয়ানা ভাসমান বাজার ও স্বরূপকাঠি"
           }
         },
         {
           "dayNumber": 2,
           "title": {
-            "en": "Momin Mosque (All-Wood) & Rayerkathi Rajbari & Return to Dhaka",
-            "bn": "কাঠের তৈরি মমিন মসজিদ ও রায়েরকাঠি রাজবাড়ি ও ঢাকায় ফেরা"
+            "en": "Rayerkathi Rajbari & Bekutia Kacha Bank",
+            "bn": "রায়েরকাঠি রাজবাড়ি ও বেকুটিয়া সেতু"
           },
-          "placeSlugs": ["momin-mosque-rayerkathi"],
+          "placeSlugs": [
+            "rayerkathi-rajbari-pancharatna",
+            "bekutia-kacha-bridge-and-dc-park",
+            "hularhat-launch-terminal-and-kaliganga"
+          ],
           "summary": {
-            "en": "Morning visit to Momin Mosque (All-Wood) & Rayerkathi Rajbari, pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
-            "bn": "সকালে কাঠের তৈরি মমিন মসজিদ ও রায়েরকাঠি রাজবাড়ি ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+            "en": "Rayerkathi Rajbari & Bekutia Kacha Bank",
+            "bn": "রায়েরকাঠি রাজবাড়ি ও বেকুটিয়া সেতু"
           }
         }
       ],
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["pirojpur", "itinerary", "2 day plan", "pirojpur"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "pirojpur",
+        "itinerary",
+        "swarupkathi guava canals & rayerkathi heritage 2-day loop",
+        "কুড়িয়ানা ভাসমান পেয়ারা বাজার ও রায়েরকাঠি রাজবাড়ি ভ্রমণ"
+      ]
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest-pirojpur-1",
+      "districtSlug": "pirojpur",
+      "name": {
+        "en": "Atghar-Kuriana Floating Canal Cafe & Platforms",
+        "bn": "কুড়িয়ানা ভাসমান খালের রেস্তোরাঁ"
+      },
+      "type": "local-bazaar",
+      "area": {
+        "en": "Kuriana Guava Canal",
+        "bn": "কুড়িয়ানা খাল"
+      },
+      "address": {
+        "en": "Boat Pier Canal Junction, Kuriana, Nesarabad",
+        "bn": "কুড়িয়ানা, স্বরূপকাঠি"
+      },
+      "signatureDishes": [
+        {
+          "en": "Fresh River Fish, Duck & Bhorta Thali on Stilt Deck",
+          "bn": "মাচাং রেস্তোরাঁয় হাঁস ও নদীর মাছ"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 200,
+        "max": 450
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "pirojpur",
+        "atghar-kuriana floating canal cafe & platforms",
+        "কুড়িয়ানা ভাসমান খালের রেস্তোরাঁ"
+      ]
+    },
+    {
+      "id": "rest-pirojpur-2",
+      "districtSlug": "pirojpur",
+      "name": {
+        "en": "Hotel Apyayon & Rose Garden Dining",
+        "bn": "হোটেল আপ্যায়ন ও রোজ গার্ডেন"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Pirojpur Town (C&B)",
+        "bn": "সিঅ্যান্ডবি মোড়"
+      },
+      "address": {
+        "en": "Town Bazar Main Rd, Pirojpur Sadar",
+        "bn": "পিরোজপুর সদর রোড"
+      },
+      "signatureDishes": [
+        {
+          "en": "Kacha River Ilish, Kacchi & Roast",
+          "bn": "কচা নদীর ইলিশ ও রোস্ট"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 200,
+        "max": 460
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "pirojpur",
+        "hotel apyayon & rose garden dining",
+        "হোটেল আপ্যায়ন ও রোজ গার্ডেন"
+      ]
+    },
+    {
+      "id": "rest-pirojpur-3",
+      "districtSlug": "pirojpur",
+      "name": {
+        "en": "Nesarabad Sandhya View Kitchen",
+        "bn": "সন্ধ্যা রিভারভিউ কিচেন"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Swarupkathi Ghat",
+        "bn": "স্বরূপকাঠি ঘাট"
+      },
+      "address": {
+        "en": "Nesarabad Launch Ghat Rd, Pirojpur",
+        "bn": "স্বরূপকাঠি লঞ্চ ঘাট"
+      },
+      "signatureDishes": [
+        {
+          "en": "Fried Koi, Chingri & Rice Set",
+          "bn": "কই ভাজা ও চিংড়ি ভাত"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 180,
+        "max": 400
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["pirojpur", "nesarabad sandhya view kitchen", "সন্ধ্যা রিভারভিউ কিচেন"]
+    },
+    {
+      "id": "rest-pirojpur-4",
+      "districtSlug": "pirojpur",
+      "name": {
+        "en": "Hularhat Port Fish Kitchen",
+        "bn": "হুলারহাট ঘাট হোটেল"
+      },
+      "type": "local-bazaar",
+      "area": {
+        "en": "Hularhat Port",
+        "bn": "হুলারহাট"
+      },
+      "address": {
+        "en": "Hularhat Launch Terminal, Pirojpur",
+        "bn": "হুলারহাট লঞ্চ টার্মিনাল"
+      },
+      "signatureDishes": [
+        {
+          "en": "Evening Hilsa Fry & Paratha Curry",
+          "bn": "গরম ইলিশ ভাজা ও পরোটা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 180,
+        "max": 420
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["pirojpur", "hularhat port fish kitchen", "হুলারহাট ঘাট হোটেল"]
+    },
+    {
+      "id": "rest-pirojpur-5",
+      "districtSlug": "pirojpur",
+      "name": {
+        "en": "Sadar Ghosh & Adarsha Sweets",
+        "bn": "ঘোষ ও আদর্শ মিষ্টান্ন ভাণ্ডার"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "Town Bazar",
+        "bn": "টাউন বাজার"
+      },
+      "address": {
+        "en": "Pirojpur Town Center Rd",
+        "bn": "টাউন বাজার, পিরোজপুর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Coconut Sandesh, Curd & Kalojam",
+          "bn": "নারকেল সন্দেশ ও দই"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 90,
+        "max": 240
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["pirojpur", "sadar ghosh & adarsha sweets", "ঘোষ ও আদর্শ মিষ্টান্ন ভাণ্ডার"]
+    }
+  ],
+  "heritages": [
+    {
+      "slug": "pirojpur-heritage-1",
+      "districtSlug": "pirojpur",
+      "name": {
+        "en": "Nazirpur Floating Agro Heritage (FAO GIAHS) & Rayerkathi",
+        "bn": "নাজিরপুরের ভাসমান কৃষি ঐতিহ্য ও রায়েরকাঠি রাজবাড়ি"
+      },
+      "heritageType": "cultural",
+      "summary": {
+        "en": "Globally Important Agricultural Heritage floating beds paired with 1658 Rayerkathi terracotta shrines.",
+        "bn": "জাতিসংঘ এফএও স্বীকৃত ভাসমান চাষাবাদ এবং ১৬৫৮ সালের রায়েরকাঠি শিবমন্দির।"
+      },
+      "period": {
+        "en": "1658 CE – GIAHS 2015",
+        "bn": "১৬৫৮ খ্রি. – এফএও ২০১৫"
+      },
+      "unescoFlag": false,
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "pirojpur",
+        "nazirpur floating agro heritage (fao giahs) & rayerkathi",
+        "নাজিরপুরের ভাসমান কৃষি ঐতিহ্য ও রায়েরকাঠি রাজবাড়ি"
+      ]
     }
   ]
 }

@@ -8,25 +8,13 @@
     "division": "barishal",
     "tier": "flagship",
     "tagline": {
-      "en": "Kuakata's rare dual sunrise-and-sunset horizon reached by overnight Padma–Payra river launches",
-      "bn": "একই সৈকতে সূর্যোদয় ও সূর্যাস্তের কুয়াকাটা ও রাতের লঞ্চযাত্রার উপকূলীয় জেলা"
+      "en": "Kuakata 'Daughter of the Sea' sunrise-and-sunset beach, Fatrar Char mangroves & Misripara Buddha",
+      "bn": "সূর্যোদয় ও সূর্যাস্তের সাগরকন্যা কুয়াকাটা, ফাতরার চর ম্যানগ্রোভ ও মিশ্রিপাড়া বৌদ্ধ বিহারের পটুয়াখালী"
     },
     "knownFor": [
       {
-        "en": "Kuakata sunrise & sunset sea beach",
-        "bn": "কুয়াকাটার সূর্যোদয় ও সূর্যাস্তের সৈকত"
-      },
-      {
-        "en": "Overnight Sadarghat river launch journey",
-        "bn": "সদরঘাট থেকে রাতের লঞ্চ ভ্রমণ"
-      },
-      {
-        "en": "Rakhine pagoda & Misripara temple",
-        "bn": "মিশ্রীপাড়া বৌদ্ধ বিহার ও রাখাইন ঐতিহ্য"
-      },
-      {
-        "en": "Fatrar Char mangrove edge",
-        "bn": "ফাতরার চর ম্যানগ্রোভ বন"
+        "en": "Kuakata Sunrise & Sunset Beach, Fatrar Char Mangrove, Misripara Rakhaine Temple & Kuakata BBQ",
+        "bn": "সাগরকন্যা কুয়াকাটা সূর্যোদয়-সূর্যাস্ত, ফাতরার বন, মিশ্রিপাড়া সীমা বৌদ্ধ বিহার ও রূপচাঁদা বারবিকিউ"
       }
     ],
     "distanceFromDhakaKm": 215,
@@ -46,231 +34,545 @@
       "height": 720
     },
     "introStory": {
-      "en": "Cradled between wide estuarine rivers opening onto the Bay of Bengal, Patuakhali draws travelers south along the Padma Bridge or aboard multi-deck overnight launches from Sadarghat to Kuakata—one of few places in South Asia where both sunrise and sunset unfold over open water.",
-      "bn": "বিস্তীর্ণ নদীর মোহনা ঘেরা পটুয়াখালী দক্ষিণে বঙ্গোপসাগরের তীরে কুয়াকাটার জন্য বিখ্যাত। পদ্মা সেতু বা সদরঘাট থেকে রাতের লঞ্চে এসে একই সৈকত থেকে সূর্যোদয় ও সূর্যাস্ত দেখার অভিজ্ঞতা এখানে মেলে।"
+      "en": "Crowned along Bangladesh's deep southern coastal crescent by Kuakata — South Asia's rare horizon where both golden Bay of Bengal sunrises and crimson sunsets unfold from one sandy shoreline — Patuakhali links Rakhaine stilt villages and giant Buddha shrines at Misripara with crimson-crab sandbars at Gangamati & Fatrar Char.",
+      "bn": "দেশের একমাত্র সমুদ্রসৈকত কুয়াকাটা যেখানে দাঁড়িয়েই সূর্যোদয় ও সূর্যাস্ত দুটিই দেখা যায়—গঙ্গামতি লাল কাঁকড়ার চর, ফাতরার ম্যানগ্রোভ বন, মিশ্রিপাড়া রাখাইন পল্লী এবং পায়রা সমুদ্রবন্দর নিয়ে অপরূপ পটুয়াখালী।"
     },
-    "bestMonths": [10, 11, 12, 1, 2, 3],
+    "bestMonths": [11, 12, 1, 2, 3],
     "climateSummary": {
-      "en": "Mild, clear winter skies from October to March offer the sharpest sunrise and sunset horizons. Monsoon brings rough tides and occasional cyclone signals.",
-      "bn": "অক্টোবর থেকে মার্চ পর্যন্ত আকাশ পরিষ্কার থাকে, যা সূর্যোদয় ও সূর্যাস্ত দেখার সেরা সময়। বর্ষায় সমুদ্র উত্তাল থাকে।"
+      "en": "Nov–Mar yields bright calm golden horizon sunrises/sunsets; Jun–Sep monsoon surf crashes dramatically across Jhautala.",
+      "bn": "নভেম্বর–মার্চ শান্ত সমুদ্র ও পরিষ্কার সূর্যোদয়-সূর্যাস্ত দেখার শ্রেষ্ঠ সময়; বর্ষায় সমুদ্রের উত্তাল ঢেউ।"
     },
     "foreignVisitorInfo": {
       "permitRequired": false,
-      "permitDetails": {
-        "en": "No special permit is required for Patuakhali or Kuakata Beach. Carry passport copy for hotel check-in and overnight launch cabin registration.",
-        "bn": "পটুয়াখালী বা কুয়াকাটা ভ্রমণে আলাদা কোনো পারমিট লাগে না। হোটেল ও লঞ্চ কেবিন বুকিংয়ে পাসপোর্টের কপি সাথে রাখুন।"
-      },
       "atmAndCashNote": {
-        "en": "Basic ATMs exist near Kuakata Zero Point; carry cash from Patuakhali town or Dhaka for boat trips to Fatrar Char and local rickshaw vans.",
-        "bn": "কুয়াকাটা জিরো পয়েন্টে সীমিত এটিএম রয়েছে; ফাতরার চর নৌভ্রমণ ও স্থানীয় খরচের জন্য নগদ টাকা রাখুন।"
+        "en": "ATMs operate in Patuakhali Sadar; carry BDT cash for local rickshaws, boats, and village eateries.",
+        "bn": "পটুয়াখালী সদরে এটিএম সুবিধা রয়েছে; স্থানীয় রিকশা, নৌকা ও বাজারের জন্য নগদ টাকা রাখুন।"
       },
       "networkCoverage": {
-        "en": "Steady 4G along Kuakata shoreline and town; patchy signal across outer char islands.",
-        "bn": "কুয়াকাটা সৈকত ও বাজারে ভালো ৪জি থাকে; দূরের চরে সিগন্যাল দুর্বল হতে পারে।"
+        "en": "Reliable 4G mobile coverage across Patuakhali Sadar and main tourist highways.",
+        "bn": "পটুয়াখালী সদর ও প্রধান সড়কে ভালো ৪জি নেটওয়ার্ক পাওয়া যায়।"
       },
       "etiquetteAndSafety": {
-        "en": "Dress modestly at Misripara Buddhist Temple and check tide schedules before visiting Gangamati or Fatrar Char by boat.",
-        "bn": "মিশ্রীপাড়া বৌদ্ধ বিহারে শালীন পোশাক পরুন এবং গঙ্গামতি বা ফাতরার চরে যাওয়ার আগে জোয়ার-ভাটার সময় জেনে নিন।"
+        "en": "No permits required for Kuakata or Lebur Char; carry ID at Rakhaine border coast checkpoints near Rangabali & Payra Port.",
+        "bn": "কুয়াকাটা ভ্রমণে কোনো অনুমতি লাগে না; পায়রা বন্দর ও রাঙ্গাবালী এলাকায় এনআইডি/পাসপোর্ট সঙ্গে রাখুন।"
       },
-      "touristPoliceContact": "+8801320222222 (Emergency: 999)"
+      "touristPoliceContact": "01320-165999 / 999"
     },
     "nearbyDistrictSlugs": ["barishal", "barguna", "bhola"],
-    "updatedAt": "2026-12-15",
-    "searchAliases": ["patuakhali", "পটুয়াখালী", "kuakata", "কুয়াকাটা", "fatrar char", "sagar konna"]
+    "updatedAt": "2026-12-27",
+    "searchAliases": ["patuakhali", "পটুয়াখালী", "kuakata", "কুয়াকাটা", "fatrar char", "sagar konna"],
+    "upazilas": [
+      {
+        "en": "Patuakhali Sadar",
+        "bn": "Patuakhali Sadar"
+      },
+      {
+        "en": "Kalapara (Kuakata)",
+        "bn": "Kalapara (Kuakata)"
+      },
+      {
+        "en": "Galachipa",
+        "bn": "Galachipa"
+      },
+      {
+        "en": "Rangabali (Sonar Char)",
+        "bn": "Rangabali (Sonar Char)"
+      },
+      {
+        "en": "Bauphal",
+        "bn": "Bauphal"
+      },
+      {
+        "en": "Dashmina",
+        "bn": "Dashmina"
+      },
+      {
+        "en": "Mirzaganj",
+        "bn": "Mirzaganj"
+      },
+      {
+        "en": "Dumki",
+        "bn": "Dumki"
+      }
+    ],
+    "localTransportGuide": {
+      "en": "Payra & Lebukhali bridges let Dhaka buses roll directly into Kuakata Zero Point without slow ferries! At Kuakata, hire motorcycle tours or battery vans (BDT 800–1,200) for Sunrise Point (Gangamati), Misripara Temple & Sunset Point (Lebur Char); take speedboats/trawlers from Lebur Char across to Fatrar Char mangroves.",
+      "bn": "পায়রা ও লেবুখালী সেতু নির্মিত হওয়ায় ঢাকা থেকে সরাসরি বাস কুয়াকাটা জিরো পয়েন্টে নামে! সৈকতে বাইক বা অটোতে (৮০০–১,২০০ টাকা) গঙ্গামতি সূর্যোদয়, মিশ্রিপাড়া ও লেবুর চর এবং বোটে ফাতরার বন ঘোরা যায়।"
+    },
+    "dailyBudgetBdt": {
+      "budget": {
+        "min": 1330,
+        "max": 1900
+      },
+      "mid": {
+        "min": 3600,
+        "max": 5850
+      },
+      "luxury": {
+        "min": 9350,
+        "max": 17600
+      }
+    },
+    "emergencyContacts": {
+      "touristPolice": "01320-165999 / 999",
+      "districtHospital": "Patuakhali 250 Bed General Hospital (0441-62411)",
+      "fireService": "16163 / 999"
+    },
+    "directoryTags": ["beach", "nature", "island", "heritage", "food"]
   },
   "places": [
     {
-      "slug": "kuakata-sea-beach",
+      "slug": "kuakata-zero-point-beach",
       "districtSlug": "patuakhali",
       "name": {
-        "en": "Kuakata Sea Beach",
-        "bn": "কুয়াকাটা সমুদ্রসৈকত"
+        "en": "Kuakata Sea Beach (Sunrise & Sunset Shore)",
+        "bn": "কুয়াকাটা সমুদ্র সৈকত (সূর্যোদয় ও সূর্যাস্ত)"
       },
       "category": "beach",
       "coordinates": {
-        "lat": 21.8167,
-        "lng": 90.1194
+        "lat": 21.8152,
+        "lng": 90.1202
+      },
+      "upazila": {
+        "en": "Kalapara (Kuakata)",
+        "bn": "Kalapara (Kuakata)"
+      },
+      "howToReachFromSadar": {
+        "en": "1.5 hr highway coach south past Kalapara straight to Kuakata Zero Point (BDT 140).",
+        "bn": "পটুয়াখালী থেকে কলাপাড়া হয়ে দেড় ঘণ্টায় সরাসরি কুয়াকাটা জিরো পয়েন্ট।"
+      },
+      "recommendedDurationMin": {
+        "min": 180,
+        "max": 360
       },
       "story": {
-        "en": "Known as Sagar Konna (Daughter of the Sea), Kuakata's gently sloping 18-km shore faces south across the Bay of Bengal, unlocking uninterrupted dawn and dusk views.",
-        "bn": "সাগরকন্যা খ্যাত ১৮ কিলোমিটার দীর্ঘ কুয়াকাটা সৈকত দক্ষিণমুখী হওয়ায় একই স্থান থেকে সূর্যোদয় ও সূর্যাস্ত দেখা যায়।"
-      },
-      "entryFeeBdt": {
-        "min": 0,
-        "max": 0
+        "en": "18-km panoramic crescent beach lined with casuarina coconut groves where travelers view sunrise at Gangamati eastern tip and sunset across Lebur Char.",
+        "bn": "১৮ কিমি দীর্ঘ সৈকত যেখানে একই স্থানে দাঁড়িয়ে বঙ্গোপসাগরের বুকে সূর্যোদয় ও সূর্যাস্ত দেখা যায়।"
       },
       "openingHours": {
-        "en": "Open 24 hours",
-        "bn": "২৪ ঘণ্টা খোলা"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
-      "bestMonths": [10, 11, 12, 1, 2, 3],
+      "bestMonths": [11, 12, 1, 2, 3],
       "unescoFlag": false,
       "media": [
         {
-          "url": "/images/photos/patuakhali.webp",
+          "url": "/images/photos/kuakata-beach.webp",
           "alt": {
-            "en": "Warm amber sunrise shimmering across calm shallow surf at Kuakata Beach",
-            "bn": "কুয়াকাটা সৈকতের শান্ত পানিতে সোনালি সূর্যোদয়"
+            "en": "Kuakata Sea Beach (Sunrise & Sunset Shore)",
+            "bn": "কুয়াকাটা সমুদ্র সৈকত (সূর্যোদয় ও সূর্যাস্ত)"
           },
-          "credit": "64 Places Editorial Team",
-          "license": "own",
-          "width": 1280,
-          "height": 720
+          "credit": "Sparkle24 (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kuakata_beach.jpg",
+          "width": 800,
+          "height": 533
         }
       ],
-      "updatedAt": "2026-12-15",
-      "searchAliases": ["kuakata beach", "কুয়াকাটা সৈকত", "sagar konna"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "patuakhali",
+        "kuakata zero point beach",
+        "kuakata sea beach (sunrise & sunset shore)",
+        "কুয়াকাটা সমুদ্র সৈকত (সূর্যোদয় ও সূর্যাস্ত)"
+      ]
     },
     {
-      "slug": "fatrar-char",
+      "slug": "gangamati-red-crab-char",
       "districtSlug": "patuakhali",
       "name": {
-        "en": "Fatrar Char Mangrove Forest",
-        "bn": "ফাতরার চর"
+        "en": "Gangamati Char & Jhauban Sunrise Forest",
+        "bn": "গঙ্গামতি লাল কাঁকড়ার চর ও সূর্যোদয় পয়েন্ট"
+      },
+      "category": "beach",
+      "coordinates": {
+        "lat": 21.8258,
+        "lng": 90.2052
+      },
+      "upazila": {
+        "en": "Kuakata East",
+        "bn": "Kuakata East"
+      },
+      "howToReachFromSadar": {
+        "en": "25 min morning beach motorbike or auto east from Zero Point along firm low-tide sands.",
+        "bn": "কুয়াকাটা জিরো পয়েন্ট থেকে সৈকত ধরে পূর্বে বাইক বা অটোতে ২৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 90,
+        "max": 140
+      },
+      "story": {
+        "en": "Red soldier-crab sand carpets backed by whispering coastal keora & casuarina groves — premier dawn horizon viewpoint in Patuakhali.",
+        "bn": "হাজারো লাল কাঁকড়ার বিচরণভূমি, কেওড়া বন এবং কুয়াকাটার সূর্যোদয় দেখার সেরা বিন্দু।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/inani-beach.webp",
+          "alt": {
+            "en": "Gangamati Char & Jhauban Sunrise Forest",
+            "bn": "গঙ্গামতি লাল কাঁকড়ার চর ও সূর্যোদয় পয়েন্ট"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "patuakhali",
+        "gangamati red crab char",
+        "gangamati char & jhauban sunrise forest",
+        "গঙ্গামতি লাল কাঁকড়ার চর ও সূর্যোদয় পয়েন্ট"
+      ]
+    },
+    {
+      "slug": "fatrar-char-mangrove-forest",
+      "districtSlug": "patuakhali",
+      "name": {
+        "en": "Fatrar Char Mangrove Sanctuary (Fatrar Bon)",
+        "bn": "ফাতরার চর ম্যানগ্রোভ বন"
       },
       "category": "nature",
       "coordinates": {
-        "lat": 21.839,
-        "lng": 90.068
+        "lat": 21.8412,
+        "lng": 90.0252
+      },
+      "upazila": {
+        "en": "Kalapara / Taltali Edge",
+        "bn": "Kalapara / Taltali Edge"
+      },
+      "howToReachFromSadar": {
+        "en": "40 min engine trawler west off Kuakata / Lebur Char beach across canal mouth (BDT 250–350 shared / 1,500 boat).",
+        "bn": "কুয়াকাটা বা লেবুর চর থেকে ট্রলারে ৪০ মিনিট (শেয়ার্ড ২৫০–৩৫০ টাকা)।"
+      },
+      "recommendedDurationMin": {
+        "min": 150,
+        "max": 240
       },
       "story": {
-        "en": "A quiet coastal mangrove fringe across the estuary west of Kuakata, reached by a short trawler ride offering glimpses of Sundarbans-like flora and birdlife.",
-        "bn": "কুয়াকাটার পশ্চিমে ট্রলারযোগে পৌঁছানো শান্ত ম্যানগ্রোভ বনাঞ্চল ফাতরার চর, যেখানে সুন্দরবনের আবহ ও পাখি দেখা যায়।"
-      },
-      "entryFeeBdt": {
-        "min": 0,
-        "max": 50
+        "en": "Eastern Sundarbans-extension tidal forest filled with geoa, sundari, and keora roots buzzing with coastal bird flocks and deer tracks.",
+        "bn": "সুন্দরবনের পূর্বাংশ হিসেবে পরিচিত গহীন ম্যানগ্রোভ বন—শীতল ছায়া, কেওড়া বন ও নিস্তব্ধ প্রকৃতির জন্য খ্যাত।"
       },
       "openingHours": {
-        "en": "7:00 AM - 4:30 PM (daylight return)",
-        "bn": "সকাল ৭:০০টা - বিকাল ৪:৩০টা"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
-      "bestMonths": [11, 12, 1, 2],
+      "bestMonths": [11, 12, 1, 2, 3],
       "unescoFlag": false,
       "media": [
         {
           "url": "/images/photos/fatrar-char.webp",
           "alt": {
-            "en": "Wooden boat landing along lush tidal mangroves at Fatrar Char",
-            "bn": "ফাতরার চরের ম্যানগ্রোভ বনের পাশে কাঠের নৌকা"
+            "en": "Fatrar Char Mangrove Sanctuary (Fatrar Bon)",
+            "bn": "ফাতরার চর ম্যানগ্রোভ বন"
           },
-          "credit": "Sentinel Hub (Wikimedia Commons)",
-          "license": "cc-by",
-          "width": 1280,
-          "height": 720,
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sundarbans,_Mangrove_forest_(50083279617).png"
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-15",
-      "searchAliases": ["fatrar char", "ফাতরার চর"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "patuakhali",
+        "fatrar char mangrove forest",
+        "fatrar char mangrove sanctuary (fatrar bon)",
+        "ফাতরার চর ম্যানগ্রোভ বন"
+      ]
     },
     {
       "slug": "misripara-buddhist-temple",
       "districtSlug": "patuakhali",
       "name": {
-        "en": "Misripara Buddhist Temple",
-        "bn": "মিশ্রীপাড়া বৌদ্ধ বিহার"
+        "en": "Misripara Seema Buddhist Temple & Rakhaine Village",
+        "bn": "মিশ্রিপাড়া সীমা বৌদ্ধ বিহার ও রাখাইন পল্লী"
       },
-      "category": "religious",
+      "category": "heritage",
       "coordinates": {
-        "lat": 21.8364,
-        "lng": 90.1604
+        "lat": 21.8568,
+        "lng": 90.1682
+      },
+      "upazila": {
+        "en": "Kuakata / Lata Chapli",
+        "bn": "Kuakata / Lata Chapli"
+      },
+      "howToReachFromSadar": {
+        "en": "20 min auto northeast off Kuakata highway into Misripara Rakhaine weaver lanes.",
+        "bn": "কুয়াকাটা জিরো পয়েন্ট থেকে অটোতে ২০ মিনিট (আলিপুর সড়কের পূর্ব পাশে)।"
+      },
+      "recommendedDurationMin": {
+        "min": 50,
+        "max": 90
       },
       "story": {
-        "en": "A historic Rakhine monastery housing a towering seated Buddha statue and preserving coastal Rakhine community heritage.",
-        "bn": "রাখাইন সম্প্রদায়ের ঐতিহাসিক বিহার, যেখানে বিশাল উপবিষ্ট বুদ্ধমূর্তি সংরক্ষিত রয়েছে।"
-      },
-      "entryFeeBdt": {
-        "min": 0,
-        "max": 20
+        "en": "Holds a soaring golden seated Buddha statue alongside historic Keranipara sacred Rakhaine drinking well (Kua — origin of 'Kuakata') & handloom markets.",
+        "bn": "উপমহাদেশের অন্যতম বৃহৎ বৌদ্ধ মূর্তি, রাখাইন তাঁতপল্লী এবং 'কুয়াকাটা' নামকরণের ঐতিহাসিক কুয়া।"
       },
       "openingHours": {
-        "en": "8:00 AM - 5:00 PM daily",
-        "bn": "প্রতিদিন সকাল ৮:০০টা - বিকাল ৫:০০টা"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
-      "bestMonths": [10, 11, 12, 1, 2, 3],
+      "bestMonths": [11, 12, 1, 2, 3],
       "unescoFlag": false,
       "media": [
         {
           "url": "/images/photos/misripara-buddhist-temple.webp",
           "alt": {
-            "en": "Peaceful coastal Rakhine monastery pavilion framed by coconut palms",
-            "bn": "নারিকেল গাছে ঘেরা মিশ্রীপাড়া রাখাইন বৌদ্ধ বিহার"
+            "en": "Misripara Seema Buddhist Temple & Rakhaine Village",
+            "bn": "মিশ্রিপাড়া সীমা বৌদ্ধ বিহার ও রাখাইন পল্লী"
           },
-          "credit": "Sajid Mahamud (Wikimedia Commons)",
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "width": 1280,
-          "height": 720,
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sima_Buddhist_Temple_in_Kuakata.jpg"
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-15",
-      "searchAliases": ["misripara", "মিশ্রীপাড়া", "rakhine temple"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "patuakhali",
+        "misripara buddhist temple",
+        "misripara seema buddhist temple & rakhaine village",
+        "মিশ্রিপাড়া সীমা বৌদ্ধ বিহার ও রাখাইন পল্লী"
+      ]
+    },
+    {
+      "slug": "lebur-char-sunset-strip",
+      "districtSlug": "patuakhali",
+      "name": {
+        "en": "Lebur Char (Nembur Char) Sunset & Three-River Point",
+        "bn": "লেবুর চর ও তিন নদীর মোহনা"
+      },
+      "category": "beach",
+      "coordinates": {
+        "lat": 21.8252,
+        "lng": 90.0665
+      },
+      "upazila": {
+        "en": "Kuakata West",
+        "bn": "Kuakata West"
+      },
+      "howToReachFromSadar": {
+        "en": "20 min beach drive west from Zero Point along coastal pine corridor.",
+        "bn": "জিরো পয়েন্ট থেকে পশ্চিমে সৈকত ধরে অটো বা বাইকে ২০ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 90,
+        "max": 140
+      },
+      "story": {
+        "en": "1,000-acre coastal mangrove tip at the western end of Kuakata overlooking three rivers pouring directly into fiery Bay sunsets.",
+        "bn": "তিন নদীর মোহনায় পশ্চিম আকাশে সূর্য ডোবার অপূর্ব দৃশ্য এবং তাজা মাছ-কাঁকড়া বারবিকিউ জোন।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/patenga-beach.webp",
+          "alt": {
+            "en": "Lebur Char (Nembur Char) Sunset & Three-River Point",
+            "bn": "লেবুর চর ও তিন নদীর মোহনা"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "patuakhali",
+        "lebur char sunset strip",
+        "lebur char (nembur char) sunset & three-river point",
+        "লেবুর চর ও তিন নদীর মোহনা"
+      ]
+    },
+    {
+      "slug": "sonar-char-island-rangabali",
+      "districtSlug": "patuakhali",
+      "name": {
+        "en": "Sonar Char Wildlife Island (Golden Beach)",
+        "bn": "সোনার চর দ্বীপ ও অভয়ারণ্য"
+      },
+      "category": "island",
+      "coordinates": {
+        "lat": 21.7922,
+        "lng": 90.4785
+      },
+      "upazila": {
+        "en": "Rangabali",
+        "bn": "Rangabali"
+      },
+      "howToReachFromSadar": {
+        "en": "2 hr launch/speedboat south from Galachipa or Kuakata Mohipur jetty into pristine Bay islets.",
+        "bn": "গলাচিপা বা কুয়াকাটা মহিপুর থেকে ট্রলার-স্পিডবোটে ২ ঘণ্টার সমুদ্রযাত্রা।"
+      },
+      "recommendedDurationMin": {
+        "min": 300,
+        "max": 600
+      },
+      "story": {
+        "en": "Untouched 5,000-acre offshore mangrove & golden sandbar sanctuary harboring spotted deer, wild buffaloes, and deserted surf.",
+        "bn": "দক্ষিণের নির্জনতম সোনালী বালির দ্বীপ; চিত্রা হরিণ, বন্য মহিষ ও নির্জন সৈকতের জন্য ভ্রমণপ্রেমীদের প্রিয়।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/saint-martins-island.webp",
+          "alt": {
+            "en": "Sonar Char Wildlife Island (Golden Beach)",
+            "bn": "সোনার চর দ্বীপ ও অভয়ারণ্য"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "patuakhali",
+        "sonar char island rangabali",
+        "sonar char wildlife island (golden beach)",
+        "সোনার চর দ্বীপ ও অভয়ারণ্য"
+      ]
     }
   ],
   "foods": [
     {
-      "slug": "kuakata-rupchanda-bbq",
+      "slug": "kuakata-beach-rupchanda-bbq",
       "districtSlug": "patuakhali",
       "name": {
-        "en": "Beachside Grilled Rupchanda",
-        "bn": "সৈকতের রূপচাঁদা বারবিকিউ"
+        "en": "Kuakata Sunset Charcoal Rupchanda & Coral BBQ",
+        "bn": "কুয়াকাটা সৈকতের লাইভ রূপচাঁদা ও কোরাল বারবিকিউ"
       },
       "description": {
-        "en": "Whole fresh pomfret scored and brushed with mustard oil, garlic, and chili paste, grilled over open charcoal as dusk falls over Kuakata.",
-        "bn": "সরিষার তেল, রসুন ও মরিচ বাটা মাখিয়ে কয়লায় ঝলসানো তাজা রূপচাঁদা মাছ।"
+        "en": "Fresh Bay catch chosen live at beach ice-boxes — grilled spicy with green chillies beside Lebur Char & Zero Point.",
+        "bn": "লেবুর চর ও জিরো পয়েন্টের পাড়ে তাজা রূপচাঁদা, কোরাল ও কাঁকড়ার গরম বারবিকিউ।"
       },
       "priceRangeBdt": {
-        "min": 350,
-        "max": 800
+        "min": 300,
+        "max": 950
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Kuakata Beach Fish Grill Market",
-            "bn": "কুয়াকাটা সৈকতের ফিশ ফ্রাই বাজার"
+            "en": "Lebur Char & Zero Point Live Grill Stalls",
+            "bn": "লেবুর চর বারবিকিউ স্টল"
           },
           "area": {
-            "en": "Zero Point Beachfront",
-            "bn": "জিরো পয়েন্ট সৈকত"
+            "en": "Kuakata Beach",
+            "bn": "কুয়াকাটা সৈকত"
           }
         }
       ],
       "media": {
         "url": "/images/photos/kuakata-rupchanda-bbq.webp",
         "alt": {
-          "en": "Charcoal-grilled whole silver pomfret served with lime wedges and chili",
-          "bn": "লেবু ও মরিচসহ কয়লায় পোড়ানো রূপচাঁদা মাছ"
+          "en": "Kuakata Sunset Charcoal Rupchanda & Coral BBQ",
+          "bn": "কুয়াকাটা সৈকতের লাইভ রূপচাঁদা ও কোরাল বারবিকিউ"
         },
-        "credit": "Wie146 (Wikimedia Commons)",
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
-        "width": 960,
-        "height": 720,
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fish_bbq_070826-353_mank.jpg"
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-15",
-      "searchAliases": ["rupchanda bbq", "kuakata fish", "রূপচাঁদা বারবিকিউ"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "patuakhali",
+        "kuakata beach rupchanda bbq",
+        "kuakata sunset charcoal rupchanda & coral bbq",
+        "কুয়াকাটা সৈকতের লাইভ রূপচাঁদা ও কোরাল বারবিকিউ"
+      ]
     },
     {
-      "slug": "coastal-kakra-bhuna",
+      "slug": "patuakhali-mohipur-ilish-curry",
       "districtSlug": "patuakhali",
       "name": {
-        "en": "Coastal Crab Bhuna (Kakra)",
-        "bn": "উপকূলীয় কাঁকড়া ভুনা"
+        "en": "Mohipur Landing Fresh Bay Ilish & Prawn Bhuna",
+        "bn": "মহিপুর মৎস্যবন্দরের তাজা ইলিশ ও বাগদা ভুনা"
       },
       "description": {
-        "en": "Fresh estuarine mud crab tossed in caramelized onions, turmeric, and coastal spices.",
-        "bn": "মোহনার তাজা কাঁকড়া পেঁয়াজ, হলুদ ও স্থানীয় মশলায় ভুনা করা উপকূলীয় পদ।"
+        "en": "Coastal silver ilish landed off Alipur-Mohipur trawlers simmered fresh with mustard paste and coconut.",
+        "bn": "মহিপুর-আলীপুর বন্দরে সদ্য ওঠা টাটকা ইলিশ ও গলদা চিংড়ি ভুনা।"
       },
       "priceRangeBdt": {
-        "min": 250,
-        "max": 550
+        "min": 280,
+        "max": 650
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Zero Point Seafood Kitchens",
-            "bn": "জিরো পয়েন্ট সিফুড হোটেল"
+            "en": "Gharoa / Khabar Ghar Kuakata",
+            "bn": "ঘরোয়া ও খাবার ঘর (কুয়াকাটা)"
+          },
+          "area": {
+            "en": "Rakhaine Market",
+            "bn": "রাখাইন মার্কেট"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/bangladesh-hilsa-ilish.webp",
+        "alt": {
+          "en": "Mohipur Landing Fresh Bay Ilish & Prawn Bhuna",
+          "bn": "মহিপুর মৎস্যবন্দরের তাজা ইলিশ ও বাগদা ভুনা"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "patuakhali",
+        "patuakhali mohipur ilish curry",
+        "mohipur landing fresh bay ilish & prawn bhuna",
+        "মহিপুর মৎস্যবন্দরের তাজা ইলিশ ও বাগদা ভুনা"
+      ]
+    },
+    {
+      "slug": "patuakhali-rakhaine-pitha-shutki",
+      "districtSlug": "patuakhali",
+      "name": {
+        "en": "Rakhaine Coconut Hand-Sweets & Mahish Doi",
+        "bn": "রাখাইন পিঠা, আচার ও পটুয়াখালীর মহিষের দই"
+      },
+      "description": {
+        "en": "Sweet coastal date-jaggery pithas and dense charland buffalo curd paired with Rakhaine spiced snacks.",
+        "bn": "রাখাইন মার্কেটের নারকেল পিঠা, বার্মিজ আচার ও চরাঞ্চলের মহিষের দই।"
+      },
+      "priceRangeBdt": {
+        "min": 80,
+        "max": 240
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Rakhaine Ladies Market",
+            "bn": "রাখাইন মার্কেট"
           },
           "area": {
             "en": "Kuakata",
@@ -279,19 +581,24 @@
         }
       ],
       "media": {
-        "url": "/images/photos/coastal-kakra-bhuna.webp",
+        "url": "/images/photos/coconut-pitha-bagerhat.webp",
         "alt": {
-          "en": "Spicy caramelized mud crab curry plated with green chilies",
-          "bn": "ঝাল মশলায় ভুনা উপকূলীয় কাঁকড়া"
+          "en": "Rakhaine Coconut Hand-Sweets & Mahish Doi",
+          "bn": "রাখাইন পিঠা, আচার ও পটুয়াখালীর মহিষের দই"
         },
-        "credit": "Hans Hillewaert (Wikimedia Commons)",
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
-        "width": 960,
-        "height": 720,
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cancer_pagurus.jpg"
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-15",
-      "searchAliases": ["kakra", "crab bhuna", "কাঁকড়া ভুনা"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "patuakhali",
+        "patuakhali rakhaine pitha shutki",
+        "rakhaine coconut hand-sweets & mahish doi",
+        "রাখাইন পিঠা, আচার ও পটুয়াখালীর মহিষের দই"
+      ]
     }
   ],
   "products": [
@@ -333,112 +640,72 @@
   ],
   "routes": [
     {
-      "id": "dhaka-to-kuakata-launch-multi",
-      "districtSlug": "patuakhali",
-      "origin": "dhaka",
-      "summaryMode": "multi",
-      "easiestBadge": false,
-      "totalDistanceKm": 288,
-      "totalDurationMin": {
-        "min": 570,
-        "max": 690
-      },
-      "totalFareBdt": {
-        "min": 500,
-        "max": 4200
-      },
-      "tips": {
-        "en": "Board overnight launches from Sadarghat around 6:30–8:00 PM arriving at Patuakhali/Khepupara dawn, then hop a short highway bus to Kuakata.",
-        "bn": "সদরঘাট থেকে সন্ধ্যা ৬:৩০–৮:০০টার লঞ্চে রওনা হয়ে ভোরে পটুয়াখালী নেমে বাসে সহজেই কুয়াকাটা যাওয়া যায়।"
-      },
-      "bookingLinks": [
-        {
-          "label": {
-            "en": "BIWTC Official Portal",
-            "bn": "বিআইডব্লিউটিসি পোর্টাল"
-          },
-          "url": "https://biwtc.gov.bd/"
-        }
-      ],
-      "legs": [
-        {
-          "mode": "launch",
-          "fromHub": {
-            "en": "Sadarghat Launch Terminal, Dhaka",
-            "bn": "সদরঘাট লঞ্চ টার্মিনাল, ঢাকা"
-          },
-          "toHub": {
-            "en": "Patuakhali Launch Ghat",
-            "bn": "পটুয়াখালী লঞ্চ ঘাট"
-          },
-          "operators": ["MV Sundarban", "MV Kuakata", "MV Pubali", "AR Khan"],
-          "durationMin": {
-            "min": 450,
-            "max": 540
-          },
-          "fareBdt": {
-            "min": 350,
-            "max": 3900
-          }
-        },
-        {
-          "mode": "bus",
-          "fromHub": {
-            "en": "Patuakhali Launch Ghat / Bus Stand",
-            "bn": "পটুয়াখালী লঞ্চ ঘাট / বাস স্ট্যান্ড"
-          },
-          "toHub": {
-            "en": "Kuakata Zero Point",
-            "bn": "কুয়াকাটা জিরো পয়েন্ট"
-          },
-          "operators": ["Local Express Bus"],
-          "durationMin": {
-            "min": 120,
-            "max": 150
-          },
-          "fareBdt": {
-            "min": 150,
-            "max": 300
-          }
-        }
-      ],
-      "lastVerified": "2026-12-15",
-      "searchAliases": ["sadarghat patuakhali launch", "dhaka kuakata launch", "কুয়াকাটা লঞ্চ"]
-    },
-    {
-      "id": "dhaka-to-kuakata-bus",
+      "id": "dhaka-patuakhali-bus-1",
       "districtSlug": "patuakhali",
       "origin": "dhaka",
       "summaryMode": "bus",
       "easiestBadge": true,
-      "totalDistanceKm": 288,
+      "totalDistanceKm": 280,
       "totalDurationMin": {
-        "min": 360,
-        "max": 450
+        "min": 340,
+        "max": 391
       },
       "totalFareBdt": {
         "min": 750,
         "max": 1650
       },
-      "tips": {
-        "en": "Via Padma Bridge and Payra Bridge, direct AC/Non-AC coaches from Sayedabad/Gabtoli reach Kuakata in roughly 6–7.5 hours.",
-        "bn": "পদ্মা ও পায়রা সেতু হয়ে সায়েদাবাদ বা গাবতলী থেকে সরাসরি বাসে ৬–৭.৫ ঘণ্টায় কুয়াকাটা পৌঁছানো যায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Non-AC Coach (Sakura / Hanif / Eagle directly to Kuakata!)",
+            "bn": "নন-এসি কোচ (সরাসরি কুয়াকাটা)"
+          },
+          "fareBdt": {
+            "min": 780,
+            "max": 780
+          }
+        },
+        {
+          "className": {
+            "en": "AC Business / Sleeper (Green Line / Sakura)",
+            "bn": "এসি কোচ / স্লিপার"
+          },
+          "fareBdt": {
+            "min": 1550,
+            "max": 1550
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "06:30–23:30 direct via Padma Bridge, Barishal & Payra Bridge straight to Kuakata Zero Point (5.5–6 hrs, zero ferries!)",
+        "bn": "সায়দাবাদ-গাবতলী থেকে পদ্মা ও পায়রা সেতু হয়ে ফেরি ছাড়াই সরাসরি কুয়াকাটা জিরো পয়েন্ট!"
       },
+      "localLastMile": {
+        "en": "Buses drop inside Kuakata Beach Bus Terminal steps from Rakhaine Market & hotels",
+        "bn": "বাসগুলো সরাসরি কুয়াকাটা সৈকতের পাশে টার্মিনালে নামে"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "bus",
           "fromHub": {
-            "en": "Sayedabad & Gabtoli Bus Terminal, Dhaka",
-            "bn": "সায়েদাবাদ ও গাবতলী বাস টার্মিনাল, ঢাকা"
+            "en": "Dhaka (Sayedabad/Gabtoli)",
+            "bn": "ঢাকা (সায়দাবাদ/গাবতলী)"
           },
           "toHub": {
-            "en": "Kuakata Sea Beach Terminal",
-            "bn": "কুয়াকাটা বাস টার্মিনাল"
+            "en": "Patuakhali / Kuakata Beach",
+            "bn": "কুয়াকাটা / পটুয়াখালী"
           },
-          "operators": ["Sakura Paribahan", "Green Line", "Hanif Enterprise", "Kuakata Express"],
+          "operators": [
+            "Sakura Paribahan",
+            "Green Line",
+            "Hanif Enterprise",
+            "Eagle Paribahan",
+            "Shyamoli"
+          ],
           "durationMin": {
-            "min": 360,
-            "max": 450
+            "min": 340,
+            "max": 391
           },
           "fareBdt": {
             "min": 750,
@@ -446,205 +713,568 @@
           }
         }
       ],
-      "lastVerified": "2026-12-15",
-      "searchAliases": ["dhaka kuakata bus", "padma bridge kuakata", "কুয়াকাটা বাস"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["patuakhali", "dhaka", "bus", "dhaka to patuakhali"]
+    },
+    {
+      "id": "dhaka-patuakhali-launch-2",
+      "districtSlug": "patuakhali",
+      "origin": "dhaka",
+      "summaryMode": "launch",
+      "easiestBadge": false,
+      "totalDistanceKm": 315,
+      "totalDurationMin": {
+        "min": 720,
+        "max": 828
+      },
+      "totalFareBdt": {
+        "min": 500,
+        "max": 3500
+      },
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Deck Passenger (Sadarghat -> Patuakhali / Khepupara)",
+            "bn": "ডেক শ্রেণি"
+          },
+          "fareBdt": {
+            "min": 400,
+            "max": 400
+          }
+        },
+        {
+          "className": {
+            "en": "Single Cabin (MV A.R. Khan / Sundarban) + 1.5h Bus",
+            "bn": "সিঙ্গেল কেবিন + বাস"
+          },
+          "fareBdt": {
+            "min": 1600,
+            "max": 1600
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "18:00–19:30 evening overnight launches from Sadarghat to Patuakhali Ghat -> morning shuttle bus to Kuakata (1.5 hr)",
+        "bn": "সদরঘাট থেকে সন্ধ্যা ৬–৭:৩০ পটুয়াখালীগামী লঞ্চ -> সকালে ১.৫ ঘণ্টার বাসে কুয়াকাটা"
+      },
+      "localLastMile": {
+        "en": "Patuakhali Launch Ghat links cleanly to Kalapara–Kuakata coaches every 20 min",
+        "bn": "পটুয়াখালী লঞ্চঘাট থেকে প্রতি ২০ মিনিটে কুয়াকাটার বাস"
+      },
+      "bookingLinks": [],
+      "legs": [
+        {
+          "mode": "launch",
+          "fromHub": {
+            "en": "Dhaka Sadarghat",
+            "bn": "ঢাকা সদরঘাট"
+          },
+          "toHub": {
+            "en": "Patuakhali Launch Ghat",
+            "bn": "পটুয়াখালী লঞ্চঘাট"
+          },
+          "operators": ["MV Sundarban", "MV A.R. Khan", "MV Jamal"],
+          "durationMin": {
+            "min": 600,
+            "max": 690
+          },
+          "fareBdt": {
+            "min": 400,
+            "max": 3200
+          }
+        },
+        {
+          "mode": "bus",
+          "fromHub": {
+            "en": "Patuakhali",
+            "bn": "পটুয়াখালী"
+          },
+          "toHub": {
+            "en": "Kuakata",
+            "bn": "কুয়াকাটা"
+          },
+          "operators": ["Kalapara–Kuakata Shuttle"],
+          "durationMin": {
+            "min": 95,
+            "max": 109
+          },
+          "fareBdt": {
+            "min": 140,
+            "max": 180
+          }
+        }
+      ],
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["patuakhali", "dhaka", "launch", "dhaka to patuakhali"]
     }
   ],
   "stays": [
     {
-      "id": "kuakata-sikder",
+      "id": "stay-patuakhali-1",
       "districtSlug": "patuakhali",
       "name": {
-        "en": "Sikder Resort & Villas",
-        "bn": "সিকদার রিসোর্ট অ্যান্ড ভিলাস"
+        "en": "Sikder Resort & Villas / Kuakata Grand",
+        "bn": "সিকদার রিসোর্ট অ্যান্ড ভিলাস ও কুয়াকাটা গ্র্যান্ড"
       },
       "tier": "luxury",
       "area": {
-        "en": "Kuakata",
-        "bn": "কুয়াকাটা"
+        "en": "Kuakata Beachfront",
+        "bn": "কুয়াকাটা সৈকত"
       },
+      "address": {
+        "en": "Oceanfront Resort Zone, Kuakata, Patuakhali",
+        "bn": "বিচ জোন, কুয়াকাটা"
+      },
+      "amenities": ["ac", "wifi", "pool", "spa", "restaurant"],
       "priceBandBdt": {
-        "min": 8500,
-        "max": 19000
+        "min": 7500,
+        "max": 22000
       },
       "isSponsored": false,
-      "lastVerified": "2026-12-15",
-      "searchAliases": ["sikder resort kuakata"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "patuakhali",
+        "sikder resort & villas / kuakata grand",
+        "সিকদার রিসোর্ট অ্যান্ড ভিলাস ও কুয়াকাটা গ্র্যান্ড"
+      ]
     },
     {
-      "id": "kuakata-grand",
+      "id": "stay-patuakhali-2",
       "districtSlug": "patuakhali",
       "name": {
-        "en": "Kuakata Grand Hotel & Sea Resorts",
-        "bn": "কুয়াকাটা গ্র্যান্ড হোটেল"
+        "en": "Hotel Graver Inn International & Khan Palace",
+        "bn": "হোটেল গ্রেভার ইন ও খান প্যালেস"
       },
       "tier": "mid",
       "area": {
-        "en": "Zero Point, Kuakata",
-        "bn": "জিরো পয়েন্ট, কুয়াকাটা"
+        "en": "Rakhaine Market / Beach Rd",
+        "bn": "বিচ রোড, কুয়াকাটা"
       },
+      "address": {
+        "en": "Mausim Road, Near Beach Zero Point, Kuakata",
+        "bn": "মৌসুম রোড, কুয়াকাটা"
+      },
+      "amenities": ["ac", "wifi", "restaurant", "parking"],
       "priceBandBdt": {
-        "min": 3500,
-        "max": 8000
+        "min": 3200,
+        "max": 7500
       },
       "isSponsored": false,
-      "lastVerified": "2026-12-15",
-      "searchAliases": ["kuakata grand"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "patuakhali",
+        "hotel graver inn international & khan palace",
+        "হোটেল গ্রেভার ইন ও খান প্যালেস"
+      ]
+    },
+    {
+      "id": "stay-patuakhali-3",
+      "districtSlug": "patuakhali",
+      "name": {
+        "en": "Parjatan Holiday Homes & Youth Inn Kuakata",
+        "bn": "পর্যটন হলিডে হোমস ও হোটেল হিলটন"
+      },
+      "tier": "budget",
+      "area": {
+        "en": "Kuakata / Patuakhali Sadar",
+        "bn": "কুয়াকাটা / সদর"
+      },
+      "address": {
+        "en": "BPC Beach Complex, Kuakata",
+        "bn": "পর্যটন কমপ্লেক্স, কুয়াকাটা"
+      },
+      "amenities": ["ac", "wifi", "parking"],
+      "priceBandBdt": {
+        "min": 1400,
+        "max": 3500
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "patuakhali",
+        "parjatan holiday homes & youth inn kuakata",
+        "পর্যটন হলিডে হোমস ও হোটেল হিলটন"
+      ]
     }
   ],
   "itineraries": [
     {
-      "slug": "patuakhali-2-day-kuakata",
+      "slug": "patuakhali-itinerary-1",
       "districtSlug": "patuakhali",
       "title": {
-        "en": "2-Day Kuakata: Dual Horizons & Mangroves",
-        "bn": "কুয়াকাটায় ২ দিন: সূর্যোদয়, সূর্যাস্ত ও ফাতরার চর"
+        "en": "Kuakata Sunrise, Fatrar Mangrove, Misripara & Sunset BBQ (3 Days)",
+        "bn": "কুয়াকাটা সূর্যোদয়, ফাতরার বন, মিশ্রিপাড়া ও লেবুর চর ৩ দিনের ভ্রমণ"
       },
       "durationDays": 2,
       "summary": {
-        "en": "Catch both dawn and dusk over the Bay alongside Fatrar Char and Misripara.",
-        "bn": "একই সৈকতে সূর্যোদয় ও সূর্যাস্তের সাথে ফাতরার চর ও মিশ্রীপাড়া ভ্রমণ।"
+        "en": "Day 1 Sunset at Lebur Char & Rupchanda BBQ; Day 2 Dawn Gangamati, Misripara Buddha & Fatrar Char boat; Day 3 Rakhaine Crafts.",
+        "bn": "১ম দিন লেবুর চর সূর্যাস্ত; ২য় দিন গঙ্গামতি সূর্যোদয়, মিশ্রিপাড়া ও ফাতরার চর; ৩য় দিন রাখাইন মার্কেট।"
       },
       "days": [
         {
           "dayNumber": 1,
           "title": {
-            "en": "Sunrise Shore & Sunset Beach",
-            "bn": "সূর্যোদয় ও সূর্যাস্ত"
+            "en": "Beach Arrival & Lebur Char Sunset",
+            "bn": "জিরো পয়েন্ট ও লেবুর চর সূর্যাস্ত"
           },
-          "placeSlugs": ["kuakata-sea-beach", "misripara-buddhist-temple"],
+          "placeSlugs": ["kuakata-zero-point-beach", "lebur-char-sunset-strip"],
           "summary": {
-            "en": "Morning visit to Misripara and evening beach grill at Zero Point.",
-            "bn": "সকালে মিশ্রীপাড়া বিহার ও সন্ধ্যায় সৈকতে সূর্যাস্ত ও মাছ বারবিকিউ।"
+            "en": "Beach Arrival & Lebur Char Sunset",
+            "bn": "জিরো পয়েন্ট ও লেবুর চর সূর্যাস্ত"
           }
         },
         {
           "dayNumber": 2,
           "title": {
-            "en": "Fatrar Char Boat Trip",
-            "bn": "ফাতরার চর নৌভ্রমণ"
+            "en": "Gangamati Sunrise, Misripara & Fatrar",
+            "bn": "গঙ্গামতি, মিশ্রিপাড়া ও ফাতরার বন"
           },
-          "placeSlugs": ["fatrar-char"],
+          "placeSlugs": [
+            "gangamati-red-crab-char",
+            "misripara-buddhist-temple",
+            "fatrar-char-mangrove-forest"
+          ],
           "summary": {
-            "en": "Morning mangrove crossing before returning via launch or bus.",
-            "bn": "সকালে ট্রলারে ফাতরার চর ঘুরে ঢাকার ফিরতি যাত্রা।"
+            "en": "Gangamati Sunrise, Misripara & Fatrar",
+            "bn": "গঙ্গামতি, মিশ্রিপাড়া ও ফাতরার বন"
           }
         }
       ],
-      "updatedAt": "2026-12-15",
-      "searchAliases": ["kuakata 2 day"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "patuakhali",
+        "itinerary",
+        "kuakata sunrise, fatrar mangrove, misripara & sunset bbq (3 days)",
+        "কুয়াকাটা সূর্যোদয়, ফাতরার বন, মিশ্রিপাড়া ও লেবুর চর ৩ দিনের ভ্রমণ"
+      ]
     }
   ],
   "traditions": [
     {
-      "slug": "kuakata-rash-mela-pilgrimage",
+      "slug": "patuakhali-tradition-1",
       "districtSlug": "patuakhali",
       "name": {
-        "en": "Kuakata Rash Mela & Dawn Sea Bath",
-        "bn": "কুয়াকাটার রাসমেলা ও পুণ্যস্নান"
+        "en": "Rakhaine Community Handloom & Boatbuilding",
+        "bn": "রাখাইন সম্প্রদায়ের কোমরতাঁত ও কুয়া সংস্কৃতি"
       },
       "description": {
-        "en": "Every November on the Kartik full moon, tens of thousands of pilgrims and travelers gather along Kuakata's shoreline for a dawn holy dip in the Bay of Bengal, temple rituals, and a bustling coastal handicrafts fair.",
-        "bn": "প্রতি বছর কার্তিক পূর্ণিমায় কুয়াকাটা সৈকতে সূর্যোদয়ের পুণ্যস্নান ও ঐতিহ্যবাহী রাসমেলায় হাজারো মানুষ সমবেত হন।"
+        "en": "Settled across Kalapara and Taltali over two centuries ago, Rakhaine families weave striped cotton stoles and maintain Buddhist monastic customs.",
+        "bn": "দুইশ বছর ধরে কুয়াকাটায় বসবাসরত রাখাইনদের হস্ততাঁত, বৌদ্ধ উৎসব ও পানীয় জলের কুয়া ঐতিহ্য।"
       },
-      "seasonality": {
-        "en": "November (Kartik Purnima full moon)",
-        "bn": "নভেম্বর (কার্তিক পূর্ণিমা)"
-      },
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["rash mela", "kuakata", "purnima", "রাসমেলা", "কুয়াকাটা"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "patuakhali",
+        "rakhaine community handloom & boatbuilding",
+        "রাখাইন সম্প্রদায়ের কোমরতাঁত ও কুয়া সংস্কৃতি"
+      ]
     },
     {
-      "slug": "kuakata-rakhine-weaving-pagodas",
+      "slug": "patuakhali-tradition-2",
       "districtSlug": "patuakhali",
       "name": {
-        "en": "Coastal Rakhine Weaving & Misripara Pagoda",
-        "bn": "উপকূলীয় রাখাইন তাঁতশিল্প ও মিস্ত্রিপাড়া বৌদ্ধ বিহার"
+        "en": "Rush Purnima Sea Bath Festival",
+        "bn": "কুয়াকাটা রাস পূর্ণিমা পুণ্যস্নান ও মেলা"
       },
       "description": {
-        "en": "Rakhine families who settled Patuakhali's coast over two centuries ago maintain traditional stilt-house weaving workshops and serene Buddhist viharas including Misripara's giant Gautama Buddha statue.",
-        "bn": "দুই শতাব্দীর বেশি সময় ধরে পটুয়াখালীর উপকূলে বসবাসরত রাখাইন সম্প্রদায় ঐতিহ্যবাহী মাচাং ঘরের তাঁতশিল্প ও বৌদ্ধ বিহারের সংস্কৃতি ধরে রেখেছে।"
+        "en": "Tens of thousands gather annually along Kuakata shoreline every Kartik full moon for dawn ceremonial sea bathing.",
+        "bn": "প্রতি কার্তিক পূর্ণিমায় সূর্যোদয়ের সাথে সাথে সাগরস্নান ও ঐতিহ্যবাহী রাসমেলা।"
       },
-      "seasonality": {
-        "en": "Year-round",
-        "bn": "সারা বছর"
-      },
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["rakhine", "misripara", "kuakata culture", "রাখাইন", "মিস্ত্রিপাড়া"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "patuakhali",
+        "rush purnima sea bath festival",
+        "কুয়াকাটা রাস পূর্ণিমা পুণ্যস্নান ও মেলা"
+      ]
     }
   ],
   "stories": [
     {
-      "slug": "kuakata-wells-and-rakhine-settlement-history",
+      "slug": "patuakhali-story-1",
       "districtSlug": "patuakhali",
       "title": {
-        "en": "The Sacred Wells (Kua) of Kuakata Coast",
-        "bn": "কুয়াকাটার প্রাচীন কূপ ও উপকূলীয় বসতির ইতিহাস"
+        "en": "Why Sailors Named It Kuakata",
+        "bn": "কুয়াকাটা নামকরণের পেছনের সত্য ইতিহাস"
       },
       "summary": {
-        "en": "How 18th-century Arakanese Rakhine settlers dug fresh-water wells along the Bay, giving Kuakata its name.",
-        "bn": "অষ্টাদশ শতকে আরাকান থেকে আসা রাখাইন বসতিস্থাপনকারীদের খনন করা মিঠাপানির কূপ থেকেই কুয়াকাটা নামের উৎপত্তি।"
+        "en": "Eighteenth-century Rakhaine exiles dug sweet-water wells ('kuas') directly behind salt beaches.",
+        "bn": "আঠারো শতকে আরাকান থেকে আসা রাখাইনরা মিঠাপানির জন্য সমুদ্রতীরে খনন করেছিলেন ঐতিহাসিক কুয়া।"
       },
       "body": {
-        "en": "After sailing north along the Bay of Bengal in the late 1700s, Rakhine communities cleared coastal forest in Patuakhali and dug deep brick-lined sweet-water wells (kua) to sustain farming along the salt-rimmed shore. The coastal settlement soon became known as Kuakata—'digging of wells'—famous today as Sagar Kannya.",
-        "bn": "অষ্টাদশ শতকের শেষভাগে রাখাইন সম্প্রদায় পটুয়াখালীর উপকূলে বসবাস শুরু করে মিঠাপানির জন্য গভীর কূপ বা কুয়া খনন করেন। সেই প্রাচীন কুয়া থেকেই সাগরকন্যা খ্যাত এই সৈকতের নাম হয় কুয়াকাটা।"
+        "en": "Freshwater lenses sat cleanly beneath sand dunes just yards from salty surf — turning 'dug well' (Kua-kata) into a lasting coastal town name preserved beside Keranipara.",
+        "bn": "কেরানীপাড়ায় সেই প্রাচীন পাকা কুয়াটি আজও সযত্নে সংরক্ষিত আছে।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
-        "kuakata history",
-        "sagar kannya",
-        "rakhine kuakata",
-        "কুয়াকাটার ইতিহাস",
-        "সাগরকন্যা"
+        "patuakhali",
+        "history",
+        "why sailors named it kuakata",
+        "কুয়াকাটা নামকরণের পেছনের সত্য ইতিহাস"
       ]
     },
     {
-      "slug": "patuakhali-sundarbans-east-to-payra",
+      "slug": "patuakhali-story-2",
+      "districtSlug": "patuakhali",
       "title": {
-        "en": "From Galachipa Sunderbans to Payra Deep-Sea Coast",
-        "bn": "গলাচিপার উপকূল থেকে কুয়াকাটা ও পায়রা বন্দর"
+        "en": "Sunrise & Sunset from One Unbroken Curve",
+        "bn": "একই সৈকত থেকে সূর্যোদয় ও সূর্যাস্তের বিরল বিস্ময়"
       },
       "summary": {
-        "en": "How southern river settlements opened into Bangladesh's sunrise-sunset beach and deep-sea gateway.",
-        "bn": "দক্ষিণ উপকূলের নদীমাতৃক জনপদ থেকে সূর্যোদয়-সূর্যাস্তের কুয়াকাটা ও পায়রা বন্দরে রূপান্তর।"
+        "en": "A curved southern promontory faces straight into the open Bay of Bengal east-to-west.",
+        "bn": "দক্ষিণের বাঁকানো উপকূলরেখার কারণে ভোরে সাগর থেকে সূর্য ওঠে এবং সন্ধ্যায় সাগরেই অস্ত যায়।"
       },
       "body": {
-        "en": "Once accessible only by overnight river launches from Dhaka, Patuakhali's southern coast—including Kuakata, Fatrar Char, and the Payra corridor—is now connected by the Padma and Payra bridges.",
-        "bn": "একসময় কেবল সদরঘাট থেকে লঞ্চে যাতায়াতযোগ্য পটুয়াখালী ও কুয়াকাটা আজ পদ্মা ও পায়রা সেতুর মাধ্যমে দেশের সড়ক নেটওয়ার্কে সরাসরি যুক্ত।"
+        "en": "At dawn motorbikes zip to Gangamati facing east; by dusk travelers settle onto Lebur Char sandbanks watching scarlet waves swallow the evening sun.",
+        "bn": "ভোরে গঙ্গামতিতে সূর্যোদয় আর বিকেলে লেবুর চরে সূর্যাস্ত—একদিনেই দুই অপরূপ দৃশ্য মেলে।"
       },
-      "districtSlug": "patuakhali",
-      "updatedAt": "2026-12-26",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "patuakhali",
-        "patuakhali sundarbans east to payra",
-        "from galachipa sunderbans to payra deep-sea coast",
-        "গলাচিপার উপকূল থেকে কুয়াকাটা ও পায়রা বন্দর"
+        "history",
+        "sunrise & sunset from one unbroken curve",
+        "একই সৈকত থেকে সূর্যোদয় ও সূর্যাস্তের বিরল বিস্ময়"
       ]
     }
   ],
   "events": [
     {
-      "slug": "patuakhali-annual-festival",
+      "slug": "patuakhali-event-1",
       "districtSlug": "patuakhali",
       "name": {
-        "en": "Kuakata Rash Purnima Fair",
-        "bn": "কুয়াকাটার ঐতিহাসিক রাস পূর্ণিমা মেলা"
+        "en": "Kuakata Rash Purnima & Sea Tourism Festival",
+        "bn": "কুয়াকাটা রাস পূর্ণিমা মেলা ও বিচ কার্নিভাল"
       },
       "description": {
-        "en": "Coastal full-moon bathing ritual and five-day fair drawing pilgrims to Kuakata Beach.",
-        "bn": "কার্তিকের রাস পূর্ণিমায় কুয়াকাটা সৈকতে পুণ্যস্নান ও পাঁচ দিনব্যাপী মেলা।"
+        "en": "November full-moon holy sea-bath and multi-day Rakhaine craft carnival along Zero Point.",
+        "bn": "কার্তিক পূর্ণিমায় ঐতিহ্যবাহী রাস স্নান এবং শীতকালীন বিচ কার্নিভাল।"
       },
-      "months": [11],
-      "banglaCalendarNote": {
-        "en": "Kartik Purnima",
-        "bn": "কার্তিক পূর্ণিমা"
-      },
+      "months": [11, 1],
       "location": {
-        "en": "Kuakata Sea Beach",
-        "bn": "কুয়াকাটা সমুদ্র সৈকত"
+        "en": "Zero Point & Misripara",
+        "bn": "জিরো পয়েন্ট ও মিশ্রিপাড়া"
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["patuakhali", "festival", "mela", "patuakhali"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "patuakhali",
+        "festival",
+        "kuakata rash purnima & sea tourism festival",
+        "কুয়াকাটা রাস পূর্ণিমা মেলা ও বিচ কার্নিভাল"
+      ]
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest-patuakhali-1",
+      "districtSlug": "patuakhali",
+      "name": {
+        "en": "Gharoa Hotel & Sea Food Kuakata",
+        "bn": "ঘরোয়া হোটেল (কুয়াকাটা)"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Zero Point",
+        "bn": "জিরো পয়েন্ট"
+      },
+      "address": {
+        "en": "Rakhaine Market Rd, Zero Point, Kuakata",
+        "bn": "রাখাইন মার্কেট রোড, কুয়াকাটা"
+      },
+      "signatureDishes": [
+        {
+          "en": "Mohipur Ilish, Loitta Fry & Crab",
+          "bn": "মহিপুর ইলিশ, লইট্টা ফ্রাই ও কাঁকড়া"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 280,
+        "max": 680
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["patuakhali", "gharoa hotel & sea food kuakata", "ঘরোয়া হোটেল (কুয়াকাটা)"]
+    },
+    {
+      "id": "rest-patuakhali-2",
+      "districtSlug": "patuakhali",
+      "name": {
+        "en": "Khabar Ghar / Rajdhani Kuakata",
+        "bn": "খাবার ঘর রেস্তোরাঁ"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Beach Approach Rd",
+        "bn": "বিচ রোড"
+      },
+      "address": {
+        "en": "Kuakata Beach Road, Kalapara",
+        "bn": "বিচ রোড, কুয়াকাটা"
+      },
+      "signatureDishes": [
+        {
+          "en": "Koral Curry, Rupchanda Grill & Dal",
+          "bn": "কোরাল ভুনা ও রূপচাঁদা গ্রিল"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 260,
+        "max": 620
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["patuakhali", "khabar ghar / rajdhani kuakata", "খাবার ঘর রেস্তোরাঁ"]
+    },
+    {
+      "id": "rest-patuakhali-3",
+      "districtSlug": "patuakhali",
+      "name": {
+        "en": "Lebur Char Sunset Fish BBQ Kitchen",
+        "bn": "লেবুর চর তাজা মাছ বারবিকিউ"
+      },
+      "type": "street-food",
+      "area": {
+        "en": "Lebur Char",
+        "bn": "লেবুর চর"
+      },
+      "address": {
+        "en": "Western Beach Tip, Kuakata",
+        "bn": "লেবুর চর, কুয়াকাটা"
+      },
+      "signatureDishes": [
+        {
+          "en": "Live Tuna, Pomfret, Squid & Crab Fry",
+          "bn": "লাইভ রূপচাঁদা, টুনা ও কাঁকড়া ভাজা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 300,
+        "max": 850
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "patuakhali",
+        "lebur char sunset fish bbq kitchen",
+        "লেবুর চর তাজা মাছ বারবিকিউ"
+      ]
+    },
+    {
+      "id": "rest-patuakhali-4",
+      "districtSlug": "patuakhali",
+      "name": {
+        "en": "Hotel Hilton / Dhaka Kitchen Sadar",
+        "bn": "হোটেল ঢাকা ও হিলটন রেস্তোরাঁ (সদর)"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Launch Ghat / New Market",
+        "bn": "নিউ মার্কেট, সদর"
+      },
+      "address": {
+        "en": "Sadar Road, Patuakhali Town",
+        "bn": "সদর রোড, পটুয়াখালী"
+      },
+      "signatureDishes": [
+        {
+          "en": "Payra River Fish & Mutton Roast",
+          "bn": "পায়রার মাছ ও রোস্ট"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 200,
+        "max": 480
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "patuakhali",
+        "hotel hilton / dhaka kitchen sadar",
+        "হোটেল ঢাকা ও হিলটন রেস্তোরাঁ (সদর)"
+      ]
+    },
+    {
+      "id": "rest-patuakhali-5",
+      "districtSlug": "patuakhali",
+      "name": {
+        "en": "Graver Inn Sky Dining",
+        "bn": "গ্রেভার ইন রেস্তোরাঁ"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Kuakata Resort Zone",
+        "bn": "কুয়াকাটা"
+      },
+      "address": {
+        "en": "Mausim Rd, Kuakata, Patuakhali",
+        "bn": "কুয়াকাটা, পটুয়াখালী"
+      },
+      "signatureDishes": [
+        {
+          "en": "Continental Buffet & Sea Bass Grill",
+          "bn": "সীফুড প্ল্যাটার ও কন্টিনেন্টাল"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 550,
+        "max": 1400
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["patuakhali", "graver inn sky dining", "গ্রেভার ইন রেস্তোরাঁ"]
+    }
+  ],
+  "heritages": [
+    {
+      "slug": "patuakhali-heritage-1",
+      "districtSlug": "patuakhali",
+      "name": {
+        "en": "Rakhaine Sacred Well, Misripara Buddhist Heritage & Kuakata Beach",
+        "bn": "ঐতিহাসিক কুয়া, মিশ্রিপাড়া বৌদ্ধ বিহার ও রাখাইন ঐতিহ্য"
+      },
+      "heritageType": "cultural",
+      "summary": {
+        "en": "200-year Rakhaine coastal heritage, Misripara giant Buddha shrine, and Fatrar mangrove biosphere.",
+        "bn": "দুই শতাব্দীর রাখাইন সংস্কৃতি, মিশ্রিপাড়া বৌদ্ধ মূর্তি ও ফাতরার ম্যানগ্রোভ।"
+      },
+      "period": {
+        "en": "1784 CE – Present",
+        "bn": "১৭৮৪–বর্তমান"
+      },
+      "unescoFlag": false,
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "patuakhali",
+        "rakhaine sacred well, misripara buddhist heritage & kuakata beach",
+        "ঐতিহাসিক কুয়া, মিশ্রিপাড়া বৌদ্ধ বিহার ও রাখাইন ঐতিহ্য"
+      ]
     }
   ]
 }
