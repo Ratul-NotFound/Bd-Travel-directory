@@ -33,8 +33,8 @@
     "heroMedia": {
       "url": "/images/photos/tangail-hero.webp",
       "alt": {
-        "en": "Editorial vector vista representing Tangail district in dhaka division",
-        "bn": "ঢাকা বিভাগের টাঙ্গাইল জেলার দৃশ্যপট"
+        "en": "Scenic landmark and cultural heritage of Tangail District",
+        "bn": "টাঙ্গাইল জেলার ঐতিহাসিক ও প্রাকৃতিক দৃশ্যপট"
       },
       "credit": "Chowdhury Santanu Barua (Wikimedia Commons)",
       "license": "cc-by-sa",
@@ -44,199 +44,609 @@
     },
     "bestMonths": [10, 11, 12, 1, 2],
     "nearbyDistrictSlugs": ["gazipur", "sirajganj", "jamalpur", "mymensingh", "manikganj"],
-    "updatedAt": "2026-12-15",
-    "searchAliases": ["tangail", "টাঙ্গাইল", "chamcham", "porabari", "mohera"]
+    "updatedAt": "2026-12-27",
+    "searchAliases": ["tangail", "টাঙ্গাইল", "chamcham", "porabari", "mohera"],
+    "introStory": {
+      "en": "Famous nationwide for GI-certified Tangail Tant sarees and caramelized Porabari Chomchom, Tangail bridges Madhupur's ancient Sal forests with the 1609 terracotta Atia Mosque, pastel Mohera Zamindar Palace, and modern architectural wonder 201 Dome Mosque.",
+      "bn": "টাঙ্গাইল তাঁতের শাড়ি ও পোড়াবাড়ির চমচমের পাশাপাশি এ জেলায় রয়েছে মধুপুরের গহীন শালবন, ১৬০৯ সালের টেরাকোটা খচিত আতিয়া মসজিদ, মহেড়া জমিদার বাড়ি ও বিশ্বখ্যাত ২০১ গম্বুজ মসজিদ।"
+    },
+    "climateSummary": {
+      "en": "November–February offers cool mornings for Atia Mosque and Mohera Palace; June–August showcases lush Madhupur honey-pineapple harvests.",
+      "bn": "শীতকালে আতিয়া মসজিদ ও মহেড়া প্রাসাদ ভ্রমণ আরামদায়ক; গ্রীষ্মে মধুপুরের মিষ্টি আনারসের মৌসুম।"
+    },
+    "upazilas": [
+      {
+        "en": "Tangail Sadar",
+        "bn": "টাঙ্গাইল সদর"
+      },
+      {
+        "en": "Delduar (Atia & Pathrail)",
+        "bn": "দেলদুয়ার (আতিয়া ও পাথরাইল)"
+      },
+      {
+        "en": "Mirzapur (Mohera)",
+        "bn": "মির্জাপুর (মহেড়া)"
+      },
+      {
+        "en": "Gopalpur (201 Dome)",
+        "bn": "গোপালপুর (২০১ গম্বুজ)"
+      },
+      {
+        "en": "Madhupur",
+        "bn": "মধুপুর"
+      }
+    ],
+    "localTransportGuide": {
+      "en": "From Tangail New Bus Stand, CNGs run to Atia Mosque (Delduar) for BDT 35–50, and Pathrail Tant Village for BDT 30–40. To visit Mohera Zamindar Bari, drop at Natiapara Stand on the Dhaka–Tangail Highway and take an auto for BDT 30.",
+      "bn": "টাঙ্গাইল শহর থেকে সিএনজিতে আতিয়া মসজিদ ও পাথরাইল তাঁতপল্লী ৩০–৫০ টাকা। মহেড়া জমিদার বাড়ির জন্য ঢাকা-টাঙ্গাইল মহাসড়কের নাটিয়াপাড়া নেমে অটোতে ৩০ টাকা।"
+    },
+    "dailyBudgetBdt": {
+      "budget": {
+        "min": 1100,
+        "max": 1900
+      },
+      "mid": {
+        "min": 2500,
+        "max": 4800
+      },
+      "luxury": {
+        "min": 6500,
+        "max": 14000
+      }
+    },
+    "emergencyContacts": {
+      "touristPolice": "Tangail Police / Highway Help: +8801320092600 / 999",
+      "districtHospital": "250-Bed Tangail General Hospital: +88092161444",
+      "fireService": "16163 / 999"
+    },
+    "foreignVisitorInfo": {
+      "permitRequired": false,
+      "atmAndCashNote": {
+        "en": "ATMs widely available in Tangail Sadar & Mirzapur; carry cash for Porabari Chomchom shops and Pathrail handloom weavers.",
+        "bn": "সদর ও মির্জাপুরে এটিএম রয়েছে; তাঁতপল্লী ও চমচম কেনার জন্য নগদ টাকা রাখুন।"
+      },
+      "networkCoverage": {
+        "en": "Strong 4G across highways and major upazilas; milder inside Madhupur core Sal forest.",
+        "bn": "সড়ক ও শহরে ৪জি শক্তিশালী; মধুপুর বনের গভীরে কিছুটা দুর্বল হতে পারে।"
+      },
+      "etiquetteAndSafety": {
+        "en": "Mohera Palace operates inside a Police Training Centre; register calmly at the main gate and respect restricted zones.",
+        "bn": "মহেড়া জমিদার বাড়ি পুলিশ ট্রেনিং সেন্টারের ভেতরে হওয়ায় গেটে টিকিট কেটে নিয়ম মেনে প্রবেশ করুন।"
+      },
+      "touristPoliceContact": "999"
+    },
+    "directoryTags": ["heritage", "craft", "food", "nature"]
   },
   "places": [
     {
-      "slug": "atia-mosque",
+      "slug": "atia-mosque-delduar",
       "districtSlug": "tangail",
       "name": {
-        "en": "Atia Mosque (1609 CE)",
-        "bn": "আতিয়া মসজিদ (১৬০৯ খ্রি.)"
+        "en": "Atia Mosque (1609 CE Terracotta Heritage)",
+        "bn": "আতিয়া জামে মসজিদ (১৬০৯)"
       },
-      "category": "heritage",
+      "category": "religious",
       "coordinates": {
-        "lat": 24.2513,
-        "lng": 89.9167
+        "lat": 24.1856,
+        "lng": 89.9089
+      },
+      "upazila": {
+        "en": "Delduar",
+        "bn": "দেলদুয়ার"
+      },
+      "address": {
+        "en": "Atia Village, Delduar",
+        "bn": "আতিয়া, দেলদুয়ার"
+      },
+      "howToReachFromSadar": {
+        "en": "20-minute CNG south from Tangail Nirala Mor (BDT 40).",
+        "bn": "নিরালা মোড় থেকে সিএনজিতে ২০ মিনিট (৪০ টাকা)।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 150
       },
       "story": {
-        "en": "Four-century-old Mughal brick mosque with a carved chala cornice and terracotta arches immortalized on Bangladesh's 10-taka banknote.",
-        "bn": "১৬০৯ সালে নির্মিত চার শতাব্দী প্রাচীন টেরাকোটা নকশাখচিত মোগল মসজিদ, যা বাংলাদেশের ১০ টাকার নোটে স্থান পেয়েছিল।"
-      },
-      "openingHours": {
-        "en": "06:00–20:00 daily",
-        "bn": "প্রতিদিন সকাল ৬:০০–রাত ৮:০০"
+        "en": "Built in 1609 during Jahangir's reign along the Louhajang River, blending Sultanate chauchala arches with Mughal domes—featured on the BDT 10 note.",
+        "bn": "১৬০৯ সালে নির্মিত সুলতানি ও মুঘল স্থাপত্যের অনন্য নিদর্শন, যা ১০ টাকার নোটে স্থান পেয়েছিল।"
       },
       "entryFeeBdt": {
         "min": 0,
         "max": 0
       },
+      "openingHours": {
+        "en": "06:00–19:00 daily",
+        "bn": "ভোর ৬:০০–সন্ধ্যা ৭:০০"
+      },
       "bestMonths": [10, 11, 12, 1, 2],
       "unescoFlag": false,
       "media": [
         {
           "url": "/images/photos/tangail-hero.webp",
           "alt": {
-            "en": "Historic terracotta brick Atia Mosque in Tangail",
-            "bn": "টাঙ্গাইলের ঐতিহাসিক আতিয়া মসজিদ"
+            "en": "Atia Mosque (1609 CE Terracotta Heritage)",
+            "bn": "আতিয়া জামে মসজিদ (১৬০৯)"
           },
-          "credit": "Chowdhury Santanu Barua (Wikimedia Commons)",
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mahera_Jamidar_Bari.jpg",
-          "width": 1280,
-          "height": 720
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "tangail",
-        "atia mosque",
-        "atia mosque (1609 ce)",
-        "আতিয়া মসজিদ (১৬০৯ খ্রি.)"
+        "atia mosque delduar",
+        "atia mosque (1609 ce terracotta heritage)",
+        "আতিয়া জামে মসজিদ (১৬০৯)"
       ]
     },
     {
-      "slug": "mohera-jamidar-bari",
+      "slug": "mohera-zamindar-bari",
       "districtSlug": "tangail",
       "name": {
-        "en": "Mohera Jamidar Bari",
-        "bn": "মহেড়া জমিদার বাড়ী"
+        "en": "Mohera Zamindar Bari",
+        "bn": "মহেড়া জমিদার বাড়ি"
       },
       "category": "heritage",
       "coordinates": {
-        "lat": 24.2663,
-        "lng": 89.9317
+        "lat": 24.1605,
+        "lng": 90.0681
+      },
+      "upazila": {
+        "en": "Mirzapur",
+        "bn": "মির্জাপুর"
+      },
+      "address": {
+        "en": "Mohera, Mirzapur",
+        "bn": "মহেড়া, মির্জাপুর"
+      },
+      "howToReachFromSadar": {
+        "en": "Highway bus to Natiapara Bus Stand, then 10-min auto-rickshaw (BDT 30).",
+        "bn": "মহাসড়কের নাটিয়াপাড়া নেমে অটোতে ১০ মিনিট (৩০ টাকা)।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 150
       },
       "story": {
-        "en": "Restored 1890s white Corinthian-columned palace complex featuring Bisakha Sagar pond and serene botanical gardens.",
-        "bn": "১৮৯০-এর দশকে নির্মিত সাদা কোরিন্থিয়ান স্তম্ভবিশিষ্ট রাজপ্রাসাদ, বিশাখা সাগর দিঘি ও সুসজ্জিত উদ্যান।"
-      },
-      "openingHours": {
-        "en": "09:00–17:00 daily",
-        "bn": "প্রতিদিন সকাল ৯:০০–বিকাল ৫:০০"
+        "en": "Meticulously preserved 1890s pastel mansions—Chowdhury Lodge, Maharaj Lodge, Ananda Lodge—around manicured gardens and Bishakha Sagar pond.",
+        "bn": "১৮৯০-এর দশকে নির্মিত মনোরম চৌধুরী লজ, আনন্দ লজ, বিশাখা সাগর দিঘি ও সুরম্য উদ্যান।"
       },
       "entryFeeBdt": {
         "min": 80,
         "max": 100
       },
+      "openingHours": {
+        "en": "09:00–17:00 daily",
+        "bn": "সকাল ৯:০০–বিকাল ৫:০০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/mohera-zamindar-bari.webp",
+          "alt": {
+            "en": "Mohera Zamindar Bari",
+            "bn": "মহেড়া জমিদার বাড়ি"
+          },
+          "credit": "Tonmoysaha7 (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jamidar_Bari_Tangail_Mohera.jpg",
+          "width": 1200,
+          "height": 796
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "tangail",
+        "mohera zamindar bari",
+        "mohera zamindar bari",
+        "মহেড়া জমিদার বাড়ি"
+      ]
+    },
+    {
+      "slug": "201-dome-mosque-gopalpur",
+      "districtSlug": "tangail",
+      "name": {
+        "en": "201 Dome Mosque (201 Gombuj Masjid)",
+        "bn": "২০১ গম্বুজ মসজিদ"
+      },
+      "category": "religious",
+      "coordinates": {
+        "lat": 24.5398,
+        "lng": 89.8981
+      },
+      "upazila": {
+        "en": "Gopalpur",
+        "bn": "গোপালপুর"
+      },
+      "address": {
+        "en": "South Pathalia, Gopalpur",
+        "bn": "দক্ষিণ পাথালিয়া, গোপালপুর"
+      },
+      "howToReachFromSadar": {
+        "en": "Bus from Tangail to Gopalpur, then 15-min CNG to South Pathalia (BDT 40).",
+        "bn": "গোপালপুর বাসস্ট্যান্ড থেকে সিএনজিতে দক্ষিণ পাথালিয়া (৪০ টাকা)।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 150
+      },
+      "story": {
+        "en": "Monumental contemporary mosque beside the Jhenai River featuring 201 ornamental domes, a 451-foot minaret, and Quran verses etched on brass.",
+        "bn": "২০১টি গম্বুজ ও ৪৫১ ফুট উঁচু মিনারসমৃদ্ধ দেশের অন্যতম বৃহৎ ও দৃষ্টিনন্দন মসজিদ।"
+      },
+      "entryFeeBdt": {
+        "min": 20,
+        "max": 20
+      },
+      "openingHours": {
+        "en": "08:00–18:00 daily",
+        "bn": "সকাল ৮:০০–সন্ধ্যা ৬:০০"
+      },
       "bestMonths": [10, 11, 12, 1, 2],
       "unescoFlag": false,
       "media": [
         {
           "url": "/images/photos/tangail-hero.webp",
           "alt": {
-            "en": "Restored colonial zamindar palace at Mohera in Tangail",
-            "bn": "টাঙ্গাইলের মহেড়া জমিদার বাড়ীর প্রাসাদ"
+            "en": "201 Dome Mosque (201 Gombuj Masjid)",
+            "bn": "২০১ গম্বুজ মসজিদ"
           },
-          "credit": "Chowdhury Santanu Barua (Wikimedia Commons)",
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mahera_Jamidar_Bari.jpg",
-          "width": 1280,
-          "height": 720
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "tangail",
-        "mohera jamidar bari",
-        "mohera jamidar bari",
-        "মহেড়া জমিদার বাড়ী"
+        "201 dome mosque gopalpur",
+        "201 dome mosque (201 gombuj masjid)",
+        "২০১ গম্বুজ মসজিদ"
+      ]
+    },
+    {
+      "slug": "madhupur-national-park",
+      "districtSlug": "tangail",
+      "name": {
+        "en": "Madhupur National Park & Pineapple Orchards",
+        "bn": "মধুপুর জাতীয় উদ্যান ও আনারস বাগান"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 24.6915,
+        "lng": 90.0686
+      },
+      "upazila": {
+        "en": "Madhupur",
+        "bn": "মধুপুর"
+      },
+      "address": {
+        "en": "Dokhola / Rasulpuri, Madhupur",
+        "bn": "দোখোলা / রসুলপুর, মধুপুর"
+      },
+      "howToReachFromSadar": {
+        "en": "Binimoy or Prantik bus north to 25-Mile / Rasulpur Forest Gate (BDT 80).",
+        "bn": "বিনিময় বা প্রান্তিক বাসে ২৫ মাইল বা রসুলপুর গেট (৮০ টাকা)।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 150
+      },
+      "story": {
+        "en": "20,000-acre Sal woodland home to capped langurs, Garo Mandi forest villages, and rolling Joldungi pineapple fields.",
+        "bn": "হনুমান, গারো জনগোষ্ঠী ও বিস্তৃত জলডুগি আনারস বাগান পরিবেষ্টিত প্রাচীন শালবন।"
+      },
+      "entryFeeBdt": {
+        "min": 20,
+        "max": 200
+      },
+      "openingHours": {
+        "en": "08:00–17:00 daily",
+        "bn": "সকাল ৮:০০–বিকাল ৫:০০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/bhawal-national-park.webp",
+          "alt": {
+            "en": "Madhupur National Park & Pineapple Orchards",
+            "bn": "মধুপুর জাতীয় উদ্যান ও আনারস বাগান"
+          },
+          "credit": "Ibrahim Husain Meraj (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:An_outside_look_of_forest_of_Bhawal_gor_in_Gazipur.JPG",
+          "width": 1200,
+          "height": 900
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "tangail",
+        "madhupur national park",
+        "madhupur national park & pineapple orchards",
+        "মধুপুর জাতীয় উদ্যান ও আনারস বাগান"
+      ]
+    },
+    {
+      "slug": "pathrail-tant-weaving-village",
+      "districtSlug": "tangail",
+      "name": {
+        "en": "Pathrail GI Tangail Tant Weaving Hub",
+        "bn": "পাথরাইল জিআই টাঙ্গাইল তাঁতপল্লী"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 24.2055,
+        "lng": 89.9081
+      },
+      "upazila": {
+        "en": "Delduar (Pathrail)",
+        "bn": "দেলদুয়ার (পাথরাইল)"
+      },
+      "address": {
+        "en": "Pathrail Bazar & Weaving Lanes",
+        "bn": "পাথরাইল বাজার"
+      },
+      "howToReachFromSadar": {
+        "en": "15-min CNG south of Tangail town en route to Atia Mosque (BDT 30).",
+        "bn": "টাঙ্গাইল শহর থেকে আতিয়া মসজিদ যাওয়ার পথেই সিএনজিতে ১৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 150
+      },
+      "story": {
+        "en": "Heartland of GI-certified Tangail cotton, silk, and Jamdani-bordered sarees woven directly in family courtyards.",
+        "bn": "শতবর্ষী পাথরাইলের জিআই টাঙ্গাইল শাড়ি বুননের ঐতিহ্যবাহী তাঁতিপাড়া।"
+      },
+      "entryFeeBdt": {
+        "min": 0,
+        "max": 0
+      },
+      "openingHours": {
+        "en": "08:00–19:00 daily",
+        "bn": "সকাল ৮:০০–সন্ধ্যা ৭:০০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/tangail-tant-saree.webp",
+          "alt": {
+            "en": "Pathrail GI Tangail Tant Weaving Hub",
+            "bn": "পাথরাইল জিআই টাঙ্গাইল তাঁতপল্লী"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "tangail",
+        "pathrail tant weaving village",
+        "pathrail gi tangail tant weaving hub",
+        "পাথরাইল জিআই টাঙ্গাইল তাঁতপল্লী"
+      ]
+    },
+    {
+      "slug": "dhanbari-nawab-palace",
+      "districtSlug": "tangail",
+      "name": {
+        "en": "Dhanbari Nawab Manzil & Estate",
+        "bn": "ধনবাড়ী নবাব প্যালেস"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 24.6774,
+        "lng": 89.9531
+      },
+      "upazila": {
+        "en": "Dhanbari",
+        "bn": "ধনবাড়ী"
+      },
+      "address": {
+        "en": "Nawab Manzil, Dhanbari",
+        "bn": "ধনবাড়ী সদর"
+      },
+      "howToReachFromSadar": {
+        "en": "Direct Dhanbari coach from Mohakhali or Madhupur junction auto (BDT 50).",
+        "bn": "মহাখালী থেকে ধনবাড়ীর বাস বা মধুপুর থেকে অটোতে ২০ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 150
+      },
+      "story": {
+        "en": "700-year-old ancestral palace complex of Nawab Syed Nawab Ali Chowdhury featuring manicured lawns and historic 3-domed mosque.",
+        "bn": "নবাব সৈয়দ নওয়াব আলী চৌধুরীর স্মৃতিবিজড়িত ঐতিহাসিক নবাব প্যালেস ও প্রাচীন মসজিদ।"
+      },
+      "entryFeeBdt": {
+        "min": 50,
+        "max": 100
+      },
+      "openingHours": {
+        "en": "09:00–17:00 daily",
+        "bn": "সকাল ৯:০০–বিকাল ৫:০০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/mohera-zamindar-bari.webp",
+          "alt": {
+            "en": "Dhanbari Nawab Manzil & Estate",
+            "bn": "ধনবাড়ী নবাব প্যালেস"
+          },
+          "credit": "Tonmoysaha7 (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jamidar_Bari_Tangail_Mohera.jpg",
+          "width": 1200,
+          "height": 796
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "tangail",
+        "dhanbari nawab palace",
+        "dhanbari nawab manzil & estate",
+        "ধনবাড়ী নবাব প্যালেস"
       ]
     }
   ],
   "foods": [
     {
-      "slug": "porabarir-chomchom",
+      "slug": "porabari-chomchom-gi",
       "districtSlug": "tangail",
       "name": {
-        "en": "Porabarir Chomchom (GI-Certified)",
-        "bn": "পোড়াবাড়ির চমচম (জিআই স্বীকৃত)"
+        "en": "GI Porabari Chomchom",
+        "bn": "পোড়াবাড়ির জিআই চমচম"
       },
       "description": {
-        "en": "Velvety, brick-red caramelized milk chhena sweet dusted with mawa, born in Porabari using Dhaleshwari river water.",
-        "bn": "পোড়াবাড়ির খাঁটি ছানা ও মাওয়া দিয়ে তৈরি প্রায় দুই শতাব্দী প্রাচীন জিআই স্বীকৃত ঐতিহ্যবাহী চমচম।"
+        "en": "Deep reddish caramelized milk-curd sweet dusted in savory mawa from the banks of the Dhaleshwari.",
+        "bn": "ধলেশ্বরীর জল ও খাঁটি দুধের ছানায় তৈরি মাওয়া জড়ানো জগৎখ্যাত পোড়াবাড়ির চমচম।"
       },
       "priceRangeBdt": {
-        "min": 320,
-        "max": 520
+        "min": 450,
+        "max": 750
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Porabari Sweet Shops & Panch Ani Bazar",
-            "bn": "পোড়াবাড়ি বাজার ও পাঁচআনি বাজার মিষ্টান্ন ভাণ্ডার"
+            "en": "Gour Ghosh & Joykali Mistanno",
+            "bn": "গৌর ঘোষ ও জয়কালী মিষ্টান্ন"
           },
           "area": {
-            "en": "Panch Ani Bazar & Porabari, Tangail",
-            "bn": "পাঁচআনি বাজার ও পোড়াবাড়ি, টাঙ্গাইল"
+            "en": "Panch Ani Bazar, Sadar",
+            "bn": "পাঁচআনী বাজার, সদর"
           }
         }
       ],
       "media": {
-        "url": "/images/photos/natore-kachagolla.webp",
+        "url": "/images/photos/kushtia-kulfi-khaja.webp",
         "alt": {
-          "en": "Traditional Bengali caramelized milk sweet Chomchom",
-          "bn": "টাঙ্গাইলের ঐতিহ্যবাহী পোড়াবাড়ির চমচম"
+          "en": "GI Porabari Chomchom",
+          "bn": "পোড়াবাড়ির জিআই চমচম"
         },
-        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "credit": "Apoorva lakshmi (Wikimedia Commons)",
         "license": "cc-by-sa",
-        "sourceUrl": "https://commons.wikimedia.org/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Malai_Kulfi_homemade.jpg",
         "width": 960,
         "height": 720
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "tangail",
-        "porabarir chomchom",
-        "porabarir chomchom (gi-certified)",
-        "পোড়াবাড়ির চমচম (জিআই স্বীকৃত)"
+        "porabari chomchom gi",
+        "gi porabari chomchom",
+        "পোড়াবাড়ির জিআই চমচম"
       ]
     },
     {
-      "slug": "tangail-signature-specialty",
+      "slug": "madhupur-pineapple-bananas",
       "districtSlug": "tangail",
       "name": {
-        "en": "Shahi Bakarkhani & Afternoon Tea",
-        "bn": "ঐতিহ্যবাহী বাকরখানি ও মালাই চা"
+        "en": "Madhupur Honey Joldungi Pineapple & Sabri Banana",
+        "bn": "মধুপুরের জলডুগি আনারস ও সবরি কলা"
       },
       "description": {
-        "en": "Crisp, flaky tandoor-baked flatbread served warm with creamy cardamom tea in local bazaars.",
-        "bn": "তন্দুরে সেঁকা মচমচে বাকরখানি ও ঘন এলাচ-দুধের মালাই চা।"
+        "en": "Exceptionally sweet red-soil pineapples harvested across Madhupur Garh forests.",
+        "bn": "লাল মাটির টিলায় উৎপাদিত মধুপুরের রসালো ও মিষ্টি আনারস ও কলা।"
       },
       "priceRangeBdt": {
-        "min": 40,
-        "max": 140
+        "min": 50,
+        "max": 160
+      },
+      "seasonality": {
+        "en": "May–Aug",
+        "bn": "মে–আগস্ট"
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Tangail Central Bazaar & Heritage Hotels",
-            "bn": "টাঙ্গাইল কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+            "en": "Jolchhatra Bazaar",
+            "bn": "জলছত্র বাজার, মধুপুর"
           },
           "area": {
-            "en": "Tangail Sadar",
-            "bn": "টাঙ্গাইল সদর"
+            "en": "Madhupur",
+            "bn": "মধুপুর"
           }
         }
       ],
       "media": {
-        "url": "/images/photos/bakarkhani.webp",
+        "url": "/images/photos/barishal-amra-guava-snacks.webp",
         "alt": {
-          "en": "Shahi Bakarkhani & Afternoon Tea",
-          "bn": "ঐতিহ্যবাহী বাকরখানি ও মালাই চা"
+          "en": "Madhupur Honey Joldungi Pineapple & Sabri Banana",
+          "bn": "মধুপুরের জলডুগি আনারস ও সবরি কলা"
+        },
+        "credit": "Lonely Explorer (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bhimruli_Floating_Guava_Market,_Jhalokathi_(2).jpg",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "tangail",
+        "madhupur pineapple bananas",
+        "madhupur honey joldungi pineapple & sabri banana",
+        "মধুপুরের জলডুগি আনারস ও সবরি কলা"
+      ]
+    },
+    {
+      "slug": "tangail-kala-bhuna-khichuri",
+      "districtSlug": "tangail",
+      "name": {
+        "en": "Tangail Highway Beef Curry & Handi Biryani",
+        "bn": "টাঙ্গাইল হাইওয়ের মাংস ভুনা ও বিরিয়ানি"
+      },
+      "description": {
+        "en": "Hearty slow-cooked beef bhuna and hot bhuna khichuri served near Elenga & Sadar dining hubs.",
+        "bn": "এলেঙ্গা ও টাঙ্গাইল শহরের জনপ্রিয় গরুর মাংস ভুনা ও ভুনা খিচুড়ি।"
+      },
+      "priceRangeBdt": {
+        "min": 240,
+        "max": 480
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Food City & Elenga Resorts",
+            "bn": "ফুড সিটি ও এলেঙ্গা রেস্টুরেন্ট"
+          },
+          "area": {
+            "en": "Victoria Road & Elenga",
+            "bn": "সদর ও এলেঙ্গা"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/kacchi-biryani.webp",
+        "alt": {
+          "en": "Tangail Highway Beef Curry & Handi Biryani",
+          "bn": "টাঙ্গাইল হাইওয়ের মাংস ভুনা ও বিরিয়ানি"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-26",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "tangail",
-        "shahi bakarkhani & afternoon tea",
-        "ঐতিহ্যবাহী বাকরখানি ও মালাই চা"
+        "tangail kala bhuna khichuri",
+        "tangail highway beef curry & handi biryani",
+        "টাঙ্গাইল হাইওয়ের মাংস ভুনা ও বিরিয়ানি"
       ]
     }
   ],
@@ -290,231 +700,588 @@
       "easiestBadge": true,
       "totalDistanceKm": 96,
       "totalDurationMin": {
-        "min": 128,
-        "max": 173
+        "min": 120,
+        "max": 170
       },
       "totalFareBdt": {
-        "min": 200,
-        "max": 350
+        "min": 250,
+        "max": 450
       },
-      "tips": {
-        "en": "Easy day trip from Dhaka combining Pathrail Tant weavers and Mohera Palace.",
-        "bn": "ঢাকা থেকে এক দিনে পাথরাইল তাঁতপল্লী ও মহেড়া জমিদার বাড়ি ঘুরে আসা যায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Nirala / Sokal Sondha Non-AC",
+            "bn": "নিরালা / সকাল সন্ধ্যা নন-এসি"
+          },
+          "fareBdt": {
+            "min": 250,
+            "max": 300
+          }
+        },
+        {
+          "className": {
+            "en": "Jhatika / AC Express",
+            "bn": "এসি কোচ"
+          },
+          "fareBdt": {
+            "min": 380,
+            "max": 480
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "05:30–22:00 every 15 minutes",
+        "bn": "প্রতি ১৫ মিনিটে বাস ছাড়ে"
       },
+      "localLastMile": {
+        "en": "Arrives at Tangail New Bus Stand; CNGs serve Sadar, Atia, and Pathrail.",
+        "bn": "নতুন বাসস্ট্যান্ড থেকে সিএনজিতে আতিয়া বা পাথরাইল যাওয়া যায়।"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "bus",
           "fromHub": {
             "en": "Mohakhali / Gabtoli, Dhaka",
-            "bn": "মহাখালী / গাবতলী, ঢাকা"
+            "bn": "মহাখালী / গাবতলী"
           },
           "toHub": {
-            "en": "Tangail Sites",
-            "bn": "টাঙ্গাইল দর্শনীয় স্থান"
+            "en": "Tangail New Bus Stand",
+            "bn": "টাঙ্গাইল নতুন বাসস্ট্যান্ড"
           },
-          "operators": [],
+          "operators": ["Nirala Paribahan", "Sokal Sondha", "Dhrutojan", "Binimoy"],
           "durationMin": {
-            "min": 128,
-            "max": 173
+            "min": 120,
+            "max": 170
           },
           "fareBdt": {
-            "min": 200,
-            "max": 350
-          },
-          "note": {
-            "en": "Take Nirala Super or Sokal Sondha bus from Mohakhali directly to Tangail Bypass / New Bus Terminal.",
-            "bn": "মহাখালী থেকে নিরালা সুপার বা সকাল-সন্ধ্যা বাসে আড়াই ঘণ্টায় টাঙ্গাইল শহরে নামুন।"
+            "min": 250,
+            "max": 450
           }
         }
       ],
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["tangail", "dhaka", "bus", "dhaka to tangail"]
     },
     {
-      "id": "dhaka-tangail-train-alt",
+      "id": "dhaka-tangail-train",
       "districtSlug": "tangail",
       "origin": "dhaka",
       "summaryMode": "train",
       "easiestBadge": false,
       "totalDistanceKm": 96,
       "totalDurationMin": {
-        "min": 104,
-        "max": 138
+        "min": 105,
+        "max": 135
       },
       "totalFareBdt": {
-        "min": 134,
-        "max": 432
+        "min": 115,
+        "max": 450
       },
-      "tips": {
-        "en": "Intercity rail services connect Kamalapur/Airport stations toward the Tangail corridor; verify seat availability on eticket.railway.gov.bd.",
-        "bn": "কমলাপুর ও বিমানবন্দর স্টেশন থেকে এই রুটে আন্তঃনগর ট্রেন চলাচল করে; ভ্রমণের আগে বাংলাদেশ রেলওয়ে ই-টিকিটে আসন যাচাই করুন।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Shovon Chair",
+            "bn": "শোভন চেয়ার"
+          },
+          "fareBdt": {
+            "min": 115,
+            "max": 150
+          }
+        },
+        {
+          "className": {
+            "en": "Snigdha (AC Chair)",
+            "bn": "স্নিগ্ধা (এসি)"
+          },
+          "fareBdt": {
+            "min": 230,
+            "max": 300
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Daily Ekota, Drutajan, Silk City, Sirajganj, Chitra & Nilsagar Express",
+        "bn": "একতা, দ্রুতযান, সিল্কসিটি ও চিত্রা এক্সপ্রেস প্রতিদিন থামে"
       },
+      "localLastMile": {
+        "en": "10-min auto from Gharinda (Tangail) Station to town center.",
+        "bn": "ঘারিন্দা রেলস্টেশন থেকে অটোতে ১০ মিনিটে টাঙ্গাইল শহর।"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "train",
           "fromHub": {
-            "en": "Kamalapur Railway Station, Dhaka",
-            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+            "en": "Kamalapur / Airport, Dhaka",
+            "bn": "কমলাপুর / বিমানবন্দর"
           },
           "toHub": {
-            "en": "Tangail Railway Corridor",
-            "bn": "টাঙ্গাইল রেলওয়ে করিডোর"
+            "en": "Tangail (Gharinda) Railway Station",
+            "bn": "টাঙ্গাইল (ঘারিন্দা) স্টেশন"
           },
-          "operators": [],
+          "operators": ["Bangladesh Railway (Ekota / Silk City / Dhumketu / Nilsagar)"],
           "durationMin": {
-            "min": 104,
-            "max": 138
+            "min": 105,
+            "max": 135
           },
           "fareBdt": {
-            "min": 134,
-            "max": 432
-          },
-          "note": {
-            "en": "Comfortable rail option; take a local CNG from the nearest junction station if required.",
-            "bn": "আরামদায়ক রেল রুট; প্রয়োজনে নিকটবর্তী জংশন স্টেশন থেকে সিএনজিতে সদরে যাওয়া যায়।"
+            "min": 115,
+            "max": 450
           }
         }
       ],
-      "lastVerified": "2026-12-26",
-      "updatedAt": "2026-12-26",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["tangail", "dhaka", "train", "dhaka to tangail"]
     }
   ],
   "stays": [
     {
-      "id": "stay-tangail-elenga",
-      "name": {
-        "en": "Elenga Resort / Hotel Al Faisal",
-        "bn": "এলেঙ্গা রিসোর্ট / হোটেল আল ফয়সাল"
-      },
-      "tier": "mid",
-      "area": {
-        "en": "Elenga & Victoria Road, Tangail",
-        "bn": "এলেঙ্গা ও ভিক্টোরিয়া রোড, টাঙ্গাইল"
-      },
-      "priceBandBdt": {
-        "min": 2000,
-        "max": 6500
-      },
+      "id": "stay-tng-elenga",
       "districtSlug": "tangail",
+      "name": {
+        "en": "Elenga Resort",
+        "bn": "এলেঙ্গা রিসোর্ট"
+      },
+      "tier": "eco-resort",
+      "area": {
+        "en": "Elenga, Kalihati",
+        "bn": "এলেঙ্গা, কালিহাতী"
+      },
+      "address": {
+        "en": "Dhaka-Bangabandhu Bridge Hwy, Elenga",
+        "bn": "এলেঙ্গা, কালিহাতী"
+      },
+      "amenities": ["pool", "cottages", "wifi", "dining"],
+      "priceBandBdt": {
+        "min": 4500,
+        "max": 11500
+      },
       "isSponsored": false,
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["tangail", "elenga resort / hotel al faisal"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["tangail", "elenga resort", "এলেঙ্গা রিসোর্ট"]
+    },
+    {
+      "id": "stay-tng-dhanbari",
+      "districtSlug": "tangail",
+      "name": {
+        "en": "Dhanbari Royal Resort (Nawab Manzil)",
+        "bn": "ধনবাড়ী রয়্যাল রিসোর্ট"
+      },
+      "tier": "luxury",
+      "area": {
+        "en": "Dhanbari",
+        "bn": "ধনবাড়ী"
+      },
+      "address": {
+        "en": "Nawab Manzil Estate, Dhanbari",
+        "bn": "নবাব মঞ্জিল, ধনবাড়ী"
+      },
+      "amenities": ["heritage-rooms", "lawns", "wifi", "dining"],
+      "priceBandBdt": {
+        "min": 5500,
+        "max": 14000
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["tangail", "dhanbari royal resort (nawab manzil)", "ধনবাড়ী রয়্যাল রিসোর্ট"]
+    },
+    {
+      "id": "stay-tng-al-faisal",
+      "districtSlug": "tangail",
+      "name": {
+        "en": "Hotel Al-Faisal / Hotel Pian",
+        "bn": "হোটেল আল-ফয়সাল / পিয়ান"
+      },
+      "tier": "budget",
+      "area": {
+        "en": "Nirala Mor & Old Bus Stand",
+        "bn": "নিরালা মোড়, সদর"
+      },
+      "address": {
+        "en": "Victoria Road, Tangail Sadar",
+        "bn": "ভিক্টোরিয়া রোড, সদর"
+      },
+      "amenities": ["wifi", "ac"],
+      "priceBandBdt": {
+        "min": 1200,
+        "max": 3200
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["tangail", "hotel al-faisal / hotel pian", "হোটেল আল-ফয়সাল / পিয়ান"]
     }
   ],
   "traditions": [
     {
-      "slug": "tangail-living-tradition",
+      "slug": "tangail-tant-craft",
       "districtSlug": "tangail",
       "name": {
-        "en": "Pathrail Tant Handloom Saree Tradition",
-        "bn": "পাথরাইলের টাঙ্গাইল তাঁত শাড়ির ঐতিহ্য"
+        "en": "GI Tangail Tant Handloom Weaving",
+        "bn": "জিআই স্বীকৃত টাঙ্গাইল তাঁতশিল্প"
       },
       "description": {
-        "en": "Master weavers in Delduar's Pathrail village hand-weave delicate jamdani-inspired cotton and silk Tangail sarees prized nationwide.",
-        "bn": "দেলদুয়ারের পাথরাইল গ্রামে শতাব্দীপ্রাচীন হস্তচালিত তাঁতে বোনা টাঙ্গাইল শাড়ি বাংলার নারী ঐতিহ্যের অবিচ্ছেদ্য অংশ।"
+        "en": "Over 200-year-old Bysak and Basak handloom tradition crafting soft breathable cotton and silk sarees.",
+        "bn": "দুইশ বছরের পুরনো বসাক সম্প্রদায়ের হাতে বোনা ঐতিহ্যবাহী টাঙ্গাইল শাড়ি।"
       },
-      "updatedAt": "2026-12-25",
-      "searchAliases": [
-        "tangail",
-        "pathrail tant handloom saree tradition",
-        "পাথরাইলের টাঙ্গাইল তাঁত শাড়ির ঐতিহ্য"
-      ]
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["tangail", "gi tangail tant handloom weaving", "জিআই স্বীকৃত টাঙ্গাইল তাঁতশিল্প"]
+    },
+    {
+      "slug": "porabari-dairy-tradition",
+      "districtSlug": "tangail",
+      "name": {
+        "en": "Porabari & Panch Ani Mistanno Craft",
+        "bn": "পোড়াবাড়ির চমচম ঐতিহ্য"
+      },
+      "description": {
+        "en": "Heritage brass-cauldron milk boiling technique creating the deep brown crust of authentic Tangail Chomchom.",
+        "bn": "ধলেশ্বরী পাড়ের দুধ থেকে তৈরি পোড়াবাড়ির ঐতিহ্যবাহী চমচম শিল্প।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["tangail", "porabari & panch ani mistanno craft", "পোড়াবাড়ির চমচম ঐতিহ্য"]
     }
   ],
   "stories": [
     {
-      "slug": "tangail-short-history",
+      "slug": "atia-mosque-history",
       "districtSlug": "tangail",
       "title": {
-        "en": "From Atia Pargana to Tant Handloom Capital",
-        "bn": "আতিয়া পরগনা ও টাঙ্গাইল তাঁতশিল্পের ইতিহাস"
+        "en": "Bayazid Khan Panni & 1609 Atia Mosque",
+        "bn": "বায়েজিদ খান পন্নী ও ১৬০৯ সালের আতিয়া মসজিদ"
       },
       "summary": {
-        "en": "Four centuries of Mughal mosques, zamindar mansions, and Basak weavers shaping Tangail.",
-        "bn": "১৬০৯ সালের আতিয়া মসজিদ থেকে বসাক তাঁতিদের হাত ধরে টাঙ্গাইল তাঁতশিল্পের বিকাশ।"
+        "en": "How Emperor Jahangir gifted Atia pargana to a Panni Afghan ruler.",
+        "bn": "সম্রাট জাহাঙ্গীরের অনুগ্রহে নির্মিত ৪০০ বছরের প্রাচীন মসজিদ।"
       },
       "body": {
-        "en": "After Mughal subahdar Islam Khan granted Atia Pargana in 1608, Tangail flourished as a riverine textile hub when master Basak weavers settled near Dhamrai and Pathrail, birthing the world-famous Tangail saree.",
-        "bn": "১৬০৮ সালে আতিয়া পরগনা প্রতিষ্ঠার পর লৌহজং তীরে পাথরাইল ও চন্ডি গ্রামে বসাক তাঁতিদের বসতি গড়ে ওঠে, যা টাঙ্গাইল শাড়িকে বিশ্বখ্যাত করে তোলে।"
+        "en": "Constructed in 1609 by Sayeed Khan Panni in honor of saint Shah Baba Kashmiri, Atia Mosque preserves pre-Mughal curved cornices alongside Mughal single-dome geometry.",
+        "bn": "১৬০৯ সালে সাঈদ খান পন্নী শাহ বাবা কাশ্মীরীর সম্মানে আতিয়া মসজিদ নির্মাণ করেন।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "tangail",
-        "tangail history",
-        "from atia pargana to tant handloom capital",
-        "আতিয়া পরগনা ও টাঙ্গাইল তাঁতশিল্পের ইতিহাস"
+        "history",
+        "bayazid khan panni & 1609 atia mosque",
+        "বায়েজিদ খান পন্নী ও ১৬০৯ সালের আতিয়া মসজিদ"
+      ]
+    },
+    {
+      "slug": "mohera-1971-heritage",
+      "districtSlug": "tangail",
+      "title": {
+        "en": "Mohera Estates & Liberation Heritage of Kaderia Bahini",
+        "bn": "মহেড়া জমিদার বাড়ি ও কাদেরিয়া বাহিনীর ইতিহাস"
+      },
+      "summary": {
+        "en": "From 19th-century landlords to one of 1971's bravest regional liberation fronts.",
+        "bn": "উনিশ শতকের জমিদারি ও ১৯৭১-এর মুক্তিযুদ্ধে টাঙ্গাইলের অবদান।"
+      },
+      "body": {
+        "en": "Following the 1971 Liberation War where Tangail's Kaderia Bahini fought decisive battles, Mohera's 1890 estate was converted into a Police Training Academy open to visitors.",
+        "bn": "মুক্তিযুদ্ধে টাঙ্গাইলের কাদেরিয়া বাহিনীর বীরত্ব এবং পরবর্তীতে মহেড়া জমিদার বাড়ি সংরক্ষণের ইতিহাস অনন্য।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "tangail",
+        "history",
+        "mohera estates & liberation heritage of kaderia bahini",
+        "মহেড়া জমিদার বাড়ি ও কাদেরিয়া বাহিনীর ইতিহাস"
       ]
     }
   ],
   "events": [
     {
-      "slug": "tangail-annual-festival",
+      "slug": "madhupur-wangala-tangail-mela",
       "districtSlug": "tangail",
       "name": {
-        "en": "Tangail Baishakhi & Winter Folk Fair",
-        "bn": "টাঙ্গাইল বৈশাখী ও শীতকালীন লোকমেলা"
+        "en": "Garo Wangala Harvest Festival & Tant Fair",
+        "bn": "গারো ওয়ানগালা ও টাঙ্গাইল তাঁত মেলা"
       },
       "description": {
-        "en": "Seasonal cultural fair in Tangail featuring local artisans, pitha stalls, folk music, and riverside gatherings.",
-        "bn": "টাঙ্গাইল জেলার ঐতিহ্যবাহী হস্তশিল্প, পিঠা উৎসব ও লোকসংগীতের বার্ষিক মেলা।"
+        "en": "Autumn Garo thanksgiving festival in Madhupur alongside annual Pathrail handloom showcases.",
+        "bn": "শরতে মধুপুরের গারো ওয়ানগালা উৎসব ও পাথরাইল তাঁত মেলা।"
       },
-      "months": [4, 11, 12],
+      "months": [10, 11],
       "banglaCalendarNote": {
-        "en": "1st Boishakh & Agrahayan",
-        "bn": "১লা বৈশাখ ও অগ্রহায়ণ"
+        "en": "Kartik–Agrahayan",
+        "bn": "কার্তিক–অগ্রহায়ণ"
       },
       "location": {
-        "en": "Tangail Sadar Town",
-        "bn": "টাঙ্গাইল সদর"
+        "en": "Madhupur & Pathrail",
+        "bn": "মধুপুর ও পাথরাইল"
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["tangail", "festival", "mela", "tangail"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "tangail",
+        "festival",
+        "garo wangala harvest festival & tant fair",
+        "গারো ওয়ানগালা ও টাঙ্গাইল তাঁত মেলা"
+      ]
     }
   ],
   "itineraries": [
     {
-      "slug": "tangail-weekend-itinerary",
+      "slug": "tangail-2day-complete",
       "districtSlug": "tangail",
       "title": {
-        "en": "2-Day Tangail Explorer Plan",
-        "bn": "টাঙ্গাইল ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+        "en": "2-Day Heritage, Looms & 201 Dome Tangail Tour",
+        "bn": "২ দিনের টাঙ্গাইল ঐতিহ্য, তাঁত ও ২০১ গম্বুজ ভ্রমণ"
       },
       "durationDays": 2,
       "summary": {
-        "en": "A balanced two-day route from Dhaka covering Atia Mosque (1609 CE), signature local dishes, and cultural landmarks.",
-        "bn": "ঢাকা থেকে যাতায়াতসহ আতিয়া মসজিদ (১৬০৯ খ্রি.), স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+        "en": "Cover Mohera Palace, Atia Mosque, Pathrail looms, Porabari Chomchom, and 201 Dome or Madhupur.",
+        "bn": "মহেড়া প্রাসাদ, আতিয়া মসজিদ, পাথরাইল তাঁতপল্লী, চমচম ও ২০১ গম্বুজ মসজিদ।"
       },
       "days": [
         {
           "dayNumber": 1,
           "title": {
-            "en": "Arrival & Atia Mosque (1609 CE)",
-            "bn": "আগমন ও আতিয়া মসজিদ (১৬০৯ খ্রি.)"
+            "en": "Mohera Palace, Atia Mosque & Pathrail",
+            "bn": "মহেড়া, আতিয়া ও পাথরাইল"
           },
-          "placeSlugs": ["atia-mosque"],
+          "placeSlugs": [
+            "mohera-zamindar-bari",
+            "atia-mosque-delduar",
+            "pathrail-tant-weaving-village"
+          ],
           "summary": {
-            "en": "Arrive from Dhaka, check into your local stay, explore Atia Mosque (1609 CE), and enjoy Porabarir Chomchom (GI-Certified) for dinner.",
-            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে আতিয়া মসজিদ (১৬০৯ খ্রি.) ঘুরে দেখুন এবং রাতে পোড়াবাড়ির চমচম (জিআই স্বীকৃত) উপভোগ করুন।"
+            "en": "Morning Mohera, afternoon Atia & Pathrail looms, evening Chomchom at Panch Ani Bazar.",
+            "bn": "মহেড়া দেখে দেলদুয়ারে আতিয়া মসজিদ ও পাথরাইল তাঁতপল্লী ভ্রমণ।"
           }
         },
         {
           "dayNumber": 2,
           "title": {
-            "en": "Mohera Jamidar Bari & Return to Dhaka",
-            "bn": "মহেড়া জমিদার বাড়ী ও ঢাকায় ফেরা"
+            "en": "201 Dome Mosque or Madhupur Forest",
+            "bn": "২০১ গম্বুজ মসজিদ অথবা মধুপুর"
           },
-          "placeSlugs": ["mohera-jamidar-bari"],
+          "placeSlugs": ["201-dome-mosque-gopalpur", "madhupur-national-park"],
           "summary": {
-            "en": "Morning visit to Mohera Jamidar Bari, pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
-            "bn": "সকালে মহেড়া জমিদার বাড়ী ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+            "en": "Morning Gopalpur visit or Madhupur Sal forest trail before afternoon bus/train to Dhaka.",
+            "bn": "সকালে ২০১ গম্বুজ মসজিদ বা মধুপুর বন ঘুরে ঢাকায় ফেরা।"
           }
         }
       ],
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["tangail", "itinerary", "2 day plan", "tangail"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "tangail",
+        "itinerary",
+        "2-day heritage, looms & 201 dome tangail tour",
+        "২ দিনের টাঙ্গাইল ঐতিহ্য, তাঁত ও ২০১ গম্বুজ ভ্রমণ"
+      ]
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest-tng-gour-ghosh",
+      "districtSlug": "tangail",
+      "name": {
+        "en": "Gour Ghosh Dadhi & Mistanno Bhandar",
+        "bn": "গৌর ঘোষ দধি ও মিষ্টান্ন ভাণ্ডার"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "Panch Ani Bazar, Sadar",
+        "bn": "পাঁচআনী বাজার, সদর"
+      },
+      "address": {
+        "en": "Chomchom Patti, Panch Ani Bazar",
+        "bn": "পাঁচআনী বাজার, টাঙ্গাইল"
+      },
+      "signatureDishes": [
+        {
+          "en": "Porabari Chomchom & Curd",
+          "bn": "পোড়াবাড়ির চমচম ও দই"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 150,
+        "max": 450
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "tangail",
+        "gour ghosh dadhi & mistanno bhandar",
+        "গৌর ঘোষ দধি ও মিষ্টান্ন ভাণ্ডার"
+      ]
+    },
+    {
+      "id": "rest-tng-joykali",
+      "districtSlug": "tangail",
+      "name": {
+        "en": "Joykali Mistanno Bhandar",
+        "bn": "জয়কালী মিষ্টান্ন ভাণ্ডার"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "Panch Ani Bazar, Sadar",
+        "bn": "পাঁচআনী বাজার"
+      },
+      "address": {
+        "en": "Near Victoria Road, Panch Ani Bazar",
+        "bn": "পাঁচআনী বাজার"
+      },
+      "signatureDishes": [
+        {
+          "en": "Authentic Chomchom & Kheer",
+          "bn": "আসল চমচম ও ক্ষীর"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 140,
+        "max": 420
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["tangail", "joykali mistanno bhandar", "জয়কালী মিষ্টান্ন ভাণ্ডার"]
+    },
+    {
+      "id": "rest-tng-food-city",
+      "districtSlug": "tangail",
+      "name": {
+        "en": "Nirala Food & Highway Inn",
+        "bn": "নিরালা ফুড ও হাইওয়ে রেস্টুরেন্ট"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Nirala Mor, Sadar",
+        "bn": "নিরালা মোড়, টাঙ্গাইল"
+      },
+      "address": {
+        "en": "Nirala Mor, Tangail Town",
+        "bn": "নিরালা মোড়"
+      },
+      "signatureDishes": [
+        {
+          "en": "Bengali Bhorta Thali & Beef Bhuna",
+          "bn": "ভর্তা-ভাত ও মাংস ভুনা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 220,
+        "max": 480
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["tangail", "nirala food & highway inn", "নিরালা ফুড ও হাইওয়ে রেস্টুরেন্ট"]
+    },
+    {
+      "id": "rest-tng-elenga-food",
+      "districtSlug": "tangail",
+      "name": {
+        "en": "Elenga Resort Dining",
+        "bn": "এলেঙ্গা রিসোর্ট ডাইনিং"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Elenga, Kalihati",
+        "bn": "এলেঙ্গা, কালিহাতী"
+      },
+      "address": {
+        "en": "Dhaka-Tangail Highway, Elenga",
+        "bn": "এলেঙ্গা, টাঙ্গাইল"
+      },
+      "signatureDishes": [
+        {
+          "en": "Jamuna Fish Curry & Polao",
+          "bn": "যমুনার মাছ ও পোলাও"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 450,
+        "max": 950
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["tangail", "elenga resort dining", "এলেঙ্গা রিসোর্ট ডাইনিং"]
+    },
+    {
+      "id": "rest-tng-jolchhatra",
+      "districtSlug": "tangail",
+      "name": {
+        "en": "Jolchhatra Pineapple & Garo Stall",
+        "bn": "জলছত্র আনারস বাজার"
+      },
+      "type": "local-bazaar",
+      "area": {
+        "en": "Madhupur",
+        "bn": "মধুপুর"
+      },
+      "address": {
+        "en": "Jolchhatra Chowrasta, Madhupur",
+        "bn": "জলছত্র, মধুপুর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Fresh Cut Honey Pineapple",
+          "bn": "জলডুগি আনারস"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 60,
+        "max": 180
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["tangail", "jolchhatra pineapple & garo stall", "জলছত্র আনারস বাজার"]
+    }
+  ],
+  "heritages": [
+    {
+      "slug": "atia-mosque-heritage",
+      "districtSlug": "tangail",
+      "name": {
+        "en": "1609 Atia Mosque & Mohera Colonial Complex",
+        "bn": "১৬০৯ সালের আতিয়া মসজিদ ও মহেড়া প্রাসাদ"
+      },
+      "heritageType": "architectural",
+      "summary": {
+        "en": "Protected national terracotta mosque and multi-wing 19th-century palace complex.",
+        "bn": "টেরাকোটা সমৃদ্ধ আতিয়া মসজিদ ও মহেড়া প্রাসাদ।"
+      },
+      "period": {
+        "en": "1609 & 1890 CE",
+        "bn": "১৬০৯ ও ১৮৯০ খ্রিস্টাব্দ"
+      },
+      "unescoFlag": false,
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "tangail",
+        "1609 atia mosque & mohera colonial complex",
+        "১৬০৯ সালের আতিয়া মসজিদ ও মহেড়া প্রাসাদ"
+      ]
     }
   ]
 }

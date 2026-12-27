@@ -8,8 +8,8 @@
     "division": "dhaka",
     "tier": "preview",
     "tagline": {
-      "en": "Wari-Bateshwar 2,500-year-old fort city and handloom bazaars",
-      "bn": "আড়াই হাজার বছরের প্রাচীন উয়ারী-বটেশ্বর ও তাঁতের হাটের জেলা"
+      "en": "2,500-year-old Wari-Bateshwar citadel, 1714 Parulia Mosque, Baburhat looms & Shibpur Lotkon",
+      "bn": "আড়াই হাজার বছরের উয়ারী-বটেশ্বর, পারুলিয়া মসজিদ, বাবুরহাট ও শিবপুরের লটকন"
     },
     "knownFor": [
       {
@@ -33,8 +33,8 @@
     "heroMedia": {
       "url": "/images/photos/narsingdi-hero.webp",
       "alt": {
-        "en": "Editorial vector vista representing Narsingdi district in dhaka division",
-        "bn": "ঢাকা বিভাগের নরসিংদী জেলার দৃশ্যপট"
+        "en": "Scenic landmark and cultural heritage of Narsingdi District",
+        "bn": "নরসিংদী জেলার ঐতিহাসিক ও প্রাকৃতিক দৃশ্যপট"
       },
       "credit": "W. H. Allen and Co. (Wikimedia Commons)",
       "license": "cc0",
@@ -44,167 +44,473 @@
     },
     "bestMonths": [11, 12, 1, 2],
     "nearbyDistrictSlugs": ["dhaka", "gazipur", "narayanganj", "kishoreganj", "brahmanbaria"],
-    "updatedAt": "2026-12-15",
-    "searchAliases": ["narsingdi", "নরসিংদী", "wari bateshwar", "baburhat"]
+    "updatedAt": "2026-12-27",
+    "searchAliases": ["narsingdi", "নরসিংদী", "wari bateshwar", "baburhat"],
+    "introStory": {
+      "en": "East of Dhaka along the Meghna and Arial Khan plains, Narsingdi protects Bangladesh's oldest urban archaeological site—2,500-year-old Wari-Bateshwar—alongside the 1714 Parulia Shahi Mosque, South Asia's booming Baburhat handloom market, and family theme destination Dream Holiday Park.",
+      "bn": "ঢাকার পূর্বে অবস্থিত নরসিংদীতে রয়েছে আড়াই হাজার বছরের প্রাচীন নগরসভ্যতা উয়ারী-বটেশ্বর, ১৭১৪ সালের পারুলিয়া শাহী মসজিদ, ঐতিহ্যবাহী বাবুরহাট কাপড়ের বাজার, শিবপুরের লটকন বাগান এবং ড্রিম হলিডে পার্ক।"
+    },
+    "climateSummary": {
+      "en": "June–August brings juicy yellow Lotkon (Burmese grape) harvests in Shibpur; November–February is comfortable for Wari-Bateshwar excavations.",
+      "bn": "জুন–আগস্ট শিবপুরের রসালো লটকনের মৌসুম; নভেম্বর–ফেব্রুয়ারি প্রত্নস্থল ভ্রমণের সেরা সময়।"
+    },
+    "upazilas": [
+      {
+        "en": "Narsingdi Sadar",
+        "bn": "নরসিংদী সদর"
+      },
+      {
+        "en": "Belabo (Wari-Bateshwar)",
+        "bn": "বেলাবো (উয়ারী-বটেশ্বর)"
+      },
+      {
+        "en": "Shibpur",
+        "bn": "শিবপুর"
+      },
+      {
+        "en": "Palash",
+        "bn": "পলাশ"
+      },
+      {
+        "en": "Raipura",
+        "bn": "রায়পুরা"
+      }
+    ],
+    "localTransportGuide": {
+      "en": "From Morjal Crossing on Dhaka-Sylhet Highway, CNG auto-rickshaws reach Wari-Bateshwar Museum in 15 min for BDT 30–50. From Narsingdi Sadar to Parulia Mosque (Palash) takes BDT 40–60 by auto-rickshaw. Dream Holiday Park sits directly at Pachdona Crossing.",
+      "bn": "মরজাল বাসস্ট্যান্ড থেকে সিএনজিতে ১৫ মিনিটে উয়ারী-বটেশ্বর (৩০–৫০ টাকা)। সদর থেকে পলাশের পারুলিয়া মসজিদ ৪০–৬০ টাকা। ড্রিম হলিডে পার্ক পাঁচদোনা মোড়েই অবস্থিত।"
+    },
+    "dailyBudgetBdt": {
+      "budget": {
+        "min": 1000,
+        "max": 1800
+      },
+      "mid": {
+        "min": 2400,
+        "max": 4500
+      },
+      "luxury": {
+        "min": 6000,
+        "max": 12000
+      }
+    },
+    "emergencyContacts": {
+      "touristPolice": "Narsingdi District Control / Highway Police: +8801320090800 / 999",
+      "districtHospital": "Narsingdi 100-Bed Zilla Hospital: +88029462411",
+      "fireService": "16163 / 999"
+    },
+    "foreignVisitorInfo": {
+      "permitRequired": false,
+      "atmAndCashNote": {
+        "en": "ATMs widely available in Narsingdi Sadar and Madhabdi; carry cash for Morjal CNGs and village fruit orchards.",
+        "bn": "সদর ও মাধবদীতে এটিএম রয়েছে; গ্রামাঞ্চলে নগদ টাকা রাখুন।"
+      },
+      "networkCoverage": {
+        "en": "Strong 4G across highway corridor and upazilas.",
+        "bn": "মহাসড়ক ও সব উপজেলায় ভালো ৪জি নেটওয়ার্ক।"
+      },
+      "etiquetteAndSafety": {
+        "en": "Check excavation hours when visiting Wari-Bateshwar outdoor trenches.",
+        "bn": "উয়ারী-বটেশ্বর খননকেন্দ্র পরিদর্শনে স্থানীয় গাইডের সহায়তা নিন।"
+      },
+      "touristPoliceContact": "999"
+    },
+    "directoryTags": ["heritage", "food", "craft", "day-trip"]
   },
   "places": [
     {
-      "slug": "wari-bateshwar-archaeological-site",
+      "slug": "wari-bateshwar-belabo",
       "districtSlug": "narsingdi",
       "name": {
-        "en": "Wari-Bateshwar Archaeological Site",
-        "bn": "উয়ারী-বটেশ্বর প্রত্নতাত্ত্বিক নিদর্শন"
+        "en": "Wari-Bateshwar 450 BCE Citadel & Museum",
+        "bn": "উয়ারী-বটেশ্বর প্রত্নতাত্ত্বিক জাদুঘর"
       },
       "category": "heritage",
       "coordinates": {
-        "lat": 23.9322,
-        "lng": 90.7154
+        "lat": 24.0846,
+        "lng": 90.8172
+      },
+      "upazila": {
+        "en": "Belabo",
+        "bn": "বেলাবো"
+      },
+      "address": {
+        "en": "Wari-Bateshwar Village, Belabo",
+        "bn": "উয়ারী-বটেশ্বর, বেলাবো"
+      },
+      "howToReachFromSadar": {
+        "en": "Bus along Dhaka-Sylhet Hwy to Morjal Crossing, then 15-min CNG to Belabo (BDT 40).",
+        "bn": "মরজাল বাসস্ট্যান্ড নেমে সিএনজিতে ১৫ মিনিটে বেলাবো।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 150
       },
       "story": {
-        "en": "2,500-year-old riverine fort city in Belabo revealing silver punch-marked coins, semi-precious beads, and Mauryan trade links.",
-        "bn": "বেলাবোতে অবস্থিত আড়াই হাজার বছরের প্রাচীন দুর্গনগরী—যেখানে ছাপাঙ্কিত রৌপ্যমুদ্রা ও প্রাচীন বাণিজ্য নিদর্শন মিলেছে।"
+        "en": "2,500-year-old Mauryan/Iron-Age fortified river port yielding punch-marked silver coins, semi-precious Roman/SEA beads, and brick streets.",
+        "bn": "খ্রিস্টপূর্ব ৪৫০ অব্দের প্রাচীন দুর্গনগরী, ছাপাঙ্কিত রৌপ্যমুদ্রা ও অর্ধমূল্যবান পাথরের পুঁতি আবিষ্কৃত হয়েছে।"
+      },
+      "entryFeeBdt": {
+        "min": 20,
+        "max": 100
       },
       "openingHours": {
-        "en": "09:00–17:00",
+        "en": "09:00–17:00 (Closed Sunday)",
+        "bn": "সকাল ৯:০০–বিকাল ৫:০০ (রবিবার বন্ধ)"
+      },
+      "bestMonths": [11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/wari-bateshwar.webp",
+          "alt": {
+            "en": "Wari-Bateshwar 450 BCE Citadel & Museum",
+            "bn": "উয়ারী-বটেশ্বর প্রত্নতাত্ত্বিক জাদুঘর"
+          },
+          "credit": "Redmin (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AWari-Bateshwar_Museum%2C_Narsingdi%2C_Bangladesh_01.jpg",
+          "width": 1200,
+          "height": 900
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "narsingdi",
+        "wari bateshwar belabo",
+        "wari-bateshwar 450 bce citadel & museum",
+        "উয়ারী-বটেশ্বর প্রত্নতাত্ত্বিক জাদুঘর"
+      ]
+    },
+    {
+      "slug": "parulia-shahi-mosque-palash",
+      "districtSlug": "narsingdi",
+      "name": {
+        "en": "Parulia Shahi (Dewan Sharif) Mosque (1714 CE)",
+        "bn": "পারুলিয়া শাহী মসজিদ (১৭১৪)"
+      },
+      "category": "religious",
+      "coordinates": {
+        "lat": 23.9498,
+        "lng": 90.6401
+      },
+      "upazila": {
+        "en": "Palash",
+        "bn": "পলাশ"
+      },
+      "address": {
+        "en": "Parulia Village, Palash",
+        "bn": "পারুলিয়া, পলাশ"
+      },
+      "howToReachFromSadar": {
+        "en": "20-min auto-rickshaw west from Narsingdi town toward Palash (BDT 50).",
+        "bn": "নরসিংদী শহর থেকে অটোতে ২০ মিনিটে পলাশের পারুলিয়া।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 150
+      },
+      "story": {
+        "en": "Three-domed Mughal mosque erected in 1714 by Dewan Sharif Khan and Zaynab Bibi, daughter of Nawab Murshid Quli Khan.",
+        "bn": "১৭১৪ সালে নবাব মুর্শিদ কুলি খাঁর কন্যা জয়নব বিবি ও দেওয়ান শরীফ নির্মিত তিন গম্বুজ মসজিদ।"
+      },
+      "entryFeeBdt": {
+        "min": 0,
+        "max": 0
+      },
+      "openingHours": {
+        "en": "07:00–18:00 daily",
+        "bn": "সকাল ৭:০০–সন্ধ্যা ৬:০০"
+      },
+      "bestMonths": [11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/parulia-shahi-mosque.webp",
+          "alt": {
+            "en": "Parulia Shahi (Dewan Sharif) Mosque (1714 CE)",
+            "bn": "পারুলিয়া শাহী মসজিদ (১৭১৪)"
+          },
+          "credit": "KHAN MOHAMMAD SHIBLI HASAN (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE_%E0%A6%B6%E0%A6%BE%E0%A6%B9%E0%A7%80_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6_02.jpg",
+          "width": 1200,
+          "height": 860
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "narsingdi",
+        "parulia shahi mosque palash",
+        "parulia shahi (dewan sharif) mosque (1714 ce)",
+        "পারুলিয়া শাহী মসজিদ (১৭১৪)"
+      ]
+    },
+    {
+      "slug": "dream-holiday-park-pachdona",
+      "districtSlug": "narsingdi",
+      "name": {
+        "en": "Dream Holiday Park & Water World",
+        "bn": "ড্রিম হলিডে পার্ক"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 23.9032,
+        "lng": 90.6808
+      },
+      "upazila": {
+        "en": "Narsingdi Sadar",
+        "bn": "নরসিংদী সদর"
+      },
+      "address": {
+        "en": "Chaitaba, Pachdona, Dhaka-Sylhet Highway",
+        "bn": "পাঁচদোনা, ঢাকা-সিলেট মহাসড়ক"
+      },
+      "howToReachFromSadar": {
+        "en": "Located directly on the Dhaka-Sylhet Highway at Pachdona; BDT 25 auto from Sadar.",
+        "bn": "পাঁচদোনা মোড়েই অবস্থিত; সদর থেকে অটোতে ২৫ টাকা।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 150
+      },
+      "story": {
+        "en": "Sprawling 60-bigha family amusement and water park with lakeside gardens, wave pools, and overnight resort bungalows.",
+        "bn": "পরিবার নিয়ে বেড়ানোর জন্য বিশাল ওয়াটার ওয়ার্ল্ড, রাইড ও রিসোর্ট সুবিধাসম্পন্ন পার্ক।"
+      },
+      "entryFeeBdt": {
+        "min": 350,
+        "max": 400
+      },
+      "openingHours": {
+        "en": "10:00–18:30 daily",
+        "bn": "সকাল ১০:০০–সন্ধ্যা ৬:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/narsingdi-hero.webp",
+          "alt": {
+            "en": "Dream Holiday Park & Water World",
+            "bn": "ড্রিম হলিডে পার্ক"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "narsingdi",
+        "dream holiday park pachdona",
+        "dream holiday park & water world",
+        "ড্রিম হলিডে পার্ক"
+      ]
+    },
+    {
+      "slug": "girish-chandra-sen-bhiti",
+      "districtSlug": "narsingdi",
+      "name": {
+        "en": "Bhai Girish Chandra Sen Memorial Museum",
+        "bn": "ভাই গিরিশচন্দ্র সেন স্মৃতি জাদুঘর"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 23.9228,
+        "lng": 90.6921
+      },
+      "upazila": {
+        "en": "Narsingdi Sadar (Panchdona)",
+        "bn": "নরসিংদী সদর (পাঁচদোনা)"
+      },
+      "address": {
+        "en": "Panchdona Village, Narsingdi",
+        "bn": "পাঁচদোনা, নরসিংদী"
+      },
+      "howToReachFromSadar": {
+        "en": "5-min walk from Pachdona bus stand near Dream Holiday Park.",
+        "bn": "পাঁচদোনা বাসস্ট্যান্ড থেকে ৫ মিনিটের হাঁটা পথ।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 150
+      },
+      "story": {
+        "en": "Restored colonial heritage home of scholar Bhai Girish Chandra Sen, who published the first complete Bangla translation of the Quran in 1886.",
+        "bn": "১৮৮৬ সালে প্রথম বাংলায় কুরআন শরীফ অনুবাদকারী ভাই গিরিশচন্দ্র সেনের সংরক্ষিত বসতভিটা ও জাদুঘর।"
+      },
+      "entryFeeBdt": {
+        "min": 20,
+        "max": 50
+      },
+      "openingHours": {
+        "en": "09:00–17:00 (Closed Sunday)",
         "bn": "সকাল ৯:০০–বিকাল ৫:০০"
       },
       "bestMonths": [11, 12, 1, 2],
       "unescoFlag": false,
       "media": [
         {
-          "url": "/images/photos/narsingdi-hero.webp",
+          "url": "/images/photos/patisar-rabindra-kachari.webp",
           "alt": {
-            "en": "Wari-Bateshwar Archaeological Site",
-            "bn": "উয়ারী-বটেশ্বর প্রত্নতাত্ত্বিক নিদর্শন"
+            "en": "Bhai Girish Chandra Sen Memorial Museum",
+            "bn": "ভাই গিরিশচন্দ্র সেন স্মৃতি জাদুঘর"
           },
-          "credit": "W. H. Allen and Co. (Wikimedia Commons)",
-          "license": "cc0",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pope1880BengalPres2.jpg",
-          "width": 1280,
-          "height": 720
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "narsingdi",
-        "wari bateshwar archaeological site",
-        "wari-bateshwar archaeological site",
-        "উয়ারী-বটেশ্বর প্রত্নতাত্ত্বিক নিদর্শন"
+        "girish chandra sen bhiti",
+        "bhai girish chandra sen memorial museum",
+        "ভাই গিরিশচন্দ্র সেন স্মৃতি জাদুঘর"
       ]
     },
     {
-      "slug": "parulia-shahi-mosque-meghna",
+      "slug": "baburhat-shekherchar-handloom",
       "districtSlug": "narsingdi",
       "name": {
-        "en": "Parulia Shahi Mosque & Dream Holiday Park",
-        "bn": "পারুলিয়া শাহী মসজিদ ও ড্রিম হলিডে পার্ক"
+        "en": "Baburhat (Shekherchar) National Fabric Bazaar",
+        "bn": "বাবুরহাট (শেখেরচর) কাপড়ের হাট"
       },
-      "category": "religious",
+      "category": "heritage",
       "coordinates": {
-        "lat": 23.9462,
-        "lng": 90.7294
+        "lat": 23.8615,
+        "lng": 90.6991
+      },
+      "upazila": {
+        "en": "Narsingdi Sadar",
+        "bn": "নরসিংদী সদর"
+      },
+      "address": {
+        "en": "Shekherchar, Madhabdi",
+        "bn": "শেখেরচর, মাধবদী"
+      },
+      "howToReachFromSadar": {
+        "en": "15-min highway bus or CNG southwest from Pachdona toward Madhabdi.",
+        "bn": "পাঁচদোনা থেকে মাধবদীর দিকে সিএনজিতে ১৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 150
       },
       "story": {
-        "en": "1714 three-domed Mughal mosque in Palash alongside family attractions and Meghna riverfront views.",
-        "bn": "পলাশে ১৭১৪ সালে নির্মিত তিন গম্বুজবিশিষ্ট পারুলিয়া শাহী মসজিদ ও ড্রিম হলিডে পার্ক।"
+        "en": "Nickname 'Manchester of Bangladesh' — a massive weekly wholesale bazaar of domestic lungis, sarees, and cotton weaves.",
+        "bn": "দেশীয় লুঙ্গি, শাড়ি ও তাঁতবস্ত্রের দেশের বৃহত্তম ঐতিহ্যবাহী পাইকারি হাট।"
+      },
+      "entryFeeBdt": {
+        "min": 0,
+        "max": 0
       },
       "openingHours": {
-        "en": "09:00–18:00",
-        "bn": "সকাল ৯:০০–সন্ধ্যা ৬:০০"
+        "en": "Thu–Sun market peak (06:00–20:00)",
+        "bn": "বৃহস্পতি–রবিবার প্রধান হাটবার"
       },
       "bestMonths": [11, 12, 1, 2],
       "unescoFlag": false,
       "media": [
         {
-          "url": "/images/photos/narsingdi-hero.webp",
+          "url": "/images/photos/tangail-tant-saree.webp",
           "alt": {
-            "en": "Parulia Shahi Mosque & Dream Holiday Park",
-            "bn": "পারুলিয়া শাহী মসজিদ ও ড্রিম হলিডে পার্ক"
+            "en": "Baburhat (Shekherchar) National Fabric Bazaar",
+            "bn": "বাবুরহাট (শেখেরচর) কাপড়ের হাট"
           },
-          "credit": "W. H. Allen and Co. (Wikimedia Commons)",
-          "license": "cc0",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pope1880BengalPres2.jpg",
-          "width": 1280,
-          "height": 720
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "narsingdi",
-        "parulia shahi mosque meghna",
-        "parulia shahi mosque & dream holiday park",
-        "পারুলিয়া শাহী মসজিদ ও ড্রিম হলিডে পার্ক"
+        "baburhat shekherchar handloom",
+        "baburhat (shekherchar) national fabric bazaar",
+        "বাবুরহাট (শেখেরচর) কাপড়ের হাট"
       ]
     }
   ],
   "foods": [
     {
-      "slug": "narsingdi-lotkon-sweets",
+      "slug": "shibpur-lotkon-fruit",
       "districtSlug": "narsingdi",
       "name": {
-        "en": "Shibpur Lotkon (Burmese Grape) & Narsingdi Sweets",
-        "bn": "শিবপুরের লটকন ও মিষ্টি"
+        "en": "Shibpur Juicy Lotkon & Sagor Kala Banana",
+        "bn": "শিবপুরের মিষ্টি লটকন ও অমৃতসাগর কলা"
       },
       "description": {
-        "en": "Sweet summer lotkon orchards of Shibpur and fresh chhana sweets in Madhabdi Bazaar.",
-        "bn": "শিবপুরের রসালো লটকন এবং মাধবদী বাজারের টাটকা ছানার মিষ্টি।"
+        "en": "Plump golden summer Lotkon grown directly on tree trunks in Shibpur orchards paired with GI-belt Amritasagar bananas.",
+        "bn": "শিবপুরের গাছভর্তি সুমিষ্ট লটকন এবং নরসিংদীর ঐতিহ্যবাহী অমৃতসাগর কলা।"
       },
       "priceRangeBdt": {
-        "min": 120,
-        "max": 300
+        "min": 80,
+        "max": 220
+      },
+      "seasonality": {
+        "en": "June–August Lotkon",
+        "bn": "জুন–আগস্ট লটকন"
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Narsingdi Heritage Kitchen",
-            "bn": "নরসিংদী ঐতিহ্যবাহী খাবার"
+            "en": "Morjal & Shibpur Orchard Stalls",
+            "bn": "মরজাল ও শিবপুর বাজার"
           },
           "area": {
-            "en": "Shibpur & Madhabdi",
-            "bn": "শিবপুর ও মাধবদী"
+            "en": "Shibpur / Morjal",
+            "bn": "শিবপুর"
           }
         }
       ],
       "media": {
         "url": "/images/photos/barishal-amra-guava-snacks.webp",
         "alt": {
-          "en": "Shibpur Lotkon (Burmese Grape) & Narsingdi Sweets",
-          "bn": "শিবপুরের লটকন ও মিষ্টি"
+          "en": "Shibpur Juicy Lotkon & Sagor Kala Banana",
+          "bn": "শিবপুরের মিষ্টি লটকন ও অমৃতসাগর কলা"
         },
-        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "credit": "Lonely Explorer (Wikimedia Commons)",
         "license": "cc-by-sa",
-        "sourceUrl": "https://commons.wikimedia.org/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bhimruli_Floating_Guava_Market,_Jhalokathi_(2).jpg",
         "width": 960,
         "height": 720
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "narsingdi",
-        "narsingdi lotkon sweets",
-        "shibpur lotkon (burmese grape) & narsingdi sweets",
-        "শিবপুরের লটকন ও মিষ্টি"
+        "shibpur lotkon fruit",
+        "shibpur juicy lotkon & sagor kala banana",
+        "শিবপুরের মিষ্টি লটকন ও অমৃতসাগর কলা"
       ]
     },
     {
-      "slug": "narsingdi-signature-specialty",
+      "slug": "narsingdi-haddi-beef-khichuri",
       "districtSlug": "narsingdi",
       "name": {
-        "en": "Shahi Bakarkhani & Afternoon Tea",
-        "bn": "ঐতিহ্যবাহী বাকরখানি ও মালাই চা"
+        "en": "Narsingdi Nalli-Haddi Beef Curry",
+        "bn": "নরসিংদীর ঐতিহ্যবাহী নাল্লি-হাড্ডি মাংস"
       },
       "description": {
-        "en": "Crisp, flaky tandoor-baked flatbread served warm with creamy cardamom tea in local bazaars.",
-        "bn": "তন্দুরে সেঁকা মচমচে বাকরখানি ও ঘন এলাচ-দুধের মালাই চা।"
+        "en": "Slow-simmered spicy bone-marrow beef curry beloved along Madhabdi and Sadar restaurants.",
+        "bn": "দীর্ঘক্ষণ মসলায় কষানো সুস্বাদু গরুর নাল্লি-হাড্ডি ভুনা ও পরোটা।"
       },
       "priceRangeBdt": {
-        "min": 40,
-        "max": 140
+        "min": 220,
+        "max": 450
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Narsingdi Central Bazaar & Heritage Hotels",
-            "bn": "নরসিংদী কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+            "en": "Nirala Hotel & Restaurant",
+            "bn": "নিরালা হোটেল"
           },
           "area": {
             "en": "Narsingdi Sadar",
@@ -213,260 +519,648 @@
         }
       ],
       "media": {
-        "url": "/images/photos/bakarkhani.webp",
+        "url": "/images/photos/khulna-chui-jhal-beef.webp",
         "alt": {
-          "en": "Shahi Bakarkhani & Afternoon Tea",
-          "bn": "ঐতিহ্যবাহী বাকরখানি ও মালাই চা"
+          "en": "Narsingdi Nalli-Haddi Beef Curry",
+          "bn": "নরসিংদীর ঐতিহ্যবাহী নাল্লি-হাড্ডি মাংস"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-26",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "narsingdi",
-        "shahi bakarkhani & afternoon tea",
-        "ঐতিহ্যবাহী বাকরখানি ও মালাই চা"
+        "narsingdi haddi beef khichuri",
+        "narsingdi nalli-haddi beef curry",
+        "নরসিংদীর ঐতিহ্যবাহী নাল্লি-হাড্ডি মাংস"
+      ]
+    },
+    {
+      "slug": "madhabdi-chhana-sweets",
+      "districtSlug": "narsingdi",
+      "name": {
+        "en": "Madhabdi & Bhulta Fresh Chhana Sweets",
+        "bn": "মাধবদীর খাঁটি ছানার মিষ্টি ও দই"
+      },
+      "description": {
+        "en": "Artisanal milk curds, kheer sandesh, and kalojam popular with Baburhat traders.",
+        "bn": "মাধবদী বাজারের টাটকা ছানার মিষ্টি, ক্ষীর সন্দেশ ও দই।"
+      },
+      "priceRangeBdt": {
+        "min": 150,
+        "max": 420
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Madhabdi Mistanno Shops",
+            "bn": "মাধবদী মিষ্টান্ন বাজার"
+          },
+          "area": {
+            "en": "Madhabdi",
+            "bn": "মাধবদী"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/naogaon-pera-sondesh.webp",
+        "alt": {
+          "en": "Madhabdi & Bhulta Fresh Chhana Sweets",
+          "bn": "মাধবদীর খাঁটি ছানার মিষ্টি ও দই"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "narsingdi",
+        "madhabdi chhana sweets",
+        "madhabdi & bhulta fresh chhana sweets",
+        "মাধবদীর খাঁটি ছানার মিষ্টি ও দই"
       ]
     }
   ],
   "products": [],
   "routes": [
     {
-      "id": "dhaka-narsingdi-bus",
-      "districtSlug": "narsingdi",
-      "origin": "dhaka",
-      "summaryMode": "bus",
-      "easiestBadge": true,
-      "totalDistanceKm": 54,
-      "totalDurationMin": {
-        "min": 81,
-        "max": 109
-      },
-      "totalFareBdt": {
-        "min": 120,
-        "max": 200
-      },
-      "tips": {
-        "en": "Sylhet-highway buses and Chattogram commuter trains stop at Narsingdi.",
-        "bn": "সিলেট মহাসড়কের বাস বা কমিউটার ট্রেনে দেড় ঘণ্টায় নরসিংদী পৌঁছানো যায়।"
-      },
-      "legs": [
-        {
-          "mode": "bus",
-          "fromHub": {
-            "en": "Sayedabad / Gulistan, Dhaka",
-            "bn": "সায়েদাবাদ / গুলিস্তান, ঢাকা"
-          },
-          "toHub": {
-            "en": "Narsingdi Sadar",
-            "bn": "নরসিংদী সদর"
-          },
-          "operators": [],
-          "durationMin": {
-            "min": 81,
-            "max": 109
-          },
-          "fareBdt": {
-            "min": 120,
-            "max": 200
-          },
-          "note": {
-            "en": "Sylhet-highway buses and Chattogram commuter trains stop at Narsingdi.",
-            "bn": "সিলেট মহাসড়কের বাস বা কমিউটার ট্রেনে দেড় ঘণ্টায় নরসিংদী পৌঁছানো যায়।"
-          }
-        }
-      ],
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["narsingdi", "dhaka", "bus", "dhaka to narsingdi"]
-    },
-    {
-      "id": "dhaka-narsingdi-train-alt",
+      "id": "dhaka-narsingdi-train",
       "districtSlug": "narsingdi",
       "origin": "dhaka",
       "summaryMode": "train",
-      "easiestBadge": false,
+      "easiestBadge": true,
       "totalDistanceKm": 54,
       "totalDurationMin": {
-        "min": 68,
-        "max": 90
+        "min": 60,
+        "max": 80
       },
       "totalFareBdt": {
-        "min": 120,
-        "max": 350
+        "min": 60,
+        "max": 220
       },
-      "tips": {
-        "en": "Intercity rail services connect Kamalapur/Airport stations toward the Narsingdi corridor; verify seat availability on eticket.railway.gov.bd.",
-        "bn": "কমলাপুর ও বিমানবন্দর স্টেশন থেকে এই রুটে আন্তঃনগর ট্রেন চলাচল করে; ভ্রমণের আগে বাংলাদেশ রেলওয়ে ই-টিকিটে আসন যাচাই করুন।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Shovon / Commuter",
+            "bn": "শোভন / কমিউটার"
+          },
+          "fareBdt": {
+            "min": 60,
+            "max": 90
+          }
+        },
+        {
+          "className": {
+            "en": "Snigdha (AC Chair)",
+            "bn": "স্নিগ্ধা (এসি)"
+          },
+          "fareBdt": {
+            "min": 160,
+            "max": 230
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Daily commuter & Egarosindhur/Kishoreganj/Chattala Express",
+        "bn": "প্রতিদিন এগারোসিন্ধুর, কিশোরগঞ্জ ও চট্টলা এক্সপ্রেস"
       },
+      "localLastMile": {
+        "en": "CNGs wait outside Narsingdi Station & Methikanda for Pachdona or Wari-Bateshwar.",
+        "bn": "নরসিংদী স্টেশন থেকে পাঁচদোনা বা মরজালে সহজেই সিএনজি মেলে।"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "train",
           "fromHub": {
-            "en": "Kamalapur Railway Station, Dhaka",
-            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+            "en": "Kamalapur / Airport, Dhaka",
+            "bn": "কমলাপুর / বিমানবন্দর"
           },
           "toHub": {
-            "en": "Narsingdi Railway Corridor",
-            "bn": "নরসিংদী রেলওয়ে করিডোর"
+            "en": "Narsingdi / Methikanda Station",
+            "bn": "নরসিংদী / মেথিকান্দা"
           },
-          "operators": [],
+          "operators": ["Bangladesh Railway (Egarosindhur / Kishoreganj Express / Titas)"],
           "durationMin": {
-            "min": 68,
-            "max": 90
+            "min": 60,
+            "max": 80
           },
           "fareBdt": {
-            "min": 120,
-            "max": 350
-          },
-          "note": {
-            "en": "Comfortable rail option; take a local CNG from the nearest junction station if required.",
-            "bn": "আরামদায়ক রেল রুট; প্রয়োজনে নিকটবর্তী জংশন স্টেশন থেকে সিএনজিতে সদরে যাওয়া যায়।"
+            "min": 60,
+            "max": 220
           }
         }
       ],
-      "lastVerified": "2026-12-26",
-      "updatedAt": "2026-12-26",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["narsingdi", "dhaka", "train", "dhaka to narsingdi"]
+    },
+    {
+      "id": "dhaka-narsingdi-bus",
+      "districtSlug": "narsingdi",
+      "origin": "dhaka",
+      "summaryMode": "bus",
+      "easiestBadge": false,
+      "totalDistanceKm": 54,
+      "totalDurationMin": {
+        "min": 80,
+        "max": 140
+      },
+      "totalFareBdt": {
+        "min": 120,
+        "max": 220
+      },
+      "fareClasses": [
+        {
+          "className": {
+            "en": "PPL / Meghaloy Direct Coach",
+            "bn": "পিপিএল / মেঘালয় বাস"
+          },
+          "fareBdt": {
+            "min": 120,
+            "max": 220
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "06:00–22:00 every 15 min",
+        "bn": "সকাল ৬:০০–রাত ১০:০০ (প্রতি ১৫ মিনিটে)"
+      },
+      "localLastMile": {
+        "en": "Drops at Madhabdi, Pachdona, or Morjal Crossing on Dhaka–Sylhet Highway.",
+        "bn": "মাধবদী, পাঁচদোনা বা মরজাল মোড়ে সরাসরি নামে।"
+      },
+      "bookingLinks": [],
+      "legs": [
+        {
+          "mode": "bus",
+          "fromHub": {
+            "en": "Gulistan / Sayedabad / Kuril, Dhaka",
+            "bn": "গুলিস্তান / সায়েদাবাদ / কুড়িল"
+          },
+          "toHub": {
+            "en": "Pachdona / Sadar / Morjal",
+            "bn": "পাঁচদোনা / সদর / মরজাল"
+          },
+          "operators": ["Meghaloy Luxury", "PPL Super", "BRTC", "Monohordi Paribahan"],
+          "durationMin": {
+            "min": 80,
+            "max": 140
+          },
+          "fareBdt": {
+            "min": 120,
+            "max": 220
+          }
+        }
+      ],
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["narsingdi", "dhaka", "bus", "dhaka to narsingdi"]
     }
   ],
   "stays": [
     {
-      "id": "stay-narsingdi-primary",
+      "id": "stay-nars-dream-bungalow",
       "districtSlug": "narsingdi",
       "name": {
-        "en": "Dream Holiday Resort / Narsingdi Town",
-        "bn": "ড্রিম হলিডে রিসোর্ট / নরসিংদী"
+        "en": "Dream Holiday Resort Cottages",
+        "bn": "ড্রিম হলিডে রিসোর্ট কটেজ"
+      },
+      "tier": "eco-resort",
+      "area": {
+        "en": "Pachdona",
+        "bn": "পাঁচদোনা"
+      },
+      "address": {
+        "en": "Chaitaba, Pachdona, Narsingdi",
+        "bn": "চৈতাবা, পাঁচদোনা"
+      },
+      "amenities": ["water-park", "pool", "wifi", "ac"],
+      "priceBandBdt": {
+        "min": 4500,
+        "max": 11000
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["narsingdi", "dream holiday resort cottages", "ড্রিম হলিডে রিসোর্ট কটেজ"]
+    },
+    {
+      "id": "stay-nars-hotel-x",
+      "districtSlug": "narsingdi",
+      "name": {
+        "en": "Hotel X Narsingdi",
+        "bn": "হোটেল এক্স নরসিংদী"
       },
       "tier": "mid",
       "area": {
-        "en": "Panchdona & Narsingdi Sadar",
-        "bn": "পাঁচদোনা ও নরসিংদী সদর"
+        "en": "Narsingdi Sadar",
+        "bn": "নরসিংদী সদর"
       },
+      "address": {
+        "en": "Brahmandi / Town Center, Narsingdi",
+        "bn": "ব্রাহ্মন্দী, নরসিংদী"
+      },
+      "amenities": ["wifi", "breakfast", "ac"],
       "priceBandBdt": {
-        "min": 2000,
-        "max": 6500
+        "min": 2800,
+        "max": 5500
       },
       "isSponsored": false,
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["narsingdi", "dream holiday resort / narsingdi town"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["narsingdi", "hotel x narsingdi", "হোটেল এক্স নরসিংদী"]
+    },
+    {
+      "id": "stay-nars-sadar-inn",
+      "districtSlug": "narsingdi",
+      "name": {
+        "en": "Hotel Taj / Sadar Circuit Guest House",
+        "bn": "হোটেল তাজ, নরসিংদী"
+      },
+      "tier": "budget",
+      "area": {
+        "en": "Station Road",
+        "bn": "স্টেশন রোড"
+      },
+      "address": {
+        "en": "Near Narsingdi Railway Station",
+        "bn": "রেলস্টেশন সংলগ্ন"
+      },
+      "amenities": ["wifi", "ac"],
+      "priceBandBdt": {
+        "min": 1200,
+        "max": 2600
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["narsingdi", "hotel taj / sadar circuit guest house", "হোটেল তাজ, নরসিংদী"]
     }
   ],
   "traditions": [
     {
-      "slug": "narsingdi-living-tradition",
+      "slug": "baburhat-handloom-tradition",
       "districtSlug": "narsingdi",
       "name": {
-        "en": "Baburhat & Madhabdi Handloom Weaving",
-        "bn": "বাবুরহাট ও মাধবদীর তাঁতশিল্প"
+        "en": "Baburhat & Madhabdi Textile Heritage",
+        "bn": "বাবুরহাট ও মাধবদীর তাঁতঐতিহ্য"
       },
       "description": {
-        "en": "One of South Asia's largest traditional lungi and cotton handloom hubs.",
-        "bn": "দক্ষিণ এশিয়ার অন্যতম বৃহৎ দেশীয় কাপড় ও লুঙ্গির হাট বাবুরহাটের তাঁতশিল্প।"
+        "en": "Century-old cotton saree, gamchha, and lungi weaving hubs powering domestic apparel trade.",
+        "bn": "বাংলাদেশের ঐতিহ্যবাহী লুঙ্গি, গামছা ও সুতি বস্ত্র বুনন শিল্প।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "narsingdi",
-        "baburhat & madhabdi handloom weaving",
-        "বাবুরহাট ও মাধবদীর তাঁতশিল্প"
+        "baburhat & madhabdi textile heritage",
+        "বাবুরহাট ও মাধবদীর তাঁতঐতিহ্য"
+      ]
+    },
+    {
+      "slug": "girish-chandra-literary-legacy",
+      "districtSlug": "narsingdi",
+      "name": {
+        "en": "Bhai Girish Chandra Sen Literary Tradition",
+        "bn": "ভাই গিরিশচন্দ্র সেনের সাহিত্য সাধনা"
+      },
+      "description": {
+        "en": "Multi-faith scholarly heritage celebrating the first complete Bangla Quran translation of 1886.",
+        "bn": "১৮৮৬ সালে বাংলায় প্রথম সম্পূর্ণ কুরআন অনুবাদের গৌরবময় ইতিহাস।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "narsingdi",
+        "bhai girish chandra sen literary tradition",
+        "ভাই গিরিশচন্দ্র সেনের সাহিত্য সাধনা"
       ]
     }
   ],
   "stories": [
     {
-      "slug": "narsingdi-short-history",
+      "slug": "wari-bateshwar-sounagora",
       "districtSlug": "narsingdi",
       "title": {
-        "en": "2,500 Years of Trade at Wari-Bateshwar",
+        "en": "Wari-Bateshwar: Ptolemy's Ancient River Emporium",
         "bn": "আড়াই হাজার বছরের প্রাচীন নগরী উয়ারী-বটেশ্বর"
       },
       "summary": {
-        "en": "Prehistoric & Mauryan river port linking Bengal to the Mediterranean.",
-        "bn": "মৌর্য আমলের বাণিজ্যবন্দর ও প্রাচীন সভ্যতার নিদর্শন।"
+        "en": "A 450 BCE fortified urban trade hub linking Bengal with Rome and Southeast Asia.",
+        "bn": "খ্রিস্টপূর্ব ৪৫০ অব্দের দুর্গনগরী ও আন্তর্জাতিক বাণিজ্যবন্দর।"
       },
       "body": {
-        "en": "Excavations at Wari-Bateshwar uncovered a 450 BCE fortified urban center connected to ancient Roman and Southeast Asian maritime bead routes.",
-        "bn": "উয়ারী-বটেশ্বর খননে খ্রিস্টপূর্ব ৪৫০ অব্দের প্রাচীন নগরসভ্যতা ও আন্তর্জাতিক বাণিজ্য পথের প্রমাণ পাওয়া গেছে।"
+        "en": "Excavations in Belabo revealed mud ramparts, silver punch-marked coins, roulette-ware pottery, and semi-precious beads dating to 450 BCE—proposed by scholars as Ptolemy's Sounagora emporium.",
+        "bn": "উয়ারী-বটেশ্বরে প্রাপ্ত ছাপাঙ্কিত রৌপ্যমুদ্রা ও রোমান কাঁচের পুঁতি খ্রিস্টপূর্ব ৪৫০ অব্দের উন্নত নগরসভ্যতার প্রমাণ বহন করে।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "narsingdi",
-        "narsingdi history",
-        "2,500 years of trade at wari-bateshwar",
+        "history",
+        "wari-bateshwar: ptolemy's ancient river emporium",
         "আড়াই হাজার বছরের প্রাচীন নগরী উয়ারী-বটেশ্বর"
+      ]
+    },
+    {
+      "slug": "parulia-murshid-quli-story",
+      "districtSlug": "narsingdi",
+      "title": {
+        "en": "Nawab Murshid Quli Khan's Family Mosque at Parulia",
+        "bn": "পারুলিয়ার শাহী মসজিদ ও মুঘল ইতিহাস"
+      },
+      "summary": {
+        "en": "An 18th-century architectural heirloom on the Shitalakshya–Meghna edge.",
+        "bn": "নবাব মুর্শিদ কুলি খাঁর কন্যা জয়নব বিবির স্মৃতিবিজড়িত মসজিদ।"
+      },
+      "body": {
+        "en": "Built between 1714 and 1722 CE by Zaynab Bibi and Dewan Sharif Khan beside a serene brick pond, Parulia Shahi Mosque reflects late-Mughal elegance far from Dhaka's hustle.",
+        "bn": "১৭১৪–১৭২২ সালে নির্মিত পারুলিয়া শাহী মসজিদ বাংলার সুবেদার মুর্শিদ কুলি খাঁর পরিবারের স্থাপত্য নিদর্শন।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "narsingdi",
+        "history",
+        "nawab murshid quli khan's family mosque at parulia",
+        "পারুলিয়ার শাহী মসজিদ ও মুঘল ইতিহাস"
       ]
     }
   ],
   "events": [
     {
-      "slug": "narsingdi-annual-festival",
+      "slug": "shibpur-lotkon-festival",
       "districtSlug": "narsingdi",
       "name": {
-        "en": "Narsingdi Baishakhi & Winter Folk Fair",
-        "bn": "নরসিংদী বৈশাখী ও শীতকালীন লোকমেলা"
+        "en": "Shibpur Lotkon Harvest & Craft Season",
+        "bn": "শিবপুর লটকন মৌসুম ও আম-কাঁঠাল হাট"
       },
       "description": {
-        "en": "Seasonal cultural fair in Narsingdi featuring local artisans, pitha stalls, folk music, and riverside gatherings.",
-        "bn": "নরসিংদী জেলার ঐতিহ্যবাহী হস্তশিল্প, পিঠা উৎসব ও লোকসংগীতের বার্ষিক মেলা।"
+        "en": "June–July orchard harvest festival drawing fruit buyers across Belabo and Morjal markets.",
+        "bn": "জুন–জুলাই মাসে শিবপুর ও মরজালে রসালো লটকনের বিশাল মৌসুমি হাট।"
       },
-      "months": [4, 11, 12],
+      "months": [6, 7],
       "banglaCalendarNote": {
-        "en": "1st Boishakh & Agrahayan",
-        "bn": "১লা বৈশাখ ও অগ্রহায়ণ"
+        "en": "Asharh–Shraban",
+        "bn": "আষাঢ়–শ্রাবণ"
       },
       "location": {
-        "en": "Narsingdi Sadar Town",
-        "bn": "নরসিংদী সদর"
+        "en": "Morjal & Shibpur, Narsingdi",
+        "bn": "মরজাল ও শিবপুর"
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["narsingdi", "festival", "mela", "narsingdi"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "narsingdi",
+        "festival",
+        "shibpur lotkon harvest & craft season",
+        "শিবপুর লটকন মৌসুম ও আম-কাঁঠাল হাট"
+      ]
     }
   ],
   "itineraries": [
     {
-      "slug": "narsingdi-weekend-itinerary",
+      "slug": "narsingdi-ancient-modern-day",
       "districtSlug": "narsingdi",
       "title": {
-        "en": "2-Day Narsingdi Explorer Plan",
-        "bn": "নরসিংদী ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+        "en": "1-Day 2,500-Year Trail: Wari-Bateshwar to Dream Park",
+        "bn": "এক দিনে আড়াই হাজার বছরের উয়ারী-বটেশ্বর ও ড্রিম পার্ক"
       },
-      "durationDays": 2,
+      "durationDays": 1,
       "summary": {
-        "en": "A balanced two-day route from Dhaka covering Wari-Bateshwar Archaeological Site, signature local dishes, and cultural landmarks.",
-        "bn": "ঢাকা থেকে যাতায়াতসহ উয়ারী-বটেশ্বর প্রত্নতাত্ত্বিক নিদর্শন, স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+        "en": "Morning archaeology at Belabo, mid-day Lotkon/Nalli lunch, afternoon Parulia Mosque & Girish Chandra Sen Museum.",
+        "bn": "সকালে উয়ারী-বটেশ্বর, দুপুরে মরজালে ভোজন, বিকালে পারুলিয়া মসজিদ ও গিরিশচন্দ্র সেন জাদুঘর।"
       },
       "days": [
         {
           "dayNumber": 1,
           "title": {
-            "en": "Arrival & Wari-Bateshwar Archaeological Site",
-            "bn": "আগমন ও উয়ারী-বটেশ্বর প্রত্নতাত্ত্বিক নিদর্শন"
+            "en": "Archaeology, Mughal Mosque & Looms",
+            "bn": "প্রত্নতত্ত্ব, মুঘল মসজিদ ও তাঁত"
           },
-          "placeSlugs": ["wari-bateshwar-archaeological-site"],
+          "placeSlugs": [
+            "wari-bateshwar-belabo",
+            "parulia-shahi-mosque-palash",
+            "girish-chandra-sen-bhiti",
+            "dream-holiday-park-pachdona"
+          ],
           "summary": {
-            "en": "Arrive from Dhaka, check into your local stay, explore Wari-Bateshwar Archaeological Site, and enjoy Shibpur Lotkon (Burmese Grape) & Narsingdi Sweets for dinner.",
-            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে উয়ারী-বটেশ্বর প্রত্নতাত্ত্বিক নিদর্শন ঘুরে দেখুন এবং রাতে শিবপুরের লটকন ও মিষ্টি উপভোগ করুন।"
-          }
-        },
-        {
-          "dayNumber": 2,
-          "title": {
-            "en": "Parulia Shahi Mosque & Dream Holiday Park & Return to Dhaka",
-            "bn": "পারুলিয়া শাহী মসজিদ ও ড্রিম হলিডে পার্ক ও ঢাকায় ফেরা"
-          },
-          "placeSlugs": ["parulia-shahi-mosque-meghna"],
-          "summary": {
-            "en": "Morning visit to Parulia Shahi Mosque & Dream Holiday Park, pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
-            "bn": "সকালে পারুলিয়া শাহী মসজিদ ও ড্রিম হলিডে পার্ক ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+            "en": "Explore Belabo relics before visiting Pachdona and Palash.",
+            "bn": "বেলাবোর প্রত্নখনন দেখে পাঁচদোনা ও পলাশের ঐতিহ্য ঘুরে দেখা।"
           }
         }
       ],
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["narsingdi", "itinerary", "2 day plan", "narsingdi"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "narsingdi",
+        "itinerary",
+        "1-day 2,500-year trail: wari-bateshwar to dream park",
+        "এক দিনে আড়াই হাজার বছরের উয়ারী-বটেশ্বর ও ড্রিম পার্ক"
+      ]
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest-nars-dream-spicy",
+      "districtSlug": "narsingdi",
+      "name": {
+        "en": "Dream Spicy Restaurant",
+        "bn": "ড্রিম স্পাইসি রেস্টুরেন্ট"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Pachdona, Sadar",
+        "bn": "পাঁচদোনা, সদর"
+      },
+      "address": {
+        "en": "Inside Dream Holiday Park, Chaitaba",
+        "bn": "ড্রিম হলিডে পার্ক, পাঁচদোনা"
+      },
+      "signatureDishes": [
+        {
+          "en": "Bengali Biryani & Grill",
+          "bn": "বিরিয়ানি ও গ্রিল"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 350,
+        "max": 750
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["narsingdi", "dream spicy restaurant", "ড্রিম স্পাইসি রেস্টুরেন্ট"]
+    },
+    {
+      "id": "rest-nars-nirala",
+      "districtSlug": "narsingdi",
+      "name": {
+        "en": "Nirala Hotel & Restaurant",
+        "bn": "নিরালা হোটেল অ্যান্ড রেস্টুরেন্ট"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Narsingdi Sadar",
+        "bn": "নরসিংদী সদর"
+      },
+      "address": {
+        "en": "Station Road / Sadar Bazar",
+        "bn": "স্টেশন রোড, সদর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Nalli-Haddi Beef Curry & Bhuna Khichuri",
+          "bn": "হাড্ডি-মাংস ও ভুনা খিচুড়ি"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 200,
+        "max": 420
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["narsingdi", "nirala hotel & restaurant", "নিরালা হোটেল অ্যান্ড রেস্টুরেন্ট"]
+    },
+    {
+      "id": "rest-nars-morjal",
+      "districtSlug": "narsingdi",
+      "name": {
+        "en": "Morjal Highway Bangla Hotel",
+        "bn": "মরজাল হাইওয়ে বাংলা হোটেল"
+      },
+      "type": "local-bazaar",
+      "area": {
+        "en": "Morjal Crossing, Belabo",
+        "bn": "মরজাল মোড়, বেলাবো"
+      },
+      "address": {
+        "en": "Dhaka-Sylhet Highway, Morjal",
+        "bn": "মরজাল বাসস্ট্যান্ড"
+      },
+      "signatureDishes": [
+        {
+          "en": "Desi Fish & Duck Bhuna",
+          "bn": "দেশি মাছ ও হাঁস ভুনা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 180,
+        "max": 350
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["narsingdi", "morjal highway bangla hotel", "মরজাল হাইওয়ে বাংলা হোটেল"]
+    },
+    {
+      "id": "rest-nars-madhabdi-sweet",
+      "districtSlug": "narsingdi",
+      "name": {
+        "en": "Madhabdi Adarsha Mistanno",
+        "bn": "মাধবদী আদর্শ মিষ্টান্ন"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "Madhabdi Bazaar",
+        "bn": "মাধবদী বাজার"
+      },
+      "address": {
+        "en": "Baburhat Link Road, Madhabdi",
+        "bn": "বাবুরহাট রোড, মাধবদী"
+      },
+      "signatureDishes": [
+        {
+          "en": "Chhana Sandesh & Rosogolla",
+          "bn": "ছানার সন্দেশ ও রসগোল্লা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 100,
+        "max": 250
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["narsingdi", "madhabdi adarsha mistanno", "মাধবদী আদর্শ মিষ্টান্ন"]
+    },
+    {
+      "id": "rest-nars-food-court",
+      "districtSlug": "narsingdi",
+      "name": {
+        "en": "Panchdona Food Village",
+        "bn": "পাঁচদোনা ফুড ভিলেজ"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Panchdona",
+        "bn": "পাঁচদোনা"
+      },
+      "address": {
+        "en": "Sylhet-Dhaka Highway, Panchdona",
+        "bn": "পাঁচদোনা মোড়"
+      },
+      "signatureDishes": [
+        {
+          "en": "Kacchi & Set Platters",
+          "bn": "কাচ্চি ও সেট মেনু"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 240,
+        "max": 480
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["narsingdi", "panchdona food village", "পাঁচদোনা ফুড ভিলেজ"]
+    }
+  ],
+  "heritages": [
+    {
+      "slug": "wari-bateshwar-heritage",
+      "districtSlug": "narsingdi",
+      "name": {
+        "en": "Wari-Bateshwar 450 BCE Urban Settlement",
+        "bn": "উয়ারী-বটেশ্বর প্রাচীন দুর্গনগরী"
+      },
+      "heritageType": "archaeological",
+      "summary": {
+        "en": "Oldest scientifically dated Iron-Age urban civilization site in Bangladesh.",
+        "bn": "বাংলাদেশের প্রাচীনতম নগরসভ্যতার প্রত্নতাত্ত্বিক নিদর্শন।"
+      },
+      "period": {
+        "en": "450 BCE – 100 CE",
+        "bn": "খ্রিস্টপূর্ব ৪৫০ – ১০০ খ্রিস্টাব্দ"
+      },
+      "unescoFlag": false,
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "narsingdi",
+        "wari-bateshwar 450 bce urban settlement",
+        "উয়ারী-বটেশ্বর প্রাচীন দুর্গনগরী"
+      ]
     }
   ]
 }

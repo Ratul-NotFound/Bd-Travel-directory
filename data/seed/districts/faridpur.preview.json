@@ -33,8 +33,8 @@
     "heroMedia": {
       "url": "/images/photos/faridpur-hero.webp",
       "alt": {
-        "en": "Editorial vector vista representing Faridpur district in dhaka division",
-        "bn": "ঢাকা বিভাগের ফরিদপুর জেলার দৃশ্যপট"
+        "en": "Scenic landmark and cultural heritage of Faridpur District",
+        "bn": "ফরিদপুর জেলার ঐতিহাসিক ও প্রাকৃতিক দৃশ্যপট"
       },
       "credit": "Towhidul Islam 21 (Wikimedia Commons)",
       "license": "cc-by-sa",
@@ -44,72 +44,118 @@
     },
     "bestMonths": [11, 12, 1, 2],
     "nearbyDistrictSlugs": ["rajbari", "madaripur", "gopalganj", "manikganj"],
-    "updatedAt": "2026-12-15",
-    "searchAliases": ["faridpur", "ফরিদপুর", "jasimuddin", "bhanga"]
+    "updatedAt": "2026-12-27",
+    "searchAliases": ["faridpur", "ফরিদপুর", "jasimuddin", "bhanga"],
+    "introStory": {
+      "en": "Known in medieval Sultanate Bengal as the mint city of Fatehabad, Faridpur sits on the banks of the Padma and Kumar rivers—home to Rural Poet Jasimuddin's Ambikapur estate, the 1393 Sultanate Pathrail Mosque, Tepakhola Lake, and famous winter Khejur Patali.",
+      "bn": "সুলতানি আমলের ঐতিহাসিক ফতেহাবাদ টাঁকশাল নগরী আজকের ফরিদপুর—যেখানে কুমার নদের তীরে অম্বিকাপুরে পল্লীকবি জসীমউদ্দীনের বাড়ি, ১৩৯৩ সালের পাথরাইল মসজিদ, টেপাখোলা লেক এবং শীতের খাঁটি খেজুর গুড়ের পাটালি পাওয়া যায়।"
+    },
+    "climateSummary": {
+      "en": "December–February brings pure date-palm jaggery harvests and pleasant riverfront walks at Ambikapur and Tepakhola.",
+      "bn": "ডিসেম্বর–ফেব্রুয়ারি অম্বিকাপুর ভ্রমণ ও খেজুর গুড়-পাটালি সংগ্রহের সেরা সময়।"
+    },
+    "upazilas": [
+      {
+        "en": "Faridpur Sadar",
+        "bn": "ফরিদপুর সদর"
+      },
+      {
+        "en": "Bhanga (Pathrail)",
+        "bn": "ভাঙ্গা (পাথরাইল)"
+      },
+      {
+        "en": "Boalmari",
+        "bn": "বোয়ালমারী"
+      },
+      {
+        "en": "Sadarpur",
+        "bn": "সদরপুর"
+      },
+      {
+        "en": "Madhukhali",
+        "bn": "মধুখালী"
+      }
+    ],
+    "localTransportGuide": {
+      "en": "From Faridpur New Bus Stand or Railway Station, auto-rickshaws reach Ambikapur (Jasimuddin's home) in 15 min for BDT 25–40 and Tepakhola Lake for BDT 20. Take local buses along the Bhanga road to Pathrail Mosque (BDT 50).",
+      "bn": "ফরিদপুর স্টেশন বা বাসস্ট্যান্ড থেকে অম্বিকাপুর অটোতে ২৫–৪০ টাকা, টেপাখোলা লেক ২০ টাকা এবং ভাঙ্গার পাথরাইল মসজিদে বাস-অটোতে ৫০ টাকা।"
+    },
+    "dailyBudgetBdt": {
+      "budget": {
+        "min": 1100,
+        "max": 1900
+      },
+      "mid": {
+        "min": 2400,
+        "max": 4500
+      },
+      "luxury": {
+        "min": 5000,
+        "max": 10000
+      }
+    },
+    "emergencyContacts": {
+      "touristPolice": "Faridpur Sadar & Highway Police: +8801320102800 / 999",
+      "districtHospital": "Bangabandhu Sheikh Mujib Medical College Hospital: +88063163254",
+      "fireService": "16163 / 999"
+    },
+    "foreignVisitorInfo": {
+      "permitRequired": false,
+      "atmAndCashNote": {
+        "en": "ATMs widely available in Goalchamat and New Market; bring BDT cash for Boalmari/Ambikapur local jaggery markets.",
+        "bn": "গোলচামট ও নিউ মার্কেটে এটিএম আছে; খেজুর গুড় ও গ্রামীণ বাজারে নগদ টাকা রাখুন।"
+      },
+      "networkCoverage": {
+        "en": "Strong 4G across Sadar and Bhanga rail/expressway corridor.",
+        "bn": "সদর ও ভাঙ্গা জুড়ে শক্তিশালী ৪জি।"
+      },
+      "etiquetteAndSafety": {
+        "en": "Jasimuddin Memorial Museum closes on Sundays.",
+        "bn": "জসীমউদ্দীন স্মৃতি জাদুঘর রবিবার বন্ধ থাকে।"
+      },
+      "touristPoliceContact": "999"
+    },
+    "directoryTags": ["heritage", "food", "nature"]
   },
   "places": [
-    {
-      "slug": "river-research-padma-bank",
-      "districtSlug": "faridpur",
-      "name": {
-        "en": "Padma Riverbank & Tepakhola Lake",
-        "bn": "পদ্মা পাড় ও টেপাখোলা লেক"
-      },
-      "category": "nature",
-      "coordinates": {
-        "lat": 23.6071,
-        "lng": 89.8429
-      },
-      "story": {
-        "en": "Scenic Padma riverfronts near Ambikapur paired with Tepakhola Lake parkways, popular for sunset river breezes and country boat rides.",
-        "bn": "অম্বিকাপুর সংলগ্ন পদ্মার তীর এবং টেপাখোলা লেক—সূর্যাস্তে নদীর বাতাস ও নৌকা ভ্রমণের জন্য প্রিয় স্থান।"
-      },
-      "openingHours": {
-        "en": "Open all day",
-        "bn": "সারা দিন খোলা"
-      },
-      "bestMonths": [11, 12, 1, 2],
-      "unescoFlag": false,
-      "media": [
-        {
-          "url": "/images/photos/faridpur-hero.webp",
-          "alt": {
-            "en": "Padma Riverbank & Tepakhola Lake",
-            "bn": "পদ্মা পাড় ও টেপাখোলা লেক"
-          },
-          "credit": "Towhidul Islam 21 (Wikimedia Commons)",
-          "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boro_Vanga,_Faridpur.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "updatedAt": "2026-12-25",
-      "searchAliases": [
-        "faridpur",
-        "river research padma bank",
-        "padma riverbank & tepakhola lake",
-        "পদ্মা পাড় ও টেপাখোলা লেক"
-      ]
-    },
     {
       "slug": "jasimuddin-homestead-ambikapur",
       "districtSlug": "faridpur",
       "name": {
-        "en": "Polli Kobi Jasimuddin Homestead",
-        "bn": "পল্লীকবি জসীমউদ্দীনের বাড়ি"
+        "en": "Polli Kobi Jasimuddin Homestead & Museum",
+        "bn": "পল্লীকবি জসীমউদ্দীনের বাড়ি ও জাদুঘর"
       },
-      "category": "heritage",
+      "category": "museum",
       "coordinates": {
-        "lat": 23.6211,
-        "lng": 89.8569
+        "lat": 23.6275,
+        "lng": 89.8404
+      },
+      "upazila": {
+        "en": "Faridpur Sadar (Ambikapur)",
+        "bn": "ফরিদপুর সদর (অম্বিকাপুর)"
+      },
+      "address": {
+        "en": "Govindapur, Ambikapur",
+        "bn": "গোবিন্দপুর, অম্বিকাপুর"
+      },
+      "howToReachFromSadar": {
+        "en": "15-min auto-rickshaw north from Faridpur New Market to Kumar riverbank (BDT 35).",
+        "bn": "নিউ মার্কেট থেকে অটোতে ১৫ মিনিটে কুমার পাড়ের অম্বিকাপুর।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 150
       },
       "story": {
-        "en": "The ancestral village home and museum of Bangladesh's beloved Rural Poet Jasimuddin in Ambikapur beside the Kumar River.",
-        "bn": "কুমার নদের তীরে অম্বিকাপুরে পল্লীকবি জসীমউদ্দীনের পৈতৃক ভিটা ও স্মৃতি জাদুঘর।"
+        "en": "Ancestral tin-and-timber home under a shaded pomegranate tree beside the Kumar River, housing Rural Poet Jasimuddin's manuscripts and Nakshi Kanthas.",
+        "bn": "কুমার নদের তীরে পল্লীকবি জসীমউদ্দীনের চারচালা টিনের ঘর, ডালিম গাছ ও স্মৃতি জাদুঘর।"
+      },
+      "entryFeeBdt": {
+        "min": 20,
+        "max": 100
       },
       "openingHours": {
-        "en": "09:00–17:00 (Closed Sun)",
+        "en": "09:00–17:00 (Closed Sunday)",
         "bn": "সকাল ৯:০০–বিকাল ৫:০০ (রবিবার বন্ধ)"
       },
       "bestMonths": [11, 12, 1, 2],
@@ -118,117 +164,425 @@
         {
           "url": "/images/photos/faridpur-hero.webp",
           "alt": {
-            "en": "Polli Kobi Jasimuddin Homestead",
-            "bn": "পল্লীকবি জসীমউদ্দীনের বাড়ি"
+            "en": "Polli Kobi Jasimuddin Homestead & Museum",
+            "bn": "পল্লীকবি জসীমউদ্দীনের বাড়ি ও জাদুঘর"
           },
-          "credit": "Towhidul Islam 21 (Wikimedia Commons)",
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boro_Vanga,_Faridpur.jpg",
-          "width": 1280,
-          "height": 720
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "faridpur",
         "jasimuddin homestead ambikapur",
-        "polli kobi jasimuddin homestead",
-        "পল্লীকবি জসীমউদ্দীনের বাড়ি"
+        "polli kobi jasimuddin homestead & museum",
+        "পল্লীকবি জসীমউদ্দীনের বাড়ি ও জাদুঘর"
+      ]
+    },
+    {
+      "slug": "pathrail-sultanate-mosque-bhanga",
+      "districtSlug": "faridpur",
+      "name": {
+        "en": "Pathrail Majlis Aulia Mosque (1393–1519)",
+        "bn": "পাথরাইল শাহী মসজিদ (মজলিস আউলিয়া)"
+      },
+      "category": "religious",
+      "coordinates": {
+        "lat": 23.4314,
+        "lng": 89.9942
+      },
+      "upazila": {
+        "en": "Bhanga",
+        "bn": "ভাঙ্গা"
+      },
+      "address": {
+        "en": "Pathrail, Puliya, Bhanga",
+        "bn": "পাথরাইল, ভাঙ্গা"
+      },
+      "howToReachFromSadar": {
+        "en": "Local bus to Puliya Bazaar on Faridpur–Bhanga road, then 10-min rickshaw (BDT 30).",
+        "bn": "পুলিয়া বাজার নেমে রিকশায় ১০ মিনিট (৩০ টাকা)।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 150
+      },
+      "story": {
+        "en": "Ten-domed Sultanate terracotta brick mosque beside a sprawling 32-acre dighi from the Sultanate era.",
+        "bn": "সুলতানি আমলের দশ গম্বুজবিশিষ্ট টেরাকোটা নকশার পাথরাইল মসজিদ ও বিশাল দিঘি।"
+      },
+      "entryFeeBdt": {
+        "min": 0,
+        "max": 0
+      },
+      "openingHours": {
+        "en": "07:00–18:00 daily",
+        "bn": "সকাল ৭:০০–সন্ধ্যা ৬:০০"
+      },
+      "bestMonths": [11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/pathrail-mosque.webp",
+          "alt": {
+            "en": "Pathrail Majlis Aulia Mosque (1393–1519)",
+            "bn": "পাথরাইল শাহী মসজিদ (মজলিস আউলিয়া)"
+          },
+          "credit": "Kazi Rashed Abdallah (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Faridpur_PatrailMoshjid_MG_2961.jpg",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "faridpur",
+        "pathrail sultanate mosque bhanga",
+        "pathrail majlis aulia mosque (1393–1519)",
+        "পাথরাইল শাহী মসজিদ (মজলিস আউলিয়া)"
+      ]
+    },
+    {
+      "slug": "tepakhola-lake-faridpur",
+      "districtSlug": "faridpur",
+      "name": {
+        "en": "Tepakhola Lake Park & Padma Bank",
+        "bn": "টেপাখোলা লেক ও ধলার মোড় পদ্মা পাড়"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 23.5994,
+        "lng": 89.8458
+      },
+      "upazila": {
+        "en": "Faridpur Sadar",
+        "bn": "ফরিদপুর সদর"
+      },
+      "address": {
+        "en": "Tepakhola / Dhalar Mor",
+        "bn": "টেপাখোলা / ধলার মোড়"
+      },
+      "howToReachFromSadar": {
+        "en": "5-min rickshaw east of Faridpur Town center (BDT 25).",
+        "bn": "শহরের কেন্দ্র থেকে রিকশায় ৫ মিনিট (২৫ টাকা)।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 150
+      },
+      "story": {
+        "en": "Landscaped lakeside parkway and nearby Dhalar Mor Padma embankment beloved for sunset strolls and country boats.",
+        "bn": "সন্ধ্যায় বসার জন্য মনোরম টেপাখোলা লেক ও ধলার মোড়ের পদ্মা পাড়।"
+      },
+      "entryFeeBdt": {
+        "min": 20,
+        "max": 20
+      },
+      "openingHours": {
+        "en": "07:00–20:00 daily",
+        "bn": "সকাল ৭:০০–রাত ৮:০০"
+      },
+      "bestMonths": [11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/faridpur-hero.webp",
+          "alt": {
+            "en": "Tepakhola Lake Park & Padma Bank",
+            "bn": "টেপাখোলা লেক ও ধলার মোড় পদ্মা পাড়"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "faridpur",
+        "tepakhola lake faridpur",
+        "tepakhola lake park & padma bank",
+        "টেপাখোলা লেক ও ধলার মোড় পদ্মা পাড়"
+      ]
+    },
+    {
+      "slug": "kanaipur-shikder-bari",
+      "districtSlug": "faridpur",
+      "name": {
+        "en": "Kanaipur Shikder Zamindar Bari & Math",
+        "bn": "কানাইপুর শিকদার বাড়ি"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 23.5359,
+        "lng": 89.7712
+      },
+      "upazila": {
+        "en": "Faridpur Sadar (Kanaipur)",
+        "bn": "ফরিদপুর সদর (কানাইপুর)"
+      },
+      "address": {
+        "en": "Kanaipur Bazar Road",
+        "bn": "কানাইপুর, ফরিদপুর"
+      },
+      "howToReachFromSadar": {
+        "en": "20-min bus/auto west along Faridpur–Jashore road to Kanaipur (BDT 40).",
+        "bn": "ফরিদপুর শহর থেকে পশ্চিমে কানাইপুর বাজারে ২০ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 150
+      },
+      "story": {
+        "en": "Century-old colonnaded zamindari mansion with lotus carvings and serene central courtyards.",
+        "bn": "শতবর্ষী কারুকার্যময় শিকদার জমিদার বাড়ি ও পুকুরঘাট।"
+      },
+      "entryFeeBdt": {
+        "min": 0,
+        "max": 0
+      },
+      "openingHours": {
+        "en": "08:00–17:00 daily",
+        "bn": "সকাল ৮:০০–বিকাল ৫:০০"
+      },
+      "bestMonths": [11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/pathrail-mosque.webp",
+          "alt": {
+            "en": "Kanaipur Shikder Zamindar Bari & Math",
+            "bn": "কানাইপুর শিকদার বাড়ি"
+          },
+          "credit": "Kazi Rashed Abdallah (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Faridpur_PatrailMoshjid_MG_2961.jpg",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "faridpur",
+        "kanaipur shikder bari",
+        "kanaipur shikder zamindar bari & math",
+        "কানাইপুর শিকদার বাড়ি"
+      ]
+    },
+    {
+      "slug": "river-research-institute-faridpur",
+      "districtSlug": "faridpur",
+      "name": {
+        "en": "River Research Institute Campus & Sadarpur Math",
+        "bn": "নদী গবেষণা ইনস্টিটিউট ও আটরশি-মথুরাপুর"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 23.5741,
+        "lng": 89.8405
+      },
+      "upazila": {
+        "en": "Sadar & Madhukhali",
+        "bn": "সদর ও মধুখালী"
+      },
+      "address": {
+        "en": "Harukandi, Faridpur / Mathurapur Deul",
+        "bn": "হারুকান্দি ও মথুরাপুর দেউল"
+      },
+      "howToReachFromSadar": {
+        "en": "RRI sits 10 min from Goalchamat; Mathurapur Deul is in Madhukhali.",
+        "bn": "গোলচামট থেকে ১০ মিনিটে নদী গবেষণা কেন্দ্র।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 150
+      },
+      "story": {
+        "en": "Leafy national river hydraulics complex paired with the 16th-century 12-sided terracotta Mathurapur Deul temple tower.",
+        "bn": "নদী গবেষণা ইনস্টিটিউট ক্যাম্পাস ও ষোড়শ শতকের মথুরাপুর দেউল মন্দির।"
+      },
+      "entryFeeBdt": {
+        "min": 0,
+        "max": 0
+      },
+      "openingHours": {
+        "en": "08:00–17:00",
+        "bn": "সকাল ৮:০০–বিকাল ৫:০০"
+      },
+      "bestMonths": [11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/pathrail-mosque.webp",
+          "alt": {
+            "en": "River Research Institute Campus & Sadarpur Math",
+            "bn": "নদী গবেষণা ইনস্টিটিউট ও আটরশি-মথুরাপুর"
+          },
+          "credit": "Kazi Rashed Abdallah (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Faridpur_PatrailMoshjid_MG_2961.jpg",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "faridpur",
+        "river research institute faridpur",
+        "river research institute campus & sadarpur math",
+        "নদী গবেষণা ইনস্টিটিউট ও আটরশি-মথুরাপুর"
       ]
     }
   ],
   "foods": [
     {
-      "slug": "faridpur-khejur-gur-pitha",
+      "slug": "faridpur-khejur-patali-gur",
       "districtSlug": "faridpur",
       "name": {
-        "en": "Faridpur Date-Palm Jaggery & Patali",
-        "bn": "ফরিদপুরের খেজুরের গুড় ও পাটালি"
+        "en": "Boalmari Pure Khejur Patali & Nolen Gur",
+        "bn": "বোয়ালমারীর খাঁটি খেজুর গুড় ও পাটালি"
       },
       "description": {
-        "en": "Winter's golden date-palm jaggery and nolen gur patali melted over steaming bhapa and chitoi pitha.",
-        "bn": "শীতের মৌসুমে ফরিদপুরের খাঁটি খেজুরের ঝোলা গুড়, পাটালি ও নলেন গুড়ের ভাপা পিঠা।"
+        "en": "Winter aromatic date-palm jaggery blocks and golden liquid gur crafted across Boalmari and Madhukhali.",
+        "bn": "শীতের মৌসুমে বোয়ালমারী ও মধুখালীর সুগন্ধি খেজুর পাটালি ও ঝোলা গুড়।"
       },
       "priceRangeBdt": {
-        "min": 150,
-        "max": 350
+        "min": 220,
+        "max": 450
+      },
+      "seasonality": {
+        "en": "Nov–Feb",
+        "bn": "নভেম্বর–ফেব্রুয়ারি"
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Faridpur Heritage Kitchen",
-            "bn": "ফরিদপুর ঐতিহ্যবাহী খাবার"
+            "en": "Boalmari Haat & New Market Gur Stalls",
+            "bn": "বোয়ালমারী ও নিউ মার্কেট"
           },
           "area": {
-            "en": "New Market & Boalmari Bazaar",
-            "bn": "নিউ মার্কেট ও বোয়ালমারী বাজার"
+            "en": "Boalmari & Sadar",
+            "bn": "বোয়ালমারী ও সদর"
           }
         }
       ],
       "media": {
         "url": "/images/photos/coconut-pitha-bagerhat.webp",
         "alt": {
-          "en": "Faridpur Date-Palm Jaggery & Patali",
-          "bn": "ফরিদপুরের খেজুরের গুড় ও পাটালি"
+          "en": "Boalmari Pure Khejur Patali & Nolen Gur",
+          "bn": "বোয়ালমারীর খাঁটি খেজুর গুড় ও পাটালি"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "faridpur",
-        "faridpur khejur gur pitha",
-        "faridpur date-palm jaggery & patali",
-        "ফরিদপুরের খেজুরের গুড় ও পাটালি"
+        "faridpur khejur patali gur",
+        "boalmari pure khejur patali & nolen gur",
+        "বোয়ালমারীর খাঁটি খেজুর গুড় ও পাটালি"
       ]
     },
     {
-      "slug": "faridpur-signature-specialty",
+      "slug": "faridpur-dhaka-padma-fish",
       "districtSlug": "faridpur",
       "name": {
-        "en": "Shahi Bakarkhani & Afternoon Tea",
-        "bn": "ঐতিহ্যবাহী বাকরখানি ও মালাই চা"
+        "en": "Dhalar Mor Padma Ilish & Shol Fish Bhuna",
+        "bn": "ধলার মোড়ের পদ্মার ইলিশ ও ভাত"
       },
       "description": {
-        "en": "Crisp, flaky tandoor-baked flatbread served warm with creamy cardamom tea in local bazaars.",
-        "bn": "তন্দুরে সেঁকা মচমচে বাকরখানি ও ঘন এলাচ-দুধের মালাই চা।"
+        "en": "Freshly netted Padma hilsa and chital curries served overlooking the river bank.",
+        "bn": "পদ্মা পাড়ের তাজা ইলিশ ও দেশি মাছের ঝাল ভুনা।"
       },
       "priceRangeBdt": {
-        "min": 40,
-        "max": 140
+        "min": 240,
+        "max": 580
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Faridpur Central Bazaar & Heritage Hotels",
-            "bn": "ফরিদপুর কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+            "en": "Dhalar Mor & Goalchamat Hotels",
+            "bn": "ধলার মোড় ও গোলচামট"
           },
           "area": {
-            "en": "Faridpur Sadar",
-            "bn": "ফরিদপুর সদর"
+            "en": "Dhalar Mor",
+            "bn": "ধলার মোড়"
           }
         }
       ],
       "media": {
-        "url": "/images/photos/bakarkhani.webp",
+        "url": "/images/photos/bangladesh-hilsa-ilish.webp",
         "alt": {
-          "en": "Shahi Bakarkhani & Afternoon Tea",
-          "bn": "ঐতিহ্যবাহী বাকরখানি ও মালাই চা"
+          "en": "Dhalar Mor Padma Ilish & Shol Fish Bhuna",
+          "bn": "ধলার মোড়ের পদ্মার ইলিশ ও ভাত"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-26",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "faridpur",
-        "shahi bakarkhani & afternoon tea",
-        "ঐতিহ্যবাহী বাকরখানি ও মালাই চা"
+        "faridpur dhaka padma fish",
+        "dhalar mor padma ilish & shol fish bhuna",
+        "ধলার মোড়ের পদ্মার ইলিশ ও ভাত"
+      ]
+    },
+    {
+      "slug": "faridpur-new-market-sweets",
+      "districtSlug": "faridpur",
+      "name": {
+        "en": "Faridpur Rosogolla & Kheer Sandesh",
+        "bn": "ফরিদপুরের রসগোল্লা ও ক্ষীর সন্দেশ"
+      },
+      "description": {
+        "en": "Classic cow-milk chhana sweets served across historic Chawkbazar & New Market confectioneries.",
+        "bn": "চকবাজার ও নিউ মার্কেটের শতবর্ষী খাঁটি ছানার রসগোল্লা ও সন্দেশ।"
+      },
+      "priceRangeBdt": {
+        "min": 140,
+        "max": 380
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Chawkbazar Mistanno Stores",
+            "bn": "চকবাজার মিষ্টান্ন"
+          },
+          "area": {
+            "en": "Chawkbazar, Sadar",
+            "bn": "চকবাজার"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/cumilla-rasmalai.webp",
+        "alt": {
+          "en": "Faridpur Rosogolla & Kheer Sandesh",
+          "bn": "ফরিদপুরের রসগোল্লা ও ক্ষীর সন্দেশ"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "faridpur",
+        "faridpur new market sweets",
+        "faridpur rosogolla & kheer sandesh",
+        "ফরিদপুরের রসগোল্লা ও ক্ষীর সন্দেশ"
       ]
     }
   ],
@@ -242,227 +596,596 @@
       "easiestBadge": true,
       "totalDistanceKm": 130,
       "totalDurationMin": {
-        "min": 128,
-        "max": 173
+        "min": 135,
+        "max": 165
       },
       "totalFareBdt": {
         "min": 185,
         "max": 520
       },
-      "tips": {
-        "en": "Sundarban & Benapole Express cross Padma Bridge in ~2.5 hours.",
-        "bn": "পদ্মা সেতু দিয়ে সুন্দরবন ও বেনাপোল এক্সপ্রেসে আড়াই ঘণ্টায় যাওয়া যায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Shovon Chair",
+            "bn": "শোভন চেয়ার"
+          },
+          "fareBdt": {
+            "min": 185,
+            "max": 220
+          }
+        },
+        {
+          "className": {
+            "en": "Snigdha (AC Chair)",
+            "bn": "স্নিগ্ধা (এসি)"
+          },
+          "fareBdt": {
+            "min": 350,
+            "max": 450
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Daily Sundarban Express, Benapole Express, Madhumati & Nakshi Kantha Express",
+        "bn": "প্রতিদিন সুন্দরবন, বেনাপোল, মধুমতী ও নকশীকাঁথা এক্সপ্রেস"
       },
+      "localLastMile": {
+        "en": "Station sits near town center; BDT 35 auto reaches Ambikapur & Goalchamat.",
+        "bn": "রেলস্টেশন থেকে অটোতে ১৫ মিনিটে অম্বিকাপুর ও গোলচামট।"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "train",
           "fromHub": {
-            "en": "Kamalapur / Padma Bridge Rail, Dhaka",
+            "en": "Kamalapur Railway Station, Dhaka",
             "bn": "কমলাপুর রেলস্টেশন, ঢাকা"
           },
           "toHub": {
-            "en": "Faridpur Sadar",
-            "bn": "ফরিদপুর সদর"
+            "en": "Faridpur / Bhanga Junction",
+            "bn": "ফরিদপুর / ভাঙ্গা জংশন"
           },
-          "operators": [],
+          "operators": ["Bangladesh Railway (Sundarban Exp / Benapole Exp / Madhumati Exp)"],
           "durationMin": {
-            "min": 128,
-            "max": 173
+            "min": 135,
+            "max": 165
           },
           "fareBdt": {
             "min": 185,
             "max": 520
-          },
-          "note": {
-            "en": "Sundarban & Benapole Express cross Padma Bridge in ~2.5 hours.",
-            "bn": "পদ্মা সেতু দিয়ে সুন্দরবন ও বেনাপোল এক্সপ্রেসে আড়াই ঘণ্টায় যাওয়া যায়।"
           }
         }
       ],
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["faridpur", "dhaka", "train", "dhaka to faridpur"]
     },
     {
-      "id": "dhaka-faridpur-bus-alt",
+      "id": "dhaka-faridpur-bus",
       "districtSlug": "faridpur",
       "origin": "dhaka",
       "summaryMode": "bus",
       "easiestBadge": false,
       "totalDistanceKm": 130,
       "totalDurationMin": {
-        "min": 156,
-        "max": 208
+        "min": 140,
+        "max": 190
       },
       "totalFareBdt": {
-        "min": 286,
-        "max": 546
+        "min": 350,
+        "max": 600
       },
-      "tips": {
-        "en": "Frequent AC and non-AC coaches depart Gabtoli, Mohakhali, or Sayedabad for Faridpur throughout the day.",
-        "bn": "ঢাকার গাবতলী, মহাখালী বা সায়েদাবাদ থেকে সারা দিন ফরিদপুর-গামী এসি ও নন-এসি বাস পাওয়া যায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Golden Line / Hanif Non-AC",
+            "bn": "গোল্ডেন লাইন নন-এসি"
+          },
+          "fareBdt": {
+            "min": 350,
+            "max": 420
+          }
+        },
+        {
+          "className": {
+            "en": "Golden Line / Sohag AC",
+            "bn": "এসি কোচ"
+          },
+          "fareBdt": {
+            "min": 520,
+            "max": 650
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "06:00–23:00 every 20 minutes via Padma Bridge",
+        "bn": "সকাল ৬:০০–রাত ১১:০০ (পদ্মা সেতু দিয়ে প্রতি ২০ মিনিটে)"
       },
+      "localLastMile": {
+        "en": "Arrives at Goalchamat New Bus Stand in Sadar.",
+        "bn": "গোলচামট নতুন বাসস্ট্যান্ডে নামে।"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "bus",
           "fromHub": {
-            "en": "Gabtoli / Sayedabad / Mohakhali Terminal, Dhaka",
-            "bn": "গাবতলী / সায়েদাবাদ / মহাখালী টার্মিনাল, ঢাকা"
+            "en": "Gulistan / Sayedabad / Gabtoli, Dhaka",
+            "bn": "গুলিস্তান / সায়েদাবাদ / গাবতলী"
           },
           "toHub": {
-            "en": "Faridpur Bus Stand",
-            "bn": "ফরিদপুর বাস স্ট্যান্ড"
+            "en": "Goalchamat Terminal, Faridpur",
+            "bn": "গোলচামট, ফরিদপুর"
           },
-          "operators": [],
+          "operators": ["Golden Line", "Hanif Enterprise", "Sohag Paribahan", "Bikash"],
           "durationMin": {
-            "min": 156,
-            "max": 208
+            "min": 140,
+            "max": 190
           },
           "fareBdt": {
-            "min": 286,
-            "max": 546
-          },
-          "note": {
-            "en": "Direct highway coach option with flexible departure times.",
-            "bn": "সরাসরি মহাসড়ক বাস রুট; সুবিধাজনক সময়ে ছাড়ে।"
+            "min": 350,
+            "max": 600
           }
         }
       ],
-      "lastVerified": "2026-12-26",
-      "updatedAt": "2026-12-26",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["faridpur", "dhaka", "bus", "dhaka to faridpur"]
     }
   ],
   "stays": [
     {
-      "id": "stay-faridpur-primary",
+      "id": "stay-far-raffles",
       "districtSlug": "faridpur",
       "name": {
-        "en": "Hotel Raffles Inn / Circuit House Road",
-        "bn": "হোটেল রাফেলস ইন, ফরিদপুর"
+        "en": "Hotel Raffles Inn",
+        "bn": "হোটেল রাফেলস ইন"
       },
       "tier": "mid",
       "area": {
-        "en": "Goalchamat, Faridpur",
-        "bn": "গোয়ালচামট, ফরিদপুর"
+        "en": "Goalchamat",
+        "bn": "গোলচামট"
       },
+      "address": {
+        "en": "Goalchamat More, Faridpur",
+        "bn": "গোলচামট মোড়"
+      },
+      "amenities": ["wifi", "ac", "restaurant"],
       "priceBandBdt": {
-        "min": 1500,
+        "min": 2200,
+        "max": 5000
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["faridpur", "hotel raffles inn", "হোটেল রাফেলস ইন"]
+    },
+    {
+      "id": "stay-far-rajasthan",
+      "districtSlug": "faridpur",
+      "name": {
+        "en": "Hotel Rajasthan",
+        "bn": "হোটেল রাজস্থান"
+      },
+      "tier": "budget",
+      "area": {
+        "en": "Mujib Sarak",
+        "bn": "মুজিব সড়ক"
+      },
+      "address": {
+        "en": "New Market / Mujib Sarak",
+        "bn": "মুজিব সড়ক, ফরিদপুর"
+      },
+      "amenities": ["wifi", "ac-option"],
+      "priceBandBdt": {
+        "min": 1000,
+        "max": 2400
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["faridpur", "hotel rajasthan", "হোটেল রাজস্থান"]
+    },
+    {
+      "id": "stay-far-luxury",
+      "districtSlug": "faridpur",
+      "name": {
+        "en": "Luxury Residential Hotel / Parjatan Circuit House",
+        "bn": "লাক্সারি হোটেল / সার্কিট হাউস"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Tepakhola / Sadar",
+        "bn": "টেপাখোলা / সদর"
+      },
+      "address": {
+        "en": "Central Faridpur",
+        "bn": "ফরিদপুর সদর"
+      },
+      "amenities": ["wifi", "ac", "parking"],
+      "priceBandBdt": {
+        "min": 1800,
         "max": 4200
       },
       "isSponsored": false,
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["faridpur", "hotel raffles inn / circuit house road"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "faridpur",
+        "luxury residential hotel / parjatan circuit house",
+        "লাক্সারি হোটেল / সার্কিট হাউস"
+      ]
     }
   ],
   "traditions": [
     {
-      "slug": "faridpur-living-tradition",
+      "slug": "faridpur-polli-geeti-kantha",
       "districtSlug": "faridpur",
       "name": {
-        "en": "Polli Geeti & Nakshi Kantha",
-        "bn": "পল্লীগীতি ও নকশীকাঁথা"
+        "en": "Jasimuddin Polli Geeti & Nakshi Kanthar Math",
+        "bn": "পল্লীকবি জসীমউদ্দীনের পল্লীগীতি ও নকশীকাঁথা"
       },
       "description": {
-        "en": "Pastoral folk ballads inspired by Jasimuddin's Nakshi Kanthar Math continue to shape Faridpur's cultural identity.",
-        "bn": "জসীমউদ্দীনের 'নকশীকাঁথার মাঠ' ঘিরে গড়ে ওঠা পল্লীগীতি ও সূচিশিল্পের চর্চা আজও জীবন্ত।"
+        "en": "Rural pastoral ballads and stitched Kantha storytelling inspired by Bengal's beloved Rural Poet.",
+        "bn": "জসীমউদ্দীনের 'নকশীকাঁথার মাঠ' ও 'সোজন বাদিয়ার ঘাট' ঘিরে গড়ে ওঠা লোকসাহিত্য ঐতিহ্য।"
       },
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["faridpur", "polli geeti & nakshi kantha", "পল্লীগীতি ও নকশীকাঁথা"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "faridpur",
+        "jasimuddin polli geeti & nakshi kanthar math",
+        "পল্লীকবি জসীমউদ্দীনের পল্লীগীতি ও নকশীকাঁথা"
+      ]
+    },
+    {
+      "slug": "boalmari-gur-tapping",
+      "districtSlug": "faridpur",
+      "name": {
+        "en": "Winter Date-Palm Juice Tapping",
+        "bn": "শীতকালীন খেজুরের রস ও গুড় সংগ্রহ"
+      },
+      "description": {
+        "en": "Pre-dawn earthen kalash tapping turning sweet palm sap into Boalmari Patali.",
+        "bn": "ভোরবেলা মাটির হাঁড়িতে রস পেড়ে তৈরি বোয়ালমারীর পাটালি ঐতিহ্য।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "faridpur",
+        "winter date-palm juice tapping",
+        "শীতকালীন খেজুরের রস ও গুড় সংগ্রহ"
+      ]
     }
   ],
   "stories": [
     {
-      "slug": "faridpur-short-history",
+      "slug": "fatehabad-sultanate-mint",
       "districtSlug": "faridpur",
       "title": {
-        "en": "From Fatehabad Mint to the Rural Poet's Homeland",
-        "bn": "ফতেহাবাদ টাঁকশাল থেকে পল্লীকবির অম্বিকাপুর"
+        "en": "Fatehabad: Sultanate Bengal's Padma River Mint City",
+        "bn": "সুলতানি বাংলার টাঁকশাল নগরী ফতেহাবাদ"
       },
       "summary": {
-        "en": "Medieval Bengal's Sultanate mint city on the Padma.",
-        "bn": "সুলতানি আমলের ফতেহাবাদ ও সাহিত্য-ঐতিহ্যের ফরিদপুর।"
+        "en": "15th–16th century silver coinage & the 10-domed Pathrail Mosque.",
+        "bn": "সুলতানি মুদ্রার টাঁকশাল ও পাথরাইল মসজিদের ইতিহাস।"
       },
       "body": {
-        "en": "Known as Fatehabad in Sultanate Bengal, Faridpur served as an important riverine mint and administrative center before giving Bengal poet Jasimuddin.",
-        "bn": "সুলতানি আমলে ফতেহাবাদ নামে পরিচিত ফরিদপুর পদ্মাবিধৌত অঞ্চলের গুরুত্বপূর্ণ বাণিজ্য ও সাংস্কৃতিক কেন্দ্র ছিল।"
+        "en": "Named Fatehabad by Sultan Jalaluddin Muhammad Shah in the early 15th century, Faridpur served as a key coin-minting and administrative hub alongside Sultanate Pathrail Mosque.",
+        "bn": "১৫শ শতকে ফতেহাবাদ নামে পরিচিত ফরিদপুর সুলতানি আমলে বাংলার অন্যতম মুদ্রা টাঁকশাল ও শাসনকেন্দ্র ছিল।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "faridpur",
-        "faridpur history",
-        "from fatehabad mint to the rural poet's homeland",
-        "ফতেহাবাদ টাঁকশাল থেকে পল্লীকবির অম্বিকাপুর"
+        "history",
+        "fatehabad: sultanate bengal's padma river mint city",
+        "সুলতানি বাংলার টাঁকশাল নগরী ফতেহাবাদ"
+      ]
+    },
+    {
+      "slug": "jasimuddin-ambikapur-story",
+      "districtSlug": "faridpur",
+      "title": {
+        "en": "Polli Kobi Jasimuddin & Ambikapur's Kumar River",
+        "bn": "অম্বিকাপুর ও পল্লীকবি জসীমউদ্দীনের সাহিত্যজীবন"
+      },
+      "summary": {
+        "en": "How Kumar river villages shaped Bengal's most celebrated pastoral poems.",
+        "bn": "কুমার নদের পাড়ে বসে রচিত অমর পল্লীসাহিত্য।"
+      },
+      "body": {
+        "en": "Born in 1903, Jasimuddin documented rural boatmen, indigo-era sorrow, and Nakshi Kantha embroidery from his Ambikapur courtyard—forever defining Bangladeshi folk literature.",
+        "bn": "১৯০৩ সালে জন্মগ্রহণ করা জসীমউদ্দীন তাঁর অম্বিকাপুরের বাড়িতে বসেই গ্রামবাংলার চিরায়ত রূপ কাব্যে ধারণ করেন।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "faridpur",
+        "history",
+        "polli kobi jasimuddin & ambikapur's kumar river",
+        "অম্বিকাপুর ও পল্লীকবি জসীমউদ্দীনের সাহিত্যজীবন"
       ]
     }
   ],
   "events": [
     {
-      "slug": "faridpur-annual-festival",
+      "slug": "jasimuddin-mela-ambikapur",
       "districtSlug": "faridpur",
       "name": {
-        "en": "Faridpur Baishakhi & Winter Folk Fair",
-        "bn": "ফরিদপুর বৈশাখী ও শীতকালীন লোকমেলা"
+        "en": "Jasim Palli Mela at Ambikapur",
+        "bn": "অম্বিকাপুরে জসীম পল্লী মেলা"
       },
       "description": {
-        "en": "Seasonal cultural fair in Faridpur featuring local artisans, pitha stalls, folk music, and riverside gatherings.",
-        "bn": "ফরিদপুর জেলার ঐতিহ্যবাহী হস্তশিল্প, পিঠা উৎসব ও লোকসংগীতের বার্ষিক মেলা।"
+        "en": "Month-long winter rural cultural fair celebrating Rural Poet Jasimuddin's birth anniversary with folk songs and crafts.",
+        "bn": "জানুয়ারি–ফেব্রুয়ারিতে পল্লীকবির জন্মবার্ষিকী উপলক্ষে অম্বিকাপুরে জসীম পল্লী মেলা।"
       },
-      "months": [4, 11, 12],
+      "months": [1, 2],
       "banglaCalendarNote": {
-        "en": "1st Boishakh & Agrahayan",
-        "bn": "১লা বৈশাখ ও অগ্রহায়ণ"
+        "en": "Magh–Falgun",
+        "bn": "মাঘ–ফাল্গুন"
       },
       "location": {
-        "en": "Faridpur Sadar Town",
-        "bn": "ফরিদপুর সদর"
+        "en": "Jasimuddin Homestead, Ambikapur",
+        "bn": "অম্বিকাপুর, ফরিদপুর"
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["faridpur", "festival", "mela", "faridpur"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "faridpur",
+        "festival",
+        "jasim palli mela at ambikapur",
+        "অম্বিকাপুরে জসীম পল্লী মেলা"
+      ]
     }
   ],
   "itineraries": [
     {
-      "slug": "faridpur-weekend-itinerary",
+      "slug": "faridpur-poet-sultanate-2day",
       "districtSlug": "faridpur",
       "title": {
-        "en": "2-Day Faridpur Explorer Plan",
-        "bn": "ফরিদপুর ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+        "en": "2-Day Pathrail Sultanate & Rural Poet Heritage Trail",
+        "bn": "২ দিনের ফরিদপুর সুলতানি মসজিদ ও জসীমউদ্দীন ভ্রমণ"
       },
       "durationDays": 2,
       "summary": {
-        "en": "A balanced two-day route from Dhaka covering Padma Riverbank & Tepakhola Lake, signature local dishes, and cultural landmarks.",
-        "bn": "ঢাকা থেকে যাতায়াতসহ পদ্মা পাড় ও টেপাখোলা লেক, স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+        "en": "Explore Pathrail Mosque in Bhanga, Kanaipur Rajbari, Jasimuddin Homestead, and Tepakhola Lake.",
+        "bn": "ভাঙ্গার পাথরাইল মসজিদ, কানাইপুর, পল্লীকবির বাড়ি ও টেপাখোলা লেক।"
       },
       "days": [
         {
           "dayNumber": 1,
           "title": {
-            "en": "Arrival & Padma Riverbank & Tepakhola Lake",
-            "bn": "আগমন ও পদ্মা পাড় ও টেপাখোলা লেক"
+            "en": "Pathrail Mosque, Kanaipur & Tepakhola",
+            "bn": "পাথরাইল, কানাইপুর ও টেপাখোলা"
           },
-          "placeSlugs": ["river-research-padma-bank"],
+          "placeSlugs": [
+            "pathrail-sultanate-mosque-bhanga",
+            "kanaipur-shikder-bari",
+            "tepakhola-lake-faridpur"
+          ],
           "summary": {
-            "en": "Arrive from Dhaka, check into your local stay, explore Padma Riverbank & Tepakhola Lake, and enjoy Faridpur Date-Palm Jaggery & Patali for dinner.",
-            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে পদ্মা পাড় ও টেপাখোলা লেক ঘুরে দেখুন এবং রাতে ফরিদপুরের খেজুরের গুড় ও পাটালি উপভোগ করুন।"
+            "en": "Stop at Bhanga for Pathrail Mosque, continue to Sadar for Kanaipur & sunset on Tepakhola.",
+            "bn": "ভাঙ্গায় পাথরাইল মসজিদ দেখে সদরের কানাইপুর ও টেপাখোলা লেক।"
           }
         },
         {
           "dayNumber": 2,
           "title": {
-            "en": "Polli Kobi Jasimuddin Homestead & Return to Dhaka",
-            "bn": "পল্লীকবি জসীমউদ্দীনের বাড়ি ও ঢাকায় ফেরা"
+            "en": "Jasimuddin Homestead & Boalmari Gur Market",
+            "bn": "অম্বিকাপুর জসীমউদ্দীনের বাড়ি ও গুড় বাজার"
           },
-          "placeSlugs": ["jasimuddin-homestead-ambikapur"],
+          "placeSlugs": ["jasimuddin-homestead-ambikapur", "river-research-institute-faridpur"],
           "summary": {
-            "en": "Morning visit to Polli Kobi Jasimuddin Homestead, pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
-            "bn": "সকালে পল্লীকবি জসীমউদ্দীনের বাড়ি ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+            "en": "Morning visit to Ambikapur museum beside Kumar River before catching train back to Dhaka.",
+            "bn": "সকালে অম্বিকাপুর জাদুঘর দেখে বিকালে ট্রেনে ঢাকা।"
           }
         }
       ],
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["faridpur", "itinerary", "2 day plan", "faridpur"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "faridpur",
+        "itinerary",
+        "2-day pathrail sultanate & rural poet heritage trail",
+        "২ দিনের ফরিদপুর সুলতানি মসজিদ ও জসীমউদ্দীন ভ্রমণ"
+      ]
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest-far-pankouri",
+      "districtSlug": "faridpur",
+      "name": {
+        "en": "Pankouri Restaurant & Mini Park",
+        "bn": "পানকৌড়ি রেস্টুরেন্ট"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Goalchamat / Tepakhola",
+        "bn": "টেপাখোলা, ফরিদপুর"
+      },
+      "address": {
+        "en": "Tepakhola Lake Road, Faridpur",
+        "bn": "টেপাখোলা রোড, ফরিদপুর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Bengali Biryani & Grill Platters",
+          "bn": "বিরিয়ানি ও গ্রিল"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 280,
+        "max": 580
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["faridpur", "pankouri restaurant & mini park", "পানকৌড়ি রেস্টুরেন্ট"]
+    },
+    {
+      "id": "rest-far-baba-bhandari",
+      "districtSlug": "faridpur",
+      "name": {
+        "en": "Baba Bhandari Hotel & Restaurant",
+        "bn": "বাবা ভাণ্ডারি হোটেল"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Goalchamat, Sadar",
+        "bn": "গোলচামট, সদর"
+      },
+      "address": {
+        "en": "Bus Stand Road, Goalchamat",
+        "bn": "বাসস্ট্যান্ড, গোলচামট"
+      },
+      "signatureDishes": [
+        {
+          "en": "Padma Hilsa & Deshi Chicken",
+          "bn": "পদ্মার ইলিশ ও দেশি মুরগি"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 200,
+        "max": 420
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["faridpur", "baba bhandari hotel & restaurant", "বাবা ভাণ্ডারি হোটেল"]
+    },
+    {
+      "id": "rest-far-lighthouse",
+      "districtSlug": "faridpur",
+      "name": {
+        "en": "Light House Restaurant & Cafe",
+        "bn": "লাইট হাউস রেস্টুরেন্ট"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Mujib Sarak, Sadar",
+        "bn": "মুজিব সড়ক, সদর"
+      },
+      "address": {
+        "en": "New Market / Mujib Sarak",
+        "bn": "নিউ মার্কেট, ফরিদপুর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Mutton Kacchi & Thai Set",
+          "bn": "খাসির কাচ্চি ও সেট"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 260,
+        "max": 520
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["faridpur", "light house restaurant & cafe", "লাইট হাউস রেস্টুরেন্ট"]
+    },
+    {
+      "id": "rest-far-mistanno",
+      "districtSlug": "faridpur",
+      "name": {
+        "en": "New Market Adarsha Mistanno",
+        "bn": "নিউ মার্কেট আদর্শ মিষ্টান্ন"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "Chawkbazar",
+        "bn": "চকবাজার"
+      },
+      "address": {
+        "en": "Chawkbazar Main Lane, Faridpur",
+        "bn": "চকবাজার, ফরিদপুর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Khejur Gur Sandesh & Rosmalai",
+          "bn": "খেজুর গুড়ের সন্দেশ ও রসমালাই"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 100,
+        "max": 260
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["faridpur", "new market adarsha mistanno", "নিউ মার্কেট আদর্শ মিষ্টান্ন"]
+    },
+    {
+      "id": "rest-far-boalmari",
+      "districtSlug": "faridpur",
+      "name": {
+        "en": "Boalmari Gur & Pitha Haat",
+        "bn": "বোয়ালমারী গুড়ের হাট"
+      },
+      "type": "local-bazaar",
+      "area": {
+        "en": "Boalmari",
+        "bn": "বোয়ালমারী"
+      },
+      "address": {
+        "en": "Boalmari Old Market",
+        "bn": "বোয়ালমারী পুরাতন বাজার"
+      },
+      "signatureDishes": [
+        {
+          "en": "Patali Jaggery & Bhapa Pitha",
+          "bn": "পাটালি গুড় ও ভাপা পিঠা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 120,
+        "max": 350
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["faridpur", "boalmari gur & pitha haat", "বোয়ালমারী গুড়ের হাট"]
+    }
+  ],
+  "heritages": [
+    {
+      "slug": "pathrail-jasimuddin-heritage",
+      "districtSlug": "faridpur",
+      "name": {
+        "en": "Pathrail Sultanate Mosque & Mathurapur Deul",
+        "bn": "পাথরাইল মসজিদ ও মথুরাপুর দেউল"
+      },
+      "heritageType": "archaeological",
+      "summary": {
+        "en": "15th-century ten-domed brick mosque and 16th-century sculpted deul tower.",
+        "bn": "সুলতানি আমলের দশ গম্বুজ মসজিদ ও ষোড়শ শতকের মথুরাপুর দেউল।"
+      },
+      "period": {
+        "en": "14th–17th Century",
+        "bn": "১৪শ–১৭শ শতাব্দী"
+      },
+      "unescoFlag": false,
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "faridpur",
+        "pathrail sultanate mosque & mathurapur deul",
+        "পাথরাইল মসজিদ ও মথুরাপুর দেউল"
+      ]
     }
   ]
 }

@@ -8,8 +8,8 @@
     "division": "dhaka",
     "tier": "preview",
     "tagline": {
-      "en": "Historic Bikrampur capital facing the Padma Bridge and Idrakpur Fort",
-      "bn": "প্রাচীন বিক্রমপুর, ইদ্রাকপুর দুর্গ ও পদ্মা সেতুর তীরবর্তী জেলা"
+      "en": "Mawa's fresh Padma Ilish, 1483 Sultanate mosque, Idrakpur Fort & lotus-filled Arial Beel",
+      "bn": "মাওয়ার পদ্মার ইলিশ, ১৪৮৩ সালের বাবা আদম মসজিদ, ইদ্রাকপুর দুর্গ ও আড়িয়াল বিল"
     },
     "knownFor": [
       {
@@ -33,8 +33,8 @@
     "heroMedia": {
       "url": "/images/photos/munshiganj-hero.webp",
       "alt": {
-        "en": "Editorial vector vista representing Munshiganj district in dhaka division",
-        "bn": "ঢাকা বিভাগের মুন্সীগঞ্জ জেলার দৃশ্যপট"
+        "en": "Scenic landmark and cultural heritage of Munshiganj District",
+        "bn": "মুন্সীগঞ্জ জেলার ঐতিহাসিক ও প্রাকৃতিক দৃশ্যপট"
       },
       "credit": "Mithun Ahmed (Wikimedia Commons)",
       "license": "cc-by-sa",
@@ -44,29 +44,247 @@
     },
     "bestMonths": [10, 11, 12, 1, 2],
     "nearbyDistrictSlugs": ["dhaka", "narayanganj", "shariatpur", "madaripur"],
-    "updatedAt": "2026-12-15",
-    "searchAliases": ["munshiganj", "মুন্সীগঞ্জ", "bikrampur", "mawa"]
+    "updatedAt": "2026-12-27",
+    "searchAliases": ["munshiganj", "মুন্সীগঞ্জ", "bikrampur", "mawa"],
+    "introStory": {
+      "en": "Ancient Bikrampur—cradle of scholar Atish Dipankara and Bengal's medieval Chandra and Sena dynasties—sits just 32 km south of Dhaka where the Padma Expressway meets Mawa Ghat, 1660 Idrakpur Fort, and the vast lotus wetlands of Arial Beel.",
+      "bn": "মহাপণ্ডিত অতীশ দীপঙ্করের জন্মভূমি প্রাচীন বিক্রমপুর আজকের মুন্সীগঞ্জ—যেখানে পদ্মা এক্সপ্রেসওয়ের মাওয়া ঘাট, ১৪৮৩ সালের বাবা আদম মসজিদ, ১৬৬০ সালের ইদ্রাকপুর জলদুর্গ ও শাপলা-পদ্মে ভরা আড়িয়াল বিল একসাথে মিলেছে।"
+    },
+    "climateSummary": {
+      "en": "June–September floods Arial Beel into an inland lotus sea; November–March offers cool breezy Padma Bridge sunsets and dry fort walks.",
+      "bn": "বর্ষায় আড়িয়াল বিল পদ্মফুলে ভরে ওঠে; শীতকালে পদ্মা সেতু ও ঐতিহাসিক দুর্গ ঘোরার আবহাওয়া অত্যন্ত মনোরম।"
+    },
+    "upazilas": [
+      {
+        "en": "Munshiganj Sadar",
+        "bn": "মুন্সীগঞ্জ সদর"
+      },
+      {
+        "en": "Louhajang (Mawa)",
+        "bn": "লৌহজং (মাওয়া)"
+      },
+      {
+        "en": "Sreenagar",
+        "bn": "শ্রীনগর"
+      },
+      {
+        "en": "Sirajdikhan",
+        "bn": "সিরাজদিখান"
+      },
+      {
+        "en": "Tongibari",
+        "bn": "টঙ্গিবাড়ী"
+      }
+    ],
+    "localTransportGuide": {
+      "en": "Within Mawa & Louhajang, CNG/Auto to Padma Resort or Shimulia costs BDT 50–120. In Sreenagar, hire small wooden boat for Arial Beel lotus blooms at BDT 600–1,000 for 2–3 hours. Auto-rickshaw between Idrakpur Fort and Baba Adam Mosque costs BDT 30–50.",
+      "bn": "শ্রীনগর গাদিঘাট থেকে আড়িয়াল বিলে ২–৩ ঘণ্টার নৌকা ভাড়া ৬০০–১,০০০ টাকা। সদরে ইদ্রাকপুর দুর্গ থেকে বাবা আদম মসজিদ রিকশা বা অটোতে ৩০–৫০ টাকা।"
+    },
+    "dailyBudgetBdt": {
+      "budget": {
+        "min": 1100,
+        "max": 1900
+      },
+      "mid": {
+        "min": 2800,
+        "max": 5200
+      },
+      "luxury": {
+        "min": 6500,
+        "max": 14000
+      }
+    },
+    "emergencyContacts": {
+      "touristPolice": "Padma Bridge South / Mawa Police: +8801320222222 / 999",
+      "districtHospital": "Munshiganj 250-Bed General Hospital: +88027610514",
+      "fireService": "16163 / 999"
+    },
+    "foreignVisitorInfo": {
+      "permitRequired": false,
+      "atmAndCashNote": {
+        "en": "ATMs operate in Munshiganj Sadar and Sreenagar; bring cash for Mawa Ilish eateries and Arial Beel boatmen.",
+        "bn": "সদর ও শ্রীনগরে এটিএম আছে; মাওয়া ঘাটের ইলিশ হোটেল ও নৌকা ভাড়ার জন্য নগদ টাকা রাখুন।"
+      },
+      "networkCoverage": {
+        "en": "Strong 4G across expressway corridor and towns.",
+        "bn": "এক্সপ্রেসওয়ে ও শহরজুড়ে ভালো ৪জি নেটওয়ার্ক।"
+      },
+      "etiquetteAndSafety": {
+        "en": "Wear life jackets on Padma speedboats; bargain boat rates at Arial Beel ghat upfront.",
+        "bn": "পদ্মায় স্পিডবোটে লাইফ জ্যাকেট পরুন ও আড়িয়াল বিলে নৌকা ভাড়া আগে ঠিক করুন।"
+      },
+      "touristPoliceContact": "999"
+    },
+    "directoryTags": ["food", "haor", "heritage", "day-trip", "river-cruise"]
   },
   "places": [
     {
-      "slug": "idrakpur-fort-bikrampur",
+      "slug": "idrakpur-fort-munshiganj",
       "districtSlug": "munshiganj",
       "name": {
-        "en": "Idrakpur River Fort & Baba Adam's Mosque",
-        "bn": "ইদ্রাকপুর দুর্গ ও বাবা আদম মসজিদ"
+        "en": "Idrakpur Mughal River Fort (1660 CE)",
+        "bn": "ইদ্রাকপুর জলদুর্গ (১৬৬০)"
       },
       "category": "heritage",
       "coordinates": {
-        "lat": 23.5422,
-        "lng": 90.5305
+        "lat": 23.5471,
+        "lng": 90.5335
+      },
+      "upazila": {
+        "en": "Munshiganj Sadar",
+        "bn": "মুন্সীগঞ্জ সদর"
+      },
+      "address": {
+        "en": "Fort Road, Munshiganj Sadar",
+        "bn": "কেল্লার মোড়, মুন্সীগঞ্জ সদর"
+      },
+      "howToReachFromSadar": {
+        "en": "5-minute walk or BDT 20 rickshaw from Sadar Bus Stand / Launch Ghat.",
+        "bn": "সদর বাসস্ট্যান্ড বা লঞ্চঘাট থেকে রিকশায় ৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 150
       },
       "story": {
-        "en": "1660 Mughal river fort built by Mir Jumla to defend Dhaka from pirates, paired with the 1483 Sultanate-era Baba Adam Mosque.",
-        "bn": "১৬৬০ সালে মীর জুমলা নির্মিত মুঘল ইদ্রাকপুর জলদুর্গ এবং ১৪৮৩ সালের সুলতানি বাবা আদম মসজিদ।"
+        "en": "1660 Mughal brick fortification built by Subahdar Mir Jumla featuring a unique raised circular cannon drum platform.",
+        "bn": "১৬৬০ সালে মুঘল সুবেদার মীর জুমলার নির্মিত গোলাকার কামান মঞ্চসমৃদ্ধ জলদুর্গ।"
+      },
+      "entryFeeBdt": {
+        "min": 20,
+        "max": 100
       },
       "openingHours": {
-        "en": "09:00–17:00",
-        "bn": "সকাল ৯:০০–বিকাল ৫:০০"
+        "en": "09:00–17:00 (Closed Sunday)",
+        "bn": "সকাল ৯:০০–বিকাল ৫:০০ (রবিবার বন্ধ)"
+      },
+      "bestMonths": [10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/idrakpur-fort.webp",
+          "alt": {
+            "en": "Idrakpur Mughal River Fort (1660 CE)",
+            "bn": "ইদ্রাকপুর জলদুর্গ (১৬৬০)"
+          },
+          "credit": "Mithun Ahmed (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AEdrakpor_kella_in_Munshiganj_(1).JPG",
+          "width": 1200,
+          "height": 900
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "munshiganj",
+        "idrakpur fort munshiganj",
+        "idrakpur mughal river fort (1660 ce)",
+        "ইদ্রাকপুর জলদুর্গ (১৬৬০)"
+      ]
+    },
+    {
+      "slug": "baba-adam-mosque-rampal",
+      "districtSlug": "munshiganj",
+      "name": {
+        "en": "Baba Adam's Six-Domed Mosque (1483 CE)",
+        "bn": "বাবা আদম শহীদ মসজিদ (১৪৮৩)"
+      },
+      "category": "religious",
+      "coordinates": {
+        "lat": 23.5326,
+        "lng": 90.4981
+      },
+      "upazila": {
+        "en": "Munshiganj Sadar (Rampal)",
+        "bn": "মুন্সীগঞ্জ সদর (রামপাল)"
+      },
+      "address": {
+        "en": "Qazi Qasba, Rampal",
+        "bn": "কাজী কসবা, রামপাল"
+      },
+      "howToReachFromSadar": {
+        "en": "15-minute auto-rickshaw west of Sadar along Rampal road (BDT 40).",
+        "bn": "সদর থেকে রামপাল রোডে অটোতে (৪০ টাকা) ১৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 150
+      },
+      "story": {
+        "en": "Sultanate six-domed brick mosque erected in 1483 under Sultan Jalaluddin Fateh Shah with intricate carved terracotta mihrabs.",
+        "bn": "১৪৮৩ সালে সুলতান জালালউদ্দিন ফতেহ শাহের আমলে নির্মিত ছয় গম্বুজবিশিষ্ট সুলতানি মসজিদ।"
+      },
+      "entryFeeBdt": {
+        "min": 0,
+        "max": 0
+      },
+      "openingHours": {
+        "en": "07:00–18:00 daily",
+        "bn": "সকাল ৭:০০–সন্ধ্যা ৬:০০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/baba-adam-mosque.webp",
+          "alt": {
+            "en": "Baba Adam's Six-Domed Mosque (1483 CE)",
+            "bn": "বাবা আদম শহীদ মসজিদ (১৪৮৩)"
+          },
+          "credit": "Md Saiful Islam Khan (Aopu) (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABaba_Adam's_Mosque_(06).jpg",
+          "width": 1200,
+          "height": 795
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "munshiganj",
+        "baba adam mosque rampal",
+        "baba adam's six-domed mosque (1483 ce)",
+        "বাবা আদম শহীদ মসজিদ (১৪৮৩)"
+      ]
+    },
+    {
+      "slug": "arial-beel-sreenagar",
+      "districtSlug": "munshiganj",
+      "name": {
+        "en": "Arial Beel Wetland & Lotus Fields",
+        "bn": "আড়িয়াল বিল"
+      },
+      "category": "haor",
+      "coordinates": {
+        "lat": 23.5621,
+        "lng": 90.2462
+      },
+      "upazila": {
+        "en": "Sreenagar",
+        "bn": "শ্রীনগর"
+      },
+      "address": {
+        "en": "Gadighat / Sreenagar Approach",
+        "bn": "গাদিঘাট, শ্রীনগর"
+      },
+      "howToReachFromSadar": {
+        "en": "Expressway bus to Hasara/Sreenagar Bazaar, then CNG to Gadighat boat point.",
+        "bn": "শ্রীনগর বাজার নেমে সিএনজিতে গাদিঘাট বোট ঘাট।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 150
+      },
+      "story": {
+        "en": "Vast seasonal freshwater wetland blooming with pink and white lotuses and water lilies during monsoon.",
+        "bn": "বর্ষায় শাপলা ও পদ্মফুলে ভরে ওঠা ঐতিহ্যবাহী মিঠাপানির বিল ও শীতের কুমড়োর চর।"
+      },
+      "entryFeeBdt": {
+        "min": 0,
+        "max": 0
+      },
+      "openingHours": {
+        "en": "06:30–17:30 (Best Jul–Oct)",
+        "bn": "সকাল ৬:৩০–বিকাল ৫:৩০ (বর্ষা সেরা)"
       },
       "bestMonths": [10, 11, 12, 1, 2],
       "unescoFlag": false,
@@ -74,39 +292,59 @@
         {
           "url": "/images/photos/munshiganj-hero.webp",
           "alt": {
-            "en": "Idrakpur River Fort & Baba Adam's Mosque",
-            "bn": "ইদ্রাকপুর দুর্গ ও বাবা আদম মসজিদ"
+            "en": "Arial Beel Wetland & Lotus Fields",
+            "bn": "আড়িয়াল বিল"
           },
-          "credit": "Mithun Ahmed (Wikimedia Commons)",
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edrakpor_kella_in_Munshiganj_(1).JPG",
-          "width": 1280,
-          "height": 720
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "munshiganj",
-        "idrakpur fort bikrampur",
-        "idrakpur river fort & baba adam's mosque",
-        "ইদ্রাকপুর দুর্গ ও বাবা আদম মসজিদ"
+        "arial beel sreenagar",
+        "arial beel wetland & lotus fields",
+        "আড়িয়াল বিল"
       ]
     },
     {
-      "slug": "arial-beel-mawa-padma",
+      "slug": "mawa-padma-bridge-viewpoint",
       "districtSlug": "munshiganj",
       "name": {
-        "en": "Arial Beel & Mawa Padma Viewpoint",
-        "bn": "আড়িয়াল বিল ও মাওয়া পদ্মা পাড়"
+        "en": "Mawa Ghat & Padma Bridge Riverfront",
+        "bn": "মাওয়া ঘাট ও পদ্মা সেতু পাড়"
       },
-      "category": "haor",
+      "category": "nature",
       "coordinates": {
-        "lat": 23.5562,
-        "lng": 90.5445
+        "lat": 23.4682,
+        "lng": 90.2647
+      },
+      "upazila": {
+        "en": "Louhajang",
+        "bn": "লৌহজং"
+      },
+      "address": {
+        "en": "Mawa Ferry Terminal Road, Louhajang",
+        "bn": "মাওয়া ঘাট, লৌহজং"
+      },
+      "howToReachFromSadar": {
+        "en": "Direct 1-hr Expressway coach from Gulistan/Jatrabari straight to Mawa Chowrasta.",
+        "bn": "গুলিস্তান থেকে ১ ঘণ্টায় সরাসরি এক্সপ্রেসওয়ে বাসে মাওয়া।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 150
       },
       "story": {
-        "en": "Monsoon wetland of lotus blooms and pumpkin islands in Sreenagar alongside dramatic views of the Padma Bridge from Mawa.",
-        "bn": "শ্রীনগরের শাপলা-পদ্মে ভরা আড়িয়াল বিল এবং মাওয়া ঘাট থেকে পদ্মা সেতুর মনোরম দৃশ্য।"
+        "en": "Iconic Padma riverfront gateway famous for sweeping twilight vistas of the 6.15 km Padma Bridge and sizzling fresh hilsa fry.",
+        "bn": "পদ্মা সেতুর ৬.১৫ কিমি বিস্তৃত দৃশ্য ও গরম পদ্মার ইলিশ ভাজার প্রাণকেন্দ্র।"
+      },
+      "entryFeeBdt": {
+        "min": 0,
+        "max": 0
       },
       "openingHours": {
         "en": "Open all day",
@@ -116,95 +354,206 @@
       "unescoFlag": false,
       "media": [
         {
-          "url": "/images/photos/munshiganj-hero.webp",
+          "url": "/images/photos/bangladesh-hilsa-ilish.webp",
           "alt": {
-            "en": "Arial Beel & Mawa Padma Viewpoint",
-            "bn": "আড়িয়াল বিল ও মাওয়া পদ্মা পাড়"
+            "en": "Mawa Ghat & Padma Bridge Riverfront",
+            "bn": "মাওয়া ঘাট ও পদ্মা সেতু পাড়"
           },
-          "credit": "Mithun Ahmed (Wikimedia Commons)",
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edrakpor_kella_in_Munshiganj_(1).JPG",
-          "width": 1280,
-          "height": 720
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "munshiganj",
-        "arial beel mawa padma",
-        "arial beel & mawa padma viewpoint",
-        "আড়িয়াল বিল ও মাওয়া পদ্মা পাড়"
+        "mawa padma bridge viewpoint",
+        "mawa ghat & padma bridge riverfront",
+        "মাওয়া ঘাট ও পদ্মা সেতু পাড়"
+      ]
+    },
+    {
+      "slug": "jc-bose-bikrampur-museum",
+      "districtSlug": "munshiganj",
+      "name": {
+        "en": "Sir Jagadish Chandra Bose Complex & Rampal Heritage",
+        "bn": "স্যার জগদীশচন্দ্র বসু স্মৃতি কমপ্লেক্স"
+      },
+      "category": "museum",
+      "coordinates": {
+        "lat": 23.5105,
+        "lng": 90.2784
+      },
+      "upazila": {
+        "en": "Sreenagar (Rarikhal)",
+        "bn": "শ্রীনগর (রাড়িখাল)"
+      },
+      "address": {
+        "en": "Rarikhal Village, Sreenagar",
+        "bn": "রাড়িখাল, শ্রীনগর"
+      },
+      "howToReachFromSadar": {
+        "en": "Auto-rickshaw from Sreenagar or Bhagyakul Bazaar (BDT 40).",
+        "bn": "শ্রীনগর বা ভাগ্যকুল থেকে অটোতে (৪০ টাকা) ১০ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 150
+      },
+      "story": {
+        "en": "Botanical grounds and science museum honoring pioneering physicist and botanist Sir Jagadish Chandra Bose.",
+        "bn": "বিজ্ঞানী স্যার জগদীশচন্দ্র বসুর পৈতৃক ভিটা, বোটানিক্যাল পার্ক ও বিজ্ঞান জাদুঘর।"
+      },
+      "entryFeeBdt": {
+        "min": 20,
+        "max": 50
+      },
+      "openingHours": {
+        "en": "09:00–17:00 (Closed Sunday)",
+        "bn": "সকাল ৯:০০–বিকাল ৫:০০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/patisar-rabindra-kachari.webp",
+          "alt": {
+            "en": "Sir Jagadish Chandra Bose Complex & Rampal Heritage",
+            "bn": "স্যার জগদীশচন্দ্র বসু স্মৃতি কমপ্লেক্স"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "munshiganj",
+        "jc bose bikrampur museum",
+        "sir jagadish chandra bose complex & rampal heritage",
+        "স্যার জগদীশচন্দ্র বসু স্মৃতি কমপ্লেক্স"
       ]
     }
   ],
   "foods": [
     {
-      "slug": "mawa-padma-ilish-fry",
+      "slug": "mawa-padma-ilish-lej-bhorta",
       "districtSlug": "munshiganj",
       "name": {
-        "en": "Mawa Ghat Crispy Padma Ilish & Bhorta",
-        "bn": "মাওয়া ঘাটের পদ্মার ইলিশ ভাজা ও লেজ ভর্তা"
+        "en": "Mawa Crispy Padma Ilish & Spicy Lej Bhorta",
+        "bn": "মাওয়ার পদ্মার ইলিশ ভাজা ও লেজ ভর্তা"
       },
       "description": {
-        "en": "Freshly caught Padma hilsa fried in mustard oil with spicy roasted tail bhorta and hot rice.",
-        "bn": "মাওয়া ঘাটের তাজা পদ্মার ইলিশ ভাজা, ইলিশের লেজ ভর্তা ও গরম ভাত।"
+        "en": "Pick your silver Padma hilsa off ice trays and watch it fried golden in mustard oil alongside crushed spicy tail bhorta.",
+        "bn": "তাৎক্ষণিক কাটা পদ্মার তাজা ইলিশ ভাজা, গরম ভাত ও ঝাল ইলিশের লেজ ভর্তা।"
       },
       "priceRangeBdt": {
         "min": 350,
-        "max": 900
+        "max": 950
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Munshiganj Heritage Kitchen",
-            "bn": "মুন্সীগঞ্জ ঐতিহ্যবাহী খাবার"
+            "en": "Shokher Hari & Mawa River Hotels",
+            "bn": "শখের হাঁড়ি ও মাওয়া ইলিশ হোটেল"
           },
           "area": {
-            "en": "Mawa Ghat & Shimulia",
-            "bn": "মাওয়া ঘাট ও শিমুলিয়া"
+            "en": "Mawa Puratan Ghat",
+            "bn": "মাওয়া পুরাতন ঘাট"
           }
         }
       ],
       "media": {
         "url": "/images/photos/bangladesh-hilsa-ilish.webp",
         "alt": {
-          "en": "Mawa Ghat Crispy Padma Ilish & Bhorta",
-          "bn": "মাওয়া ঘাটের পদ্মার ইলিশ ভাজা ও লেজ ভর্তা"
+          "en": "Mawa Crispy Padma Ilish & Spicy Lej Bhorta",
+          "bn": "মাওয়ার পদ্মার ইলিশ ভাজা ও লেজ ভর্তা"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "munshiganj",
-        "mawa padma ilish fry",
-        "mawa ghat crispy padma ilish & bhorta",
-        "মাওয়া ঘাটের পদ্মার ইলিশ ভাজা ও লেজ ভর্তা"
+        "mawa padma ilish lej bhorta",
+        "mawa crispy padma ilish & spicy lej bhorta",
+        "মাওয়ার পদ্মার ইলিশ ভাজা ও লেজ ভর্তা"
       ]
     },
     {
-      "slug": "munshiganj-signature-specialty",
+      "slug": "bhagyakul-sweets-bikrampur",
       "districtSlug": "munshiganj",
       "name": {
-        "en": "Shahi Bakarkhani & Afternoon Tea",
-        "bn": "ঐতিহ্যবাহী বাকরখানি ও মালাই চা"
+        "en": "Bhagyakuler Chhana Sweets & Curd",
+        "bn": "ভাগ্যকুলের ছানার মিষ্টি ও দই"
       },
       "description": {
-        "en": "Crisp, flaky tandoor-baked flatbread served warm with creamy cardamom tea in local bazaars.",
-        "bn": "তন্দুরে সেঁকা মচমচে বাকরখানি ও ঘন এলাচ-দুধের মালাই চা।"
+        "en": "Century-old Bikrampur milk sweets crafted in Bhagyakul and Sreenagar markets.",
+        "bn": "ভাগ্যকুল ও শ্রীনগর বাজারের শতবর্ষী খাঁটি ছানার মিষ্টি ও রসগোল্লা।"
       },
       "priceRangeBdt": {
-        "min": 40,
-        "max": 140
+        "min": 150,
+        "max": 480
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Munshiganj Central Bazaar & Heritage Hotels",
-            "bn": "মুন্সীগঞ্জ কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+            "en": "Bhagyakul Traditional Sweet Shops",
+            "bn": "ভাগ্যকুল বাজার মিষ্টান্ন"
+          },
+          "area": {
+            "en": "Bhagyakul, Sreenagar",
+            "bn": "ভাগ্যকুল, শ্রীনগর"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/cumilla-rasmalai.webp",
+        "alt": {
+          "en": "Bhagyakuler Chhana Sweets & Curd",
+          "bn": "ভাগ্যকুলের ছানার মিষ্টি ও দই"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "munshiganj",
+        "bhagyakul sweets bikrampur",
+        "bhagyakuler chhana sweets & curd",
+        "ভাগ্যকুলের ছানার মিষ্টি ও দই"
+      ]
+    },
+    {
+      "slug": "munshiganj-patkheer-pitha",
+      "districtSlug": "munshiganj",
+      "name": {
+        "en": "Bikrampur Patkheer & Kheer Pitha",
+        "bn": "বিক্রমপুরের পাটক্ষীর ও ভাপা পিঠা"
+      },
+      "description": {
+        "en": "Rich caramelized condensed-milk patkheer and winter rice-flour cakes sold in Rampal and Louhajang.",
+        "bn": "গাঢ় দুধের তৈরি পাটক্ষীর ও শীতের ভাপা পিঠা।"
+      },
+      "priceRangeBdt": {
+        "min": 180,
+        "max": 450
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Louhajang & Muktarpur Markets",
+            "bn": "লৌহজং ও মুক্তারপুর"
           },
           "area": {
             "en": "Munshiganj Sadar",
@@ -213,260 +562,625 @@
         }
       ],
       "media": {
-        "url": "/images/photos/bakarkhani.webp",
+        "url": "/images/photos/coconut-pitha-bagerhat.webp",
         "alt": {
-          "en": "Shahi Bakarkhani & Afternoon Tea",
-          "bn": "ঐতিহ্যবাহী বাকরখানি ও মালাই চা"
+          "en": "Bikrampur Patkheer & Kheer Pitha",
+          "bn": "বিক্রমপুরের পাটক্ষীর ও ভাপা পিঠা"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-26",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "munshiganj",
-        "shahi bakarkhani & afternoon tea",
-        "ঐতিহ্যবাহী বাকরখানি ও মালাই চা"
+        "munshiganj patkheer pitha",
+        "bikrampur patkheer & kheer pitha",
+        "বিক্রমপুরের পাটক্ষীর ও ভাপা পিঠা"
       ]
     }
   ],
   "products": [],
   "routes": [
     {
-      "id": "dhaka-munshiganj-bus",
+      "id": "dhaka-munshiganj-expressway-bus",
       "districtSlug": "munshiganj",
       "origin": "dhaka",
       "summaryMode": "bus",
       "easiestBadge": true,
       "totalDistanceKm": 32,
       "totalDurationMin": {
-        "min": 64,
-        "max": 86
+        "min": 55,
+        "max": 90
       },
       "totalFareBdt": {
         "min": 80,
         "max": 160
       },
-      "tips": {
-        "en": "Dhaka–Mawa Expressway buses reach Munshiganj or Mawa in ~1 hour.",
-        "bn": "ঢাকা-মাওয়া এক্সপ্রেসওয়ে ধরে মাত্র ১ ঘণ্টায় মাওয়া বা মুন্সিগঞ্জ যাওয়া যায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Mawa / Expressway Non-AC",
+            "bn": "এক্সপ্রেসওয়ে নন-এসি"
+          },
+          "fareBdt": {
+            "min": 80,
+            "max": 110
+          }
+        },
+        {
+          "className": {
+            "en": "AC Coach to Mawa / Bhanga",
+            "bn": "এসি কোচ (মাওয়া)"
+          },
+          "fareBdt": {
+            "min": 130,
+            "max": 180
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "06:00–22:00 every 10–15 min",
+        "bn": "সকাল ৬:০০–রাত ১০:০০ (প্রতি ১০–১৫ মিনিটে)"
       },
+      "localLastMile": {
+        "en": "Take Dhaka–Mawa express buses to Sreenagar/Mawa, or Muktarpur buses for Sadar.",
+        "bn": "মাওয়া ও আড়িয়াল বিলের জন্য ঢাকা-মাওয়া বাস এবং সদরের জন্য মুক্তারপুর বাস ধরুন।"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "bus",
           "fromHub": {
-            "en": "Gulistan / Jatrabari, Dhaka",
+            "en": "Gulistan Zero Point / Jatrabari, Dhaka",
             "bn": "গুলিস্তান / যাত্রাবাড়ী, ঢাকা"
           },
           "toHub": {
-            "en": "Munshiganj Sadar",
-            "bn": "মুন্সীগঞ্জ সদর"
+            "en": "Mawa Chowrasta / Munshiganj Sadar",
+            "bn": "মাওয়া / মুন্সীগঞ্জ সদর"
           },
-          "operators": [],
+          "operators": [
+            "Ilis Paribahan",
+            "Dighirpar Paribahan",
+            "Bhanga Express",
+            "Gajipur Paribahan"
+          ],
           "durationMin": {
-            "min": 64,
-            "max": 86
+            "min": 55,
+            "max": 90
           },
           "fareBdt": {
             "min": 80,
             "max": 160
-          },
-          "note": {
-            "en": "Dhaka–Mawa Expressway buses reach Munshiganj or Mawa in ~1 hour.",
-            "bn": "ঢাকা-মাওয়া এক্সপ্রেসওয়ে ধরে মাত্র ১ ঘণ্টায় মাওয়া বা মুন্সিগঞ্জ যাওয়া যায়।"
           }
         }
       ],
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["munshiganj", "dhaka", "bus", "dhaka to munshiganj"]
     },
     {
-      "id": "dhaka-munshiganj-train-alt",
+      "id": "dhaka-munshiganj-launch",
       "districtSlug": "munshiganj",
       "origin": "dhaka",
-      "summaryMode": "train",
+      "summaryMode": "launch",
       "easiestBadge": false,
       "totalDistanceKm": 32,
       "totalDurationMin": {
-        "min": 68,
-        "max": 90
+        "min": 100,
+        "max": 140
       },
       "totalFareBdt": {
-        "min": 120,
-        "max": 350
+        "min": 60,
+        "max": 150
       },
-      "tips": {
-        "en": "Intercity rail services connect Kamalapur/Airport stations toward the Munshiganj corridor; verify seat availability on eticket.railway.gov.bd.",
-        "bn": "কমলাপুর ও বিমানবন্দর স্টেশন থেকে এই রুটে আন্তঃনগর ট্রেন চলাচল করে; ভ্রমণের আগে বাংলাদেশ রেলওয়ে ই-টিকিটে আসন যাচাই করুন।"
-      },
-      "legs": [
+      "fareClasses": [
         {
-          "mode": "train",
-          "fromHub": {
-            "en": "Kamalapur Railway Station, Dhaka",
-            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
-          },
-          "toHub": {
-            "en": "Munshiganj Railway Corridor",
-            "bn": "মুন্সীগঞ্জ রেলওয়ে করিডোর"
-          },
-          "operators": [],
-          "durationMin": {
-            "min": 68,
-            "max": 90
+          "className": {
+            "en": "Passenger Launch Deck",
+            "bn": "লঞ্চ ডেক ভাড়া"
           },
           "fareBdt": {
-            "min": 120,
-            "max": 350
-          },
-          "note": {
-            "en": "Comfortable rail option; take a local CNG from the nearest junction station if required.",
-            "bn": "আরামদায়ক রেল রুট; প্রয়োজনে নিকটবর্তী জংশন স্টেশন থেকে সিএনজিতে সদরে যাওয়া যায়।"
+            "min": 60,
+            "max": 100
           }
         }
       ],
-      "lastVerified": "2026-12-26",
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["munshiganj", "dhaka", "train", "dhaka to munshiganj"]
+      "departureWindow": {
+        "en": "Daytime Sadarghat–Munshiganj ferries",
+        "bn": "সদরঘাট থেকে দিনের লঞ্চ"
+      },
+      "localLastMile": {
+        "en": "Walk or take BDT 20 rickshaw from Munshiganj Launch Terminal to Idrakpur Fort.",
+        "bn": "মুন্সীগঞ্জ লঞ্চঘাট থেকে ৫ মিনিটে ইদ্রাকপুর দুর্গ।"
+      },
+      "bookingLinks": [],
+      "legs": [
+        {
+          "mode": "launch",
+          "fromHub": {
+            "en": "Sadarghat Launch Terminal, Dhaka",
+            "bn": "সদরঘাট লঞ্চ টার্মিনাল, ঢাকা"
+          },
+          "toHub": {
+            "en": "Munshiganj Launch Ghat",
+            "bn": "মুন্সীগঞ্জ লঞ্চঘাট"
+          },
+          "operators": ["BIWTA Munshiganj Line Launches"],
+          "durationMin": {
+            "min": 100,
+            "max": 140
+          },
+          "fareBdt": {
+            "min": 60,
+            "max": 150
+          }
+        }
+      ],
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["munshiganj", "dhaka", "launch", "dhaka to munshiganj"]
     }
   ],
   "stays": [
     {
-      "id": "stay-munshiganj-primary",
+      "id": "stay-muns-padma-resort",
       "districtSlug": "munshiganj",
       "name": {
-        "en": "Padma Resort Louhajang / Mawa Cottages",
-        "bn": "পদ্মা রিসোর্ট লৌহজং / মাওয়া"
+        "en": "Padma Resort Louhajang",
+        "bn": "পদ্মা রিসোর্ট লৌহজং"
       },
       "tier": "eco-resort",
       "area": {
-        "en": "Louhajang & Mawa",
-        "bn": "লৌহজং ও মাওয়া"
+        "en": "Louhajang Char",
+        "bn": "লৌহজং"
       },
+      "address": {
+        "en": "Padma Riverbank, Louhajang",
+        "bn": "পদ্মা পাড়, লৌহজং"
+      },
+      "amenities": ["cottages", "river-view", "dining", "wifi"],
       "priceBandBdt": {
-        "min": 3000,
-        "max": 9000
+        "min": 4000,
+        "max": 9500
       },
       "isSponsored": false,
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["munshiganj", "padma resort louhajang / mawa cottages"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["munshiganj", "padma resort louhajang", "পদ্মা রিসোর্ট লৌহজং"]
+    },
+    {
+      "id": "stay-muns-mawa-resort",
+      "districtSlug": "munshiganj",
+      "name": {
+        "en": "Mawa Resort & Cottages",
+        "bn": "মাওয়া রিসোর্ট"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Mawa Bridge End",
+        "bn": "মাওয়া, লৌহজং"
+      },
+      "address": {
+        "en": "Near Mawa Toll Plaza, Louhajang",
+        "bn": "মাওয়া টোল প্লাজার কাছে"
+      },
+      "amenities": ["pool", "wifi", "restaurant", "ac"],
+      "priceBandBdt": {
+        "min": 3500,
+        "max": 8500
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["munshiganj", "mawa resort & cottages", "মাওয়া রিসোর্ট"]
+    },
+    {
+      "id": "stay-muns-sadar-hotel",
+      "districtSlug": "munshiganj",
+      "name": {
+        "en": "Hotel Three Star / Munshiganj Circuit Guest House",
+        "bn": "হোটেল থ্রি স্টার / সদর গেস্ট হাউস"
+      },
+      "tier": "budget",
+      "area": {
+        "en": "Munshiganj Sadar",
+        "bn": "মুন্সীগঞ্জ সদর"
+      },
+      "address": {
+        "en": "Muktarpur Road, Sadar",
+        "bn": "মুক্তারপুর রোড, সদর"
+      },
+      "amenities": ["wifi", "ac"],
+      "priceBandBdt": {
+        "min": 1200,
+        "max": 2800
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "munshiganj",
+        "hotel three star / munshiganj circuit guest house",
+        "হোটেল থ্রি স্টার / সদর গেস্ট হাউস"
+      ]
     }
   ],
   "traditions": [
     {
-      "slug": "munshiganj-living-tradition",
+      "slug": "bikrampur-wooden-houses",
       "districtSlug": "munshiganj",
       "name": {
-        "en": "Bikrampur Wooden Stilt Houses & Boat Craft",
-        "bn": "বিক্রমপুরের ঐতিহ্যবাহী কাঠের ঘর"
+        "en": "Carved Bikrampur Timber Houses",
+        "bn": "বিক্রমপুরের ঐতিহ্যবাহী নকশাদার কাঠের ঘর"
       },
       "description": {
-        "en": "Intricately carved movable tin-and-timber houses crafted by Bikrampur carpenters for generations.",
-        "bn": "বিক্রমপুরের কারিগরদের তৈরি অপূর্ব নকশার স্থানান্তরযোগ্য কাঠ ও টিনের ঘর।"
+        "en": "Ornate movable Burma-teak and corrugated-tin residences built by Louhajang master carpenters to withstand riverbank erosion.",
+        "bn": "নদীভাঙন মোকাবিলায় তৈরি অপূর্ব কারুকাজময় স্থানান্তরযোগ্য কাঠ ও টিনের ঘর।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "munshiganj",
-        "bikrampur wooden stilt houses & boat craft",
-        "বিক্রমপুরের ঐতিহ্যবাহী কাঠের ঘর"
+        "carved bikrampur timber houses",
+        "বিক্রমপুরের ঐতিহ্যবাহী নকশাদার কাঠের ঘর"
       ]
+    },
+    {
+      "slug": "mawa-ilish-hospitality",
+      "districtSlug": "munshiganj",
+      "name": {
+        "en": "Padma Hilsa Riverbank Gastronomy",
+        "bn": "মাওয়া ঘাটের ইলিশ উৎসব"
+      },
+      "description": {
+        "en": "Midnight and weekend riverfront dining runs from Dhaka along the Padma Expressway exclusively for fresh hilsa.",
+        "bn": "ঢাকা থেকে সাপ্তাহিক ছুটিতে পদ্মা তীরে তাজা ইলিশ ভাজার অনন্য সংস্কৃতি।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["munshiganj", "padma hilsa riverbank gastronomy", "মাওয়া ঘাটের ইলিশ উৎসব"]
     }
   ],
   "stories": [
     {
-      "slug": "munshiganj-short-history",
+      "slug": "bikrampur-atish-dipankara",
       "districtSlug": "munshiganj",
       "title": {
-        "en": "Ancient Bikrampur: Atish Dipankara & Sena Capital",
-        "bn": "প্রাচীন বিক্রমপুর ও অতীশ দীপঙ্করের জন্মভূমি"
+        "en": "Ancient Bikrampur & Scholar Atish Dipankara",
+        "bn": "প্রাচীন বিক্রমপুর ও মহাপণ্ডিত অতীশ দীপঙ্কর"
       },
       "summary": {
-        "en": "Seat of Buddhist scholarship and medieval Bengal dynasties.",
-        "bn": "বৌদ্ধ পণ্ডিত অতীশ দীপঙ্কর ও সেন বংশের প্রাচীন রাজধানী।"
+        "en": "982 CE birthplace of the scholar who reformed Tibetan Buddhism.",
+        "bn": "৯৮২ খ্রিস্টাব্দে জন্ম নেওয়া বিশ্ববরেণ্য পণ্ডিতের জন্মভূমি।"
       },
       "body": {
-        "en": "Historical Bikrampur birthed 10th-century Buddhist scholar Atish Dipankara and served as a capital under the Chandra, Varman, and Sena dynasties.",
-        "bn": "প্রাচীন বিক্রমপুরে জন্মগ্রহণ করেন মহাপণ্ডিত অতীশ দীপঙ্কর শ্রীজ্ঞান; চন্দ্র ও সেন রাজবংশের অন্যতম রাজধানী ছিল এটি।"
+        "en": "Born in Vajrayogini, Bikrampur in 982 CE, Atish Dipankara became chancellor of Vikramshila and traveled across the Himalayas to revitalize Buddhism in Tibet.",
+        "bn": "বিক্রমপুরের বজ্রযোগিনীতে জন্ম নেওয়া অতীশ দীপঙ্কর তিব্বতে বৌদ্ধধর্মের নবজাগরণে অবদান রাখেন।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "munshiganj",
-        "munshiganj history",
-        "ancient bikrampur: atish dipankara & sena capital",
-        "প্রাচীন বিক্রমপুর ও অতীশ দীপঙ্করের জন্মভূমি"
+        "history",
+        "ancient bikrampur & scholar atish dipankara",
+        "প্রাচীন বিক্রমপুর ও মহাপণ্ডিত অতীশ দীপঙ্কর"
+      ]
+    },
+    {
+      "slug": "rampal-sultanate-sena-history",
+      "districtSlug": "munshiganj",
+      "title": {
+        "en": "From Ballal Sena's Capital to 1660 Idrakpur Fort",
+        "bn": "বল্লাল সেনের রাজধানী থেকে ১৬৬০-এর ইদ্রাকপুর"
+      },
+      "summary": {
+        "en": "Centuries of Sena, Sultanate, and Mughal power guarding the Meghna confluence.",
+        "bn": "সেন, সুলতানি ও মুঘল আমলের কৌশলগত নদীবন্দর ইতিহাস।"
+      },
+      "body": {
+        "en": "Before Dhaka rose under the Mughals, Rampal anchored Sena palaces and the 1483 Baba Adam Mosque, later fortified by Mir Jumla's 1660 Idrakpur Fort.",
+        "bn": "রামপাল ছিল সেন রাজবংশ ও সুলতানি আমলের সমৃদ্ধ কেন্দ্র, পরবর্তীতে মীর জুমলা ১৬৬০ সালে ইদ্রাকপুর দুর্গ নির্মাণ করেন।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "munshiganj",
+        "history",
+        "from ballal sena's capital to 1660 idrakpur fort",
+        "বল্লাল সেনের রাজধানী থেকে ১৬৬০-এর ইদ্রাকপুর"
       ]
     }
   ],
   "events": [
     {
-      "slug": "munshiganj-annual-festival",
+      "slug": "arial-beel-lotus-season",
       "districtSlug": "munshiganj",
       "name": {
-        "en": "Munshiganj Baishakhi & Winter Folk Fair",
-        "bn": "মুন্সীগঞ্জ বৈশাখী ও শীতকালীন লোকমেলা"
+        "en": "Arial Beel Monsoon Lotus & Boat Season",
+        "bn": "আড়িয়াল বিল শাপলা-পদ্ম ও নৌকা উৎসব"
       },
       "description": {
-        "en": "Seasonal cultural fair in Munshiganj featuring local artisans, pitha stalls, folk music, and riverside gatherings.",
-        "bn": "মুন্সীগঞ্জ জেলার ঐতিহ্যবাহী হস্তশিল্প, পিঠা উৎসব ও লোকসংগীতের বার্ষিক মেলা।"
+        "en": "Peak July–September wetland lotus blooms, migratory birds, and rural boatmen harvests.",
+        "bn": "বর্ষায় আড়িয়াল বিলে শাপলা-পদ্ম ফোটা ও গ্রামীণ নৌ-ভ্রমণ।"
       },
-      "months": [4, 11, 12],
+      "months": [7, 8, 9],
       "banglaCalendarNote": {
-        "en": "1st Boishakh & Agrahayan",
-        "bn": "১লা বৈশাখ ও অগ্রহায়ণ"
+        "en": "Asharh–Bhadra",
+        "bn": "আষাঢ়–ভাদ্র"
       },
       "location": {
-        "en": "Munshiganj Sadar Town",
-        "bn": "মুন্সীগঞ্জ সদর"
+        "en": "Gadighat, Sreenagar",
+        "bn": "গাদিঘাট, শ্রীনগর"
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["munshiganj", "festival", "mela", "munshiganj"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "munshiganj",
+        "festival",
+        "arial beel monsoon lotus & boat season",
+        "আড়িয়াল বিল শাপলা-পদ্ম ও নৌকা উৎসব"
+      ]
     }
   ],
   "itineraries": [
     {
-      "slug": "munshiganj-weekend-itinerary",
+      "slug": "munshiganj-weekend-loop",
       "districtSlug": "munshiganj",
       "title": {
-        "en": "2-Day Munshiganj Explorer Plan",
-        "bn": "মুন্সীগঞ্জ ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+        "en": "2-Day Bikrampur Heritage, Arial Beel & Mawa Loop",
+        "bn": "২ দিনের বিক্রমপুর ঐতিহ্য, আড়িয়াল বিল ও মাওয়া ভ্রমণ"
       },
       "durationDays": 2,
       "summary": {
-        "en": "A balanced two-day route from Dhaka covering Idrakpur River Fort & Baba Adam's Mosque, signature local dishes, and cultural landmarks.",
-        "bn": "ঢাকা থেকে যাতায়াতসহ ইদ্রাকপুর দুর্গ ও বাবা আদম মসজিদ, স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+        "en": "Combine Mughal forts and Sultanate mosques with an early-morning Arial Beel lotus boat ride and Mawa Padma Ilish lunch.",
+        "bn": "প্রথম দিন ইদ্রাকপুর দুর্গ ও বাবা আদম মসজিদ, দ্বিতীয় দিন ভোরে আড়িয়াল বিল ও দুপুরে মাওয়া ঘাটে পদ্মার ইলিশ।"
       },
       "days": [
         {
           "dayNumber": 1,
           "title": {
-            "en": "Arrival & Idrakpur River Fort & Baba Adam's Mosque",
-            "bn": "আগমন ও ইদ্রাকপুর দুর্গ ও বাবা আদম মসজিদ"
+            "en": "Idrakpur Fort, Baba Adam & JC Bose",
+            "bn": "ইদ্রাকপুর দুর্গ, বাবা আদম মসজিদ ও রাড়িখাল"
           },
-          "placeSlugs": ["idrakpur-fort-bikrampur"],
+          "placeSlugs": [
+            "idrakpur-fort-munshiganj",
+            "baba-adam-mosque-rampal",
+            "jc-bose-bikrampur-museum"
+          ],
           "summary": {
-            "en": "Arrive from Dhaka, check into your local stay, explore Idrakpur River Fort & Baba Adam's Mosque, and enjoy Mawa Ghat Crispy Padma Ilish & Bhorta for dinner.",
-            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে ইদ্রাকপুর দুর্গ ও বাবা আদম মসজিদ ঘুরে দেখুন এবং রাতে মাওয়া ঘাটের পদ্মার ইলিশ ভাজা ও লেজ ভর্তা উপভোগ করুন।"
+            "en": "Tour Sadar monuments and overnight near Louhajang.",
+            "bn": "সদরের ঐতিহাসিক স্থাপনা ঘুরে লৌহজংয়ে রাত্রিযাপন।"
           }
         },
         {
           "dayNumber": 2,
           "title": {
-            "en": "Arial Beel & Mawa Padma Viewpoint & Return to Dhaka",
-            "bn": "আড়িয়াল বিল ও মাওয়া পদ্মা পাড় ও ঢাকায় ফেরা"
+            "en": "Dawn at Arial Beel & Mawa Ilish Lunch",
+            "bn": "ভোরের আড়িয়াল বিল ও মাওয়ার ইলিশ"
           },
-          "placeSlugs": ["arial-beel-mawa-padma"],
+          "placeSlugs": ["arial-beel-sreenagar", "mawa-padma-bridge-viewpoint"],
           "summary": {
-            "en": "Morning visit to Arial Beel & Mawa Padma Viewpoint, pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
-            "bn": "সকালে আড়িয়াল বিল ও মাওয়া পদ্মা পাড় ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+            "en": "Sunrise boat on Arial Beel followed by crispy Padma hilsa and Padma Bridge views.",
+            "bn": "আড়িয়াল বিলে নৌ-ভ্রমণ শেষে মাওয়া ঘাটে পদ্মার ইলিশ ভোজ।"
           }
         }
       ],
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["munshiganj", "itinerary", "2 day plan", "munshiganj"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "munshiganj",
+        "itinerary",
+        "2-day bikrampur heritage, arial beel & mawa loop",
+        "২ দিনের বিক্রমপুর ঐতিহ্য, আড়িয়াল বিল ও মাওয়া ভ্রমণ"
+      ]
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest-muns-shokher-hari",
+      "districtSlug": "munshiganj",
+      "name": {
+        "en": "Shokher Hari Ilish Restaurant",
+        "bn": "শখের হাঁড়ি ইলিশ রেস্টুরেন্ট"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Mawa Old Ghat, Louhajang",
+        "bn": "মাওয়া পুরাতন ঘাট"
+      },
+      "address": {
+        "en": "Mawa Ferry Ghat Road, Louhajang",
+        "bn": "মাওয়া ফেরি ঘাট, লৌহজং"
+      },
+      "signatureDishes": [
+        {
+          "en": "Fresh Fried Padma Hilsa & Dim",
+          "bn": "পদ্মার ইলিশ ও ডিম ভাজা"
+        },
+        {
+          "en": "Ilish Lej Bhorta",
+          "bn": "ইলিশ লেজ ভর্তা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 400,
+        "max": 900
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["munshiganj", "shokher hari ilish restaurant", "শখের হাঁড়ি ইলিশ রেস্টুরেন্ট"]
+    },
+    {
+      "id": "rest-muns-haque",
+      "districtSlug": "munshiganj",
+      "name": {
+        "en": "Haque Kitchen & Residency",
+        "bn": "হক কিচেন"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Mawa Chowrasta",
+        "bn": "মাওয়া চৌরাস্তা"
+      },
+      "address": {
+        "en": "Dhaka-Mawa Expressway Service Lane, Mawa",
+        "bn": "মাওয়া চৌরাস্তা, লৌহজং"
+      },
+      "signatureDishes": [
+        {
+          "en": "Hilsa Platter",
+          "bn": "ইলিশ প্ল্যাটার"
+        },
+        {
+          "en": "Mutton Curry",
+          "bn": "খাসির মাংস"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 350,
+        "max": 800
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["munshiganj", "haque kitchen & residency", "হক কিচেন"]
+    },
+    {
+      "id": "rest-muns-nirala-bhagyakul",
+      "districtSlug": "munshiganj",
+      "name": {
+        "en": "Bhagyakul Adi Sweetmart",
+        "bn": "ভাগ্যকুল আদি মিষ্টান্ন"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "Bhagyakul Bazaar, Sreenagar",
+        "bn": "ভাগ্যকুল বাজার"
+      },
+      "address": {
+        "en": "Main Bazaar Road, Bhagyakul",
+        "bn": "প্রধান বাজার, ভাগ্যকুল"
+      },
+      "signatureDishes": [
+        {
+          "en": "Bhagyakul Rosogolla & Curd",
+          "bn": "ভাগ্যকুলের রসগোল্লা ও দই"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 100,
+        "max": 250
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["munshiganj", "bhagyakul adi sweetmart", "ভাগ্যকুল আদি মিষ্টান্ন"]
+    },
+    {
+      "id": "rest-muns-gadighat",
+      "districtSlug": "munshiganj",
+      "name": {
+        "en": "Gadighat Beel-View Hotel",
+        "bn": "গাদিঘাট ভাতের হোটেল"
+      },
+      "type": "local-bazaar",
+      "area": {
+        "en": "Gadighat, Arial Beel",
+        "bn": "গাদিঘাট, আড়িয়াল বিল"
+      },
+      "address": {
+        "en": "Gadighat Boat Landing, Sreenagar",
+        "bn": "গাদিঘাট নৌকা ঘাট, শ্রীনগর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Beel Boal & Koi Fry",
+          "bn": "বিলের বোয়াল ও কৈ ভাজা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 180,
+        "max": 350
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["munshiganj", "gadighat beel-view hotel", "গাদিঘাট ভাতের হোটেল"]
+    },
+    {
+      "id": "rest-muns-sadar",
+      "districtSlug": "munshiganj",
+      "name": {
+        "en": "Ruchi Bilash Hotel",
+        "bn": "রুচি বিলাস হোটেল"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Supermarket Area, Munshiganj Sadar",
+        "bn": "সুপারমার্কেট, সদর"
+      },
+      "address": {
+        "en": "Station Road / Kachari, Munshiganj",
+        "bn": "কাচারী রোড, মুন্সীগঞ্জ"
+      },
+      "signatureDishes": [
+        {
+          "en": "Bengali Fish Thali & Bhorta",
+          "bn": "বাঙালি মাছ ও ভর্তা থালি"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 180,
+        "max": 350
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["munshiganj", "ruchi bilash hotel", "রুচি বিলাস হোটেল"]
+    }
+  ],
+  "heritages": [
+    {
+      "slug": "rampal-vikrampur-heritage",
+      "districtSlug": "munshiganj",
+      "name": {
+        "en": "1483 Baba Adam Mosque & 1660 Idrakpur Fort",
+        "bn": "১৪৮৩ সালের বাবা আদম মসজিদ ও ইদ্রাকপুর দুর্গ"
+      },
+      "heritageType": "archaeological",
+      "summary": {
+        "en": "Two landmark medieval monuments preserving Sultanate terracotta and Mughal river defenses.",
+        "bn": "সুলতানি মসজিদ ও মুঘল জলদুর্গের যুগল ঐতিহ্য।"
+      },
+      "period": {
+        "en": "1483 – 1660 CE",
+        "bn": "১৪৮৩ – ১৬৬০ খ্রিস্টাব্দ"
+      },
+      "unescoFlag": false,
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "munshiganj",
+        "1483 baba adam mosque & 1660 idrakpur fort",
+        "১৪৮৩ সালের বাবা আদম মসজিদ ও ইদ্রাকপুর দুর্গ"
+      ]
     }
   ]
 }

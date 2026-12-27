@@ -8,8 +8,8 @@
     "division": "dhaka",
     "tier": "preview",
     "tagline": {
-      "en": "Sal forest retreats, Nuhash Palli, and Bhawal heritage north of Dhaka",
-      "bn": "ভাওয়াল শালবন, নুহাশ পল্লী ও ঢাকার উত্তরের সবুজ অবকাশকেন্দ্র"
+      "en": "Lush Bhawal Sal forests, Humayun Ahmed's Nuhash Polli, Safari Park & luxury nature resorts",
+      "bn": "ভাওয়ালের গহীন শালবন, নুহাশ পল্লী, সাফারি পার্ক ও প্রকৃতিঘেরা রিসোর্টের জেলা"
     },
     "knownFor": [
       {
@@ -33,8 +33,8 @@
     "heroMedia": {
       "url": "/images/photos/gazipur-hero.webp",
       "alt": {
-        "en": "Editorial vector vista representing Gazipur district in dhaka division",
-        "bn": "ঢাকা বিভাগের গাজীপুর জেলার দৃশ্যপট"
+        "en": "Scenic landmark and cultural heritage of Gazipur District",
+        "bn": "গাজীপুর জেলার ঐতিহাসিক ও প্রাকৃতিক দৃশ্যপট"
       },
       "credit": "Shimul Mohammad (Wikimedia Commons)",
       "license": "cc-by-sa",
@@ -44,8 +44,78 @@
     },
     "bestMonths": [10, 11, 12, 1, 2, 3],
     "nearbyDistrictSlugs": ["dhaka", "tangail", "narsingdi", "kishoreganj"],
-    "updatedAt": "2026-12-15",
-    "searchAliases": ["gazipur", "গাজীপুর", "bhawal", "nuhash palli"]
+    "updatedAt": "2026-12-27",
+    "searchAliases": ["gazipur", "গাজীপুর", "bhawal", "nuhash palli"],
+    "introStory": {
+      "en": "Bordering northern Dhaka, Gazipur's red-clay Sal canopy shelters over 5,000 hectares of Bhawal National Park, Bangladesh's largest open wildlife Safari Park in Sreepur, author Humayun Ahmed's serene Nuhash Polli gardens, and historic Bhawal Rajbari.",
+      "bn": "ঢাকার উত্তর সীমান্তে লাল মাটির শালবন ঘেরা গাজীপুরে রয়েছে ৫,০০০ হেক্টরের ভাওয়াল জাতীয় উদ্যান, শ্রীপুরের বৃহত্তম সাফারি পার্ক, হুমায়ূন আহমেদের নুহাশ পল্লী এবং ঐতিহাসিক ভাওয়াল রাজবাড়ি।"
+    },
+    "climateSummary": {
+      "en": "Cool forest shade in November–March; June–August brings juicy Sreepur–Kapasia jackfruits and vibrant monsoon greenery.",
+      "bn": "নভেম্বর থেকে মার্চ বন ও রিসোর্ট ভ্রমণের সেরা সময়; গ্রীষ্মে মিষ্টি কাঁঠালের মৌসুম।"
+    },
+    "upazilas": [
+      {
+        "en": "Gazipur Sadar (Joydebpur)",
+        "bn": "গাজীপুর সদর (জয়দেবপুর)"
+      },
+      {
+        "en": "Sreepur",
+        "bn": "শ্রীপুর"
+      },
+      {
+        "en": "Kapasia",
+        "bn": "কাপাসিয়া"
+      },
+      {
+        "en": "Kaliakoir",
+        "bn": "কালিয়াকৈর"
+      },
+      {
+        "en": "Kaliganj",
+        "bn": "কালীগঞ্জ"
+      }
+    ],
+    "localTransportGuide": {
+      "en": "From Joydebpur Station or Gazipur Chowrasta, buses run frequently north to Hotapara (Nuhash Polli turnoff) and Baghar Bazar (Safari Park gate) for BDT 30–60. Reserve a CNG/auto-rickshaw from Hotapara to Nuhash Polli (~BDT 150–250).",
+      "bn": "জয়দেবপুর বা চৌরাস্তা থেকে হোতাপাড়া বা বাঘের বাজার বাসে ৩০–৬০ টাকা; হোতাপাড়া থেকে নুহাশ পল্লী অটো/সিএনজি ১৫০–২৫০ টাকা।"
+    },
+    "dailyBudgetBdt": {
+      "budget": {
+        "min": 1100,
+        "max": 2000
+      },
+      "mid": {
+        "min": 3500,
+        "max": 7000
+      },
+      "luxury": {
+        "min": 9000,
+        "max": 22000
+      }
+    },
+    "emergencyContacts": {
+      "touristPolice": "Gazipur Highway & Tourist Help: +8801320092600 / 999",
+      "districtHospital": "Shaheed Tajuddin Ahmad Medical College Hospital: +880249272025",
+      "fireService": "16163 / 999"
+    },
+    "foreignVisitorInfo": {
+      "permitRequired": false,
+      "atmAndCashNote": {
+        "en": "ATMs widely available in Joydebpur, Tongi, and Sreepur; carry BDT cash for Safari Park & Nuhash Polli entry.",
+        "bn": "জয়দেবপুর ও শ্রীপুরে পর্যাপ্ত এটিএম রয়েছে; পার্ক প্রবেশ ফি'র জন্য নগদ টাকা রাখুন।"
+      },
+      "networkCoverage": {
+        "en": "Strong 4G across highways and major resorts.",
+        "bn": "মহাসড়ক ও রিসোর্টগুলোতে ভালো ৪জি নেটওয়ার্ক।"
+      },
+      "etiquetteAndSafety": {
+        "en": "Pre-book weekend resort day-out packages early; avoid feeding wildlife inside Safari Park.",
+        "bn": "সাপ্তাহিক ছুটিতে রিসোর্ট আগে বুক করুন এবং সাফারি পার্কে প্রাণীদের খাবার দেওয়া থেকে বিরত থাকুন।"
+      },
+      "touristPoliceContact": "999"
+    },
+    "directoryTags": ["nature", "heritage", "day-trip"]
   },
   "places": [
     {
@@ -57,34 +127,54 @@
       },
       "category": "nature",
       "coordinates": {
-        "lat": 23.9999,
-        "lng": 90.4203
+        "lat": 24.0954,
+        "lng": 90.4027
+      },
+      "upazila": {
+        "en": "Gazipur Sadar",
+        "bn": "গাজীপুর সদর"
+      },
+      "address": {
+        "en": "Dhaka-Mymensingh Highway, Gazipur",
+        "bn": "ঢাকা-ময়মনসিংহ মহাসড়ক, গাজীপুর"
+      },
+      "howToReachFromSadar": {
+        "en": "Any Mymensingh-bound bus from Gazipur Chowrasta stops right at the Main Gate (BDT 30).",
+        "bn": "গাজীপুর চৌরাস্তা থেকে ময়মনসিংহগামী বাসে গেটেই নামা যায় (৩০ টাকা)।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 150
       },
       "story": {
-        "en": "Expansive sal-forest reserve just north of Dhaka featuring lakeside picnic glades, cycling trails, and quiet forest cottages.",
-        "bn": "ঢাকার অদূরে অবস্থিত বিস্তৃত শালবন, লেক ও শান্ত বনকুটির সমৃদ্ধ ভাওয়াল জাতীয় উদ্যান।"
+        "en": "5,022 hectares of regenerating Sal forest punctuated by quiet lakes, canopy trails, and shaded picnic cottages.",
+        "bn": "৫,০২২ হেক্টর বিস্তৃত শালবন, শান্ত লেক ও প্রকৃতির নিবিড় ছায়ায় ভরা জাতীয় উদ্যান।"
+      },
+      "entryFeeBdt": {
+        "min": 20,
+        "max": 100
       },
       "openingHours": {
         "en": "08:00–17:30 daily",
-        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+        "bn": "সকাল ৮:০০–বিকাল ৫:৩০"
       },
       "bestMonths": [10, 11, 12, 1, 2, 3],
       "unescoFlag": false,
       "media": [
         {
-          "url": "/images/photos/gazipur-hero.webp",
+          "url": "/images/photos/bhawal-national-park.webp",
           "alt": {
             "en": "Bhawal National Park",
             "bn": "ভাওয়াল জাতীয় উদ্যান"
           },
-          "credit": "Shimul Mohammad (Wikimedia Commons)",
+          "credit": "Ibrahim Husain Meraj (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Road_of_Bhawal_Nationa_Park,_Gazipur.jpg",
-          "width": 1280,
-          "height": 720
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:An_outside_look_of_forest_of_Bhawal_gor_in_Gazipur.JPG",
+          "width": 1200,
+          "height": 900
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "gazipur",
         "bhawal national park",
@@ -96,20 +186,40 @@
       "slug": "nuhash-polli-gazipur",
       "districtSlug": "gazipur",
       "name": {
-        "en": "Nuhash Polli & Bhawal Rajbari",
-        "bn": "নুহাশ পল্লী ও ভাওয়াল রাজবাড়ি"
+        "en": "Nuhash Polli (Humayun Ahmed's Retreat)",
+        "bn": "নুহাশ পল্লী"
       },
       "category": "heritage",
       "coordinates": {
-        "lat": 24.0139,
-        "lng": 90.4343
+        "lat": 24.1604,
+        "lng": 90.3991
+      },
+      "upazila": {
+        "en": "Gazipur Sadar (Mirzapur)",
+        "bn": "গাজীপুর সদর (মির্জাপুর)"
+      },
+      "address": {
+        "en": "Pirujali Village, Mirzapur Union",
+        "bn": "পিরুজালী, মির্জাপুর ইউনিয়ন"
+      },
+      "howToReachFromSadar": {
+        "en": "Bus to Hotapara Stand, then 20-min auto-rickshaw inland to Pirujali (BDT 180).",
+        "bn": "হোতাপাড়া নেমে অটো বা সিএনজিতে ২০ মিনিটে পিরুজালী।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 150
       },
       "story": {
-        "en": "Humayun Ahmed's serene botanical retreat in Pirujali alongside the historic colonnaded Bhawal Rajbari palace in Joydebpur.",
-        "bn": "পিরুজালীতে কথাসাহিত্যিক হুমায়ূন আহমেদের নুহাশ পল্লী এবং জয়দেবপুরের ঐতিহাসিক ভাওয়াল রাজবাড়ি।"
+        "en": "Humayun Ahmed's serene 40-bigha botanical sanctuary featuring 300+ medicinal species, quirky rain-watch houses, and his resting grove.",
+        "bn": "হুমায়ূন আহমেদের স্বপ্নের ৪০ বিঘা বাগানবাড়ি, ঔষধি বৃক্ষরাজি, বৃষ্টি বিলাস ও সমাধিস্থল।"
+      },
+      "entryFeeBdt": {
+        "min": 200,
+        "max": 200
       },
       "openingHours": {
-        "en": "09:00–17:00",
+        "en": "09:00–17:00 daily",
         "bn": "সকাল ৯:০০–বিকাল ৫:০০"
       },
       "bestMonths": [10, 11, 12, 1, 2, 3],
@@ -118,117 +228,361 @@
         {
           "url": "/images/photos/gazipur-hero.webp",
           "alt": {
-            "en": "Nuhash Polli & Bhawal Rajbari",
-            "bn": "নুহাশ পল্লী ও ভাওয়াল রাজবাড়ি"
+            "en": "Nuhash Polli (Humayun Ahmed's Retreat)",
+            "bn": "নুহাশ পল্লী"
           },
-          "credit": "Shimul Mohammad (Wikimedia Commons)",
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Road_of_Bhawal_Nationa_Park,_Gazipur.jpg",
-          "width": 1280,
-          "height": 720
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "gazipur",
         "nuhash polli gazipur",
-        "nuhash polli & bhawal rajbari",
-        "নুহাশ পল্লী ও ভাওয়াল রাজবাড়ি"
+        "nuhash polli (humayun ahmed's retreat)",
+        "নুহাশ পল্লী"
+      ]
+    },
+    {
+      "slug": "gazipur-safari-park",
+      "districtSlug": "gazipur",
+      "name": {
+        "en": "Gazipur Wildlife Safari Park",
+        "bn": "গাজীপুর সাফারি পার্ক"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 24.1731,
+        "lng": 90.3414
+      },
+      "upazila": {
+        "en": "Sreepur",
+        "bn": "শ্রীপুর"
+      },
+      "address": {
+        "en": "Baghar Bazar, Sreepur",
+        "bn": "বাঘের বাজার, শ্রীপুর"
+      },
+      "howToReachFromSadar": {
+        "en": "Take Mymensingh/Sreepur bus to Baghar Bazar, then auto-rickshaw 3 km west (BDT 30).",
+        "bn": "বাঘের বাজার নেমে অটোতে ৩ কিমি পশ্চিমে সাফারি পার্ক।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 150
+      },
+      "story": {
+        "en": "Bangladesh's largest 3,690-acre wildlife reserve offering enclosed-bus core safari drives beside tigers, lions, zebras, and a walk-in aviary.",
+        "bn": "৩,৬৯০ একর বিস্তৃত সাফারি পার্ক যেখানে বাসের ভেতর থেকে বাঘ, সিংহ ও জেব্রার মুক্ত বিচরণ দেখা যায়।"
+      },
+      "entryFeeBdt": {
+        "min": 50,
+        "max": 500
+      },
+      "openingHours": {
+        "en": "09:00–17:00 (Closed Tuesday)",
+        "bn": "সকাল ৯:০০–বিকাল ৫:০০ (মঙ্গলবার বন্ধ)"
+      },
+      "bestMonths": [10, 11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/bhawal-national-park.webp",
+          "alt": {
+            "en": "Gazipur Wildlife Safari Park",
+            "bn": "গাজীপুর সাফারি পার্ক"
+          },
+          "credit": "Ibrahim Husain Meraj (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:An_outside_look_of_forest_of_Bhawal_gor_in_Gazipur.JPG",
+          "width": 1200,
+          "height": 900
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "gazipur",
+        "gazipur safari park",
+        "gazipur wildlife safari park",
+        "গাজীপুর সাফারি পার্ক"
+      ]
+    },
+    {
+      "slug": "bhawal-rajbari-joydebpur",
+      "districtSlug": "gazipur",
+      "name": {
+        "en": "Bhawal Rajbari (Joydebpur Palace)",
+        "bn": "ভাওয়াল রাজবাড়ি"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 23.9989,
+        "lng": 90.4221
+      },
+      "upazila": {
+        "en": "Gazipur Sadar",
+        "bn": "গাজীপুর সদর"
+      },
+      "address": {
+        "en": "Rajbari Road, Joydebpur",
+        "bn": "রাজবাড়ি রোড, জয়দেবপুর"
+      },
+      "howToReachFromSadar": {
+        "en": "5-minute walk or rickshaw from Joydebpur Railway Junction (BDT 20).",
+        "bn": "জয়দেবপুর রেলস্টেশন থেকে ৫ মিনিটের হাঁটা পথ।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 150
+      },
+      "story": {
+        "en": "400-room colonnaded zamindari palace built by Kalinarayan Chowdhury and immortalized by the historic Bhawal Sannyasi legal saga.",
+        "bn": "ঐতিহাসিক ভাওয়াল সন্ন্যাসী মামলার স্মৃতিবিজড়িত বিশাল জয়দেবপুর রাজবাড়ি।"
+      },
+      "entryFeeBdt": {
+        "min": 0,
+        "max": 0
+      },
+      "openingHours": {
+        "en": "09:00–17:00 daily",
+        "bn": "সকাল ৯:০০–বিকাল ৫:০০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/gazipur-hero.webp",
+          "alt": {
+            "en": "Bhawal Rajbari (Joydebpur Palace)",
+            "bn": "ভাওয়াল রাজবাড়ি"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "gazipur",
+        "bhawal rajbari joydebpur",
+        "bhawal rajbari (joydebpur palace)",
+        "ভাওয়াল রাজবাড়ি"
+      ]
+    },
+    {
+      "slug": "bangladesh-ansar-vdp-safipur",
+      "districtSlug": "gazipur",
+      "name": {
+        "en": "Turag & Bangshi Eco-Resorts Belt (Kaliakoir)",
+        "bn": "কালিয়াকৈর তুরাগ পাড় ও ইকো-রিসোর্ট অঞ্চল"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 24.0751,
+        "lng": 90.2198
+      },
+      "upazila": {
+        "en": "Kaliakoir",
+        "bn": "কালিয়াকৈর"
+      },
+      "address": {
+        "en": "Shafipur / Mouchak, Kaliakoir",
+        "bn": "সফিপুর / মৌচাক, কালিয়াকৈর"
+      },
+      "howToReachFromSadar": {
+        "en": "Buses from Gabtoli/Chandra reach Kaliakoir in ~75 minutes.",
+        "bn": "গাবতলী থেকে চন্দ্রা হয়ে ৭৫ মিনিটে কালিয়াকৈর।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 150
+      },
+      "story": {
+        "en": "Tranquil Sal-grove lakeside eco-cottages and weekend retreats centered around Kaliakoir and Rajendrapur.",
+        "bn": "সফিপুর ও কালিয়াকৈরের শালবন ঘেঁষে গড়ে ওঠা শান্ত লেক ও ইকো রিসোর্ট বলয়।"
+      },
+      "entryFeeBdt": {
+        "min": 0,
+        "max": 200
+      },
+      "openingHours": {
+        "en": "08:00–18:00",
+        "bn": "সকাল ৮:০০–সন্ধ্যা ৬:০০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/bhawal-national-park.webp",
+          "alt": {
+            "en": "Turag & Bangshi Eco-Resorts Belt (Kaliakoir)",
+            "bn": "কালিয়াকৈর তুরাগ পাড় ও ইকো-রিসোর্ট অঞ্চল"
+          },
+          "credit": "Ibrahim Husain Meraj (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:An_outside_look_of_forest_of_Bhawal_gor_in_Gazipur.JPG",
+          "width": 1200,
+          "height": 900
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "gazipur",
+        "bangladesh ansar vdp safipur",
+        "turag & bangshi eco-resorts belt (kaliakoir)",
+        "কালিয়াকৈর তুরাগ পাড় ও ইকো-রিসোর্ট অঞ্চল"
       ]
     }
   ],
   "foods": [
     {
-      "slug": "gazipur-jackfruit-duck",
+      "slug": "sreepur-kathal-jackfruit",
       "districtSlug": "gazipur",
       "name": {
-        "en": "Gazipur Jackfruit & Sal-Forest Duck Curry",
-        "bn": "গাজীপুরের কাঁঠাল ও হাঁসের মাংস"
+        "en": "Sreepur & Kapasia GI-Belt Sweet Jackfruit",
+        "bn": "শ্রীপুর-কাপাসিয়ার মিষ্টি কাঁঠাল"
       },
       "description": {
-        "en": "Sweet summer Bhawal jackfruit and spicy village-style duck bhuna served in Sreepur and Kapasia.",
-        "bn": "গ্রীষ্মে ভাওয়াল অঞ্চলের মিষ্টি কাঁঠাল ও গ্রামীণ স্বাদের ঝাল হাঁসের মাংস ভুনা।"
+        "en": "Bangladesh's premier red-soil orchard jackfruit, harvested across Sreepur and Kapasia every summer.",
+        "bn": "লাল মাটির বাগানে উৎপাদিত দেশের সেরা মিষ্টি রসালো শ্রীপুর-কাপাসিয়ার কাঁঠাল।"
       },
       "priceRangeBdt": {
-        "min": 180,
-        "max": 420
+        "min": 80,
+        "max": 350
+      },
+      "seasonality": {
+        "en": "May–July peak",
+        "bn": "মে–জুলাই"
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Gazipur Heritage Kitchen",
-            "bn": "গাজীপুর ঐতিহ্যবাহী খাবার"
+            "en": "Joinabazar & Kapasia Fruit Bazaars",
+            "bn": "জৈনাবাজার ও কাপাসিয়া হাট"
           },
           "area": {
-            "en": "Joydebpur & Sreepur Highway",
-            "bn": "জয়দেবপুর ও শ্রীপুর"
+            "en": "Sreepur",
+            "bn": "শ্রীপুর"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/barishal-amra-guava-snacks.webp",
+        "alt": {
+          "en": "Sreepur & Kapasia GI-Belt Sweet Jackfruit",
+          "bn": "শ্রীপুর-কাপাসিয়ার মিষ্টি কাঁঠাল"
+        },
+        "credit": "Lonely Explorer (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bhimruli_Floating_Guava_Market,_Jhalokathi_(2).jpg",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "gazipur",
+        "sreepur kathal jackfruit",
+        "sreepur & kapasia gi-belt sweet jackfruit",
+        "শ্রীপুর-কাপাসিয়ার মিষ্টি কাঁঠাল"
+      ]
+    },
+    {
+      "slug": "gazipur-sal-forest-duck",
+      "districtSlug": "gazipur",
+      "name": {
+        "en": "Sal-Forest Duck Bhuna & Chitoi Pitha",
+        "bn": "ভাওয়ালের হাঁসের মাংস ও চিতই পিঠা"
+      },
+      "description": {
+        "en": "Fiery village-style roasted duck curry eaten with crisp hot chitoi pithas around Hotapara and Rajendrapur.",
+        "bn": "হোতাপাড়া ও রাজেন্দ্রপুরের জনপ্রিয় ঝাল হাঁসের মাংস ও গরম চিতই পিঠা।"
+      },
+      "priceRangeBdt": {
+        "min": 220,
+        "max": 480
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Hotapara Village Kitchens",
+            "bn": "হোতাপাড়া হাইওয়ে হোটেল"
+          },
+          "area": {
+            "en": "Hotapara",
+            "bn": "হোতাপাড়া"
           }
         }
       ],
       "media": {
         "url": "/images/photos/barind-duck-curry.webp",
         "alt": {
-          "en": "Gazipur Jackfruit & Sal-Forest Duck Curry",
-          "bn": "গাজীপুরের কাঁঠাল ও হাঁসের মাংস"
+          "en": "Sal-Forest Duck Bhuna & Chitoi Pitha",
+          "bn": "ভাওয়ালের হাঁসের মাংস ও চিতই পিঠা"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "gazipur",
-        "gazipur jackfruit duck",
-        "gazipur jackfruit & sal-forest duck curry",
-        "গাজীপুরের কাঁঠাল ও হাঁসের মাংস"
+        "gazipur sal forest duck",
+        "sal-forest duck bhuna & chitoi pitha",
+        "ভাওয়ালের হাঁসের মাংস ও চিতই পিঠা"
       ]
     },
     {
-      "slug": "gazipur-signature-specialty",
+      "slug": "joydebpur-shahi-biryani-sweets",
       "districtSlug": "gazipur",
       "name": {
-        "en": "Shahi Bakarkhani & Afternoon Tea",
-        "bn": "ঐতিহ্যবাহী বাকরখানি ও মালাই চা"
+        "en": "Joydebpur Chhana Sweets & Curd",
+        "bn": "জয়দেবপুরের ছানার মিষ্টি ও দই"
       },
       "description": {
-        "en": "Crisp, flaky tandoor-baked flatbread served warm with creamy cardamom tea in local bazaars.",
-        "bn": "তন্দুরে সেঁকা মচমচে বাকরখানি ও ঘন এলাচ-দুধের মালাই চা।"
+        "en": "Fresh buffalo-and-cow milk sweets and thick sweet yogurt near Joydebpur rail crossing.",
+        "bn": "জয়দেবপুর বাজারের টাটকা দুধের মিষ্টি ও দই।"
       },
       "priceRangeBdt": {
-        "min": 40,
-        "max": 140
+        "min": 150,
+        "max": 400
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Gazipur Central Bazaar & Heritage Hotels",
-            "bn": "গাজীপুর কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+            "en": "Joydebpur Station Market",
+            "bn": "জয়দেবপুর বাজার"
           },
           "area": {
-            "en": "Gazipur Sadar",
-            "bn": "গাজীপুর সদর"
+            "en": "Joydebpur",
+            "bn": "জয়দেবপুর"
           }
         }
       ],
       "media": {
-        "url": "/images/photos/bakarkhani.webp",
+        "url": "/images/photos/bogurar-doi-gi.webp",
         "alt": {
-          "en": "Shahi Bakarkhani & Afternoon Tea",
-          "bn": "ঐতিহ্যবাহী বাকরখানি ও মালাই চা"
+          "en": "Joydebpur Chhana Sweets & Curd",
+          "bn": "জয়দেবপুরের ছানার মিষ্টি ও দই"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-26",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "gazipur",
-        "shahi bakarkhani & afternoon tea",
-        "ঐতিহ্যবাহী বাকরখানি ও মালাই চা"
+        "joydebpur shahi biryani sweets",
+        "joydebpur chhana sweets & curd",
+        "জয়দেবপুরের ছানার মিষ্টি ও দই"
       ]
     }
   ],
@@ -242,227 +596,600 @@
       "easiestBadge": true,
       "totalDistanceKm": 36,
       "totalDurationMin": {
-        "min": 55,
-        "max": 75
+        "min": 45,
+        "max": 65
       },
       "totalFareBdt": {
         "min": 45,
         "max": 180
       },
-      "tips": {
-        "en": "Commuter trains and BRT buses reach Joydebpur in about an hour.",
-        "bn": "কমলাপুর থেকে কমিউটার ট্রেন বা বাসে ১ ঘণ্টায় জয়দেবপুর যাওয়া যায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Shovon / Commuter",
+            "bn": "শোভন / কমিউটার"
+          },
+          "fareBdt": {
+            "min": 45,
+            "max": 75
+          }
+        },
+        {
+          "className": {
+            "en": "Snigdha (AC Chair)",
+            "bn": "স্নিগ্ধা (এসি)"
+          },
+          "fareBdt": {
+            "min": 120,
+            "max": 180
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "12+ daily departures 05:30–22:00",
+        "bn": "ভোর ৫:৩০–রাত ১০:০০ (১২+ ট্রেন)"
       },
+      "localLastMile": {
+        "en": "Walk to Bhawal Rajbari or take auto/bus from Joydebpur toward Hotapara & Safari Park.",
+        "bn": "জয়দেবপুর নেমে ভাওয়াল রাজবাড়ি হাঁটা পথ; সাফারি পার্ক বা নুহাশ পল্লী বাস-অটোতে।"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "train",
           "fromHub": {
             "en": "Kamalapur / Airport Station, Dhaka",
-            "bn": "কমলাপুর / বিমানবন্দর স্টেশন, ঢাকা"
+            "bn": "কমলাপুর / বিমানবন্দর স্টেশন"
           },
           "toHub": {
-            "en": "Gazipur Sadar",
-            "bn": "গাজীপুর সদর"
+            "en": "Joydebpur Junction, Gazipur",
+            "bn": "জয়দেবপুর জংশন"
           },
-          "operators": [],
+          "operators": ["Bangladesh Railway (Titas / Jamuna / Haor / Commuter)"],
           "durationMin": {
-            "min": 55,
-            "max": 75
+            "min": 45,
+            "max": 65
           },
           "fareBdt": {
             "min": 45,
             "max": 180
-          },
-          "note": {
-            "en": "Commuter trains and BRT buses reach Joydebpur in about an hour.",
-            "bn": "কমলাপুর থেকে কমিউটার ট্রেন বা বাসে ১ ঘণ্টায় জয়দেবপুর যাওয়া যায়।"
           }
         }
       ],
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["gazipur", "dhaka", "train", "dhaka to gazipur"]
     },
     {
-      "id": "dhaka-gazipur-bus-alt",
+      "id": "dhaka-gazipur-bus",
       "districtSlug": "gazipur",
       "origin": "dhaka",
       "summaryMode": "bus",
       "easiestBadge": false,
       "totalDistanceKm": 36,
       "totalDurationMin": {
-        "min": 54,
-        "max": 72
+        "min": 65,
+        "max": 120
       },
       "totalFareBdt": {
-        "min": 150,
-        "max": 300
+        "min": 60,
+        "max": 150
       },
-      "tips": {
-        "en": "Frequent AC and non-AC coaches depart Gabtoli, Mohakhali, or Sayedabad for Gazipur throughout the day.",
-        "bn": "ঢাকার গাবতলী, মহাখালী বা সায়েদাবাদ থেকে সারা দিন গাজীপুর-গামী এসি ও নন-এসি বাস পাওয়া যায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Highway Non-AC / Gazipur Paribahan",
+            "bn": "মহাসড়ক বাস"
+          },
+          "fareBdt": {
+            "min": 60,
+            "max": 150
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "06:00–23:00 every 10 min",
+        "bn": "প্রতি ১০ মিনিটে বাস ছাড়ে"
       },
+      "localLastMile": {
+        "en": "Drops directly at Bhawal National Park Gate, Hotapara, or Baghar Bazar.",
+        "bn": "সরাসরি জাতীয় উদ্যান গেট বা বাঘের বাজারে নামে।"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "bus",
           "fromHub": {
-            "en": "Gabtoli / Sayedabad / Mohakhali Terminal, Dhaka",
-            "bn": "গাবতলী / সায়েদাবাদ / মহাখালী টার্মিনাল, ঢাকা"
+            "en": "Mohakhali / Abdullahpur, Dhaka",
+            "bn": "মহাখালী / আবদুল্লাহপুর"
           },
           "toHub": {
-            "en": "Gazipur Bus Stand",
-            "bn": "গাজীপুর বাস স্ট্যান্ড"
+            "en": "Gazipur Chowrasta / Hotapara / Sreepur",
+            "bn": "গাজীপুর চৌরাস্তা / হোতাপাড়া"
           },
-          "operators": [],
+          "operators": ["Gazipur Paribahan", "Prabhatee Banasree", "BRTC", "Ena Transport"],
           "durationMin": {
-            "min": 54,
-            "max": 72
+            "min": 65,
+            "max": 120
           },
           "fareBdt": {
-            "min": 150,
-            "max": 300
-          },
-          "note": {
-            "en": "Direct highway coach option with flexible departure times.",
-            "bn": "সরাসরি মহাসড়ক বাস রুট; সুবিধাজনক সময়ে ছাড়ে।"
+            "min": 60,
+            "max": 150
           }
         }
       ],
-      "lastVerified": "2026-12-26",
-      "updatedAt": "2026-12-26",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["gazipur", "dhaka", "bus", "dhaka to gazipur"]
     }
   ],
   "stays": [
     {
-      "id": "stay-gazipur-primary",
+      "id": "stay-gazi-bhawal-spa",
       "districtSlug": "gazipur",
       "name": {
-        "en": "Bhawal Resort & Spa / Sarah Resort",
-        "bn": "ভাওয়াল রিসোর্ট অ্যান্ড স্পা / সারাহ রিসোর্ট"
+        "en": "Bhawal Resort & Spa",
+        "bn": "ভাওয়াল রিসোর্ট অ্যান্ড স্পা"
+      },
+      "tier": "luxury",
+      "area": {
+        "en": "Mirzapur, Gazipur",
+        "bn": "মির্জাপুর, গাজীপুর"
+      },
+      "address": {
+        "en": "Noljahni, Baroipara, Mirzapur",
+        "bn": "বারইপাড়া, মির্জাপুর"
+      },
+      "amenities": ["pool", "spa", "villas", "wifi"],
+      "priceBandBdt": {
+        "min": 12000,
+        "max": 28000
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["gazipur", "bhawal resort & spa", "ভাওয়াল রিসোর্ট অ্যান্ড স্পা"]
+    },
+    {
+      "id": "stay-gazi-sarah",
+      "districtSlug": "gazipur",
+      "name": {
+        "en": "Sarah Resort",
+        "bn": "সারাহ রিসোর্ট"
       },
       "tier": "eco-resort",
       "area": {
-        "en": "Mirzapur & Rajabari, Gazipur",
-        "bn": "মির্জাপুর ও রাজাবাড়ি, গাজীপুর"
+        "en": "Rajendrapur",
+        "bn": "রাজেন্দ্রপুর"
       },
+      "address": {
+        "en": "Raja Bari, Sreepur",
+        "bn": "রাজাবাড়ি, শ্রীপুর"
+      },
+      "amenities": ["pool", "kayaking", "wifi", "dining"],
       "priceBandBdt": {
-        "min": 5500,
-        "max": 18000
+        "min": 8500,
+        "max": 22000
       },
       "isSponsored": false,
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["gazipur", "bhawal resort & spa / sarah resort"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["gazipur", "sarah resort", "সারাহ রিসোর্ট"]
+    },
+    {
+      "id": "stay-gazi-chuti",
+      "districtSlug": "gazipur",
+      "name": {
+        "en": "Chuti Resort Gazipur",
+        "bn": "ছুটি রিসোর্ট গাজীপুর"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Joydebpur",
+        "bn": "জয়দেবপুর"
+      },
+      "address": {
+        "en": "Sukundi, Amtoli, Joydebpur",
+        "bn": "সুকুন্দি, জয়দেবপুর"
+      },
+      "amenities": ["cottages", "fishing", "wifi"],
+      "priceBandBdt": {
+        "min": 4500,
+        "max": 11000
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["gazipur", "chuti resort gazipur", "ছুটি রিসোর্ট গাজীপুর"]
+    },
+    {
+      "id": "stay-gazi-brac",
+      "districtSlug": "gazipur",
+      "name": {
+        "en": "BRAC CDM Rajendrapur / Joydebpur Inn",
+        "bn": "ব্র্যাক সিডিএম / জয়দেবপুর"
+      },
+      "tier": "budget",
+      "area": {
+        "en": "Rajendrapur & Chowrasta",
+        "bn": "রাজেন্দ্রপুর"
+      },
+      "address": {
+        "en": "Dhaka-Mymensingh Highway",
+        "bn": "রাজেন্দ্রপুর, গাজীপুর"
+      },
+      "amenities": ["wifi", "ac", "conference"],
+      "priceBandBdt": {
+        "min": 1800,
+        "max": 4500
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["gazipur", "brac cdm rajendrapur / joydebpur inn", "ব্র্যাক সিডিএম / জয়দেবপুর"]
     }
   ],
   "traditions": [
     {
-      "slug": "gazipur-living-tradition",
+      "slug": "bhawal-sal-pottery",
       "districtSlug": "gazipur",
       "name": {
         "en": "Bhawal Sal-Forest Craft & Pottery",
-        "bn": "ভাওয়াল মৃৎশিল্প ও বৃক্ষমেলা"
+        "bn": "ভাওয়াল মৃৎশিল্প ও বৃক্ষ ঐতিহ্য"
       },
       "description": {
-        "en": "Traditional terracotta pottery and medicinal herb gardens preserved around Kapasia and Sreepur.",
-        "bn": "কাপাসিয়া ও শ্রীপুর অঞ্চলের ঐতিহ্যবাহী মৃৎশিল্প ও ভেষজ বাগান চর্চা।"
+        "en": "Generational terracotta and bamboo crafts across Kapasia and Sreepur.",
+        "bn": "কাপাসিয়া ও শ্রীপুরের শতবর্ষী মৃৎ ও বাঁশ শিল্প।"
       },
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["gazipur", "bhawal sal-forest craft & pottery", "ভাওয়াল মৃৎশিল্প ও বৃক্ষমেলা"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["gazipur", "bhawal sal-forest craft & pottery", "ভাওয়াল মৃৎশিল্প ও বৃক্ষ ঐতিহ্য"]
+    },
+    {
+      "slug": "kapasia-kathal-harvest",
+      "districtSlug": "gazipur",
+      "name": {
+        "en": "Summer Kathal (Jackfruit) Orchard Harvest",
+        "bn": "শ্রীপুর-কাপাসিয়ার কাঁঠাল উৎসব"
+      },
+      "description": {
+        "en": "Bustling dawn jackfruit markets drawing buyers from across central Bangladesh.",
+        "bn": "জ্যৈষ্ঠ-আষাঢ়ে জৈনাবাজার ও কাপাসিয়ার ঐতিহ্যবাহী কাঁঠাল হাট।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "gazipur",
+        "summer kathal (jackfruit) orchard harvest",
+        "শ্রীপুর-কাপাসিয়ার কাঁঠাল উৎসব"
+      ]
     }
   ],
   "stories": [
     {
-      "slug": "gazipur-short-history",
+      "slug": "bhawal-sannyasi-saga",
       "districtSlug": "gazipur",
       "title": {
-        "en": "Bhawal Estate & Bengal's Famous Sannyasi Case",
+        "en": "The Bhawal Estate & Famous Sannyasi Case",
         "bn": "ভাওয়াল রাজবাড়ি ও সন্ন্যাসী রাজার ইতিহাস"
       },
       "summary": {
-        "en": "Forest zamindars and one of South Asia's most famous courtroom mysteries.",
-        "bn": "ভাওয়াল জমিদারি ও ইতিহাসের আলোচিত ভাওয়াল সন্ন্যাসী মামলা।"
+        "en": "A 16-year Privy Council legal battle that gripped Bengal.",
+        "bn": "উপমহাদেশের সবচেয়ে আলোচিত ১৬ বছরের মামলা।"
       },
       "body": {
-        "en": "Built around the vast Bhawal pargana, Gazipur's sal forests witnessed centuries of zamindari history and the famous 20th-century Bhawal Sannyasi legal saga.",
-        "bn": "ভাওয়াল পরগনার শালবন ও জয়দেবপুর রাজবাড়ি ঘিরে রচিত হয়েছে বাংলার বিখ্যাত ভাওয়াল সন্ন্যাসী উপাখ্যান।"
+        "en": "Centered at Joydebpur Rajbari, the Bhawal Sannyasi case began in 1921 when an ash-covered ascetic claimed to be Kumar Ramendra Narayan Roy, twelve years after his reported cremation.",
+        "bn": "১৯২১ সালে জয়দেবপুরের মেজো কুমার ফিরে আসার দাবি তুললে যে ঐতিহাসিক মামলা শুরু হয়, তা প্রিভি কাউন্সিল পর্যন্ত গড়ায়।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "gazipur",
-        "gazipur history",
-        "bhawal estate & bengal's famous sannyasi case",
+        "history",
+        "the bhawal estate & famous sannyasi case",
         "ভাওয়াল রাজবাড়ি ও সন্ন্যাসী রাজার ইতিহাস"
+      ]
+    },
+    {
+      "slug": "humayun-ahmed-nuhash-polli",
+      "districtSlug": "gazipur",
+      "title": {
+        "en": "Humayun Ahmed's Woodland Sanctuary at Pirujali",
+        "bn": "পিরুজালীতে হুমায়ূন আহমেদের নুহাশ পল্লী"
+      },
+      "summary": {
+        "en": "How the novelist turned 40 acres of red soil into a literary retreat.",
+        "bn": "কথাসাহিত্যিক হুমায়ূন আহমেদের সাহিত্য-চলচ্চিত্রের স্বর্গরাজ্য।"
+      },
+      "body": {
+        "en": "Founded in 1997 by beloved Bangladeshi writer Humayun Ahmed, Nuhash Polli hosted dozens of classic television dramas and houses hundreds of rare medicinal and fruit trees.",
+        "bn": "১৯৯৭ সালে হুমায়ূন আহমেদ পিরুজালীতে গড়ে তোলেন তাঁর প্রিয় নুহাশ পল্লী, যেখানে বহু নাটক-সিনেমার শুটিং হয়েছে।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "gazipur",
+        "history",
+        "humayun ahmed's woodland sanctuary at pirujali",
+        "পিরুজালীতে হুমায়ূন আহমেদের নুহাশ পল্লী"
       ]
     }
   ],
   "events": [
     {
-      "slug": "gazipur-annual-festival",
+      "slug": "gazipur-kathal-utshab",
       "districtSlug": "gazipur",
       "name": {
-        "en": "Gazipur Baishakhi & Winter Folk Fair",
-        "bn": "গাজীপুর বৈশাখী ও শীতকালীন লোকমেলা"
+        "en": "Sreepur Jackfruit Harvest & Nuhash Polli Tributes",
+        "bn": "শ্রীপুর কাঁঠাল মেলা ও হুমায়ূন স্মরণ"
       },
       "description": {
-        "en": "Seasonal cultural fair in Gazipur featuring local artisans, pitha stalls, folk music, and riverside gatherings.",
-        "bn": "গাজীপুর জেলার ঐতিহ্যবাহী হস্তশিল্প, পিঠা উৎসব ও লোকসংগীতের বার্ষিক মেলা।"
+        "en": "Summer jackfruit fairs in June and November literary gatherings honoring Humayun Ahmed at Nuhash Polli.",
+        "bn": "জুন মাসে কাঁঠাল উৎসব এবং নভেম্বরে নুহাশ পল্লীতে সাহিত্যিক স্মরণ অনুষ্ঠান।"
       },
-      "months": [4, 11, 12],
+      "months": [6, 11],
       "banglaCalendarNote": {
-        "en": "1st Boishakh & Agrahayan",
-        "bn": "১লা বৈশাখ ও অগ্রহায়ণ"
+        "en": "Joishtho & Kartik",
+        "bn": "জ্যৈষ্ঠ ও কার্তিক"
       },
       "location": {
-        "en": "Gazipur Sadar Town",
-        "bn": "গাজীপুর সদর"
+        "en": "Sreepur & Pirujali",
+        "bn": "শ্রীপুর ও পিরুজালী"
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["gazipur", "festival", "mela", "gazipur"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "gazipur",
+        "festival",
+        "sreepur jackfruit harvest & nuhash polli tributes",
+        "শ্রীপুর কাঁঠাল মেলা ও হুমায়ূন স্মরণ"
+      ]
     }
   ],
   "itineraries": [
     {
-      "slug": "gazipur-weekend-itinerary",
+      "slug": "gazipur-forest-heritage-weekend",
       "districtSlug": "gazipur",
       "title": {
-        "en": "2-Day Gazipur Explorer Plan",
-        "bn": "গাজীপুর ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+        "en": "2-Day Bhawal Forest, Safari Park & Nuhash Polli Escape",
+        "bn": "২ দিনের ভাওয়াল বন, সাফারি পার্ক ও নুহাশ পল্লী ভ্রমণ"
       },
       "durationDays": 2,
       "summary": {
-        "en": "A balanced two-day route from Dhaka covering Bhawal National Park, signature local dishes, and cultural landmarks.",
-        "bn": "ঢাকা থেকে যাতায়াতসহ ভাওয়াল জাতীয় উদ্যান, স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+        "en": "Combine Joydebpur train arrival with Bhawal Sal woods, Nuhash Polli, Safari Park, and an overnight Sal-forest resort.",
+        "bn": "জয়দেবপুর রাজবাড়ি, ভাওয়াল উদ্যান, নুহাশ পল্লী ও সাফারি পার্ক নিয়ে সাজানো ২ দিনের ভ্রমণ।"
       },
       "days": [
         {
           "dayNumber": 1,
           "title": {
-            "en": "Arrival & Bhawal National Park",
-            "bn": "আগমন ও ভাওয়াল জাতীয় উদ্যান"
+            "en": "Bhawal National Park, Rajbari & Resort Check-In",
+            "bn": "ভাওয়াল রাজবাড়ি ও জাতীয় উদ্যান"
           },
-          "placeSlugs": ["bhawal-national-park"],
+          "placeSlugs": [
+            "bhawal-rajbari-joydebpur",
+            "bhawal-national-park",
+            "bangladesh-ansar-vdp-safipur"
+          ],
           "summary": {
-            "en": "Arrive from Dhaka, check into your local stay, explore Bhawal National Park, and enjoy Gazipur Jackfruit & Sal-Forest Duck Curry for dinner.",
-            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে ভাওয়াল জাতীয় উদ্যান ঘুরে দেখুন এবং রাতে গাজীপুরের কাঁঠাল ও হাঁসের মাংস উপভোগ করুন।"
+            "en": "Arrive via Joydebpur train, visit the palace & Sal trails, and unwind at a forest resort.",
+            "bn": "ট্রেনে জয়দেবপুর নেমে রাজবাড়ি ও ভাওয়াল উদ্যান ঘুরে রিসোর্টে রাত্রিযাপন।"
           }
         },
         {
           "dayNumber": 2,
           "title": {
-            "en": "Nuhash Polli & Bhawal Rajbari & Return to Dhaka",
-            "bn": "নুহাশ পল্লী ও ভাওয়াল রাজবাড়ি ও ঢাকায় ফেরা"
+            "en": "Nuhash Polli & Gazipur Safari Park",
+            "bn": "নুহাশ পল্লী ও সাফারি পার্ক"
           },
-          "placeSlugs": ["nuhash-polli-gazipur"],
+          "placeSlugs": ["nuhash-polli-gazipur", "gazipur-safari-park"],
           "summary": {
-            "en": "Morning visit to Nuhash Polli & Bhawal Rajbari, pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
-            "bn": "সকালে নুহাশ পল্লী ও ভাওয়াল রাজবাড়ি ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+            "en": "Morning Nuhash Polli garden walk followed by afternoon Wildlife Safari Park loop.",
+            "bn": "সকালে নুহাশ পল্লী এবং দুপুরে বাঘের বাজারে সাফারি পার্ক ভ্রমণ।"
           }
         }
       ],
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["gazipur", "itinerary", "2 day plan", "gazipur"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "gazipur",
+        "itinerary",
+        "2-day bhawal forest, safari park & nuhash polli escape",
+        "২ দিনের ভাওয়াল বন, সাফারি পার্ক ও নুহাশ পল্লী ভ্রমণ"
+      ]
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest-gazi-sarah-dining",
+      "districtSlug": "gazipur",
+      "name": {
+        "en": "Sarah Resort Waterside Dining",
+        "bn": "সারাহ রিসোর্ট ডাইনিং"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Rajendrapur, Sreepur",
+        "bn": "রাজেন্দ্রপুর"
+      },
+      "address": {
+        "en": "Raja Bari, Rajendrapur",
+        "bn": "রাজাবাড়ি, রাজেন্দ্রপুর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Buffet Bengali & Continental",
+          "bn": "বুফে বাঙালি ও গ্রিল"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 900,
+        "max": 1800
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["gazipur", "sarah resort waterside dining", "সারাহ রিসোর্ট ডাইনিং"]
+    },
+    {
+      "id": "rest-gazi-chuti-dining",
+      "districtSlug": "gazipur",
+      "name": {
+        "en": "Chuti Resort Village Table",
+        "bn": "ছুটি রিসোর্ট রেস্টুরেন্ট"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Sukundi, Joydebpur",
+        "bn": "সুকুন্দি, জয়দেবপুর"
+      },
+      "address": {
+        "en": "Sukundi Village, Gazipur",
+        "bn": "সুকুন্দি, গাজীপুর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Bhorta Platter & Duck Curry",
+          "bn": "দেশি ভর্তা ও হাঁস ভুনা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 600,
+        "max": 1400
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["gazipur", "chuti resort village table", "ছুটি রিসোর্ট রেস্টুরেন্ট"]
+    },
+    {
+      "id": "rest-gazi-hotapara",
+      "districtSlug": "gazipur",
+      "name": {
+        "en": "Banalata Highway Restaurant",
+        "bn": "বনলতা হাইওয়ে রেস্টুরেন্ট"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Hotapara Bus Stand",
+        "bn": "হোতাপাড়া"
+      },
+      "address": {
+        "en": "Dhaka-Mymensingh Highway, Hotapara",
+        "bn": "হোতাপাড়া, গাজীপুর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Desi Chicken & Rice",
+          "bn": "দেশি মুরগি ও ভাত"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 220,
+        "max": 420
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["gazipur", "banalata highway restaurant", "বনলতা হাইওয়ে রেস্টুরেন্ট"]
+    },
+    {
+      "id": "rest-gazi-joydebpur",
+      "districtSlug": "gazipur",
+      "name": {
+        "en": "Kacchi Dine & Bangla Kitchen",
+        "bn": "কাচ্চি ডাইন, জয়দেবপুর"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Shivbari More, Joydebpur",
+        "bn": "শিববাড়ি মোড়, জয়দেবপুর"
+      },
+      "address": {
+        "en": "Joydebpur Main Road",
+        "bn": "শিববাড়ি মোড়"
+      },
+      "signatureDishes": [
+        {
+          "en": "Basmati Mutton Kacchi",
+          "bn": "বাসমতি খাসির কাচ্চি"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 280,
+        "max": 480
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["gazipur", "kacchi dine & bangla kitchen", "কাচ্চি ডাইন, জয়দেবপুর"]
+    },
+    {
+      "id": "rest-gazi-sweets",
+      "districtSlug": "gazipur",
+      "name": {
+        "en": "Adarsha Mistanno Bhandar",
+        "bn": "আদর্শ মিষ্টান্ন ভাণ্ডার"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "Joydebpur Bazar",
+        "bn": "জয়দেবপুর বাজার"
+      },
+      "address": {
+        "en": "Station Road, Joydebpur",
+        "bn": "স্টেশন রোড, জয়দেবপুর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Malai Curd & Kalojam",
+          "bn": "মালাই দই ও কালোজাম"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 100,
+        "max": 250
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["gazipur", "adarsha mistanno bhandar", "আদর্শ মিষ্টান্ন ভাণ্ডার"]
+    }
+  ],
+  "heritages": [
+    {
+      "slug": "joydebpur-bhawal-rajbari",
+      "districtSlug": "gazipur",
+      "name": {
+        "en": "Bhawal Rajbari Palace Complex",
+        "bn": "জয়দেবপুর ভাওয়াল রাজবাড়ি"
+      },
+      "heritageType": "architectural",
+      "summary": {
+        "en": "Historic 19th-century administrative seat and royal residential quarters of the Bhawal zamindars.",
+        "bn": "উনিশ শতকের ভাওয়াল জমিদারদের সুরম্য প্রাসাদ কমপ্লেক্স।"
+      },
+      "period": {
+        "en": "18th–19th Century",
+        "bn": "১৮শ–১৯শ শতাব্দী"
+      },
+      "unescoFlag": false,
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["gazipur", "bhawal rajbari palace complex", "জয়দেবপুর ভাওয়াল রাজবাড়ি"]
     }
   ]
 }

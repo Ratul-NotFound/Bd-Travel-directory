@@ -8,8 +8,8 @@
     "division": "dhaka",
     "tier": "preview",
     "tagline": {
-      "en": "Baliati Palace colonnades, Teota estates, and Paturia river vistas",
-      "bn": "বালিয়াটি জমিদার বাড়ি, তেওতা প্রাসাদ ও পাটুরিয়া নদীর জেলা"
+      "en": "Corinthian-columned Baliati Palace, Nazrul's Teota Zamindar Bari & rare GI Hajari Gur",
+      "bn": "বালিয়াটি জমিদার প্রাসাদ, নজরুলের স্মৃতিধন্য তেওতা ও জিআই হাজারি গুড়ের মানিকগঞ্জ"
     },
     "knownFor": [
       {
@@ -33,8 +33,8 @@
     "heroMedia": {
       "url": "/images/photos/manikganj-hero.webp",
       "alt": {
-        "en": "Editorial vector vista representing Manikganj district in dhaka division",
-        "bn": "ঢাকা বিভাগের মানিকগঞ্জ জেলার দৃশ্যপট"
+        "en": "Scenic landmark and cultural heritage of Manikganj District",
+        "bn": "মানিকগঞ্জ জেলার ঐতিহাসিক ও প্রাকৃতিক দৃশ্যপট"
       },
       "credit": "Touhid.Sajib (Wikimedia Commons)",
       "license": "cc-by-sa",
@@ -44,29 +44,119 @@
     },
     "bestMonths": [11, 12, 1, 2],
     "nearbyDistrictSlugs": ["dhaka", "tangail", "rajbari", "faridpur"],
-    "updatedAt": "2026-12-15",
-    "searchAliases": ["manikganj", "মানিকগঞ্জ", "baliati", "hazari gur"]
+    "updatedAt": "2026-12-27",
+    "searchAliases": ["manikganj", "মানিকগঞ্জ", "baliati", "hazari gur"],
+    "introStory": {
+      "en": "A quick 62-km west-side escape from Gabtoli, Manikganj protects the 19th-century neoclassical grandeur of Baliati Zamindar Palace, the riverside Teota estate tied to rebel poet Kazi Nazrul Islam, and Jhitka's century-old GI-certified white Hajari date-palm jaggery.",
+      "bn": "গাবতলী থেকে মাত্র দেড় ঘণ্টার দূরত্বে মানিকগঞ্জে রয়েছে উনিশ শতকের বিশাল বালিয়াটি জমিদার বাড়ি, বিদ্রোহী কবি কাজী নজরুল ইসলামের স্মৃতিবিজড়িত তেওতা প্রাসাদ এবং ঝিটকার বিশ্বখ্যাত সাদা জিআই হাজারি খেজুর গুড়।"
+    },
+    "climateSummary": {
+      "en": "November–February is the golden season—cool breezes for Baliati courtyards plus fresh morning Khejur Rosh & Hajari Gur boiling in Jhitka.",
+      "bn": "নভেম্বর থেকে ফেব্রুয়ারি বালিয়াটি ভ্রমণ ও ঝিটকায় টাটকা খেজুরের রস ও হাজারি গুড়ের সেরা সময়।"
+    },
+    "upazilas": [
+      {
+        "en": "Manikganj Sadar",
+        "bn": "মানিকগঞ্জ সদর"
+      },
+      {
+        "en": "Saturia (Baliati)",
+        "bn": "সাটুরিয়া (বালিয়াটি)"
+      },
+      {
+        "en": "Shibalaya (Teota / Aricha)",
+        "bn": "শিবালয় (তেওতা / আরিচা)"
+      },
+      {
+        "en": "Harirampur (Jhitka)",
+        "bn": "হরিরামপুর (ঝিটকা)"
+      },
+      {
+        "en": "Singair",
+        "bn": "সিংগাইর"
+      }
+    ],
+    "localTransportGuide": {
+      "en": "From Gabtoli, drop at Golra or Manikganj Bus Stand, then take CNG/auto-rickshaw to Saturia Baliati Palace (BDT 40–60). To reach Teota Palace, stop at Aricha or Uthali Mor and take a BDT 30–50 auto-rickshaw. Reserve CNG between Jhitka and Sadar (~BDT 150).",
+      "bn": "গাবতলী থেকে সাটুরিয়া বা গোলড়া নেমে ৪০–৬০ টাকায় অটোতে বালিয়াটি; আরিচা ঘাট বা উথলী থেকে ৩০–৫০ টাকায় তেওতা জমিদার বাড়ি।"
+    },
+    "dailyBudgetBdt": {
+      "budget": {
+        "min": 900,
+        "max": 1600
+      },
+      "mid": {
+        "min": 2000,
+        "max": 3800
+      },
+      "luxury": {
+        "min": 4500,
+        "max": 9000
+      }
+    },
+    "emergencyContacts": {
+      "touristPolice": "Manikganj Highway & Sadar Police: +8801320091800 / 999",
+      "districtHospital": "Manikganj 250-Bed District Hospital: +88027710355",
+      "fireService": "16163 / 999"
+    },
+    "foreignVisitorInfo": {
+      "permitRequired": false,
+      "atmAndCashNote": {
+        "en": "ATMs in Manikganj Sadar and Saturia; bring cash for Baliati tickets and buying Jhitka Hajari Gur directly from gachhis.",
+        "bn": "মানিকগঞ্জ সদর ও সাটুরিয়ায় এটিএম আছে; হাজারি গুড় কেনার জন্য নগদ টাকা সাথে রাখুন।"
+      },
+      "networkCoverage": {
+        "en": "Good 4G along Dhaka–Aricha highway and towns.",
+        "bn": "ঢাকা-আরিচা মহাসড়ক ও শহরে ভালো ৪জি নেটওয়ার্ক।"
+      },
+      "etiquetteAndSafety": {
+        "en": "Baliati Palace closes all day Sunday and Monday mornings.",
+        "bn": "বালিয়াটি জমিদার বাড়ি রবিবার পূর্ণ দিবস এবং সোমবার সকাল বন্ধ থাকে।"
+      },
+      "touristPoliceContact": "999"
+    },
+    "directoryTags": ["heritage", "food", "day-trip", "craft"]
   },
   "places": [
     {
-      "slug": "baliati-palace-manikganj",
+      "slug": "baliati-palace-saturia",
       "districtSlug": "manikganj",
       "name": {
-        "en": "Baliati Palace (Zamindar Bari)",
+        "en": "Baliati Palace (19th-Century Zamindar Estate)",
         "bn": "বালিয়াটি জমিদার বাড়ি"
       },
       "category": "heritage",
       "coordinates": {
-        "lat": 23.8617,
-        "lng": 90.0003
+        "lat": 23.9971,
+        "lng": 90.0439
+      },
+      "upazila": {
+        "en": "Saturia",
+        "bn": "সাটুরিয়া"
+      },
+      "address": {
+        "en": "Baliati Village, Saturia",
+        "bn": "বালিয়াটি, সাটুরিয়া"
+      },
+      "howToReachFromSadar": {
+        "en": "Bus to Golra/Saturia Zero Point, then 15-min CNG north to Baliati Gate (BDT 40).",
+        "bn": "সাটুরিয়া জিরো পয়েন্ট বা গোলড়া থেকে সিএনজিতে ১৫ মিনিট (৪০ টাকা)।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 150
       },
       "story": {
-        "en": "Grand 19th-century Corinthian-columned palace complex in Saturia with seven surviving buildings, lion gates, and a tranquil back pond.",
-        "bn": "সাটুরিয়ায় অবস্থিত উনিশ শতকের বিশাল করিন্থিয়ান স্তম্ভযুক্ত বালিয়াটি রাজপ্রাসাদ, সিংহদুয়ার ও দিঘি।"
+        "en": "Expansive seven-building Corinthian palace complex built by salt-baron Gobinda Ram Saha's family with iconic lion gateways and Rangmahal museum.",
+        "bn": "লবণ ব্যবসায়ী গোবিন্দ রাম সাহার পরিবারের নির্মিত সাতটি বিশাল অট্টালিকা, সিংহদুয়ার ও রংমহল জাদুঘর।"
+      },
+      "entryFeeBdt": {
+        "min": 30,
+        "max": 200
       },
       "openingHours": {
-        "en": "10:00–17:00 (Closed Sun)",
-        "bn": "সকাল ১০:০০–বিকাল ৫:০০ (রবিবার বন্ধ)"
+        "en": "09:00–17:00 (Closed Sunday & Mon morning)",
+        "bn": "সকাল ৯:০০–বিকাল ৫:০০ (রবিবার ও সোম সকাল বন্ধ)"
       },
       "bestMonths": [11, 12, 1, 2],
       "unescoFlag": false,
@@ -74,42 +164,254 @@
         {
           "url": "/images/photos/manikganj-hero.webp",
           "alt": {
-            "en": "Baliati Palace (Zamindar Bari)",
+            "en": "Baliati Palace (19th-Century Zamindar Estate)",
             "bn": "বালিয়াটি জমিদার বাড়ি"
           },
-          "credit": "Touhid.Sajib (Wikimedia Commons)",
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Baliati_Palace.jpg",
-          "width": 1280,
-          "height": 720
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "manikganj",
-        "baliati palace manikganj",
-        "baliati palace (zamindar bari)",
+        "baliati palace saturia",
+        "baliati palace (19th-century zamindar estate)",
         "বালিয়াটি জমিদার বাড়ি"
       ]
     },
     {
-      "slug": "teota-zamindar-bari-aricha",
+      "slug": "teota-zamindar-bari-shibalaya",
       "districtSlug": "manikganj",
       "name": {
-        "en": "Teota Zamindar Bari & Jamuna Ghat",
-        "bn": "তেওতা জমিদার বাড়ি ও আরিচা ঘাট"
+        "en": "Teota Zamindar Bari & Navaratna Math",
+        "bn": "তেওতা জমিদার বাড়ি ও নবরত্ন মঠ"
       },
       "category": "heritage",
       "coordinates": {
-        "lat": 23.8757,
-        "lng": 90.0143
+        "lat": 23.8342,
+        "lng": 89.7915
+      },
+      "upazila": {
+        "en": "Shibalaya",
+        "bn": "শিবালয়"
+      },
+      "address": {
+        "en": "Teota Village, Shibalaya",
+        "bn": "তেওতা, শিবালয়"
+      },
+      "howToReachFromSadar": {
+        "en": "Bus to Aricha Ghat / Uthali Mor, then 15-min auto-rickshaw north to Teota (BDT 40).",
+        "bn": "আরিচা ঘাট থেকে অটোতে উত্তরে ১৫ মিনিট (৪০ টাকা)।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 150
       },
       "story": {
-        "en": "Historic 18th-century estate in Shivalaya beside the mighty Jamuna, where Kazi Nazrul Islam met Pramila Devi.",
-        "bn": "যমুনার তীরে শিবালয়ের তেওতা জমিদার বাড়ি—যেখানে কবি নজরুল ও প্রমীলা দেবীর স্মৃতি জড়িয়ে আছে।"
+        "en": "18th-century estate overlooking the Jamuna floodplains where Kazi Nazrul Islam composed haunting lyrics near Pramila Devi's ancestral home.",
+        "bn": "যমুনা তীরে ১৮শ শতকের জমিদার প্রাসাদ ও নবরত্ন মঠ; প্রমীলা দেবী ও কবি নজরুলের স্মৃতিজড়িত।"
+      },
+      "entryFeeBdt": {
+        "min": 0,
+        "max": 0
       },
       "openingHours": {
-        "en": "08:00–17:00",
+        "en": "07:30–17:30 daily",
+        "bn": "সকাল ৭:৩০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/teota-zamindar-bari.webp",
+          "alt": {
+            "en": "Teota Zamindar Bari & Navaratna Math",
+            "bn": "তেওতা জমিদার বাড়ি ও নবরত্ন মঠ"
+          },
+          "credit": "আদিব এহসান (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Teota_zomidar_Bari,_Shivaloy,_manikganj_8.jpg",
+          "width": 1200,
+          "height": 900
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "manikganj",
+        "teota zamindar bari shibalaya",
+        "teota zamindar bari & navaratna math",
+        "তেওতা জমিদার বাড়ি ও নবরত্ন মঠ"
+      ]
+    },
+    {
+      "slug": "aricha-paturia-jamuna-ghat",
+      "districtSlug": "manikganj",
+      "name": {
+        "en": "Aricha Old River Terminal & Jamuna Confluence",
+        "bn": "আরিচা ঘাট ও যমুনা-পদ্মা মোহনা"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 23.7709,
+        "lng": 89.7764
+      },
+      "upazila": {
+        "en": "Shibalaya",
+        "bn": "শিবালয়"
+      },
+      "address": {
+        "en": "Aricha Ferry Ghat, Shibalaya",
+        "bn": "আরিচা ঘাট, শিবালয়"
+      },
+      "howToReachFromSadar": {
+        "en": "Direct Gabtoli–Aricha bus takes ~2 hours directly to the riverfront.",
+        "bn": "গাবতলী থেকে সরাসরি আরিচা ঘাটগামী বাসে ২ ঘণ্টা।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 150
+      },
+      "story": {
+        "en": "Iconic pre-bridge river gateway where country ferries cross the golden twilight confluence of the Jamuna and Padma.",
+        "bn": "যমুনা ও পদ্মার বিশাল মিলনস্থলে অবস্থিত ঐতিহাসিক নদীবন্দর ও সূর্যাস্ত দেখার স্থান।"
+      },
+      "entryFeeBdt": {
+        "min": 0,
+        "max": 0
+      },
+      "openingHours": {
+        "en": "Open all day",
+        "bn": "সারা দিন খোলা"
+      },
+      "bestMonths": [11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/manikganj-hero.webp",
+          "alt": {
+            "en": "Aricha Old River Terminal & Jamuna Confluence",
+            "bn": "আরিচা ঘাট ও যমুনা-পদ্মা মোহনা"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "manikganj",
+        "aricha paturia jamuna ghat",
+        "aricha old river terminal & jamuna confluence",
+        "আরিচা ঘাট ও যমুনা-পদ্মা মোহনা"
+      ]
+    },
+    {
+      "slug": "jhitka-hazari-gur-villages",
+      "districtSlug": "manikganj",
+      "name": {
+        "en": "Jhitka Date-Palm Orchards (Hajari Gur Heart)",
+        "bn": "ঝিটকা খেজুর বাগান (হাজারি গুড় পল্লী)"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 23.7641,
+        "lng": 89.9412
+      },
+      "upazila": {
+        "en": "Harirampur",
+        "bn": "হরিরামপুর"
+      },
+      "address": {
+        "en": "Jhitka Bazaar, Harirampur",
+        "bn": "ঝিটকা, হরিরামপুর"
+      },
+      "howToReachFromSadar": {
+        "en": "Bus or CNG southwest from Manikganj Bus Stand to Jhitka Bazaar (40 min, BDT 60).",
+        "bn": "মানিকগঞ্জ বাসস্ট্যান্ড থেকে ঝিটকা বাজারে ৪০ মিনিট (৬০ টাকা)।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 150
+      },
+      "story": {
+        "en": "Morning mist over date-palm groves where gachhi artisans tap fresh juice and craft GI-certified snowy Hajari Gur each winter.",
+        "bn": "শীতের ভোরে গাছিরা খেজুরের রস নামিয়ে ঐতিহ্যবাহী সাদা হাজারি গুড় তৈরি করেন।"
+      },
+      "entryFeeBdt": {
+        "min": 0,
+        "max": 0
+      },
+      "openingHours": {
+        "en": "06:00–17:00 (Peak Nov–Feb)",
+        "bn": "সকাল ৬:০০–বিকাল ৫:০০ (নভেম্বর–ফেব্রুয়ারি)"
+      },
+      "bestMonths": [11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/teota-zamindar-bari.webp",
+          "alt": {
+            "en": "Jhitka Date-Palm Orchards (Hajari Gur Heart)",
+            "bn": "ঝিটকা খেজুর বাগান (হাজারি গুড় পল্লী)"
+          },
+          "credit": "আদিব এহসান (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Teota_zomidar_Bari,_Shivaloy,_manikganj_8.jpg",
+          "width": 1200,
+          "height": 900
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "manikganj",
+        "jhitka hazari gur villages",
+        "jhitka date-palm orchards (hajari gur heart)",
+        "ঝিটকা খেজুর বাগান (হাজারি গুড় পল্লী)"
+      ]
+    },
+    {
+      "slug": "betila-zamindar-palace",
+      "districtSlug": "manikganj",
+      "name": {
+        "en": "Betila Zamindar Bari & Heritage Pond",
+        "bn": "বেতিলা জমিদার বাড়ি"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 23.8165,
+        "lng": 90.0688
+      },
+      "upazila": {
+        "en": "Manikganj Sadar",
+        "bn": "মানিকগঞ্জ সদর"
+      },
+      "address": {
+        "en": "Betila Village, Sadar",
+        "bn": "বেতিলা, মানিকগঞ্জ সদর"
+      },
+      "howToReachFromSadar": {
+        "en": "15-min auto-rickshaw southeast of Sadar Bazaar along Kaliganga river bank.",
+        "bn": "মানিকগঞ্জ সদর থেকে ১৫ মিনিটে বেতিলা।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 150
+      },
+      "story": {
+        "en": "Quiet riverside merchant mansion built by Satya Babu along the Kaliganga River before serving briefly as an educational complex.",
+        "bn": "কালীগঙ্গা নদীর তীরে অবস্থিত শান্ত ও ছায়াঘেরা বেতিলা জমিদার বাড়ি।"
+      },
+      "entryFeeBdt": {
+        "min": 0,
+        "max": 0
+      },
+      "openingHours": {
+        "en": "08:00–17:00 daily",
         "bn": "সকাল ৮:০০–বিকাল ৫:০০"
       },
       "bestMonths": [11, 12, 1, 2],
@@ -118,117 +420,169 @@
         {
           "url": "/images/photos/manikganj-hero.webp",
           "alt": {
-            "en": "Teota Zamindar Bari & Jamuna Ghat",
-            "bn": "তেওতা জমিদার বাড়ি ও আরিচা ঘাট"
+            "en": "Betila Zamindar Bari & Heritage Pond",
+            "bn": "বেতিলা জমিদার বাড়ি"
           },
-          "credit": "Touhid.Sajib (Wikimedia Commons)",
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Baliati_Palace.jpg",
-          "width": 1280,
-          "height": 720
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "manikganj",
-        "teota zamindar bari aricha",
-        "teota zamindar bari & jamuna ghat",
-        "তেওতা জমিদার বাড়ি ও আরিচা ঘাট"
+        "betila zamindar palace",
+        "betila zamindar bari & heritage pond",
+        "বেতিলা জমিদার বাড়ি"
       ]
     }
   ],
   "foods": [
     {
-      "slug": "manikganj-hazariguri-patali",
+      "slug": "jhitka-gi-hazari-gur",
       "districtSlug": "manikganj",
       "name": {
-        "en": "Jhitka Hazari Gur (White Date Jaggery)",
-        "bn": "ঝিটকার হাজারি গুড়"
+        "en": "GI Jhitka White Hajari Gur & Khejur Rosh",
+        "bn": "ঝিটকার জিআই সাদা হাজারি গুড়"
       },
       "description": {
-        "en": "Rare snow-white, melt-in-the-mouth Hazari jaggery crafted exclusively in Jhitka, Harirampur.",
-        "bn": "হরিরামপুরের ঝিটকার বিশ্বখ্যাত সাদা ও সুগন্ধি হাজারি খেজুর গুড়।"
+        "en": "200-year-old heirloom snow-white date-palm jaggery from Harirampur that crumbles softly and carries unmatched floral aroma.",
+        "bn": "দুইশ বছরের পুরনো ঐতিহ্যবাহী হরিরামপুরের সাদা হাজারি গুড়, যা হাতে চাপলেই মিহি গুঁড়ো হয়ে গলে যায়।"
       },
       "priceRangeBdt": {
-        "min": 450,
-        "max": 1200
+        "min": 1000,
+        "max": 2000
+      },
+      "seasonality": {
+        "en": "Nov–Feb Winter Harvest",
+        "bn": "নভেম্বর–ফেব্রুয়ারি"
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Manikganj Heritage Kitchen",
-            "bn": "মানিকগঞ্জ ঐতিহ্যবাহী খাবার"
+            "en": "Jhitka Traditional Gachhi Courtyard Stalls",
+            "bn": "ঝিটকা বাজার ও গাছিদের বাড়ি"
           },
           "area": {
-            "en": "Jhitka Bazaar & Manikganj Bus Stand",
-            "bn": "ঝিটকা বাজার ও মানিকগঞ্জ"
+            "en": "Jhitka, Harirampur",
+            "bn": "ঝিটকা, হরিরামপুর"
           }
         }
       ],
       "media": {
         "url": "/images/photos/naogaon-pera-sondesh.webp",
         "alt": {
-          "en": "Jhitka Hazari Gur (White Date Jaggery)",
-          "bn": "ঝিটকার হাজারি গুড়"
+          "en": "GI Jhitka White Hajari Gur & Khejur Rosh",
+          "bn": "ঝিটকার জিআই সাদা হাজারি গুড়"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "manikganj",
-        "manikganj hazariguri patali",
-        "jhitka hazari gur (white date jaggery)",
-        "ঝিটকার হাজারি গুড়"
+        "jhitka gi hazari gur",
+        "gi jhitka white hajari gur & khejur rosh",
+        "ঝিটকার জিআই সাদা হাজারি গুড়"
       ]
     },
     {
-      "slug": "manikganj-signature-specialty",
+      "slug": "manikganj-jamuna-fish-bhat",
       "districtSlug": "manikganj",
       "name": {
-        "en": "Shahi Bakarkhani & Afternoon Tea",
-        "bn": "ঐতিহ্যবাহী বাকরখানি ও মালাই চা"
+        "en": "Aricha Ghat Fresh Padma–Jamuna Fish Platter",
+        "bn": "আরিচা ঘাটের পদ্মা-যমুনার তাজা মাছ-ভাত"
       },
       "description": {
-        "en": "Crisp, flaky tandoor-baked flatbread served warm with creamy cardamom tea in local bazaars.",
-        "bn": "তন্দুরে সেঁকা মচমচে বাকরখানি ও ঘন এলাচ-দুধের মালাই চা।"
+        "en": "Steaming rice with fresh ayre, boal, pangas, and hilsa curries cooked riverside at Aricha terminal.",
+        "bn": "আরিচা ঘাটের তাজা আইড়, বোয়াল ও ইলিশ মাছ ভাজা ও গরম ভাত।"
       },
       "priceRangeBdt": {
-        "min": 40,
-        "max": 140
+        "min": 220,
+        "max": 520
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Manikganj Central Bazaar & Heritage Hotels",
-            "bn": "মানিকগঞ্জ কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+            "en": "Aricha Ghat Riverside Hotels",
+            "bn": "আরিচা ঘাটের হোটেলসমূহ"
           },
           "area": {
-            "en": "Manikganj Sadar",
-            "bn": "মানিকগঞ্জ সদর"
+            "en": "Aricha Ghat",
+            "bn": "আরিচা ঘাট"
           }
         }
       ],
       "media": {
-        "url": "/images/photos/bakarkhani.webp",
+        "url": "/images/photos/bangladesh-hilsa-ilish.webp",
         "alt": {
-          "en": "Shahi Bakarkhani & Afternoon Tea",
-          "bn": "ঐতিহ্যবাহী বাকরখানি ও মালাই চা"
+          "en": "Aricha Ghat Fresh Padma–Jamuna Fish Platter",
+          "bn": "আরিচা ঘাটের পদ্মা-যমুনার তাজা মাছ-ভাত"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-26",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "manikganj",
-        "shahi bakarkhani & afternoon tea",
-        "ঐতিহ্যবাহী বাকরখানি ও মালাই চা"
+        "manikganj jamuna fish bhat",
+        "aricha ghat fresh padma–jamuna fish platter",
+        "আরিচা ঘাটের পদ্মা-যমুনার তাজা মাছ-ভাত"
+      ]
+    },
+    {
+      "slug": "saturia-chhana-sweets",
+      "districtSlug": "manikganj",
+      "name": {
+        "en": "Manikganj Sandesh, Kalojam & Patali Pitha",
+        "bn": "মানিকগঞ্জের সন্দেশ, কালোজাম ও পিঠা"
+      },
+      "description": {
+        "en": "Dense milk sandesh and date-jaggery pithas paired with evening sweet tea along Shaheed Rafiq Sarak.",
+        "bn": "শহীদ রফিক সড়কের বিখ্যাত খাঁটি ছানার সন্দেশ ও শীতের গুড়-পিঠা।"
+      },
+      "priceRangeBdt": {
+        "min": 120,
+        "max": 350
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Manikganj Mistanno Shops",
+            "bn": "মানিকগঞ্জ বাজার মিষ্টান্ন"
+          },
+          "area": {
+            "en": "Bus Stand & Town Bazar",
+            "bn": "বাসস্ট্যান্ড, সদর"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/coconut-pitha-bagerhat.webp",
+        "alt": {
+          "en": "Manikganj Sandesh, Kalojam & Patali Pitha",
+          "bn": "মানিকগঞ্জের সন্দেশ, কালোজাম ও পিঠা"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "manikganj",
+        "saturia chhana sweets",
+        "manikganj sandesh, kalojam & patali pitha",
+        "মানিকগঞ্জের সন্দেশ, কালোজাম ও পিঠা"
       ]
     }
   ],
@@ -242,17 +596,44 @@
       "easiestBadge": true,
       "totalDistanceKm": 62,
       "totalDurationMin": {
-        "min": 94,
-        "max": 126
+        "min": 80,
+        "max": 120
       },
       "totalFareBdt": {
-        "min": 130,
-        "max": 220
+        "min": 90,
+        "max": 180
       },
-      "tips": {
-        "en": "Frequent buses from Gabtoli reach Manikganj and Saturia in under 2 hours.",
-        "bn": "গাবতলী থেকে ২ ঘণ্টার কম সময়ে মানিকগঞ্জ ও সাটুরিয়া পৌঁছানো যায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Selfi / Shubho Jatra / Padma Line",
+            "bn": "সেলফি / শুভযাত্রা / পদ্মা লাইন"
+          },
+          "fareBdt": {
+            "min": 90,
+            "max": 150
+          }
+        },
+        {
+          "className": {
+            "en": "BRTC AC Aricha Shuttle",
+            "bn": "বিআরটিসি এসি আরিচা"
+          },
+          "fareBdt": {
+            "min": 130,
+            "max": 180
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "05:30–22:00 every 10 minutes",
+        "bn": "ভোর ৫:৩০–রাত ১০:০০ (প্রতি ১০ মিনিটে)"
       },
+      "localLastMile": {
+        "en": "Alight at Golra/Saturia for Baliati Palace or Uthali/Aricha for Teota.",
+        "bn": "বালিয়াটির জন্য গোলড়া/সাটুরিয়া এবং তেওতার জন্য উথলী/আরিচা নামুন।"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "bus",
@@ -261,208 +642,529 @@
             "bn": "গাবতলী বাস টার্মিনাল, ঢাকা"
           },
           "toHub": {
-            "en": "Manikganj Sadar",
-            "bn": "মানিকগঞ্জ সদর"
+            "en": "Saturia / Manikganj / Aricha",
+            "bn": "সাটুরিয়া / মানিকগঞ্জ / আরিচা"
           },
-          "operators": [],
+          "operators": ["Selfi Paribahan", "Shubho Jatra", "Padma Line", "BRTC"],
           "durationMin": {
-            "min": 94,
-            "max": 126
+            "min": 80,
+            "max": 120
           },
           "fareBdt": {
-            "min": 130,
-            "max": 220
-          },
-          "note": {
-            "en": "Frequent buses from Gabtoli reach Manikganj and Saturia in under 2 hours.",
-            "bn": "গাবতলী থেকে ২ ঘণ্টার কম সময়ে মানিকগঞ্জ ও সাটুরিয়া পৌঁছানো যায়।"
+            "min": 90,
+            "max": 180
           }
         }
       ],
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["manikganj", "dhaka", "bus", "dhaka to manikganj"]
     },
     {
-      "id": "dhaka-manikganj-train-alt",
+      "id": "dhaka-manikganj-aricha-express",
       "districtSlug": "manikganj",
       "origin": "dhaka",
-      "summaryMode": "train",
+      "summaryMode": "bus",
       "easiestBadge": false,
       "totalDistanceKm": 62,
       "totalDurationMin": {
-        "min": 68,
-        "max": 90
+        "min": 110,
+        "max": 155
       },
       "totalFareBdt": {
         "min": 120,
-        "max": 350
+        "max": 200
       },
-      "tips": {
-        "en": "Intercity rail services connect Kamalapur/Airport stations toward the Manikganj corridor; verify seat availability on eticket.railway.gov.bd.",
-        "bn": "কমলাপুর ও বিমানবন্দর স্টেশন থেকে এই রুটে আন্তঃনগর ট্রেন চলাচল করে; ভ্রমণের আগে বাংলাদেশ রেলওয়ে ই-টিকিটে আসন যাচাই করুন।"
-      },
-      "legs": [
+      "fareClasses": [
         {
-          "mode": "train",
-          "fromHub": {
-            "en": "Kamalapur Railway Station, Dhaka",
-            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
-          },
-          "toHub": {
-            "en": "Manikganj Railway Corridor",
-            "bn": "মানিকগঞ্জ রেলওয়ে করিডোর"
-          },
-          "operators": [],
-          "durationMin": {
-            "min": 68,
-            "max": 90
+          "className": {
+            "en": "Aricha–Paturia Direct Coach",
+            "bn": "আরিচা-পাটুরিয়া ডাইরেক্ট কোচ"
           },
           "fareBdt": {
             "min": 120,
-            "max": 350
-          },
-          "note": {
-            "en": "Comfortable rail option; take a local CNG from the nearest junction station if required.",
-            "bn": "আরামদায়ক রেল রুট; প্রয়োজনে নিকটবর্তী জংশন স্টেশন থেকে সিএনজিতে সদরে যাওয়া যায়।"
+            "max": 200
           }
         }
       ],
-      "lastVerified": "2026-12-26",
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["manikganj", "dhaka", "train", "dhaka to manikganj"]
+      "departureWindow": {
+        "en": "06:00–21:30 direct Paturia services",
+        "bn": "দিনভর পাটুরিয়া-আরিচাগামী বাস"
+      },
+      "localLastMile": {
+        "en": "Connects direct to Shibalaya, Teota, and Jamuna riverbank ghats.",
+        "bn": "সরাসরি শিবালয় ও তেওতা রুটে সংযুক্ত।"
+      },
+      "bookingLinks": [],
+      "legs": [
+        {
+          "mode": "bus",
+          "fromHub": {
+            "en": "Gulistan / Gabtoli, Dhaka",
+            "bn": "গুলিস্তান / গাবতলী"
+          },
+          "toHub": {
+            "en": "Shibalaya / Aricha Terminal",
+            "bn": "শিবালয় / আরিচা"
+          },
+          "operators": ["Villages Line", "Souhardya Express", "Nilaachol"],
+          "durationMin": {
+            "min": 110,
+            "max": 155
+          },
+          "fareBdt": {
+            "min": 120,
+            "max": 200
+          }
+        }
+      ],
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["manikganj", "dhaka", "bus", "dhaka to manikganj"]
     }
   ],
   "stays": [
     {
-      "id": "stay-manikganj-primary",
+      "id": "stay-mkg-riviera",
       "districtSlug": "manikganj",
       "name": {
-        "en": "Resort Riviera / Manikganj Town Hotels",
-        "bn": "রিসোর্ট রিভিয়েরা / মানিকগঞ্জ"
+        "en": "Resort Riviera / Manikganj Eco",
+        "bn": "রিসোর্ট রিভিয়েরা"
       },
       "tier": "mid",
       "area": {
-        "en": "Saturia & Manikganj Sadar",
-        "bn": "সাটুরিয়া ও মানিকগঞ্জ সদর"
+        "en": "Saturia / Golra",
+        "bn": "সাটুরিয়া / গোলড়া"
       },
+      "address": {
+        "en": "Dhaka-Aricha Highway, Saturia",
+        "bn": "সাটুরিয়া, মানিকগঞ্জ"
+      },
+      "amenities": ["pool", "garden", "wifi"],
       "priceBandBdt": {
-        "min": 1500,
-        "max": 4500
+        "min": 3200,
+        "max": 7500
       },
       "isSponsored": false,
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["manikganj", "resort riviera / manikganj town hotels"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["manikganj", "resort riviera / manikganj eco", "রিসোর্ট রিভিয়েরা"]
+    },
+    {
+      "id": "stay-mkg-sadar-hotel",
+      "districtSlug": "manikganj",
+      "name": {
+        "en": "Hotel Nabab / Manikganj Circuit Road",
+        "bn": "হোটেল নবাব, মানিকগঞ্জ"
+      },
+      "tier": "budget",
+      "area": {
+        "en": "Manikganj Bus Stand",
+        "bn": "মানিকগঞ্জ বাসস্ট্যান্ড"
+      },
+      "address": {
+        "en": "Shahid Rafiq Sarak, Sadar",
+        "bn": "শহীদ রফিক সড়ক, সদর"
+      },
+      "amenities": ["wifi", "ac"],
+      "priceBandBdt": {
+        "min": 1000,
+        "max": 2400
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["manikganj", "hotel nabab / manikganj circuit road", "হোটেল নবাব, মানিকগঞ্জ"]
+    },
+    {
+      "id": "stay-mkg-aricha-rest",
+      "districtSlug": "manikganj",
+      "name": {
+        "en": "Shibalaya / Aricha Zilla Guest House",
+        "bn": "আরিচা গেস্ট হাউস"
+      },
+      "tier": "budget",
+      "area": {
+        "en": "Shibalaya",
+        "bn": "শিবালয়"
+      },
+      "address": {
+        "en": "Aricha Ghat Approach",
+        "bn": "আরিচা ঘাট"
+      },
+      "amenities": ["fan", "ac-option"],
+      "priceBandBdt": {
+        "min": 900,
+        "max": 2000
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["manikganj", "shibalaya / aricha zilla guest house", "আরিচা গেস্ট হাউস"]
     }
   ],
   "traditions": [
     {
-      "slug": "manikganj-living-tradition",
+      "slug": "jhitka-hazari-gur-craft",
       "districtSlug": "manikganj",
       "name": {
-        "en": "Hazari Gur Craft & Baul Akhra",
-        "bn": "হাজারি গুড় শিল্প ও বাউল আখড়া"
+        "en": "200-Year GI Hajari Gur Tradition",
+        "bn": "ঝিটকার শতবর্ষী হাজারি গুড় শিল্প"
       },
       "description": {
-        "en": "Generational jaggery artisans in Jhitka preserve a secret winter boiling technique passed down for centuries.",
-        "bn": "ঝিটকার গাছিদের বংশপরম্পরায় সংরক্ষিত হাজারি গুড় তৈরির ঐতিহ্য।"
+        "en": "Strictly guarded pre-dawn boiling and wood-mallet whipping method turning winter date juice snow white.",
+        "bn": "ভোররাতে খেজুরের রস জ্বাল দিয়ে সাদা হাজারি গুড় তৈরির বংশপরম্পরার কৌশল।"
       },
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["manikganj", "hazari gur craft & baul akhra", "হাজারি গুড় শিল্প ও বাউল আখড়া"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "manikganj",
+        "200-year gi hajari gur tradition",
+        "ঝিটকার শতবর্ষী হাজারি গুড় শিল্প"
+      ]
+    },
+    {
+      "slug": "manikganj-baul-akhra",
+      "districtSlug": "manikganj",
+      "name": {
+        "en": "Kaliganga & Aricha Baul Tradition",
+        "bn": "কালীগঙ্গা ও আরিচার বাউল আসর"
+      },
+      "description": {
+        "en": "Winter mystic Baul music gatherings and boatmen fairs across Shibalaya and Harirampur.",
+        "bn": "শীতে বাউল সাধনা ও গ্রামীণ লোকজ গানের আসর।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "manikganj",
+        "kaliganga & aricha baul tradition",
+        "কালীগঙ্গা ও আরিচার বাউল আসর"
+      ]
     }
   ],
   "stories": [
     {
-      "slug": "manikganj-short-history",
+      "slug": "baliati-saha-merchants",
       "districtSlug": "manikganj",
       "title": {
-        "en": "Baliati Merchant Princes & Nazrul's Teota",
-        "bn": "বালিয়াটির বণিক জমিদার ও নজরুলের তেওতা"
+        "en": "Baliati Salt Merchants & Neoclassical Grandeur",
+        "bn": "বালিয়াটির লবণ বণিক ও প্রাসাদ ইতিহাস"
       },
       "summary": {
-        "en": "Salt merchants who built one of Bengal's grandest neoclassical palaces.",
-        "bn": "লবণ ব্যবসায়ী জমিদারদের প্রাসাদ ও নজরুলের স্মৃতি।"
+        "en": "How 19th-century salt trader Gobinda Ram Saha shaped Manikganj architecture.",
+        "bn": "উনিশ শতকের বণিক পরিবারের প্রাসাদ নির্মাণের গল্প।"
       },
       "body": {
-        "en": "Founded by wealthy salt merchant Gobinda Ram Saha, Baliati Palace stands as an architectural landmark of 19th-century Bengal, while Teota preserves poet Nazrul's personal history.",
-        "bn": "উনিশ শতকের বণিক জমিদার গোবিন্দ রাম সাহার নির্মিত বালিয়াটি প্রাসাদ ও তেওতা মানিকগঞ্জের সমৃদ্ধ অতীতের প্রতীক।"
+        "en": "Growing rich on salt and rice trade in the late 18th century, Gobinda Ram Saha's descendants erected Baliati's Corinthian colonnades—today one of Bangladesh's best-kept zamindar estates.",
+        "bn": "গোবিন্দ রাম সাহার উত্তরসূরিরা করিন্থিয়ান স্তম্ভযুক্ত সাতটি ভবনের বালিয়াটি প্রাসাদ নির্মাণ করেন, যা আজ ঐতিহ্যবাহী জাদুঘর।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "manikganj",
-        "manikganj history",
-        "baliati merchant princes & nazrul's teota",
-        "বালিয়াটির বণিক জমিদার ও নজরুলের তেওতা"
+        "history",
+        "baliati salt merchants & neoclassical grandeur",
+        "বালিয়াটির লবণ বণিক ও প্রাসাদ ইতিহাস"
+      ]
+    },
+    {
+      "slug": "nazrul-pramila-teota",
+      "districtSlug": "manikganj",
+      "title": {
+        "en": "Rebel Poet Kazi Nazrul Islam at Teota",
+        "bn": "তেওতায় বিদ্রোহী কবি কাজী নজরুল ইসলাম"
+      },
+      "summary": {
+        "en": "Jamuna river breezes that inspired Nazrul's love and lyricism.",
+        "bn": "প্রমীলা দেবীর পৈতৃক গ্রাম ও নজরুলের স্মৃতি।"
+      },
+      "body": {
+        "en": "Kazi Nazrul Islam visited Teota frequently in the 1920s, drawing romantic inspiration beside the estate pond and Jamuna riverbanks near his wife Pramila Devi's ancestral home.",
+        "bn": "১৯২০-এর দশকে নজরুল বারবার তেওতায় এসেছিলেন এবং এখানে বসে বেশ কিছু কালজয়ী গান রচনা করেছিলেন।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "manikganj",
+        "history",
+        "rebel poet kazi nazrul islam at teota",
+        "তেওতায় বিদ্রোহী কবি কাজী নজরুল ইসলাম"
       ]
     }
   ],
   "events": [
     {
-      "slug": "manikganj-annual-festival",
+      "slug": "jhitka-gur-fair",
       "districtSlug": "manikganj",
       "name": {
-        "en": "Manikganj Baishakhi & Winter Folk Fair",
-        "bn": "মানিকগঞ্জ বৈশাখী ও শীতকালীন লোকমেলা"
+        "en": "Jhitka Winter Hajari Gur & Khejur Rosh Festival",
+        "bn": "ঝিটকা শীতকালীন খেজুর রস ও হাজারি গুড় উৎসব"
       },
       "description": {
-        "en": "Seasonal cultural fair in Manikganj featuring local artisans, pitha stalls, folk music, and riverside gatherings.",
-        "bn": "মানিকগঞ্জ জেলার ঐতিহ্যবাহী হস্তশিল্প, পিঠা উৎসব ও লোকসংগীতের বার্ষিক মেলা।"
+        "en": "December–January dawn tasting of raw date juice and handcrafted white Hajari jaggery.",
+        "bn": "ডিসেম্বর–জানুয়ারিতে ঝিটকায় টাটকা রস ও হাজারি গুড় উৎসব।"
       },
-      "months": [4, 11, 12],
+      "months": [12, 1],
       "banglaCalendarNote": {
-        "en": "1st Boishakh & Agrahayan",
-        "bn": "১লা বৈশাখ ও অগ্রহায়ণ"
+        "en": "Poush–Magh",
+        "bn": "পৌষ–মাঘ"
       },
       "location": {
-        "en": "Manikganj Sadar Town",
-        "bn": "মানিকগঞ্জ সদর"
+        "en": "Jhitka & Baliati",
+        "bn": "ঝিটকা ও বালিয়াটি"
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["manikganj", "festival", "mela", "manikganj"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "manikganj",
+        "festival",
+        "jhitka winter hajari gur & khejur rosh festival",
+        "ঝিটকা শীতকালীন খেজুর রস ও হাজারি গুড় উৎসব"
+      ]
     }
   ],
   "itineraries": [
     {
-      "slug": "manikganj-weekend-itinerary",
+      "slug": "manikganj-palace-jhitka-day",
       "districtSlug": "manikganj",
       "title": {
-        "en": "2-Day Manikganj Explorer Plan",
-        "bn": "মানিকগঞ্জ ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+        "en": "Full-Day Baliati, Teota & Aricha Heritage Circuit",
+        "bn": "এক দিনে বালিয়াটি, তেওতা ও আরিচা ঘাট ভ্রমণ"
       },
-      "durationDays": 2,
+      "durationDays": 1,
       "summary": {
-        "en": "A balanced two-day route from Dhaka covering Baliati Palace (Zamindar Bari), signature local dishes, and cultural landmarks.",
-        "bn": "ঢাকা থেকে যাতায়াতসহ বালিয়াটি জমিদার বাড়ি, স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+        "en": "Explore Baliati's Corinthian wings at opening, savor Jamuna fish at Aricha, and visit Nazrul's Teota before dusk.",
+        "bn": "সকালে বালিয়াটি প্রাসাদ, দুপুরে আরিচা ঘাটে মাছ-ভাত এবং বিকালে তেওতা জমিদার বাড়ি দর্শন।"
       },
       "days": [
         {
           "dayNumber": 1,
           "title": {
-            "en": "Arrival & Baliati Palace (Zamindar Bari)",
-            "bn": "আগমন ও বালিয়াটি জমিদার বাড়ি"
+            "en": "Palaces, Rivers & Jaggery",
+            "bn": "প্রাসাদ, নদী ও গুড়"
           },
-          "placeSlugs": ["baliati-palace-manikganj"],
+          "placeSlugs": [
+            "baliati-palace-saturia",
+            "betila-zamindar-palace",
+            "aricha-paturia-jamuna-ghat",
+            "teota-zamindar-bari-shibalaya"
+          ],
           "summary": {
-            "en": "Arrive from Dhaka, check into your local stay, explore Baliati Palace (Zamindar Bari), and enjoy Jhitka Hazari Gur (White Date Jaggery) for dinner.",
-            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে বালিয়াটি জমিদার বাড়ি ঘুরে দেখুন এবং রাতে ঝিটকার হাজারি গুড় উপভোগ করুন।"
-          }
-        },
-        {
-          "dayNumber": 2,
-          "title": {
-            "en": "Teota Zamindar Bari & Jamuna Ghat & Return to Dhaka",
-            "bn": "তেওতা জমিদার বাড়ি ও আরিচা ঘাট ও ঢাকায় ফেরা"
-          },
-          "placeSlugs": ["teota-zamindar-bari-aricha"],
-          "summary": {
-            "en": "Morning visit to Teota Zamindar Bari & Jamuna Ghat, pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
-            "bn": "সকালে তেওতা জমিদার বাড়ি ও আরিচা ঘাট ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+            "en": "Complete western heritage loop from Gabtoli before evening return.",
+            "bn": "বালিয়াটি ও বেতিলা দেখে আরিচা-তেওতা ঘুরে সন্ধ্যায় ঢাকা ফেরা।"
           }
         }
       ],
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["manikganj", "itinerary", "2 day plan", "manikganj"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "manikganj",
+        "itinerary",
+        "full-day baliati, teota & aricha heritage circuit",
+        "এক দিনে বালিয়াটি, তেওতা ও আরিচা ঘাট ভ্রমণ"
+      ]
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest-mkg-aricha-hotel",
+      "districtSlug": "manikganj",
+      "name": {
+        "en": "Aricha Padma View Rice Hotel",
+        "bn": "আরিচা পদ্মা ভিউ ভাতের হোটেল"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Aricha Terminal",
+        "bn": "আরিচা ঘাট"
+      },
+      "address": {
+        "en": "Aricha Ferry Terminal Road, Shibalaya",
+        "bn": "আরিচা ফেরি ঘাট"
+      },
+      "signatureDishes": [
+        {
+          "en": "Fresh Padma Boal & Ilish",
+          "bn": "বোয়াল ও ইলিশ ভাজা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 220,
+        "max": 450
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["manikganj", "aricha padma view rice hotel", "আরিচা পদ্মা ভিউ ভাতের হোটেল"]
+    },
+    {
+      "id": "rest-mkg-nirala-town",
+      "districtSlug": "manikganj",
+      "name": {
+        "en": "Hotel Rajanigandha & Restaurant",
+        "bn": "হোটেল রজনীগন্ধা ও রেস্টুরেন্ট"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Manikganj Bus Stand",
+        "bn": "মানিকগঞ্জ বাসস্ট্যান্ড"
+      },
+      "address": {
+        "en": "Dhaka-Aricha Highway, Manikganj",
+        "bn": "ঢাকা-আরিচা মহাসড়ক"
+      },
+      "signatureDishes": [
+        {
+          "en": "Bengali Lunch Thali & Khichuri",
+          "bn": "বাঙালি থালি ও খিচুড়ি"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 200,
+        "max": 380
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["manikganj", "hotel rajanigandha & restaurant", "হোটেল রজনীগন্ধা ও রেস্টুরেন্ট"]
+    },
+    {
+      "id": "rest-mkg-saturia",
+      "districtSlug": "manikganj",
+      "name": {
+        "en": "Baliati Heritage Tea & Pitha Corner",
+        "bn": "বালিয়াটি গেট টি ও পিঠা কর্নার"
+      },
+      "type": "tea-cabin",
+      "area": {
+        "en": "Baliati Gate, Saturia",
+        "bn": "বালিয়াটি গেট, সাটুরিয়া"
+      },
+      "address": {
+        "en": "Opposite Baliati Palace Gate",
+        "bn": "বালিয়াটি প্রাসাদের সামনে"
+      },
+      "signatureDishes": [
+        {
+          "en": "Khejur Gur Tea & Bhapa Pitha",
+          "bn": "খেজুর গুড়ের চা ও ভাপা পিঠা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 50,
+        "max": 140
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "manikganj",
+        "baliati heritage tea & pitha corner",
+        "বালিয়াটি গেট টি ও পিঠা কর্নার"
+      ]
+    },
+    {
+      "id": "rest-mkg-mistanno",
+      "districtSlug": "manikganj",
+      "name": {
+        "en": "Gopal Ghosh Mistanno Bhandar",
+        "bn": "গোপাল ঘোষ মিষ্টান্ন ভাণ্ডার"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "Shahid Rafiq Sarak, Sadar",
+        "bn": "শহীদ রফিক সড়ক"
+      },
+      "address": {
+        "en": "Central Market, Manikganj Sadar",
+        "bn": "সদর বাজার, মানিকগঞ্জ"
+      },
+      "signatureDishes": [
+        {
+          "en": "Chhana Sandesh & Doi",
+          "bn": "ছানার সন্দেশ ও দই"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 100,
+        "max": 280
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["manikganj", "gopal ghosh mistanno bhandar", "গোপাল ঘোষ মিষ্টান্ন ভাণ্ডার"]
+    },
+    {
+      "id": "rest-mkg-jhitka",
+      "districtSlug": "manikganj",
+      "name": {
+        "en": "Jhitka Gachhi Haat Stalls",
+        "bn": "ঝিটকা বাজার গুড় ও মিষ্টান্ন"
+      },
+      "type": "local-bazaar",
+      "area": {
+        "en": "Jhitka, Harirampur",
+        "bn": "ঝিটকা, হরিরামপুর"
+      },
+      "address": {
+        "en": "Jhitka Main Bazaar Road",
+        "bn": "ঝিটকা বাজার"
+      },
+      "signatureDishes": [
+        {
+          "en": "Genuine Hajari Gur & Patali",
+          "bn": "খাঁটি হাজারি গুড় ও পাটালি"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 150,
+        "max": 500
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["manikganj", "jhitka gachhi haat stalls", "ঝিটকা বাজার গুড় ও মিষ্টান্ন"]
+    }
+  ],
+  "heritages": [
+    {
+      "slug": "baliati-palace-heritage",
+      "districtSlug": "manikganj",
+      "name": {
+        "en": "Baliati Zamindar Palace & Teota Navaratna",
+        "bn": "বালিয়াটি প্রাসাদ ও তেওতা নবরত্ন মঠ"
+      },
+      "heritageType": "architectural",
+      "summary": {
+        "en": "Monumental Corinthian estate and riverfront temple tower from 18th–19th century Bengal.",
+        "bn": "উনিশ শতকের প্রাসাদ স্থাপত্য ও তেওতা মঠ।"
+      },
+      "period": {
+        "en": "18th–19th Century",
+        "bn": "১৮শ–১৯শ শতাব্দী"
+      },
+      "unescoFlag": false,
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "manikganj",
+        "baliati zamindar palace & teota navaratna",
+        "বালিয়াটি প্রাসাদ ও তেওতা নবরত্ন মঠ"
+      ]
     }
   ]
 }

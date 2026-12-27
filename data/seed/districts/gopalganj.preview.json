@@ -33,8 +33,8 @@
     "heroMedia": {
       "url": "/images/photos/gopalganj-hero.webp",
       "alt": {
-        "en": "Editorial vector vista representing Gopalganj district in dhaka division",
-        "bn": "ঢাকা বিভাগের গোপালগঞ্জ জেলার দৃশ্যপট"
+        "en": "Scenic landmark and cultural heritage of Gopalganj District",
+        "bn": "গোপালগঞ্জ জেলার ঐতিহাসিক ও প্রাকৃতিক দৃশ্যপট"
       },
       "credit": "Maharun Nesa Bristy (Wikimedia Commons)",
       "license": "cc-by-sa",
@@ -44,12 +44,82 @@
     },
     "bestMonths": [11, 12, 1, 2],
     "nearbyDistrictSlugs": ["faridpur", "madaripur", "bagerhat", "narail"],
-    "updatedAt": "2026-12-15",
-    "searchAliases": ["gopalganj", "গোপালগঞ্জ", "tungipara", "kotalipara"]
+    "updatedAt": "2026-12-27",
+    "searchAliases": ["gopalganj", "গোপালগঞ্জ", "tungipara", "kotalipara"],
+    "introStory": {
+      "en": "Bordered by the serene Baigar and Madhumati rivers, Gopalganj pairs the quiet riverfront complex of Tungipara with Orakandi Thakur Bari—sacred heartland of the Matua faith—19th-century European-style Ulpur Zamindar mansions, lotus-filled Barni Baor, and ancient Kotalipara earthen forts.",
+      "bn": "মধুমতী ও বাইগার নদীর কোলে অবস্থিত গোপালগঞ্জে রয়েছে টুঙ্গিপাড়া ঐতিহ্য কমপ্লেক্স, মতুয়া মহাতীর্থ ওড়াকান্দি শ্রীধাম, উনিশ শতকের উলপুর জমিদার বাড়ি, শাপলা-পদ্মে ভরা বর্ণি বাঁওড় ও প্রাচীন কোটালীপাড়া দুর্গ।"
+    },
+    "climateSummary": {
+      "en": "November–February offers cool boating on Barni Baor and heritage walks at Ulpur; March–April brings the vibrant Baruni Snan Mela at Orakandi.",
+      "bn": "শীতকাল বর্ণি বাঁওড় ও উলপুর ভ্রমণের সেরা সময়; চৈত্রে ওড়াকান্দির ঐতিহাসিক বারুণী মেলা বসে।"
+    },
+    "upazilas": [
+      {
+        "en": "Gopalganj Sadar (Ulpur)",
+        "bn": "গোপালগঞ্জ সদর (উলপুর)"
+      },
+      {
+        "en": "Tungipara",
+        "bn": "টুঙ্গিপাড়া"
+      },
+      {
+        "en": "Kashiani (Orakandi)",
+        "bn": "কাশিয়ানী (ওড়াকান্দি)"
+      },
+      {
+        "en": "Kotalipara",
+        "bn": "কোটালীপাড়া"
+      },
+      {
+        "en": "Muksudpur",
+        "bn": "মুকসুদপুর"
+      }
+    ],
+    "localTransportGuide": {
+      "en": "From Gopalganj Police Lines / Bedgram Stand, CNGs run south to Tungipara in 30 min (BDT 40), north to Ulpur Zamindar Bari in 20 min (BDT 35), and to Barni Baor / Orakandi via Kashiani (BDT 60).",
+      "bn": "পুলিশ লাইনস বা বেদগ্রাম থেকে টুঙ্গিপাড়া সিএনজি ৪০ টাকা, উলপুর ৩৫ টাকা এবং ওড়াকান্দি/বর্ণি বাঁওড় ৫০–৬০ টাকা।"
+    },
+    "dailyBudgetBdt": {
+      "budget": {
+        "min": 1100,
+        "max": 1900
+      },
+      "mid": {
+        "min": 2400,
+        "max": 4500
+      },
+      "luxury": {
+        "min": 5000,
+        "max": 10000
+      }
+    },
+    "emergencyContacts": {
+      "touristPolice": "Gopalganj Sadar & Tungipara Police: +8801320105000 / 999",
+      "districtHospital": "250-Bed Sheikh Sayera Khatun Medical College Hospital: +88026685511",
+      "fireService": "16163 / 999"
+    },
+    "foreignVisitorInfo": {
+      "permitRequired": false,
+      "atmAndCashNote": {
+        "en": "ATMs operate in Gopalganj Town & Tungipara; bring BDT cash for Orakandi and Kotalipara.",
+        "bn": "গোপালগঞ্জ শহর ও টুঙ্গিপাড়ায় এটিএম আছে; গ্রামীণ এলাকায় নগদ টাকা রাখুন।"
+      },
+      "networkCoverage": {
+        "en": "Strong 4G across Sadar, Tungipara, and Kashiani.",
+        "bn": "জেলাজুড়ে ভালো ৪জি নেটওয়ার্ক।"
+      },
+      "etiquetteAndSafety": {
+        "en": "Dress respectfully when visiting Orakandi Sri Dham temples and heritage sanctuaries.",
+        "bn": "ওড়াকান্দি শ্রীধাম মন্দিরে শালীন পোশাক পরিধান করুন।"
+      },
+      "touristPoliceContact": "999"
+    },
+    "directoryTags": ["heritage", "haor", "nature"]
   },
   "places": [
     {
-      "slug": "tungipara-memorial-complex",
+      "slug": "tungipara-complex-baigar",
       "districtSlug": "gopalganj",
       "name": {
         "en": "Tungipara Heritage Complex & Baigar River",
@@ -57,60 +127,164 @@
       },
       "category": "heritage",
       "coordinates": {
-        "lat": 23.0051,
-        "lng": 89.8266
+        "lat": 22.8993,
+        "lng": 89.8832
+      },
+      "upazila": {
+        "en": "Tungipara",
+        "bn": "টুঙ্গিপাড়া"
+      },
+      "address": {
+        "en": "Patgati / Tungipara, Gopalganj",
+        "bn": "টুঙ্গিপাড়া, গোপালগঞ্জ"
+      },
+      "howToReachFromSadar": {
+        "en": "30-min bus or CNG south from Gopalganj Bedgram Stand (BDT 40).",
+        "bn": "বেদগ্রাম বাসস্ট্যান্ড থেকে সিএনজিতে ৩০ মিনিট (৪০ টাকা)।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 150
       },
       "story": {
-        "en": "Peaceful riverside complex bordered by rain-trees and the slow-flowing Baigar River in Tungipara.",
-        "bn": "বাইগার নদীর তীরে ছায়াঘেরা সবুজ পরিবেশে অবস্থিত টুঙ্গিপাড়া ঐতিহ্য কমপ্লেক্স।"
+        "en": "Shaded riverside memorial grounds, library, museum, and tranquil walkways overlooking the gentle Baigar River.",
+        "bn": "বাইগার নদীর তীরে ছায়াঘেরা সবুজ উদ্যানে অবস্থিত জাদুঘর, গ্রন্থাগার ও স্মৃতিসৌধ।"
+      },
+      "entryFeeBdt": {
+        "min": 0,
+        "max": 0
       },
       "openingHours": {
-        "en": "09:00–17:00",
+        "en": "09:00–17:00 daily",
         "bn": "সকাল ৯:০০–বিকাল ৫:০০"
       },
       "bestMonths": [11, 12, 1, 2],
       "unescoFlag": false,
       "media": [
         {
-          "url": "/images/photos/gopalganj-hero.webp",
+          "url": "/images/photos/tungipara-complex.webp",
           "alt": {
             "en": "Tungipara Heritage Complex & Baigar River",
             "bn": "টুঙ্গিপাড়া কমপ্লেক্স ও বাইগার নদী"
           },
-          "credit": "Maharun Nesa Bristy (Wikimedia Commons)",
+          "credit": "Abdurraheem (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C.jpg",
-          "width": 1280,
-          "height": 720
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABeautiful_pond_in_Tungipara%2C_Gopalganj%2C_Bangladesh.jpg",
+          "width": 1200,
+          "height": 675
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "gopalganj",
-        "tungipara memorial complex",
+        "tungipara complex baigar",
         "tungipara heritage complex & baigar river",
         "টুঙ্গিপাড়া কমপ্লেক্স ও বাইগার নদী"
       ]
     },
     {
-      "slug": "orakamdi-thakurbari-kotalipara",
+      "slug": "ulpur-zamindar-bari-sadar",
       "districtSlug": "gopalganj",
       "name": {
-        "en": "Orakandi Sri Dham & Barni Baor",
-        "bn": "ওড়াকান্দি শ্রীধাম ও বর্ণি বাঁওড়"
+        "en": "Ulpur 19th-Century Zamindar Bari Cluster",
+        "bn": "উলপুর জমিদার বাড়ি"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 23.0642,
+        "lng": 89.8112
+      },
+      "upazila": {
+        "en": "Gopalganj Sadar (Ulpur)",
+        "bn": "গোপালগঞ্জ সদর (উলপুর)"
+      },
+      "address": {
+        "en": "Ulpur Village, Sadar",
+        "bn": "উলপুর, সদর"
+      },
+      "howToReachFromSadar": {
+        "en": "20-min auto-rickshaw north from Gopalganj town along Tekerhat road (BDT 35).",
+        "bn": "গোপালগঞ্জ শহর থেকে উত্তরে অটোতে ২০ মিনিট (৩৫ টাকা)।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 150
+      },
+      "story": {
+        "en": "Graceful cluster of neoclassical white brick zamindar mansions, ancestral temples, and serene ponds set in lush rural groves.",
+        "bn": "উনিশ শতকের ইউরোপীয় স্থাপত্যশৈলীর একাধিক প্রাসাদ, পুরনো মন্দির ও শান্ত দিঘি।"
+      },
+      "entryFeeBdt": {
+        "min": 0,
+        "max": 0
+      },
+      "openingHours": {
+        "en": "08:00–17:00 daily",
+        "bn": "সকাল ৮:০০–বিকাল ৫:০০"
+      },
+      "bestMonths": [11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/dhaka.webp",
+          "alt": {
+            "en": "Ulpur 19th-Century Zamindar Bari Cluster",
+            "bn": "উলপুর জমিদার বাড়ি"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "gopalganj",
+        "ulpur zamindar bari sadar",
+        "ulpur 19th-century zamindar bari cluster",
+        "উলপুর জমিদার বাড়ি"
+      ]
+    },
+    {
+      "slug": "orakandi-sri-dham-kashiani",
+      "districtSlug": "gopalganj",
+      "name": {
+        "en": "Orakandi Thakur Bari (Sri Dham)",
+        "bn": "ওড়াকান্দি ঠাকুর বাড়ি (শ্রীধাম)"
       },
       "category": "religious",
       "coordinates": {
-        "lat": 23.0191,
-        "lng": 89.8406
+        "lat": 23.1682,
+        "lng": 89.7618
+      },
+      "upazila": {
+        "en": "Kashiani",
+        "bn": "কাশিয়ানী"
+      },
+      "address": {
+        "en": "Orakandi, Kashiani",
+        "bn": "ওড়াকান্দি, কাশিয়ানী"
+      },
+      "howToReachFromSadar": {
+        "en": "30-min CNG north from Gopalganj via Tilchhora Bazaar (BDT 60).",
+        "bn": "সদর থেকে কাশিয়ানীর তিলছড়া হয়ে সিএনজিতে ৩০ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 150
       },
       "story": {
-        "en": "Major Matua pilgrimage center in Kashiani alongside the tranquil lotus-filled Barni Baor wetland.",
-        "bn": "কাশিয়ানীর ওড়াকান্দি মতুয়া মহাতীর্থ ও শাপলা-পদ্মে ভরা বর্ণি বাঁওড়।"
+        "en": "Sacred ancestral center of the Matua movement founded by Sri Sri Harichand Thakur, anchored by Kamona Sagar pond.",
+        "bn": "শ্রীশ্রী হরিচাঁদ ঠাকুর প্রতিষ্ঠিত মতুয়া মহাতীর্থ, কামনা সাগর ও মন্দির কমপ্লেক্স।"
+      },
+      "entryFeeBdt": {
+        "min": 0,
+        "max": 0
       },
       "openingHours": {
         "en": "07:00–19:00 daily",
-        "bn": "প্রতিদিন সকাল ৭:০০–সন্ধ্যা ৭:০০"
+        "bn": "সকাল ৭:০০–সন্ধ্যা ৭:০০"
       },
       "bestMonths": [11, 12, 1, 2],
       "unescoFlag": false,
@@ -118,117 +292,293 @@
         {
           "url": "/images/photos/gopalganj-hero.webp",
           "alt": {
-            "en": "Orakandi Sri Dham & Barni Baor",
-            "bn": "ওড়াকান্দি শ্রীধাম ও বর্ণি বাঁওড়"
+            "en": "Orakandi Thakur Bari (Sri Dham)",
+            "bn": "ওড়াকান্দি ঠাকুর বাড়ি (শ্রীধাম)"
           },
-          "credit": "Maharun Nesa Bristy (Wikimedia Commons)",
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C.jpg",
-          "width": 1280,
-          "height": 720
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "gopalganj",
-        "orakamdi thakurbari kotalipara",
-        "orakandi sri dham & barni baor",
-        "ওড়াকান্দি শ্রীধাম ও বর্ণি বাঁওড়"
+        "orakandi sri dham kashiani",
+        "orakandi thakur bari (sri dham)",
+        "ওড়াকান্দি ঠাকুর বাড়ি (শ্রীধাম)"
+      ]
+    },
+    {
+      "slug": "barni-baor-lotus-wetland",
+      "districtSlug": "gopalganj",
+      "name": {
+        "en": "Barni Baor (Oxbow Lotus Wetland)",
+        "bn": "বর্ণি বাঁওড়"
+      },
+      "category": "haor",
+      "coordinates": {
+        "lat": 23.0274,
+        "lng": 89.7845
+      },
+      "upazila": {
+        "en": "Gopalganj Sadar & Tungipara",
+        "bn": "সদর ও টুঙ্গিপাড়া"
+      },
+      "address": {
+        "en": "Barni Village, Sadar",
+        "bn": "বর্ণি, গোপালগঞ্জ"
+      },
+      "howToReachFromSadar": {
+        "en": "20-min auto west of Gopalganj town toward Barni Ghat.",
+        "bn": "সদর থেকে পশ্চিমে অটোতে ২০ মিনিটে বর্ণি ঘাট।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 150
+      },
+      "story": {
+        "en": "Massive freshwater oxbow lake famed for water-lily and lotus blooms, country boat rides, and sweet chital fish.",
+        "bn": "বিশাল মিঠাপানির অশ্বক্ষুরাকৃতি বাঁওড়—শাপলা, নৌকা ভ্রমণ ও চিতল মাছের জন্য বিখ্যাত।"
+      },
+      "entryFeeBdt": {
+        "min": 0,
+        "max": 0
+      },
+      "openingHours": {
+        "en": "07:00–17:30",
+        "bn": "সকাল ৭:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/nikli-haor.webp",
+          "alt": {
+            "en": "Barni Baor (Oxbow Lotus Wetland)",
+            "bn": "বর্ণি বাঁওড়"
+          },
+          "credit": "Frameofashik (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ANikli_Haor_10.jpg",
+          "width": 1200,
+          "height": 901
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "gopalganj",
+        "barni baor lotus wetland",
+        "barni baor (oxbow lotus wetland)",
+        "বর্ণি বাঁওড়"
+      ]
+    },
+    {
+      "slug": "kotalipara-chandravarman-fort",
+      "districtSlug": "gopalganj",
+      "name": {
+        "en": "Kotalipara 4th-C Chandravarman Fort & Padma Beel",
+        "bn": "কোটালীপাড়া প্রাচীন চন্দ্রবর্মন দুর্গ"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 22.9815,
+        "lng": 89.9922
+      },
+      "upazila": {
+        "en": "Kotalipara",
+        "bn": "কোটালীপাড়া"
+      },
+      "address": {
+        "en": "Guadana / Kotalipara Sadar",
+        "bn": "গুয়াদানা, কোটালীপাড়া"
+      },
+      "howToReachFromSadar": {
+        "en": "35-min bus or CNG southeast from Gopalganj Town (BDT 50).",
+        "bn": "সদর থেকে সিএনজি বা বাসে ৩৫ মিনিটে কোটালীপাড়া।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 150
+      },
+      "story": {
+        "en": "Ancient earthen ramparts linked to 4th-century King Chandravarman alongside golden lotus canals of Kotalipara wetlands.",
+        "bn": "চতুর্থ শতাব্দীর রাজা চন্দ্রবর্মণের প্রাচীন মাটির দুর্গের নিদর্শন ও জলাভূমি।"
+      },
+      "entryFeeBdt": {
+        "min": 0,
+        "max": 0
+      },
+      "openingHours": {
+        "en": "08:00–17:00",
+        "bn": "সকাল ৮:০০–বিকাল ৫:০০"
+      },
+      "bestMonths": [11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/wari-bateshwar.webp",
+          "alt": {
+            "en": "Kotalipara 4th-C Chandravarman Fort & Padma Beel",
+            "bn": "কোটালীপাড়া প্রাচীন চন্দ্রবর্মন দুর্গ"
+          },
+          "credit": "Redmin (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AWari-Bateshwar_Museum%2C_Narsingdi%2C_Bangladesh_01.jpg",
+          "width": 1200,
+          "height": 900
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "gopalganj",
+        "kotalipara chandravarman fort",
+        "kotalipara 4th-c chandravarman fort & padma beel",
+        "কোটালীপাড়া প্রাচীন চন্দ্রবর্মন দুর্গ"
       ]
     }
   ],
   "foods": [
     {
-      "slug": "gopalganj-chital-kofta-pitha",
+      "slug": "barni-baor-chital-fish",
       "districtSlug": "gopalganj",
       "name": {
-        "en": "Barni Baor Chital Fish & Date-Jaggery Pitha",
-        "bn": "বর্ণি বাঁওড়ের চিতল ও রসগোল্লা"
+        "en": "Barni Baor Chital Fish Kofta & Rui Bhuna",
+        "bn": "বর্ণি বাঁওড়ের চিতল মাছের কোফতা"
       },
       "description": {
-        "en": "Fresh wetland chital fish kofta and winter khejur gur sweets across Gopalganj Sadar.",
-        "bn": "বর্ণি বাঁওড়ের তাজা চিতল মাছের কোফতা ও শীতের খেজুর গুড়ের মিষ্টান্ন।"
+        "en": "Fresh wetland chital and rui caught in Barni Baor and Madhumati rivers cooked in rich mustard-onion gravy.",
+        "bn": "বর্ণি বাঁওড়ের তাজা চিতল ও রুই মাছের ঐতিহ্যবাহী কোফতা ও ঝোল।"
       },
       "priceRangeBdt": {
-        "min": 160,
-        "max": 380
+        "min": 220,
+        "max": 480
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Gopalganj Heritage Kitchen",
-            "bn": "গোপালগঞ্জ ঐতিহ্যবাহী খাবার"
+            "en": "Gopalganj Chowrangi & Boro Bazar Hotels",
+            "bn": "চৌরঙ্গী ও বড় বাজার হোটেল"
           },
           "area": {
-            "en": "Gopalganj Chowrangi & Tungipara",
-            "bn": "গোপালগঞ্জ চৌরঙ্গী ও টুঙ্গিপাড়া"
+            "en": "Gopalganj Town",
+            "bn": "গোপালগঞ্জ শহর"
           }
         }
       ],
       "media": {
         "url": "/images/photos/bangladesh-hilsa-ilish.webp",
         "alt": {
-          "en": "Barni Baor Chital Fish & Date-Jaggery Pitha",
-          "bn": "বর্ণি বাঁওড়ের চিতল ও রসগোল্লা"
+          "en": "Barni Baor Chital Fish Kofta & Rui Bhuna",
+          "bn": "বর্ণি বাঁওড়ের চিতল মাছের কোফতা"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "gopalganj",
-        "gopalganj chital kofta pitha",
-        "barni baor chital fish & date-jaggery pitha",
-        "বর্ণি বাঁওড়ের চিতল ও রসগোল্লা"
+        "barni baor chital fish",
+        "barni baor chital fish kofta & rui bhuna",
+        "বর্ণি বাঁওড়ের চিতল মাছের কোফতা"
       ]
     },
     {
-      "slug": "gopalganj-signature-specialty",
+      "slug": "gopalganj-rasogolla-dahi",
       "districtSlug": "gopalganj",
       "name": {
-        "en": "Shahi Bakarkhani & Afternoon Tea",
-        "bn": "ঐতিহ্যবাহী বাকরখানি ও মালাই চা"
+        "en": "Gopalganj Sweet Curd & Traditional Rosogolla",
+        "bn": "গোপালগঞ্জের মিষ্টি দই ও ছানার রসগোল্লা"
       },
       "description": {
-        "en": "Crisp, flaky tandoor-baked flatbread served warm with creamy cardamom tea in local bazaars.",
-        "bn": "তন্দুরে সেঁকা মচমচে বাকরখানি ও ঘন এলাচ-দুধের মালাই চা।"
+        "en": "Soft snow-white chhana sweets and thickened clay-pot sweet yogurt prized across southern districts.",
+        "bn": "গোপালগঞ্জ শহরের ঐতিহ্যবাহী নরম রসগোল্লা ও মাটির পাতিলের মিষ্টি দই।"
       },
       "priceRangeBdt": {
-        "min": 40,
-        "max": 140
+        "min": 140,
+        "max": 350
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Gopalganj Central Bazaar & Heritage Hotels",
-            "bn": "গোপালগঞ্জ কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+            "en": "Chowrangi Mistanno Shops",
+            "bn": "চৌরঙ্গী মিষ্টান্ন"
           },
           "area": {
-            "en": "Gopalganj Sadar",
-            "bn": "গোপালগঞ্জ সদর"
+            "en": "Post Office Road, Sadar",
+            "bn": "পোস্ট অফিস রোড"
           }
         }
       ],
       "media": {
-        "url": "/images/photos/bakarkhani.webp",
+        "url": "/images/photos/cumilla-rasmalai.webp",
         "alt": {
-          "en": "Shahi Bakarkhani & Afternoon Tea",
-          "bn": "ঐতিহ্যবাহী বাকরখানি ও মালাই চা"
+          "en": "Gopalganj Sweet Curd & Traditional Rosogolla",
+          "bn": "গোপালগঞ্জের মিষ্টি দই ও ছানার রসগোল্লা"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-26",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "gopalganj",
-        "shahi bakarkhani & afternoon tea",
-        "ঐতিহ্যবাহী বাকরখানি ও মালাই চা"
+        "gopalganj rasogolla dahi",
+        "gopalganj sweet curd & traditional rosogolla",
+        "গোপালগঞ্জের মিষ্টি দই ও ছানার রসগোল্লা"
+      ]
+    },
+    {
+      "slug": "gopalganj-dab-khejur-pitha",
+      "districtSlug": "gopalganj",
+      "name": {
+        "en": "Orchard Green Coconut & Khejur Gur Pitha",
+        "bn": "উলপুর-টুঙ্গিপাড়ার ডাব ও খেজুর গুড়ের পিঠা"
+      },
+      "description": {
+        "en": "Sweet green coconuts plucked beside rural estates and winter pitha dipped in pure date-palm jaggery.",
+        "bn": "গ্রামবাংলার তাজা ডাবের পানি ও শীতের খেজুর গুড়ের দুধ-চিতই পিঠা।"
+      },
+      "priceRangeBdt": {
+        "min": 60,
+        "max": 180
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Tungipara & Ulpur Village Stalls",
+            "bn": "টুঙ্গিপাড়া ও উলপুর"
+          },
+          "area": {
+            "en": "Tungipara / Ulpur",
+            "bn": "টুঙ্গিপাড়া"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/coconut-pitha-bagerhat.webp",
+        "alt": {
+          "en": "Orchard Green Coconut & Khejur Gur Pitha",
+          "bn": "উলপুর-টুঙ্গিপাড়ার ডাব ও খেজুর গুড়ের পিঠা"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "gopalganj",
+        "gopalganj dab khejur pitha",
+        "orchard green coconut & khejur gur pitha",
+        "উলপুর-টুঙ্গিপাড়ার ডাব ও খেজুর গুড়ের পিঠা"
       ]
     }
   ],
@@ -242,231 +592,610 @@
       "easiestBadge": true,
       "totalDistanceKm": 165,
       "totalDurationMin": {
-        "min": 153,
-        "max": 207
+        "min": 165,
+        "max": 225
       },
       "totalFareBdt": {
         "min": 350,
-        "max": 550
+        "max": 600
       },
-      "tips": {
-        "en": "Direct Padma Bridge buses reach Gopalganj in ~3 hours.",
-        "bn": "পদ্মা সেতু দিয়ে গুলিস্তান থেকে ৩ ঘণ্টায় সরাসরি বাসে যাওয়া যায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Tungipara Exp / Emad Non-AC",
+            "bn": "টুঙ্গিপাড়া / ইমাদ নন-এসি"
+          },
+          "fareBdt": {
+            "min": 350,
+            "max": 420
+          }
+        },
+        {
+          "className": {
+            "en": "Emad / Dola / Tungipara AC",
+            "bn": "এসি কোচ"
+          },
+          "fareBdt": {
+            "min": 520,
+            "max": 650
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "06:00–23:00 every 15 min via Padma Bridge",
+        "bn": "সকাল ৬:০০–রাত ১১:০০ (পদ্মা সেতু দিয়ে)"
       },
+      "localLastMile": {
+        "en": "Stops at Gopalganj Police Lines / Bedgram and Tungipara Patgati.",
+        "bn": "পুলিশ লাইনস, বেদগ্রাম ও টুঙ্গিপাড়া পাটগাতীতে সরাসরি নামে।"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "bus",
           "fromHub": {
-            "en": "Gulistan / Sayedabad, Dhaka",
-            "bn": "গুলিস্তান / সায়েদাবাদ, ঢাকা"
+            "en": "Gulistan / Sayedabad / Gabtoli, Dhaka",
+            "bn": "গুলিস্তান / সায়েদাবাদ / গাবতলী"
           },
           "toHub": {
-            "en": "Gopalganj Sadar",
-            "bn": "গোপালগঞ্জ সদর"
+            "en": "Bedgram / Tungipara, Gopalganj",
+            "bn": "বেদগ্রাম / টুঙ্গিপাড়া"
           },
-          "operators": [],
+          "operators": ["Tungipara Express", "Emad Paribahan", "Dola Paribahan", "Comfort Line"],
           "durationMin": {
-            "min": 153,
-            "max": 207
+            "min": 165,
+            "max": 225
           },
           "fareBdt": {
             "min": 350,
-            "max": 550
-          },
-          "note": {
-            "en": "Direct Padma Bridge buses reach Gopalganj in ~3 hours.",
-            "bn": "পদ্মা সেতু দিয়ে গুলিস্তান থেকে ৩ ঘণ্টায় সরাসরি বাসে যাওয়া যায়।"
+            "max": 600
           }
         }
       ],
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["gopalganj", "dhaka", "bus", "dhaka to gopalganj"]
     },
     {
-      "id": "dhaka-gopalganj-train-alt",
+      "id": "dhaka-gopalganj-train",
       "districtSlug": "gopalganj",
       "origin": "dhaka",
-      "summaryMode": "train",
+      "summaryMode": "multi",
       "easiestBadge": false,
       "totalDistanceKm": 165,
       "totalDurationMin": {
-        "min": 178,
-        "max": 238
+        "min": 165,
+        "max": 215
       },
       "totalFareBdt": {
-        "min": 231,
-        "max": 743
+        "min": 200,
+        "max": 520
       },
-      "tips": {
-        "en": "Intercity rail services connect Kamalapur/Airport stations toward the Gopalganj corridor; verify seat availability on eticket.railway.gov.bd.",
-        "bn": "কমলাপুর ও বিমানবন্দর স্টেশন থেকে এই রুটে আন্তঃনগর ট্রেন চলাচল করে; ভ্রমণের আগে বাংলাদেশ রেলওয়ে ই-টিকিটে আসন যাচাই করুন।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Dhaka–Kashiani Rail + Express Bus / Gobra Link",
+            "bn": "ঢাকা-কাশিয়ানী ট্রেন + বাস/লোকাল ট্রেন"
+          },
+          "fareBdt": {
+            "min": 200,
+            "max": 520
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Daily Jahanabad / Rupashi Bangla / Tungipara Express corridor",
+        "bn": "প্রতিদিন জাহানাবাদ / রূপসী বাংলা / ভাঙ্গা-কাশিয়ানী রেল রুট"
       },
+      "localLastMile": {
+        "en": "Transfer at Kashiani Junction to Tungipara Express shuttle or CNG to Orakandi.",
+        "bn": "কাশিয়ানী জংশন থেকে টুঙ্গিপাড়া লোকাল বা ওড়াকান্দিতে সিএনজি।"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "train",
           "fromHub": {
-            "en": "Kamalapur Railway Station, Dhaka",
-            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+            "en": "Kamalapur Station, Dhaka",
+            "bn": "কমলাপুর, ঢাকা"
           },
           "toHub": {
-            "en": "Gopalganj Railway Corridor",
-            "bn": "গোপালগঞ্জ রেলওয়ে করিডোর"
+            "en": "Kashiani / Gopalganj Gobra Corridor",
+            "bn": "কাশিয়ানী / গোপালগঞ্জ করিডোর"
           },
-          "operators": [],
+          "operators": ["Bangladesh Railway (Jahanabad / Rupashi Bangla / Tungipara Exp)"],
           "durationMin": {
-            "min": 178,
-            "max": 238
+            "min": 135,
+            "max": 175
           },
           "fareBdt": {
-            "min": 231,
-            "max": 743
+            "min": 160,
+            "max": 440
+          }
+        },
+        {
+          "mode": "bus",
+          "fromHub": {
+            "en": "Kashiani",
+            "bn": "কাশিয়ানী"
           },
-          "note": {
-            "en": "Comfortable rail option; take a local CNG from the nearest junction station if required.",
-            "bn": "আরামদায়ক রেল রুট; প্রয়োজনে নিকটবর্তী জংশন স্টেশন থেকে সিএনজিতে সদরে যাওয়া যায়।"
+          "toHub": {
+            "en": "Gopalganj Sadar / Orakandi",
+            "bn": "গোপালগঞ্জ সদর / ওড়াকান্দি"
+          },
+          "operators": ["Local Kashiani–Gopalganj Shuttles"],
+          "durationMin": {
+            "min": 25,
+            "max": 40
+          },
+          "fareBdt": {
+            "min": 40,
+            "max": 80
           }
         }
       ],
-      "lastVerified": "2026-12-26",
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["gopalganj", "dhaka", "train", "dhaka to gopalganj"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["gopalganj", "dhaka", "multi", "dhaka to gopalganj"]
     }
   ],
   "stays": [
     {
-      "id": "stay-gopalganj-primary",
+      "id": "stay-gop-city-park",
       "districtSlug": "gopalganj",
       "name": {
-        "en": "Hotel Polash / Parjatan Motel Tungipara",
-        "bn": "হোটেল পলাশ / পর্যটন মোটেল টুঙ্গিপাড়া"
+        "en": "Hotel City Park Gopalganj",
+        "bn": "হোটেল সিটি পার্ক"
       },
       "tier": "mid",
       "area": {
-        "en": "Gopalganj Town & Tungipara",
-        "bn": "গোপালগঞ্জ শহর ও টুঙ্গিপাড়া"
+        "en": "Gopalganj Town",
+        "bn": "গোপালগঞ্জ শহর"
       },
+      "address": {
+        "en": "Post Office Mor / Sadar Road",
+        "bn": "পোস্ট অফিস মোড়, সদর"
+      },
+      "amenities": ["wifi", "ac", "restaurant"],
       "priceBandBdt": {
-        "min": 1400,
+        "min": 1800,
+        "max": 4200
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["gopalganj", "hotel city park gopalganj", "হোটেল সিটি পার্ক"]
+    },
+    {
+      "id": "stay-gop-madhumati",
+      "districtSlug": "gopalganj",
+      "name": {
+        "en": "Hotel Madhumati / Parjatan Motel Tungipara",
+        "bn": "হোটেল মধুমতী / পর্যটন মোটেল টুঙ্গিপাড়া"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Tungipara & Bedgram",
+        "bn": "টুঙ্গিপাড়া ও বেদগ্রাম"
+      },
+      "address": {
+        "en": "Patgati, Tungipara / Bedgram",
+        "bn": "পাটগাতী, টুঙ্গিপাড়া"
+      },
+      "amenities": ["wifi", "ac", "dining"],
+      "priceBandBdt": {
+        "min": 1600,
         "max": 3800
       },
       "isSponsored": false,
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["gopalganj", "hotel polash / parjatan motel tungipara"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "gopalganj",
+        "hotel madhumati / parjatan motel tungipara",
+        "হোটেল মধুমতী / পর্যটন মোটেল টুঙ্গিপাড়া"
+      ]
+    },
+    {
+      "id": "stay-gop-polash",
+      "districtSlug": "gopalganj",
+      "name": {
+        "en": "Hotel Polash Residential",
+        "bn": "হোটেল পলাশ আবাসিক"
+      },
+      "tier": "budget",
+      "area": {
+        "en": "Chowrangi",
+        "bn": "চৌরঙ্গী"
+      },
+      "address": {
+        "en": "Town Bazar, Gopalganj",
+        "bn": "গোপালগঞ্জ বাজার"
+      },
+      "amenities": ["wifi", "ac-option"],
+      "priceBandBdt": {
+        "min": 900,
+        "max": 2200
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["gopalganj", "hotel polash residential", "হোটেল পলাশ আবাসিক"]
     }
   ],
   "traditions": [
     {
-      "slug": "gopalganj-living-tradition",
+      "slug": "orakandi-baruni-matua",
       "districtSlug": "gopalganj",
       "name": {
-        "en": "Orakandi Baruni Snan & Matua Festival",
-        "bn": "ওড়াকান্দি বারুণী স্নান ও মতুয়া মেলা"
+        "en": "Orakandi Baruni Snan & Matua Heritage",
+        "bn": "ওড়াকান্দি বারুণী স্নান ও মতুয়া ঐতিহ্য"
       },
       "description": {
-        "en": "Annual spring festival drawing hundreds of thousands of devotees with dhak-dhol music and traditional crafts.",
-        "bn": "প্রতি বছর চৈত্র মাসে অনুষ্ঠিত বারুণী স্নান ও মতুয়া মহামেলায় ঢাক-ঢোল ও লোকজ মেলা বসে।"
+        "en": "Centuries-old Chaitra pilgrimage featuring ceremonial flags, brass drums, and folk crafts.",
+        "bn": "চৈত্র মাসে অনুষ্ঠিত বারুণী স্নান, ঢাক-কাঁসা ও গ্রামীণ মেলা।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "gopalganj",
-        "orakandi baruni snan & matua festival",
-        "ওড়াকান্দি বারুণী স্নান ও মতুয়া মেলা"
+        "orakandi baruni snan & matua heritage",
+        "ওড়াকান্দি বারুণী স্নান ও মতুয়া ঐতিহ্য"
+      ]
+    },
+    {
+      "slug": "kotalipara-bamboo-mat",
+      "districtSlug": "gopalganj",
+      "name": {
+        "en": "Kotalipara Cane Craft & Boat Culture",
+        "bn": "কোটালীপাড়ার বেতশিল্প ও নৌ-সংস্কৃতি"
+      },
+      "description": {
+        "en": "Traditional woven mats and wooden dinghies built for navigating lotus beels.",
+        "bn": "বিলের চলাচলের জন্য তৈরি ডিঙি নৌকা ও গ্রামীণ বেতশিল্প।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "gopalganj",
+        "kotalipara cane craft & boat culture",
+        "কোটালীপাড়ার বেতশিল্প ও নৌ-সংস্কৃতি"
       ]
     }
   ],
   "stories": [
     {
-      "slug": "gopalganj-short-history",
+      "slug": "kotalipara-chandravarman-4th-century",
       "districtSlug": "gopalganj",
       "title": {
-        "en": "Wetlands of Kotalipara & Ancient Chandravarman Fort",
-        "bn": "কোটালীপাড়ার জলাভূমি ও প্রাচীন চন্দ্রবর্মন দুর্গ"
+        "en": "Ancient Kotalipara: 4th-Century Fort of Chandravarman",
+        "bn": "কোটালীপাড়ার চতুর্থ শতকের চন্দ্রবর্মন দুর্গ"
       },
       "summary": {
-        "en": "A 4th-century mud fort beneath Gopalganj's southern beels.",
-        "bn": "চতুর্থ শতাব্দীর চন্দ্রবর্মন দুর্গ ও বিল-বাঁওড়ের ইতিহাস।"
+        "en": "Copperplates & massive earthen ramparts of Bengal's earliest kingdoms.",
+        "bn": "প্রাচীন তাম্রলিপি ও চতুর্থ শতকের বিশাল মাটির দুর্গ।"
       },
       "body": {
-        "en": "Archaeological finds at Kotalipara reveal an ancient fortified settlement from the 4th century CE, long before modern Gopalganj grew along the Madhumati.",
-        "bn": "কোটালীপাড়ার প্রত্নতাত্ত্বিক নিদর্শন প্রাচীন বাংলার চতুর্থ শতাব্দীর দুর্গনগরী ও মধুমতী তীরের জনপদের সাক্ষ্য দেয়।"
+        "en": "Gupta-era gold coins and copperplates found at Kotalipara document a powerful 4th–6th century riverine kingdom centered inside vast fortified earthen walls.",
+        "bn": "কোটালীপাড়ায় প্রাপ্ত প্রাচীন স্বর্ণমুদ্রা ও তাম্রলিপি চতুর্থ-ষষ্ঠ শতকের সমৃদ্ধ জনপদের সাক্ষ্য দেয়।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "gopalganj",
-        "gopalganj history",
-        "wetlands of kotalipara & ancient chandravarman fort",
-        "কোটালীপাড়ার জলাভূমি ও প্রাচীন চন্দ্রবর্মন দুর্গ"
+        "history",
+        "ancient kotalipara: 4th-century fort of chandravarman",
+        "কোটালীপাড়ার চতুর্থ শতকের চন্দ্রবর্মন দুর্গ"
+      ]
+    },
+    {
+      "slug": "orakandi-harichand-thakur-history",
+      "districtSlug": "gopalganj",
+      "title": {
+        "en": "Harichand Thakur & Social Awakening at Orakandi",
+        "bn": "ওড়াকান্দির হরিচাঁদ ঠাকুর ও সামাজিক জাগরণ"
+      },
+      "summary": {
+        "en": "How a 19th-century spiritual movement championed education and equality.",
+        "bn": "উনিশ শতকে মতুয়া আন্দোলনের সামাজিক ও শিক্ষা বিস্তার ইতিহাস।"
+      },
+      "body": {
+        "en": "Founded in 1812–1878 by Sri Sri Harichand Thakur in Orakandi and expanded by Guruchand Thakur, the Matua movement championed school education and caste equality across Bengal.",
+        "bn": "হরিচাঁদ ঠাকুর ও গুরুচাঁদ ঠাকুরের নেতৃত্বে ওড়াকান্দি বাংলায় মানবতা ও শিক্ষাবিস্তারের কেন্দ্রে পরিণত হয়।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "gopalganj",
+        "history",
+        "harichand thakur & social awakening at orakandi",
+        "ওড়াকান্দির হরিচাঁদ ঠাকুর ও সামাজিক জাগরণ"
       ]
     }
   ],
   "events": [
     {
-      "slug": "gopalganj-annual-festival",
+      "slug": "orakandi-baruni-snan-mela",
       "districtSlug": "gopalganj",
       "name": {
-        "en": "Gopalganj Baishakhi & Winter Folk Fair",
-        "bn": "গোপালগঞ্জ বৈশাখী ও শীতকালীন লোকমেলা"
+        "en": "Orakandi Baruni Snan & Matua Mahamela",
+        "bn": "ওড়াকান্দি বারুণী স্নান ও মতুয়া মহামেলা"
       },
       "description": {
-        "en": "Seasonal cultural fair in Gopalganj featuring local artisans, pitha stalls, folk music, and riverside gatherings.",
-        "bn": "গোপালগঞ্জ জেলার ঐতিহ্যবাহী হস্তশিল্প, পিঠা উৎসব ও লোকসংগীতের বার্ষিক মেলা।"
+        "en": "Massive spring spiritual congregation beside Kamona Sagar at Orakandi Thakur Bari.",
+        "bn": "চৈত্রের মধুকৃষ্ণা ত্রয়োদশীতে ওড়াকান্দিতে অনুষ্ঠিত বিশাল বারুণী স্নান মেলা।"
       },
-      "months": [4, 11, 12],
+      "months": [3, 4],
       "banglaCalendarNote": {
-        "en": "1st Boishakh & Agrahayan",
-        "bn": "১লা বৈশাখ ও অগ্রহায়ণ"
+        "en": "Chaitra",
+        "bn": "চৈত্র"
       },
       "location": {
-        "en": "Gopalganj Sadar Town",
-        "bn": "গোপালগঞ্জ সদর"
+        "en": "Orakandi, Kashiani",
+        "bn": "ওড়াকান্দি, কাশিয়ানী"
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["gopalganj", "festival", "mela", "gopalganj"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "gopalganj",
+        "festival",
+        "orakandi baruni snan & matua mahamela",
+        "ওড়াকান্দি বারুণী স্নান ও মতুয়া মহামেলা"
+      ]
     }
   ],
   "itineraries": [
     {
-      "slug": "gopalganj-weekend-itinerary",
+      "slug": "gopalganj-2day-complete",
       "districtSlug": "gopalganj",
       "title": {
-        "en": "2-Day Gopalganj Explorer Plan",
-        "bn": "গোপালগঞ্জ ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+        "en": "2-Day Tungipara, Ulpur, Orakandi & Barni Baor Guide",
+        "bn": "২ দিনের টুঙ্গিপাড়া, উলপুর, ওড়াকান্দি ও বর্ণি বাঁওড় ভ্রমণ"
       },
       "durationDays": 2,
       "summary": {
-        "en": "A balanced two-day route from Dhaka covering Tungipara Heritage Complex & Baigar River, signature local dishes, and cultural landmarks.",
-        "bn": "ঢাকা থেকে যাতায়াতসহ টুঙ্গিপাড়া কমপ্লেক্স ও বাইগার নদী, স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+        "en": "Combine Tungipara & Kotalipara in the south with Ulpur, Barni Baor, and Orakandi in the north.",
+        "bn": "টুঙ্গিপাড়া, কোটালীপাড়া, উলপুর প্রাসাদ, বর্ণি বাঁওড় ও ওড়াকান্দি মিলিয়ে ২ দিনের ভ্রমণ।"
       },
       "days": [
         {
           "dayNumber": 1,
           "title": {
-            "en": "Arrival & Tungipara Heritage Complex & Baigar River",
-            "bn": "আগমন ও টুঙ্গিপাড়া কমপ্লেক্স ও বাইগার নদী"
+            "en": "Tungipara, Baigar River & Kotalipara Fort",
+            "bn": "টুঙ্গিপাড়া ও কোটালীপাড়া"
           },
-          "placeSlugs": ["tungipara-memorial-complex"],
+          "placeSlugs": ["tungipara-complex-baigar", "kotalipara-chandravarman-fort"],
           "summary": {
-            "en": "Arrive from Dhaka, check into your local stay, explore Tungipara Heritage Complex & Baigar River, and enjoy Barni Baor Chital Fish & Date-Jaggery Pitha for dinner.",
-            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে টুঙ্গিপাড়া কমপ্লেক্স ও বাইগার নদী ঘুরে দেখুন এবং রাতে বর্ণি বাঁওড়ের চিতল ও রসগোল্লা উপভোগ করুন।"
+            "en": "Arrive via Padma Bridge, explore Tungipara & Kotalipara, dine on Baor fish in Sadar.",
+            "bn": "টুঙ্গিপাড়া ও কোটালীপাড়া ঘুরে সদরে চিতল মাছের ভোজন।"
           }
         },
         {
           "dayNumber": 2,
           "title": {
-            "en": "Orakandi Sri Dham & Barni Baor & Return to Dhaka",
-            "bn": "ওড়াকান্দি শ্রীধাম ও বর্ণি বাঁওড় ও ঢাকায় ফেরা"
+            "en": "Barni Baor Boat, Ulpur Estate & Orakandi",
+            "bn": "বর্ণি বাঁওড়, উলপুর ও ওড়াকান্দি"
           },
-          "placeSlugs": ["orakamdi-thakurbari-kotalipara"],
+          "placeSlugs": [
+            "barni-baor-lotus-wetland",
+            "ulpur-zamindar-bari-sadar",
+            "orakandi-sri-dham-kashiani"
+          ],
           "summary": {
-            "en": "Morning visit to Orakandi Sri Dham & Barni Baor, pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
-            "bn": "সকালে ওড়াকান্দি শ্রীধাম ও বর্ণি বাঁওড় ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+            "en": "Morning boat ride at Barni Baor, heritage walk in Ulpur, afternoon visit to Orakandi before Dhaka coach.",
+            "bn": "সকালে বর্ণি বাঁওড়ে নৌকা ভ্রমণ, উলপুর ও ওড়াকান্দি ঘুরে বিকালের বাসে ঢাকা।"
           }
         }
       ],
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["gopalganj", "itinerary", "2 day plan", "gopalganj"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "gopalganj",
+        "itinerary",
+        "2-day tungipara, ulpur, orakandi & barni baor guide",
+        "২ দিনের টুঙ্গিপাড়া, উলপুর, ওড়াকান্দি ও বর্ণি বাঁওড় ভ্রমণ"
+      ]
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest-gop-polash",
+      "districtSlug": "gopalganj",
+      "name": {
+        "en": "Hotel Polash & Bangla Kitchen",
+        "bn": "হোটেল পলাশ ও বাংলা কিচেন"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "College Road, Sadar",
+        "bn": "কলেজ রোড, সদর"
+      },
+      "address": {
+        "en": "Town Center, Gopalganj Sadar",
+        "bn": "গোপালগঞ্জ শহর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Chital Curry & Bhorta",
+          "bn": "চিতল মাছ ও ভর্তা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 200,
+        "max": 420
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["gopalganj", "hotel polash & bangla kitchen", "হোটেল পলাশ ও বাংলা কিচেন"]
+    },
+    {
+      "id": "rest-gop-tungipara-parjatan",
+      "districtSlug": "gopalganj",
+      "name": {
+        "en": "Tungipara Modhumoti Parjatan Dining",
+        "bn": "টুঙ্গিপাড়া মধুমতী পর্যটন ডাইনিং"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Tungipara Complex",
+        "bn": "টুঙ্গিপাড়া"
+      },
+      "address": {
+        "en": "Near Patgati Bridge, Tungipara",
+        "bn": "পাটগাতী, টুঙ্গিপাড়া"
+      },
+      "signatureDishes": [
+        {
+          "en": "Fresh Baigar Fish & Polao",
+          "bn": "নদীর মাছ ও পোলাও"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 240,
+        "max": 480
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "gopalganj",
+        "tungipara modhumoti parjatan dining",
+        "টুঙ্গিপাড়া মধুমতী পর্যটন ডাইনিং"
+      ]
+    },
+    {
+      "id": "rest-gop-kacchi-bari",
+      "districtSlug": "gopalganj",
+      "name": {
+        "en": "Gopalganj Food Garden",
+        "bn": "গোপালগঞ্জ ফুড গার্ডেন"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Chowrangi, Sadar",
+        "bn": "চৌরঙ্গী, সদর"
+      },
+      "address": {
+        "en": "Chowrangi Square, Gopalganj",
+        "bn": "চৌরঙ্গী মোড়"
+      },
+      "signatureDishes": [
+        {
+          "en": "Mutton Kacchi & Roast",
+          "bn": "খাসির কাচ্চি ও রোস্ট"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 260,
+        "max": 480
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["gopalganj", "gopalganj food garden", "গোপালগঞ্জ ফুড গার্ডেন"]
+    },
+    {
+      "id": "rest-gop-sweet",
+      "districtSlug": "gopalganj",
+      "name": {
+        "en": "Radha Gobinda Mistanno Bhandar",
+        "bn": "রাধা গোবিন্দ মিষ্টান্ন ভাণ্ডার"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "Boro Bazar, Sadar",
+        "bn": "বড় বাজার, সদর"
+      },
+      "address": {
+        "en": "Post Office Road, Gopalganj",
+        "bn": "পোস্ট অফিস রোড"
+      },
+      "signatureDishes": [
+        {
+          "en": "Rosogolla & Mishti Doi",
+          "bn": "রসগোল্লা ও মিষ্টি দই"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 90,
+        "max": 240
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["gopalganj", "radha gobinda mistanno bhandar", "রাধা গোবিন্দ মিষ্টান্ন ভাণ্ডার"]
+    },
+    {
+      "id": "rest-gop-orakandi",
+      "districtSlug": "gopalganj",
+      "name": {
+        "en": "Orakandi Bazaar Pitha & Fish Corner",
+        "bn": "ওড়াকান্দি বাজার হোটেল"
+      },
+      "type": "local-bazaar",
+      "area": {
+        "en": "Orakandi, Kashiani",
+        "bn": "ওড়াকান্দি, কাশিয়ানী"
+      },
+      "address": {
+        "en": "Thakur Bari Road, Orakandi",
+        "bn": "ওড়াকান্দি"
+      },
+      "signatureDishes": [
+        {
+          "en": "Vegetarian Bhog & Local Sweets",
+          "bn": "নিরামিষ খাবার ও মিষ্টান্ন"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 100,
+        "max": 250
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["gopalganj", "orakandi bazaar pitha & fish corner", "ওড়াকান্দি বাজার হোটেল"]
+    }
+  ],
+  "heritages": [
+    {
+      "slug": "ulpur-kotalipara-heritage",
+      "districtSlug": "gopalganj",
+      "name": {
+        "en": "Ulpur Zamindar Mansions & Chandravarman Fort",
+        "bn": "উলপুর জমিদার বাড়ি ও চন্দ্রবর্মন দুর্গ"
+      },
+      "heritageType": "archaeological",
+      "summary": {
+        "en": "4th-century fortified earthworks paired with 19th-century rural palaces.",
+        "bn": "প্রাচীন দুর্গনগরী ও উনিশ শতকের জমিদার বাড়ির সমন্বয়।"
+      },
+      "period": {
+        "en": "4th C & 19th Century",
+        "bn": "৪র্থ ও ১৯শ শতাব্দী"
+      },
+      "unescoFlag": false,
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "gopalganj",
+        "ulpur zamindar mansions & chandravarman fort",
+        "উলপুর জমিদার বাড়ি ও চন্দ্রবর্মন দুর্গ"
+      ]
     }
   ]
 }

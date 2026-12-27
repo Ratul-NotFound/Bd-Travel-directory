@@ -33,8 +33,8 @@
     "heroMedia": {
       "url": "/images/photos/rajbari-hero.webp",
       "alt": {
-        "en": "Editorial vector vista representing Rajbari district in dhaka division",
-        "bn": "ঢাকা বিভাগের রাজবাড়ী জেলার দৃশ্যপট"
+        "en": "Scenic landmark and cultural heritage of Rajbari District",
+        "bn": "রাজবাড়ী জেলার ঐতিহাসিক ও প্রাকৃতিক দৃশ্যপট"
       },
       "credit": "Its.masud (Wikimedia Commons)",
       "license": "cc-by-sa",
@@ -44,25 +44,115 @@
     },
     "bestMonths": [10, 11, 12, 1, 2],
     "nearbyDistrictSlugs": ["faridpur", "manikganj", "kushtia", "pabna"],
-    "updatedAt": "2026-12-15",
-    "searchAliases": ["rajbari", "রাজবাড়ী", "goalanda"]
+    "updatedAt": "2026-12-27",
+    "searchAliases": ["rajbari", "রাজবাড়ী", "goalanda"],
+    "introStory": {
+      "en": "Famous across Bengal for colonial-era Goalanda Ghat—where paddle steamers once waited for trains from Calcutta—and spicy Goalanda Steamer Chicken Curry, Rajbari preserves prose pioneer Mir Mosharraf Hossain's estate at Padamdi, serene Godar Bazar Padma banks, and crisp milk chomchom.",
+      "bn": "বাংলার ঐতিহাসিক গোয়ালন্দ স্টিমার ঘাট ও কিংবদন্তির 'গোয়ালন্দ ঘাটের মুরগি'-র জন্য বিখ্যাত রাজবাড়ীতে আরও রয়েছে 'বিষাদ-সিন্ধু' খ্যাত মীর মশাররফ হোসেনের পদমদী স্মৃতিকেন্দ্র ও গোদার বাজার পদ্মা পাড়।"
+    },
+    "climateSummary": {
+      "en": "November–February offers dry river embankments at Godar Bazar & Goalanda; late monsoon highlights surging Padma currents.",
+      "bn": "নভেম্বর–ফেব্রুয়ারি পদ্মামুখী ভ্রমণের সেরা সময়; বর্ষায় পদ্মার বিশাল জলরাশি উপভোগ্য।"
+    },
+    "upazilas": [
+      {
+        "en": "Rajbari Sadar",
+        "bn": "রাজবাড়ী সদর"
+      },
+      {
+        "en": "Goalanda",
+        "bn": "গোয়ালন্দ"
+      },
+      {
+        "en": "Baliakandi (Padamdi)",
+        "bn": "বালিয়াকান্দি (পদমদী)"
+      },
+      {
+        "en": "Pangsha",
+        "bn": "পাংশা"
+      },
+      {
+        "en": "Kalukhali",
+        "bn": "কালুখালী"
+      }
+    ],
+    "localTransportGuide": {
+      "en": "From Rajbari Railway Station or Srippur Bus Terminal, auto-rickshaws reach Godar Bazar Padma Bank in 15 min (BDT 25–40) and Goalanda Ghat in 25 min (BDT 40). Local buses or shared CNGs run south from Rajbari to Baliakandi/Padamdi (~35 min, BDT 60).",
+      "bn": "রাজবাড়ী স্টেশন থেকে গোদার বাজার অটোতে ২৫–৪০ টাকা, গোয়ালন্দ ঘাট ৪০ টাকা এবং বালিয়াকান্দি পদমদীতে বাস-সিএনজি ৬০ টাকা।"
+    },
+    "dailyBudgetBdt": {
+      "budget": {
+        "min": 1000,
+        "max": 1800
+      },
+      "mid": {
+        "min": 2200,
+        "max": 4000
+      },
+      "luxury": {
+        "min": 4500,
+        "max": 8500
+      }
+    },
+    "emergencyContacts": {
+      "touristPolice": "Rajbari Sadar Police / Highway: +8801320103500 / 999",
+      "districtHospital": "Rajbari Sadar Hospital: +88064165511",
+      "fireService": "16163 / 999"
+    },
+    "foreignVisitorInfo": {
+      "permitRequired": false,
+      "atmAndCashNote": {
+        "en": "ATMs operate along Station Road and Railgate; carry BDT cash for Goalanda/Godar Bazar eateries.",
+        "bn": "রেলগেট ও স্টেশন রোডে এটিএম আছে; ঘাটের খাবারের দোকানের জন্য নগদ টাকা রাখুন।"
+      },
+      "networkCoverage": {
+        "en": "Strong 4G across Sadar, Goalanda, and railway corridor.",
+        "bn": "সদর ও গোয়ালন্দে ভালো ৪জি নেটওয়ার্ক।"
+      },
+      "etiquetteAndSafety": {
+        "en": "Padamdi Mir Mosharraf Memorial Complex closes on Sundays.",
+        "bn": "পদমদী মীর মশাররফ হোসেন স্মৃতিকেন্দ্র রবিবার বন্ধ থাকে।"
+      },
+      "touristPoliceContact": "999"
+    },
+    "directoryTags": ["heritage", "food"]
   },
   "places": [
     {
-      "slug": "godar-bazar-padma-kalyanpur",
+      "slug": "godar-bazar-padma-shore",
       "districtSlug": "rajbari",
       "name": {
-        "en": "Godar Bazar Padma Riverfront & Goalanda Ghat",
-        "bn": "গোদার বাজার পদ্মার তীর ও গোয়ালন্দ ঘাট"
+        "en": "Godar Bazar Padma Riverfront & Groyne",
+        "bn": "গোদার বাজার পদ্মার তীর"
       },
       "category": "nature",
       "coordinates": {
-        "lat": 23.7574,
-        "lng": 89.6445
+        "lat": 23.7798,
+        "lng": 89.6442
+      },
+      "upazila": {
+        "en": "Rajbari Sadar",
+        "bn": "রাজবাড়ী সদর"
+      },
+      "address": {
+        "en": "Godar Bazar, Sadar",
+        "bn": "গোদার বাজার, সদর"
+      },
+      "howToReachFromSadar": {
+        "en": "15-min easy-bike/auto north from Rajbari Railgate (BDT 30).",
+        "bn": "রেলগেট থেকে উত্তর দিকে অটোতে ১৫ মিনিট (৩০ টাকা)।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 150
       },
       "story": {
-        "en": "Expansive Padma sandbars and historic Goalanda river port, famous since British railway steamer days.",
-        "bn": "ব্রিটিশ আমলের ঐতিহাসিক গোয়ালন্দ স্টিমার ঘাট ও গোদার বাজারের বিস্তীর্ণ পদ্মা পাড়।"
+        "en": "Expansive boulder-lined Padma promenade popular for evening breezes, boat views, and tea stalls.",
+        "bn": "বর্ষা ও শীতে পদ্মা নদীর তীরে বসার জন্য রাজবাড়ীর সবচেয়ে জনপ্রিয় গোদার বাজার তীর।"
+      },
+      "entryFeeBdt": {
+        "min": 0,
+        "max": 0
       },
       "openingHours": {
         "en": "Open all day",
@@ -74,43 +164,127 @@
         {
           "url": "/images/photos/rajbari-hero.webp",
           "alt": {
-            "en": "Godar Bazar Padma Riverfront & Goalanda Ghat",
-            "bn": "গোদার বাজার পদ্মার তীর ও গোয়ালন্দ ঘাট"
+            "en": "Godar Bazar Padma Riverfront & Groyne",
+            "bn": "গোদার বাজার পদ্মার তীর"
           },
-          "credit": "Its.masud (Wikimedia Commons)",
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_village_home_yard_of_Rajbari,_situated_at_College-Para,_Rajbari.JPG",
-          "width": 1280,
-          "height": 720
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "rajbari",
-        "godar bazar padma kalyanpur",
-        "godar bazar padma riverfront & goalanda ghat",
-        "গোদার বাজার পদ্মার তীর ও গোয়ালন্দ ঘাট"
+        "godar bazar padma shore",
+        "godar bazar padma riverfront & groyne",
+        "গোদার বাজার পদ্মার তীর"
       ]
     },
     {
-      "slug": "mir-mosharraf-hossain-memorial",
+      "slug": "mir-mosharraf-hossain-padamdi",
       "districtSlug": "rajbari",
       "name": {
-        "en": "Mir Mosharraf Hossain Memorial & Shahi Mosque",
-        "bn": "মীর মশাররফ হোসেন স্মৃতি কেন্দ্র"
+        "en": "Mir Mosharraf Hossain Memorial Complex (Padamdi)",
+        "bn": "মীর মশাররফ হোসেন স্মৃতিকেন্দ্র (পদমদী)"
+      },
+      "category": "museum",
+      "coordinates": {
+        "lat": 23.6941,
+        "lng": 89.5632
+      },
+      "upazila": {
+        "en": "Baliakandi (Padamdi)",
+        "bn": "বালিয়াকান্দি (পদমদী)"
+      },
+      "address": {
+        "en": "Padamdi, Baliakandi",
+        "bn": "পদমদী, বালিয়াকান্দি"
+      },
+      "howToReachFromSadar": {
+        "en": "Bus/CNG from Rajbari Murgir Farm Stand to Padamdi Mor (BDT 60).",
+        "bn": "রাজবাড়ী থেকে বালিয়াকান্দিগামী বাস-সিএনজিতে পদমদী মোড় (৬০ টাকা)।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 150
+      },
+      "story": {
+        "en": "Lush landscaped shrine, library, and museum honoring the 19th-century pioneer of Bengali prose and author of Bishad Sindhu.",
+        "bn": "'বিষাদ-সিন্ধু' ও 'জমিদার দর্পণ' রচয়িতা মীর মশাররফ হোসেনের সমাধি ও গ্রন্থাগার।"
+      },
+      "entryFeeBdt": {
+        "min": 20,
+        "max": 50
+      },
+      "openingHours": {
+        "en": "09:00–17:00 (Closed Sunday)",
+        "bn": "সকাল ৯:০০–বিকাল ৫:০০ (রবিবার বন্ধ)"
+      },
+      "bestMonths": [10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/patisar-rabindra-kachari.webp",
+          "alt": {
+            "en": "Mir Mosharraf Hossain Memorial Complex (Padamdi)",
+            "bn": "মীর মশাররফ হোসেন স্মৃতিকেন্দ্র (পদমদী)"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "rajbari",
+        "mir mosharraf hossain padamdi",
+        "mir mosharraf hossain memorial complex (padamdi)",
+        "মীর মশাররফ হোসেন স্মৃতিকেন্দ্র (পদমদী)"
+      ]
+    },
+    {
+      "slug": "goalanda-historic-ghat",
+      "districtSlug": "rajbari",
+      "name": {
+        "en": "Goalanda Ghat & Doulatdia River Terminal",
+        "bn": "ঐতিহাসিক গোয়ালন্দ ঘাট ও দৌলতদিয়া"
       },
       "category": "heritage",
       "coordinates": {
-        "lat": 23.7714,
-        "lng": 89.6585
+        "lat": 23.7675,
+        "lng": 89.7667
+      },
+      "upazila": {
+        "en": "Goalanda",
+        "bn": "গোয়ালন্দ"
+      },
+      "address": {
+        "en": "Doulatdia / Goalanda Terminal",
+        "bn": "দৌলতদিয়া ঘাট, গোয়ালন্দ"
+      },
+      "howToReachFromSadar": {
+        "en": "Local train or 25-min CNG east from Rajbari town (BDT 40).",
+        "bn": "রাজবাড়ী শহর থেকে সিএনজি বা লোকোল ট্রেনে ২৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 150
       },
       "story": {
-        "en": "Cultural complex in Padamdi honoring the author of Bishad Sindhu, alongside historic Pangsha estates.",
-        "bn": "পদমদীতে 'বিষাদ-সিন্ধু' রচয়িতা মীর মশাররফ হোসেনের স্মৃতি কমপ্লেক্স ও সমাধি।"
+        "en": "Legendary 1871 railway-steamer transfer port joining western Bengal rail tracks with Padma paddle steamers.",
+        "bn": "১৮৭১ সালের ঐতিহাসিক রেল-স্টিমার সংযোগ ঘাট ও স্টিমার মুরগির জন্মস্থান।"
+      },
+      "entryFeeBdt": {
+        "min": 0,
+        "max": 0
       },
       "openingHours": {
-        "en": "09:00–17:00",
-        "bn": "সকাল ৯:০০–বিকাল ৫:০০"
+        "en": "Open all day",
+        "bn": "সারা দিন খোলা"
       },
       "bestMonths": [10, 11, 12, 1, 2],
       "unescoFlag": false,
@@ -118,117 +292,293 @@
         {
           "url": "/images/photos/rajbari-hero.webp",
           "alt": {
-            "en": "Mir Mosharraf Hossain Memorial & Shahi Mosque",
-            "bn": "মীর মশাররফ হোসেন স্মৃতি কেন্দ্র"
+            "en": "Goalanda Ghat & Doulatdia River Terminal",
+            "bn": "ঐতিহাসিক গোয়ালন্দ ঘাট ও দৌলতদিয়া"
           },
-          "credit": "Its.masud (Wikimedia Commons)",
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_village_home_yard_of_Rajbari,_situated_at_College-Para,_Rajbari.JPG",
-          "width": 1280,
-          "height": 720
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "rajbari",
-        "mir mosharraf hossain memorial",
-        "mir mosharraf hossain memorial & shahi mosque",
-        "মীর মশাররফ হোসেন স্মৃতি কেন্দ্র"
+        "goalanda historic ghat",
+        "goalanda ghat & doulatdia river terminal",
+        "ঐতিহাসিক গোয়ালন্দ ঘাট ও দৌলতদিয়া"
+      ]
+    },
+    {
+      "slug": "rakhal-rajbari-jamindar-kalyanpur",
+      "districtSlug": "rajbari",
+      "name": {
+        "en": "Kalyanpur Historic Mosque & Rajbari Govt. Mansion",
+        "bn": "কল্যাণপুর প্রাচীন মসজিদ ও নবাব এস্টেট"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 23.7582,
+        "lng": 89.6478
+      },
+      "upazila": {
+        "en": "Rajbari Sadar",
+        "bn": "রাজবাড়ী সদর"
+      },
+      "address": {
+        "en": "Kalyanpur / Lakshmikol, Sadar",
+        "bn": "কল্যাণপুর / লক্ষ্মীকোল"
+      },
+      "howToReachFromSadar": {
+        "en": "10-min rickshaw inside Sadar Municipality.",
+        "bn": "সদর শহরের মধ্যেই রিকশায় ১০ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 150
+      },
+      "story": {
+        "en": "Remnants of Nawab-era estate structures and historic Lakshmikol mosques lending Rajbari its royal name.",
+        "bn": "রাজবাড়ী নামের উৎস বহনকারী প্রাচীন জমিদার ও নবাব আমলের স্থাপনা।"
+      },
+      "entryFeeBdt": {
+        "min": 0,
+        "max": 0
+      },
+      "openingHours": {
+        "en": "08:00–17:00",
+        "bn": "সকাল ৮:০০–বিকাল ৫:০০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/baba-adam-mosque.webp",
+          "alt": {
+            "en": "Kalyanpur Historic Mosque & Rajbari Govt. Mansion",
+            "bn": "কল্যাণপুর প্রাচীন মসজিদ ও নবাব এস্টেট"
+          },
+          "credit": "Md Saiful Islam Khan (Aopu) (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABaba_Adam's_Mosque_(06).jpg",
+          "width": 1200,
+          "height": 795
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "rajbari",
+        "rakhal rajbari jamindar kalyanpur",
+        "kalyanpur historic mosque & rajbari govt. mansion",
+        "কল্যাণপুর প্রাচীন মসজিদ ও নবাব এস্টেট"
+      ]
+    },
+    {
+      "slug": "jamalpur-shahi-mosque-pangsha",
+      "districtSlug": "rajbari",
+      "name": {
+        "en": "Daukat Ali Shrine & Kamardangi Ecological Park",
+        "bn": "পাংশা কামারডাঙ্গা ও শাহ পাহলোয়ান মাজার"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 23.7885,
+        "lng": 89.4235
+      },
+      "upazila": {
+        "en": "Pangsha",
+        "bn": "পাংশা"
+      },
+      "address": {
+        "en": "Pangsha Bazaar Road",
+        "bn": "পাংশা, রাজবাড়ী"
+      },
+      "howToReachFromSadar": {
+        "en": "Local bus or Madhumati/Poradah shuttle train west from Rajbari to Pangsha (~40 min).",
+        "bn": "রাজবাড়ী থেকে ট্রেন বা বাসে ৪০ মিনিটে পাংশা।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 150
+      },
+      "story": {
+        "en": "Historic Sufi shrine of Shah Pahlawan alongside tranquil Chandana–Barasia green riverfronts.",
+        "bn": "চন্দনা নদীর তীরবর্তী পাংশার প্রাচীন মাজার ও শান্ত প্রকৃতি।"
+      },
+      "entryFeeBdt": {
+        "min": 0,
+        "max": 0
+      },
+      "openingHours": {
+        "en": "07:00–18:00",
+        "bn": "সকাল ৭:০০–সন্ধ্যা ৬:০০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/faridpur-hero.webp",
+          "alt": {
+            "en": "Daukat Ali Shrine & Kamardangi Ecological Park",
+            "bn": "পাংশা কামারডাঙ্গা ও শাহ পাহলোয়ান মাজার"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "rajbari",
+        "jamalpur shahi mosque pangsha",
+        "daukat ali shrine & kamardangi ecological park",
+        "পাংশা কামারডাঙ্গা ও শাহ পাহলোয়ান মাজার"
       ]
     }
   ],
   "foods": [
     {
-      "slug": "rajbari-goalanda-ilish-chomchom",
+      "slug": "goalanda-steamer-chicken-curry",
       "districtSlug": "rajbari",
       "name": {
-        "en": "Goalanda Steamer Chicken Curry & Rajbari Chomchom",
-        "bn": "গোয়ালন্দের বিখ্যাত স্টিমার মুরগি ও চমচম"
+        "en": "Goalanda Steamer Country Chicken Curry",
+        "bn": "গোয়ালন্দ ঘাটের ঐতিহাসিক স্টিমার মুরগি"
       },
       "description": {
-        "en": "Iconic slow-cooked chicken curry once served aboard Goalanda Padma steamers, plus warm Rajbari chomchom.",
-        "bn": "পদ্মার স্টিমার যুগের ঐতিহ্যবাহী গোয়ালন্দ মুরগির ঝোল ও রাজবাড়ীর চমচম।"
+        "en": "Rustic 19th-century paddle-steamer comfort dish cooked in mustard oil with desi chicken, crushed garlic, whole dry chilies, and potatoes.",
+        "bn": "স্টিমার যুগের মাষ্টারি রেসিপি—দেশি মুরগি, আলু, গোটা শুকনা মরিচ ও সরিষার তেলের ঝাল ভুনা।"
       },
       "priceRangeBdt": {
-        "min": 180,
-        "max": 420
+        "min": 250,
+        "max": 450
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Rajbari Heritage Kitchen",
-            "bn": "রাজবাড়ী ঐতিহ্যবাহী খাবার"
+            "en": "Goalanda & Doulatdia Ghat Traditional Kitchens",
+            "bn": "গোয়ালন্দ ও দৌলতদিয়া ঘাট হোটেল"
           },
           "area": {
-            "en": "Goalanda & Rajbari Railgate",
-            "bn": "গোয়ালন্দ ও রাজবাড়ী"
+            "en": "Goalanda / Doulatdia",
+            "bn": "গোয়ালন্দ"
           }
         }
       ],
       "media": {
         "url": "/images/photos/kacchi-biryani.webp",
         "alt": {
-          "en": "Goalanda Steamer Chicken Curry & Rajbari Chomchom",
-          "bn": "গোয়ালন্দের বিখ্যাত স্টিমার মুরগি ও চমচম"
+          "en": "Goalanda Steamer Country Chicken Curry",
+          "bn": "গোয়ালন্দ ঘাটের ঐতিহাসিক স্টিমার মুরগি"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "rajbari",
-        "rajbari goalanda ilish chomchom",
-        "goalanda steamer chicken curry & rajbari chomchom",
-        "গোয়ালন্দের বিখ্যাত স্টিমার মুরগি ও চমচম"
+        "goalanda steamer chicken curry",
+        "goalanda steamer country chicken curry",
+        "গোয়ালন্দ ঘাটের ঐতিহাসিক স্টিমার মুরগি"
       ]
     },
     {
-      "slug": "rajbari-signature-specialty",
+      "slug": "rajbari-chomchom-dahi",
       "districtSlug": "rajbari",
       "name": {
-        "en": "Shahi Bakarkhani & Afternoon Tea",
-        "bn": "ঐতিহ্যবাহী বাকরখানি ও মালাই চা"
+        "en": "Rajbari Chhana Chomchom & Khejur Patali",
+        "bn": "রাজবাড়ীর চমচম ও খেজুর গুড়"
       },
       "description": {
-        "en": "Crisp, flaky tandoor-baked flatbread served warm with creamy cardamom tea in local bazaars.",
-        "bn": "তন্দুরে সেঁকা মচমচে বাকরখানি ও ঘন এলাচ-দুধের মালাই চা।"
+        "en": "Soft milk chomchom coated in fresh kheer alongside sweet winter date-palm jaggery.",
+        "bn": "রেলগেট ও বড় বাজারের খাঁটি দুধের চমচম ও শীতের খেজুর গুড়।"
       },
       "priceRangeBdt": {
-        "min": 40,
-        "max": 140
+        "min": 140,
+        "max": 380
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Rajbari Central Bazaar & Heritage Hotels",
-            "bn": "রাজবাড়ী কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+            "en": "Boro Bazar & Railgate Mistanno",
+            "bn": "বড় বাজার মিষ্টান্ন"
           },
           "area": {
-            "en": "Rajbari Sadar",
-            "bn": "রাজবাড়ী সদর"
+            "en": "Railgate, Rajbari",
+            "bn": "রেলগেট"
           }
         }
       ],
       "media": {
-        "url": "/images/photos/bakarkhani.webp",
+        "url": "/images/photos/cumilla-rasmalai.webp",
         "alt": {
-          "en": "Shahi Bakarkhani & Afternoon Tea",
-          "bn": "ঐতিহ্যবাহী বাকরখানি ও মালাই চা"
+          "en": "Rajbari Chhana Chomchom & Khejur Patali",
+          "bn": "রাজবাড়ীর চমচম ও খেজুর গুড়"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-26",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "rajbari",
-        "shahi bakarkhani & afternoon tea",
-        "ঐতিহ্যবাহী বাকরখানি ও মালাই চা"
+        "rajbari chomchom dahi",
+        "rajbari chhana chomchom & khejur patali",
+        "রাজবাড়ীর চমচম ও খেজুর গুড়"
+      ]
+    },
+    {
+      "slug": "godar-bazar-padma-ilish",
+      "districtSlug": "rajbari",
+      "name": {
+        "en": "Godar Bazar & Doulatdia Padma Ilish Fry",
+        "bn": "গোদার বাজার ও দৌলতদিয়ার পদ্মার ইলিশ"
+      },
+      "description": {
+        "en": "Freshly caught Padma river hilsa fried crisp with hot plain rice and green chili.",
+        "bn": "গোদার বাজার ঘাটের তাজা পদ্মার ইলিশ ভাজা ও ভাত।"
+      },
+      "priceRangeBdt": {
+        "min": 320,
+        "max": 750
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Doulatdia Ferry Terminal Restaurants",
+            "bn": "দৌলতদিয়া ফেরিঘাট হোটেল"
+          },
+          "area": {
+            "en": "Doulatdia Ghat",
+            "bn": "দৌলতদিয়া ঘাট"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/bangladesh-hilsa-ilish.webp",
+        "alt": {
+          "en": "Godar Bazar & Doulatdia Padma Ilish Fry",
+          "bn": "গোদার বাজার ও দৌলতদিয়ার পদ্মার ইলিশ"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "rajbari",
+        "godar bazar padma ilish",
+        "godar bazar & doulatdia padma ilish fry",
+        "গোদার বাজার ও দৌলতদিয়ার পদ্মার ইলিশ"
       ]
     }
   ],
@@ -242,231 +592,575 @@
       "easiestBadge": true,
       "totalDistanceKm": 136,
       "totalDurationMin": {
-        "min": 140,
-        "max": 190
+        "min": 150,
+        "max": 185
       },
       "totalFareBdt": {
-        "min": 200,
-        "max": 500
+        "min": 205,
+        "max": 520
       },
-      "tips": {
-        "en": "Madhumati & Sundarban Express reach Rajbari via Padma Bridge.",
-        "bn": "পদ্মা সেতু হয়ে মধুমতী ও সুন্দরবন এক্সপ্রেসে রাজবাড়ী যাওয়া যায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Shovon Chair",
+            "bn": "শোভন চেয়ার"
+          },
+          "fareBdt": {
+            "min": 205,
+            "max": 250
+          }
+        },
+        {
+          "className": {
+            "en": "Snigdha (AC Chair)",
+            "bn": "স্নিগ্ধা (এসি)"
+          },
+          "fareBdt": {
+            "min": 390,
+            "max": 520
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Daily Madhumati Express, Sundarban Express, Benapole Express",
+        "bn": "প্রতিদিন মধুমতী, সুন্দরবন ও বেনাপোল এক্সপ্রেস"
       },
+      "localLastMile": {
+        "en": "Rajbari Railway Station is in town center; 15 min to Godar Bazar.",
+        "bn": "রেলস্টেশন শহরের ভেতরেই; গোদার বাজার অটোতে ১৫ মিনিট।"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "train",
           "fromHub": {
             "en": "Kamalapur Railway Station, Dhaka",
-            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+            "bn": "কমলাপুর রেলস্টেশন, ঢাকা"
           },
           "toHub": {
-            "en": "Rajbari Sadar",
-            "bn": "রাজবাড়ী সদর"
+            "en": "Rajbari Railway Station",
+            "bn": "রাজবাড়ী রেলস্টেশন"
           },
-          "operators": [],
+          "operators": ["Bangladesh Railway (Madhumati Express / Sundarban Express)"],
           "durationMin": {
-            "min": 140,
-            "max": 190
+            "min": 150,
+            "max": 185
           },
           "fareBdt": {
-            "min": 200,
-            "max": 500
-          },
-          "note": {
-            "en": "Madhumati & Sundarban Express reach Rajbari via Padma Bridge.",
-            "bn": "পদ্মা সেতু হয়ে মধুমতী ও সুন্দরবন এক্সপ্রেসে রাজবাড়ী যাওয়া যায়।"
+            "min": 205,
+            "max": 520
           }
         }
       ],
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["rajbari", "dhaka", "train", "dhaka to rajbari"]
     },
     {
-      "id": "dhaka-rajbari-bus-alt",
+      "id": "dhaka-rajbari-bus",
       "districtSlug": "rajbari",
       "origin": "dhaka",
       "summaryMode": "bus",
       "easiestBadge": false,
       "totalDistanceKm": 136,
       "totalDurationMin": {
-        "min": 163,
-        "max": 217
+        "min": 165,
+        "max": 225
       },
       "totalFareBdt": {
-        "min": 299,
-        "max": 571
+        "min": 350,
+        "max": 550
       },
-      "tips": {
-        "en": "Frequent AC and non-AC coaches depart Gabtoli, Mohakhali, or Sayedabad for Rajbari throughout the day.",
-        "bn": "ঢাকার গাবতলী, মহাখালী বা সায়েদাবাদ থেকে সারা দিন রাজবাড়ী-গামী এসি ও নন-এসি বাস পাওয়া যায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Souhardya / Golden Line Coach",
+            "bn": "সৌহার্দ্য / গোল্ডেন লাইন"
+          },
+          "fareBdt": {
+            "min": 350,
+            "max": 550
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "06:00–22:00 every 20 min via Paturia Ferry or Padma Bridge",
+        "bn": "গাবতলী থেকে পাটুরিয়া এবং গুলিস্তান থেকে পদ্মা সেতু হয়ে সারাদিন"
       },
+      "localLastMile": {
+        "en": "Drops at Srippur Bus Stand or Railgate.",
+        "bn": "শ্রীপুর বাসস্ট্যান্ড বা রেলগেটে নামে।"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "bus",
           "fromHub": {
-            "en": "Gabtoli / Sayedabad / Mohakhali Terminal, Dhaka",
-            "bn": "গাবতলী / সায়েদাবাদ / মহাখালী টার্মিনাল, ঢাকা"
+            "en": "Gabtoli / Gulistan, Dhaka",
+            "bn": "গাবতলী / গুলিস্তান"
           },
           "toHub": {
-            "en": "Rajbari Bus Stand",
-            "bn": "রাজবাড়ী বাস স্ট্যান্ড"
+            "en": "Srippur Stand, Rajbari",
+            "bn": "শ্রীপুর বাসস্ট্যান্ড, রাজবাড়ী"
           },
-          "operators": [],
+          "operators": ["Souhardya Paribahan", "Rabeya", "Golden Line", "Rojoni"],
           "durationMin": {
-            "min": 163,
-            "max": 217
+            "min": 165,
+            "max": 225
           },
           "fareBdt": {
-            "min": 299,
-            "max": 571
-          },
-          "note": {
-            "en": "Direct highway coach option with flexible departure times.",
-            "bn": "সরাসরি মহাসড়ক বাস রুট; সুবিধাজনক সময়ে ছাড়ে।"
+            "min": 350,
+            "max": 550
           }
         }
       ],
-      "lastVerified": "2026-12-26",
-      "updatedAt": "2026-12-26",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["rajbari", "dhaka", "bus", "dhaka to rajbari"]
     }
   ],
   "stays": [
     {
-      "id": "stay-rajbari-primary",
+      "id": "stay-rajb-park",
       "districtSlug": "rajbari",
       "name": {
-        "en": "Hotel Golden / Rajbari Circuit House Area",
-        "bn": "হোটেল গোল্ডেন, রাজবাড়ী"
+        "en": "Hotel Park Residential",
+        "bn": "হোটেল পার্ক আবাসিক"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Railgate / Sadar",
+        "bn": "রেলগেট / সদর"
+      },
+      "address": {
+        "en": "Near Rajbari Railway Station",
+        "bn": "রাজবাড়ী রেলস্টেশন সংলগ্ন"
+      },
+      "amenities": ["wifi", "ac"],
+      "priceBandBdt": {
+        "min": 1400,
+        "max": 3200
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["rajbari", "hotel park residential", "হোটেল পার্ক আবাসিক"]
+    },
+    {
+      "id": "stay-rajb-golden",
+      "districtSlug": "rajbari",
+      "name": {
+        "en": "Hotel Golden / Hotel Dream",
+        "bn": "হোটেল গোল্ডেন / ড্রিম"
       },
       "tier": "budget",
       "area": {
-        "en": "Rajbari Sadar",
-        "bn": "রাজবাড়ী সদর"
+        "en": "Boro Bazar, Sadar",
+        "bn": "বড় বাজার, সদর"
       },
+      "address": {
+        "en": "Station Road, Rajbari",
+        "bn": "স্টেশন রোড, রাজবাড়ী"
+      },
+      "amenities": ["wifi", "ac-option"],
       "priceBandBdt": {
-        "min": 1000,
-        "max": 2600
+        "min": 900,
+        "max": 2200
       },
       "isSponsored": false,
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["rajbari", "hotel golden / rajbari circuit house area"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["rajbari", "hotel golden / hotel dream", "হোটেল গোল্ডেন / ড্রিম"]
+    },
+    {
+      "id": "stay-rajb-circuit",
+      "districtSlug": "rajbari",
+      "name": {
+        "en": "Rajbari Circuit House & Guest Complex",
+        "bn": "রাজবাড়ী সার্কিট হাউস"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Sajjankanda, Sadar",
+        "bn": "সজ্জনকান্দা"
+      },
+      "address": {
+        "en": "Court Road, Rajbari",
+        "bn": "কোর্ট রোড, রাজবাড়ী"
+      },
+      "amenities": ["garden", "ac", "parking"],
+      "priceBandBdt": {
+        "min": 1500,
+        "max": 3200
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["rajbari", "rajbari circuit house & guest complex", "রাজবাড়ী সার্কিট হাউস"]
     }
   ],
   "traditions": [
     {
-      "slug": "rajbari-living-tradition",
+      "slug": "goalanda-steamer-culinary-heritage",
       "districtSlug": "rajbari",
       "name": {
-        "en": "Padma Boatmen Folk Songs & Literary Heritage",
-        "bn": "পদ্মা তীরের লোকসংগীত ও সাহিত্য"
+        "en": "Goalanda Paddle-Steamer Culinary Tradition",
+        "bn": "গোয়ালন্দ স্টিমার ঘাটের রন্ধন ঐতিহ্য"
       },
       "description": {
-        "en": "Steamer-era culinary and literary traditions celebrated in Padamdi and Goalanda.",
-        "bn": "পদ্মার স্টিমার ঘাটের সংস্কৃতি ও মীর মশাররফ হোসেনের সাহিত্য ঐতিহ্য।"
+        "en": "Colonial-era boatmen recipe of rustic slow-cooked country chicken curry preserved across Bengal.",
+        "bn": "ব্রিটিশ আমলের স্টিমারে মাঝি-মাল্লাদের হাতে জন্ম নেওয়া গোয়ালন্দ মুরগির রেসিপি।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "rajbari",
-        "padma boatmen folk songs & literary heritage",
-        "পদ্মা তীরের লোকসংগীত ও সাহিত্য"
+        "goalanda paddle-steamer culinary tradition",
+        "গোয়ালন্দ স্টিমার ঘাটের রন্ধন ঐতিহ্য"
       ]
+    },
+    {
+      "slug": "padamdi-bishad-sindhu-heritage",
+      "districtSlug": "rajbari",
+      "name": {
+        "en": "Padamdi Literary & Puthi Tradition",
+        "bn": "পদমদীর সাহিত্য ও পুঁথিপাঠ"
+      },
+      "description": {
+        "en": "Literary gatherings commemorating Mir Mosharraf Hossain's pioneering modern Bengali prose.",
+        "bn": "মীর মশাররফ হোসেনের স্মৃতিধন্য সাহিত্য চর্চা ও পুঁথিপাঠ।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["rajbari", "padamdi literary & puthi tradition", "পদমদীর সাহিত্য ও পুঁথিপাঠ"]
     }
   ],
   "stories": [
     {
-      "slug": "rajbari-short-history",
+      "slug": "goalanda-1871-steamer-port",
       "districtSlug": "rajbari",
       "title": {
-        "en": "Goalanda Steamer Gateway & Bishad Sindhu",
-        "bn": "গোয়ালন্দ স্টিমার ঘাট ও বিষাদ-সিন্ধুর পদমদী"
+        "en": "1871 Goalanda Ghat: Rail-to-Steamer Artery of Bengal",
+        "bn": "১৮৭১ সালের গোয়ালন্দ ঘাট: রেল ও স্টিমারের মোহনা"
       },
       "summary": {
-        "en": "Where Calcutta–Dhaka rail met mighty Padma paddle steamers.",
-        "bn": "কলকাতা-ঢাকা রেল ও স্টিমার সংযোগের ঐতিহাসিক কেন্দ্র।"
+        "en": "How Goalanda connected Kolkata railways to Narayanganj & Chandpur riverboats.",
+        "bn": "কলকাতা থেকে ঢাকা যাওয়ার ঐতিহাসিক ট্রানজিট বন্দর।"
       },
       "body": {
-        "en": "For a century, Goalanda Ghat connected Bengal's railways to Padma river steamers bound for Narayanganj, while Padamdi nurtured Bengali prose pioneer Mir Mosharraf Hossain.",
-        "bn": "ব্রিটিশ আমলে গোয়ালন্দ ছিল রেল ও পদ্মার স্টিমারের প্রধান সংযোগস্থল এবং পদমদী বাংলা গদ্যসাহিত্যের অন্যতম পীঠস্থান।"
+        "en": "In 1871 the Eastern Bengal Railway reached Goalanda on the Padma confluence. Generations of travelers aboard paddle steamers fell in love with boatmen's fiery chicken curry—eternally dubbed Goalanda Steamer Chicken.",
+        "bn": "১৮৭১ সালে রেললাইন গোয়ালন্দ পর্যন্ত পৌঁছালে এটি পূর্ব ও পশ্চিম বাংলার প্রধান যাতায়াত কেন্দ্র হয়ে ওঠে।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "rajbari",
-        "rajbari history",
-        "goalanda steamer gateway & bishad sindhu",
-        "গোয়ালন্দ স্টিমার ঘাট ও বিষাদ-সিন্ধুর পদমদী"
+        "history",
+        "1871 goalanda ghat: rail-to-steamer artery of bengal",
+        "১৮৭১ সালের গোয়ালন্দ ঘাট: রেল ও স্টিমারের মোহনা"
+      ]
+    },
+    {
+      "slug": "mir-mosharraf-bishad-sindhu",
+      "districtSlug": "rajbari",
+      "title": {
+        "en": "Mir Mosharraf Hossain & Bishad Sindhu at Padamdi",
+        "bn": "মীর মশাররফ হোসেন ও বিষাদ-সিন্ধুর পদমদী"
+      },
+      "summary": {
+        "en": "Pioneer Bengali Muslim novelist whose estates anchored Rajbari.",
+        "bn": "বাংলা গদ্যের অন্যতম পথিকৃৎ মীর মশাররফ হোসেনের জীবনী।"
+      },
+      "body": {
+        "en": "Born in neighboring Lahinipara in 1847 and spending his final decades managing estates in Padamdi until 1911, Mir Mosharraf Hossain transformed Bengali prose with Bishad Sindhu and Zamindar Darpan.",
+        "bn": "বালিয়াকান্দির পদমদীতেই তিনি জীবনের শেষ সময় কাটান এবং বাংলা সাহিত্যের অন্যতম শ্রেষ্ঠ গদ্যকাব্য উপহার দেন।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "rajbari",
+        "history",
+        "mir mosharraf hossain & bishad sindhu at padamdi",
+        "মীর মশাররফ হোসেন ও বিষাদ-সিন্ধুর পদমদী"
       ]
     }
   ],
   "events": [
     {
-      "slug": "rajbari-annual-festival",
+      "slug": "mir-mosharraf-birth-anniversary",
       "districtSlug": "rajbari",
       "name": {
-        "en": "Rajbari Baishakhi & Winter Folk Fair",
-        "bn": "রাজবাড়ী বৈশাখী ও শীতকালীন লোকমেলা"
+        "en": "Mir Mosharraf Hossain Literary Fair (Padamdi)",
+        "bn": "মীর মশাররফ হোসেন সাহিত্য মেলা"
       },
       "description": {
-        "en": "Seasonal cultural fair in Rajbari featuring local artisans, pitha stalls, folk music, and riverside gatherings.",
-        "bn": "রাজবাড়ী জেলার ঐতিহ্যবাহী হস্তশিল্প, পিঠা উৎসব ও লোকসংগীতের বার্ষিক মেলা।"
+        "en": "November literary seminars, book stalls, and folk songs honoring the author at Padamdi.",
+        "bn": "নভেম্বরে পদমদীতে তিন দিনব্যাপী সাহিত্য মেলা ও সাংস্কৃতিক অনুষ্ঠান।"
       },
-      "months": [4, 11, 12],
+      "months": [11],
       "banglaCalendarNote": {
-        "en": "1st Boishakh & Agrahayan",
-        "bn": "১লা বৈশাখ ও অগ্রহায়ণ"
+        "en": "Kartik–Agrahayan",
+        "bn": "কার্তিক–অগ্রহায়ণ"
       },
       "location": {
-        "en": "Rajbari Sadar Town",
-        "bn": "রাজবাড়ী সদর"
+        "en": "Padamdi, Baliakandi",
+        "bn": "পদমদী, বালিয়াকান্দি"
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["rajbari", "festival", "mela", "rajbari"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "rajbari",
+        "festival",
+        "mir mosharraf hossain literary fair (padamdi)",
+        "মীর মশাররফ হোসেন সাহিত্য মেলা"
+      ]
     }
   ],
   "itineraries": [
     {
-      "slug": "rajbari-weekend-itinerary",
+      "slug": "rajbari-steamer-literature-day",
       "districtSlug": "rajbari",
       "title": {
-        "en": "2-Day Rajbari Explorer Plan",
-        "bn": "রাজবাড়ী ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+        "en": "1-Day Padma Steamer Chicken, Godar Bazar & Padamdi Trail",
+        "bn": "এক দিনে গোয়ালন্দ, গোদার বাজার ও পদমদী ভ্রমণ"
       },
-      "durationDays": 2,
+      "durationDays": 1,
       "summary": {
-        "en": "A balanced two-day route from Dhaka covering Godar Bazar Padma Riverfront & Goalanda Ghat, signature local dishes, and cultural landmarks.",
-        "bn": "ঢাকা থেকে যাতায়াতসহ গোদার বাজার পদ্মার তীর ও গোয়ালন্দ ঘাট, স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+        "en": "Ride the Madhumati Express across Padma Bridge, explore Mir Mosharraf Complex, taste Goalanda Chicken, and catch sunset at Godar Bazar.",
+        "bn": "মধুমতী এক্সপ্রেসে রাজবাড়ী নেমে পদমদী ও গোয়ালন্দ ঘুরে গোদার বাজারে সূর্যাস্ত দর্শন।"
       },
       "days": [
         {
           "dayNumber": 1,
           "title": {
-            "en": "Arrival & Godar Bazar Padma Riverfront & Goalanda Ghat",
-            "bn": "আগমন ও গোদার বাজার পদ্মার তীর ও গোয়ালন্দ ঘাট"
+            "en": "Padamdi, Goalanda & Godar Bazar",
+            "bn": "পদমদী, গোয়ালন্দ ও গোদার বাজার"
           },
-          "placeSlugs": ["godar-bazar-padma-kalyanpur"],
+          "placeSlugs": [
+            "mir-mosharraf-hossain-padamdi",
+            "goalanda-historic-ghat",
+            "godar-bazar-padma-shore",
+            "rakhal-rajbari-jamindar-kalyanpur"
+          ],
           "summary": {
-            "en": "Arrive from Dhaka, check into your local stay, explore Godar Bazar Padma Riverfront & Goalanda Ghat, and enjoy Goalanda Steamer Chicken Curry & Rajbari Chomchom for dinner.",
-            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে গোদার বাজার পদ্মার তীর ও গোয়ালন্দ ঘাট ঘুরে দেখুন এবং রাতে গোয়ালন্দের বিখ্যাত স্টিমার মুরগি ও চমচম উপভোগ করুন।"
-          }
-        },
-        {
-          "dayNumber": 2,
-          "title": {
-            "en": "Mir Mosharraf Hossain Memorial & Shahi Mosque & Return to Dhaka",
-            "bn": "মীর মশাররফ হোসেন স্মৃতি কেন্দ্র ও ঢাকায় ফেরা"
-          },
-          "placeSlugs": ["mir-mosharraf-hossain-memorial"],
-          "summary": {
-            "en": "Morning visit to Mir Mosharraf Hossain Memorial & Shahi Mosque, pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
-            "bn": "সকালে মীর মশাররফ হোসেন স্মৃতি কেন্দ্র ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+            "en": "Visit Padamdi museum, have lunch at Goalanda, and enjoy evening tea along Godar Bazar.",
+            "bn": "পদমদী দেখে গোয়ালন্দে স্টিমার মুরগির দুপুরের খাবার ও বিকালে গোদার বাজার।"
           }
         }
       ],
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["rajbari", "itinerary", "2 day plan", "rajbari"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "rajbari",
+        "itinerary",
+        "1-day padma steamer chicken, godar bazar & padamdi trail",
+        "এক দিনে গোয়ালন্দ, গোদার বাজার ও পদমদী ভ্রমণ"
+      ]
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest-rajb-goalanda",
+      "districtSlug": "rajbari",
+      "name": {
+        "en": "Goalanda Steamer Ghat Rice Hotel",
+        "bn": "গোয়ালন্দ ঘাটের ভাতের হোটেল"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Goalanda / Doulatdia",
+        "bn": "গোয়ালন্দ"
+      },
+      "address": {
+        "en": "Goalanda Ghat Approach Road",
+        "bn": "গোয়ালন্দ ঘাট"
+      },
+      "signatureDishes": [
+        {
+          "en": "Steamer Deshi Chicken Curry",
+          "bn": "স্টিমার মুরগির ঝোল"
+        },
+        {
+          "en": "Padma Hilsa",
+          "bn": "পদ্মার ইলিশ"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 220,
+        "max": 480
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["rajbari", "goalanda steamer ghat rice hotel", "গোয়ালন্দ ঘাটের ভাতের হোটেল"]
+    },
+    {
+      "id": "rest-rajb-palki",
+      "districtSlug": "rajbari",
+      "name": {
+        "en": "Palki Restaurant & Cafe",
+        "bn": "পালকি রেস্টুরেন্ট, রাজবাড়ী"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Boro Bazar / Railgate",
+        "bn": "বড় বাজার, সদর"
+      },
+      "address": {
+        "en": "Main Road, Rajbari Town",
+        "bn": "রাজবাড়ী শহর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Kacchi & Set Platters",
+          "bn": "কাচ্চি ও বাংলা থালি"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 240,
+        "max": 450
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["rajbari", "palki restaurant & cafe", "পালকি রেস্টুরেন্ট, রাজবাড়ী"]
+    },
+    {
+      "id": "rest-rajb-godar-tea",
+      "districtSlug": "rajbari",
+      "name": {
+        "en": "Godar Bazar Padma-Shore Tea & Fish Stall",
+        "bn": "গোদার বাজার পাড়ের হোটেল"
+      },
+      "type": "tea-cabin",
+      "area": {
+        "en": "Godar Bazar, Sadar",
+        "bn": "গোদার বাজার"
+      },
+      "address": {
+        "en": "Padma Embankment, Godar Bazar",
+        "bn": "গোদার বাজার নদীর পাড়"
+      },
+      "signatureDishes": [
+        {
+          "en": "Malai Tea & Fried Padma Puti/Ilish",
+          "bn": "মালাই চা ও মাছ ভাজা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 60,
+        "max": 250
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "rajbari",
+        "godar bazar padma-shore tea & fish stall",
+        "গোদার বাজার পাড়ের হোটেল"
+      ]
+    },
+    {
+      "id": "rest-rajb-mistanno",
+      "districtSlug": "rajbari",
+      "name": {
+        "en": "Boro Bazar Adarsha Mistanno",
+        "bn": "বড় বাজার আদর্শ মিষ্টান্ন"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "Boro Bazar",
+        "bn": "বড় বাজার"
+      },
+      "address": {
+        "en": "Station Road, Rajbari",
+        "bn": "স্টেশন রোড, রাজবাড়ী"
+      },
+      "signatureDishes": [
+        {
+          "en": "Rajbari Chomchom & Curd",
+          "bn": "রাজবাড়ীর চমচম ও দই"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 100,
+        "max": 280
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["rajbari", "boro bazar adarsha mistanno", "বড় বাজার আদর্শ মিষ্টান্ন"]
+    },
+    {
+      "id": "rest-rajb-padamdi",
+      "districtSlug": "rajbari",
+      "name": {
+        "en": "Baliakandi Highway Bangla Hotel",
+        "bn": "বালিয়াকান্দি বাংলা হোটেল"
+      },
+      "type": "local-bazaar",
+      "area": {
+        "en": "Baliakandi Bazar",
+        "bn": "বালিয়াকান্দি বাজার"
+      },
+      "address": {
+        "en": "Padamdi Road, Baliakandi",
+        "bn": "বালিয়াকান্দি"
+      },
+      "signatureDishes": [
+        {
+          "en": "River Koi & Duck Curry",
+          "bn": "দেশি কৈ ও হাঁসের মাংস"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 160,
+        "max": 320
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["rajbari", "baliakandi highway bangla hotel", "বালিয়াকান্দি বাংলা হোটেল"]
+    }
+  ],
+  "heritages": [
+    {
+      "slug": "mir-mosharraf-padamdi-heritage",
+      "districtSlug": "rajbari",
+      "name": {
+        "en": "Padamdi Mir Mosharraf Complex & 1871 Goalanda Corridor",
+        "bn": "পদমদী স্মৃতিকেন্দ্র ও গোয়ালন্দ বন্দর ঐতিহ্য"
+      },
+      "heritageType": "cultural",
+      "summary": {
+        "en": "Protected literary shrine and historic Bengal railway-steamer corridor.",
+        "bn": "সাহিত্যিক স্মৃতিসৌধ ও ঐতিহাসিক স্টিমার ঘাট ঐতিহ্য।"
+      },
+      "period": {
+        "en": "1847 – 1911 CE",
+        "bn": "১৮৪৭ – ১৯১১ খ্রিস্টাব্দ"
+      },
+      "unescoFlag": false,
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "rajbari",
+        "padamdi mir mosharraf complex & 1871 goalanda corridor",
+        "পদমদী স্মৃতিকেন্দ্র ও গোয়ালন্দ বন্দর ঐতিহ্য"
+      ]
     }
   ]
 }

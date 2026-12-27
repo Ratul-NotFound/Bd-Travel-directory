@@ -33,8 +33,8 @@
     "heroMedia": {
       "url": "/images/photos/shariatpur-hero.webp",
       "alt": {
-        "en": "Editorial vector vista representing Shariatpur district in dhaka division",
-        "bn": "ঢাকা বিভাগের শরীয়তপুর জেলার দৃশ্যপট"
+        "en": "Scenic landmark and cultural heritage of Shariatpur District",
+        "bn": "শরীয়তপুর জেলার ঐতিহাসিক ও প্রাকৃতিক দৃশ্যপট"
       },
       "credit": "Chishtinagarkhanka-e-chishtia (Wikimedia Commons)",
       "license": "cc-by-sa",
@@ -44,28 +44,182 @@
     },
     "bestMonths": [11, 12, 1, 2],
     "nearbyDistrictSlugs": ["munshiganj", "madaripur", "chandpur", "barishal"],
-    "updatedAt": "2026-12-15",
-    "searchAliases": ["shariatpur", "শরীয়তপুর", "zajira", "sureshwar"]
+    "updatedAt": "2026-12-27",
+    "searchAliases": ["shariatpur", "শরীয়তপুর", "zajira", "sureshwar"],
+    "introStory": {
+      "en": "Linked straight to Dhaka across the Padma Bridge at Jajira, Shariatpur blends soaring views of the Padma Bridge with ancient Kartikpur Zamindar mansions, tiered Rudrakar Math temple towers, Sufi Sureswar Darbar, and sizzling Naria river hilsa.",
+      "bn": "পদ্মা সেতুর জাজিরা প্রান্ত হয়ে মাত্র দুই ঘণ্টার দূরত্বে শরীয়তপুরে রয়েছে কার্তিকপুর জমিদার বাড়ি, রুদ্রকর মঠ, পদ্মা পাড়ের সুরেশ্বর দরবার শরীফ এবং নড়িয়ার তাজা পদ্মার ইলিশ।"
+    },
+    "climateSummary": {
+      "en": "November–March brings crisp skies along Jajira embankments; winter also yields authentic clay-pot Bibikhana pitha.",
+      "bn": "নভেম্বর–মার্চ জাজিরা পদ্মা পাড় ও ঐতিহাসিক স্থাপনা ভ্রমণের সেরা সময়; শীতে পাওয়া যায় বিবিখানা পিঠা।"
+    },
+    "upazilas": [
+      {
+        "en": "Shariatpur Sadar (Palong)",
+        "bn": "শরীয়তপুর সদর (পালং)"
+      },
+      {
+        "en": "Jajira (Padma Bridge South)",
+        "bn": "জাজিরা (পদ্মা সেতু)"
+      },
+      {
+        "en": "Naria",
+        "bn": "নড়িয়া"
+      },
+      {
+        "en": "Bhedarganj",
+        "bn": "ভেদরগঞ্জ"
+      },
+      {
+        "en": "Zanjira / Gosairhat",
+        "bn": "গোসাইরহাট"
+      }
+    ],
+    "localTransportGuide": {
+      "en": "From Jajira Padma Bridge Toll Plaza or Premtola (Sadar), CNGs and auto-rickshaws connect to Rudrakar Math (BDT 25–40), Naria/Kartikpur (BDT 50–80), and Sureswar Darbar along the Padma bank.",
+      "bn": "সদর বা প্রেমতলা থেকে রুদ্রকর মঠ অটোতে ২৫–৪০ টাকা, নড়িয়া ও কার্তিকপুর ৫০–৮০ টাকা এবং জাজিরা পদ্মা পাড়ে সহজেই সিএনজি পাওয়া যায়।"
+    },
+    "dailyBudgetBdt": {
+      "budget": {
+        "min": 1000,
+        "max": 1800
+      },
+      "mid": {
+        "min": 2200,
+        "max": 4000
+      },
+      "luxury": {
+        "min": 4500,
+        "max": 9000
+      }
+    },
+    "emergencyContacts": {
+      "touristPolice": "Padma Bridge South & Sadar Police: +8801320105500 / 999",
+      "districtHospital": "Shariatpur Sadar Hospital: +88060161411",
+      "fireService": "16163 / 999"
+    },
+    "foreignVisitorInfo": {
+      "permitRequired": false,
+      "atmAndCashNote": {
+        "en": "ATMs operate in Palong (Sadar), Jajira, and Naria; carry cash for riverfront food stalls and CNGs.",
+        "bn": "সদর ও নড়িয়ায় এটিএম আছে; নগদ টাকা সাথে রাখুন।"
+      },
+      "networkCoverage": {
+        "en": "Strong 4G across expressway corridor and upazilas.",
+        "bn": "জেলাজুড়ে ভালো ৪জি নেটওয়ার্ক।"
+      },
+      "etiquetteAndSafety": {
+        "en": "Follow dress modesty when visiting Sureswar Darbar Sharif.",
+        "bn": "সুরেশ্বর দরবার শরীফে প্রবেশের সময় শালীন পোশাক বজায় রাখুন।"
+      },
+      "touristPoliceContact": "999"
+    },
+    "directoryTags": ["heritage", "food", "day-trip"]
   },
   "places": [
     {
-      "slug": "kartikpur-zamindar-bari-sureswar",
+      "slug": "jajira-padma-bridge-embankment",
       "districtSlug": "shariatpur",
       "name": {
-        "en": "Kartikpur Zamindar Bari & Sureswar Darbar",
-        "bn": "কার্তিকপুর জমিদার বাড়ি ও সুরেশ্বর দরবার"
+        "en": "Jajira Padma Bridge South Shore",
+        "bn": "জাজিরা পদ্মা সেতুর দক্ষিণ পাড়"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 23.3834,
+        "lng": 90.2612
+      },
+      "upazila": {
+        "en": "Jajira",
+        "bn": "জাজিরা"
+      },
+      "address": {
+        "en": "Naodoba / Jajira Approach Road",
+        "bn": "নাওডোবা, জাজিরা"
+      },
+      "howToReachFromSadar": {
+        "en": "Expressway bus from Dhaka drops directly at Naodoba / Jajira Padma Bridge end (~70 min).",
+        "bn": "ঢাকা থেকে পদ্মা সেতু পার হয়েই নাওডোবা ও জাজিরা প্রান্ত।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 150
+      },
+      "story": {
+        "en": "Breezy southern river embankment offering dramatic close-up views of the Padma Bridge spans and bustling evening hilsa kiosks.",
+        "bn": "পদ্মা সেতুর বিশাল কাঠামো দেখার জন্য জাজিরা প্রান্তের মনোরম নদীর পাড়।"
+      },
+      "entryFeeBdt": {
+        "min": 0,
+        "max": 0
+      },
+      "openingHours": {
+        "en": "Open all day",
+        "bn": "সারা দিন খোলা"
+      },
+      "bestMonths": [11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/shariatpur-hero.webp",
+          "alt": {
+            "en": "Jajira Padma Bridge South Shore",
+            "bn": "জাজিরা পদ্মা সেতুর দক্ষিণ পাড়"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "shariatpur",
+        "jajira padma bridge embankment",
+        "jajira padma bridge south shore",
+        "জাজিরা পদ্মা সেতুর দক্ষিণ পাড়"
+      ]
+    },
+    {
+      "slug": "kartikpur-zamindar-estate",
+      "districtSlug": "shariatpur",
+      "name": {
+        "en": "Kartikpur Zamindar Bari & Mango Groves",
+        "bn": "কার্তিকপুর জমিদার বাড়ি"
       },
       "category": "heritage",
       "coordinates": {
-        "lat": 23.2423,
-        "lng": 90.4348
+        "lat": 23.2554,
+        "lng": 90.4618
+      },
+      "upazila": {
+        "en": "Bhedarganj (Kartikpur)",
+        "bn": "ভেদরগঞ্জ (কার্তিকপুর)"
+      },
+      "address": {
+        "en": "Kartikpur Village, Bhedarganj",
+        "bn": "কার্তিকপুর, ভেদরগঞ্জ"
+      },
+      "howToReachFromSadar": {
+        "en": "30-min CNG east from Sadar via Naria (BDT 70).",
+        "bn": "সদর থেকে নড়িয়া হয়ে সিএনজিতে ৩০ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 150
       },
       "story": {
-        "en": "Historic 19th-century mansions and mango groves near Bhedarganj alongside the riverside Sureswar shrine.",
-        "bn": "ভেদরগঞ্জের কাছে কার্তিকপুরের প্রাচীন জমিদার বাড়ি ও পদ্মা তীরের সুরেশ্বর দরবার শরীফ।"
+        "en": "19th-century Chowdhury estate surrounded by tranquil ponds, brick mansions, and century-old mango orchards.",
+        "bn": "উনিশ শতকের চৌধুরী জমিদারদের ঐতিহাসিক প্রাসাদ ও প্রাচীন আমবাগান।"
+      },
+      "entryFeeBdt": {
+        "min": 0,
+        "max": 0
       },
       "openingHours": {
-        "en": "08:00–17:00",
+        "en": "08:00–17:00 daily",
         "bn": "সকাল ৮:০০–বিকাল ৫:০০"
       },
       "bestMonths": [11, 12, 1, 2],
@@ -74,43 +228,127 @@
         {
           "url": "/images/photos/shariatpur-hero.webp",
           "alt": {
-            "en": "Kartikpur Zamindar Bari & Sureswar Darbar",
-            "bn": "কার্তিকপুর জমিদার বাড়ি ও সুরেশ্বর দরবার"
+            "en": "Kartikpur Zamindar Bari & Mango Groves",
+            "bn": "কার্তিকপুর জমিদার বাড়ি"
           },
-          "credit": "Chishtinagarkhanka-e-chishtia (Wikimedia Commons)",
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chishtinagar.jpg",
-          "width": 1280,
-          "height": 720
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "shariatpur",
-        "kartikpur zamindar bari sureswar",
-        "kartikpur zamindar bari & sureswar darbar",
-        "কার্তিকপুর জমিদার বাড়ি ও সুরেশ্বর দরবার"
+        "kartikpur zamindar estate",
+        "kartikpur zamindar bari & mango groves",
+        "কার্তিকপুর জমিদার বাড়ি"
       ]
     },
     {
-      "slug": "rudrakar-math-padma-bridge-south",
+      "slug": "rudrakar-math-palong",
       "districtSlug": "shariatpur",
       "name": {
-        "en": "Rudrakar Math & Jajira Padma Shore",
-        "bn": "রুদ্রকর মঠ ও জাজিরা পদ্মা পাড়"
+        "en": "Rudrakar Tiered Brick Math",
+        "bn": "রুদ্রকর মঠ"
       },
-      "category": "nature",
+      "category": "heritage",
       "coordinates": {
-        "lat": 23.2563,
-        "lng": 90.4488
+        "lat": 23.1869,
+        "lng": 90.3541
+      },
+      "upazila": {
+        "en": "Shariatpur Sadar",
+        "bn": "শরীয়তপুর সদর"
+      },
+      "address": {
+        "en": "Rudrakar Village, Sadar",
+        "bn": "রুদ্রকর, সদর"
+      },
+      "howToReachFromSadar": {
+        "en": "10-min auto-rickshaw south of Shariatpur Sadar Chowrangi (BDT 30).",
+        "bn": "সদর চৌরঙ্গী থেকে অটোতে ১০ মিনিট (৩০ টাকা)।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 150
       },
       "story": {
-        "en": "Striking tiered brick temple in Rudrakar paired with breezy river embankments at Jajira near the Padma Bridge south end.",
-        "bn": "রুদ্রকরের প্রাচীন চূড়াযুক্ত মঠ ও পদ্মা সেতুর জাজিরা প্রান্তের মনোরম নদীর পাড়।"
+        "en": "Striking tall spired temple built by local zamindars featuring tiered brick spires and historical relief work.",
+        "bn": "বাংলার চিরায়ত চূড়াযুক্ত উঁচু ইটের মঠ ও কারুকার্যখচিত ঐতিহাসিক স্থাপনা।"
+      },
+      "entryFeeBdt": {
+        "min": 0,
+        "max": 0
       },
       "openingHours": {
-        "en": "07:00–18:00",
-        "bn": "সকাল ৭:০০–সন্ধ্যা ৬:০০"
+        "en": "08:00–17:30 daily",
+        "bn": "সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/baba-adam-mosque.webp",
+          "alt": {
+            "en": "Rudrakar Tiered Brick Math",
+            "bn": "রুদ্রকর মঠ"
+          },
+          "credit": "Md Saiful Islam Khan (Aopu) (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABaba_Adam's_Mosque_(06).jpg",
+          "width": 1200,
+          "height": 795
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "shariatpur",
+        "rudrakar math palong",
+        "rudrakar tiered brick math",
+        "রুদ্রকর মঠ"
+      ]
+    },
+    {
+      "slug": "sureswar-darbar-naria",
+      "districtSlug": "shariatpur",
+      "name": {
+        "en": "Sureswar Darbar Sharif (Padma Bank)",
+        "bn": "সুরেশ্বর দরবার শরীফ"
+      },
+      "category": "religious",
+      "coordinates": {
+        "lat": 23.3145,
+        "lng": 90.4539
+      },
+      "upazila": {
+        "en": "Naria",
+        "bn": "নড়িয়া"
+      },
+      "address": {
+        "en": "Sureswar, Naria",
+        "bn": "সুরেশ্বর, নড়িয়া"
+      },
+      "howToReachFromSadar": {
+        "en": "Auto-rickshaw or launch straight to Sureswar ghat on the Padma bank.",
+        "bn": "নড়িয়া বাজার থেকে অটোতে সুরেশ্বর দরবার শরীফ ঘাট।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 150
+      },
+      "story": {
+        "en": "Revered 19th-century Sufi shrine founded by Hazrat Jan Sharif Shah Sureswari beside the Padma River.",
+        "bn": "পদ্মা পাড়ে অবস্থিত হযরত জান শরীফ শাহ সুরেশ্বরীর ঐতিহাসিক সুফি দরবার।"
+      },
+      "entryFeeBdt": {
+        "min": 0,
+        "max": 0
+      },
+      "openingHours": {
+        "en": "Open all day",
+        "bn": "সারা দিন খোলা"
       },
       "bestMonths": [11, 12, 1, 2],
       "unescoFlag": false,
@@ -118,93 +356,157 @@
         {
           "url": "/images/photos/shariatpur-hero.webp",
           "alt": {
-            "en": "Rudrakar Math & Jajira Padma Shore",
-            "bn": "রুদ্রকর মঠ ও জাজিরা পদ্মা পাড়"
+            "en": "Sureswar Darbar Sharif (Padma Bank)",
+            "bn": "সুরেশ্বর দরবার শরীফ"
           },
-          "credit": "Chishtinagarkhanka-e-chishtia (Wikimedia Commons)",
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chishtinagar.jpg",
-          "width": 1280,
-          "height": 720
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "shariatpur",
-        "rudrakar math padma bridge south",
-        "rudrakar math & jajira padma shore",
-        "রুদ্রকর মঠ ও জাজিরা পদ্মা পাড়"
+        "sureswar darbar naria",
+        "sureswar darbar sharif (padma bank)",
+        "সুরেশ্বর দরবার শরীফ"
+      ]
+    },
+    {
+      "slug": "mahishar-digambar-burir-hat",
+      "districtSlug": "shariatpur",
+      "name": {
+        "en": "Burir Hat Shahi Mosque & Kirtinasha River",
+        "bn": "বুড়িরহাট শাহী মসজিদ ও কীর্তিনাশা পাড়"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 23.2265,
+        "lng": 90.3322
+      },
+      "upazila": {
+        "en": "Shariatpur Sadar",
+        "bn": "শরীয়তপুর সদর"
+      },
+      "address": {
+        "en": "Burir Hat / Kirtinasha Bank",
+        "bn": "বুড়িরহাট, কীর্তিনাশা তীর"
+      },
+      "howToReachFromSadar": {
+        "en": "15-min rickshaw west of Palong town center (BDT 40).",
+        "bn": "পালং বাজার থেকে পশ্চিম দিকে অটোতে ১৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 150
+      },
+      "story": {
+        "en": "Scenic Kirtinasha river bend paired with historic terracotta ruins and the old palace remnants of Mahishar.",
+        "bn": "কীর্তিনাশা নদীর বাঁক, মহিষারের ঐতিহাসিক ধ্বংসাবশেষ ও প্রাচীন মসজিদ।"
+      },
+      "entryFeeBdt": {
+        "min": 0,
+        "max": 0
+      },
+      "openingHours": {
+        "en": "08:00–17:30",
+        "bn": "সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/idrakpur-fort.webp",
+          "alt": {
+            "en": "Burir Hat Shahi Mosque & Kirtinasha River",
+            "bn": "বুড়িরহাট শাহী মসজিদ ও কীর্তিনাশা পাড়"
+          },
+          "credit": "Mithun Ahmed (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AEdrakpor_kella_in_Munshiganj_(1).JPG",
+          "width": 1200,
+          "height": 900
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "shariatpur",
+        "mahishar digambar burir hat",
+        "burir hat shahi mosque & kirtinasha river",
+        "বুড়িরহাট শাহী মসজিদ ও কীর্তিনাশা পাড়"
       ]
     }
   ],
   "foods": [
     {
-      "slug": "shariatpur-naria-ilish-bibikhana",
+      "slug": "naria-padma-ilish-fry",
       "districtSlug": "shariatpur",
       "name": {
-        "en": "Naria Padma Ilish & Bibikhana Pitha",
-        "bn": "নড়িয়ার পদ্মার ইলিশ ও বিবিখানা পিঠা"
+        "en": "Naria & Jajira Fresh Padma Ilish Fry",
+        "bn": "নড়িয়া ও জাজিরার পদ্মার ইলিশ ভাজা"
       },
       "description": {
-        "en": "River-fresh Padma hilsa from Naria ghat and saffron-scented steamed Bibikhana cake.",
-        "bn": "নড়িয়া ঘাটের পদ্মার ইলিশ এবং ঐতিহ্যবাহী বিবিখানা পিঠা।"
+        "en": "Freshly netted Padma river hilsa fried golden with spicy crushed onions and rice.",
+        "bn": "নড়িয়া ও জাজিরা ঘাটের টাটকা পদ্মার ইলিশ ভাজা ও গরম ভাত।"
       },
       "priceRangeBdt": {
-        "min": 250,
-        "max": 650
+        "min": 300,
+        "max": 800
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Shariatpur Heritage Kitchen",
-            "bn": "শরীয়তপুর ঐতিহ্যবাহী খাবার"
+            "en": "Jajira Padma Shore & Naria Ghat Hotels",
+            "bn": "জাজিরা ও নড়িয়া ঘাটের হোটেল"
           },
           "area": {
-            "en": "Naria Bazar & Jajira",
-            "bn": "নড়িয়া বাজার ও জাজিরা"
+            "en": "Jajira & Naria",
+            "bn": "জাজিরা ও নড়িয়া"
           }
         }
       ],
       "media": {
         "url": "/images/photos/bangladesh-hilsa-ilish.webp",
         "alt": {
-          "en": "Naria Padma Ilish & Bibikhana Pitha",
-          "bn": "নড়িয়ার পদ্মার ইলিশ ও বিবিখানা পিঠা"
+          "en": "Naria & Jajira Fresh Padma Ilish Fry",
+          "bn": "নড়িয়া ও জাজিরার পদ্মার ইলিশ ভাজা"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "shariatpur",
-        "shariatpur naria ilish bibikhana",
-        "naria padma ilish & bibikhana pitha",
-        "নড়িয়ার পদ্মার ইলিশ ও বিবিখানা পিঠা"
+        "naria padma ilish fry",
+        "naria & jajira fresh padma ilish fry",
+        "নড়িয়া ও জাজিরার পদ্মার ইলিশ ভাজা"
       ]
     },
     {
-      "slug": "shariatpur-signature-specialty",
+      "slug": "shariatpur-bibikhana-pitha",
       "districtSlug": "shariatpur",
       "name": {
-        "en": "Shahi Bakarkhani & Afternoon Tea",
-        "bn": "ঐতিহ্যবাহী বাকরখানি ও মালাই চা"
+        "en": "Shariatpur Heritage Bibikhana Pitha",
+        "bn": "শরীয়তপুরের ঐতিহ্যবাহী বিবিখানা পিঠা"
       },
       "description": {
-        "en": "Crisp, flaky tandoor-baked flatbread served warm with creamy cardamom tea in local bazaars.",
-        "bn": "তন্দুরে সেঁকা মচমচে বাকরখানি ও ঘন এলাচ-দুধের মালাই চা।"
+        "en": "Spiced steamed cake made with rice flour, palm jaggery, cardamom, and coconut milk baked in clay pots.",
+        "bn": "চালের গুঁড়া, খেজুর গুড় ও নারিকেলে তৈরি সুগন্ধি ঐতিহ্যবাহী বিবিখানা পিঠা।"
       },
       "priceRangeBdt": {
-        "min": 40,
-        "max": 140
+        "min": 150,
+        "max": 350
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Shariatpur Central Bazaar & Heritage Hotels",
-            "bn": "শরীয়তপুর কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+            "en": "Kartikpur & Palong Pitha Makers",
+            "bn": "পালং ও কার্তিকপুর"
           },
           "area": {
             "en": "Shariatpur Sadar",
@@ -213,22 +515,70 @@
         }
       ],
       "media": {
-        "url": "/images/photos/bakarkhani.webp",
+        "url": "/images/photos/coconut-pitha-bagerhat.webp",
         "alt": {
-          "en": "Shahi Bakarkhani & Afternoon Tea",
-          "bn": "ঐতিহ্যবাহী বাকরখানি ও মালাই চা"
+          "en": "Shariatpur Heritage Bibikhana Pitha",
+          "bn": "শরীয়তপুরের ঐতিহ্যবাহী বিবিখানা পিঠা"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-26",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "shariatpur",
-        "shahi bakarkhani & afternoon tea",
-        "ঐতিহ্যবাহী বাকরখানি ও মালাই চা"
+        "shariatpur bibikhana pitha",
+        "shariatpur heritage bibikhana pitha",
+        "শরীয়তপুরের ঐতিহ্যবাহী বিবিখানা পিঠা"
+      ]
+    },
+    {
+      "slug": "palong-sweets-chana",
+      "districtSlug": "shariatpur",
+      "name": {
+        "en": "Palong Chhana Sandesh & Curd",
+        "bn": "পালং বাজারের ছানার সন্দেশ ও দই"
+      },
+      "description": {
+        "en": "Traditional fresh-milk sweets sold across Palong Bazaar and Premtola.",
+        "bn": "পালং বাজার ও প্রেমতলার খাঁটি দুধের সন্দেশ ও দই।"
+      },
+      "priceRangeBdt": {
+        "min": 120,
+        "max": 320
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Palong Bazaar Sweet Shops",
+            "bn": "পালং বাজার মিষ্টান্ন"
+          },
+          "area": {
+            "en": "Palong Bazar",
+            "bn": "পালং বাজার"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/cumilla-rasmalai.webp",
+        "alt": {
+          "en": "Palong Chhana Sandesh & Curd",
+          "bn": "পালং বাজারের ছানার সন্দেশ ও দই"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "shariatpur",
+        "palong sweets chana",
+        "palong chhana sandesh & curd",
+        "পালং বাজারের ছানার সন্দেশ ও দই"
       ]
     }
   ],
@@ -242,231 +592,580 @@
       "easiestBadge": true,
       "totalDistanceKm": 128,
       "totalDurationMin": {
-        "min": 94,
-        "max": 126
+        "min": 95,
+        "max": 145
       },
       "totalFareBdt": {
-        "min": 220,
-        "max": 350
+        "min": 250,
+        "max": 360
       },
-      "tips": {
-        "en": "Direct Padma Bridge coaches reach Shariatpur via Jajira in under 2 hours.",
-        "bn": "পদ্মা সেতুর জাজিরা প্রান্ত দিয়ে ২ ঘণ্টার কম সময়ে শরীয়তপুর যাওয়া যায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Shariatpur Super / Kirtinasha Coach",
+            "bn": "শরীয়তপুর সুপার / কীর্তিনাশা"
+          },
+          "fareBdt": {
+            "min": 250,
+            "max": 350
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "06:00–22:00 every 15–20 min via Padma Bridge",
+        "bn": "সকাল ৬:০০–রাত ১০:০০ (পদ্মা সেতু দিয়ে)"
       },
+      "localLastMile": {
+        "en": "Buses drop at Naodoba (Jajira) or Premtola/Palong Sadar.",
+        "bn": "জাজিরা নাওডোবা বা সদর প্রেমতলায় সরাসরি নামে।"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "bus",
           "fromHub": {
-            "en": "Gulistan / Jatrabari, Dhaka",
-            "bn": "গুলিস্তান / যাত্রাবাড়ী, ঢাকা"
+            "en": "Gulistan / Sayedabad / Jatrabari, Dhaka",
+            "bn": "গুলিস্তান / সায়েদাবাদ / যাত্রাবাড়ী"
           },
           "toHub": {
-            "en": "Shariatpur Sadar",
-            "bn": "শরীয়তপুর সদর"
+            "en": "Jajira / Shariatpur Sadar",
+            "bn": "জাজিরা / শরীয়তপুর সদর"
           },
-          "operators": [],
+          "operators": [
+            "Shariatpur Super Service",
+            "Kirtinasha Express",
+            "Shadhin Express",
+            "Golden Line"
+          ],
           "durationMin": {
-            "min": 94,
-            "max": 126
+            "min": 95,
+            "max": 145
           },
           "fareBdt": {
-            "min": 220,
-            "max": 350
-          },
-          "note": {
-            "en": "Direct Padma Bridge coaches reach Shariatpur via Jajira in under 2 hours.",
-            "bn": "পদ্মা সেতুর জাজিরা প্রান্ত দিয়ে ২ ঘণ্টার কম সময়ে শরীয়তপুর যাওয়া যায়।"
+            "min": 250,
+            "max": 360
           }
         }
       ],
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["shariatpur", "dhaka", "bus", "dhaka to shariatpur"]
     },
     {
-      "id": "dhaka-shariatpur-train-alt",
+      "id": "dhaka-shariatpur-launch",
       "districtSlug": "shariatpur",
       "origin": "dhaka",
-      "summaryMode": "train",
+      "summaryMode": "launch",
       "easiestBadge": false,
       "totalDistanceKm": 128,
       "totalDurationMin": {
-        "min": 139,
-        "max": 185
+        "min": 240,
+        "max": 320
       },
       "totalFareBdt": {
-        "min": 179,
-        "max": 576
+        "min": 200,
+        "max": 600
       },
-      "tips": {
-        "en": "Intercity rail services connect Kamalapur/Airport stations toward the Shariatpur corridor; verify seat availability on eticket.railway.gov.bd.",
-        "bn": "কমলাপুর ও বিমানবন্দর স্টেশন থেকে এই রুটে আন্তঃনগর ট্রেন চলাচল করে; ভ্রমণের আগে বাংলাদেশ রেলওয়ে ই-টিকিটে আসন যাচাই করুন।"
-      },
-      "legs": [
+      "fareClasses": [
         {
-          "mode": "train",
-          "fromHub": {
-            "en": "Kamalapur Railway Station, Dhaka",
-            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
-          },
-          "toHub": {
-            "en": "Shariatpur Railway Corridor",
-            "bn": "শরীয়তপুর রেলওয়ে করিডোর"
-          },
-          "operators": [],
-          "durationMin": {
-            "min": 139,
-            "max": 185
+          "className": {
+            "en": "Launch Deck",
+            "bn": "লঞ্চ ডেক"
           },
           "fareBdt": {
-            "min": 179,
-            "max": 576
+            "min": 200,
+            "max": 250
+          }
+        },
+        {
+          "className": {
+            "en": "Single Cabin",
+            "bn": "সিঙ্গেল কেবিন"
           },
-          "note": {
-            "en": "Comfortable rail option; take a local CNG from the nearest junction station if required.",
-            "bn": "আরামদায়ক রেল রুট; প্রয়োজনে নিকটবর্তী জংশন স্টেশন থেকে সিএনজিতে সদরে যাওয়া যায়।"
+          "fareBdt": {
+            "min": 500,
+            "max": 700
           }
         }
       ],
-      "lastVerified": "2026-12-26",
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["shariatpur", "dhaka", "train", "dhaka to shariatpur"]
+      "departureWindow": {
+        "en": "Seasonal Sadarghat river launches to Sureswar & Naria",
+        "bn": "সদরঘাট থেকে সুরেশ্বর ও নড়িয়া ঘাটে লঞ্চ"
+      },
+      "localLastMile": {
+        "en": "Auto-rickshaws wait at Sureswar ghat for Naria & Kartikpur.",
+        "bn": "সুরেশ্বর ঘাট থেকে অটোতে নড়িয়া ও কার্তিকপুর।"
+      },
+      "bookingLinks": [],
+      "legs": [
+        {
+          "mode": "launch",
+          "fromHub": {
+            "en": "Sadarghat Launch Terminal, Dhaka",
+            "bn": "সদরঘাট, ঢাকা"
+          },
+          "toHub": {
+            "en": "Sureswar / Naria Launch Ghat",
+            "bn": "সুরেশ্বর / নড়িয়া ঘাট"
+          },
+          "operators": ["BIWTA Sureswar–Wapda Line"],
+          "durationMin": {
+            "min": 240,
+            "max": 320
+          },
+          "fareBdt": {
+            "min": 200,
+            "max": 600
+          }
+        }
+      ],
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["shariatpur", "dhaka", "launch", "dhaka to shariatpur"]
     }
   ],
   "stays": [
     {
-      "id": "stay-shariatpur-primary",
+      "id": "stay-shar-city",
       "districtSlug": "shariatpur",
       "name": {
-        "en": "Hotel Noor / Jajira Padma Cottages",
-        "bn": "হোটেল নূর / জাজিরা পদ্মা রিসোর্ট"
+        "en": "Hotel City Shariatpur",
+        "bn": "হোটেল সিটি শরীয়তপুর"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Sadar Bus Stand",
+        "bn": "সদর বাসস্ট্যান্ড"
+      },
+      "address": {
+        "en": "Premtola, Shariatpur Sadar",
+        "bn": "প্রেমতলা, শরীয়তপুর"
+      },
+      "amenities": ["wifi", "ac"],
+      "priceBandBdt": {
+        "min": 1600,
+        "max": 3600
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["shariatpur", "hotel city shariatpur", "হোটেল সিটি শরীয়তপুর"]
+    },
+    {
+      "id": "stay-shar-meghna",
+      "districtSlug": "shariatpur",
+      "name": {
+        "en": "Hotel Meghna / Hotel Noor",
+        "bn": "হোটেল মেঘনা / হোটেল নূর"
       },
       "tier": "budget",
       "area": {
-        "en": "Palong & Jajira",
-        "bn": "পালং ও জাজিরা"
+        "en": "Palong, Sadar",
+        "bn": "পালং, সদর"
       },
+      "address": {
+        "en": "Palong Bazar Road, Shariatpur",
+        "bn": "পালং রোড"
+      },
+      "amenities": ["wifi", "ac-option"],
       "priceBandBdt": {
         "min": 1000,
-        "max": 3200
+        "max": 2400
       },
       "isSponsored": false,
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["shariatpur", "hotel noor / jajira padma cottages"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["shariatpur", "hotel meghna / hotel noor", "হোটেল মেঘনা / হোটেল নূর"]
+    },
+    {
+      "id": "stay-shar-dak",
+      "districtSlug": "shariatpur",
+      "name": {
+        "en": "Shariatpur Zilla Parishad Dak Bungalow",
+        "bn": "শরীয়তপুর ডাকবাংলো"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Palong Lake Area",
+        "bn": "পালং"
+      },
+      "address": {
+        "en": "DC Office Road, Shariatpur",
+        "bn": "ডিসি অফিস রোড"
+      },
+      "amenities": ["garden", "ac"],
+      "priceBandBdt": {
+        "min": 1500,
+        "max": 3000
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["shariatpur", "shariatpur zilla parishad dak bungalow", "শরীয়তপুর ডাকবাংলো"]
     }
   ],
   "traditions": [
     {
-      "slug": "shariatpur-living-tradition",
+      "slug": "shariatpur-bibikhana-tradition",
       "districtSlug": "shariatpur",
       "name": {
-        "en": "Bibikhana Pitha & Kartikpur Baishakhi Fair",
-        "bn": "বিবিখানা পিঠা ও কার্তিকপুর মেলা"
+        "en": "Bibikhana Pitha & Clay-Oven Baking",
+        "bn": "বিবিখানা পিঠা ও মাটির হাঁড়ির রান্না"
       },
       "description": {
-        "en": "Traditional steamed rice-flour Bibikhana pitha baked in clay pots for weddings and winter feasts.",
-        "bn": "মাটির হাঁড়িতে তৈরি শরীয়তপুরের ঐতিহ্যবাহী বিবিখানা পিঠা ও বৈশাখী মেলা।"
+        "en": "Traditional steamed saffron-and-jaggery cake baked inside earthen pots for rural feasts.",
+        "bn": "মাটির হাঁড়িতে জাফরান ও খেজুর গুড়ে তৈরি ঐতিহ্যবাহী বিবিখানা পিঠা।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "shariatpur",
-        "bibikhana pitha & kartikpur baishakhi fair",
-        "বিবিখানা পিঠা ও কার্তিকপুর মেলা"
+        "bibikhana pitha & clay-oven baking",
+        "বিবিখানা পিঠা ও মাটির হাঁড়ির রান্না"
+      ]
+    },
+    {
+      "slug": "shariatpur-faraizi-reform",
+      "districtSlug": "shariatpur",
+      "name": {
+        "en": "Haji Shariatullah Reformist Heritage",
+        "bn": "হাজী শরীয়তুল্লাহর সংস্কার ঐতিহ্য"
+      },
+      "description": {
+        "en": "Named in honor of 19th-century social reformer Haji Shariatullah who championed peasant dignity across the delta.",
+        "bn": "উনিশ শতকের সমাজসংস্কারক হাজী শরীয়তুল্লাহর স্মৃতিবাহী জেলা।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "shariatpur",
+        "haji shariatullah reformist heritage",
+        "হাজী শরীয়তুল্লাহর সংস্কার ঐতিহ্য"
       ]
     }
   ],
   "stories": [
     {
-      "slug": "shariatpur-short-history",
+      "slug": "haji-shariatullah-faraizi",
       "districtSlug": "shariatpur",
       "title": {
-        "en": "From Bikrampur's Southern Riverlands to Padma Bridge",
-        "bn": "বিক্রমপুরের দক্ষিণাঞ্চল থেকে পদ্মা সেতুর শরীয়তপুর"
+        "en": "Haji Shariatullah & the Faraizi Awakening",
+        "bn": "হাজী শরীয়তুল্লাহ ও ফরায়েজি আন্দোলনের ইতিহাস"
       },
       "summary": {
-        "en": "Named after 19th-century reformer Haji Shariatullah.",
-        "bn": "ফরায়েজি আন্দোলনের নেতা হাজী শরীয়তুল্লাহর নামে নামকরণ।"
+        "en": "How a deltaic scholar stood up against indigo-planter oppression in the 1820s.",
+        "bn": "নীলকর ও জমিদারি শোষণের বিরুদ্ধে কৃষক জাগরণের ইতিহাস।"
       },
       "body": {
-        "en": "Created in 1977 and named after 19th-century social reformer Haji Shariatullah, Shariatpur's riverine char lands are now directly linked to Dhaka via the Padma Bridge at Jajira.",
-        "bn": "১৯ শতকের সংস্কারক হাজী শরীয়তুল্লাহর নামে নামকরণ করা শরীয়তপুর আজ পদ্মা সেতুর মাধ্যমে ঢাকার সাথে সরাসরি যুক্ত।"
+        "en": "Formed as an independent district in 1977 and named after Haji Shariatullah (1781–1840), Shariatpur remembers early peasant solidarity against colonial indigo estates.",
+        "bn": "১৭৮১ সালে জন্ম নেওয়া সংস্কারক হাজী শরীয়তুল্লাহর নামে ১৯৭৭ সালে গঠিত হয় শরীয়তপুর জেলা।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "shariatpur",
-        "shariatpur history",
-        "from bikrampur's southern riverlands to padma bridge",
-        "বিক্রমপুরের দক্ষিণাঞ্চল থেকে পদ্মা সেতুর শরীয়তপুর"
+        "history",
+        "haji shariatullah & the faraizi awakening",
+        "হাজী শরীয়তুল্লাহ ও ফরায়েজি আন্দোলনের ইতিহাস"
+      ]
+    },
+    {
+      "slug": "padma-bridge-transformation",
+      "districtSlug": "shariatpur",
+      "title": {
+        "en": "From Ferry Crossings to Padma Bridge Gateway",
+        "bn": "ফেরি পারাপার থেকে পদ্মা সেতুর দক্ষিণ দুয়ার"
+      },
+      "summary": {
+        "en": "How Jajira became directly connected to Dhaka in under 90 minutes.",
+        "bn": "পদ্মা সেতুর জাজিরা প্রান্তের রূপান্তর ও নদীর ঐতিহ্য।"
+      },
+      "body": {
+        "en": "Historically reachable only by multi-hour river launches across treacherous Padma channels, Shariatpur entered a new economic era when the Padma Bridge linked Jajira directly to the capital.",
+        "bn": "একসময় শুধুই লঞ্চ-ফেরিনির্ভর শরীয়তপুর আজ পদ্মা সেতুর জাজিরা প্রান্ত দিয়ে রাজধানীর সাথে সরাসরি যুক্ত।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "shariatpur",
+        "history",
+        "from ferry crossings to padma bridge gateway",
+        "ফেরি পারাপার থেকে পদ্মা সেতুর দক্ষিণ দুয়ার"
       ]
     }
   ],
   "events": [
     {
-      "slug": "shariatpur-annual-festival",
+      "slug": "sureswar-annual-urs-fair",
       "districtSlug": "shariatpur",
       "name": {
-        "en": "Shariatpur Baishakhi & Winter Folk Fair",
-        "bn": "শরীয়তপুর বৈশাখী ও শীতকালীন লোকমেলা"
+        "en": "Sureswar Darbar Annual Urs & Riverside Fair",
+        "bn": "সুরেশ্বর দরবারের বার্ষিক ওরস ও মেলা"
       },
       "description": {
-        "en": "Seasonal cultural fair in Shariatpur featuring local artisans, pitha stalls, folk music, and riverside gatherings.",
-        "bn": "শরীয়তপুর জেলার ঐতিহ্যবাহী হস্তশিল্প, পিঠা উৎসব ও লোকসংগীতের বার্ষিক মেলা।"
+        "en": "Winter spiritual gathering on the Padma banks drawing devotees for qawwali and traditional fairs.",
+        "bn": "পদ্মা পাড়ে শীতকালীন বার্ষিক ওরস ও লোকজ মেলা।"
       },
-      "months": [4, 11, 12],
+      "months": [2, 12],
       "banglaCalendarNote": {
-        "en": "1st Boishakh & Agrahayan",
-        "bn": "১লা বৈশাখ ও অগ্রহায়ণ"
+        "en": "20 Magh / Poush",
+        "bn": "মাঘ / পৌষ"
       },
       "location": {
-        "en": "Shariatpur Sadar Town",
-        "bn": "শরীয়তপুর সদর"
+        "en": "Sureswar, Naria",
+        "bn": "সুরেশ্বর, নড়িয়া"
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["shariatpur", "festival", "mela", "shariatpur"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "shariatpur",
+        "festival",
+        "sureswar darbar annual urs & riverside fair",
+        "সুরেশ্বর দরবারের বার্ষিক ওরস ও মেলা"
+      ]
     }
   ],
   "itineraries": [
     {
-      "slug": "shariatpur-weekend-itinerary",
+      "slug": "shariatpur-day-circuit",
       "districtSlug": "shariatpur",
       "title": {
-        "en": "2-Day Shariatpur Explorer Plan",
-        "bn": "শরীয়তপুর ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+        "en": "1-Day Padma Bridge, Rudrakar & Sureswar Heritage Loop",
+        "bn": "এক দিনে জাজিরা পদ্মা পাড়, রুদ্রকর ও সুরেশ্বর ভ্রমণ"
       },
-      "durationDays": 2,
+      "durationDays": 1,
       "summary": {
-        "en": "A balanced two-day route from Dhaka covering Kartikpur Zamindar Bari & Sureswar Darbar, signature local dishes, and cultural landmarks.",
-        "bn": "ঢাকা থেকে যাতায়াতসহ কার্তিকপুর জমিদার বাড়ি ও সুরেশ্বর দরবার, স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+        "en": "Cross the Padma Bridge to Jajira for river views, visit Rudrakar Math and Kartikpur Estate, and savor Naria Ilish.",
+        "bn": "পদ্মা সেতু পেরিয়ে জাজিরা, রুদ্রকর মঠ, কার্তিকপুর ও সুরেশ্বর ঘুরে নড়িয়ার পদ্মার ইলিশ উপভোগ।"
       },
       "days": [
         {
           "dayNumber": 1,
           "title": {
-            "en": "Arrival & Kartikpur Zamindar Bari & Sureswar Darbar",
-            "bn": "আগমন ও কার্তিকপুর জমিদার বাড়ি ও সুরেশ্বর দরবার"
+            "en": "Jajira, Rudrakar, Kartikpur & Sureswar",
+            "bn": "জাজিরা, রুদ্রকর, কার্তিকপুর ও সুরেশ্বর"
           },
-          "placeSlugs": ["kartikpur-zamindar-bari-sureswar"],
+          "placeSlugs": [
+            "jajira-padma-bridge-embankment",
+            "rudrakar-math-palong",
+            "kartikpur-zamindar-estate",
+            "sureswar-darbar-naria"
+          ],
           "summary": {
-            "en": "Arrive from Dhaka, check into your local stay, explore Kartikpur Zamindar Bari & Sureswar Darbar, and enjoy Naria Padma Ilish & Bibikhana Pitha for dinner.",
-            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে কার্তিকপুর জমিদার বাড়ি ও সুরেশ্বর দরবার ঘুরে দেখুন এবং রাতে নড়িয়ার পদ্মার ইলিশ ও বিবিখানা পিঠা উপভোগ করুন।"
-          }
-        },
-        {
-          "dayNumber": 2,
-          "title": {
-            "en": "Rudrakar Math & Jajira Padma Shore & Return to Dhaka",
-            "bn": "রুদ্রকর মঠ ও জাজিরা পদ্মা পাড় ও ঢাকায় ফেরা"
-          },
-          "placeSlugs": ["rudrakar-math-padma-bridge-south"],
-          "summary": {
-            "en": "Morning visit to Rudrakar Math & Jajira Padma Shore, pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
-            "bn": "সকালে রুদ্রকর মঠ ও জাজিরা পদ্মা পাড় ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+            "en": "Start at Jajira shore, explore Sadar and Kartikpur estates, and return via evening Expressway bus.",
+            "bn": "জাজিরা দিয়ে ঢুকে সদর-কার্তিকপুর ঘুরে সন্ধ্যায় বাসে ঢাকা ফেরা।"
           }
         }
       ],
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["shariatpur", "itinerary", "2 day plan", "shariatpur"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "shariatpur",
+        "itinerary",
+        "1-day padma bridge, rudrakar & sureswar heritage loop",
+        "এক দিনে জাজিরা পদ্মা পাড়, রুদ্রকর ও সুরেশ্বর ভ্রমণ"
+      ]
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest-shar-padma-jajira",
+      "districtSlug": "shariatpur",
+      "name": {
+        "en": "Padma Bilash Restaurant Jajira",
+        "bn": "পদ্মা বিলাস রেস্টুরেন্ট, জাজিরা"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Naodoba / Jajira",
+        "bn": "নাওডোবা, জাজিরা"
+      },
+      "address": {
+        "en": "Padma Bridge South Approach Road, Jajira",
+        "bn": "পদ্মা সেতু দক্ষিণ সংযোগ সড়ক"
+      },
+      "signatureDishes": [
+        {
+          "en": "Padma Ilish Fry & Lej Bhorta",
+          "bn": "পদ্মার ইলিশ ও লেজ ভর্তা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 350,
+        "max": 750
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "shariatpur",
+        "padma bilash restaurant jajira",
+        "পদ্মা বিলাস রেস্টুরেন্ট, জাজিরা"
+      ]
+    },
+    {
+      "id": "rest-shar-palong",
+      "districtSlug": "shariatpur",
+      "name": {
+        "en": "Hotel Madhuban & Restaurant",
+        "bn": "হোটেল মধুবন, পালং"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Premtola, Sadar",
+        "bn": "প্রেমতলা, সদর"
+      },
+      "address": {
+        "en": "Palong Main Road, Shariatpur",
+        "bn": "পালং বাজার রোড"
+      },
+      "signatureDishes": [
+        {
+          "en": "Bengali Fish Thali & Beef Bhuna",
+          "bn": "মাছ-ভাত ও গরু ভুনা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 180,
+        "max": 360
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["shariatpur", "hotel madhuban & restaurant", "হোটেল মধুবন, পালং"]
+    },
+    {
+      "id": "rest-shar-naria",
+      "districtSlug": "shariatpur",
+      "name": {
+        "en": "Naria Ghat Bhaat Ghar",
+        "bn": "নড়িয়া ঘাট ভাতের হোটেল"
+      },
+      "type": "local-bazaar",
+      "area": {
+        "en": "Naria Launch Ghat",
+        "bn": "নড়িয়া ঘাট"
+      },
+      "address": {
+        "en": "Naria Riverfront",
+        "bn": "নড়িয়া নদীর পাড়"
+      },
+      "signatureDishes": [
+        {
+          "en": "River Pabda & Hilsa Curry",
+          "bn": "নদীর পাবদা ও ইলিশ"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 180,
+        "max": 400
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["shariatpur", "naria ghat bhaat ghar", "নড়িয়া ঘাট ভাতের হোটেল"]
+    },
+    {
+      "id": "rest-shar-sweet",
+      "districtSlug": "shariatpur",
+      "name": {
+        "en": "Adi Palong Mistanno Bhandar",
+        "bn": "আদি পালং মিষ্টান্ন ভাণ্ডার"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "Palong Bazar",
+        "bn": "পালং বাজার"
+      },
+      "address": {
+        "en": "Central Bazaar, Palong",
+        "bn": "পালং বাজার"
+      },
+      "signatureDishes": [
+        {
+          "en": "Chhana Sandesh & Rosmalai",
+          "bn": "ছানার সন্দেশ ও রসমালাই"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 90,
+        "max": 240
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["shariatpur", "adi palong mistanno bhandar", "আদি পালং মিষ্টান্ন ভাণ্ডার"]
+    },
+    {
+      "id": "rest-shar-kartikpur",
+      "districtSlug": "shariatpur",
+      "name": {
+        "en": "Kartikpur Bazaar Tea & Pitha",
+        "bn": "কার্তিকপুর পিঠা ও চা কর্নার"
+      },
+      "type": "tea-cabin",
+      "area": {
+        "en": "Kartikpur, Bhedarganj",
+        "bn": "কার্তিকপুর, ভেদরগঞ্জ"
+      },
+      "address": {
+        "en": "Kartikpur Old Market",
+        "bn": "কার্তিকপুর পুরাতন বাজার"
+      },
+      "signatureDishes": [
+        {
+          "en": "Bibikhana Pitha & Malai Tea",
+          "bn": "বিবিখানা পিঠা ও মালাই চা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 60,
+        "max": 160
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["shariatpur", "kartikpur bazaar tea & pitha", "কার্তিকপুর পিঠা ও চা কর্নার"]
+    }
+  ],
+  "heritages": [
+    {
+      "slug": "rudrakar-kartikpur-heritage",
+      "districtSlug": "shariatpur",
+      "name": {
+        "en": "Rudrakar Math & Kartikpur Zamindar Estate",
+        "bn": "রুদ্রকর মঠ ও কার্তিকপুর জমিদার বাড়ি"
+      },
+      "heritageType": "architectural",
+      "summary": {
+        "en": "Spired colonial brick temple and historic riverside zamindar complex.",
+        "bn": "চূড়াযুক্ত প্রাচীন মঠ ও জমিদার বাড়ির ঐতিহ্য।"
+      },
+      "period": {
+        "en": "19th Century",
+        "bn": "১৯শ শতাব্দী"
+      },
+      "unescoFlag": false,
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "shariatpur",
+        "rudrakar math & kartikpur zamindar estate",
+        "রুদ্রকর মঠ ও কার্তিকপুর জমিদার বাড়ি"
+      ]
     }
   ]
 }

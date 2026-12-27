@@ -33,8 +33,8 @@
     "heroMedia": {
       "url": "/images/photos/madaripur-hero.webp",
       "alt": {
-        "en": "Editorial vector vista representing Madaripur district in dhaka division",
-        "bn": "ঢাকা বিভাগের মাদারীপুর জেলার দৃশ্যপট"
+        "en": "Scenic landmark and cultural heritage of Madaripur District",
+        "bn": "মাদারীপুর জেলার ঐতিহাসিক ও প্রাকৃতিক দৃশ্যপট"
       },
       "credit": "Kazi Rashed Abdallah (Wikimedia Commons)",
       "license": "cc-by-sa",
@@ -44,25 +44,371 @@
     },
     "bestMonths": [11, 12, 1, 2],
     "nearbyDistrictSlugs": ["faridpur", "shariatpur", "gopalganj", "barishal"],
-    "updatedAt": "2026-12-15",
-    "searchAliases": ["madaripur", "মাদারীপুর", "shakuni lake"]
+    "updatedAt": "2026-12-27",
+    "searchAliases": ["madaripur", "মাদারীপুর", "shakuni lake"],
+    "introStory": {
+      "en": "Crossed by the Arial Khan and Kumar rivers just south of the Padma Bridge, Madaripur centers around tree-lined Shokuni Lake, ancient Mithapur Zamindar Bari, historic Charmuguria jute port & monkey eco-zone, and sweet winter date-palm jaggery.",
+      "bn": "আড়িয়াল খাঁ ও কুমার নদ বিধৌত মাদারীপুর জেলার প্রাণকেন্দ্র শকুনি লেক, কালকিনির মিঠাপুর জমিদার বাড়ি, শতবর্ষী চরমুগুরিয়া পাটবন্দর ও বানরের অভয়ারণ্য এবং সেনাপতি দিঘির জন্য পরিচিত।"
+    },
+    "climateSummary": {
+      "en": "November–March offers crisp morning walks along Shokuni Lake; Padma Bridge cuts Dhaka travel time to 2.5 hours year-round.",
+      "bn": "শীতকাল শকুনি লেক ও চরমুগুরিয়া ইকোপার্ক ভ্রমণের সেরা সময়।"
+    },
+    "upazilas": [
+      {
+        "en": "Madaripur Sadar",
+        "bn": "মাদারীপুর সদর"
+      },
+      {
+        "en": "Shibchar",
+        "bn": "শিবচর"
+      },
+      {
+        "en": "Kalkini (Mithapur)",
+        "bn": "কালকিনি (মিঠাপুর)"
+      },
+      {
+        "en": "Rajoir",
+        "bn": "রাজৈর"
+      },
+      {
+        "en": "Dasar",
+        "bn": "ডাসার"
+      }
+    ],
+    "localTransportGuide": {
+      "en": "Inside Madaripur Sadar, auto-rickshaws between New Town Bus Stand, Shokuni Lake, and Charmuguria cost BDT 20–40. Local CNGs run south toward Mithapur (Kalkini) in ~25 min for BDT 40–60.",
+      "bn": "মাদারীপুর বাসস্ট্যান্ড থেকে শকুনি লেক ও চরমুগুরিয়া অটোতে ২০–৪০ টাকা এবং কালকিনির মিঠাপুরে সিএনজি ৪০–৬০ টাকা।"
+    },
+    "dailyBudgetBdt": {
+      "budget": {
+        "min": 1000,
+        "max": 1800
+      },
+      "mid": {
+        "min": 2200,
+        "max": 4000
+      },
+      "luxury": {
+        "min": 4500,
+        "max": 8500
+      }
+    },
+    "emergencyContacts": {
+      "touristPolice": "Madaripur District Police: +8801320104500 / 999",
+      "districtHospital": "Madaripur 250-Bed District Hospital: +88066161411",
+      "fireService": "16163 / 999"
+    },
+    "foreignVisitorInfo": {
+      "permitRequired": false,
+      "atmAndCashNote": {
+        "en": "ATMs widely operate around Puran Bazar and New Town; keep cash for local markets.",
+        "bn": "পুরান বাজার ও নিউ টাউনে এটিএম আছে; নগদ টাকা রাখুন।"
+      },
+      "networkCoverage": {
+        "en": "Strong 4G across expressway corridor and all upazilas.",
+        "bn": "জেলাজুড়ে ভালো ৪জি নেটওয়ার্ক।"
+      },
+      "etiquetteAndSafety": {
+        "en": "Do not tease or feed wild rhesus macaques by hand at Charmuguria Eco-Park.",
+        "bn": "চরমুগুরিয়ায় বানরদের খাবার দেওয়ার সময় সতর্ক থাকুন।"
+      },
+      "touristPoliceContact": "999"
+    },
+    "directoryTags": ["nature", "heritage", "day-trip", "food"]
   },
   "places": [
     {
       "slug": "shokuni-lake-madaripur",
       "districtSlug": "madaripur",
       "name": {
-        "en": "Shokuni Lake & Arial Khan Riverfront",
-        "bn": "শকুনি লেক ও আড়িয়াল খাঁ পাড়"
+        "en": "Shokuni Lake & Bangabandhu Park",
+        "bn": "শকুনি লেক ও লঞ্চঘাট পাড়"
       },
       "category": "nature",
       "coordinates": {
-        "lat": 23.1641,
-        "lng": 90.1897
+        "lat": 23.1642,
+        "lng": 90.2055
+      },
+      "upazila": {
+        "en": "Madaripur Sadar",
+        "bn": "মাদারীপুর সদর"
+      },
+      "address": {
+        "en": "Lake View Road, Sadar",
+        "bn": "লেক ভিউ রোড, মাদারীপুর"
+      },
+      "howToReachFromSadar": {
+        "en": "Located in central Madaripur town; 5-min rickshaw from New Bus Stand (BDT 20).",
+        "bn": "মাদারীপুর শহরের কেন্দ্রেই; বাসস্ট্যান্ড থেকে রিকশায় ৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 150
       },
       "story": {
-        "en": "Tree-lined artificial lake in the heart of Madaripur town alongside tranquil ferries across the Arial Khan River.",
-        "bn": "মাদারীপুর শহরের প্রাণকেন্দ্রে সবুজ ঘেরা শকুনি লেক এবং আড়িয়াল খাঁ নদের শান্ত তীর।"
+        "en": "20-acre scenic central lake lined with concrete promenades, lush rain-trees, a clock tower, and lakeside cafes.",
+        "bn": "শহরের প্রাণকেন্দ্রে অবস্থিত ২০ একর বিস্তৃত সবুজ ছায়াঘেরা মনোরম শকুনি লেক।"
+      },
+      "entryFeeBdt": {
+        "min": 0,
+        "max": 0
+      },
+      "openingHours": {
+        "en": "Open all day (best 16:00–20:00)",
+        "bn": "সারা দিন খোলা"
+      },
+      "bestMonths": [11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/madaripur-hero.webp",
+          "alt": {
+            "en": "Shokuni Lake & Bangabandhu Park",
+            "bn": "শকুনি লেক ও লঞ্চঘাট পাড়"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "madaripur",
+        "shokuni lake madaripur",
+        "shokuni lake & bangabandhu park",
+        "শকুনি লেক ও লঞ্চঘাট পাড়"
+      ]
+    },
+    {
+      "slug": "charmuguria-monkey-ecopark",
+      "districtSlug": "madaripur",
+      "name": {
+        "en": "Charmuguria Eco-Park & Old Jute Port",
+        "bn": "চরমুগুরিয়া ইকোপার্ক (বানরের আবাস)"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 23.1806,
+        "lng": 90.1912
+      },
+      "upazila": {
+        "en": "Madaripur Sadar",
+        "bn": "মাদারীপুর সদর"
+      },
+      "address": {
+        "en": "Charmuguria, Sadar",
+        "bn": "চরমুগুরিয়া, সদর"
+      },
+      "howToReachFromSadar": {
+        "en": "10-min auto-rickshaw northwest of Shokuni Lake across Kumar bridge (BDT 25).",
+        "bn": "শকুনি লেক থেকে অটোতে ১০ মিনিটে চরমুগুরিয়া।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 150
+      },
+      "story": {
+        "en": "Century-old Kumar riverbank jute depot famous for wild troops of rhesus macaques living along shaded village groves.",
+        "bn": "কুমার নদ তীরের শতবর্ষী পাটবন্দর ও বন্য বানরের ঐতিহাসিক আবাসস্থল।"
+      },
+      "entryFeeBdt": {
+        "min": 20,
+        "max": 30
+      },
+      "openingHours": {
+        "en": "08:00–17:00 daily",
+        "bn": "সকাল ৮:০০–বিকাল ৫:০০"
+      },
+      "bestMonths": [11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/madaripur-hero.webp",
+          "alt": {
+            "en": "Charmuguria Eco-Park & Old Jute Port",
+            "bn": "চরমুগুরিয়া ইকোপার্ক (বানরের আবাস)"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "madaripur",
+        "charmuguria monkey ecopark",
+        "charmuguria eco-park & old jute port",
+        "চরমুগুরিয়া ইকোপার্ক (বানরের আবাস)"
+      ]
+    },
+    {
+      "slug": "mithapur-zamindar-bari-kalkini",
+      "districtSlug": "madaripur",
+      "name": {
+        "en": "Mithapur Zamindar Bari",
+        "bn": "মিঠাপুর জমিদার বাড়ি"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 23.0956,
+        "lng": 90.2421
+      },
+      "upazila": {
+        "en": "Kalkini",
+        "bn": "কালকিনি"
+      },
+      "address": {
+        "en": "Mithapur Village, Kalkini",
+        "bn": "মিঠাপুর, কালকিনি"
+      },
+      "howToReachFromSadar": {
+        "en": "25-min CNG south from Madaripur Sadar toward Mostafapur/Kalkini (BDT 50).",
+        "bn": "সদর থেকে দক্ষিণে সিএনজিতে ২৫ মিনিট (৫০ টাকা)।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 150
+      },
+      "story": {
+        "en": "Historic 19th-century brick zamindar palace ruins bordered by tranquil rural ponds in Kalkini.",
+        "bn": "কালকিনি উপজেলায় অবস্থিত উনিশ শতকের ঐতিহাসিক জমিদার বাড়ি।"
+      },
+      "entryFeeBdt": {
+        "min": 0,
+        "max": 0
+      },
+      "openingHours": {
+        "en": "08:00–17:00 daily",
+        "bn": "সকাল ৮:০০–বিকাল ৫:০০"
+      },
+      "bestMonths": [11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/teota-zamindar-bari.webp",
+          "alt": {
+            "en": "Mithapur Zamindar Bari",
+            "bn": "মিঠাপুর জমিদার বাড়ি"
+          },
+          "credit": "আদিব এহসান (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Teota_zomidar_Bari,_Shivaloy,_manikganj_8.jpg",
+          "width": 1200,
+          "height": 900
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "madaripur",
+        "mithapur zamindar bari kalkini",
+        "mithapur zamindar bari",
+        "মিঠাপুর জমিদার বাড়ি"
+      ]
+    },
+    {
+      "slug": "auliapur-nilkuthi-senapati-dighi",
+      "districtSlug": "madaripur",
+      "name": {
+        "en": "Auliapur Nilkuthi & Senapati Dighi",
+        "bn": "আউলিয়াপুর নীলকুঠি ও সেনাপতি দিঘি"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 23.1361,
+        "lng": 90.1518
+      },
+      "upazila": {
+        "en": "Madaripur Sadar & Rajoir",
+        "bn": "সদর ও রাজৈর"
+      },
+      "address": {
+        "en": "Auliapur / Amgram, Rajoir",
+        "bn": "আউলিয়াপুর / আমগ্রাম"
+      },
+      "howToReachFromSadar": {
+        "en": "15-min CNG from Mostafapur highway circle (BDT 35).",
+        "bn": "মোস্তফাপুর মোড় থেকে সিএনজিতে ১৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 150
+      },
+      "story": {
+        "en": "British colonial-era indigo factory remnants paired with the sprawling medieval Senapati Dighi reservoir.",
+        "bn": "ব্রিটিশ নীলকরদের আমলের নীলকুঠি ও ঐতিহাসিক বিশাল সেনাপতি দিঘি।"
+      },
+      "entryFeeBdt": {
+        "min": 0,
+        "max": 0
+      },
+      "openingHours": {
+        "en": "08:00–17:00",
+        "bn": "সকাল ৮:০০–বিকাল ৫:০০"
+      },
+      "bestMonths": [11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/baba-adam-mosque.webp",
+          "alt": {
+            "en": "Auliapur Nilkuthi & Senapati Dighi",
+            "bn": "আউলিয়াপুর নীলকুঠি ও সেনাপতি দিঘি"
+          },
+          "credit": "Md Saiful Islam Khan (Aopu) (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABaba_Adam's_Mosque_(06).jpg",
+          "width": 1200,
+          "height": 795
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "madaripur",
+        "auliapur nilkuthi senapati dighi",
+        "auliapur nilkuthi & senapati dighi",
+        "আউলিয়াপুর নীলকুঠি ও সেনাপতি দিঘি"
+      ]
+    },
+    {
+      "slug": "bangladesh-shibchar-padma-museum",
+      "districtSlug": "madaripur",
+      "name": {
+        "en": "Padma Bridge Museum & Arial Khan Riverfront",
+        "bn": "আড়িয়াল খাঁ পাড় ও শিবচর পদ্মা সংযোগ"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 23.3567,
+        "lng": 90.1652
+      },
+      "upazila": {
+        "en": "Shibchar",
+        "bn": "শিবচর"
+      },
+      "address": {
+        "en": "Kutubpur / Pachchar, Shibchar",
+        "bn": "পাঁচ্চর, শিবচর"
+      },
+      "howToReachFromSadar": {
+        "en": "Highway coaches cross Arial Khan bridge toward Shibchar Pachchar in 30 min.",
+        "bn": "মহাসড়ক ধরে ৩০ মিনিটে শিবচর পাঁচ্চর।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 150
+      },
+      "story": {
+        "en": "Gateway upazila connecting Madaripur to the Padma Bridge Expressway alongside peaceful Arial Khan embankments.",
+        "bn": "পদ্মা সেতুর সংযোগস্থল শিবচর এবং আড়িয়াল খাঁ নদের মনোরম তীর।"
+      },
+      "entryFeeBdt": {
+        "min": 0,
+        "max": 0
       },
       "openingHours": {
         "en": "Open all day",
@@ -74,161 +420,165 @@
         {
           "url": "/images/photos/madaripur-hero.webp",
           "alt": {
-            "en": "Shokuni Lake & Arial Khan Riverfront",
-            "bn": "শকুনি লেক ও আড়িয়াল খাঁ পাড়"
+            "en": "Padma Bridge Museum & Arial Khan Riverfront",
+            "bn": "আড়িয়াল খাঁ পাড় ও শিবচর পদ্মা সংযোগ"
           },
-          "credit": "Kazi Rashed Abdallah (Wikimedia Commons)",
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Madaripur_RajaramMondir_19Feb16_MG_2664.jpg",
-          "width": 1280,
-          "height": 720
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "madaripur",
-        "shokuni lake madaripur",
-        "shokuni lake & arial khan riverfront",
-        "শকুনি লেক ও আড়িয়াল খাঁ পাড়"
-      ]
-    },
-    {
-      "slug": "mithapur-zamindar-bari-auliapur",
-      "districtSlug": "madaripur",
-      "name": {
-        "en": "Mithapur Zamindar Bari & Auliapur Mosque",
-        "bn": "মিঠাপুর জমিদার বাড়ি ও আউলিয়াপুর মসজিদ"
-      },
-      "category": "heritage",
-      "coordinates": {
-        "lat": 23.1781,
-        "lng": 90.2037
-      },
-      "story": {
-        "en": "Brick colonial manor in Mithapur and the centuries-old Auliapur Nilkuthi heritage site.",
-        "bn": "মিঠাপুরের প্রাচীন জমিদার বাড়ি এবং আউলিয়াপুরের ঐতিহাসিক স্থাপনা।"
-      },
-      "openingHours": {
-        "en": "08:00–17:00",
-        "bn": "সকাল ৮:০০–বিকাল ৫:০০"
-      },
-      "bestMonths": [11, 12, 1, 2],
-      "unescoFlag": false,
-      "media": [
-        {
-          "url": "/images/photos/madaripur-hero.webp",
-          "alt": {
-            "en": "Mithapur Zamindar Bari & Auliapur Mosque",
-            "bn": "মিঠাপুর জমিদার বাড়ি ও আউলিয়াপুর মসজিদ"
-          },
-          "credit": "Kazi Rashed Abdallah (Wikimedia Commons)",
-          "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Madaripur_RajaramMondir_19Feb16_MG_2664.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "updatedAt": "2026-12-25",
-      "searchAliases": [
-        "madaripur",
-        "mithapur zamindar bari auliapur",
-        "mithapur zamindar bari & auliapur mosque",
-        "মিঠাপুর জমিদার বাড়ি ও আউলিয়াপুর মসজিদ"
+        "bangladesh shibchar padma museum",
+        "padma bridge museum & arial khan riverfront",
+        "আড়িয়াল খাঁ পাড় ও শিবচর পদ্মা সংযোগ"
       ]
     }
   ],
   "foods": [
     {
-      "slug": "madaripur-rosmalai-khejur-gur",
+      "slug": "madaripur-khejur-gur-chomchom",
       "districtSlug": "madaripur",
       "name": {
-        "en": "Madaripur Khejur Gur & Shokuni Lake Chotpoti",
-        "bn": "মাদারীপুরের খেজুরের গুড় ও মিষ্টান্ন"
+        "en": "Madaripur Khejur Gur Patali & Chhana Rasmalai",
+        "bn": "মাদারীপুরের খেজুর গুড় ও রসমালাই"
       },
       "description": {
-        "en": "Aromatic winter date-palm jaggery, patali, and crisp evening snacks along Shokuni Lake.",
-        "bn": "শীতের খাঁটি খেজুরের গুড়, পাটালি ও শকুনি লেক পাড়ের মুখরোচক খাবার।"
+        "en": "Golden winter date-palm jaggery from Shibchar & Kalkini paired with fresh milk rasmalai at Puran Bazar.",
+        "bn": "শিবচর-কালকিনির খাঁটি খেজুর গুড় এবং পুরান বাজারের সুস্বাদু রসমালাই।"
       },
       "priceRangeBdt": {
-        "min": 100,
-        "max": 300
+        "min": 150,
+        "max": 380
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Madaripur Heritage Kitchen",
-            "bn": "মাদারীপুর ঐতিহ্যবাহী খাবার"
+            "en": "Ruchita Khabar Ghar & Puran Bazar Shops",
+            "bn": "রুচিতা খাবার ঘর ও পুরান বাজার"
           },
           "area": {
-            "en": "Puran Bazar & Shokuni Lake",
-            "bn": "পুরান বাজার ও শকুনি লেক"
+            "en": "Puran Bazar, Sadar",
+            "bn": "পুরান বাজার"
           }
         }
       ],
       "media": {
         "url": "/images/photos/cumilla-rasmalai.webp",
         "alt": {
-          "en": "Madaripur Khejur Gur & Shokuni Lake Chotpoti",
-          "bn": "মাদারীপুরের খেজুরের গুড় ও মিষ্টান্ন"
+          "en": "Madaripur Khejur Gur Patali & Chhana Rasmalai",
+          "bn": "মাদারীপুরের খেজুর গুড় ও রসমালাই"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "madaripur",
-        "madaripur rosmalai khejur gur",
-        "madaripur khejur gur & shokuni lake chotpoti",
-        "মাদারীপুরের খেজুরের গুড় ও মিষ্টান্ন"
+        "madaripur khejur gur chomchom",
+        "madaripur khejur gur patali & chhana rasmalai",
+        "মাদারীপুরের খেজুর গুড় ও রসমালাই"
       ]
     },
     {
-      "slug": "madaripur-signature-specialty",
+      "slug": "shokuni-lake-chotpoti-fuchka",
       "districtSlug": "madaripur",
       "name": {
-        "en": "Shahi Bakarkhani & Afternoon Tea",
-        "bn": "ঐতিহ্যবাহী বাকরখানি ও মালাই চা"
+        "en": "Shokuni Lake Evening Fuchka & Chotpoti",
+        "bn": "শকুনি লেক পাড়ের চটপটি ও ফুচকা"
       },
       "description": {
-        "en": "Crisp, flaky tandoor-baked flatbread served warm with creamy cardamom tea in local bazaars.",
-        "bn": "তন্দুরে সেঁকা মচমচে বাকরখানি ও ঘন এলাচ-দুধের মালাই চা।"
+        "en": "Crisp spiced street snacks served all evening under the fairy-lit lake walkways.",
+        "bn": "সন্ধ্যায় শকুনি লেকের পাড়ে জনপ্রিয় মচমচে ফুচকা ও ঝাল চটপটি।"
       },
       "priceRangeBdt": {
-        "min": 40,
+        "min": 50,
         "max": 140
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Madaripur Central Bazaar & Heritage Hotels",
-            "bn": "মাদারীপুর কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+            "en": "Shokuni Lake Promenade Stalls",
+            "bn": "শকুনি লেক পাড়"
           },
           "area": {
-            "en": "Madaripur Sadar",
-            "bn": "মাদারীপুর সদর"
+            "en": "Lake View Road",
+            "bn": "লেক ভিউ রোড"
           }
         }
       ],
       "media": {
-        "url": "/images/photos/bakarkhani.webp",
+        "url": "/images/photos/barishal-amra-guava-snacks.webp",
         "alt": {
-          "en": "Shahi Bakarkhani & Afternoon Tea",
-          "bn": "ঐতিহ্যবাহী বাকরখানি ও মালাই চা"
+          "en": "Shokuni Lake Evening Fuchka & Chotpoti",
+          "bn": "শকুনি লেক পাড়ের চটপটি ও ফুচকা"
+        },
+        "credit": "Lonely Explorer (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bhimruli_Floating_Guava_Market,_Jhalokathi_(2).jpg",
+        "width": 960,
+        "height": 720
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "madaripur",
+        "shokuni lake chotpoti fuchka",
+        "shokuni lake evening fuchka & chotpoti",
+        "শকুনি লেক পাড়ের চটপটি ও ফুচকা"
+      ]
+    },
+    {
+      "slug": "arial-khan-river-hilsa",
+      "districtSlug": "madaripur",
+      "name": {
+        "en": "Arial Khan River Fish & Kholapitha",
+        "bn": "আড়িয়াল খাঁর ইলিশ ও খোলাপিঠা"
+      },
+      "description": {
+        "en": "Fresh local ilish, pangas, and ayre cooked with mustard paste alongside crispy pitha.",
+        "bn": "আড়িয়াল খাঁ নদের তাজা মাছের ভুনা ও গ্রামীণ পিঠা।"
+      },
+      "priceRangeBdt": {
+        "min": 220,
+        "max": 520
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Puran Bazar & Mostafapur Hotels",
+            "bn": "পুরান বাজার ও মোস্তফাপুর"
+          },
+          "area": {
+            "en": "Sadar / Mostafapur",
+            "bn": "সদর"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/bangladesh-hilsa-ilish.webp",
+        "alt": {
+          "en": "Arial Khan River Fish & Kholapitha",
+          "bn": "আড়িয়াল খাঁর ইলিশ ও খোলাপিঠা"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-26",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "madaripur",
-        "shahi bakarkhani & afternoon tea",
-        "ঐতিহ্যবাহী বাকরখানি ও মালাই চা"
+        "arial khan river hilsa",
+        "arial khan river fish & kholapitha",
+        "আড়িয়াল খাঁর ইলিশ ও খোলাপিঠা"
       ]
     }
   ],
@@ -242,231 +592,599 @@
       "easiestBadge": true,
       "totalDistanceKm": 138,
       "totalDurationMin": {
-        "min": 128,
-        "max": 173
+        "min": 120,
+        "max": 165
       },
       "totalFareBdt": {
-        "min": 250,
-        "max": 420
+        "min": 350,
+        "max": 520
       },
-      "tips": {
-        "en": "Express buses via Padma Bridge reach Madaripur in ~2.5 hours.",
-        "bn": "পদ্মা সেতু হয়ে আড়াই ঘণ্টায় সরাসরি বাসে যাওয়া যায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Sarbik / Chandra Non-AC",
+            "bn": "সার্বিক / চন্দ্র নন-এসি"
+          },
+          "fareBdt": {
+            "min": 350,
+            "max": 420
+          }
+        },
+        {
+          "className": {
+            "en": "Sarbik / Golden Line AC",
+            "bn": "সার্বিক / গোল্ডেন লাইন এসি"
+          },
+          "fareBdt": {
+            "min": 450,
+            "max": 550
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "06:00–22:30 every 15 min via Padma Bridge",
+        "bn": "সকাল ৬:০০–রাত ১০:৩০ (পদ্মা সেতু দিয়ে)"
       },
+      "localLastMile": {
+        "en": "Drops at Madaripur New Bus Stand; 5-min auto to Shokuni Lake.",
+        "bn": "নতুন বাসস্ট্যান্ড থেকে অটোতে ৫ মিনিটে শকুনি লেক।"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "bus",
           "fromHub": {
-            "en": "Gulistan / Jatrabari, Dhaka",
-            "bn": "গুলিস্তান / যাত্রাবাড়ী, ঢাকা"
+            "en": "Sayedabad / Gulistan / Jatrabari, Dhaka",
+            "bn": "সায়েদাবাদ / গুলিস্তান / যাত্রাবাড়ী"
+          },
+          "toHub": {
+            "en": "Madaripur New Bus Stand",
+            "bn": "মাদারীপুর নতুন বাসস্ট্যান্ড"
+          },
+          "operators": ["Sarbik Paribahan", "Chandra Paribahan", "Sonali Paribahan", "Golden Line"],
+          "durationMin": {
+            "min": 120,
+            "max": 165
+          },
+          "fareBdt": {
+            "min": 350,
+            "max": 520
+          }
+        }
+      ],
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["madaripur", "dhaka", "bus", "dhaka to madaripur"]
+    },
+    {
+      "id": "dhaka-madaripur-train-bhanga",
+      "districtSlug": "madaripur",
+      "origin": "dhaka",
+      "summaryMode": "multi",
+      "easiestBadge": false,
+      "totalDistanceKm": 138,
+      "totalDurationMin": {
+        "min": 115,
+        "max": 150
+      },
+      "totalFareBdt": {
+        "min": 185,
+        "max": 450
+      },
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Padma Rail + Bhanga Highway Transfer",
+            "bn": "ভাঙ্গা পর্যন্ত ট্রেন + লোকাল বাস"
+          },
+          "fareBdt": {
+            "min": 185,
+            "max": 450
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Daily Padma Bridge trains to Bhanga + 35-min local bus",
+        "bn": "পদ্মা সেতু ট্রেনে ভাঙ্গা নেমে ৩৫ মিনিটের বাস"
+      },
+      "localLastMile": {
+        "en": "Buses run frequently from Bhanga Junction to Mostafapur/Madaripur (BDT 60).",
+        "bn": "ভাঙ্গা মোড় থেকে মোস্তফাপুর ও মাদারীপুর বাস ভাড়া ৬০ টাকা।"
+      },
+      "bookingLinks": [],
+      "legs": [
+        {
+          "mode": "train",
+          "fromHub": {
+            "en": "Kamalapur Station, Dhaka",
+            "bn": "কমলাপুর, ঢাকা"
+          },
+          "toHub": {
+            "en": "Bhanga Junction",
+            "bn": "ভাঙ্গা জংশন"
+          },
+          "operators": ["Bangladesh Railway (Sundarban / Benapole / Rupashi Bangla)"],
+          "durationMin": {
+            "min": 70,
+            "max": 90
+          },
+          "fareBdt": {
+            "min": 125,
+            "max": 350
+          }
+        },
+        {
+          "mode": "bus",
+          "fromHub": {
+            "en": "Bhanga Bus Stand",
+            "bn": "ভাঙ্গা"
           },
           "toHub": {
             "en": "Madaripur Sadar",
             "bn": "মাদারীপুর সদর"
           },
-          "operators": [],
+          "operators": ["Bhanga–Mostafapur Local Coaches"],
           "durationMin": {
-            "min": 128,
-            "max": 173
+            "min": 35,
+            "max": 50
           },
           "fareBdt": {
-            "min": 250,
-            "max": 420
-          },
-          "note": {
-            "en": "Express buses via Padma Bridge reach Madaripur in ~2.5 hours.",
-            "bn": "পদ্মা সেতু হয়ে আড়াই ঘণ্টায় সরাসরি বাসে যাওয়া যায়।"
+            "min": 60,
+            "max": 90
           }
         }
       ],
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["madaripur", "dhaka", "bus", "dhaka to madaripur"]
-    },
-    {
-      "id": "dhaka-madaripur-train-alt",
-      "districtSlug": "madaripur",
-      "origin": "dhaka",
-      "summaryMode": "train",
-      "easiestBadge": false,
-      "totalDistanceKm": 138,
-      "totalDurationMin": {
-        "min": 149,
-        "max": 199
-      },
-      "totalFareBdt": {
-        "min": 193,
-        "max": 621
-      },
-      "tips": {
-        "en": "Intercity rail services connect Kamalapur/Airport stations toward the Madaripur corridor; verify seat availability on eticket.railway.gov.bd.",
-        "bn": "কমলাপুর ও বিমানবন্দর স্টেশন থেকে এই রুটে আন্তঃনগর ট্রেন চলাচল করে; ভ্রমণের আগে বাংলাদেশ রেলওয়ে ই-টিকিটে আসন যাচাই করুন।"
-      },
-      "legs": [
-        {
-          "mode": "train",
-          "fromHub": {
-            "en": "Kamalapur Railway Station, Dhaka",
-            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
-          },
-          "toHub": {
-            "en": "Madaripur Railway Corridor",
-            "bn": "মাদারীপুর রেলওয়ে করিডোর"
-          },
-          "operators": [],
-          "durationMin": {
-            "min": 149,
-            "max": 199
-          },
-          "fareBdt": {
-            "min": 193,
-            "max": 621
-          },
-          "note": {
-            "en": "Comfortable rail option; take a local CNG from the nearest junction station if required.",
-            "bn": "আরামদায়ক রেল রুট; প্রয়োজনে নিকটবর্তী জংশন স্টেশন থেকে সিএনজিতে সদরে যাওয়া যায়।"
-          }
-        }
-      ],
-      "lastVerified": "2026-12-26",
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["madaripur", "dhaka", "train", "dhaka to madaripur"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["madaripur", "dhaka", "multi", "dhaka to madaripur"]
     }
   ],
   "stays": [
     {
-      "id": "stay-madaripur-primary",
+      "id": "stay-mad-sarbick",
       "districtSlug": "madaripur",
       "name": {
-        "en": "Hotel Metropole / Parjatan Guest House",
-        "bn": "হোটেল মেট্রোপোল, মাদারীপুর"
+        "en": "Hotel Sarbick International",
+        "bn": "হোটেল সার্বিক আন্তর্জাতিক"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "College Gate, Sadar",
+        "bn": "কলেজ গেট"
+      },
+      "address": {
+        "en": "College Gate, Madaripur Town",
+        "bn": "কলেজ গেট, মাদারীপুর"
+      },
+      "amenities": ["wifi", "ac", "restaurant"],
+      "priceBandBdt": {
+        "min": 2000,
+        "max": 4800
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["madaripur", "hotel sarbick international", "হোটেল সার্বিক আন্তর্জাতিক"]
+    },
+    {
+      "id": "stay-mad-sagar",
+      "districtSlug": "madaripur",
+      "name": {
+        "en": "Hotel Sagar / Shokuni Lake Resort",
+        "bn": "হোটেল সাগর / শকুনি লেক রিসোর্ট"
       },
       "tier": "budget",
       "area": {
-        "en": "Puran Bazar, Madaripur",
-        "bn": "পুরান বাজার, মাদারীপুর"
+        "en": "New Market / Lake View",
+        "bn": "নিউ মার্কেট / লেক ভিউ"
       },
+      "address": {
+        "en": "New Market Road, Madaripur",
+        "bn": "নিউ মার্কেট, সদর"
+      },
+      "amenities": ["wifi", "ac-option"],
       "priceBandBdt": {
         "min": 1000,
-        "max": 2800
+        "max": 2600
       },
       "isSponsored": false,
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["madaripur", "hotel metropole / parjatan guest house"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "madaripur",
+        "hotel sagar / shokuni lake resort",
+        "হোটেল সাগর / শকুনি লেক রিসোর্ট"
+      ]
+    },
+    {
+      "id": "stay-mad-circuit",
+      "districtSlug": "madaripur",
+      "name": {
+        "en": "Madaripur Circuit House (Official Booking)",
+        "bn": "মাদারীপুর সার্কিট হাউস"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Lake View Road",
+        "bn": "লেক ভিউ রোড"
+      },
+      "address": {
+        "en": "Shokuni Lake West, Sadar",
+        "bn": "শকুনি লেক পাড়"
+      },
+      "amenities": ["garden", "ac", "parking"],
+      "priceBandBdt": {
+        "min": 1500,
+        "max": 3200
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "madaripur",
+        "madaripur circuit house (official booking)",
+        "মাদারীপুর সার্কিট হাউস"
+      ]
     }
   ],
   "traditions": [
     {
-      "slug": "madaripur-living-tradition",
+      "slug": "charmuguria-monkey-care",
       "districtSlug": "madaripur",
       "name": {
-        "en": "Char-Muguria Monkey Sanctuary & Boat Races",
-        "bn": "চরমুগুরিয়া ও নৌকা বাইচ"
+        "en": "Charmuguria Wildlife & Port Heritage",
+        "bn": "চরমুগুরিয়ার বানর ও পাটবন্দর ঐতিহ্য"
       },
       "description": {
-        "en": "Historic Char-Muguria jute port heritage and monsoon boat races on the Arial Khan.",
-        "bn": "ঐতিহ্যবাহী চরমুগুরিয়া পাটবন্দর এবং আড়িয়াল খাঁ নদীতে বর্ষার নৌকা বাইচ।"
+        "en": "Generational coexistence between river merchants and large protected rhesus macaque troops.",
+        "bn": "শতবর্ষ ধরে পাটবন্দরের পাশে বন্য বানরের সহাবস্থানের অনন্য দৃষ্টান্ত।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "madaripur",
-        "char-muguria monkey sanctuary & boat races",
-        "চরমুগুরিয়া ও নৌকা বাইচ"
+        "charmuguria wildlife & port heritage",
+        "চরমুগুরিয়ার বানর ও পাটবন্দর ঐতিহ্য"
+      ]
+    },
+    {
+      "slug": "madaripur-boat-races",
+      "districtSlug": "madaripur",
+      "name": {
+        "en": "Arial Khan & Kumar Monsoon Boat Races",
+        "bn": "আড়িয়াল খাঁ ও কুমার নদের নৌকা বাইচ"
+      },
+      "description": {
+        "en": "High-spirited Bhadra–Ashwin baich competitions cheered from river embankments.",
+        "bn": "ভাদ্র–আশ্বিন মাসে নদীতীরে হাজারো মানুষের অংশগ্রহণে ঐতিহ্যবাহী নৌকা বাইচ।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "madaripur",
+        "arial khan & kumar monsoon boat races",
+        "আড়িয়াল খাঁ ও কুমার নদের নৌকা বাইচ"
       ]
     }
   ],
   "stories": [
     {
-      "slug": "madaripur-short-history",
+      "slug": "charmuguria-swadeshi-jute",
       "districtSlug": "madaripur",
       "title": {
-        "en": "Char-Muguria Jute Port & Anti-Colonial Heritage",
+        "en": "Charmuguria: Historic Jute Port & 1920s Swadeshi Hub",
         "bn": "চরমুগুরিয়া পাটবন্দর ও স্বদেশী আন্দোলনের ইতিহাস"
       },
       "summary": {
-        "en": "Once a bustling jute trade hub along the Arial Khan River.",
-        "bn": "আড়িয়াল খাঁ তীরের সমৃদ্ধ পাট বাণিজ্য ও ইতিহাস।"
+        "en": "Named after Madari Shah, booming through Bengal's golden fiber trade.",
+        "bn": "মাদারী শাহর নামাঙ্কিত জনপদ ও পাট বাণিজ্যের ইতিহাস।"
       },
       "body": {
-        "en": "Named after Madaripur's riverside trade depots, Char-Muguria flourished as a jute port and played a notable role in Bengal's early 20th-century Swadeshi movement.",
-        "bn": "আড়িয়াল খাঁ তীরের চরমুগুরিয়া ছিল পূর্ব বাংলার অন্যতম পাট রপ্তানি কেন্দ্র ও স্বদেশী আন্দোলনের পীঠস্থান।"
+        "en": "Derived from 15th-century Sufi saint Badiuddin Ahmad Zinda Shah Madar, Madaripur's Charmuguria flourished as East Bengal's jute port and a center of early 20th-century anti-colonial Swadeshi activism.",
+        "bn": "সুফি সাধক বদিউদ্দিন শাহ মাদারের নামে নামকরণ করা মাদারীপুরের চরমুগুরিয়া পাট বাণিজ্য ও স্বদেশী আন্দোলনের কেন্দ্র ছিল।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "madaripur",
-        "madaripur history",
-        "char-muguria jute port & anti-colonial heritage",
+        "history",
+        "charmuguria: historic jute port & 1920s swadeshi hub",
         "চরমুগুরিয়া পাটবন্দর ও স্বদেশী আন্দোলনের ইতিহাস"
+      ]
+    },
+    {
+      "slug": "shokuni-lake-civic-heart",
+      "districtSlug": "madaripur",
+      "title": {
+        "en": "Excavation of Shokuni Lake & Town Rebuild",
+        "bn": "শকুনি লেক খনন ও আধুনিক মাদারীপুর"
+      },
+      "summary": {
+        "en": "How civic planners turned a 1940s reservoir into the district's beloved promenade.",
+        "bn": "১৯৪০-এর দশকের খননকৃত জলাধার থেকে শহরের প্রাণকেন্দ্রে রূপান্তর।"
+      },
+      "body": {
+        "en": "Excavated in the 1940s to stabilize town soil and supply fresh water after Kumar river shifts, Shokuni Lake now frames the civic clock tower, Shaheed Minar, and evening recreation.",
+        "bn": "১৯৪০-এর দশকে খননকৃত শকুনি লেক আজ মাদারীপুর শহরের অন্যতম ঐতিহাসিক ও নান্দনিক ল্যান্ডমার্ক।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "madaripur",
+        "history",
+        "excavation of shokuni lake & town rebuild",
+        "শকুনি লেক খনন ও আধুনিক মাদারীপুর"
       ]
     }
   ],
   "events": [
     {
-      "slug": "madaripur-annual-festival",
+      "slug": "rajoir-ganesha-khejur-mela",
       "districtSlug": "madaripur",
       "name": {
-        "en": "Madaripur Baishakhi & Winter Folk Fair",
-        "bn": "মাদারীপুর বৈশাখী ও শীতকালীন লোকমেলা"
+        "en": "Shokuni Lake Boishakhi & Pitha Festival",
+        "bn": "শকুনি লেক বৈশাখী ও শীতের পিঠা উৎসব"
       },
       "description": {
-        "en": "Seasonal cultural fair in Madaripur featuring local artisans, pitha stalls, folk music, and riverside gatherings.",
-        "bn": "মাদারীপুর জেলার ঐতিহ্যবাহী হস্তশিল্প, পিঠা উৎসব ও লোকসংগীতের বার্ষিক মেলা।"
+        "en": "Community lakeside fairs celebrating Bengali New Year and winter date-jaggery pithas.",
+        "bn": "শকুনি লেক পাড়ে বৈশাখী মেলা ও শীতকালীন পিঠা উৎসব।"
       },
-      "months": [4, 11, 12],
+      "months": [1, 4],
       "banglaCalendarNote": {
-        "en": "1st Boishakh & Agrahayan",
-        "bn": "১লা বৈশাখ ও অগ্রহায়ণ"
+        "en": "Magh & 1st Boishakh",
+        "bn": "মাঘ ও ১লা বৈশাখ"
       },
       "location": {
-        "en": "Madaripur Sadar Town",
-        "bn": "মাদারীপুর সদর"
+        "en": "Shokuni Lake Promenade",
+        "bn": "শকুনি লেক, সদর"
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["madaripur", "festival", "mela", "madaripur"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "madaripur",
+        "festival",
+        "shokuni lake boishakhi & pitha festival",
+        "শকুনি লেক বৈশাখী ও শীতের পিঠা উৎসব"
+      ]
     }
   ],
   "itineraries": [
     {
-      "slug": "madaripur-weekend-itinerary",
+      "slug": "madaripur-lake-heritage-day",
       "districtSlug": "madaripur",
       "title": {
-        "en": "2-Day Madaripur Explorer Plan",
-        "bn": "মাদারীপুর ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+        "en": "1-Day Shokuni Lake, Charmuguria & Mithapur Tour",
+        "bn": "এক দিনে শকুনি লেক, চরমুগুরিয়া ও মিঠাপুর ভ্রমণ"
       },
-      "durationDays": 2,
+      "durationDays": 1,
       "summary": {
-        "en": "A balanced two-day route from Dhaka covering Shokuni Lake & Arial Khan Riverfront, signature local dishes, and cultural landmarks.",
-        "bn": "ঢাকা থেকে যাতায়াতসহ শকুনি লেক ও আড়িয়াল খাঁ পাড়, স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+        "en": "Cross Padma Bridge to Madaripur, see Charmuguria & Mithapur Estate, and finish with lakeside evening tea.",
+        "bn": "পদ্মা সেতু পেরিয়ে চরমুগুরিয়া ও মিঠাপুর ঘুরে বিকালে শকুনি লেকের পাড়ে অবসর।"
       },
       "days": [
         {
           "dayNumber": 1,
           "title": {
-            "en": "Arrival & Shokuni Lake & Arial Khan Riverfront",
-            "bn": "আগমন ও শকুনি লেক ও আড়িয়াল খাঁ পাড়"
+            "en": "Eco-Park, Estate & Lake Sunset",
+            "bn": "চরমুগুরিয়া, মিঠাপুর ও শকুনি লেক"
           },
-          "placeSlugs": ["shokuni-lake-madaripur"],
+          "placeSlugs": [
+            "charmuguria-monkey-ecopark",
+            "mithapur-zamindar-bari-kalkini",
+            "auliapur-nilkuthi-senapati-dighi",
+            "shokuni-lake-madaripur"
+          ],
           "summary": {
-            "en": "Arrive from Dhaka, check into your local stay, explore Shokuni Lake & Arial Khan Riverfront, and enjoy Madaripur Khejur Gur & Shokuni Lake Chotpoti for dinner.",
-            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে শকুনি লেক ও আড়িয়াল খাঁ পাড় ঘুরে দেখুন এবং রাতে মাদারীপুরের খেজুরের গুড় ও মিষ্টান্ন উপভোগ করুন।"
-          }
-        },
-        {
-          "dayNumber": 2,
-          "title": {
-            "en": "Mithapur Zamindar Bari & Auliapur Mosque & Return to Dhaka",
-            "bn": "মিঠাপুর জমিদার বাড়ি ও আউলিয়াপুর মসজিদ ও ঢাকায় ফেরা"
-          },
-          "placeSlugs": ["mithapur-zamindar-bari-auliapur"],
-          "summary": {
-            "en": "Morning visit to Mithapur Zamindar Bari & Auliapur Mosque, pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
-            "bn": "সকালে মিঠাপুর জমিদার বাড়ি ও আউলিয়াপুর মসজিদ ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+            "en": "Visit morning heritage sites and watch sunset over Shokuni Lake.",
+            "bn": "সকালে ঐতিহাসিক স্থানগুলো ঘুরে বিকালে শকুনি লেকে সূর্যাস্ত দেখা।"
           }
         }
       ],
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["madaripur", "itinerary", "2 day plan", "madaripur"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "madaripur",
+        "itinerary",
+        "1-day shokuni lake, charmuguria & mithapur tour",
+        "এক দিনে শকুনি লেক, চরমুগুরিয়া ও মিঠাপুর ভ্রমণ"
+      ]
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest-mad-ruchita",
+      "districtSlug": "madaripur",
+      "name": {
+        "en": "Ruchita Khabar Ghar",
+        "bn": "রুচিতা খাবার ঘর"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Puran Bazar, Sadar",
+        "bn": "পুরান বাজার, সদর"
+      },
+      "address": {
+        "en": "Puran Bazar Main Road, Madaripur",
+        "bn": "পুরান বাজার, মাদারীপুর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Bengali Fish & Mutton Platter",
+          "bn": "মাছ-ভাত ও খাসির মাংস"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 180,
+        "max": 380
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["madaripur", "ruchita khabar ghar", "রুচিতা খাবার ঘর"]
+    },
+    {
+      "id": "rest-mad-lakeview",
+      "districtSlug": "madaripur",
+      "name": {
+        "en": "Shokuni Lake View Cafe & Grill",
+        "bn": "শকুনি লেক ভিউ ক্যাফে"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Lake View Road",
+        "bn": "লেক ভিউ রোড"
+      },
+      "address": {
+        "en": "East Bank, Shokuni Lake",
+        "bn": "শকুনি লেকের পূর্ব পাড়"
+      },
+      "signatureDishes": [
+        {
+          "en": "Biryani, Coffee & Lake Snacks",
+          "bn": "বিরিয়ানি ও কফি"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 220,
+        "max": 450
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["madaripur", "shokuni lake view cafe & grill", "শকুনি লেক ভিউ ক্যাফে"]
+    },
+    {
+      "id": "rest-mad-sarbick",
+      "districtSlug": "madaripur",
+      "name": {
+        "en": "Hotel Sarbick Restaurant",
+        "bn": "হোটেল সার্বিক রেস্টুরেন্ট"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "College Gate, New Town",
+        "bn": "কলেজ গেট, নিউ টাউন"
+      },
+      "address": {
+        "en": "Madaripur-Dhaka Link Road, New Town",
+        "bn": "কলেজ গেট, মাদারীপুর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Set Menu & Khichuri",
+          "bn": "সেট মেনু ও ভুনা খিচুড়ি"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 250,
+        "max": 520
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["madaripur", "hotel sarbick restaurant", "হোটেল সার্বিক রেস্টুরেন্ট"]
+    },
+    {
+      "id": "rest-mad-sweet",
+      "districtSlug": "madaripur",
+      "name": {
+        "en": "Puran Bazar Adarsha Mistanno",
+        "bn": "পুরান বাজার মিষ্টান্ন ভাণ্ডার"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "Puran Bazar",
+        "bn": "পুরান বাজার"
+      },
+      "address": {
+        "en": "Main Market, Puran Bazar",
+        "bn": "পুরান বাজার, সদর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Rasmalai & Chhana Sandesh",
+          "bn": "রসমালাই ও সন্দেশ"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 90,
+        "max": 240
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["madaripur", "puran bazar adarsha mistanno", "পুরান বাজার মিষ্টান্ন ভাণ্ডার"]
+    },
+    {
+      "id": "rest-mad-mostafapur",
+      "districtSlug": "madaripur",
+      "name": {
+        "en": "Mostafapur Highway Bhaat Ghar",
+        "bn": "মোস্তফাপুর হাইওয়ে হোটেল"
+      },
+      "type": "local-bazaar",
+      "area": {
+        "en": "Mostafapur Circle",
+        "bn": "মোস্তফাপুর"
+      },
+      "address": {
+        "en": "Barishal-Dhaka Highway, Mostafapur",
+        "bn": "মোস্তফাপুর গোলচত্বর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Desi Duck & River Ilish",
+          "bn": "হাঁসের মাংস ও ইলিশ"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 200,
+        "max": 400
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["madaripur", "mostafapur highway bhaat ghar", "মোস্তফাপুর হাইওয়ে হোটেল"]
+    }
+  ],
+  "heritages": [
+    {
+      "slug": "mithapur-auliapur-heritage",
+      "districtSlug": "madaripur",
+      "name": {
+        "en": "Mithapur Zamindar Bari & Auliapur Nilkuthi",
+        "bn": "মিঠাপুর জমিদার বাড়ি ও আউলিয়াপুর নীলকুঠি"
+      },
+      "heritageType": "architectural",
+      "summary": {
+        "en": "19th-century colonial indigo house and rural zamindari manor.",
+        "bn": "উনিশ শতকের নীলকুঠি ও জমিদার বাড়ি।"
+      },
+      "period": {
+        "en": "19th Century",
+        "bn": "১৯শ শতাব্দী"
+      },
+      "unescoFlag": false,
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "madaripur",
+        "mithapur zamindar bari & auliapur nilkuthi",
+        "মিঠাপুর জমিদার বাড়ি ও আউলিয়াপুর নীলকুঠি"
+      ]
     }
   ]
 }

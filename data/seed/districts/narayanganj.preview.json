@@ -8,8 +8,8 @@
     "division": "dhaka",
     "tier": "preview",
     "tagline": {
-      "en": "Ancient Sonargaon capital and GI-certified Jamdani weaving villages",
-      "bn": "প্রাচীন রাজধানী সোনারগাঁও ও জিআই স্বীকৃত জামদানি তাঁতশিল্পের পীঠস্থান"
+      "en": "Panam Nagar's merchant street, Sultanate mosques, Mughal river forts & UNESCO Jamdani weavers",
+      "bn": "পানাম নগর, সুলতানি গোলদী মসজিদ, মুঘল জলদুর্গ ও ইউনেস্কো জামদানির জনপদ"
     },
     "knownFor": [
       {
@@ -33,8 +33,8 @@
     "heroMedia": {
       "url": "/images/photos/narayanganj-hero.webp",
       "alt": {
-        "en": "Editorial vector vista representing Narayanganj district in dhaka division",
-        "bn": "ঢাকা বিভাগের নারায়ণগঞ্জ জেলার দৃশ্যপট"
+        "en": "Scenic landmark and cultural heritage of Narayanganj District",
+        "bn": "নারায়ণগঞ্জ জেলার ঐতিহাসিক ও প্রাকৃতিক দৃশ্যপট"
       },
       "credit": "Fahad Faisal (Wikimedia Commons)",
       "license": "cc-by-sa",
@@ -44,33 +44,119 @@
     },
     "bestMonths": [10, 11, 12, 1, 2],
     "nearbyDistrictSlugs": ["dhaka", "munshiganj", "narsingdi", "comilla"],
-    "updatedAt": "2026-12-15",
-    "searchAliases": ["narayanganj", "নারায়ণগঞ্জ", "sonargaon", "panam nagar", "jamdani"]
+    "updatedAt": "2026-12-27",
+    "searchAliases": ["narayanganj", "নারায়ণগঞ্জ", "sonargaon", "panam nagar", "jamdani"],
+    "introStory": {
+      "en": "Just 22 km southeast of central Dhaka across the Shitalakshya and Meghna plains lies Sonargaon—medieval Bengal's Sultani capital—alongside the haunting 19th-century merchant street of Panam Nagar, twin Mughal forts, and Noapara Jamdani handlooms.",
+      "bn": "ঢাকার মাত্র ২২ কিলোমিটার দক্ষিণ-পূর্বে শীতলক্ষ্যা তীরের নারায়ণগঞ্জে রয়েছে প্রাচীন বাংলার রাজধানী সোনারগাঁও, উনিশ শতকের পানাম নগর, সুলতানি গোলদী মসজিদ, মুঘল জলদুর্গ এবং নোয়াপাড়ার বিশ্বখ্যাত জামদানি তাঁতপল্লী।"
+    },
+    "climateSummary": {
+      "en": "Easy year-round day trip from Dhaka; November–February offers pleasant breezes for walking Panam Nagar and Sonakanda Fort.",
+      "bn": "সারা বছর ভ্রমণের উপযোগী; তবে নভেম্বর–ফেব্রুয়ারিতে পানাম নগর ও সোনারগাঁও হেঁটে ঘোরার সেরা সময়।"
+    },
+    "upazilas": [
+      {
+        "en": "Narayanganj Sadar",
+        "bn": "নারায়ণগঞ্জ সদর"
+      },
+      {
+        "en": "Sonargaon",
+        "bn": "সোনারগাঁও"
+      },
+      {
+        "en": "Rupganj",
+        "bn": "রূপগঞ্জ"
+      },
+      {
+        "en": "Bandar",
+        "bn": "বন্দর"
+      },
+      {
+        "en": "Araihazar",
+        "bn": "আড়াইহাজার"
+      }
+    ],
+    "localTransportGuide": {
+      "en": "From Mograpara Chowrasta (Sonargaon Highway), battery auto-rickshaws reach Panam Nagar and Folk Art Museum for BDT 30–50. From Chashara to Hajiganj/Sonakanda Forts costs BDT 20–40 by CNG/rickshaw plus BDT 5 boat crossing on the Shitalakshya.",
+      "bn": "মোগড়াপাড়া চৌরাস্তা থেকে অটোরিকশায় পানাম নগর ও জাদুঘর ৩০–৫০ টাকা। চাষাড়া থেকে হাজীগঞ্জ ও সোনাকান্দা দুর্গে রিকশা ২০–৪০ টাকা এবং শীতলক্ষ্যা খেয়া নৌকা ৫ টাকা।"
+    },
+    "dailyBudgetBdt": {
+      "budget": {
+        "min": 900,
+        "max": 1600
+      },
+      "mid": {
+        "min": 2000,
+        "max": 3600
+      },
+      "luxury": {
+        "min": 5500,
+        "max": 11000
+      }
+    },
+    "emergencyContacts": {
+      "touristPolice": "Sonargaon Tourist Police: +8801320222222 / 999",
+      "districtHospital": "Victoria General Hospital Narayanganj: +88027643080",
+      "fireService": "16163 / 999"
+    },
+    "foreignVisitorInfo": {
+      "permitRequired": false,
+      "atmAndCashNote": {
+        "en": "ATMs widely available at Chashara and Mograpara; carry cash for Panam tickets and Jamdani weavers.",
+        "bn": "চাষাড়া ও মোগড়াপাড়ায় পর্যাপ্ত এটিএম রয়েছে; তাঁতপল্লীর জন্য নগদ টাকা রাখুন।"
+      },
+      "networkCoverage": {
+        "en": "Full 4G coverage across Sonargaon, Rupganj, and Sadar.",
+        "bn": "সোনারগাঁও, রূপগঞ্জ ও সদরে ভালো ৪জি নেটওয়ার্ক।"
+      },
+      "etiquetteAndSafety": {
+        "en": "Ask before photographing weaving looms inside family courtyards at Noapara.",
+        "bn": "জামদানি তাঁতিদের বাড়িতে ছবি তোলার আগে অনুমতি নিন।"
+      },
+      "touristPoliceContact": "999"
+    },
+    "directoryTags": ["heritage", "craft", "day-trip"]
   },
   "places": [
     {
       "slug": "panam-nagar-sonargaon",
       "districtSlug": "narayanganj",
       "name": {
-        "en": "Panam Nagar (Sonargaon)",
-        "bn": "পানাম নগর (সোনারগাঁও)"
+        "en": "Panam Nagar (19th-Century Merchant Street)",
+        "bn": "পানাম নগর"
       },
       "category": "heritage",
       "coordinates": {
-        "lat": 23.6238,
-        "lng": 90.5
+        "lat": 23.6537,
+        "lng": 90.5978
+      },
+      "upazila": {
+        "en": "Sonargaon",
+        "bn": "সোনারগাঁও"
+      },
+      "address": {
+        "en": "Panam Road, Sonargaon",
+        "bn": "পানাম রোড, সোনারগাঁও"
+      },
+      "howToReachFromSadar": {
+        "en": "Highway bus to Mograpara Chowrasta, then 10-min auto-rickshaw (BDT 40).",
+        "bn": "মোগড়াপাড়া চৌরাস্তা থেকে অটোতে (৪০ টাকা) ১০ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 150
       },
       "story": {
-        "en": "An atmospheric 19th-century merchant street of 52 brick mansions with neoclassical columns and ornate plasterwork once home to Bengal's wealthy muslin traders.",
-        "bn": "একদা মসলিন ব্যবসায়ীদের আবাসস্থল হিসেবে গড়ে ওঠা ৫২টি প্রাচীন ইটের দালানের সারি, যা পানাম নগর নামে পরিচিত।"
-      },
-      "openingHours": {
-        "en": "09:00–17:00 (closed Sunday)",
-        "bn": "সকাল ৯:০০–বিকাল ৫:০০ (রবিবার বন্ধ)"
+        "en": "52 surviving colonial-Indo-Saracenic merchant townhouses built along a single ancient lane by wealthy Bengali cloth traders.",
+        "bn": "উনিশ শতকের বণিকদের তৈরি ৫২টি ঐতিহাসিক দোতলা-তিনতলা ইমারতের অনন্য ঐতিহ্যবাহী সড়ক।"
       },
       "entryFeeBdt": {
         "min": 20,
         "max": 200
+      },
+      "openingHours": {
+        "en": "09:00–17:00 (Closed Sunday & Mon morning)",
+        "bn": "সকাল ৯:০০–বিকাল ৫:০০ (রবিবার ও সোমবার সকাল বন্ধ)"
       },
       "bestMonths": [10, 11, 12, 1, 2],
       "unescoFlag": false,
@@ -78,165 +164,421 @@
         {
           "url": "/images/photos/narayanganj-hero.webp",
           "alt": {
-            "en": "Historic merchant street of Panam Nagar in Sonargaon",
-            "bn": "সোনারগাঁওয়ের ঐতিহাসিক পানাম নগরের সারি সারি ভবন"
+            "en": "Panam Nagar (19th-Century Merchant Street)",
+            "bn": "পানাম নগর"
           },
-          "credit": "Fahad Faisal (Wikimedia Commons)",
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%B8%E0%A7%8B%E0%A6%A8%E0%A6%BE%E0%A6%B0%E0%A6%97%E0%A6%BE%E0%A6%81%E0%A6%93_%E0%A6%AA%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%AE_%E0%A6%A8%E0%A6%97%E0%A6%B0_%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A6%BE%E0%A6%A4%E0%A6%A8_%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE%E0%A6%AA%E0%A6%A8%E0%A6%BE-2.jpg",
-          "width": 1280,
-          "height": 720
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "narayanganj",
         "panam nagar sonargaon",
-        "panam nagar (sonargaon)",
-        "পানাম নগর (সোনারগাঁও)"
+        "panam nagar (19th-century merchant street)",
+        "পানাম নগর"
       ]
     },
     {
       "slug": "sonargaon-folk-art-museum",
       "districtSlug": "narayanganj",
       "name": {
-        "en": "Folk Arts & Crafts Museum (Sardarbari)",
+        "en": "Bangladesh Folk Arts & Crafts Museum (Boro Sardar Bari)",
         "bn": "বাংলাদেশ লোক ও কারুশিল্প জাদুঘর"
       },
-      "category": "heritage",
+      "category": "museum",
       "coordinates": {
-        "lat": 23.6388,
-        "lng": 90.515
+        "lat": 23.6458,
+        "lng": 90.6001
+      },
+      "upazila": {
+        "en": "Sonargaon",
+        "bn": "সোনারগাঁও"
+      },
+      "address": {
+        "en": "Boro Sardar Bari Complex, Sonargaon",
+        "bn": "বড় সর্দার বাড়ি, সোনারগাঁও"
+      },
+      "howToReachFromSadar": {
+        "en": "5-minute walk or rickshaw south from Panam Nagar gate.",
+        "bn": "পানাম নগর থেকে দক্ষিণ দিকে ৫ মিনিটের হাঁটা পথ।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 150
       },
       "story": {
-        "en": "Housed inside the restored 1901 Sardarbari mansion beside lotus lakes, showcasing nakshi kantha, wood carvings, and jamdani looms.",
-        "bn": "১৯০১ সালে নির্মিত বড় সরদারবাড়ি ও পদ্মপুকুরের পাশে নকশিকাঁথা, কাঠের কারুকাজ ও জামদানি শিল্পের জাদুঘর।"
-      },
-      "openingHours": {
-        "en": "09:00–17:00 (closed Wed & Thu)",
-        "bn": "সকাল ৯:০০–বিকাল ৫:০০ (বুধ ও বৃহস্পতি বন্ধ)"
+        "en": "Housed inside the restored 1901 Boro Sardar Bari palace beside lakeside artisan craft pavilions curated by artist Zainul Abedin.",
+        "bn": "শিল্পাচার্য জয়নুল আবেদিন প্রতিষ্ঠিত লোকশিল্প জাদুঘর ও ১৯০১ সালের বড় সর্দার বাড়ি।"
       },
       "entryFeeBdt": {
         "min": 50,
         "max": 100
       },
+      "openingHours": {
+        "en": "09:00–17:00 (Closed Wednesday & Thursday)",
+        "bn": "সকাল ৯:০০–বিকাল ৫:০০ (বুধ ও বৃহস্পতিবার বন্ধ)"
+      },
       "bestMonths": [10, 11, 12, 1, 2],
       "unescoFlag": false,
       "media": [
         {
-          "url": "/images/photos/narayanganj-hero.webp",
+          "url": "/images/photos/dhakai-jamdani.webp",
           "alt": {
-            "en": "Restored heritage Sardarbari facade in Sonargaon",
-            "bn": "সোনারগাঁওয়ের বড় সরদারবাড়ি ও জাদুঘর"
+            "en": "Bangladesh Folk Arts & Crafts Museum (Boro Sardar Bari)",
+            "bn": "বাংলাদেশ লোক ও কারুশিল্প জাদুঘর"
           },
-          "credit": "Fahad Faisal (Wikimedia Commons)",
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%B8%E0%A7%8B%E0%A6%A8%E0%A6%BE%E0%A6%B0%E0%A6%97%E0%A6%BE%E0%A6%81%E0%A6%93_%E0%A6%AA%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%AE_%E0%A6%A8%E0%A6%97%E0%A6%B0_%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A6%BE%E0%A6%A4%E0%A6%A8_%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE%E0%A6%AA%E0%A6%A8%E0%A6%BE-2.jpg",
-          "width": 1280,
-          "height": 720
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "narayanganj",
         "sonargaon folk art museum",
-        "folk arts & crafts museum (sardarbari)",
+        "bangladesh folk arts & crafts museum (boro sardar bari)",
         "বাংলাদেশ লোক ও কারুশিল্প জাদুঘর"
+      ]
+    },
+    {
+      "slug": "goaldi-sultanate-mosque",
+      "districtSlug": "narayanganj",
+      "name": {
+        "en": "Goaldi Shahi Mosque (1519 CE)",
+        "bn": "গোলদী শাহী মসজিদ (১৫১৯)"
+      },
+      "category": "religious",
+      "coordinates": {
+        "lat": 23.6584,
+        "lng": 90.5887
+      },
+      "upazila": {
+        "en": "Sonargaon",
+        "bn": "সোনারগাঁও"
+      },
+      "address": {
+        "en": "Goaldi Village, Sonargaon",
+        "bn": "গোলদী গ্রাম, সোনারগাঁও"
+      },
+      "howToReachFromSadar": {
+        "en": "10-minute rickshaw northwest of Panam Nagar through rural lanes.",
+        "bn": "পানাম নগর থেকে উত্তর-পশ্চিমে রিকশায় ১০ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 150
+      },
+      "story": {
+        "en": "Single-domed Sultanate brick gem built in 1519 by Mulla Hizabar Akbar Khan during Sultan Alauddin Husain Shah's reign.",
+        "bn": "সুলতান আলাউদ্দিন হোসেন শাহের আমলে ১৫১৯ সালে নির্মিত টেরাকোটা-কারুকার্যখচিত এক গম্বুজ মসজিদ।"
+      },
+      "entryFeeBdt": {
+        "min": 0,
+        "max": 0
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/baba-adam-mosque.webp",
+          "alt": {
+            "en": "Goaldi Shahi Mosque (1519 CE)",
+            "bn": "গোলদী শাহী মসজিদ (১৫১৯)"
+          },
+          "credit": "Md Saiful Islam Khan (Aopu) (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABaba_Adam's_Mosque_(06).jpg",
+          "width": 1200,
+          "height": 795
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "narayanganj",
+        "goaldi sultanate mosque",
+        "goaldi shahi mosque (1519 ce)",
+        "গোলদী শাহী মসজিদ (১৫১৯)"
+      ]
+    },
+    {
+      "slug": "sonakanda-hajiganj-mughal-forts",
+      "districtSlug": "narayanganj",
+      "name": {
+        "en": "Hajiganj & Sonakanda Mughal River Forts",
+        "bn": "হাজীগঞ্জ ও সোনাকান্দা মুঘল জলদুর্গ"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 23.6331,
+        "lng": 90.5112
+      },
+      "upazila": {
+        "en": "Narayanganj Sadar & Bandar",
+        "bn": "সদর ও বন্দর"
+      },
+      "address": {
+        "en": "Hajiganj Road & Shitalakshya East Bank, Bandar",
+        "bn": "হাজীগঞ্জ ও বন্দর, শীতলক্ষ্যা পাড়"
+      },
+      "howToReachFromSadar": {
+        "en": "Rickshaw from Chashara (BDT 30); cross Shitalakshya ferry boat to Sonakanda Fort.",
+        "bn": "চাষাড়া থেকে রিকশায় হাজীগঞ্জ; শীতলক্ষ্যা খেয়া পার হয়ে সোনাকান্দা।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 150
+      },
+      "story": {
+        "en": "Twin 17th-century Mughal defensive bastions guarding Dhaka against Magh and Portuguese river raiders.",
+        "bn": "সতেরো শতকে জলদস্যু দমনে শীতলক্ষ্যার দুই তীরে নির্মিত দুটি শক্তিশালী মুঘল জলদুর্গ।"
+      },
+      "entryFeeBdt": {
+        "min": 0,
+        "max": 0
+      },
+      "openingHours": {
+        "en": "08:00–17:00 daily",
+        "bn": "সকাল ৮:০০–বিকাল ৫:০০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/idrakpur-fort.webp",
+          "alt": {
+            "en": "Hajiganj & Sonakanda Mughal River Forts",
+            "bn": "হাজীগঞ্জ ও সোনাকান্দা মুঘল জলদুর্গ"
+          },
+          "credit": "Mithun Ahmed (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AEdrakpor_kella_in_Munshiganj_(1).JPG",
+          "width": 1200,
+          "height": 900
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "narayanganj",
+        "sonakanda hajiganj mughal forts",
+        "hajiganj & sonakanda mughal river forts",
+        "হাজীগঞ্জ ও সোনাকান্দা মুঘল জলদুর্গ"
+      ]
+    },
+    {
+      "slug": "noapara-jamdani-palli-zinda-park",
+      "districtSlug": "narayanganj",
+      "name": {
+        "en": "Noapara Jamdani Weaving Village & Zinda Park",
+        "bn": "নোয়াপাড়া জামদানি পল্লী ও জিন্দা পার্ক"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 23.7706,
+        "lng": 90.5034
+      },
+      "upazila": {
+        "en": "Rupganj",
+        "bn": "রূপগঞ্জ"
+      },
+      "address": {
+        "en": "Noapara / Tarabo & Daudpur, Rupganj",
+        "bn": "নোয়াপাড়া ও দাউদপুর, রূপগঞ্জ"
+      },
+      "howToReachFromSadar": {
+        "en": "Take bus toward Tarabo/Bhulta or Purbachal 300-ft road from Kuril Biswa Road.",
+        "bn": "কুড়িল বিশ্বরোড বা যাত্রাবাড়ী থেকে তারাবো / ৩০০ ফিট সড়ক হয়ে রূপগঞ্জ।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 150
+      },
+      "story": {
+        "en": "UNESCO Intangible Cultural Heritage weaving hub producing handloom Jamdani sarees alongside Zinda Park's 100-bigha eco-forest.",
+        "bn": "ইউনেস্কো স্বীকৃত জামদানি বুনন কেন্দ্র নোয়াপাড়া এবং জিন্দা পার্কের সবুজ বনাঞ্চল।"
+      },
+      "entryFeeBdt": {
+        "min": 100,
+        "max": 150
+      },
+      "openingHours": {
+        "en": "09:00–17:30 daily",
+        "bn": "সকাল ৯:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/dhakai-muslin-heritage-weave.webp",
+          "alt": {
+            "en": "Noapara Jamdani Weaving Village & Zinda Park",
+            "bn": "নোয়াপাড়া জামদানি পল্লী ও জিন্দা পার্ক"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "narayanganj",
+        "noapara jamdani palli zinda park",
+        "noapara jamdani weaving village & zinda park",
+        "নোয়াপাড়া জামদানি পল্লী ও জিন্দা পার্ক"
       ]
     }
   ],
   "foods": [
     {
-      "slug": "narayanganj-bosh-cabin-cutlet",
+      "slug": "narayanganj-bosir-chhana-sweets",
       "districtSlug": "narayanganj",
       "name": {
-        "en": "Bose Cabin Heritage Tea & Cutlet",
-        "bn": "বোস কেবিনের ঐতিহ্যবাহী চা ও কাটলেট"
+        "en": "Chashara Bosir Mistanno & Matrimangal Sweets",
+        "bn": "চাষাড়ার ঐতিহ্যবাহী মিষ্টি ও কাঁচাগোল্লা"
       },
       "description": {
-        "en": "Century-old Narayanganj riverport cafe serving crisp mutton cutlets, toast, and strong spiced tea since 1921.",
-        "bn": "১৯২১ সাল থেকে নারায়ণগঞ্জ নদীবন্দরের ঐতিহ্যবাহী বোস কেবিনের মটন কাটলেট ও কড়া দুধ চা।"
+        "en": "Decades-old Narayanganj dairy confections including fresh rasmalai, malai kari, and chhana sandesh.",
+        "bn": "নারায়ণগঞ্জ শহরের শতবর্ষী খাঁটি ছানার মিষ্টি ও রসমালাই।"
       },
       "priceRangeBdt": {
-        "min": 60,
-        "max": 180
+        "min": 120,
+        "max": 450
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Bose Cabin (Est. 1921)",
-            "bn": "বোস কেবিন (প্রতিষ্ঠিত ১৯২১)"
+            "en": "Boishakhi / Bosir Mistanno Bhandar",
+            "bn": "বসির মিষ্টান্ন ভাণ্ডার"
           },
           "area": {
-            "en": "Chashara / Railgate, Narayanganj",
-            "bn": "চাষাঢ়া / ১নং রেলগেট, নারায়ণগঞ্জ"
+            "en": "BB Road, Chashara",
+            "bn": "বিবি রোড, চাষাড়া"
           }
         }
       ],
       "media": {
-        "url": "/images/photos/bakarkhani.webp",
+        "url": "/images/photos/cumilla-rasmalai.webp",
         "alt": {
-          "en": "Crisp heritage flatbread and cutlet platter",
-          "bn": "ঐতিহ্যবাহী নাস্তা ও চা"
+          "en": "Chashara Bosir Mistanno & Matrimangal Sweets",
+          "bn": "চাষাড়ার ঐতিহ্যবাহী মিষ্টি ও কাঁচাগোল্লা"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "narayanganj",
-        "narayanganj bosh cabin cutlet",
-        "bose cabin heritage tea & cutlet",
-        "বোস কেবিনের ঐতিহ্যবাহী চা ও কাটলেট"
+        "narayanganj bosir chhana sweets",
+        "chashara bosir mistanno & matrimangal sweets",
+        "চাষাড়ার ঐতিহ্যবাহী মিষ্টি ও কাঁচাগোল্লা"
       ]
     },
     {
-      "slug": "narayanganj-signature-specialty",
+      "slug": "sonargaon-shitalakshya-fish-pitha",
       "districtSlug": "narayanganj",
       "name": {
-        "en": "Shahi Bakarkhani & Afternoon Tea",
-        "bn": "ঐতিহ্যবাহী বাকরখানি ও মালাই চা"
+        "en": "Sonargaon Shitalakshya Fish & Artisan Craft Pitha",
+        "bn": "সোনারগাঁওয়ের পিঠা ও শীতলক্ষ্যার মাছ-ভর্তা"
       },
       "description": {
-        "en": "Crisp, flaky tandoor-baked flatbread served warm with creamy cardamom tea in local bazaars.",
-        "bn": "তন্দুরে সেঁকা মচমচে বাকরখানি ও ঘন এলাচ-দুধের মালাই চা।"
+        "en": "Traditional steamed winter pithas and freshwater river-fish platters served around Panam and Mograpara.",
+        "bn": "সোনারগাঁওয়ের ঐতিহ্যবাহী শীতের পিঠা, নকশী পিঠা ও নদীর তাজা মাছ-ভর্তা।"
       },
       "priceRangeBdt": {
-        "min": 40,
-        "max": 140
+        "min": 100,
+        "max": 350
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Narayanganj Central Bazaar & Heritage Hotels",
-            "bn": "নারায়ণগঞ্জ কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+            "en": "Sonargaon Craft Fair Stalls & Soi restaurant",
+            "bn": "সোনারগাঁও কারুশিল্প মেলা ও মোগড়াপাড়া"
           },
           "area": {
-            "en": "Narayanganj Sadar",
-            "bn": "নারায়ণগঞ্জ সদর"
+            "en": "Mograpara / Panam",
+            "bn": "মোগড়াপাড়া"
           }
         }
       ],
       "media": {
-        "url": "/images/photos/bakarkhani.webp",
+        "url": "/images/photos/coconut-pitha-bagerhat.webp",
         "alt": {
-          "en": "Shahi Bakarkhani & Afternoon Tea",
-          "bn": "ঐতিহ্যবাহী বাকরখানি ও মালাই চা"
+          "en": "Sonargaon Shitalakshya Fish & Artisan Craft Pitha",
+          "bn": "সোনারগাঁওয়ের পিঠা ও শীতলক্ষ্যার মাছ-ভর্তা"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-26",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "narayanganj",
-        "shahi bakarkhani & afternoon tea",
-        "ঐতিহ্যবাহী বাকরখানি ও মালাই চা"
+        "sonargaon shitalakshya fish pitha",
+        "sonargaon shitalakshya fish & artisan craft pitha",
+        "সোনারগাঁওয়ের পিঠা ও শীতলক্ষ্যার মাছ-ভর্তা"
+      ]
+    },
+    {
+      "slug": "narayanganj-kacchi-kabab",
+      "districtSlug": "narayanganj",
+      "name": {
+        "en": "Chashara Shahi Kacchi & Roast",
+        "bn": "চাষাড়ার শাহী কাচ্চি ও রোস্ট"
+      },
+      "description": {
+        "en": "Popular family-style mutton kacchi biryani and chicken roast hubs in central Narayanganj.",
+        "bn": "নারায়ণগঞ্জ শহরের জনপ্রিয় খাসির কাচ্চি বিরিয়ানি ও চিকেন রোস্ট।"
+      },
+      "priceRangeBdt": {
+        "min": 250,
+        "max": 480
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Chashara Food Hubs",
+            "bn": "চাষাড়া রেস্টুরেন্ট জোন"
+          },
+          "area": {
+            "en": "Chashara Link Road",
+            "bn": "চাষাড়া লিংক রোড"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/kacchi-biryani.webp",
+        "alt": {
+          "en": "Chashara Shahi Kacchi & Roast",
+          "bn": "চাষাড়ার শাহী কাচ্চি ও রোস্ট"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "narayanganj",
+        "narayanganj kacchi kabab",
+        "chashara shahi kacchi & roast",
+        "চাষাড়ার শাহী কাচ্চি ও রোস্ট"
       ]
     }
   ],
@@ -282,238 +624,590 @@
   ],
   "routes": [
     {
-      "id": "dhaka-sonargaon-bus",
+      "id": "dhaka-narayanganj-bus",
       "districtSlug": "narayanganj",
       "origin": "dhaka",
       "summaryMode": "bus",
       "easiestBadge": true,
       "totalDistanceKm": 22,
       "totalDurationMin": {
-        "min": 64,
-        "max": 86
+        "min": 45,
+        "max": 75
       },
       "totalFareBdt": {
-        "min": 65,
+        "min": 50,
         "max": 120
       },
-      "tips": {
-        "en": "Less than 90 minutes from Dhaka; ideal half-day heritage excursion.",
-        "bn": "ঢাকা থেকে মাত্র দেড় ঘণ্টার দূরত্ব; অর্ধদিবসের ভ্রমণের জন্য দারুণ।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Sheetal / BRTC AC Coach",
+            "bn": "শীতল / বিআরটিসি এসি"
+          },
+          "fareBdt": {
+            "min": 70,
+            "max": 120
+          }
+        },
+        {
+          "className": {
+            "en": "Mograpara Sonargaon Bus",
+            "bn": "মোগড়াপাড়া বাস (গোল্ডেন/উ-টার্ন)"
+          },
+          "fareBdt": {
+            "min": 50,
+            "max": 80
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "06:00–22:30 every 10 minutes",
+        "bn": "সকাল ৬:০০–রাত ১০:৩০ (প্রতি ১০ মিনিটে)"
       },
+      "localLastMile": {
+        "en": "Alight at Mograpara for Panam Nagar or Chashara for Mughal forts.",
+        "bn": "পানাম নগরের জন্য মোগড়াপাড়া এবং জলদুর্গের জন্য চাষাড়া নামুন।"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "bus",
           "fromHub": {
-            "en": "Gulistan, Dhaka",
-            "bn": "গুলিস্তান, ঢাকা"
+            "en": "Gulistan / Sayedabad, Dhaka",
+            "bn": "গুলিস্তান / সায়েদাবাদ, ঢাকা"
           },
           "toHub": {
-            "en": "Narayanganj Sites",
-            "bn": "নারায়ণগঞ্জ দর্শনীয় স্থান"
+            "en": "Mograpara (Sonargaon) / Chashara",
+            "bn": "মোগড়াপাড়া / চাষাড়া"
           },
-          "operators": [],
+          "operators": ["Sheetal Transport", "BRTC AC", "Himachal", "Borak Paribahan"],
           "durationMin": {
-            "min": 64,
-            "max": 86
+            "min": 45,
+            "max": 75
           },
           "fareBdt": {
-            "min": 65,
+            "min": 50,
             "max": 120
-          },
-          "note": {
-            "en": "Board Borak AC or Swadesh bus from Gulistan to Mograpara Chowrasta, then take a 10-minute auto-rickshaw to Panam Nagar.",
-            "bn": "গুলিস্তান থেকে বোরাক এসি বা স্বদেশ বাসে মোগড়াপাড়া চৌরাস্তায় নেমে ১০ মিনিটের রিকশায় পানাম নগর যান।"
           }
         }
       ],
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["narayanganj", "dhaka", "bus", "dhaka to narayanganj"]
     },
     {
-      "id": "dhaka-narayanganj-train-alt",
+      "id": "dhaka-narayanganj-train",
       "districtSlug": "narayanganj",
       "origin": "dhaka",
       "summaryMode": "train",
       "easiestBadge": false,
       "totalDistanceKm": 22,
       "totalDurationMin": {
-        "min": 68,
-        "max": 90
+        "min": 45,
+        "max": 55
       },
       "totalFareBdt": {
-        "min": 120,
-        "max": 350
+        "min": 20,
+        "max": 40
       },
-      "tips": {
-        "en": "Intercity rail services connect Kamalapur/Airport stations toward the Narayanganj corridor; verify seat availability on eticket.railway.gov.bd.",
-        "bn": "কমলাপুর ও বিমানবন্দর স্টেশন থেকে এই রুটে আন্তঃনগর ট্রেন চলাচল করে; ভ্রমণের আগে বাংলাদেশ রেলওয়ে ই-টিকিটে আসন যাচাই করুন।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Commuter Train Seat",
+            "bn": "কমিউটার ট্রেন আসন"
+          },
+          "fareBdt": {
+            "min": 20,
+            "max": 40
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "10+ daily commuter departures",
+        "bn": "দিনে ১০টির বেশি কমিউটার ট্রেন"
       },
+      "localLastMile": {
+        "en": "Walk directly from Chashara or Narayanganj Station to Hajiganj Fort & Launch Terminal.",
+        "bn": "চাষাড়া বা নারায়ণগঞ্জ স্টেশন থেকে রিকশায় ১০ মিনিটে দুর্গ ও ঘাট।"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "train",
           "fromHub": {
             "en": "Kamalapur Railway Station, Dhaka",
-            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+            "bn": "কমলাপুর রেলস্টেশন, ঢাকা"
           },
           "toHub": {
-            "en": "Narayanganj Railway Corridor",
-            "bn": "নারায়ণগঞ্জ রেলওয়ে করিডোর"
+            "en": "Chashara / Narayanganj Station",
+            "bn": "চাষাড়া / নারায়ণগঞ্জ স্টেশন"
           },
-          "operators": [],
+          "operators": ["Bangladesh Railway (Narayanganj Commuter)"],
           "durationMin": {
-            "min": 68,
-            "max": 90
+            "min": 45,
+            "max": 55
           },
           "fareBdt": {
-            "min": 120,
-            "max": 350
-          },
-          "note": {
-            "en": "Comfortable rail option; take a local CNG from the nearest junction station if required.",
-            "bn": "আরামদায়ক রেল রুট; প্রয়োজনে নিকটবর্তী জংশন স্টেশন থেকে সিএনজিতে সদরে যাওয়া যায়।"
+            "min": 20,
+            "max": 40
           }
         }
       ],
-      "lastVerified": "2026-12-26",
-      "updatedAt": "2026-12-26",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["narayanganj", "dhaka", "train", "dhaka to narayanganj"]
     }
   ],
   "stays": [
     {
-      "id": "stay-narayanganj-resort",
+      "id": "stay-nraj-shaira",
+      "districtSlug": "narayanganj",
       "name": {
-        "en": "Royal Resort Sonargaon / Dhaka Base",
-        "bn": "রয়্যাল রিসোর্ট সোনারগাঁও"
+        "en": "Shaira Garden Resort",
+        "bn": "শায়রা গার্ডেন রিসোর্ট"
+      },
+      "tier": "eco-resort",
+      "area": {
+        "en": "Sonargaon",
+        "bn": "সোনারগাঁও"
+      },
+      "address": {
+        "en": "Bandar-Madanpur Road, Sonargaon",
+        "bn": "মদনপুর রোড, সোনারগাঁও"
+      },
+      "amenities": ["pool", "garden", "wifi", "dining"],
+      "priceBandBdt": {
+        "min": 5500,
+        "max": 12000
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["narayanganj", "shaira garden resort", "শায়রা গার্ডেন রিসোর্ট"]
+    },
+    {
+      "id": "stay-nraj-royal-resort",
+      "districtSlug": "narayanganj",
+      "name": {
+        "en": "Royal Resort Sonargaon",
+        "bn": "রয়েল রিসোর্ট সোনারগাঁও"
       },
       "tier": "mid",
       "area": {
-        "en": "Sonargaon, Narayanganj",
-        "bn": "সোনারগাঁও, নারায়ণগঞ্জ"
+        "en": "Mograpara, Sonargaon",
+        "bn": "মোগড়াপাড়া, সোনারগাঁও"
       },
+      "address": {
+        "en": "Near Sonargaon Stadium, Khashnagar",
+        "bn": "সোনারগাঁও স্টেডিয়াম সংলগ্ন"
+      },
+      "amenities": ["wifi", "ac", "restaurant"],
       "priceBandBdt": {
-        "min": 3000,
-        "max": 8000
+        "min": 3200,
+        "max": 6500
       },
-      "districtSlug": "narayanganj",
       "isSponsored": false,
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["narayanganj", "royal resort sonargaon / dhaka base"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["narayanganj", "royal resort sonargaon", "রয়েল রিসোর্ট সোনারগাঁও"]
+    },
+    {
+      "id": "stay-nraj-chashara-inn",
+      "districtSlug": "narayanganj",
+      "name": {
+        "en": "Hotel Meera / Narayanganj Guest House",
+        "bn": "হোটেল মীরা / চাষাড়া গেস্ট হাউস"
+      },
+      "tier": "budget",
+      "area": {
+        "en": "Chashara, Sadar",
+        "bn": "চাষাড়া, সদর"
+      },
+      "address": {
+        "en": "Link Road / BB Road, Narayanganj",
+        "bn": "বিবি রোড, নারায়ণগঞ্জ"
+      },
+      "amenities": ["wifi", "ac"],
+      "priceBandBdt": {
+        "min": 1400,
+        "max": 3000
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "narayanganj",
+        "hotel meera / narayanganj guest house",
+        "হোটেল মীরা / চাষাড়া গেস্ট হাউস"
+      ]
     }
   ],
   "traditions": [
     {
-      "slug": "narayanganj-living-tradition",
+      "slug": "dhakai-jamdani-craft",
       "districtSlug": "narayanganj",
       "name": {
-        "en": "UNESCO Jamdani Handloom Villages",
-        "bn": "শীতলক্ষ্যা তীরের জামদানি তাঁতপল্লী"
+        "en": "UNESCO Heritage Jamdani Weaving",
+        "bn": "ইউনেস্কো ঐতিহ্য ঢাকাই জামদানি বুনন"
       },
       "description": {
-        "en": "Noapara along the Shitalakshya River remains the ancestral home of UNESCO-listed Jamdani muslin weaving.",
-        "bn": "শীতলক্ষ্যা নদীর তীরে রূপগঞ্জের নোয়াপাড়া জামদানি পল্লী আজও ইউনেস্কো স্বীকৃত মসলিন বুননের মূল কেন্দ্র।"
+        "en": "Supplementary-weft handloom muslin artistry practiced along the Shitalakshya riverbanks at Noapara and Tarabo.",
+        "bn": "শীতলক্ষ্যা তীরের নোয়াপাড়া ও তারাবোতে প্রজন্মের পর প্রজন্ম ধরে চলা হাতে বোনা জামদানি শিল্প।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "narayanganj",
-        "unesco jamdani handloom villages",
-        "শীতলক্ষ্যা তীরের জামদানি তাঁতপল্লী"
+        "unesco heritage jamdani weaving",
+        "ইউনেস্কো ঐতিহ্য ঢাকাই জামদানি বুনন"
+      ]
+    },
+    {
+      "slug": "sonargaon-lokokaru-mela",
+      "districtSlug": "narayanganj",
+      "name": {
+        "en": "Sonargaon Month-Long Folk Craft Fair",
+        "bn": "সোনারগাঁও মাসব্যাপী লোক ও কারুশিল্প মেলা"
+      },
+      "description": {
+        "en": "Artisans from all 64 districts gather at Boro Sardar Bari to display pottery, woodcraft, nakshi kantha, and metalware.",
+        "bn": "প্রতি শীতে সোনারগাঁও জাদুঘর চত্বরে সারাদেশের কারুশিল্পীদের মিলনমেলা।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "narayanganj",
+        "sonargaon month-long folk craft fair",
+        "সোনারগাঁও মাসব্যাপী লোক ও কারুশিল্প মেলা"
       ]
     }
   ],
   "stories": [
     {
-      "slug": "narayanganj-short-history",
+      "slug": "sonargaon-sultanate-capital",
       "districtSlug": "narayanganj",
       "title": {
-        "en": "Sonargaon: Medieval Capital of Isa Khan",
-        "bn": "সুবার্ণগ্রাম থেকে ঈশা খাঁর রাজধানী সোনারগাঁও"
+        "en": "Medieval Sonargaon & Sultan Fakhruddin Mubarak Shah",
+        "bn": "সুলতানি বাংলার রাজধানী সোনারগাঁও"
       },
       "summary": {
-        "en": "Before Dhaka, Sonargaon stood as Bengal's Sultanate capital and global muslin river port.",
-        "bn": "ঢাকার পূর্বে সোনারগাঁও ছিল বাংলার সুলতানি রাজধানী ও বিশ্বখ্যাত মসলিন রপ্তানি বন্দর।"
+        "en": "Where 14th-century Moroccan traveler Ibn Battuta praised Bengal's prosperous river port.",
+        "bn": "ইবনে বতুতার ভ্রমণকাহিনীতে বর্ণিত সমৃদ্ধ সোনারগাঁও।"
       },
       "body": {
-        "en": "Praised by Ibn Battuta in 1345 and ruled by Baro-Bhuyan leader Isa Khan in the 16th century, Sonargaon anchored medieval Bengal's learning and textile trade along the Shitalakshya and Meghna rivers.",
-        "bn": "১৩৪৫ সালে ইবনে বতুতার ভ্রমণকাহিনিতে প্রশংসিত এবং ষোড়শ শতকে বারো ভূঁইয়া প্রধান ঈশা খাঁর রাজধানী সোনারগাঁও ছিল মধ্যযুগীয় বাংলার প্রধান বন্দর।"
+        "en": "From the 13th through 16th centuries, Sonargaon served as the eastern capital of Sultanate Bengal and Isa Khan's Baro-Bhuyan stronghold, visited by Moroccan scholar Ibn Battuta in 1346 CE.",
+        "bn": "১৩৪৬ সালে পরিব্রাজক ইবনে বতুতা সোনারগাঁওয়ের সমৃদ্ধ বন্দর ও মসলিন বাণিজ্যের উচ্ছ্বসিত প্রশংসা করেন।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "narayanganj",
-        "narayanganj history",
-        "sonargaon: medieval capital of isa khan",
-        "সুবার্ণগ্রাম থেকে ঈশা খাঁর রাজধানী সোনারগাঁও"
+        "history",
+        "medieval sonargaon & sultan fakhruddin mubarak shah",
+        "সুলতানি বাংলার রাজধানী সোনারগাঁও"
+      ]
+    },
+    {
+      "slug": "panam-merchants-history",
+      "districtSlug": "narayanganj",
+      "title": {
+        "en": "Panam Nagar's 19th-Century Textile Merchants",
+        "bn": "পানাম নগরের উনিশ শতকের বণিক ইতিহাস"
+      },
+      "summary": {
+        "en": "One street, fifty-two ornate residences, and South Asia's vanished muslin commerce.",
+        "bn": "একই সড়কের দুই পাশে ৫২টি স্থাপত্যকীর্তির অনন্য জনপদ।"
+      },
+      "body": {
+        "en": "As steam shipping reshaped 19th-century Bengal trade, Hindu cloth merchants constructed 52 eclectic townhouses along Panam Street before abandoning them during mid-20th-century upheaval.",
+        "bn": "উনিশ শতকে বস্ত্র ব্যবসায়ীরা পানাম নগরের দুই সারিতে অসাধারণ কারুকাজমণ্ডিত ভবন নির্মাণ করেন।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "narayanganj",
+        "history",
+        "panam nagar's 19th-century textile merchants",
+        "পানাম নগরের উনিশ শতকের বণিক ইতিহাস"
       ]
     }
   ],
   "events": [
     {
-      "slug": "narayanganj-annual-festival",
+      "slug": "sonargaon-folk-fair",
       "districtSlug": "narayanganj",
       "name": {
-        "en": "Narayanganj Baishakhi & Winter Folk Fair",
-        "bn": "নারায়ণগঞ্জ বৈশাখী ও শীতকালীন লোকমেলা"
+        "en": "Sonargaon Lokokaru Shilpa Mela (Folk Fair)",
+        "bn": "সোনারগাঁও মাসব্যাপী লোককারুশিল্প মেলা"
       },
       "description": {
-        "en": "Seasonal cultural fair in Narayanganj featuring local artisans, pitha stalls, folk music, and riverside gatherings.",
-        "bn": "নারায়ণগঞ্জ জেলার ঐতিহ্যবাহী হস্তশিল্প, পিঠা উৎসব ও লোকসংগীতের বার্ষিক মেলা।"
+        "en": "Annual January–February artisanal craft festival with Baul music, potteries, and Jamdani showcases.",
+        "bn": "জানুয়ারি–ফেব্রুয়ারিতে লোকজ মেলা, পুতুল নাচ ও জামদানি প্রদর্শনী।"
       },
-      "months": [4, 11, 12],
+      "months": [1, 2],
       "banglaCalendarNote": {
-        "en": "1st Boishakh & Agrahayan",
-        "bn": "১লা বৈশাখ ও অগ্রহায়ণ"
+        "en": "Magh–Falgun",
+        "bn": "মাঘ–ফাল্গুন"
       },
       "location": {
-        "en": "Narayanganj Sadar Town",
-        "bn": "নারায়ণগঞ্জ সদর"
+        "en": "Bangladesh Folk Museum, Sonargaon",
+        "bn": "সোনারগাঁও লোকশিল্প জাদুঘর"
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["narayanganj", "festival", "mela", "narayanganj"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "narayanganj",
+        "festival",
+        "sonargaon lokokaru shilpa mela (folk fair)",
+        "সোনারগাঁও মাসব্যাপী লোককারুশিল্প মেলা"
+      ]
     }
   ],
   "itineraries": [
     {
-      "slug": "narayanganj-weekend-itinerary",
+      "slug": "narayanganj-1-day-heritage-craft",
       "districtSlug": "narayanganj",
       "title": {
-        "en": "2-Day Narayanganj Explorer Plan",
-        "bn": "নারায়ণগঞ্জ ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+        "en": "Full-Day Sonargaon Heritage & Jamdani Trail",
+        "bn": "এক দিনে সোনারগাঁও ঐতিহ্য ও জামদানি ভ্রমণ"
       },
-      "durationDays": 2,
+      "durationDays": 1,
       "summary": {
-        "en": "A balanced two-day route from Dhaka covering Panam Nagar (Sonargaon), signature local dishes, and cultural landmarks.",
-        "bn": "ঢাকা থেকে যাতায়াতসহ পানাম নগর (সোনারগাঁও), স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+        "en": "Covers Panam Nagar, Folk Museum, Goaldi Mosque, Shitalakshya Mughal forts, and Jamdani looms.",
+        "bn": "পানাম নগর, জাদুঘর, গোলদী মসজিদ, মুঘল জলদুর্গ ও জামদানি পল্লী ভ্রমণ।"
       },
       "days": [
         {
           "dayNumber": 1,
           "title": {
-            "en": "Arrival & Panam Nagar (Sonargaon)",
-            "bn": "আগমন ও পানাম নগর (সোনারগাঁও)"
+            "en": "Panam, Goaldi, Museum & River Forts",
+            "bn": "পানাম নগর, গোলদী মসজিদ ও জলদুর্গ"
           },
-          "placeSlugs": ["panam-nagar-sonargaon"],
+          "placeSlugs": [
+            "panam-nagar-sonargaon",
+            "sonargaon-folk-art-museum",
+            "goaldi-sultanate-mosque",
+            "sonakanda-hajiganj-mughal-forts"
+          ],
           "summary": {
-            "en": "Arrive from Dhaka, check into your local stay, explore Panam Nagar (Sonargaon), and enjoy Bose Cabin Heritage Tea & Cutlet for dinner.",
-            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে পানাম নগর (সোনারগাঁও) ঘুরে দেখুন এবং রাতে বোস কেবিনের ঐতিহ্যবাহী চা ও কাটলেট উপভোগ করুন।"
-          }
-        },
-        {
-          "dayNumber": 2,
-          "title": {
-            "en": "Folk Arts & Crafts Museum (Sardarbari) & Return to Dhaka",
-            "bn": "বাংলাদেশ লোক ও কারুশিল্প জাদুঘর ও ঢাকায় ফেরা"
-          },
-          "placeSlugs": ["sonargaon-folk-art-museum"],
-          "summary": {
-            "en": "Morning visit to Folk Arts & Crafts Museum (Sardarbari), pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
-            "bn": "সকালে বাংলাদেশ লোক ও কারুশিল্প জাদুঘর ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+            "en": "Morning Panam Nagar + Museum + Goaldi Mosque, lunch in Mograpara, afternoon Hajiganj & Sonakanda Forts.",
+            "bn": "সকালে পানাম ও গোলদী মসজিদ, দুপুরে মোগড়াপাড়া, বিকালে হাজীগঞ্জ ও সোনাকান্দা জলদুর্গ।"
           }
         }
       ],
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["narayanganj", "itinerary", "2 day plan", "narayanganj"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "narayanganj",
+        "itinerary",
+        "full-day sonargaon heritage & jamdani trail",
+        "এক দিনে সোনারগাঁও ঐতিহ্য ও জামদানি ভ্রমণ"
+      ]
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest-nraj-rajbhog",
+      "districtSlug": "narayanganj",
+      "name": {
+        "en": "Sonargaon Rajbhog Restaurant",
+        "bn": "সোনারগাঁও রাজভোগ রেস্টুরেন্ট"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Mograpara Chowrasta, Sonargaon",
+        "bn": "মোগড়াপাড়া চৌরাস্তা"
+      },
+      "address": {
+        "en": "Dhaka-Chattogram Highway, Mograpara",
+        "bn": "ঢাকা-চট্টগ্রাম মহাসড়ক, মোগড়াপাড়া"
+      },
+      "signatureDishes": [
+        {
+          "en": "Bengali Bhorta & Rui Curry",
+          "bn": "ভর্তা ও রুই মাছের ভাত"
+        },
+        {
+          "en": "Beef Bhuna",
+          "bn": "গরুর মাংস ভুনা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 220,
+        "max": 450
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["narayanganj", "sonargaon rajbhog restaurant", "সোনারগাঁও রাজভোগ রেস্টুরেন্ট"]
+    },
+    {
+      "id": "rest-nraj-palki",
+      "districtSlug": "narayanganj",
+      "name": {
+        "en": "Palki Kitchen & Garden",
+        "bn": "পালকি কিচেন"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Panam Gate Road, Sonargaon",
+        "bn": "পানাম গেট রোড"
+      },
+      "address": {
+        "en": "Opposite Sonargaon Folk Museum Park",
+        "bn": "লোকশিল্প জাদুঘরের বিপরীতে, সোনারগাঁও"
+      },
+      "signatureDishes": [
+        {
+          "en": "Desi Chicken & Dal",
+          "bn": "দেশি মুরগি ও ডাল"
+        },
+        {
+          "en": "Khichuri",
+          "bn": "ভুনা খিচুড়ি"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 200,
+        "max": 380
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["narayanganj", "palki kitchen & garden", "পালকি কিচেন"]
+    },
+    {
+      "id": "rest-nraj-bosir",
+      "districtSlug": "narayanganj",
+      "name": {
+        "en": "Bosir Mistanno Bhandar",
+        "bn": "বসির মিষ্টান্ন ভাণ্ডার"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "Chashara, Narayanganj Sadar",
+        "bn": "চাষাড়া, নারায়ণগঞ্জ"
+      },
+      "address": {
+        "en": "Bangabandhu Road, Chashara",
+        "bn": "বঙ্গবন্ধু রোড, চাষাড়া"
+      },
+      "signatureDishes": [
+        {
+          "en": "Shahi Malai Curry & Chomchom",
+          "bn": "মালাই কারি ও চমচম"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 100,
+        "max": 280
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["narayanganj", "bosir mistanno bhandar", "বসির মিষ্টান্ন ভাণ্ডার"]
+    },
+    {
+      "id": "rest-nraj-shakhari",
+      "districtSlug": "narayanganj",
+      "name": {
+        "en": "Zinda Park Lakehouse Dining",
+        "bn": "জিন্দা পার্ক লেকহাউস ডাইনিং"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Daudpur, Rupganj",
+        "bn": "দাউদপুর, রূপগঞ্জ"
+      },
+      "address": {
+        "en": "Inside Zinda Park, Rupganj",
+        "bn": "জিন্দা পার্ক, রূপগঞ্জ"
+      },
+      "signatureDishes": [
+        {
+          "en": "Local Fish Thali & Snacks",
+          "bn": "দেশি মাছের থালি ও নাস্তা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 250,
+        "max": 450
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["narayanganj", "zinda park lakehouse dining", "জিন্দা পার্ক লেকহাউস ডাইনিং"]
+    },
+    {
+      "id": "rest-nraj-kabab",
+      "districtSlug": "narayanganj",
+      "name": {
+        "en": "Grand Nawab & Kabab House",
+        "bn": "গ্র্যান্ড নবাব ও কাবাব"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Chashara",
+        "bn": "চাষাড়া"
+      },
+      "address": {
+        "en": "Balur Math / Chashara Circle",
+        "bn": "চাষাড়া গোলচত্বর, নারায়ণগঞ্জ"
+      },
+      "signatureDishes": [
+        {
+          "en": "Mutton Kacchi & Reshmi Kabab",
+          "bn": "খাসির কাচ্চি ও রেশমি কাবাব"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 280,
+        "max": 550
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["narayanganj", "grand nawab & kabab house", "গ্র্যান্ড নবাব ও কাবাব"]
+    }
+  ],
+  "heritages": [
+    {
+      "slug": "panam-and-goaldi-heritage",
+      "districtSlug": "narayanganj",
+      "name": {
+        "en": "Panam Nagar & 1519 Goaldi Sultanate Mosque",
+        "bn": "পানাম নগর ও ১৫১৯ সালের গোলদী মসজিদ"
+      },
+      "heritageType": "archaeological",
+      "summary": {
+        "en": "Protected archaeological ensemble pairing 16th-century Sultanate terracotta with 19th-century colonial facades.",
+        "bn": "সুলতানি আমলের টেরাকোটা ও উনিশ শতকের স্থাপত্যের বিরল সমন্বয়।"
+      },
+      "period": {
+        "en": "1519 – 1901 CE",
+        "bn": "১৫১৯ – ১৯০১ খ্রিস্টাব্দ"
+      },
+      "unescoFlag": false,
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "narayanganj",
+        "panam nagar & 1519 goaldi sultanate mosque",
+        "পানাম নগর ও ১৫১৯ সালের গোলদী মসজিদ"
+      ]
     }
   ]
 }
