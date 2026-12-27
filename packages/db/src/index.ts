@@ -84,4 +84,19 @@ export {
 
 export { listActiveDistrictOverrides } from "./repos/overrides.js";
 
+export {
+  ADMIN_LOCKOUT_DURATION_MS,
+  ADMIN_MAX_FAILED_ATTEMPTS,
+  ADMIN_SESSION_TTL_MS,
+  authenticateAdmin,
+  getSessionAdmin,
+  hasAdminRole,
+  hashSessionToken,
+  revokeSession,
+  type AdminAuthMeta,
+  type AdminAuthResult,
+  type AdminRole,
+  type SafeAdminUser,
+} from "./repos/auth.js";
+
 export { seedDatabase, type SeedDatabaseOptions, type SeedDatabaseSummary } from "./seed.js";
