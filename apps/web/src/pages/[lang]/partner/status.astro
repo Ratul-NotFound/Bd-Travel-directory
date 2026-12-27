@@ -1,0 +1,389 @@
+---
+import type { BoostSlot, PaymentProvider, SupportedLocale } from "@64places/config";
+import { getDb, getPartnerStatusByTrackingCode, type PartnerTrackingStatus } from "@64places/db";
+import TrustPageLayout from "../../../components/layout/TrustPageLayout.astro";
+import Badge from "../../../components/ui/Badge.astro";
+import Card from "../../../components/ui/Card.astro";
+import { withTimeout } from "../../../lib/db-timeout.js";
+import { formatBdt, isSupportedLocale, localizedPath, toBanglaDigits } from "../../../lib/i18n.js";
+import { TRACKING_CODE_RE, normalizeTrackingCode } from "../../../lib/partner-api.js";
+
+export const prerender = false;
+
+Astro.response.headers.set("X-Robots-Tag", "noindex, nofollow");
+Astro.response.headers.set("Cache-Control", "no-store");
+
+const langParam = Astro.params.lang ?? "en";
+if (!isSupportedLocale(langParam)) {
+  return Astro.redirect("/en/partner/status", 302);
+}
+const lang: SupportedLocale = langParam;
+const isBangla = lang === "bn";
+
+const rawCodeParam = Astro.url.searchParams.get("code") ?? "";
+const normalizedCode = normalizeTrackingCode(rawCodeParam);
+const gatewayParam = (Astro.url.searchParams.get("gateway") ?? "").trim().toLowerCase();
+
+type LookupState =
+  | { kind: "idle" }
+  | { kind: "invalid_format" }
+  | { kind: "db_unavailable" }
+  | { kind: "not_found" }
+  | { kind: "found"; data: PartnerTrackingStatus };
+
+let lookupState: LookupState = { kind: "idle" };
+
+if (normalizedCode) {
+  if (!TRACKING_CODE_RE.test(normalizedCode)) {
+    lookupState = { kind: "invalid_format" };
+  } else {
+    let db = null;
+    try {
+      db = getDb();
+    } catch {
+      db = null;
+    }
+
+    if (!db) {
+      lookupState = { kind: "db_unavailable" };
+    } else {
+      try {
+        const result = await withTimeout(getPartnerStatusByTrackingCode(db, normalizedCode), 3000);
+        lookupState = result ? { kind: "found", data: result } : { kind: "not_found" };
+      } catch {
+        lookupState = { kind: "db_unavailable" };
+      }
+    }
+  }
+}
+
+const statusBadges: Record<
+  string,
+  { variant: "river" | "paddy" | "terracotta" | "brass" | "neutral"; en: string; bn: string }
+> = {
+  active: { variant: "paddy", en: "Active", bn: "সক্রিয়" },
+  pending_review: { variant: "brass", en: "Pending Editorial Review", bn: "সম্পাদকীয় পর্যালোচনাধীন" },
+  pending_payment: { variant: "brass", en: "Pending Payment", bn: "পেমেন্ট অপেক্ষমাণ" },
+  scheduled: { variant: "river", en: "Scheduled", bn: "সময়সূচি নির্ধারিত" },
+  paused: { variant: "neutral", en: "Paused", bn: "বিরতিতে" },
+  expired: { variant: "neutral", en: "Expired", bn: "মেয়াদোত্তীর্ণ" },
+  rejected: { variant: "terracotta", en: "Rejected", bn: "প্রত্যাখ্যাত" },
+};
+
+const slotNames: Record<BoostSlot, { en: string; bn: string }> = {
+  "stay-slot": { en: "Stay Boost", bn: "আবাসন বুস্ট" },
+  "food-slot": { en: "Food Boost", bn: "খাবার বুস্ট" },
+  "shop-slot": { en: "Shop & GI Craft Boost", bn: "দোকান ও জিআই বুস্ট" },
+  "hero-banner": { en: "District Hero Banner", bn: "জেলা হিরো ব্যানার" },
+};
+
+const providerNames: Record<PaymentProvider, { en: string; bn: string }> = {
+  manual_bkash: { en: "bKash (Manual)", bn: "বিকাশ (ম্যানুয়াল)" },
+  manual_nagad: { en: "Nagad (Manual)", bn: "নগদ (ম্যানুয়াল)" },
+  sslcommerz: { en: "SSLCommerz", bn: "SSLCommerz" },
+  stripe: { en: "Stripe", bn: "Stripe" },
+  complimentary: { en: "Complimentary", bn: "সৌজন্যমূলক" },
+};
+
+function formatDisplayDate(date: Date | null): string {
+  if (!date) {
+    return isBangla ? "নির্ধারিত হয়নি" : "Pending activation";
+  }
+  return date.toLocaleDateString(isBangla ? "bn-BD" : "en-US", {
+    year: "numeric",
+    month: "short",
+    day: "numeric",
+  });
+}
+
+function formatMetric(value: number): string {
+  const formatted = new Intl.NumberFormat(isBangla ? "bn-BD" : "en-US").format(value);
+  return isBangla ? toBanglaDigits(formatted) : formatted;
+}
+
+const copy = isBangla
+  ? {
+      title: "আবেদনের অবস্থা ও পারফরম্যান্স",
+      description:
+        "আপনার ৬৪ প্লেসেস ব্যবসা বুস্ট আবেদনের অনুমোদনের অবস্থা, সক্রিয় সময়কাল ও লাইভ ইম্প্রেশন/ক্লিক পরিসংখ্যান দেখুন।",
+      eyebrow: "পার্টনার স্ট্যাটাস",
+      heading: "আবেদনের অবস্থা ও পরিসংখ্যান",
+      lead: "আবেদনের সময় পাওয়া ট্র্যাকিং কোড (যেমন: 64P-2026-XXXXXX) লিখে আপনার ক্যাম্পেইনের সর্বশেষ অবস্থা ও ৩০ দিনের পরিসংখ্যান দেখুন।",
+      codeLabel: "ট্র্যাকিং কোড",
+      codePlaceholder: "64P-2026-XXXXXX",
+      searchBtn: "অবস্থা দেখুন",
+      applyNewLink: "নতুন বুস্ট আবেদন করুন",
+      gatewaySuccessNote:
+        "পেমেন্ট গেটওয়ে থেকে ফিরে এসেছেন। আমাদের সার্ভার IPN যাচাই সম্পন্ন হলে আপনার অবস্থা স্বয়ংক্রিয়ভাবে হালনাগাদ হবে।",
+      errInvalidFormat:
+        "ট্র্যাকিং কোডের ফরম্যাট সঠিক নয়। সঠিক ফরম্যাট: 64P-YYYY-XXXXXX (যেমন 64P-2026-K9M2PQ)।",
+      errDbUnavailable:
+        "এই মুহূর্তে লাইভ ট্র্যাকিং ডেটাবেস সংযুক্ত নয়। অনুগ্রহ করে কিছুক্ষণ পর আবার চেষ্টা করুন।",
+      errNotFound: "এই ট্র্যাকিং কোডের বিপরীতে কোনো আবেদন পাওয়া যায়নি। কোডটি মিলিয়ে দেখুন।",
+      campaignOverview: "ক্যাম্পেইন সারসংক্ষেপ",
+      businessLabel: "ব্যবসার নাম",
+      districtLabel: "জেলা",
+      slotLabel: "স্লট",
+      packageLabel: "প্যাকেজ",
+      windowLabel: "সক্রিয় সময়কাল",
+      paymentLabel: "পেমেন্ট",
+      rejectionTitle: "প্রত্যাখ্যানের কারণ",
+      metricsHeading: "লাইভ ক্যাম্পেইন পারফরম্যান্স (সর্বশেষ ৩০ দিন)",
+      impressionsLabel: "ইম্প্রেশন",
+      clicksLabel: "মোট ক্লিক",
+      ctrLabel: "ক্লিক-থ্রু রেট (CTR)",
+      metricsHint: "ইম্প্রেশন ও ক্লিক কুকি-বিহীনভাবে দৈনিক হিসেবে সংরক্ষিত হয়।",
+    }
+  : {
+      title: "Partner Application Status & Metrics",
+      description:
+        "Check approval status, active campaign dates, and live impression/click metrics for your 64 Places business boost.",
+      eyebrow: "Partner Status",
+      heading: "Application Status & Metrics",
+      lead: "Enter your tracking code (e.g., 64P-2026-XXXXXX) to check review progress, active dates, and 30-day performance.",
+      codeLabel: "Tracking Code",
+      codePlaceholder: "64P-2026-XXXXXX",
+      searchBtn: "Check Status",
+      applyNewLink: "Submit a new boost application",
+      gatewaySuccessNote:
+        "Returned from SSLCommerz checkout. Once server-to-server IPN validation completes, your status updates automatically below.",
+      errInvalidFormat:
+        "Invalid tracking code format. Expected format: 64P-YYYY-XXXXXX (for example, 64P-2026-K9M2PQ).",
+      errDbUnavailable:
+        "Live tracking database is currently unavailable in this environment. Please try again shortly.",
+      errNotFound: "No application matched that tracking code. Please double-check your code.",
+      campaignOverview: "Campaign Overview",
+      businessLabel: "Business",
+      districtLabel: "District",
+      slotLabel: "Boost Slot",
+      packageLabel: "Package",
+      windowLabel: "Active Window",
+      paymentLabel: "Payment",
+      rejectionTitle: "Rejection Reason",
+      metricsHeading: "Live Campaign Metrics (30-Day Window)",
+      impressionsLabel: "Impressions",
+      clicksLabel: "Clicks",
+      ctrLabel: "Click-Through Rate (CTR)",
+      metricsHint: "Recorded cookie-free via daily privacy-safe placement aggregates.",
+    };
+---
+
+<TrustPageLayout
+  title={copy.title}
+  description={copy.description}
+  lang={lang}
+  slug="/partner/status"
+  eyebrow={copy.eyebrow}
+  heading={copy.heading}
+  lead={copy.lead}
+  robots="noindex, nofollow"
+>
+  <div class="flex flex-wrap items-center justify-between gap-3">
+    <a
+      href={localizedPath(lang, "/partner/apply")}
+      class="inline-flex items-center gap-2 text-sm font-semibold text-river underline-offset-4 hover:underline"
+    >
+      &larr; {copy.applyNewLink}
+    </a>
+  </div>
+
+  {
+    gatewayParam === "success" && (
+      <div
+        role="status"
+        class="rounded-md border border-paddy bg-paddy-soft px-4 py-3 text-sm font-semibold text-paddy"
+      >
+        {copy.gatewaySuccessNote}
+      </div>
+    )
+  }
+
+  <!-- Tracking Code Search Form -->
+  <section class="rounded-lg border border-border-subtle bg-card p-5 shadow-card sm:p-6">
+    <form method="GET" action={localizedPath(lang, "/partner/status")} class="flex flex-col gap-3 sm:flex-row sm:items-end">
+      <div class="flex flex-1 flex-col gap-1.5">
+        <label for="status-code-input" class="text-sm font-bold text-ink">{copy.codeLabel}</label>
+        <input
+          id="status-code-input"
+          name="code"
+          type="text"
+          value={normalizedCode}
+          placeholder={copy.codePlaceholder}
+          required
+          autocomplete="off"
+          class="min-h-[44px] w-full rounded-md border border-border-strong bg-card px-3 font-mono text-sm uppercase text-ink"
+        />
+      </div>
+      <button
+        type="submit"
+        class="touch-target rounded-md bg-river px-6 py-3 text-sm font-semibold text-on-accent shadow-card hover:bg-river-hover"
+      >
+        {copy.searchBtn}
+      </button>
+    </form>
+  </section>
+
+  {
+    lookupState.kind === "invalid_format" && (
+      <div
+        role="alert"
+        class="rounded-md border border-terracotta bg-terracotta-soft px-4 py-3 text-sm font-semibold text-terracotta"
+      >
+        {copy.errInvalidFormat}
+      </div>
+    )
+  }
+
+  {
+    lookupState.kind === "db_unavailable" && (
+      <div
+        role="alert"
+        class="rounded-md border border-brass bg-brass-soft px-4 py-3 text-sm font-semibold text-ink"
+      >
+        {copy.errDbUnavailable}
+      </div>
+    )
+  }
+
+  {
+    lookupState.kind === "not_found" && (
+      <div
+        role="alert"
+        class="rounded-md border border-terracotta bg-terracotta-soft px-4 py-3 text-sm font-semibold text-terracotta"
+      >
+        {copy.errNotFound}
+      </div>
+    )
+  }
+
+  {
+    lookupState.kind === "found" && (() => {
+      const record = lookupState.data;
+      const badgeInfo = statusBadges[record.status] ?? {
+        variant: "neutral" as const,
+        en: record.status,
+        bn: record.status,
+      };
+      const slotInfo = slotNames[record.slot] ?? { en: record.slot, bn: record.slot };
+      const providerInfo = record.payment
+        ? providerNames[record.payment.provider] ?? {
+            en: record.payment.provider,
+            bn: record.payment.provider,
+          }
+        : null;
+      const ctrFormatted = isBangla ? `${toBanglaDigits(record.ctr)}%` : `${record.ctr}%`;
+
+      return (
+        <div class="flex flex-col gap-6">
+          <Card padding="lg">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-border-subtle pb-4">
+              <div class="flex flex-col gap-1">
+                <span class="text-xs font-bold uppercase tracking-wide text-ink-muted">
+                  {copy.campaignOverview}
+                </span>
+                <h2 class="m-0 font-mono text-xl font-extrabold text-ink">{record.trackingCode}</h2>
+              </div>
+              <Badge variant={badgeInfo.variant} size="md">
+                {isBangla ? badgeInfo.bn : badgeInfo.en}
+              </Badge>
+            </div>
+
+            {record.status === "rejected" && record.rejectionReason && (
+              <div
+                role="alert"
+                class="rounded-md border border-terracotta bg-terracotta-soft px-4 py-3 text-sm text-terracotta"
+              >
+                <div class="font-bold">{copy.rejectionTitle}</div>
+                <p class="m-0 mt-1">{record.rejectionReason}</p>
+              </div>
+            )}
+
+            <dl class="m-0 grid gap-4 pt-2 sm:grid-cols-2">
+              <div>
+                <dt class="text-xs font-bold uppercase tracking-wide text-ink-muted">
+                  {copy.businessLabel}
+                </dt>
+                <dd class="m-0 mt-1 text-sm font-semibold text-ink">
+                  {isBangla ? record.partner.nameBn : record.partner.nameEn}
+                </dd>
+              </div>
+
+              <div>
+                <dt class="text-xs font-bold uppercase tracking-wide text-ink-muted">
+                  {copy.districtLabel} &amp; {copy.slotLabel}
+                </dt>
+                <dd class="m-0 mt-1 text-sm font-semibold text-ink">
+                  <span class="capitalize">{record.districtSlug}</span> ·{" "}
+                  {isBangla ? slotInfo.bn : slotInfo.en}
+                </dd>
+              </div>
+
+              <div>
+                <dt class="text-xs font-bold uppercase tracking-wide text-ink-muted">
+                  {copy.packageLabel}
+                </dt>
+                <dd class="m-0 mt-1 text-sm font-semibold text-ink">
+                  {isBangla ? record.packageInfo.nameBn : record.packageInfo.nameEn} ·{" "}
+                  {formatBdt(record.packageInfo.priceBdt, lang)}
+                </dd>
+              </div>
+
+              <div>
+                <dt class="text-xs font-bold uppercase tracking-wide text-ink-muted">
+                  {copy.windowLabel}
+                </dt>
+                <dd class="m-0 mt-1 text-sm font-semibold text-ink">
+                  {record.startsAt && record.endsAt
+                    ? `${formatDisplayDate(record.startsAt)} – ${formatDisplayDate(record.endsAt)}`
+                    : formatDisplayDate(null)}
+                </dd>
+              </div>
+
+              {record.payment && providerInfo && (
+                <div>
+                  <dt class="text-xs font-bold uppercase tracking-wide text-ink-muted">
+                    {copy.paymentLabel}
+                  </dt>
+                  <dd class="m-0 mt-1 text-sm font-semibold text-ink">
+                    {isBangla ? providerInfo.bn : providerInfo.en} ·{" "}
+                    {formatBdt(record.payment.amountBdt, lang)} ({record.payment.status})
+                  </dd>
+                </div>
+              )}
+            </dl>
+          </Card>
+
+          <!-- Live 30-day Impressions, Clicks & CTR Card -->
+          <section class="rounded-lg border border-border-subtle bg-card p-5 shadow-card sm:p-6">
+            <h2 class="m-0 text-lg font-bold text-ink">{copy.metricsHeading}</h2>
+            <div class="mt-4 grid gap-4 sm:grid-cols-3">
+              <div class="rounded-md border border-border-subtle bg-surface-muted p-4">
+                <div class="text-xs font-bold uppercase tracking-wide text-ink-muted">
+                  {copy.impressionsLabel}
+                </div>
+                <div class="mt-1 text-2xl font-extrabold text-ink">
+                  {formatMetric(record.impressions)}
+                </div>
+              </div>
+              <div class="rounded-md border border-border-subtle bg-surface-muted p-4">
+                <div class="text-xs font-bold uppercase tracking-wide text-ink-muted">
+                  {copy.clicksLabel}
+                </div>
+                <div class="mt-1 text-2xl font-extrabold text-river">
+                  {formatMetric(record.clicks)}
+                </div>
+              </div>
+              <div class="rounded-md border border-border-subtle bg-surface-muted p-4">
+                <div class="text-xs font-bold uppercase tracking-wide text-ink-muted">
+                  {copy.ctrLabel}
+                </div>
+                <div class="mt-1 text-2xl font-extrabold text-paddy">{ctrFormatted}</div>
+              </div>
+            </div>
+            <p class="m-0 mt-3 text-xs text-ink-muted">{copy.metricsHint}</p>
+          </section>
+        </div>
+      );
+    })()
+  }
+</TrustPageLayout>

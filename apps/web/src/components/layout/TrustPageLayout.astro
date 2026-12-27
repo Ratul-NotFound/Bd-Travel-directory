@@ -14,9 +14,12 @@ export interface Props {
   heading: string;
   lead: string;
   updatedLabel?: string;
+  noindex?: boolean;
+  robots?: string;
 }
 
-const { title, description, lang, slug, eyebrow, heading, lead, updatedLabel } = Astro.props;
+const { title, description, lang, slug, eyebrow, heading, lead, updatedLabel, noindex, robots } =
+  Astro.props;
 const isBangla = lang === "bn";
 const routePath = slug.startsWith("/") ? slug : `/${slug}`;
 const alternatePaths = {
@@ -31,6 +34,8 @@ const alternatePaths = {
   lang={lang}
   alternatePaths={alternatePaths}
   canonicalPath={`/${lang}${routePath}`}
+  noindex={noindex}
+  robots={robots}
 >
   <article class="flex flex-col gap-10 pb-16">
     <header class="trust-hero border-b border-border-subtle">

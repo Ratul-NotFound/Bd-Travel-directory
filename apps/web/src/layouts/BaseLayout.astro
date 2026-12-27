@@ -17,6 +17,7 @@ export interface Props {
   alternatePaths?: Partial<Record<SupportedLocale, string>>;
   canonicalPath?: string;
   noindex?: boolean;
+  robots?: string;
   ogImage?: string;
   overlayHeader?: boolean;
 }
@@ -28,6 +29,7 @@ const {
   alternatePaths,
   canonicalPath,
   noindex = false,
+  robots,
   ogImage = "/images/photos/dhaka.webp",
   overlayHeader = false,
 } = Astro.props;
@@ -65,7 +67,7 @@ const skipLabel = isBangla ? "মূল অংশে যান" : "Skip to main 
     <meta name="theme-color" content="#0f766e" />
     <link rel="manifest" href="/manifest.webmanifest" />
     <link rel="icon" type="image/svg+xml" href="/icons/icon-192.svg" />
-    {noindex && <meta name="robots" content="noindex, follow" />}
+    {(robots || noindex) && <meta name="robots" content={robots ?? "noindex, follow"} />}
     <link rel="canonical" href={canonicalUrl} />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content={BRAND_NAME} />

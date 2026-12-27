@@ -1,0 +1,1280 @@
+---
+import {
+  BOOST_DURATION_DAYS,
+  BOOST_SLOTS,
+  DEFAULT_MONETIZATION_PUBLIC_CONFIG,
+  DISTRICT_PRICING_TIERS,
+  PARTNER_CATEGORIES,
+  SLOT_MAX_CAPACITY,
+  getDistrictPricingTier,
+  getPackagePriceBdt,
+  type BoostSlot,
+  type DistrictPricingTier,
+  type OfficialDistrictSlug,
+  type PartnerCategoryKind,
+  type SupportedLocale,
+} from "@64places/config";
+import {
+  buildPackageSlug,
+  buildSeedPricingPackages,
+  checkSlotAvailability,
+  getDb,
+  getPublicMonetizationSettings,
+  listPricingPackages,
+  type SlotAvailability,
+} from "@64places/db";
+import { BoostSlotSchema, OfficialDistrictSlugSchema } from "@64places/schema";
+import TrustPageLayout from "../../../components/layout/TrustPageLayout.astro";
+import Badge from "../../../components/ui/Badge.astro";
+import { getContentSource } from "../../../lib/content/index.js";
+import { withTimeout } from "../../../lib/db-timeout.js";
+import { formatBdt, isSupportedLocale, localizedPath, toBanglaDigits } from "../../../lib/i18n.js";
+import { isSslcommerzConfigured } from "../../../lib/sslcommerz.js";
+
+export const prerender = false;
+
+const langParam = Astro.params.lang ?? "en";
+if (!isSupportedLocale(langParam)) {
+  return Astro.redirect("/en/partner/apply", 302);
+}
+const lang: SupportedLocale = langParam;
+const isBangla = lang === "bn";
+
+const queryDistrict = (Astro.url.searchParams.get("district") ?? "").trim().toLowerCase();
+const parsedDistrict = OfficialDistrictSlugSchema.safeParse(queryDistrict);
+const initialDistrict: OfficialDistrictSlug = parsedDistrict.success ? parsedDistrict.data : "dhaka";
+
+const querySlot = (Astro.url.searchParams.get("slot") ?? "").trim().toLowerCase();
+const parsedSlot = BoostSlotSchema.safeParse(querySlot);
+const initialSlot: BoostSlot = parsedSlot.success ? parsedSlot.data : "stay-slot";
+
+const paymentAlert = (Astro.url.searchParams.get("payment") ?? "").trim().toLowerCase();
+const returnedCode = (Astro.url.searchParams.get("code") ?? "").trim().toUpperCase();
+
+const source = getContentSource();
+const rawDistricts = await source.listDistricts();
+const districts = rawDistricts
+  .map((d) => ({
+    slug: d.slug as OfficialDistrictSlug,
+    nameEn: d.name.en,
+    nameBn: d.name.bn,
+    tier: getDistrictPricingTier(d.slug),
+  }))
+  .sort((a, b) =>
+    isBangla ? a.nameBn.localeCompare(b.nameBn, "bn") : a.nameEn.localeCompare(b.nameEn, "en"),
+  );
+
+let monetization = DEFAULT_MONETIZATION_PUBLIC_CONFIG;
+let packageRows: Array<{
+  slug: string;
+  districtTier: DistrictPricingTier;
+  slot: BoostSlot;
+  durationDays: number;
+  priceBdt: number;
+  isActive: boolean;
+}> = buildSeedPricingPackages();
+
+const initialAvailabilityMap: Record<
+  BoostSlot,
+  { available: boolean; usedSlots: number; maxSlots: number; nextAvailableAt: string | null }
+> = {
+  "stay-slot": {
+    available: true,
+    usedSlots: 0,
+    maxSlots: SLOT_MAX_CAPACITY["stay-slot"],
+    nextAvailableAt: null,
+  },
+  "food-slot": {
+    available: true,
+    usedSlots: 0,
+    maxSlots: SLOT_MAX_CAPACITY["food-slot"],
+    nextAvailableAt: null,
+  },
+  "shop-slot": {
+    available: true,
+    usedSlots: 0,
+    maxSlots: SLOT_MAX_CAPACITY["shop-slot"],
+    nextAvailableAt: null,
+  },
+  "hero-banner": {
+    available: true,
+    usedSlots: 0,
+    maxSlots: SLOT_MAX_CAPACITY["hero-banner"],
+    nextAvailableAt: null,
+  },
+};
+
+let dbAvailable = false;
+try {
+  const db = getDb();
+  if (db) {
+    dbAvailable = true;
+    const [loadedMonetization, loadedPackages, ...availabilities] = await withTimeout(
+      Promise.all([
+        getPublicMonetizationSettings(db),
+        listPricingPackages(db),
+        ...BOOST_SLOTS.map((slot) => checkSlotAvailability(db, initialDistrict, slot)),
+      ]),
+      2500,
+    );
+    monetization = loadedMonetization;
+    if (loadedPackages.length > 0) {
+      packageRows = loadedPackages;
+    }
+    BOOST_SLOTS.forEach((slot, idx) => {
+      const av: SlotAvailability | undefined = availabilities[idx];
+      if (av) {
+        initialAvailabilityMap[slot] = {
+          available: av.available,
+          usedSlots: av.usedSlots,
+          maxSlots: av.maxSlots,
+          nextAvailableAt: av.nextAvailableAt ? av.nextAvailableAt.toISOString() : null,
+        };
+      }
+    });
+  }
+} catch {
+  // Fail open with default seed pricing & availability preview.
+}
+
+const priceLookup: Record<string, number> = {};
+for (const tier of DISTRICT_PRICING_TIERS) {
+  for (const slot of BOOST_SLOTS) {
+    for (const duration of BOOST_DURATION_DAYS) {
+      const fallback = getPackagePriceBdt(tier, slot, duration);
+      if (fallback !== null) {
+        priceLookup[buildPackageSlug(tier, slot, duration)] = fallback;
+      }
+    }
+  }
+}
+for (const pkg of packageRows) {
+  if (pkg.isActive && (pkg.durationDays === 30 || pkg.durationDays === 90 || pkg.durationDays === 180)) {
+    priceLookup[pkg.slug] = pkg.priceBdt;
+  }
+}
+
+const sslcommerzEnabled =
+  monetization.payments.sslcommerzEnabled && isSslcommerzConfigured();
+
+const tierLabels: Record<DistrictPricingTier, { en: string; bn: string; descEn: string; descBn: string }> = {
+  tier_a: {
+    en: "Tier A · Flagship Hubs",
+    bn: "টিয়ার এ · ফ্ল্যাগশিপ হাব",
+    descEn: "Dhaka, Cox's Bazar, Sylhet, Chattogram, Rajshahi & top tourist districts",
+    descBn: "ঢাকা, কক্সবাজার, সিলেট, চট্টগ্রাম, রাজশাহী ও শীর্ষ পর্যটন জেলা",
+  },
+  tier_b: {
+    en: "Tier B · Regional Hubs",
+    bn: "টিয়ার বি · আঞ্চলিক হাব",
+    descEn: "Major regional & heritage travel districts",
+    descBn: "প্রধান আঞ্চলিক ও ঐতিহ্যবাহী ভ্রমণ জেলা",
+  },
+  tier_c: {
+    en: "Tier C · Emerging Districts",
+    bn: "টিয়ার সি · উদীয়মান জেলা",
+    descEn: "All remaining growth & community-discovery districts",
+    descBn: "অন্যান্য সব জেলা ও নতুন গন্তব্য",
+  },
+};
+
+const slotLabels: Record<BoostSlot, { en: string; bn: string }> = {
+  "stay-slot": { en: "Stay Boost (stay-slot)", bn: "আবাসন বুস্ট (stay-slot)" },
+  "food-slot": { en: "Food Boost (food-slot)", bn: "খাবার বুস্ট (food-slot)" },
+  "shop-slot": { en: "Shop & GI Craft Boost (shop-slot)", bn: "দোকান ও জিআই বুস্ট (shop-slot)" },
+  "hero-banner": { en: "District Hero Banner (hero-banner)", bn: "জেলা হিরো ব্যানার (hero-banner)" },
+};
+
+const categoryLabels: Record<PartnerCategoryKind, { en: string; bn: string }> = {
+  hotel: { en: "Hotel / Eco-Resort / Stay", bn: "হোটেল / ইকো-রিসোর্ট / আবাসন" },
+  restaurant: { en: "Restaurant / Local Eatery", bn: "রেস্তোরাঁ / স্থানীয় খাবার" },
+  shop: { en: "Shop / GI Craft Co-op", bn: "দোকান / জিআই কারুশিল্প" },
+  tour_operator: { en: "Local Tour Operator", bn: "স্থানীয় ট্যুর অপারেটর" },
+};
+
+const accountTypeLabels: Record<"personal" | "merchant" | "agent", { en: string; bn: string }> = {
+  personal: { en: "Personal (Send Money)", bn: "পার্সোনাল (সেন্ড মানি)" },
+  merchant: { en: "Merchant (Payment)", bn: "মার্চেন্ট (পেমেন্ট)" },
+  agent: { en: "Agent (Cash Out)", bn: "এজেন্ট (ক্যাশ আউট)" },
+};
+
+const initialTier = getDistrictPricingTier(initialDistrict);
+const initialPrice = priceLookup[buildPackageSlug(initialTier, initialSlot, 30)] ?? 1500;
+const initialAvail = initialAvailabilityMap[initialSlot];
+
+const clientBootstrapJson = JSON.stringify({
+  lang,
+  districtTiers: Object.fromEntries(districts.map((d) => [d.slug, d.tier])),
+  priceLookup,
+  slotMaxCapacity: SLOT_MAX_CAPACITY,
+  tierNames: Object.fromEntries(
+    DISTRICT_PRICING_TIERS.map((t) => [t, isBangla ? tierLabels[t].bn : tierLabels[t].en]),
+  ),
+  initialAvailability: initialAvailabilityMap,
+  statusBasePath: localizedPath(lang, "/partner/status"),
+});
+
+const copy = isBangla
+  ? {
+      title: "ব্যবসা বুস্ট আবেদন",
+      description:
+        "বাংলাদেশের ৬৪ জেলার হোটেল, ইকো-রিসোর্ট, রেস্তোরাঁ ও জিআই কারুশিল্পীদের জন্য স্বচ্ছ সেলফ-সার্ভ বিজ্ঞাপন পোর্টাল।",
+      eyebrow: "পার্টনার পোর্টাল",
+      heading: "আপনার ব্যবসা বুস্ট করুন",
+      lead: "সম্পাদকীয় স্বাধীনতার সাথে স্বচ্ছ বিডিটি মূল্যে জেলা গাইডে ফিচার্ড কার্ড বুক করুন। প্রতিটি প্লেসমেন্টে 'প্রচারিত অংশীদার' ব্যাজ থাকে।",
+      statusCheckLink: "আগেই আবেদন করেছেন? স্ট্যাটাস দেখুন",
+      pricingHeading: "স্বচ্ছ বিডিটি প্যাকেজ মূল্য তালিকা",
+      pricingSub: "জেলার ক্যাটাগরি অনুযায়ী নির্ধারিত মূল্য — কোনো লুকানো চার্জ নেই",
+      colTier: "জেলা টিয়ার",
+      colStayFoodShop: "থাকা / খাবার / দোকান (৩০ / ৯০ / ১৮০ দিন)",
+      colHero: "হিরো ব্যানার (৩০ দিন)",
+      selectedSummaryTitle: "নির্বাচিত প্যাকেজ ও লাইভ স্লট অবস্থা",
+      selectedTierLabel: "টিয়ার",
+      selectedPriceLabel: "মোট মূল্য",
+      selectedSlotLabel: "লাইভ স্লট",
+      slotsOpenText: "টি স্লট খালি আছে",
+      slotsFullText: "এই মুহূর্তে স্লট পূর্ণ",
+      paymentFailedBanner:
+        "SSLCommerz পেমেন্ট সম্পন্ন হয়নি। আপনি চাইলে নিচে থেকে আবার চেষ্টা করতে পারেন অথবা বিকাশ/নগদে পেমেন্ট পাঠাতে পারেন।",
+      paymentCancelledBanner:
+        "SSLCommerz পেমেন্ট বাতিল করা হয়েছে। চাইলে আবার চেষ্টা করুন অথবা ম্যানুয়াল বিকাশ/নগদ ব্যবহার করুন।",
+      dbOfflineNotice:
+        "লাইভ ডেটাবেস সংযোগ বর্তমানে কনফিগার করা নেই; প্যাকেজ মূল্য প্রিভিউ দেখানো হচ্ছে।",
+      formHeading: "অংশীদারিত্বের আবেদন ফর্ম",
+      sectionPlacement: "১. জেলা ও প্লেসমেন্ট নির্বাচন",
+      districtLabel: "জেলা নির্বাচন করুন",
+      categoryLabel: "ব্যবসার ধরন",
+      slotLabel: "বুস্ট স্লট",
+      durationLabel: "মেয়াদ",
+      daysUnit: "দিন",
+      sectionBusiness: "২. ব্যবসার তথ্য (ইংরেজি বা বাংলা — অন্তত একটি ভাষায় দিন)",
+      nameEnLabel: "ব্যবসার নাম (ইংরেজি)",
+      nameBnLabel: "ব্যবসার নাম (বাংলা)",
+      taglineEnLabel: "সংক্ষিপ্ত পরিচিতি / ট্যাগলাইন (ইংরেজি)",
+      taglineBnLabel: "সংক্ষিপ্ত পরিচিতি / ট্যাগলাইন (বাংলা)",
+      addressEnLabel: "ঠিকানা (ইংরেজি)",
+      addressBnLabel: "ঠিকানা (বাংলা)",
+      priceRangeLabel: "সেবার আনুমানিক মূল্য পরিসর (BDT)",
+      priceRangePlaceholder: "যেমন: ৳২,০০০ - ৳৪,৫০০",
+      phoneLabel: "গ্রাহক যোগাযোগের ফোন নম্বর",
+      whatsappLabel: "হোয়াটসঅ্যাপ নম্বর (ঐচ্ছিক)",
+      mapsUrlLabel: "Google Maps HTTPS লিংক (ঐচ্ছিক)",
+      websiteUrlLabel: "ওয়েবসাইট HTTPS লিংক (ঐচ্ছিক)",
+      imageUrlLabel: "ছবির HTTPS লিংক (ঐচ্ছিক)",
+      sectionOwner: "৩. মালিক / প্রতিনিধির তথ্য (গোপনীয় — জনসমক্ষে প্রকাশিত হবে না)",
+      ownerNameLabel: "মালিক বা প্রতিনিধির নাম",
+      ownerPhoneLabel: "মালিক বা প্রতিনিধির মোবাইল নম্বর",
+      ownerEmailLabel: "ইমেইল ঠিকানা (ঐচ্ছিক)",
+      sectionPayment: "৪. পেমেন্ট পদ্ধতি",
+      bkashTitle: "বিকাশ (bKash)",
+      nagadTitle: "নগদ (Nagad)",
+      sslTitle: "কার্ড / এমএফএস (SSLCommerz)",
+      sendToLabel: "নম্বর:",
+      accountTypeLabel: "অ্যাকাউন্ট ধরন:",
+      unconfiguredNumber: "বর্তমানে অ্যাডমিন নম্বর সেট করা হয়নি — অনুগ্রহ করে সাপোর্টে যোগাযোগ করুন বা অন্য মাধ্যম দেখুন।",
+      manualStepHint:
+        "প্রথমে নির্বাচিত প্যাকেজের ঠিক সমপরিমাণ টাকা পাঠান, তারপর নিচের ঘরে আপনার প্রেরক নম্বর ও TrxID দিন।",
+      senderNumberLabel: "যে নম্বর থেকে টাকা পাঠিয়েছেন",
+      trxIdLabel: "ট্রানজেকশন আইডি (TrxID)",
+      trxIdPlaceholder: "যেমন: BKA9X2M7Q1",
+      sslHint:
+        "ফর্ম জমা দেওয়ার পর আপনাকে নিরাপদ SSLCommerz পেমেন্ট গেটওয়েতে নিয়ে যাওয়া হবে।",
+      submitManualBtn: "আবেদন জমা দিন",
+      submitSslBtn: "SSLCommerz পেমেন্টে এগিয়ে যান",
+      submittingText: "জমা হচ্ছে…",
+      successHeading: "আবেদন সফলভাবে গৃহীত হয়েছে!",
+      trackingCodeLabel: "আপনার ট্র্যাকিং কোড:",
+      checkStatusBtn: "আবেদনের অবস্থা ও পরিসংখ্যান দেখুন",
+      errRequiredBilingual:
+        "অনুগ্রহ করে ব্যবসার নাম, ট্যাগলাইন এবং ঠিকানা ইংরেজি অথবা বাংলায় (অন্তত একটি ভাষায়) লিখুন।",
+      errRequiredFields: "অনুগ্রহ করে প্রয়োজনীয় সব ঘর পূরণ করুন (মূল্য পরিসর, ফোন, মালিকের নাম ও ফোন)।",
+      errManualPayment:
+        "বিকাশ বা নগদ পেমেন্টের জন্য কমপক্ষে ১০ অক্ষরের প্রেরক নম্বর এবং ৬ অক্ষরের TrxID দিন।",
+      errDuplicateTrx:
+        "এই TrxID ইতিমধ্যেই ব্যবহার করা হয়েছে। অনুগ্রহ করে সঠিক ও নতুন TrxID যাচাই করুন।",
+      errSlotFull: "দুঃখিত, এই জেলার নির্বাচিত স্লটটি বর্তমানে পূর্ণ।",
+      errNextAvailable: "পরবর্তী সম্ভাব্য খালি হওয়ার তারিখ:",
+      errGeneric: "আবেদন জমা দেওয়া যায়নি। অনুগ্রহ করে তথ্য যাচাই করে আবার চেষ্টা করুন।",
+    }
+  : {
+      title: "Partner Boost Application",
+      description:
+        "Transparent self-serve BDT onboarding portal for hotels, eco-resorts, eateries, and GI craft co-ops across all 64 districts of Bangladesh.",
+      eyebrow: "Partner Portal",
+      heading: "Boost Your Local Business",
+      lead: "Book a clearly disclosed Featured Partner placement in any district guide with transparent BDT pricing—while keeping editorial trust intact.",
+      statusCheckLink: "Already applied? Check application status",
+      pricingHeading: "Transparent BDT Package Pricing",
+      pricingSub: "Fixed 30 / 90 / 180-day pricing by district tier — zero hidden fees",
+      colTier: "District Tier",
+      colStayFoodShop: "Stay / Food / Shop (30 / 90 / 180d)",
+      colHero: "Hero Banner (30d)",
+      selectedSummaryTitle: "Selected Package & Live Slot Availability",
+      selectedTierLabel: "District Tier",
+      selectedPriceLabel: "Package Price",
+      selectedSlotLabel: "Live Slot Capacity",
+      slotsOpenText: "slot(s) available",
+      slotsFullText: "Slot currently full",
+      paymentFailedBanner:
+        "Your SSLCommerz payment did not complete. You can retry below or switch to manual bKash / Nagad.",
+      paymentCancelledBanner:
+        "SSLCommerz checkout was cancelled. Retry below or submit with manual bKash / Nagad.",
+      dbOfflineNotice:
+        "Live database connection is not configured in this environment; showing canonical pricing preview.",
+      formHeading: "Self-Serve Merchant Application",
+      sectionPlacement: "1. District & Placement Slot",
+      districtLabel: "Select District",
+      categoryLabel: "Business Category",
+      slotLabel: "Boost Slot",
+      durationLabel: "Campaign Duration",
+      daysUnit: "Days",
+      sectionBusiness: "2. Business Details (Enter English, Bangla, or both)",
+      nameEnLabel: "Business Name (English)",
+      nameBnLabel: "Business Name (Bangla)",
+      taglineEnLabel: "Short Tagline (English)",
+      taglineBnLabel: "Short Tagline (Bangla)",
+      addressEnLabel: "Address (English)",
+      addressBnLabel: "Address (Bangla)",
+      priceRangeLabel: "Customer Price Range (BDT)",
+      priceRangePlaceholder: "e.g., BDT 2,500 - 4,500",
+      phoneLabel: "Public Business Phone",
+      whatsappLabel: "WhatsApp Number (optional)",
+      mapsUrlLabel: "Google Maps HTTPS URL (optional)",
+      websiteUrlLabel: "Website HTTPS URL (optional)",
+      imageUrlLabel: "Photo HTTPS URL (optional)",
+      sectionOwner: "3. Owner Contact (Private — never displayed publicly)",
+      ownerNameLabel: "Owner / Manager Name",
+      ownerPhoneLabel: "Owner Mobile Phone",
+      ownerEmailLabel: "Owner Email (optional)",
+      sectionPayment: "4. Payment Method",
+      bkashTitle: "bKash",
+      nagadTitle: "Nagad",
+      sslTitle: "Cards / MFS (SSLCommerz)",
+      sendToLabel: "Number:",
+      accountTypeLabel: "Account Type:",
+      unconfiguredNumber: "Merchant number not yet configured — check back soon or use another method.",
+      manualStepHint:
+        "Send the exact package BDT amount shown above, then enter your sender mobile number and TrxID below.",
+      senderNumberLabel: "Sender Mobile Number",
+      trxIdLabel: "Transaction ID (TrxID)",
+      trxIdPlaceholder: "e.g., BKA9X2M7Q1",
+      sslHint: "You will be redirected to the secure SSLCommerz hosted checkout page after submitting.",
+      submitManualBtn: "Submit Boost Application",
+      submitSslBtn: "Proceed to SSLCommerz Checkout",
+      submittingText: "Submitting…",
+      successHeading: "Application Submitted!",
+      trackingCodeLabel: "Your Tracking Code:",
+      checkStatusBtn: "Check Application Status & Metrics",
+      errRequiredBilingual:
+        "Please provide Business Name, Tagline, and Address in English, Bangla, or both.",
+      errRequiredFields:
+        "Please fill in all required fields (Price Range, Business Phone, Owner Name, and Owner Phone).",
+      errManualPayment:
+        "For bKash or Nagad, enter a valid sender number (10+ digits) and TrxID (6+ characters).",
+      errDuplicateTrx:
+        "This TrxID has already been submitted. Please verify your transaction ID and try again.",
+      errSlotFull: "This district slot is currently at full capacity.",
+      errNextAvailable: "Earliest estimated opening:",
+      errGeneric: "Unable to submit your application. Please check your details and try again.",
+    };
+---
+
+<TrustPageLayout
+  title={copy.title}
+  description={copy.description}
+  lang={lang}
+  slug="/partner/apply"
+  eyebrow={copy.eyebrow}
+  heading={copy.heading}
+  lead={copy.lead}
+>
+  <div class="flex flex-wrap items-center justify-between gap-3">
+    <a
+      href={localizedPath(lang, "/partner/status")}
+      class="inline-flex items-center gap-2 text-sm font-semibold text-river underline-offset-4 hover:underline"
+    >
+      {copy.statusCheckLink} &rarr;
+    </a>
+    {
+      !dbAvailable && (
+        <span class="rounded-md border border-brass bg-brass-soft px-3 py-1.5 text-xs font-semibold text-ink">
+          {copy.dbOfflineNotice}
+        </span>
+      )
+    }
+  </div>
+
+  {
+    (paymentAlert === "failed" || paymentAlert === "cancelled") && (
+      <div
+        role="alert"
+        class="rounded-md border border-terracotta bg-terracotta-soft px-4 py-3 text-sm font-semibold text-terracotta"
+      >
+        {paymentAlert === "failed" ? copy.paymentFailedBanner : copy.paymentCancelledBanner}
+        {returnedCode && (
+          <span class="ml-2 font-mono text-xs underline">({returnedCode})</span>
+        )}
+      </div>
+    )
+  }
+
+  <!-- Transparent Tier A / B / C Pricing Table -->
+  <section class="flex flex-col gap-4 rounded-lg border border-border-subtle bg-card p-5 shadow-card sm:p-6">
+    <div class="flex flex-col gap-1">
+      <h2 class="m-0 text-xl font-bold text-ink">{copy.pricingHeading}</h2>
+      <p class="m-0 text-sm text-ink-secondary">{copy.pricingSub}</p>
+    </div>
+
+    <div class="overflow-x-auto">
+      <table class="w-full border-collapse text-left text-sm">
+        <thead>
+          <tr class="border-b border-border-strong text-xs uppercase tracking-wide text-ink-muted">
+            <th class="py-2.5 pr-4 font-bold">{copy.colTier}</th>
+            <th class="py-2.5 pr-4 font-bold">{copy.colStayFoodShop}</th>
+            <th class="py-2.5 font-bold">{copy.colHero}</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-border-subtle">
+          {
+            DISTRICT_PRICING_TIERS.map((tier) => {
+              const p30 = priceLookup[buildPackageSlug(tier, "stay-slot", 30)] ?? 0;
+              const p90 = priceLookup[buildPackageSlug(tier, "stay-slot", 90)] ?? 0;
+              const p180 = priceLookup[buildPackageSlug(tier, "stay-slot", 180)] ?? 0;
+              const hero30 = priceLookup[buildPackageSlug(tier, "hero-banner", 30)] ?? 0;
+              const isSelectedTier = tier === initialTier;
+              return (
+                <tr
+                  data-pricing-row={tier}
+                  class:list={[
+                    "transition-colors",
+                    isSelectedTier ? "bg-river-soft/60" : "",
+                  ]}
+                >
+                  <td class="py-3 pr-4 align-top">
+                    <div class="font-bold text-ink">
+                      {isBangla ? tierLabels[tier].bn : tierLabels[tier].en}
+                    </div>
+                    <div class="mt-0.5 text-xs text-ink-secondary">
+                      {isBangla ? tierLabels[tier].descBn : tierLabels[tier].descEn}
+                    </div>
+                  </td>
+                  <td class="py-3 pr-4 align-top font-semibold text-ink whitespace-nowrap">
+                    {formatBdt(p30, lang)} / {formatBdt(p90, lang)} / {formatBdt(p180, lang)}
+                  </td>
+                  <td class="py-3 align-top font-semibold text-ink whitespace-nowrap">
+                    {formatBdt(hero30, lang)}
+                  </td>
+                </tr>
+              );
+            })
+          }
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Interactive Self-Serve Form -->
+  <section
+    class="rounded-lg border border-border-subtle bg-card p-5 shadow-card sm:p-8"
+    data-partner-apply-root
+    data-bootstrap={clientBootstrapJson}
+    data-submit-manual={copy.submitManualBtn}
+    data-submit-ssl={copy.submitSslBtn}
+    data-submitting={copy.submittingText}
+    data-slots-open={copy.slotsOpenText}
+    data-slots-full={copy.slotsFullText}
+    data-err-bilingual={copy.errRequiredBilingual}
+    data-err-fields={copy.errRequiredFields}
+    data-err-manual-payment={copy.errManualPayment}
+    data-err-duplicate-trx={copy.errDuplicateTrx}
+    data-err-slot-full={copy.errSlotFull}
+    data-err-next-avail={copy.errNextAvailable}
+    data-err-generic={copy.errGeneric}
+  >
+    <h2 class="m-0 mb-5 text-2xl font-bold text-ink">{copy.formHeading}</h2>
+
+    <!-- Dynamic Price & Slot Availability Summary -->
+    <div class="mb-6 grid gap-3 rounded-md border border-border-strong bg-surface-muted p-4 sm:grid-cols-3">
+      <div>
+        <div class="text-xs font-bold uppercase tracking-wide text-ink-muted">
+          {copy.selectedTierLabel}
+        </div>
+        <div data-summary-tier class="mt-1 text-sm font-bold text-ink">
+          {isBangla ? tierLabels[initialTier].bn : tierLabels[initialTier].en}
+        </div>
+      </div>
+      <div>
+        <div class="text-xs font-bold uppercase tracking-wide text-ink-muted">
+          {copy.selectedPriceLabel}
+        </div>
+        <div data-summary-price class="mt-1 text-lg font-extrabold text-river">
+          {formatBdt(initialPrice, lang)}
+        </div>
+      </div>
+      <div>
+        <div class="text-xs font-bold uppercase tracking-wide text-ink-muted">
+          {copy.selectedSlotLabel}
+        </div>
+        <div data-summary-availability class="mt-1 text-sm font-bold text-paddy">
+          {
+            initialAvail.available
+              ? `${isBangla ? toBanglaDigits(initialAvail.maxSlots - initialAvail.usedSlots) : initialAvail.maxSlots - initialAvail.usedSlots}/${isBangla ? toBanglaDigits(initialAvail.maxSlots) : initialAvail.maxSlots} ${copy.slotsOpenText}`
+              : copy.slotsFullText
+          }
+        </div>
+      </div>
+    </div>
+
+    <form data-partner-apply-form novalidate class="flex flex-col gap-6">
+      <!-- Section 1: Placement -->
+      <fieldset class="m-0 flex flex-col gap-4 border-0 p-0">
+        <legend class="mb-2 text-base font-bold text-ink">{copy.sectionPlacement}</legend>
+        <div class="grid gap-4 sm:grid-cols-2">
+          <div class="flex flex-col gap-1.5">
+            <label for="pa-district" class="text-sm font-bold text-ink">{copy.districtLabel}</label>
+            <select
+              id="pa-district"
+              name="districtSlug"
+              class="min-h-[44px] w-full rounded-md border border-border-strong bg-card px-3 text-sm font-medium text-ink"
+            >
+              {
+                districts.map((d) => (
+                  <option value={d.slug} selected={d.slug === initialDistrict}>
+                    {isBangla ? `${d.nameBn} (${d.nameEn})` : `${d.nameEn} (${d.nameBn})`}
+                  </option>
+                ))
+              }
+            </select>
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <label for="pa-category" class="text-sm font-bold text-ink">{copy.categoryLabel}</label>
+            <select
+              id="pa-category"
+              name="category"
+              class="min-h-[44px] w-full rounded-md border border-border-strong bg-card px-3 text-sm font-medium text-ink"
+            >
+              {
+                PARTNER_CATEGORIES.map((cat) => (
+                  <option value={cat}>
+                    {isBangla ? categoryLabels[cat].bn : categoryLabels[cat].en}
+                  </option>
+                ))
+              }
+            </select>
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <label for="pa-slot" class="text-sm font-bold text-ink">{copy.slotLabel}</label>
+            <select
+              id="pa-slot"
+              name="slot"
+              class="min-h-[44px] w-full rounded-md border border-border-strong bg-card px-3 text-sm font-medium text-ink"
+            >
+              {
+                BOOST_SLOTS.map((s) => (
+                  <option value={s} selected={s === initialSlot}>
+                    {isBangla ? slotLabels[s].bn : slotLabels[s].en}
+                  </option>
+                ))
+              }
+            </select>
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <label for="pa-duration" class="text-sm font-bold text-ink">{copy.durationLabel}</label>
+            <select
+              id="pa-duration"
+              name="durationDays"
+              class="min-h-[44px] w-full rounded-md border border-border-strong bg-card px-3 text-sm font-medium text-ink"
+            >
+              {
+                BOOST_DURATION_DAYS.map((days) => (
+                  <option value={String(days)}>
+                    {isBangla ? `${toBanglaDigits(days)} ${copy.daysUnit}` : `${days} ${copy.daysUnit}`}
+                  </option>
+                ))
+              }
+            </select>
+          </div>
+        </div>
+      </fieldset>
+
+      <!-- Section 2: Business Details -->
+      <fieldset class="m-0 flex flex-col gap-4 border-t border-border-subtle pt-5 px-0 pb-0">
+        <legend class="mb-2 pt-2 text-base font-bold text-ink">{copy.sectionBusiness}</legend>
+
+        <div class="grid gap-4 sm:grid-cols-2">
+          <div class="flex flex-col gap-1.5">
+            <label for="pa-name-en" class="text-sm font-bold text-ink">{copy.nameEnLabel}</label>
+            <input
+              id="pa-name-en"
+              name="nameEn"
+              type="text"
+              maxlength="160"
+              class="min-h-[44px] w-full rounded-md border border-border-strong bg-card px-3 text-sm text-ink"
+            />
+          </div>
+          <div class="flex flex-col gap-1.5">
+            <label for="pa-name-bn" class="text-sm font-bold text-ink">{copy.nameBnLabel}</label>
+            <input
+              id="pa-name-bn"
+              name="nameBn"
+              type="text"
+              maxlength="160"
+              class="min-h-[44px] w-full rounded-md border border-border-strong bg-card px-3 text-sm text-ink"
+            />
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <label for="pa-tagline-en" class="text-sm font-bold text-ink">{copy.taglineEnLabel}</label>
+            <input
+              id="pa-tagline-en"
+              name="taglineEn"
+              type="text"
+              maxlength="240"
+              class="min-h-[44px] w-full rounded-md border border-border-strong bg-card px-3 text-sm text-ink"
+            />
+          </div>
+          <div class="flex flex-col gap-1.5">
+            <label for="pa-tagline-bn" class="text-sm font-bold text-ink">{copy.taglineBnLabel}</label>
+            <input
+              id="pa-tagline-bn"
+              name="taglineBn"
+              type="text"
+              maxlength="240"
+              class="min-h-[44px] w-full rounded-md border border-border-strong bg-card px-3 text-sm text-ink"
+            />
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <label for="pa-address-en" class="text-sm font-bold text-ink">{copy.addressEnLabel}</label>
+            <input
+              id="pa-address-en"
+              name="addressEn"
+              type="text"
+              maxlength="280"
+              class="min-h-[44px] w-full rounded-md border border-border-strong bg-card px-3 text-sm text-ink"
+            />
+          </div>
+          <div class="flex flex-col gap-1.5">
+            <label for="pa-address-bn" class="text-sm font-bold text-ink">{copy.addressBnLabel}</label>
+            <input
+              id="pa-address-bn"
+              name="addressBn"
+              type="text"
+              maxlength="280"
+              class="min-h-[44px] w-full rounded-md border border-border-strong bg-card px-3 text-sm text-ink"
+            />
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <label for="pa-price-range" class="text-sm font-bold text-ink">{copy.priceRangeLabel}</label>
+            <input
+              id="pa-price-range"
+              name="priceRangeBdt"
+              type="text"
+              required
+              maxlength="80"
+              placeholder={copy.priceRangePlaceholder}
+              class="min-h-[44px] w-full rounded-md border border-border-strong bg-card px-3 text-sm text-ink"
+            />
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <label for="pa-phone" class="text-sm font-bold text-ink">{copy.phoneLabel}</label>
+            <input
+              id="pa-phone"
+              name="phone"
+              type="tel"
+              required
+              minlength="7"
+              maxlength="24"
+              placeholder="+8801XXXXXXXXX"
+              class="min-h-[44px] w-full rounded-md border border-border-strong bg-card px-3 text-sm text-ink"
+            />
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <label for="pa-whatsapp" class="text-sm font-bold text-ink">{copy.whatsappLabel}</label>
+            <input
+              id="pa-whatsapp"
+              name="whatsapp"
+              type="tel"
+              maxlength="24"
+              placeholder="+8801XXXXXXXXX"
+              class="min-h-[44px] w-full rounded-md border border-border-strong bg-card px-3 text-sm text-ink"
+            />
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <label for="pa-maps-url" class="text-sm font-bold text-ink">{copy.mapsUrlLabel}</label>
+            <input
+              id="pa-maps-url"
+              name="mapsUrl"
+              type="url"
+              placeholder="https://maps.google.com/..."
+              class="min-h-[44px] w-full rounded-md border border-border-strong bg-card px-3 text-sm text-ink"
+            />
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <label for="pa-website-url" class="text-sm font-bold text-ink">{copy.websiteUrlLabel}</label>
+            <input
+              id="pa-website-url"
+              name="websiteUrl"
+              type="url"
+              placeholder="https://..."
+              class="min-h-[44px] w-full rounded-md border border-border-strong bg-card px-3 text-sm text-ink"
+            />
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <label for="pa-image-url" class="text-sm font-bold text-ink">{copy.imageUrlLabel}</label>
+            <input
+              id="pa-image-url"
+              name="imageUrl"
+              type="url"
+              placeholder="https://..."
+              class="min-h-[44px] w-full rounded-md border border-border-strong bg-card px-3 text-sm text-ink"
+            />
+          </div>
+        </div>
+      </fieldset>
+
+      <!-- Section 3: Private Owner Contact -->
+      <fieldset class="m-0 flex flex-col gap-4 border-t border-border-subtle pt-5 px-0 pb-0">
+        <legend class="mb-2 pt-2 text-base font-bold text-ink">{copy.sectionOwner}</legend>
+        <div class="grid gap-4 sm:grid-cols-3">
+          <div class="flex flex-col gap-1.5">
+            <label for="pa-owner-name" class="text-sm font-bold text-ink">{copy.ownerNameLabel}</label>
+            <input
+              id="pa-owner-name"
+              name="ownerName"
+              type="text"
+              required
+              maxlength="120"
+              class="min-h-[44px] w-full rounded-md border border-border-strong bg-card px-3 text-sm text-ink"
+            />
+          </div>
+          <div class="flex flex-col gap-1.5">
+            <label for="pa-owner-phone" class="text-sm font-bold text-ink">{copy.ownerPhoneLabel}</label>
+            <input
+              id="pa-owner-phone"
+              name="ownerPhone"
+              type="tel"
+              required
+              minlength="7"
+              maxlength="24"
+              placeholder="01XXXXXXXXX"
+              class="min-h-[44px] w-full rounded-md border border-border-strong bg-card px-3 text-sm text-ink"
+            />
+          </div>
+          <div class="flex flex-col gap-1.5">
+            <label for="pa-owner-email" class="text-sm font-bold text-ink">{copy.ownerEmailLabel}</label>
+            <input
+              id="pa-owner-email"
+              name="ownerEmail"
+              type="email"
+              maxlength="160"
+              class="min-h-[44px] w-full rounded-md border border-border-strong bg-card px-3 text-sm text-ink"
+            />
+          </div>
+        </div>
+      </fieldset>
+
+      <!-- Section 4: Payment Method -->
+      <fieldset class="m-0 flex flex-col gap-4 border-t border-border-subtle pt-5 px-0 pb-0">
+        <legend class="mb-2 pt-2 text-base font-bold text-ink">{copy.sectionPayment}</legend>
+
+        <div class="grid gap-3 sm:grid-cols-3">
+          <label class="flex cursor-pointer items-center gap-2.5 rounded-md border border-border-strong bg-surface-muted p-3 text-sm font-bold text-ink">
+            <input type="radio" name="paymentProvider" value="manual_bkash" checked />
+            <span>{copy.bkashTitle}</span>
+          </label>
+
+          <label class="flex cursor-pointer items-center gap-2.5 rounded-md border border-border-strong bg-surface-muted p-3 text-sm font-bold text-ink">
+            <input type="radio" name="paymentProvider" value="manual_nagad" />
+            <span>{copy.nagadTitle}</span>
+          </label>
+
+          {
+            sslcommerzEnabled && (
+              <label class="flex cursor-pointer items-center gap-2.5 rounded-md border border-border-strong bg-surface-muted p-3 text-sm font-bold text-ink">
+                <input type="radio" name="paymentProvider" value="sslcommerz" />
+                <span>{copy.sslTitle}</span>
+              </label>
+            )
+          }
+        </div>
+
+        <!-- bKash instructions -->
+        <div
+          data-payment-panel="manual_bkash"
+          class="rounded-md border border-border-subtle bg-surface-muted p-4 text-sm"
+        >
+          <div class="flex flex-wrap items-center gap-2 font-bold text-ink">
+            <span>{copy.bkashTitle}</span>
+            <Badge variant="terracotta">
+              {
+                isBangla
+                  ? accountTypeLabels[monetization.payments.bkashType].bn
+                  : accountTypeLabels[monetization.payments.bkashType].en
+              }
+            </Badge>
+          </div>
+          <p class="m-0 mt-1.5 font-mono text-base font-bold text-river">
+            {
+              monetization.payments.bkashNumber
+                ? `${copy.sendToLabel} ${monetization.payments.bkashNumber}`
+                : copy.unconfiguredNumber
+            }
+          </p>
+          <p class="m-0 mt-1.5 text-xs text-ink-secondary">{copy.manualStepHint}</p>
+        </div>
+
+        <!-- Nagad instructions -->
+        <div
+          data-payment-panel="manual_nagad"
+          hidden
+          class="rounded-md border border-border-subtle bg-surface-muted p-4 text-sm"
+        >
+          <div class="flex flex-wrap items-center gap-2 font-bold text-ink">
+            <span>{copy.nagadTitle}</span>
+            <Badge variant="brass">
+              {
+                isBangla
+                  ? accountTypeLabels[monetization.payments.nagadType].bn
+                  : accountTypeLabels[monetization.payments.nagadType].en
+              }
+            </Badge>
+          </div>
+          <p class="m-0 mt-1.5 font-mono text-base font-bold text-river">
+            {
+              monetization.payments.nagadNumber
+                ? `${copy.sendToLabel} ${monetization.payments.nagadNumber}`
+                : copy.unconfiguredNumber
+            }
+          </p>
+          <p class="m-0 mt-1.5 text-xs text-ink-secondary">{copy.manualStepHint}</p>
+        </div>
+
+        <!-- SSLCommerz instructions -->
+        {
+          sslcommerzEnabled && (
+            <div
+              data-payment-panel="sslcommerz"
+              hidden
+              class="rounded-md border border-border-subtle bg-river-soft p-4 text-sm font-medium text-ink"
+            >
+              {copy.sslHint}
+            </div>
+          )
+        }
+
+        <!-- Manual MFS fields -->
+        <div data-manual-fields class="grid gap-4 sm:grid-cols-2">
+          <div class="flex flex-col gap-1.5">
+            <label for="pa-sender-number" class="text-sm font-bold text-ink">
+              {copy.senderNumberLabel}
+            </label>
+            <input
+              id="pa-sender-number"
+              name="senderNumber"
+              type="tel"
+              maxlength="24"
+              placeholder="01XXXXXXXXX"
+              class="min-h-[44px] w-full rounded-md border border-border-strong bg-card px-3 font-mono text-sm text-ink"
+            />
+          </div>
+          <div class="flex flex-col gap-1.5">
+            <label for="pa-trx-id" class="text-sm font-bold text-ink">{copy.trxIdLabel}</label>
+            <input
+              id="pa-trx-id"
+              name="trxId"
+              type="text"
+              maxlength="40"
+              placeholder={copy.trxIdPlaceholder}
+              class="min-h-[44px] w-full rounded-md border border-border-strong bg-card px-3 font-mono text-sm uppercase text-ink"
+            />
+          </div>
+        </div>
+      </fieldset>
+
+      <div class="flex flex-wrap items-center gap-4 pt-2">
+        <button
+          type="submit"
+          data-apply-submit
+          class="touch-target rounded-md bg-river px-6 py-3 text-sm font-semibold text-on-accent shadow-card hover:bg-river-hover disabled:opacity-50"
+        >
+          {copy.submitManualBtn}
+        </button>
+      </div>
+    </form>
+
+    <!-- Feedback / Confirmation Banner -->
+    <div
+      data-apply-feedback
+      role="status"
+      aria-live="polite"
+      hidden
+      class="mt-6 rounded-md border p-5 text-sm"
+    >
+      <p data-apply-feedback-title class="m-0 text-base font-bold"></p>
+      <p data-apply-feedback-body class="m-0 mt-1.5 text-sm"></p>
+      <div data-apply-success-box hidden class="mt-4 flex flex-wrap items-center gap-3">
+        <span class="text-xs font-bold uppercase tracking-wide text-ink-muted">
+          {copy.trackingCodeLabel}
+        </span>
+        <code
+          data-apply-tracking-code
+          class="rounded-sm bg-card px-3 py-1.5 font-mono text-base font-extrabold text-ink"
+        ></code>
+        <a
+          data-apply-status-link
+          href={localizedPath(lang, "/partner/status")}
+          class="inline-flex min-h-[40px] items-center rounded-md bg-river px-4 py-2 text-xs font-bold text-on-accent no-underline hover:bg-river-hover"
+        >
+          {copy.checkStatusBtn}
+        </a>
+      </div>
+    </div>
+  </section>
+</TrustPageLayout>
+
+<script>
+  const root = document.querySelector<HTMLElement>("[data-partner-apply-root]");
+  if (root) {
+    interface BootstrapData {
+      lang: "en" | "bn";
+      districtTiers: Record<string, string>;
+      priceLookup: Record<string, number>;
+      slotMaxCapacity: Record<string, number>;
+      tierNames: Record<string, string>;
+      initialAvailability: Record<
+        string,
+        { available: boolean; usedSlots: number; maxSlots: number; nextAvailableAt: string | null }
+      >;
+      statusBasePath: string;
+    }
+
+    const bootstrap = JSON.parse(root.dataset.bootstrap ?? "{}") as BootstrapData;
+    const isBangla = bootstrap.lang === "bn";
+    const bnDigits = ["০", "১", "২", "৩", "৪", "৫", "৬", "৭", "৮", "৯"];
+    const toDigits = (val: number | string) =>
+      isBangla ? String(val).replace(/\d/g, (d) => bnDigits[Number(d)] ?? d) : String(val);
+    const formatBdtClient = (amount: number) => {
+      const formatted = new Intl.NumberFormat(isBangla ? "bn-BD" : "en-US").format(amount);
+      return `৳${toDigits(formatted)}`;
+    };
+
+    const form = root.querySelector<HTMLFormElement>("[data-partner-apply-form]");
+    const districtSelect = root.querySelector<HTMLSelectElement>("#pa-district");
+    const slotSelect = root.querySelector<HTMLSelectElement>("#pa-slot");
+    const durationSelect = root.querySelector<HTMLSelectElement>("#pa-duration");
+    const submitBtn = root.querySelector<HTMLButtonElement>("[data-apply-submit]");
+    const summaryTier = root.querySelector<HTMLElement>("[data-summary-tier]");
+    const summaryPrice = root.querySelector<HTMLElement>("[data-summary-price]");
+    const summaryAvailability = root.querySelector<HTMLElement>("[data-summary-availability]");
+    const manualFields = root.querySelector<HTMLElement>("[data-manual-fields]");
+    const paymentPanels = Array.from(root.querySelectorAll<HTMLElement>("[data-payment-panel]"));
+    const providerRadios = Array.from(
+      root.querySelectorAll<HTMLInputElement>('input[name="paymentProvider"]'),
+    );
+    const pricingRows = Array.from(document.querySelectorAll<HTMLElement>("[data-pricing-row]"));
+
+    const feedbackBox = root.querySelector<HTMLElement>("[data-apply-feedback]");
+    const feedbackTitle = root.querySelector<HTMLElement>("[data-apply-feedback-title]");
+    const feedbackBody = root.querySelector<HTMLElement>("[data-apply-feedback-body]");
+    const successBox = root.querySelector<HTMLElement>("[data-apply-success-box]");
+    const trackingCodeEl = root.querySelector<HTMLElement>("[data-apply-tracking-code]");
+    const statusLinkEl = root.querySelector<HTMLAnchorElement>("[data-apply-status-link]");
+
+    const submitManualLabel = root.dataset.submitManual ?? "Submit Boost Application";
+    const submitSslLabel = root.dataset.submitSsl ?? "Proceed to SSLCommerz Checkout";
+    const submittingLabel = root.dataset.submitting ?? "Submitting…";
+    const slotsOpenText = root.dataset.slotsOpen ?? "slot(s) available";
+    const slotsFullText = root.dataset.slotsFull ?? "Slot currently full";
+
+    const syncDurationOptions = () => {
+      if (!slotSelect || !durationSelect) return;
+      const isHero = slotSelect.value === "hero-banner";
+      for (const opt of Array.from(durationSelect.options)) {
+        const disabled = isHero && opt.value !== "30";
+        opt.disabled = disabled;
+        opt.hidden = disabled;
+      }
+      if (isHero && durationSelect.value !== "30") {
+        durationSelect.value = "30";
+      }
+    };
+
+    const syncPricingPreview = () => {
+      if (!districtSelect || !slotSelect || !durationSelect) return;
+      const tier = bootstrap.districtTiers[districtSelect.value] ?? "tier_c";
+      const slug = `${tier}:${slotSelect.value}:${durationSelect.value}`;
+      const price = bootstrap.priceLookup[slug];
+
+      if (summaryTier) {
+        summaryTier.textContent = bootstrap.tierNames[tier] ?? tier;
+      }
+      if (summaryPrice) {
+        summaryPrice.textContent = typeof price === "number" ? formatBdtClient(price) : "—";
+      }
+      for (const row of pricingRows) {
+        const isCurrent = row.dataset.pricingRow === tier;
+        row.classList.toggle("bg-river-soft/60", isCurrent);
+      }
+    };
+
+    const renderAvailability = (av: {
+      available: boolean;
+      usedSlots: number;
+      maxSlots: number;
+    }) => {
+      if (!summaryAvailability) return;
+      const open = Math.max(0, av.maxSlots - av.usedSlots);
+      if (av.available) {
+        summaryAvailability.className = "mt-1 text-sm font-bold text-paddy";
+        summaryAvailability.textContent = `${toDigits(open)}/${toDigits(av.maxSlots)} ${slotsOpenText}`;
+      } else {
+        summaryAvailability.className = "mt-1 text-sm font-bold text-terracotta";
+        summaryAvailability.textContent = slotsFullText;
+      }
+    };
+
+    const refreshLiveAvailability = async () => {
+      if (!districtSelect || !slotSelect) return;
+      const district = districtSelect.value;
+      const slot = slotSelect.value;
+      const maxSlots = bootstrap.slotMaxCapacity[slot] ?? 2;
+
+      try {
+        const res = await fetch(
+          `/api/v1/partner/status?availability=1&district=${encodeURIComponent(district)}&slot=${encodeURIComponent(slot)}`,
+          { headers: { Accept: "application/json" } },
+        );
+        if (!res.ok) {
+          renderAvailability({ available: true, usedSlots: 0, maxSlots });
+          return;
+        }
+        const json = (await res.json()) as {
+          ok?: boolean;
+          available?: boolean;
+          usedSlots?: number;
+          maxSlots?: number;
+        };
+        if (json.ok && typeof json.available === "boolean") {
+          renderAvailability({
+            available: json.available,
+            usedSlots: json.usedSlots ?? 0,
+            maxSlots: json.maxSlots ?? maxSlots,
+          });
+        }
+      } catch {
+        // Keep graceful fallback without blocking user.
+      }
+    };
+
+    const selectedProvider = () =>
+      providerRadios.find((r) => r.checked)?.value ?? "manual_bkash";
+
+    const syncPaymentUI = () => {
+      const provider = selectedProvider();
+      for (const panel of paymentPanels) {
+        panel.hidden = panel.dataset.paymentPanel !== provider;
+      }
+      const isSsl = provider === "sslcommerz";
+      if (manualFields) {
+        manualFields.hidden = isSsl;
+      }
+      if (submitBtn) {
+        submitBtn.textContent = isSsl ? submitSslLabel : submitManualLabel;
+      }
+    };
+
+    districtSelect?.addEventListener("change", () => {
+      syncPricingPreview();
+      void refreshLiveAvailability();
+    });
+    slotSelect?.addEventListener("change", () => {
+      syncDurationOptions();
+      syncPricingPreview();
+      void refreshLiveAvailability();
+    });
+    durationSelect?.addEventListener("change", syncPricingPreview);
+    for (const radio of providerRadios) {
+      radio.addEventListener("change", syncPaymentUI);
+    }
+
+    syncDurationOptions();
+    syncPricingPreview();
+    syncPaymentUI();
+
+    const showError = (message: string) => {
+      if (!feedbackBox || !feedbackTitle || !feedbackBody || !successBox) return;
+      feedbackBox.hidden = false;
+      feedbackBox.className =
+        "mt-6 rounded-md border border-terracotta bg-terracotta-soft p-5 text-sm text-terracotta";
+      feedbackTitle.textContent = message;
+      feedbackBody.textContent = "";
+      successBox.hidden = true;
+    };
+
+    const showSuccess = (trackingCode: string, amountBdt: number, status: string) => {
+      if (
+        !feedbackBox ||
+        !feedbackTitle ||
+        !feedbackBody ||
+        !successBox ||
+        !trackingCodeEl ||
+        !statusLinkEl
+      ) {
+        return;
+      }
+      feedbackBox.hidden = false;
+      feedbackBox.className =
+        "mt-6 rounded-md border border-paddy bg-paddy-soft p-5 text-sm text-paddy";
+      feedbackTitle.textContent = isBangla
+        ? "আবেদন সফলভাবে জমা হয়েছে!"
+        : "Application Submitted Successfully!";
+      feedbackBody.textContent = isBangla
+        ? `প্যাকেজ মূল্য: ${formatBdtClient(amountBdt)} · অবস্থা: ${status}`
+        : `Package amount: ${formatBdtClient(amountBdt)} · Status: ${status}`;
+      trackingCodeEl.textContent = trackingCode;
+      statusLinkEl.href = `${bootstrap.statusBasePath}?code=${encodeURIComponent(trackingCode)}`;
+      successBox.hidden = false;
+    };
+
+    form?.addEventListener("submit", async (event) => {
+      event.preventDefault();
+      const fd = new FormData(form);
+      const str = (key: string) => String(fd.get(key) ?? "").trim();
+
+      const nameEn = str("nameEn");
+      const nameBn = str("nameBn");
+      const taglineEn = str("taglineEn");
+      const taglineBn = str("taglineBn");
+      const addressEn = str("addressEn");
+      const addressBn = str("addressBn");
+      if ((!nameEn && !nameBn) || (!taglineEn && !taglineBn) || (!addressEn && !addressBn)) {
+        showError(root.dataset.errBilingual ?? "Enter bilingual or single-language text.");
+        return;
+      }
+
+      const priceRangeBdt = str("priceRangeBdt");
+      const phone = str("phone");
+      const ownerName = str("ownerName");
+      const ownerPhone = str("ownerPhone");
+      if (!priceRangeBdt || phone.length < 7 || !ownerName || ownerPhone.length < 7) {
+        showError(root.dataset.errFields ?? "Please complete all required fields.");
+        return;
+      }
+
+      const paymentProvider = selectedProvider();
+      const senderNumber = str("senderNumber");
+      const trxId = str("trxId");
+      if (paymentProvider !== "sslcommerz") {
+        if (senderNumber.replace(/[\s-]+/g, "").length < 10 || trxId.replace(/\s+/g, "").length < 6) {
+          showError(root.dataset.errManualPayment ?? "Enter valid sender number and TrxID.");
+          return;
+        }
+      }
+
+      const payload: Record<string, unknown> = {
+        lang: bootstrap.lang,
+        districtSlug: str("districtSlug"),
+        category: str("category"),
+        slot: str("slot"),
+        durationDays: Number(str("durationDays")),
+        priceRangeBdt,
+        phone,
+        ownerName,
+        ownerPhone,
+        paymentProvider,
+      };
+
+      const optionalPairs: Array<[string, string]> = [
+        ["nameEn", nameEn],
+        ["nameBn", nameBn],
+        ["taglineEn", taglineEn],
+        ["taglineBn", taglineBn],
+        ["addressEn", addressEn],
+        ["addressBn", addressBn],
+        ["whatsapp", str("whatsapp")],
+        ["mapsUrl", str("mapsUrl")],
+        ["websiteUrl", str("websiteUrl")],
+        ["imageUrl", str("imageUrl")],
+        ["ownerEmail", str("ownerEmail")],
+      ];
+      for (const [k, v] of optionalPairs) {
+        if (v) payload[k] = v;
+      }
+      if (paymentProvider !== "sslcommerz") {
+        payload.senderNumber = senderNumber;
+        payload.trxId = trxId;
+      }
+
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.textContent = submittingLabel;
+      }
+
+      try {
+        const res = await fetch("/api/v1/partner/apply", {
+          method: "POST",
+          headers: { "Content-Type": "application/json", Accept: "application/json" },
+          body: JSON.stringify(payload),
+        });
+
+        const data = (await res.json().catch(() => null)) as {
+          ok?: boolean;
+          code?: string;
+          message?: string;
+          nextAvailableAt?: string | null;
+          trackingCode?: string;
+          amountBdt?: number;
+          status?: string;
+          paymentRedirectUrl?: string;
+        } | null;
+
+        if (res.ok && data?.ok) {
+          if (data.paymentRedirectUrl) {
+            window.location.assign(data.paymentRedirectUrl);
+            return;
+          }
+          showSuccess(
+            data.trackingCode ?? "",
+            data.amountBdt ?? 0,
+            data.status ?? "pending_review",
+          );
+          form.reset();
+          syncDurationOptions();
+          syncPricingPreview();
+          syncPaymentUI();
+          void refreshLiveAvailability();
+          return;
+        }
+
+        if (data?.code === "DUPLICATE_TRX_ID") {
+          showError(root.dataset.errDuplicateTrx ?? data.message ?? "Duplicate TrxID.");
+        } else if (data?.code === "SLOT_FULL") {
+          const baseMsg = root.dataset.errSlotFull ?? "Slot full.";
+          const nextDate = data.nextAvailableAt
+            ? ` (${root.dataset.errNextAvail ?? "Next:"} ${new Date(data.nextAvailableAt).toLocaleDateString(isBangla ? "bn-BD" : "en-US")})`
+            : "";
+          showError(`${baseMsg}${nextDate}`);
+        } else {
+          showError(data?.message ?? root.dataset.errGeneric ?? "Submission failed.");
+        }
+      } catch {
+        showError(root.dataset.errGeneric ?? "Network error.");
+      } finally {
+        if (submitBtn) {
+          submitBtn.disabled = false;
+          syncPaymentUI();
+        }
+      }
+    });
+  }
+</script>

@@ -55,7 +55,8 @@ const copy = isBangla
       firewallHeading: "সম্পাদকীয় স্বাধীনতার নিশ্চয়তা",
       firewallBody:
         "সব প্রচারিত অংশ নিচে দেখানো ব্যাজের মাধ্যমে আলাদাভাবে চিহ্নিত থাকে এবং এতে rel=\"sponsored noopener noreferrer\" যুক্ত থাকে। কোনো অর্থপ্রদান রুট সাজানো, নিরাপত্তা সতর্কতা বা পারমিট নির্দেশনা পরিবর্তন করতে পারে না।",
-      ctaBtn: "অংশীদারিত্বের প্রস্তাব পাঠান",
+      ctaBtn: "আপনার ব্যবসা বুস্ট করুন",
+      statusBtn: "আবেদনের অবস্থা দেখুন",
       policyBtn: "পূর্ণাঙ্গ স্পন্সর নীতিমালা",
     }
   : {
@@ -68,7 +69,8 @@ const copy = isBangla
       firewallHeading: "How Disclosures Appear",
       firewallBody:
         "Every paid card carries the badge below in both languages and uses rel=\"sponsored noopener noreferrer\". Payments never alter route sorting, safety notes, or permit warnings.",
-      ctaBtn: "Discuss a Partnership",
+      ctaBtn: "Boost Your Business",
+      statusBtn: "Check Application Status",
       policyBtn: "Read Sponsored Policy",
     };
 ---
@@ -103,10 +105,13 @@ const copy = isBangla
     </div>
     <p class="m-0 text-base leading-relaxed text-ink-secondary">{copy.firewallBody}</p>
     <div class="flex flex-wrap gap-3 pt-2">
-      <Button href={`${localizedPath(lang, "/contact")}?topic=partnership`} variant="primary">
+      <Button href={localizedPath(lang, "/partner/apply")} variant="primary">
         {copy.ctaBtn}
       </Button>
-      <Button href={localizedPath(lang, "/sponsored-policy")} variant="secondary">
+      <Button href={localizedPath(lang, "/partner/status")} variant="secondary">
+        {copy.statusBtn}
+      </Button>
+      <Button href={localizedPath(lang, "/sponsored-policy")} variant="ghost">
         {copy.policyBtn}
       </Button>
     </div>
