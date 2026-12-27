@@ -1,7 +1,10 @@
 import { createHash } from "node:crypto";
 import { readdir, readFile, stat } from "node:fs/promises";
 import path from "node:path";
-import { fileURLToPath, pathToFileURL } from "node:url";
+import { pathToFileURL } from "node:url";
+import { resolveWebStaticDir } from "./web-dist.js";
+
+export { resolveWebStaticDir };
 
 export interface MissingCspHash {
   hash: string;
@@ -18,7 +21,6 @@ export interface CspHashCheckResult {
   message: string;
 }
 
-const DEFAULT_WEB_DIST_DIR = fileURLToPath(new URL("../apps/web/dist", import.meta.url));
 const SCRIPT_TAG_RE = /<script\b([^>]*)>([\s\S]*?)<\/script>/gi;
 const SCRIPT_SRC_ATTR_RE = /\bsrc\s*=/i;
 const SCRIPT_TYPE_RE = /\btype\s*=\s*(?:"([^"]+)"|'([^']+)'|([^\s>]+))/i;
@@ -157,12 +159,11 @@ async function walkHtmlFiles(
  * Verifies that every executable inline `<script>` across all built HTML pages (excluding
  * `<distDir>/pagefind/`) has its SHA-256 hash allowlisted in `<distDir>/_headers`.
  */
-export async function checkCspHashes(
-  distDir: string = DEFAULT_WEB_DIST_DIR,
-): Promise<CspHashCheckResult> {
-  await assertDistDirectory(distDir);
+export async function checkCspHashes(distDir?: string): Promise<CspHashCheckResult> {
+  const staticDir = resolveWebStaticDir(distDir);
+  await assertDistDirectory(staticDir);
 
-  const headersPath = path.join(distDir, "_headers");
+  const headersPath = path.join(staticDir, "_headers");
   let headersContent: string;
   try {
     headersContent = await readFile(headersPath, "utf8");
@@ -175,12 +176,12 @@ export async function checkCspHashes(
   const allowedHashes = parseCspScriptHashes(headersContent);
 
   const htmlFiles: string[] = [];
-  await walkHtmlFiles(distDir, distDir, htmlFiles);
+  await walkHtmlFiles(staticDir, staticDir, htmlFiles);
   htmlFiles.sort((a, b) => a.localeCompare(b));
 
   const hashToFiles = new Map<string, string[]>();
   for (const htmlFile of htmlFiles) {
-    const relPath = path.relative(distDir, htmlFile).replace(/\\/g, "/");
+    const relPath = path.relative(staticDir, htmlFile).replace(/\\/g, "/");
     const html = await readFile(htmlFile, "utf8");
     const scriptHashes = extractExecutableInlineScriptHashes(html);
     for (const hash of scriptHashes) {

@@ -7,6 +7,7 @@ import {
   checkCspHashes,
   extractExecutableInlineScriptHashes,
   parseCspScriptHashes,
+  resolveWebStaticDir,
 } from "./check-csp-hashes.js";
 
 const tempDirs: string[] = [];
@@ -150,5 +151,33 @@ describe("checkCspHashes", () => {
   it("throws when dist/_headers is missing", async () => {
     const distDir = await makeTempDir("64places-csp-no-headers-");
     await expect(checkCspHashes(distDir)).rejects.toThrow(/_headers/);
+  });
+
+  it("resolves dist/client when dist/client/en/index.html or dist/client/index.html exists and falls back to dist/", async () => {
+    const distWithClient = await makeTempDir("64places-csp-client-");
+    await mkdir(path.join(distWithClient, "client", "en"), { recursive: true });
+    const inlineScript = "console.log('client');";
+    const hash = sha256(inlineScript);
+
+    await writeFile(
+      path.join(distWithClient, "client", "_headers"),
+      `/*\n  Content-Security-Policy: default-src 'self'; script-src 'self' '${hash}'\n`,
+      "utf8",
+    );
+    await writeFile(
+      path.join(distWithClient, "client", "en", "index.html"),
+      `<script>${inlineScript}</script>`,
+      "utf8",
+    );
+
+    expect(resolveWebStaticDir(distWithClient)).toBe(path.join(distWithClient, "client"));
+    const clientResult = await checkCspHashes(distWithClient);
+    expect(clientResult.ok).toBe(true);
+    expect(clientResult.htmlFileCount).toBe(1);
+
+    const distFallback = await makeTempDir("64places-csp-fallback-");
+    await mkdir(path.join(distFallback, "en"), { recursive: true });
+    await writeFile(path.join(distFallback, "en", "index.html"), "<html></html>", "utf8");
+    expect(resolveWebStaticDir(distFallback)).toBe(distFallback);
   });
 });

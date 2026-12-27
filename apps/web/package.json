@@ -6,8 +6,10 @@
   "dependencies": {
     "@64places/config": "workspace:*",
     "@64places/schema": "workspace:*",
+    "@astrojs/node": "9.5.5",
     "@astrojs/sitemap": "^3.7.8",
     "@astrojs/tailwind": "^6.0.2",
+    "@astrojs/vercel": "9.0.5",
     "@fontsource-variable/fraunces": "^5.3.2",
     "@fontsource-variable/plus-jakarta-sans": "^5.3.1",
     "@fontsource/hind-siliguri": "^5.3.1",
@@ -21,8 +23,8 @@
   },
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build && pagefind --site dist",
-    "preview": "astro preview",
+    "build": "astro build && node ../../scripts/run-pagefind.mjs",
+    "preview": "node ../../scripts/preview-web.mjs",
     "typecheck": "tsc --noEmit && astro check",
     "lint": "eslint .",
     "test": "vitest run"

@@ -1,7 +1,10 @@
 import { readdir, readFile, stat } from "node:fs/promises";
 import path from "node:path";
-import { fileURLToPath, pathToFileURL } from "node:url";
+import { pathToFileURL } from "node:url";
 import { gzipSync } from "node:zlib";
+import { resolveWebStaticDir } from "./web-dist.js";
+
+export { resolveWebStaticDir };
 
 export const DEFAULT_MAX_JS_GZIP_BYTES = 150 * 1024;
 export const DEFAULT_MAX_INTERACTIVE_JS_GZIP_BYTES = 250 * 1024;
@@ -60,7 +63,6 @@ export interface PerRouteBudgetEvaluation {
   message: string;
 }
 
-const DEFAULT_WEB_DIST_DIR = fileURLToPath(new URL("../apps/web/dist", import.meta.url));
 const SCRIPT_SRC_RE = /<script\b([^>]*?)\bsrc\s*=\s*(?:"([^"]+)"|'([^']+)'|([^\s>]+))[^>]*>/gi;
 const SCRIPT_TYPE_RE = /\btype\s*=\s*(?:"([^"]+)"|'([^']+)'|([^\s>]+))/i;
 
@@ -316,9 +318,10 @@ async function walkHtmlFiles(
  * contains zero JS files (static zero-JS pages).
  */
 export async function collectAstroJsBundles(distDir: string): Promise<JsBundleFile[]> {
-  await assertDistDirectory(distDir);
+  const staticDir = resolveWebStaticDir(distDir);
+  await assertDistDirectory(staticDir);
 
-  const astroDir = path.join(distDir, "_astro");
+  const astroDir = path.join(staticDir, "_astro");
   try {
     const astroStats = await stat(astroDir);
     if (!astroStats.isDirectory()) {
@@ -333,7 +336,7 @@ export async function collectAstroJsBundles(distDir: string): Promise<JsBundleFi
   }
 
   const bundles: JsBundleFile[] = [];
-  await walkJsFiles(distDir, astroDir, bundles);
+  await walkJsFiles(staticDir, astroDir, bundles);
   return bundles.sort((a, b) => a.path.localeCompare(b.path));
 }
 
@@ -342,17 +345,18 @@ export async function collectAstroJsBundles(distDir: string): Promise<JsBundleFi
  * and resolves the gzipped size of each referenced `/_astro/*.js` script.
  */
 export async function collectPerRouteJsBudgets(distDir: string): Promise<RouteJsInput[]> {
-  await assertDistDirectory(distDir);
+  const staticDir = resolveWebStaticDir(distDir);
+  await assertDistDirectory(staticDir);
 
   const htmlFiles: string[] = [];
-  await walkHtmlFiles(distDir, distDir, htmlFiles);
+  await walkHtmlFiles(staticDir, staticDir, htmlFiles);
   htmlFiles.sort((a, b) => a.localeCompare(b));
 
   const gzipCache = new Map<string, number>();
   const results: RouteJsInput[] = [];
 
   for (const htmlFile of htmlFiles) {
-    const relHtml = path.relative(distDir, htmlFile).replace(/\\/g, "/");
+    const relHtml = path.relative(staticDir, htmlFile).replace(/\\/g, "/");
     const route = normalizeRoute(`/${relHtml}`);
     const html = await readFile(htmlFile, "utf8");
     const scriptSrcs = extractLocalAstroScriptSrcs(html);
@@ -362,7 +366,7 @@ export async function collectPerRouteJsBudgets(distDir: string): Promise<RouteJs
       const relativeScriptPath = src.replace(/^\/+/, "");
       let gzipBytes = gzipCache.get(relativeScriptPath);
       if (gzipBytes === undefined) {
-        const scriptFullPath = path.join(distDir, relativeScriptPath);
+        const scriptFullPath = path.join(staticDir, relativeScriptPath);
         const contents = await readFile(scriptFullPath);
         gzipBytes = gzipSync(contents).byteLength;
         gzipCache.set(relativeScriptPath, gzipBytes);
@@ -377,18 +381,18 @@ export async function collectPerRouteJsBudgets(distDir: string): Promise<RouteJs
 }
 
 export async function checkBundleBudget(
-  distDir: string = DEFAULT_WEB_DIST_DIR,
+  distDir?: string,
   maxBytes: number = DEFAULT_MAX_JS_GZIP_BYTES,
 ): Promise<BudgetEvaluation> {
-  const files = await collectAstroJsBundles(distDir);
+  const files = await collectAstroJsBundles(resolveWebStaticDir(distDir));
   return evaluatePageJsBudget(files, maxBytes);
 }
 
 export async function checkPerRouteBundleBudget(
-  distDir: string = DEFAULT_WEB_DIST_DIR,
+  distDir?: string,
   options: PerRouteBudgetOptions = {},
 ): Promise<PerRouteBudgetEvaluation> {
-  const routeInputs = await collectPerRouteJsBudgets(distDir);
+  const routeInputs = await collectPerRouteJsBudgets(resolveWebStaticDir(distDir));
   return evaluatePerRouteJsBudgets(routeInputs, options);
 }
 

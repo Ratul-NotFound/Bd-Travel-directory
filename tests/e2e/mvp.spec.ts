@@ -3,7 +3,16 @@ import path from "node:path";
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type Page } from "@playwright/test";
 
-const HEADERS_FILE = path.resolve(process.cwd(), "apps/web/dist/_headers");
+function resolveHeadersFile(): string {
+  const candidates = [
+    path.resolve(process.cwd(), "apps/web/.vercel/output/static/_headers"),
+    path.resolve(process.cwd(), "apps/web/dist/client/_headers"),
+    path.resolve(process.cwd(), "apps/web/dist/_headers"),
+  ];
+  return candidates.find((candidate) => fs.existsSync(candidate)) ?? candidates[2]!;
+}
+
+const HEADERS_FILE = resolveHeadersFile();
 const LOCAL_ORIGIN = "http://127.0.0.1:4321";
 
 function parseGlobalHeaders(): Record<string, string> {
@@ -176,6 +185,9 @@ test.describe("64 Places Phase 1 MVP Release Gate", () => {
     await expect(page.locator("[data-search-results]")).toContainText(/bogura|বগুড়া|doi|দই/i);
 
     await page.locator('button[data-kind-filter="product"]').click();
+    await expect(page.locator("[data-search-status]")).toContainText("result(s) found", {
+      timeout: 15_000,
+    });
     await expect(enResults.first()).toBeVisible({ timeout: 15_000 });
     const badgeTexts = await page
       .locator("[data-search-results] .search-kind-badge")

@@ -12,6 +12,7 @@ import {
   evaluatePerRouteJsBudgets,
   extractLocalAstroScriptSrcs,
   isInteractiveRoute,
+  resolveWebStaticDir,
 } from "./check-bundle-budget.js";
 
 const tempDirs: string[] = [];
@@ -207,5 +208,47 @@ describe("evaluatePerRouteJsBudgets & checkPerRouteBundleBudget", () => {
     const result = await checkPerRouteBundleBudget(distDir);
     expect(result.ok).toBe(true);
     expect(result.routes.map((r) => r.route)).toEqual(["/en/districts/bogura", "/en/search"]);
+  });
+});
+
+describe("resolveWebStaticDir", () => {
+  it("picks dist/client when dist/client/en/index.html or dist/client/index.html exists", async () => {
+    const distWithLocale = await makeTempDir("64places-dist-client-en-");
+    await mkdir(path.join(distWithLocale, "client", "en"), { recursive: true });
+    await writeFile(
+      path.join(distWithLocale, "client", "en", "index.html"),
+      "<html></html>",
+      "utf8",
+    );
+    expect(resolveWebStaticDir(distWithLocale)).toBe(path.join(distWithLocale, "client"));
+
+    const distWithRoot = await makeTempDir("64places-dist-client-root-");
+    await mkdir(path.join(distWithRoot, "client"), { recursive: true });
+    await writeFile(path.join(distWithRoot, "client", "index.html"), "<html></html>", "utf8");
+    expect(resolveWebStaticDir(distWithRoot)).toBe(path.join(distWithRoot, "client"));
+  });
+
+  it("picks .vercel/output/static or dist/client from an app root, and falls back to dist/", async () => {
+    const appRoot = await makeTempDir("64places-app-root-");
+    await mkdir(path.join(appRoot, "dist", "client", "en"), { recursive: true });
+    await writeFile(
+      path.join(appRoot, "dist", "client", "en", "index.html"),
+      "<html></html>",
+      "utf8",
+    );
+    expect(resolveWebStaticDir(appRoot)).toBe(path.join(appRoot, "dist", "client"));
+
+    await mkdir(path.join(appRoot, ".vercel", "output", "static", "en"), { recursive: true });
+    await writeFile(
+      path.join(appRoot, ".vercel", "output", "static", "en", "index.html"),
+      "<html></html>",
+      "utf8",
+    );
+    expect(resolveWebStaticDir(appRoot)).toBe(path.join(appRoot, ".vercel", "output", "static"));
+
+    const staticOnlyDist = await makeTempDir("64places-dist-fallback-");
+    await mkdir(path.join(staticOnlyDist, "en"), { recursive: true });
+    await writeFile(path.join(staticOnlyDist, "en", "index.html"), "<html></html>", "utf8");
+    expect(resolveWebStaticDir(staticOnlyDist)).toBe(staticOnlyDist);
   });
 });
