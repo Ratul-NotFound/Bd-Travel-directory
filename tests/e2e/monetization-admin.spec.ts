@@ -47,7 +47,9 @@ async function assertNoBlockingA11yViolations(page: Page, routeLabel: string) {
 }
 
 test.describe("Phase 3 Monetization, Admin & Deployment Release Gate", () => {
-  test("vercel.json and .env.example define production crons, security/noindex headers, and required env docs", () => {
+  test("vercel.json and .env.example define production crons, security/noindex headers, and required env docs", async ({
+    request,
+  }) => {
     const vercelPath = path.resolve(process.cwd(), "vercel.json");
     const envExamplePath = path.resolve(process.cwd(), ".env.example");
 
@@ -94,9 +96,21 @@ test.describe("Phase 3 Monetization, Admin & Deployment Release Gate", () => {
     expect(globalHeaders?.get("X-Content-Type-Options")).toBe("nosniff");
     expect(globalHeaders?.get("Referrer-Policy")).toBe("strict-origin-when-cross-origin");
     expect(globalHeaders?.get("Permissions-Policy")).toBe(
-      "camera=(), microphone=(), geolocation=(self)",
+      "camera=(), microphone=(), geolocation=()",
     );
     expect(globalHeaders?.get("Content-Security-Policy")).toContain("default-src 'self'");
+    expect(headerMap.get("/en/partner/status")?.get("X-Robots-Tag")).toBe(
+      "noindex, nofollow, noarchive",
+    );
+    expect(headerMap.get("/bn/partner/status")?.get("X-Robots-Tag")).toBe(
+      "noindex, nofollow, noarchive",
+    );
+
+    const robotsRes = await request.get("/robots.txt");
+    expect(robotsRes.status()).toBe(200);
+    const robotsTxt = await robotsRes.text();
+    expect(robotsTxt).toContain("Disallow: /admin");
+    expect(robotsTxt).toContain("Sitemap: https://64places.bd/sitemap-index.xml");
 
     const envExample = fs.readFileSync(envExamplePath, "utf8");
     for (const key of [
