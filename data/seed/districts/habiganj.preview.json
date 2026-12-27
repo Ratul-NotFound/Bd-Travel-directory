@@ -8,21 +8,13 @@
     "division": "sylhet",
     "tier": "preview",
     "tagline": {
-      "en": "Satchari forest trails, Rema-Kalenga wildlife sanctuary, and undulating tea valleys",
-      "bn": "সাতছড়ি জাতীয় উদ্যান, রেমা-কালেঙ্গা অভয়ারণ্য ও সবুজ চা বাগানের জেলা"
+      "en": "Satchari tropical streams, Rema-Kalenga wilderness, 15th-c Shankarpasha Mosque & Luxury Hill Resorts",
+      "bn": "সাতছড়ি জাতীয় উদ্যান, রেমা-কালেঙ্গা অভয়ারণ্য, শংকরপাশা শাহী মসজিদ ও বিলাসবহুল টি-রিসোর্টের হবিগঞ্জ"
     },
     "knownFor": [
       {
-        "en": "Satchari National Park",
-        "bn": "সাতছড়ি জাতীয় উদ্যান"
-      },
-      {
-        "en": "Rema-Kalenga Wildlife Sanctuary",
-        "bn": "রেমা-কালেঙ্গা অভয়ারণ্য"
-      },
-      {
-        "en": "Shankarpasha Shahi Mosque",
-        "bn": "শংকরপাশা শাহী মসজিদ"
+        "en": "Satchari National Park, Rema-Kalenga Sanctuary, Shankarpasha Shahi Mosque & Bahubal Resorts",
+        "bn": "সাতছড়ি জাতীয় উদ্যান, রেমা-কালেঙ্গা বন, শংকরপাশা শাহী মসজিদ ও বাহুবল রিসোর্ট"
       }
     ],
     "distanceFromDhakaKm": 148,
@@ -33,8 +25,8 @@
     "heroMedia": {
       "url": "/images/photos/habiganj-hero.webp",
       "alt": {
-        "en": "Editorial vector vista representing Habiganj district in sylhet division",
-        "bn": "সিলেট বিভাগের হবিগঞ্জ জেলার দৃশ্যপট"
+        "en": "Scenic landmark and cultural heritage of Habiganj District",
+        "bn": "হবিগঞ্জ জেলার ঐতিহাসিক ও প্রাকৃতিক দৃশ্যপট"
       },
       "credit": "Abdul Momin (Wikimedia Commons)",
       "license": "cc-by-sa",
@@ -42,431 +34,1109 @@
       "height": 720,
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Satchari_National_Park,_Habiganj,_Sylhet.jpg"
     },
-    "bestMonths": [10, 11, 12, 1, 2, 3],
+    "bestMonths": [11, 12, 1, 2, 3],
     "nearbyDistrictSlugs": ["moulvibazar", "brahmanbaria", "kishoreganj", "sunamganj"],
-    "updatedAt": "2026-12-15",
-    "searchAliases": ["habiganj", "হবিগঞ্জ", "satchari", "rema kalenga"]
+    "updatedAt": "2026-12-27",
+    "searchAliases": ["habiganj", "হবিগঞ্জ", "satchari", "rema kalenga"],
+    "introStory": {
+      "en": "Closer to Dhaka along the eastern highway lies Habiganj — crowned by Satchari's seven mountain streams, untamed Rema-Kalenga wildlife trails, Sultanate terracotta craftsmanship at Shankarpasha Shahi Mosque, Teliapara's 1971 headquarters, and 5-star tea-hill retreats.",
+      "bn": "সাতটি পাহাড়ি ছড়ার সাতছড়ি জাতীয় উদ্যান, গহীন রেমা-কালেঙ্গা বন্যপ্রাণী অভয়ারণ্য, সুলতানি শংকরপাশা শাহী মসজিদ, তেলিয়াপাড়ার মুক্তিযুদ্ধ স্মৃতি ও পাঁচতারকা রিসোর্টের সমন্বয়ে হবিগঞ্জ অনন্য।"
+    },
+    "climateSummary": {
+      "en": "Dry cool forest hiking Nov–Mar; monsoon Jun–Sep turns Satchari's sandy stream beds emerald green.",
+      "bn": "নভেম্বর–মার্চ বনে ট্রেকিংয়ের উপযুক্ত সময়; বর্ষায় সাতছড়ির ছড়াগুলো পানিতে ভরে ওঠে।"
+    },
+    "upazilas": [
+      {
+        "en": "Habiganj Sadar",
+        "bn": "Habiganj Sadar"
+      },
+      {
+        "en": "Chunarughat (Satchari/Rema)",
+        "bn": "Chunarughat (Satchari/Rema)"
+      },
+      {
+        "en": "Bahubal",
+        "bn": "Bahubal"
+      },
+      {
+        "en": "Madhabpur",
+        "bn": "Madhabpur"
+      },
+      {
+        "en": "Shaistaganj",
+        "bn": "Shaistaganj"
+      },
+      {
+        "en": "Nabiganj",
+        "bn": "Nabiganj"
+      },
+      {
+        "en": "Lakhai",
+        "bn": "Lakhai"
+      },
+      {
+        "en": "Baniachong",
+        "bn": "Baniachong"
+      },
+      {
+        "en": "Ajmiriganj",
+        "bn": "Ajmiriganj"
+      }
+    ],
+    "localTransportGuide": {
+      "en": "Alight at Shaistaganj (trains/buses) or Bahubal. From Shaistaganj/Chunarughat, CNGs run 30 min to Satchari National Park (BDT 200) and 40 min south to Rema-Kalenga trailhead.",
+      "bn": "শায়েস্তাগঞ্জ বা বাহুবল নেমে চুনারুঘাট হয়ে সিএনজিতে ৩০ মিনিটে সাতছড়ি জাতীয় উদ্যান (ভাড়া ২০০ টাকা) ও ৪০ মিনিটে রেমা-কালেঙ্গা অভয়ারণ্য।"
+    },
+    "dailyBudgetBdt": {
+      "budget": {
+        "min": 1050,
+        "max": 1500
+      },
+      "mid": {
+        "min": 2800,
+        "max": 4550
+      },
+      "luxury": {
+        "min": 13600,
+        "max": 25600
+      }
+    },
+    "emergencyContacts": {
+      "touristPolice": "01320-161999 / 999",
+      "districtHospital": "Habiganj 250 Bed District Sadar Hospital (0831-62333)",
+      "fireService": "16163 / 999"
+    },
+    "foreignVisitorInfo": {
+      "permitRequired": false,
+      "atmAndCashNote": {
+        "en": "ATMs operate in Habiganj Sadar; carry BDT cash for local rickshaws, boats, and village eateries.",
+        "bn": "হবিগঞ্জ সদরে এটিএম সুবিধা রয়েছে; স্থানীয় রিকশা, নৌকা ও বাজারের জন্য নগদ টাকা রাখুন।"
+      },
+      "networkCoverage": {
+        "en": "Reliable 4G mobile coverage across Habiganj Sadar and main tourist highways.",
+        "bn": "হবিগঞ্জ সদর ও প্রধান সড়কে ভালো ৪জি নেটওয়ার্ক পাওয়া যায়।"
+      },
+      "etiquetteAndSafety": {
+        "en": "Both Satchari and The Palace Luxury Resort sit easily off Dhaka–Sylhet highway without Hill Tracts permits; hire registered Forest guides inside Rema-Kalenga.",
+        "bn": "ঢাকা–সিলেট মহাসড়ক সংলগ্ন সাতছড়ি ও বাহুবল রিসোর্টে কোনো বিশেষ পারমিট লাগে না; রেমা-কালেঙ্গায় বন বিভাগের গাইড সঙ্গে রাখুন।"
+      },
+      "touristPoliceContact": "01320-161999 / 999"
+    },
+    "directoryTags": ["nature", "hill", "heritage", "day-trip"]
   },
   "places": [
     {
-      "slug": "remakalenga-wildlife-sanctuary",
+      "slug": "satchari-national-park",
       "districtSlug": "habiganj",
       "name": {
-        "en": "Rema-Kalenga Wildlife Sanctuary & Satchari",
-        "bn": "রেমা-কালেঙ্গা অভয়ারণ্য ও সাতছড়ি"
+        "en": "Satchari National Park & Watchtower",
+        "bn": "সাতছড়ি জাতীয় উদ্যান ও ওয়াচটাওয়ার"
       },
       "category": "nature",
       "coordinates": {
-        "lat": 24.3749,
-        "lng": 91.4155
+        "lat": 24.1228,
+        "lng": 91.4514
+      },
+      "upazila": {
+        "en": "Chunarughat",
+        "bn": "Chunarughat"
+      },
+      "howToReachFromSadar": {
+        "en": "35 min south along old Dhaka–Sylhet Highway past Chunarughat/Teliapara directly to Forest Gate.",
+        "bn": "চুনারুঘাট বা পুরোনো ঢাকা-সিলেট মহাসড়ক ধরে মাত্র ৩৫ মিনিটে উদ্যান গেট।"
+      },
+      "recommendedDurationMin": {
+        "min": 120,
+        "max": 210
       },
       "story": {
-        "en": "Pristine mixed-evergreen hill forest near Chunarughat sheltering capped langurs, hornbills, and bamboo-grove trails.",
-        "bn": "চুনারুঘাটের কাছে প্রাকৃতিক শাল-সেগুন অরণ্য, বিরল বানর ও পাখির অভয়ারণ্য রেমা-কালেঙ্গা ও সাতছড়ি জাতীয় উদ্যান।"
+        "en": "Named after seven hill streams ('sat chhara'), hosting lush 1h/3h hiking loops past Tripura settlements, palm forests, and gibbon canopies.",
+        "bn": "সাতটি পাহাড়ি ছড়ার নামে পরিচিত সংরক্ষিত বন; ১ ও ৩ ঘণ্টার ট্রেইল, ত্রিপুরা পল্লী ও পাখি দেখার ওয়াচটাওয়ার।"
+      },
+      "entryFeeBdt": {
+        "min": 58,
+        "max": 575
       },
       "openingHours": {
-        "en": "06:30–17:00",
-        "bn": "সকাল ৬:৩০–বিকাল ৫:০০"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
-      "bestMonths": [10, 11, 12, 1, 2, 3],
+      "bestMonths": [11, 12, 1, 2, 3],
       "unescoFlag": false,
       "media": [
         {
-          "url": "/images/photos/habiganj-hero.webp",
+          "url": "/images/photos/satchari-national-park.webp",
           "alt": {
-            "en": "Rema-Kalenga Wildlife Sanctuary & Satchari",
-            "bn": "রেমা-কালেঙ্গা অভয়ারণ্য ও সাতছড়ি"
+            "en": "Satchari National Park & Watchtower",
+            "bn": "সাতছড়ি জাতীয় উদ্যান ও ওয়াচটাওয়ার"
           },
           "credit": "Abdul Momin (Wikimedia Commons)",
           "license": "cc-by-sa",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Satchari_National_Park,_Habiganj,_Sylhet.jpg",
-          "width": 1280,
-          "height": 720
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "habiganj",
-        "remakalenga wildlife sanctuary",
-        "rema-kalenga wildlife sanctuary & satchari",
-        "রেমা-কালেঙ্গা অভয়ারণ্য ও সাতছড়ি"
+        "satchari national park",
+        "satchari national park & watchtower",
+        "সাতছড়ি জাতীয় উদ্যান ও ওয়াচটাওয়ার"
       ]
     },
     {
-      "slug": "bithangal-akhra-shankarpasha",
+      "slug": "shankarpasha-shahi-mosque",
       "districtSlug": "habiganj",
       "name": {
-        "en": "Shankarpasha Shahi Mosque & Bithangal Akhra",
-        "bn": "শঙ্করপাশা শাহী মসজিদ ও বিথঙ্গল আখড়া"
+        "en": "Shankarpasha Shahi Mosque (1513 CE)",
+        "bn": "শংকরপাশা শাহী মসজিদ (১৫১৩ খ্রি.)"
       },
       "category": "heritage",
       "coordinates": {
-        "lat": 24.3889,
-        "lng": 91.4295
+        "lat": 24.2882,
+        "lng": 91.3728
+      },
+      "upazila": {
+        "en": "Habiganj Sadar (Uchail)",
+        "bn": "Habiganj Sadar (Uchail)"
+      },
+      "howToReachFromSadar": {
+        "en": "25 min CNG southwest from Habiganj Town / Shaistaganj via Rajiura to Uchail village.",
+        "bn": "হবিগঞ্জ সদর বা শায়েস্তাগঞ্জ থেকে রাজিউড়া হয়ে উচাইল গ্রামে সিএনজিতে ২৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 45,
+        "max": 75
       },
       "story": {
-        "en": "15th-century terracotta-carved mosque of Sultan Alauddin Husain Shah alongside the 16th-century Vaishnava monastery in Baniyachong.",
-        "bn": "সুলতান আলাউদ্দিন হোসেন শাহের শঙ্করপাশা শাহী মসজিদ ও বানিয়াচংয়ের ঐতিহাসিক বিথঙ্গল আখড়া।"
+        "en": "Sultan Alauddin Hussain Shah-era single-domed terracotta jewel resting atop an artificial earthen mound with intricate brick arabesques.",
+        "bn": "সুলতান আলাউদ্দিন হোসেন শাহের আমলের টেরাকোটা কারুকার্যময় এক গম্বুজবিশিষ্ট প্রাচীন মসজিদ।"
       },
       "openingHours": {
-        "en": "08:00–17:00",
-        "bn": "সকাল ৮:০০–বিকাল ৫:০০"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
-      "bestMonths": [10, 11, 12, 1, 2, 3],
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/shankarpasha-shahi-mosque.webp",
+          "alt": {
+            "en": "Shankarpasha Shahi Mosque (1513 CE)",
+            "bn": "শংকরপাশা শাহী মসজিদ (১৫১৩ খ্রি.)"
+          },
+          "credit": "ফজলুল জাহিদ পাভেল (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%89%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A6%B2_%E0%A6%B6%E0%A6%82%E0%A6%95%E0%A6%B0%E0%A6%AA%E0%A6%BE%E0%A6%B6%E0%A6%BE_%E0%A6%B6%E0%A6%BE%E0%A6%B9%E0%A7%80_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6_%E0%A7%A9.jpg",
+          "width": 1200,
+          "height": 833
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "habiganj",
+        "shankarpasha shahi mosque",
+        "shankarpasha shahi mosque (1513 ce)",
+        "শংকরপাশা শাহী মসজিদ (১৫১৩ খ্রি.)"
+      ]
+    },
+    {
+      "slug": "rema-kalenga-wildlife-sanctuary",
+      "districtSlug": "habiganj",
+      "name": {
+        "en": "Rema-Kalenga Wildlife Sanctuary",
+        "bn": "রেমা-কালেঙ্গা বন্যপ্রাণী অভয়ারণ্য"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 24.1618,
+        "lng": 91.6228
+      },
+      "upazila": {
+        "en": "Chunarughat",
+        "bn": "Chunarughat"
+      },
+      "howToReachFromSadar": {
+        "en": "45 min southeast from Chunarughat Bazar on gravel border tracks -> register Forest beat guide.",
+        "bn": "চুনারুঘাট বাজার থেকে সিএনজি বা বাইকে কালেঙ্গা বিট অফিস (৪৫ মিনিট)।"
+      },
+      "recommendedDurationMin": {
+        "min": 180,
+        "max": 300
+      },
+      "story": {
+        "en": "Country's second-largest natural hill forest sanctuary rich in Phayre's leaf monkeys, barking deer, hornbills, and deep undisturbed ridges.",
+        "bn": "দেশের দ্বিতীয় বৃহত্তম প্রাকৃতিক অভয়ারণ্য; ধনেশ পাখি, মায়া হরিণ ও দুর্লভ বন্যপ্রাণীর বাসস্থান।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "safetyNote": {
+        "en": "No mobile signal in deep forest loops; always hike with Forest Department local guide.",
+        "bn": "বনের গহীনে নেটওয়ার্ক থাকে না; বন বিভাগের নিবন্ধিত গাইড ছাড়া প্রবেশ করবেন না।"
+      },
+      "media": [
+        {
+          "url": "/images/photos/satchari-national-park.webp",
+          "alt": {
+            "en": "Rema-Kalenga Wildlife Sanctuary",
+            "bn": "রেমা-কালেঙ্গা বন্যপ্রাণী অভয়ারণ্য"
+          },
+          "credit": "Abdul Momin (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Satchari_National_Park,_Habiganj,_Sylhet.jpg",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "habiganj",
+        "rema kalenga wildlife sanctuary",
+        "rema-kalenga wildlife sanctuary",
+        "রেমা-কালেঙ্গা বন্যপ্রাণী অভয়ারণ্য"
+      ]
+    },
+    {
+      "slug": "teliapara-tea-1971-memorial",
+      "districtSlug": "habiganj",
+      "name": {
+        "en": "Teliapara Tea Estate & 1971 Sector Monument",
+        "bn": "তেলিয়াপাড়া চা-বাগান ও মুক্তিযুদ্ধ স্মৃতিসৌধ"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 24.1012,
+        "lng": 91.3845
+      },
+      "upazila": {
+        "en": "Madhabpur",
+        "bn": "Madhabpur"
+      },
+      "howToReachFromSadar": {
+        "en": "10 min west of Satchari National Park along old Teliapara–Sylhet road.",
+        "bn": "সাতছড়ি উদ্যান থেকে ১০ মিনিট পশ্চিমে তেলিয়াপাড়া চা-বাগান ম্যানেজার বাংলো প্রাঙ্গণ।"
+      },
+      "recommendedDurationMin": {
+        "min": 45,
+        "max": 75
+      },
+      "story": {
+        "en": "Historic 1906 plantation bungalow where Col. MAG Osmani & sector commanders drafted Bangladesh's 11-sector Liberation War command on April 4, 1971.",
+        "bn": "১৯৭১ সালের ৪ এপ্রিল এখানেই মুক্তিযুদ্ধের ১১টি সেক্টর গঠনের ঐতিহাসিক নীলনকশা প্রণীত হয়েছিল; বুলেট আকৃতির স্মৃতিস্তম্ভ রয়েছে।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
       "unescoFlag": false,
       "media": [
         {
           "url": "/images/photos/habiganj-hero.webp",
           "alt": {
-            "en": "Shankarpasha Shahi Mosque & Bithangal Akhra",
-            "bn": "শঙ্করপাশা শাহী মসজিদ ও বিথঙ্গল আখড়া"
+            "en": "Teliapara Tea Estate & 1971 Sector Monument",
+            "bn": "তেলিয়াপাড়া চা-বাগান ও মুক্তিযুদ্ধ স্মৃতিসৌধ"
           },
-          "credit": "Abdul Momin (Wikimedia Commons)",
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Satchari_National_Park,_Habiganj,_Sylhet.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "habiganj",
+        "teliapara tea 1971 memorial",
+        "teliapara tea estate & 1971 sector monument",
+        "তেলিয়াপাড়া চা-বাগান ও মুক্তিযুদ্ধ স্মৃতিসৌধ"
+      ]
+    },
+    {
+      "slug": "baniyachong-lalmiya-haor",
+      "districtSlug": "habiganj",
+      "name": {
+        "en": "Baniachong Great Village & Sagar Dighi",
+        "bn": "বানিয়াচং প্রাচীন জনপদ ও সাগরদীঘি"
+      },
+      "category": "haor",
+      "coordinates": {
+        "lat": 24.5162,
+        "lng": 91.3585
+      },
+      "upazila": {
+        "en": "Baniachong",
+        "bn": "Baniachong"
+      },
+      "howToReachFromSadar": {
+        "en": "40 min northwest of Habiganj Town via Nagura–Baniachong haor causeway.",
+        "bn": "হবিগঞ্জ শহর থেকে নাগুড়া হয়ে সিএনজিতে ৪০ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 90,
+        "max": 140
+      },
+      "story": {
+        "en": "Reputed Asia's largest continuous historic village surrounded by sunken seasonal haors and the 11th-century Kamala Ranir Dighi.",
+        "bn": "এশিয়ার অন্যতম বৃহৎ ঐতিহ্যবাহী গ্রাম এবং ১১শ শতকের কমলা রানীর সাগরদীঘি ও হাওর প্রান্তর।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/tanguar-haor.webp",
+          "alt": {
+            "en": "Baniachong Great Village & Sagar Dighi",
+            "bn": "বানিয়াচং প্রাচীন জনপদ ও সাগরদীঘি"
+          },
+          "credit": "wall-e71 (Wikimedia Commons)",
+          "license": "cc-by",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boat_in_Tanguar_haor.jpg",
           "width": 1280,
           "height": 720
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "habiganj",
-        "bithangal akhra shankarpasha",
-        "shankarpasha shahi mosque & bithangal akhra",
-        "শঙ্করপাশা শাহী মসজিদ ও বিথঙ্গল আখড়া"
+        "baniyachong lalmiya haor",
+        "baniachong great village & sagar dighi",
+        "বানিয়াচং প্রাচীন জনপদ ও সাগরদীঘি"
       ]
     }
   ],
   "foods": [
     {
-      "slug": "habiganj-satkora-tea-pineapple",
+      "slug": "habiganj-haor-fish-shatkora",
       "districtSlug": "habiganj",
       "name": {
-        "en": "Chunarughat Tea-Garden Cuisine & Satkora Beef",
-        "bn": "চুনারুঘাটের সাতকরা মাংস ও বাগানের চা"
+        "en": "Haor Boal Bhuna & Satkora Beef",
+        "bn": "হবিগঞ্জের হাওর বোয়াল ও সাতকরা মাংস"
       },
       "description": {
-        "en": "Tangy citrus satkora beef curry and fresh estate-grown orthodox tea.",
-        "bn": "সুগন্ধি সাতকরা দিয়ে গরুর মাংস ও হবিগঞ্জের চা-বাগানের খাঁটি চা।"
+        "en": "Wild-caught haor catfish and Baniachong winter duck simmered slowly with fresh green Sylheti citrus.",
+        "bn": "বানিয়াচং হাওরের তাজা বোয়াল ও সাতকরা দিয়ে রান্না ঝাল মাংস।"
       },
       "priceRangeBdt": {
-        "min": 180,
-        "max": 420
+        "min": 240,
+        "max": 520
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Habiganj Heritage Kitchen",
-            "bn": "হবিগঞ্জ ঐতিহ্যবাহী খাবার"
+            "en": "Al Khalifa / Highway Oasis",
+            "bn": "আল খলিফা ও হাইওয়ে ফুড পার্ক"
           },
           "area": {
-            "en": "Shaistaganj & Habiganj Town",
-            "bn": "শায়েস্তাগঞ্জ ও হবিগঞ্জ শহর"
+            "en": "Shaistaganj / Sadar",
+            "bn": "শায়েস্তাগঞ্জ / সদর"
           }
         }
       ],
       "media": {
         "url": "/images/photos/satkora-beef.webp",
         "alt": {
-          "en": "Chunarughat Tea-Garden Cuisine & Satkora Beef",
-          "bn": "চুনারুঘাটের সাতকরা মাংস ও বাগানের চা"
+          "en": "Haor Boal Bhuna & Satkora Beef",
+          "bn": "হবিগঞ্জের হাওর বোয়াল ও সাতকরা মাংস"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "habiganj",
-        "habiganj satkora tea pineapple",
-        "chunarughat tea-garden cuisine & satkora beef",
-        "চুনারুঘাটের সাতকরা মাংস ও বাগানের চা"
+        "habiganj haor fish shatkora",
+        "haor boal bhuna & satkora beef",
+        "হবিগঞ্জের হাওর বোয়াল ও সাতকরা মাংস"
       ]
     },
     {
-      "slug": "habiganj-signature-specialty",
+      "slug": "habiganj-chanar-mithai",
       "districtSlug": "habiganj",
       "name": {
-        "en": "Akhni Polao & Seven-Layer Tea",
-        "bn": "সিলেটি আখনি পোলাও ও সাত রঙের চা"
+        "en": "Habiganj Chhanar Mithai & Bakarkhani",
+        "bn": "হবিগঞ্জের ছানার মিষ্টি ও চা"
       },
       "description": {
-        "en": "Fragrant spiced rice cooked with tender beef and aromatic bay leaves, followed by layered tea.",
-        "bn": "সুগন্ধি চাল ও গরুর মাংসের আখনি পোলাও এবং ঐতিহ্যবাহী সাত স্তরের চা।"
+        "en": "Fresh hill-pasture cottage cheese sweets and crispy sweet tea snacks sold near Shaistaganj rail crossing.",
+        "bn": "শায়েস্তাগঞ্জ ও হবিগঞ্জ শহরের খাঁটি দুধের ছানা ও মালাই মিষ্টি।"
       },
       "priceRangeBdt": {
-        "min": 180,
-        "max": 420
+        "min": 100,
+        "max": 280
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Habiganj Central Bazaar & Heritage Hotels",
-            "bn": "হবিগঞ্জ কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+            "en": "Habiganj Town Sweet Shops",
+            "bn": "কেন্দ্রীয় বাজার মিষ্টান্ন"
           },
           "area": {
-            "en": "Habiganj Sadar",
-            "bn": "হবিগঞ্জ সদর"
+            "en": "Kalibari Rd",
+            "bn": "কালীবাড়ি"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/cumilla-rasmalai.webp",
+        "alt": {
+          "en": "Habiganj Chhanar Mithai & Bakarkhani",
+          "bn": "হবিগঞ্জের ছানার মিষ্টি ও চা"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "habiganj",
+        "habiganj chanar mithai",
+        "habiganj chhanar mithai & bakarkhani",
+        "হবিগঞ্জের ছানার মিষ্টি ও চা"
+      ]
+    },
+    {
+      "slug": "chunarughat-hill-tea",
+      "districtSlug": "habiganj",
+      "name": {
+        "en": "Chunarughat Single-Estate CTC & Lemon Tea",
+        "bn": "চুনারুঘাটের খাঁটি চা-পাতা ও লেবু চা"
+      },
+      "description": {
+        "en": "Strong garden-fresh brew harvested off Rema, Chandpur, and Teliapara tea valleys served steaming hot along forest edges.",
+        "bn": "রেমা-তেলিয়াপাড়া বাগানের টাটকা চা ও আদা-লেবু চা।"
+      },
+      "priceRangeBdt": {
+        "min": 30,
+        "max": 100
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Satchari Eco Gate Tea Stalls",
+            "bn": "সাতছড়ি উদ্যান গেট স্টল"
+          },
+          "area": {
+            "en": "Chunarughat",
+            "bn": "চুনারুঘাট"
           }
         }
       ],
       "media": {
         "url": "/images/photos/seven-layer-tea.webp",
         "alt": {
-          "en": "Akhni Polao & Seven-Layer Tea",
-          "bn": "সিলেটি আখনি পোলাও ও সাত রঙের চা"
+          "en": "Chunarughat Single-Estate CTC & Lemon Tea",
+          "bn": "চুনারুঘাটের খাঁটি চা-পাতা ও লেবু চা"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-26",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "habiganj",
-        "akhni polao & seven-layer tea",
-        "সিলেটি আখনি পোলাও ও সাত রঙের চা"
+        "chunarughat hill tea",
+        "chunarughat single-estate ctc & lemon tea",
+        "চুনারুঘাটের খাঁটি চা-পাতা ও লেবু চা"
       ]
     }
   ],
   "products": [],
   "routes": [
     {
-      "id": "dhaka-habiganj-train",
+      "id": "dhaka-habiganj-train-1",
       "districtSlug": "habiganj",
       "origin": "dhaka",
       "summaryMode": "train",
       "easiestBadge": true,
-      "totalDistanceKm": 148,
+      "totalDistanceKm": 158,
       "totalDurationMin": {
-        "min": 179,
+        "min": 210,
         "max": 241
       },
       "totalFareBdt": {
-        "min": 220,
-        "max": 720
+        "min": 215,
+        "max": 750
       },
-      "tips": {
-        "en": "Sylhet-bound Parabat, Jayantika, and Kalni Express stop at Shaistaganj.",
-        "bn": "সিলেটগামী আন্তঃনগর ট্রেনে শায়েস্তাগঞ্জ নেমে ২০ মিনিটে হবিগঞ্জ বা সাতছড়ি যাওয়া যায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Shovon Chair (to Shaistaganj)",
+            "bn": "শোভন চেয়ার"
+          },
+          "fareBdt": {
+            "min": 215,
+            "max": 215
+          }
+        },
+        {
+          "className": {
+            "en": "Snigdha (AC Chair)",
+            "bn": "স্নিগ্ধা (এসি)"
+          },
+          "fareBdt": {
+            "min": 410,
+            "max": 410
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Parabat, Jayontika, Kalni & Upaban intercity trains stop daily at Shaistaganj Junction",
+        "bn": "কমলাপুর থেকে সিলেটগামী সকল আন্তঃনগর ট্রেন শায়েস্তাগঞ্জ থামে"
       },
+      "localLastMile": {
+        "en": "CNGs wait outside Shaistaganj Station for Habiganj Town (15 min) or Satchari Park (35 min)",
+        "bn": "শায়েস্তাগঞ্জ স্টেশন থেকে হবিগঞ্জ শহর ১৫ মিনিট এবং সাতছড়ি ৩৫ মিনিট"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "train",
           "fromHub": {
-            "en": "Kamalapur Railway Station, Dhaka",
-            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+            "en": "Dhaka Kamalapur",
+            "bn": "ঢাকা কমলাপুর"
           },
           "toHub": {
-            "en": "Habiganj Sadar",
-            "bn": "হবিগঞ্জ সদর"
+            "en": "Shaistaganj Station",
+            "bn": "শায়েস্তাগঞ্জ জংশন"
           },
-          "operators": [],
+          "operators": ["Parabat Express", "Jayontika Express", "Kalni Express"],
           "durationMin": {
-            "min": 179,
+            "min": 210,
             "max": 241
           },
           "fareBdt": {
-            "min": 220,
-            "max": 720
-          },
-          "note": {
-            "en": "Sylhet-bound Parabat, Jayantika, and Kalni Express stop at Shaistaganj.",
-            "bn": "সিলেটগামী আন্তঃনগর ট্রেনে শায়েস্তাগঞ্জ নেমে ২০ মিনিটে হবিগঞ্জ বা সাতছড়ি যাওয়া যায়।"
+            "min": 215,
+            "max": 750
           }
         }
       ],
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["habiganj", "dhaka", "train", "dhaka to habiganj"]
     },
     {
-      "id": "dhaka-habiganj-bus-alt",
+      "id": "dhaka-habiganj-bus-2",
       "districtSlug": "habiganj",
       "origin": "dhaka",
       "summaryMode": "bus",
       "easiestBadge": false,
-      "totalDistanceKm": 148,
+      "totalDistanceKm": 162,
       "totalDurationMin": {
-        "min": 177,
-        "max": 236
+        "min": 225,
+        "max": 259
       },
       "totalFareBdt": {
-        "min": 326,
-        "max": 622
+        "min": 380,
+        "max": 700
       },
-      "tips": {
-        "en": "Frequent AC and non-AC coaches depart Gabtoli, Mohakhali, or Sayedabad for Habiganj throughout the day.",
-        "bn": "ঢাকার গাবতলী, মহাখালী বা সায়েদাবাদ থেকে সারা দিন হবিগঞ্জ-গামী এসি ও নন-এসি বাস পাওয়া যায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Chair Coach (Ena / Diganta / Agradoot)",
+            "bn": "চেয়ার কোচ"
+          },
+          "fareBdt": {
+            "min": 400,
+            "max": 400
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Every 30 min 06:00–23:00 from Sayedabad & Mohakhali via Shaistaganj New Bridge",
+        "bn": "সায়দাবাদ-মহাখালী থেকে এনা ও অগ্রদূত বাস শায়েস্তাগঞ্জ নতুন ব্রিজে নামে"
       },
+      "localLastMile": {
+        "en": "Alight at Shaistaganj New Bridge for buses/CNGs into Chunarughat, Bahubal & Habiganj Town",
+        "bn": "নতুন ব্রিজ মোড়ে নেমে চুনারুঘাট, বাহুবল ও হবিগঞ্জে সিএনজি সহজেই মেলে"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "bus",
           "fromHub": {
-            "en": "Gabtoli / Sayedabad / Mohakhali Terminal, Dhaka",
-            "bn": "গাবতলী / সায়েদাবাদ / মহাখালী টার্মিনাল, ঢাকা"
+            "en": "Dhaka (Sayedabad/Mohakhali)",
+            "bn": "ঢাকা (সায়দাবাদ)"
           },
           "toHub": {
-            "en": "Habiganj Bus Stand",
-            "bn": "হবিগঞ্জ বাস স্ট্যান্ড"
+            "en": "Habiganj (Shaistaganj New Bridge)",
+            "bn": "হবিগঞ্জ (শায়েস্তাগঞ্জ)"
           },
-          "operators": [],
+          "operators": ["Ena Transport", "Diganta Express", "Agradoot Paribahan"],
           "durationMin": {
-            "min": 177,
-            "max": 236
+            "min": 225,
+            "max": 259
           },
           "fareBdt": {
-            "min": 326,
-            "max": 622
-          },
-          "note": {
-            "en": "Direct highway coach option with flexible departure times.",
-            "bn": "সরাসরি মহাসড়ক বাস রুট; সুবিধাজনক সময়ে ছাড়ে।"
+            "min": 380,
+            "max": 700
           }
         }
       ],
-      "lastVerified": "2026-12-26",
-      "updatedAt": "2026-12-26",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["habiganj", "dhaka", "bus", "dhaka to habiganj"]
     }
   ],
   "stays": [
     {
-      "id": "stay-habiganj-primary",
+      "id": "stay-habiganj-1",
       "districtSlug": "habiganj",
       "name": {
-        "en": "The Palace Luxury Resort / Hotel Amad",
-        "bn": "দ্য প্যালেস লাক্সারি রিসোর্ট / হবিগঞ্জ"
+        "en": "The Palace Luxury Resort",
+        "bn": "দ্য প্যালেস লাক্সারি রিসোর্ট"
       },
       "tier": "luxury",
       "area": {
-        "en": "Bahubal & Shaistaganj",
-        "bn": "বাহুবল ও শায়েস্তাগঞ্জ"
+        "en": "Bahubal Hills",
+        "bn": "পুটিজুরী, বাহুবল"
       },
+      "address": {
+        "en": "Putijuri, Bahubal, Habiganj",
+        "bn": "পুটিজুরী, বাহুবল, হবিগঞ্জ"
+      },
+      "amenities": ["ac", "wifi", "pool", "spa", "private-villa"],
       "priceBandBdt": {
-        "min": 2200,
-        "max": 22000
+        "min": 18000,
+        "max": 45000
       },
       "isSponsored": false,
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["habiganj", "the palace luxury resort / hotel amad"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["habiganj", "the palace luxury resort", "দ্য প্যালেস লাক্সারি রিসোর্ট"]
+    },
+    {
+      "id": "stay-habiganj-2",
+      "districtSlug": "habiganj",
+      "name": {
+        "en": "Hotel Somadhan & Amritalaya Resort",
+        "bn": "হোটেল সমাধান ও অমৃতালয় রিসোর্ট"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Shaistaganj / Sadar",
+        "bn": "শায়েস্তাগঞ্জ / সদর"
+      },
+      "address": {
+        "en": "Notun Bridge / Town Hall Road, Habiganj",
+        "bn": "নতুন ব্রিজ / টাউন হল রোড"
+      },
+      "amenities": ["ac", "wifi", "restaurant"],
+      "priceBandBdt": {
+        "min": 2200,
+        "max": 4800
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "habiganj",
+        "hotel somadhan & amritalaya resort",
+        "হোটেল সমাধান ও অমৃতালয় রিসোর্ট"
+      ]
+    },
+    {
+      "id": "stay-habiganj-3",
+      "districtSlug": "habiganj",
+      "name": {
+        "en": "Hotel Banani & Shaistaganj Budget Inns",
+        "bn": "হোটেল বনানী আবাসিক"
+      },
+      "tier": "budget",
+      "area": {
+        "en": "Habiganj Town",
+        "bn": "হবিগঞ্জ সদর"
+      },
+      "address": {
+        "en": "Station Road / Kalibari, Habiganj",
+        "bn": "কালীবাড়ি রোড, হবিগঞ্জ"
+      },
+      "amenities": ["ac", "wifi"],
+      "priceBandBdt": {
+        "min": 1000,
+        "max": 2200
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["habiganj", "hotel banani & shaistaganj budget inns", "হোটেল বনানী আবাসিক"]
     }
   ],
   "traditions": [
     {
-      "slug": "habiganj-living-tradition",
+      "slug": "habiganj-tradition-1",
       "districtSlug": "habiganj",
       "name": {
-        "en": "Baniyachong Nauka Baich & Tripuri Dance",
-        "bn": "বানিয়াচংয়ের নৌকা বাইচ ও টিপরা নৃত্য"
+        "en": "Tripura Forest Tipra Heritage in Satchari",
+        "bn": "সাতছড়ি বনের ত্রিপুরা পল্লী সংস্কৃতি"
       },
       "description": {
-        "en": "Vibrant monsoon boat races in the world's largest village Baniyachong and indigenous forest festivals.",
-        "bn": "বৃহত্তম গ্রাম বানিয়াচংয়ের বর্ষার নৌকা বাইচ এবং চা-বাগানের লোকনৃত্য।"
+        "en": "Indigenous Tipra families tending forest streams preserve traditional weaving and medicinal herbs inside Satchari.",
+        "bn": "সাতছড়ির ভেতরে বসবাসরত ত্রিপুরা সম্প্রদায়ের ঐতিহ্যবাহী তাঁত ও বনজ জীবনধারা।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "habiganj",
-        "baniyachong nauka baich & tripuri dance",
-        "বানিয়াচংয়ের নৌকা বাইচ ও টিপরা নৃত্য"
+        "tripura forest tipra heritage in satchari",
+        "সাতছড়ি বনের ত্রিপুরা পল্লী সংস্কৃতি"
+      ]
+    },
+    {
+      "slug": "habiganj-tradition-2",
+      "districtSlug": "habiganj",
+      "name": {
+        "en": "Baniachong Boat Building & Haor Life",
+        "bn": "বানিয়াচংয়ের নৌকা নির্মাণ ও হাওর সংস্কৃতি"
+      },
+      "description": {
+        "en": "Ancient village linked by dug canals where seasonal monsoons transform pedestrian paths into rowing channels.",
+        "bn": "বর্ষায় জলাভূমির মাঝখানে দ্বীপের মতো ভেসে থাকা প্রাচীন গ্রামের নৌকা ও মৎস্যজীবন।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "habiganj",
+        "baniachong boat building & haor life",
+        "বানিয়াচংয়ের নৌকা নির্মাণ ও হাওর সংস্কৃতি"
       ]
     }
   ],
   "stories": [
     {
-      "slug": "habiganj-short-history",
+      "slug": "habiganj-story-1",
       "districtSlug": "habiganj",
       "title": {
-        "en": "Baniyachong & Sultanate Mosques of Sylhet's Gateway",
-        "bn": "বানিয়াচং ও সুলতানি শঙ্করপাশার ইতিহাস"
+        "en": "April 4, 1971: Teliapara Command Blueprint",
+        "bn": "৪ এপ্রিল ১৯৭১: তেলিয়াপাড়ায় মুক্তিযুদ্ধের নীলনকশা"
       },
       "summary": {
-        "en": "Gateway to Sylhet's tea hills and ancient haor kingdoms.",
-        "bn": "বৃহত্তম গ্রাম বানিয়াচং ও সুলতানি স্থাপত্যের হবিগঞ্জ।"
+        "en": "Inside a tea garden bungalow, sector commanders mapped Bangladesh's defense.",
+        "bn": "মাদবপুরের তেলিয়াপাড়া চা-বাগান বাংলোয় ১১ সেক্টরের ঐতিহাসিক বৈঠক।"
       },
       "body": {
-        "en": "Home to Baniyachong—historically cited as one of the world's largest villages—and the 1493–1519 Shankarpasha Mosque, Habiganj links the Sylhet hills to the central haor basin.",
-        "bn": "ঐতিহাসিক বানিয়াচং গ্রাম এবং সুলতানি আমলের শঙ্করপাশা মসজিদ হবিগঞ্জের প্রাচীন সমৃদ্ধির পরিচায়ক।"
+        "en": "Days after March 25, key military leaders convened at Teliapara Manager Bungalow to unify regular troops and Mukti Bahini guerrilla sectors.",
+        "bn": "কর্নেল এমএজি ওসমানীর নেতৃত্বে মুক্তিযুদ্ধের প্রধান সেনা কর্মকর্তারা এখানেই সমন্বিত যুদ্ধের কৌশল গ্রহণ করেন।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "habiganj",
-        "habiganj history",
-        "baniyachong & sultanate mosques of sylhet's gateway",
-        "বানিয়াচং ও সুলতানি শঙ্করপাশার ইতিহাস"
+        "history",
+        "april 4, 1971: teliapara command blueprint",
+        "৪ এপ্রিল ১৯৭১: তেলিয়াপাড়ায় মুক্তিযুদ্ধের নীলনকশা"
+      ]
+    },
+    {
+      "slug": "habiganj-story-2",
+      "districtSlug": "habiganj",
+      "title": {
+        "en": "Shankarpasha's Terracotta Survival",
+        "bn": "পাঁচশ বছরের অক্ষত শংকরপাশা শাহী মসজিদ"
+      },
+      "summary": {
+        "en": "Early 16th-century brick artistry standing quietly beside rural Uchail.",
+        "bn": "১৫১৩ সালের সুলতানি আমলের সূক্ষ্ম পোড়ামাটির অলংকরণ সমৃদ্ধ মসজিদ।"
+      },
+      "body": {
+        "en": "Built cleanly atop a high brick plinth with curved cornice and floral terracotta arches, Shankarpasha remains Habiganj's finest architectural monument.",
+        "bn": "বাঁকানো কার্নিশ ও দেয়ালগাত্রের পোড়ামাটির নকশা সুলতানি স্থাপত্যের বিরল নিদর্শন ধরে রেখেছে।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "habiganj",
+        "history",
+        "shankarpasha's terracotta survival",
+        "পাঁচশ বছরের অক্ষত শংকরপাশা শাহী মসজিদ"
       ]
     }
   ],
   "events": [
     {
-      "slug": "habiganj-annual-festival",
+      "slug": "habiganj-event-1",
       "districtSlug": "habiganj",
       "name": {
-        "en": "Habiganj Baishakhi & Winter Folk Fair",
-        "bn": "হবিগঞ্জ বৈশাখী ও শীতকালীন লোকমেলা"
+        "en": "Shaistaganj Boat Regatta & Liberation Commemoration",
+        "bn": "তেলিয়াপাড়া দিবস ও হাওরের নৌকাবাইচ"
       },
       "description": {
-        "en": "Seasonal cultural fair in Habiganj featuring local artisans, pitha stalls, folk music, and riverside gatherings.",
-        "bn": "হবিগঞ্জ জেলার ঐতিহ্যবাহী হস্তশিল্প, পিঠা উৎসব ও লোকসংগীতের বার্ষিক মেলা।"
+        "en": "April 4 Liberation commemoration at Teliapara alongside monsoon boat races in Baniachong.",
+        "bn": "৪ এপ্রিল তেলিয়াপাড়া দিবস ও বর্ষায় বানিয়াচংয়ে ঐতিহ্যবাহী নৌকাবাইচ।"
       },
-      "months": [4, 11, 12],
-      "banglaCalendarNote": {
-        "en": "1st Boishakh & Agrahayan",
-        "bn": "১লা বৈশাখ ও অগ্রহায়ণ"
-      },
+      "months": [4, 8, 9],
       "location": {
-        "en": "Habiganj Sadar Town",
-        "bn": "হবিগঞ্জ সদর"
+        "en": "Teliapara & Baniachong",
+        "bn": "তেলিয়াপাড়া ও বানিয়াচং"
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["habiganj", "festival", "mela", "habiganj"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "habiganj",
+        "festival",
+        "shaistaganj boat regatta & liberation commemoration",
+        "তেলিয়াপাড়া দিবস ও হাওরের নৌকাবাইচ"
+      ]
     }
   ],
   "itineraries": [
     {
-      "slug": "habiganj-weekend-itinerary",
+      "slug": "habiganj-itinerary-1",
       "districtSlug": "habiganj",
       "title": {
-        "en": "2-Day Habiganj Explorer Plan",
-        "bn": "হবিগঞ্জ ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+        "en": "Satchari Rainforest, Teliapara & Shankarpasha Mosque Day Loop",
+        "bn": "সাতছড়ি বন, তেলিয়াপাড়া ও শংকরপাশা ১ দিনের ভ্রমণ"
       },
-      "durationDays": 2,
+      "durationDays": 1,
       "summary": {
-        "en": "A balanced two-day route from Dhaka covering Rema-Kalenga Wildlife Sanctuary & Satchari, signature local dishes, and cultural landmarks.",
-        "bn": "ঢাকা থেকে যাতায়াতসহ রেমা-কালেঙ্গা অভয়ারণ্য ও সাতছড়ি, স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+        "en": "Dawn train to Shaistaganj -> Satchari morning gibbon trail -> Teliapara 1971 site -> Shankarpasha sunset.",
+        "bn": "সকালে শায়েস্তাগঞ্জ পৌঁছে সাতছড়ি বন ভ্রমণ, তেলিয়াপাড়া স্মৃতিসৌধ ও বিকেলে শংকরপাশা শাহী মসজিদ।"
       },
       "days": [
         {
           "dayNumber": 1,
           "title": {
-            "en": "Arrival & Rema-Kalenga Wildlife Sanctuary & Satchari",
-            "bn": "আগমন ও রেমা-কালেঙ্গা অভয়ারণ্য ও সাতছড়ি"
+            "en": "Satchari Streams & Sultanate Architecture",
+            "bn": "সাতছড়ি জঙ্গল ও সুলতানি স্থাপত্য"
           },
-          "placeSlugs": ["remakalenga-wildlife-sanctuary"],
+          "placeSlugs": [
+            "satchari-national-park",
+            "teliapara-tea-1971-memorial",
+            "shankarpasha-shahi-mosque",
+            "rema-kalenga-wildlife-sanctuary"
+          ],
           "summary": {
-            "en": "Arrive from Dhaka, check into your local stay, explore Rema-Kalenga Wildlife Sanctuary & Satchari, and enjoy Chunarughat Tea-Garden Cuisine & Satkora Beef for dinner.",
-            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে রেমা-কালেঙ্গা অভয়ারণ্য ও সাতছড়ি ঘুরে দেখুন এবং রাতে চুনারুঘাটের সাতকরা মাংস ও বাগানের চা উপভোগ করুন।"
-          }
-        },
-        {
-          "dayNumber": 2,
-          "title": {
-            "en": "Shankarpasha Shahi Mosque & Bithangal Akhra & Return to Dhaka",
-            "bn": "শঙ্করপাশা শাহী মসজিদ ও বিথঙ্গল আখড়া ও ঢাকায় ফেরা"
-          },
-          "placeSlugs": ["bithangal-akhra-shankarpasha"],
-          "summary": {
-            "en": "Morning visit to Shankarpasha Shahi Mosque & Bithangal Akhra, pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
-            "bn": "সকালে শঙ্করপাশা শাহী মসজিদ ও বিথঙ্গল আখড়া ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+            "en": "Satchari Streams & Sultanate Architecture",
+            "bn": "সাতছড়ি জঙ্গল ও সুলতানি স্থাপত্য"
           }
         }
       ],
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["habiganj", "itinerary", "2 day plan", "habiganj"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "habiganj",
+        "itinerary",
+        "satchari rainforest, teliapara & shankarpasha mosque day loop",
+        "সাতছড়ি বন, তেলিয়াপাড়া ও শংকরপাশা ১ দিনের ভ্রমণ"
+      ]
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest-habiganj-1",
+      "districtSlug": "habiganj",
+      "name": {
+        "en": "Olive Garden (The Palace Luxury Resort)",
+        "bn": "অলিভ গার্ডেন (দ্য প্যালেস রিসোর্ট)"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Putijuri, Bahubal",
+        "bn": "পুটিজুরী, বাহুবল"
+      },
+      "address": {
+        "en": "The Palace Resort Hills, Bahubal, Habiganj",
+        "bn": "পুটিজুরী পাহাড়, বাহুবল"
+      },
+      "signatureDishes": [
+        {
+          "en": "Continental Buffet & Hill Grill",
+          "bn": "ইন্টারন্যাশনাল বুফে ও গ্রিল"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 1400,
+        "max": 3200
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "habiganj",
+        "olive garden (the palace luxury resort)",
+        "অলিভ গার্ডেন (দ্য প্যালেস রিসোর্ট)"
+      ]
+    },
+    {
+      "id": "rest-habiganj-2",
+      "districtSlug": "habiganj",
+      "name": {
+        "en": "Food Park Highway Dine",
+        "bn": "ফুড পার্ক হাইওয়ে রেস্টুরেন্ট"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Shaistaganj New Bridge",
+        "bn": "শায়েস্তাগঞ্জ নতুন ব্রিজ"
+      },
+      "address": {
+        "en": "Dhaka–Sylhet Highway, Shaistaganj",
+        "bn": "ঢাকা–সিলেট মহাসড়ক, শায়েস্তাগঞ্জ"
+      },
+      "signatureDishes": [
+        {
+          "en": "Haor Boal, Deshi Chicken & Khichuri",
+          "bn": "হাওর বোয়াল ও দেশি মুরগির রোস্ট"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 250,
+        "max": 580
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["habiganj", "food park highway dine", "ফুড পার্ক হাইওয়ে রেস্টুরেন্ট"]
+    },
+    {
+      "id": "rest-habiganj-3",
+      "districtSlug": "habiganj",
+      "name": {
+        "en": "Al Khalifa Restaurant",
+        "bn": "আল খলিফা রেস্তোরাঁ"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Habiganj Town",
+        "bn": "হবিগঞ্জ সদর"
+      },
+      "address": {
+        "en": "Kalibari Cross Road, Habiganj Sadar",
+        "bn": "কালীবাড়ি রোড, হবিগঞ্জ"
+      },
+      "signatureDishes": [
+        {
+          "en": "Beef Kala Bhuna & Bangla Thali",
+          "bn": "কালা ভুনা ও বাংলা ভাত-মাছ"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 200,
+        "max": 450
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["habiganj", "al khalifa restaurant", "আল খলিফা রেস্তোরাঁ"]
+    },
+    {
+      "id": "rest-habiganj-4",
+      "districtSlug": "habiganj",
+      "name": {
+        "en": "Ujan Bhati / Taj Restaurant",
+        "bn": "হোটেল তাজ অ্যান্ড রেস্টুরেন্ট"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Chunarughat Bazar",
+        "bn": "চুনারুঘাট বাজার"
+      },
+      "address": {
+        "en": "Main Bazar Road, Chunarughat",
+        "bn": "প্রধান বাজার সড়ক, চুনারুঘাট"
+      },
+      "signatureDishes": [
+        {
+          "en": "Breakfast Paratha & Spicy Duck Curry",
+          "bn": "সকালের পরোটা ও হাঁস ভুনা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 160,
+        "max": 380
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["habiganj", "ujan bhati / taj restaurant", "হোটেল তাজ অ্যান্ড রেস্টুরেন্ট"]
+    },
+    {
+      "id": "rest-habiganj-5",
+      "districtSlug": "habiganj",
+      "name": {
+        "en": "Habiganj Modhubon Sweets & Bakery",
+        "bn": "মধুবন সুইটস হবিগঞ্জ"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "Chawk Bazar",
+        "bn": "চকবাজার"
+      },
+      "address": {
+        "en": "Town Hall Road, Habiganj Sadar",
+        "bn": "টাউন হল রোড, হবিগঞ্জ"
+      },
+      "signatureDishes": [
+        {
+          "en": "Malai Curd & Chhena Sweets",
+          "bn": "মালাই দই ও ছানা সন্দেশ"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 100,
+        "max": 280
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["habiganj", "habiganj modhubon sweets & bakery", "মধুবন সুইটস হবিগঞ্জ"]
+    }
+  ],
+  "heritages": [
+    {
+      "slug": "habiganj-heritage-1",
+      "districtSlug": "habiganj",
+      "name": {
+        "en": "Teliapara 1971 Command Site & Shankarpasha Mosque",
+        "bn": "তেলিয়াপাড়া স্মৃতিসৌধ ও শংকরপাশা মসজিদ"
+      },
+      "heritageType": "archaeological",
+      "summary": {
+        "en": "1513 Sultanate terracotta mosque alongside Bangladesh Liberation War Sector organization monument.",
+        "bn": "সুলতানি মসজিদ ও ১৯৭১ সালের মুক্তিযুদ্ধের ঐতিহাসিক সেক্টর গঠন কেন্দ্র।"
+      },
+      "period": {
+        "en": "1513 & 1971 CE",
+        "bn": "১৫১৩ ও ১৯৭১"
+      },
+      "unescoFlag": false,
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "habiganj",
+        "teliapara 1971 command site & shankarpasha mosque",
+        "তেলিয়াপাড়া স্মৃতিসৌধ ও শংকরপাশা মসজিদ"
+      ]
     }
   ]
 }

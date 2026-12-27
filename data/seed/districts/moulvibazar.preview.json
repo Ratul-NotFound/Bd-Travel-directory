@@ -8,21 +8,13 @@
     "division": "sylhet",
     "tier": "preview",
     "tagline": {
-      "en": "Sreemangal's tea capital, Lawachara rainforest, Madhabkunda Falls, and agar attar",
-      "bn": "চায়ের রাজধানী শ্রীমঙ্গল, লাউয়াছড়া বন, মাধবকুণ্ড জলপ্রপাত ও আগর-আতরের ভূমি"
+      "en": "Tea Capital Sreemangal, Lawachara Hoolock gibbons, Baikka Beel & Nilkantha Seven-Layer Tea",
+      "bn": "চায়ের রাজধানী শ্রীমঙ্গল, লাউয়াছড়া বন, বাইক্কা বিল ও নীলকণ্ঠের সাত রঙের চা-র মৌলভীবাজার"
     },
     "knownFor": [
       {
-        "en": "Sreemangal tea gardens & Baikka Beel",
-        "bn": "শ্রীমঙ্গল চা বাগান ও বাইক্কা বিল"
-      },
-      {
-        "en": "Lawachara National Park",
-        "bn": "লাউয়াছড়া জাতীয় উদ্যান"
-      },
-      {
-        "en": "Madhabkunda Waterfall & Agar Attar (GI)",
-        "bn": "মাধবকুণ্ড ও আগর-আতর (জিআই)"
+        "en": "Sreemangal Tea Estates, Lawachara National Park, Madhabkunda Waterfall & Seven-Layer Tea",
+        "bn": "শ্রীমঙ্গল চা বাগান, লাউয়াছড়া জাতীয় উদ্যান, মাধবকুণ্ড জলপ্রপাত ও সাত রঙের চা"
       }
     ],
     "distanceFromDhakaKm": 205,
@@ -33,8 +25,8 @@
     "heroMedia": {
       "url": "/images/photos/moulvibazar-hero.webp",
       "alt": {
-        "en": "Editorial vector vista representing Moulvibazar district in sylhet division",
-        "bn": "সিলেট বিভাগের মৌলভীবাজার জেলার দৃশ্যপট"
+        "en": "Scenic landmark and cultural heritage of Moulvibazar District",
+        "bn": "মৌলভীবাজার জেলার ঐতিহাসিক ও প্রাকৃতিক দৃশ্যপট"
       },
       "credit": "Pallabkabir (Wikimedia Commons)",
       "license": "cc-by-sa",
@@ -44,33 +36,130 @@
     },
     "bestMonths": [10, 11, 12, 1, 2, 3],
     "nearbyDistrictSlugs": ["sylhet", "habiganj"],
-    "updatedAt": "2026-12-15",
-    "searchAliases": ["moulvibazar", "মৌলভীবাজার", "sreemangal", "lawachara", "madhabkunda", "agar"]
+    "updatedAt": "2026-12-27",
+    "searchAliases": [
+      "moulvibazar",
+      "মৌলভীবাজার",
+      "sreemangal",
+      "lawachara",
+      "madhabkunda",
+      "agar"
+    ],
+    "introStory": {
+      "en": "Blanketed in terraced British-era tea estates across Sreemangal and Kamalganj, Moulvibazar shelters endangered western Hoolock gibbons in Lawachara rainforest, winter spoonbills over Baikka Beel, Barlekha's agarwood attar craft, and towering Madhabkunda Falls.",
+      "bn": "সবুজ চা-বাগানের ঢেউখেলানো টিলা, লাউয়াছড়া রেইনফরেস্টের বিরল উল্লুক, বাইক্কা বিলের পাখি, মাধবকুণ্ড জলপ্রপাত ও বড়লেখার বিশ্বখ্যাত আগর-আতর শিল্প নিয়ে মৌলভীবাজার প্রকৃতিপ্রেমীদের স্বর্গ।"
+    },
+    "climateSummary": {
+      "en": "Coolest microclimate in eastern Bangladesh; Nov–Feb misty mornings over tea terraces; Jun–Sep waterfalls surge.",
+      "bn": "নভেম্বর–ফেব্রুয়ারিতে চা বাগানে মিষ্টি শীত ও কুয়াশা; বর্ষায় হামহাম ও মাধবকুণ্ড ঝরনা থাকে প্রবল।"
+    },
+    "upazilas": [
+      {
+        "en": "Sreemangal",
+        "bn": "Sreemangal"
+      },
+      {
+        "en": "Kamalganj",
+        "bn": "Kamalganj"
+      },
+      {
+        "en": "Moulvibazar Sadar",
+        "bn": "Moulvibazar Sadar"
+      },
+      {
+        "en": "Barlekha",
+        "bn": "Barlekha"
+      },
+      {
+        "en": "Kulaura",
+        "bn": "Kulaura"
+      },
+      {
+        "en": "Rajnagar",
+        "bn": "Rajnagar"
+      },
+      {
+        "en": "Juri",
+        "bn": "Juri"
+      }
+    ],
+    "localTransportGuide": {
+      "en": "Most trains stop directly at Sreemangal Railway Station. Hire an open-jeep or CNG outside Station Road for BDT 1,500–2,500/day covering Lawachara, Madhabpur Lake, BTRI, and Nilkantha Cabin. Madhabkunda lies 1.5 hr northeast via Kulaura/Barlekha.",
+      "bn": "শ্রীমঙ্গল স্টেশন থেকে সারাদিনের জিপ বা সিএনজি (১,৫০০–২,৫০০ টাকা) নিয়ে লাউয়াছড়া, মাধবপুর লেক ও নীলকণ্ঠ চা কেবিন ঘোরা যায়; মাধবকুণ্ড বড়লেখায় দেড় ঘণ্টার পথ।"
+    },
+    "dailyBudgetBdt": {
+      "budget": {
+        "min": 1120,
+        "max": 1600
+      },
+      "mid": {
+        "min": 3200,
+        "max": 5200
+      },
+      "luxury": {
+        "min": 11900,
+        "max": 22400
+      }
+    },
+    "emergencyContacts": {
+      "touristPolice": "01320-161999 / 999",
+      "districtHospital": "Moulvibazar 250 Bed Hospital (0861-52242)",
+      "fireService": "16163 / 999"
+    },
+    "foreignVisitorInfo": {
+      "permitRequired": false,
+      "atmAndCashNote": {
+        "en": "ATMs operate in Moulvibazar Sadar; carry BDT cash for local rickshaws, boats, and village eateries.",
+        "bn": "মৌলভীবাজার সদরে এটিএম সুবিধা রয়েছে; স্থানীয় রিকশা, নৌকা ও বাজারের জন্য নগদ টাকা রাখুন।"
+      },
+      "networkCoverage": {
+        "en": "Reliable 4G mobile coverage across Moulvibazar Sadar and main tourist highways.",
+        "bn": "মৌলভীবাজার সদর ও প্রধান সড়কে ভালো ৪জি নেটওয়ার্ক পাওয়া যায়।"
+      },
+      "etiquetteAndSafety": {
+        "en": "Foreign passport holders pay BDT 500–600 entry at Lawachara National Park; Grand Sultan Resort (5-star) provides airport pickups from Sylhet ZYL.",
+        "bn": "লাউয়াছড়া উদ্যানে বিদেশি পর্যটকদের ৫০০–৬০০ টাকা ফি প্রযোজ্য; গ্র্যান্ড সুলতান রিসোর্ট থেকে এয়ারপোর্ট ট্রান্সফার সুবিধা আছে।"
+      },
+      "touristPoliceContact": "01320-161999 / 999"
+    },
+    "directoryTags": ["nature", "hill", "food", "craft", "day-trip"]
   },
   "places": [
     {
       "slug": "lawachara-national-park",
       "districtSlug": "moulvibazar",
       "name": {
-        "en": "Lawachara National Park",
+        "en": "Lawachara National Park (Rainforest Trails)",
         "bn": "লাউয়াছড়া জাতীয় উদ্যান"
       },
       "category": "nature",
       "coordinates": {
-        "lat": 24.4829,
-        "lng": 91.7774
+        "lat": 24.3274,
+        "lng": 91.7878
+      },
+      "upazila": {
+        "en": "Kamalganj",
+        "bn": "Kamalganj"
+      },
+      "howToReachFromSadar": {
+        "en": "15 min east of Sreemangal Station along Bhanugach–Kamalganj road (CNG BDT 100).",
+        "bn": "শ্রীমঙ্গল শহর থেকে ভানুগাছ রোড হয়ে সিএনজিতে মাত্র ১৫ মিনিট (১০০ টাকা)।"
+      },
+      "recommendedDurationMin": {
+        "min": 120,
+        "max": 200
       },
       "story": {
-        "en": "A lush semi-evergreen rainforest outside Sreemangal famous for endangered western hoolock gibbons, towering chapalish trees, and misty forest railway tracks.",
-        "bn": "শ্রীমঙ্গলের অদূরে অবস্থিত চিরহরিৎ এই বনাঞ্চল বিরল উল্লুক (হুলক গিবন), উঁচু চাপালিশ গাছ ও বনের ভেতর দিয়ে যাওয়া রেললাইনের জন্য বিখ্যাত।"
-      },
-      "openingHours": {
-        "en": "06:30–17:30 daily",
-        "bn": "প্রতিদিন সকাল ৬:৩০–বিকাল ৫:৩০"
+        "en": "1,250-hectare semi-evergreen rainforest traversed by a single rail line and shaded 1h/3h trails sheltering western Hoolock gibbons and Khasia panjums.",
+        "bn": "১,২৫০ হেক্টর চিরহরিৎ রেইনফরেস্ট; বিরল উল্লুক, অরণ্য ভেদ করে যাওয়া রেলপথ ও খাসিয়া পল্লী ভ্রমণের জন্য বিখ্যাত।"
       },
       "entryFeeBdt": {
-        "min": 50,
-        "max": 1000
+        "min": 58,
+        "max": 575
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
       "bestMonths": [10, 11, 12, 1, 2, 3],
       "unescoFlag": false,
@@ -78,8 +167,8 @@
         {
           "url": "/images/photos/lawachara-national-park.webp",
           "alt": {
-            "en": "Lush green canopy trail in Lawachara National Park",
-            "bn": "লাউয়াছড়া জাতীয় উদ্যানের সবুজ অরণ্য"
+            "en": "Lawachara National Park (Rainforest Trails)",
+            "bn": "লাউয়াছড়া জাতীয় উদ্যান"
           },
           "credit": "The original uploader was Cpeloquin at English Wikipedia . (Wikimedia Commons)",
           "license": "cc-by",
@@ -88,11 +177,11 @@
           "height": 720
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "moulvibazar",
         "lawachara national park",
-        "lawachara national park",
+        "lawachara national park (rainforest trails)",
         "লাউয়াছড়া জাতীয় উদ্যান"
       ]
     },
@@ -100,25 +189,97 @@
       "slug": "madhabkunda-waterfall",
       "districtSlug": "moulvibazar",
       "name": {
-        "en": "Madhabkunda Waterfall",
-        "bn": "মাধবকুণ্ড জলপ্রপাত"
+        "en": "Madhabkunda Eco Park & 200-ft Waterfall",
+        "bn": "মাধবকুণ্ড জলপ্রপাত ও ইকোপার্ক"
       },
       "category": "nature",
       "coordinates": {
-        "lat": 24.4979,
-        "lng": 91.7924
+        "lat": 24.6392,
+        "lng": 92.2225
+      },
+      "upazila": {
+        "en": "Barlekha",
+        "bn": "Barlekha"
+      },
+      "howToReachFromSadar": {
+        "en": "1.5 hr bus/car via Kulaura to Kathaltali Bazar -> 15 min CNG up to Madhabkunda Eco Gate.",
+        "bn": "কুলাউড়া বা বড়লেখার কাঁঠালতলী বাজার থেকে সিএনজিতে ১৫ মিনিটে মাধবকুণ্ড।"
+      },
+      "recommendedDurationMin": {
+        "min": 120,
+        "max": 180
       },
       "story": {
-        "en": "Bangladesh's tallest perennial waterfall drops roughly 61 meters down basalt cliffs framed by orange orchards, betel vines, and Patharia hills.",
-        "bn": "পাথারিয়া পাহাড়ের খাড়া পাথুরে দেয়াল বেয়ে প্রায় ২০০ ফুট ওপর থেকে নেমে আসা বাংলাদেশের বৃহত্তম প্রাকৃতিক জলপ্রপাত।"
+        "en": "Bangladesh's highest easily accessible perennial waterfall plunging nearly 200 ft down black basalt Patharia cliffs.",
+        "bn": "পাথারিয়া পাহাড়ের ২০০ ফুট উঁচু পাথুরে ধাপ বেয়ে আছড়ে পড়া দেশের অন্যতম সুউচ্চ প্রাকৃতিক জলপ্রপাত।"
+      },
+      "entryFeeBdt": {
+        "min": 30,
+        "max": 30
       },
       "openingHours": {
-        "en": "08:00–17:00 daily",
-        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:০০"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/madhabkunda-waterfall.webp",
+          "alt": {
+            "en": "Madhabkunda Eco Park & 200-ft Waterfall",
+            "bn": "মাধবকুণ্ড জলপ্রপাত ও ইকোপার্ক"
+          },
+          "credit": "Nhasive (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Madhabkunda_waterfall_(22).JPG",
+          "width": 1080,
+          "height": 1620
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "moulvibazar",
+        "madhabkunda waterfall",
+        "madhabkunda eco park & 200-ft waterfall",
+        "মাধবকুণ্ড জলপ্রপাত ও ইকোপার্ক"
+      ]
+    },
+    {
+      "slug": "madhabpur-lake-sreemangal",
+      "districtSlug": "moulvibazar",
+      "name": {
+        "en": "Madhabpur Lake & NTR Tea Valley",
+        "bn": "মাধবপুর লেক ও চা-বাগান"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 24.2885,
+        "lng": 91.8722
+      },
+      "upazila": {
+        "en": "Kamalganj",
+        "bn": "Kamalganj"
+      },
+      "howToReachFromSadar": {
+        "en": "25 min south through Bhanugach Bazar past rolling National Tea Company estates.",
+        "bn": "ভানুগাছ বাজার পেরিয়ে চা-বাগানের ভেতর দিয়ে ২৫ মিনিটের পথ।"
+      },
+      "recommendedDurationMin": {
+        "min": 90,
+        "max": 150
+      },
+      "story": {
+        "en": "3 km sapphire lotus lake snaking between manicured emerald tea hills dotted with blue water lilies and hilltop walkways.",
+        "bn": "সবুজ চা টিলার কোলে নীলপদ্ম শোভিত ৩ কিমি দীর্ঘ সর্পিল প্রাকৃতিক লেক ও পাহাড়ি হাঁটাপথ।"
       },
       "entryFeeBdt": {
         "min": 20,
-        "max": 200
+        "max": 20
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
       "bestMonths": [10, 11, 12, 1, 2, 3],
       "unescoFlag": false,
@@ -126,22 +287,134 @@
         {
           "url": "/images/photos/moulvibazar-hero.webp",
           "alt": {
-            "en": "Madhabkunda Waterfall cascading down lush cliffs",
-            "bn": "সবুজ পাহাড় বেয়ে নামা মাধবকুণ্ড জলপ্রপাত"
+            "en": "Madhabpur Lake & NTR Tea Valley",
+            "bn": "মাধবপুর লেক ও চা-বাগান"
           },
-          "credit": "Pallabkabir (Wikimedia Commons)",
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Life_around_jungle.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "moulvibazar",
+        "madhabpur lake sreemangal",
+        "madhabpur lake & ntr tea valley",
+        "মাধবপুর লেক ও চা-বাগান"
+      ]
+    },
+    {
+      "slug": "baikkabeel-wetland-sanctuary",
+      "districtSlug": "moulvibazar",
+      "name": {
+        "en": "Baikka Beel Bird & Lily Sanctuary",
+        "bn": "বাইক্কা বিল পাখি ও পদ্ম অভয়ারণ্য"
+      },
+      "category": "haor",
+      "coordinates": {
+        "lat": 24.3512,
+        "lng": 91.7012
+      },
+      "upazila": {
+        "en": "Sreemangal (Hail Haor)",
+        "bn": "Sreemangal (Hail Haor)"
+      },
+      "howToReachFromSadar": {
+        "en": "35 min CNG northwest from Sreemangal via Baruna–Hail Haor embankment road.",
+        "bn": "শ্রীমঙ্গল থেকে বরুণা হয়ে হাইল হাওরের বাঁধে সিএনজিতে ৩৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 90,
+        "max": 150
+      },
+      "story": {
+        "en": "425-hectare Hail Haor sanctuary topped with dual birdwatching towers overlooking thousands of winter migratory waterfowl and blooming pink lotuses.",
+        "bn": "হাইল হাওরের ৪২৫ হেক্টর সংরক্ষিত জলাভূমি; শীতে পরিযায়ী পাখি, পদ্মফুল ও ওয়াচটাওয়ার থেকে সূর্যাস্ত দেখা যায়।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/tanguar-haor.webp",
+          "alt": {
+            "en": "Baikka Beel Bird & Lily Sanctuary",
+            "bn": "বাইক্কা বিল পাখি ও পদ্ম অভয়ারণ্য"
+          },
+          "credit": "wall-e71 (Wikimedia Commons)",
+          "license": "cc-by",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boat_in_Tanguar_haor.jpg",
           "width": 1280,
           "height": 720
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "moulvibazar",
-        "madhabkunda waterfall",
-        "madhabkunda waterfall",
-        "মাধবকুণ্ড জলপ্রপাত"
+        "baikkabeel wetland sanctuary",
+        "baikka beel bird & lily sanctuary",
+        "বাইক্কা বিল পাখি ও পদ্ম অভয়ারণ্য"
+      ]
+    },
+    {
+      "slug": "hum-hum-waterfall-and-btea",
+      "districtSlug": "moulvibazar",
+      "name": {
+        "en": "Hum Hum Waterfall Trail & Tea Research Garden",
+        "bn": "হামহাম জলপ্রপাত ট্রেইল ও চা গবেষণা ইনস্টিটিউট"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 24.2125,
+        "lng": 91.9182
+      },
+      "upazila": {
+        "en": "Kamalganj / Sreemangal",
+        "bn": "Kamalganj / Sreemangal"
+      },
+      "howToReachFromSadar": {
+        "en": "BTRI Tea Garden lies 5 min from Town; Hum Hum requires jeep to Kolabonpara (1 hr) + 2.5 hr guided bamboo jungle trek.",
+        "bn": "বিটিআরআই চা-বাগান শহরের পাশেই; হামহামে কলাবন পাড়া পর্যন্ত জিপে গিয়ে ২.৫ ঘণ্টার ঝিরিপথ ট্রেক।"
+      },
+      "recommendedDurationMin": {
+        "min": 150,
+        "max": 420
+      },
+      "story": {
+        "en": "From manicured Bangladesh Tea Research Institute tea alleys and Red Shield Boddhobhumi to wild 150-ft Hum Hum cascading inside Razkandi Reserve.",
+        "bn": "বিটিআরআই চা বাগানের ছায়াবীথি ও রাজকান্দি বনের গহীনে ১৫০ ফুট উঁচু অ্যাডভেঞ্চারাস হামহাম জলপ্রপাত।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/madhabkunda-waterfall.webp",
+          "alt": {
+            "en": "Hum Hum Waterfall Trail & Tea Research Garden",
+            "bn": "হামহাম জলপ্রপাত ট্রেইল ও চা গবেষণা ইনস্টিটিউট"
+          },
+          "credit": "Nhasive (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Madhabkunda_waterfall_(22).JPG",
+          "width": 1080,
+          "height": 1620
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "moulvibazar",
+        "hum hum waterfall and btea",
+        "hum hum waterfall trail & tea research garden",
+        "হামহাম জলপ্রপাত ট্রেইল ও চা গবেষণা ইনস্টিটিউট"
       ]
     }
   ],
@@ -150,94 +423,141 @@
       "slug": "sreemangal-seven-layer-tea",
       "districtSlug": "moulvibazar",
       "name": {
-        "en": "Sreemangal Seven-Layer Tea & Tea-Garden Pineapple",
-        "bn": "শ্রীমঙ্গলের সাত রঙের চা ও আনারস"
+        "en": "Nilkantha Seven-Layer Tea (Saat Rong Cha)",
+        "bn": "নীলকণ্ঠের সাত রঙের চা (শ্রীমঙ্গল)"
       },
       "description": {
-        "en": "Sreemangal's iconic layered tea brewed with green tea, black tea, ginger, and condensed milk alongside honey-sweet hillside pineapples.",
-        "bn": "শ্রীমঙ্গলের বিখ্যাত সাত স্তরের চা এবং টিলায় উৎপাদিত রসালো জলডুগি আনারস।"
+        "en": "Ramesh Ram Gour's famous multi-density stacked glass blending green tea, clove, ginger, lemon, black tea, and condensed cream without mixing.",
+        "bn": "রমেশ রাম গৌড় উদ্ভাবিত একই গ্লাসে সাত স্তরের আলাদা স্বাদ ও রঙের বিশ্বখ্যাত চা।"
       },
       "priceRangeBdt": {
-        "min": 70,
-        "max": 140
+        "min": 80,
+        "max": 120
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Nilkantha Tea Cabin",
-            "bn": "নীলকণ্ঠ টি কেবিন"
+            "en": "Nilkantha Tea Cabin (Ramnagar / 14 BGB)",
+            "bn": "নীলকণ্ঠ টি কেবিন (রামনগর / ১৪ বিজিবি)"
           },
           "area": {
-            "en": "Kalighat Road & Ramnagar, Sreemangal",
-            "bn": "কালীঘাট রোড ও রামনগর, শ্রীমঙ্গল"
+            "en": "Sreemangal",
+            "bn": "শ্রীমঙ্গল"
           }
         }
       ],
       "media": {
         "url": "/images/photos/seven-layer-tea.webp",
         "alt": {
-          "en": "Layered seven-color tea in Sreemangal",
-          "bn": "শ্রীমঙ্গলের সাত রঙের চা"
+          "en": "Nilkantha Seven-Layer Tea (Saat Rong Cha)",
+          "bn": "নীলকণ্ঠের সাত রঙের চা (শ্রীমঙ্গল)"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "moulvibazar",
         "sreemangal seven layer tea",
-        "sreemangal seven-layer tea & tea-garden pineapple",
-        "শ্রীমঙ্গলের সাত রঙের চা ও আনারস"
+        "nilkantha seven-layer tea (saat rong cha)",
+        "নীলকণ্ঠের সাত রঙের চা (শ্রীমঙ্গল)"
       ]
     },
     {
-      "slug": "moulvibazar-satkora-bhuna",
+      "slug": "sreemangal-pineapple-lemon-satkora",
       "districtSlug": "moulvibazar",
       "name": {
-        "en": "Manipuri Thali & Citrus Beef Bhuna",
-        "bn": "মণিপুরি থালি ও সাতকরা গরুর ভুনা"
+        "en": "Sreemangal Joldubi Pineapple & Zara Lemon Platter",
+        "bn": "শ্রীমঙ্গলের জলডুবি আনারস ও জারা লেবু"
       },
       "description": {
-        "en": "Home-style Manipuri rice platters paired with aromatic Sylheti satkora citrus beef curry.",
-        "bn": "ভানুগাছের মণিপুরি ভাতের থালি ও সুগন্ধি সাতকরা দিয়ে রান্না করা গরুর মাংস ভুনা।"
+        "en": "Honey-sweet hillside pineapples dusted with salt and bird's eye chilli alongside thick aromatic Zara lemon wedges.",
+        "bn": "কাসুন্দি-মরিচে মেখে খাওয়া পাহাড়ি রসালো জলডুবি আনারস ও সুগন্ধি জারা লেবু।"
       },
       "priceRangeBdt": {
-        "min": 200,
-        "max": 420
+        "min": 60,
+        "max": 180
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Panshi / Kutumbari Sreemangal",
-            "bn": "পানসী / কুটুমবাড়ি, শ্রীমঙ্গল"
+            "en": "Kutum Bari / Grand Sultan Gate Stalls",
+            "bn": "কুটুমবাড়ি ও গ্র্যান্ড সুলতান রোড"
           },
           "area": {
-            "en": "Station Road, Sreemangal",
-            "bn": "স্টেশন রোড, শ্রীমঙ্গল"
+            "en": "Radhanagar",
+            "bn": "রাধানগর"
           }
         }
       ],
       "media": {
-        "url": "/images/photos/satkora-beef.webp",
+        "url": "/images/photos/seven-layer-tea.webp",
         "alt": {
-          "en": "Aromatic Sylheti satkora beef bhuna",
-          "bn": "সুগন্ধি সাতকরা গরুর ভুনা"
+          "en": "Sreemangal Joldubi Pineapple & Zara Lemon Platter",
+          "bn": "শ্রীমঙ্গলের জলডুবি আনারস ও জারা লেবু"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "moulvibazar",
-        "moulvibazar satkora bhuna",
-        "manipuri thali & citrus beef bhuna",
-        "মণিপুরি থালি ও সাতকরা গরুর ভুনা"
+        "sreemangal pineapple lemon satkora",
+        "sreemangal joldubi pineapple & zara lemon platter",
+        "শ্রীমঙ্গলের জলডুবি আনারস ও জারা লেবু"
+      ]
+    },
+    {
+      "slug": "kamalganj-duck-bashkorol",
+      "districtSlug": "moulvibazar",
+      "name": {
+        "en": "Manipuri-Style Duck Curry & Baikka Beel Koi",
+        "bn": "মণিপুরী হাঁস ভুনা ও বাইক্কা বিলের কই-পাবদা"
+      },
+      "description": {
+        "en": "Winter clay-pot duck curry paired with Manipuri roasted herbs and fresh Hail Haor climbing perch.",
+        "bn": "শীতের হাঁস ভুনা, মণিপুরী ভর্তা ও হাইল হাওরের তাজা কই-পাবদা মাছ।"
+      },
+      "priceRangeBdt": {
+        "min": 240,
+        "max": 520
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Kutum Bari & Panshi Sreemangal",
+            "bn": "কুটুমবাড়ি ও পানশী শ্রীমঙ্গল"
+          },
+          "area": {
+            "en": "College Road",
+            "bn": "কলেজ রোড"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/barind-duck-curry.webp",
+        "alt": {
+          "en": "Manipuri-Style Duck Curry & Baikka Beel Koi",
+          "bn": "মণিপুরী হাঁস ভুনা ও বাইক্কা বিলের কই-পাবদা"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "moulvibazar",
+        "kamalganj duck bashkorol",
+        "manipuri-style duck curry & baikka beel koi",
+        "মণিপুরী হাঁস ভুনা ও বাইক্কা বিলের কই-পাবদা"
       ]
     }
   ],
@@ -284,283 +604,642 @@
   ],
   "routes": [
     {
-      "id": "dhaka-moulvibazar-train",
+      "id": "dhaka-moulvibazar-train-1",
       "districtSlug": "moulvibazar",
       "origin": "dhaka",
       "summaryMode": "train",
       "easiestBadge": true,
-      "totalDistanceKm": 205,
+      "totalDistanceKm": 195,
       "totalDurationMin": {
-        "min": 230,
-        "max": 311
+        "min": 260,
+        "max": 299
       },
       "totalFareBdt": {
         "min": 275,
-        "max": 950
+        "max": 1050
       },
-      "tips": {
-        "en": "Book train tickets 5–7 days early for winter weekends.",
-        "bn": "শীতের ছুটিতে ৫–৭ দিন আগে ট্রেনের টিকিট কাটুন।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Shovon Chair",
+            "bn": "শোভন চেয়ার"
+          },
+          "fareBdt": {
+            "min": 275,
+            "max": 275
+          }
+        },
+        {
+          "className": {
+            "en": "Snigdha (AC Chair)",
+            "bn": "স্নিগ্ধা (এসি চেয়ার)"
+          },
+          "fareBdt": {
+            "min": 529,
+            "max": 529
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Parabat (06:30), Jayontika (11:15), Kalni (14:55), Upaban (22:00) stopping right at Sreemangal",
+        "bn": "কমলাপুর থেকে পারাবত, জয়ন্তিকা, কালনী ও উপবন সরাসরি শ্রীমঙ্গল থামে"
       },
+      "localLastMile": {
+        "en": "Sreemangal Station exits directly into Tea Capital town; CNG & open jeeps wait outside gate",
+        "bn": "শ্রীমঙ্গল স্টেশন থেকেই চা-বাগান ও রিসোর্টগুলোর সিএনজি/জিপ ছাড়ে"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "train",
           "fromHub": {
-            "en": "Kamalapur Railway Station, Dhaka",
-            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+            "en": "Dhaka Kamalapur",
+            "bn": "ঢাকা কমলাপুর"
           },
           "toHub": {
-            "en": "Moulvibazar Transit",
-            "bn": "মৌলভীবাজার ট্রানজিট"
+            "en": "Sreemangal Station",
+            "bn": "শ্রীমঙ্গল স্টেশন"
           },
-          "operators": [],
+          "operators": ["Parabat Express", "Jayontika Express", "Kalni Express", "Upaban Express"],
           "durationMin": {
-            "min": 217,
-            "max": 293
+            "min": 260,
+            "max": 299
           },
           "fareBdt": {
             "min": 275,
-            "max": 950
-          },
-          "note": {
-            "en": "Board Parabat, Jayantika, Upaban, or Kalni Express from Dhaka Kamalapur directly to Sreemangal or Kulaura.",
-            "bn": "কমলাপুর থেকে পারাবত, জয়ন্তিকা, উপবন বা কালনী এক্সপ্রেস ট্রেনে সরাসরি শ্রীমঙ্গল বা কুলাউড়া নামুন।"
-          }
-        },
-        {
-          "mode": "bus",
-          "fromHub": {
-            "en": "Moulvibazar Hub",
-            "bn": "মৌলভীবাজার সদর"
-          },
-          "toHub": {
-            "en": "Moulvibazar Sites",
-            "bn": "মৌলভীবাজার দর্শনীয় স্থান"
-          },
-          "operators": [],
-          "durationMin": {
-            "min": 13,
-            "max": 17
-          },
-          "fareBdt": {
-            "min": 150,
-            "max": 300
-          },
-          "note": {
-            "en": "Take a CNG auto-rickshaw from Sreemangal station to Lawachara (15 min) or tea estates.",
-            "bn": "শ্রীমঙ্গল স্টেশন থেকে সিএনজিতে ১৫ মিনিটে লাউয়াছড়া বা চা বাগানে যান।"
+            "max": 1050
           }
         }
       ],
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["moulvibazar", "dhaka", "train", "dhaka to moulvibazar"]
     },
     {
-      "id": "dhaka-moulvibazar-bus-alt",
+      "id": "dhaka-moulvibazar-bus-2",
       "districtSlug": "moulvibazar",
       "origin": "dhaka",
       "summaryMode": "bus",
       "easiestBadge": false,
-      "totalDistanceKm": 205,
+      "totalDistanceKm": 198,
       "totalDurationMin": {
-        "min": 246,
-        "max": 328
+        "min": 270,
+        "max": 311
       },
       "totalFareBdt": {
-        "min": 451,
-        "max": 861
+        "min": 550,
+        "max": 1100
       },
-      "tips": {
-        "en": "Frequent AC and non-AC coaches depart Gabtoli, Mohakhali, or Sayedabad for Moulvibazar throughout the day.",
-        "bn": "ঢাকার গাবতলী, মহাখালী বা সায়েদাবাদ থেকে সারা দিন মৌলভীবাজার-গামী এসি ও নন-এসি বাস পাওয়া যায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Non-AC Chair (Hanif / Ena / Shyamoli)",
+            "bn": "নন-এসি কোচ"
+          },
+          "fareBdt": {
+            "min": 550,
+            "max": 550
+          }
+        },
+        {
+          "className": {
+            "en": "AC Coach (Ena / Hanif)",
+            "bn": "এসি কোচ"
+          },
+          "fareBdt": {
+            "min": 1050,
+            "max": 1050
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "06:00–23:30 every 30 min from Sayedabad & Fakirapul directly to Sreemangal & Moulvibazar",
+        "bn": "সায়দাবাদ ও ফকিরাপুল থেকে প্রতি ৩০ মিনিটে সরাসরি শ্রীমঙ্গল-মৌলভীবাজার"
       },
+      "localLastMile": {
+        "en": "Drop at Cha-Kanya Chowmuhani (Sreemangal) -> auto BDT 50–150 to Radhanagar eco cottages",
+        "bn": "চাকন্যা চত্বর বা শ্রীমঙ্গল বাসস্ট্যান্ড থেকে রাধানগর রিসোর্ট ১০ মিনিট"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "bus",
           "fromHub": {
-            "en": "Gabtoli / Sayedabad / Mohakhali Terminal, Dhaka",
-            "bn": "গাবতলী / সায়েদাবাদ / মহাখালী টার্মিনাল, ঢাকা"
+            "en": "Dhaka (Sayedabad/Fakirapul)",
+            "bn": "ঢাকা (সায়দাবাদ)"
           },
           "toHub": {
-            "en": "Moulvibazar Bus Stand",
-            "bn": "মৌলভীবাজার বাস স্ট্যান্ড"
+            "en": "Moulvibazar / Sreemangal",
+            "bn": "মৌলভীবাজার / শ্রীমঙ্গল"
           },
-          "operators": [],
+          "operators": [
+            "Ena Transport",
+            "Hanif Enterprise",
+            "Shyamoli Paribahan",
+            "Sylhet Express"
+          ],
           "durationMin": {
-            "min": 246,
-            "max": 328
+            "min": 270,
+            "max": 311
           },
           "fareBdt": {
-            "min": 451,
-            "max": 861
-          },
-          "note": {
-            "en": "Direct highway coach option with flexible departure times.",
-            "bn": "সরাসরি মহাসড়ক বাস রুট; সুবিধাজনক সময়ে ছাড়ে।"
+            "min": 550,
+            "max": 1100
           }
         }
       ],
-      "lastVerified": "2026-12-26",
-      "updatedAt": "2026-12-26",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["moulvibazar", "dhaka", "bus", "dhaka to moulvibazar"]
     }
   ],
   "stays": [
     {
-      "id": "stay-moulvibazar-tea-resort",
+      "id": "stay-moulvibazar-1",
+      "districtSlug": "moulvibazar",
       "name": {
-        "en": "Grand Sultan Tea Resort / Balishira Eco Cottages",
-        "bn": "গ্র্যান্ড সুলতান টি রিসোর্ট / বালিশিরা ইকো কটেজ"
+        "en": "Grand Sultan Tea Resort & Golf",
+        "bn": "গ্র্যান্ড সুলতান টি রিসোর্ট অ্যান্ড গলফ"
       },
-      "tier": "eco-resort",
+      "tier": "luxury",
       "area": {
         "en": "Radhanagar, Sreemangal",
         "bn": "রাধানগর, শ্রীমঙ্গল"
       },
-      "priceBandBdt": {
-        "min": 3500,
-        "max": 18000
+      "address": {
+        "en": "Radhanagar, Sreemangal, Moulvibazar",
+        "bn": "রাধানগর, শ্রীমঙ্গল, মৌলভীবাজার"
       },
-      "districtSlug": "moulvibazar",
+      "amenities": ["ac", "wifi", "pool", "golf", "spa"],
+      "priceBandBdt": {
+        "min": 16000,
+        "max": 38000
+      },
       "isSponsored": false,
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["moulvibazar", "grand sultan tea resort / balishira eco cottages"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "moulvibazar",
+        "grand sultan tea resort & golf",
+        "গ্র্যান্ড সুলতান টি রিসোর্ট অ্যান্ড গলফ"
+      ]
     },
     {
-      "id": "stay-moulvibazar-budget",
+      "id": "stay-moulvibazar-2",
+      "districtSlug": "moulvibazar",
       "name": {
-        "en": "Tea Heaven / Nishorgo Eco Cottage",
-        "bn": "টি হেভেন / নিসর্গ ইকো কটেজ"
+        "en": "Dusai Resort & Spa",
+        "bn": "দুসাই রিসোর্ট অ্যান্ড স্পা"
+      },
+      "tier": "luxury",
+      "area": {
+        "en": "Giasnagar, Sadar",
+        "bn": "গিয়াসনগর"
+      },
+      "address": {
+        "en": "Niteshwar, Giasnagar, Moulvibazar",
+        "bn": "নিতিশ্বর, গিয়াসনগর, মৌলভীবাজার"
+      },
+      "amenities": ["ac", "wifi", "pool", "spa", "hilltop-villa"],
+      "priceBandBdt": {
+        "min": 13000,
+        "max": 30000
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["moulvibazar", "dusai resort & spa", "দুসাই রিসোর্ট অ্যান্ড স্পা"]
+    },
+    {
+      "id": "stay-moulvibazar-3",
+      "districtSlug": "moulvibazar",
+      "name": {
+        "en": "Balishira Resort & Tea Haven",
+        "bn": "বালিশিরা রিসোর্ট"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Radhanagar",
+        "bn": "রাধানগর"
+      },
+      "address": {
+        "en": "Radhanagar Hill Valley, Sreemangal",
+        "bn": "রাধানগর, শ্রীমঙ্গল"
+      },
+      "amenities": ["ac", "wifi", "garden", "pool"],
+      "priceBandBdt": {
+        "min": 4500,
+        "max": 9500
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["moulvibazar", "balishira resort & tea haven", "বালিশিরা রিসোর্ট"]
+    },
+    {
+      "id": "stay-moulvibazar-4",
+      "districtSlug": "moulvibazar",
+      "name": {
+        "en": "Sreemangal Tea Resort & BPC Cottages",
+        "bn": "টি রিসোর্ট ও হোটেল প্যারাডাইস"
       },
       "tier": "budget",
       "area": {
-        "en": "Sreemangal Town & Radhanagar",
-        "bn": "শ্রীমঙ্গল শহর ও রাধানগর"
+        "en": "BTRI / Station Rd",
+        "bn": "বিটিআরআই / স্টেশন রোড"
       },
+      "address": {
+        "en": "Bhanugach / Station Rd, Sreemangal",
+        "bn": "ভানুগাছ ও স্টেশন রোড, শ্রীমঙ্গল"
+      },
+      "amenities": ["ac", "wifi", "parking"],
       "priceBandBdt": {
         "min": 1500,
-        "max": 3500
+        "max": 3800
       },
-      "districtSlug": "moulvibazar",
       "isSponsored": false,
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["moulvibazar", "tea heaven / nishorgo eco cottage"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "moulvibazar",
+        "sreemangal tea resort & bpc cottages",
+        "টি রিসোর্ট ও হোটেল প্যারাডাইস"
+      ]
     }
   ],
   "traditions": [
     {
-      "slug": "moulvibazar-living-tradition",
+      "slug": "moulvibazar-tradition-1",
       "districtSlug": "moulvibazar",
       "name": {
-        "en": "Tea Estate Harvest & Manipuri Weaving",
-        "bn": "চা বাগান ঐতিহ্য ও মণিপুরি তাঁত"
+        "en": "Barlekha Sujanagar Agarwood & Attar Craft",
+        "bn": "বড়লেখার সুজানগর আগর-আতর শিল্প"
       },
       "description": {
-        "en": "Moulvibazar's rolling tea gardens employ generations of tea pluckers alongside Kamalganj's Manipuri weavers who craft colorful striped textiles.",
-        "bn": "মৌলভীবাজারের চা বাগানের জীবনধারা এবং কমলগঞ্জের মণিপুরি নারীদের ঐতিহ্যবাহী তাঁতশিল্প এ জেলার প্রধান সাংস্কৃতিক পরিচয়।"
+        "en": "400-year-old artisan distillation in Barlekha extracting rare agar oil from resinous Aquilaria timber prized across Middle Eastern perfumery.",
+        "bn": "চারশো বছরের ঐতিহ্যবাহী সুজানগর আগর গাছ থেকে খাঁটি আতর নিষ্কাশন ও রপ্তানি শিল্প।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "moulvibazar",
-        "tea estate harvest & manipuri weaving",
-        "চা বাগান ঐতিহ্য ও মণিপুরি তাঁত"
+        "barlekha sujanagar agarwood & attar craft",
+        "বড়লেখার সুজানগর আগর-আতর শিল্প"
+      ]
+    },
+    {
+      "slug": "moulvibazar-tradition-2",
+      "districtSlug": "moulvibazar",
+      "name": {
+        "en": "Manipuri Raas Lila & Handloom Craft",
+        "bn": "কমলগঞ্জের মণিপুরী রাসলীলা ও তাঁতশিল্প"
+      },
+      "description": {
+        "en": "Vibrant handwoven Manipuri scarves (innaphi) and classical Raas পূর্ণিমা dance staged yearly at Madhabpur Jora Mandap.",
+        "bn": "কমলগঞ্জে ঐতিহ্যবাহী মণিপুরী তাঁতশিল্প ও কার্তিক পূর্ণিমায় জাঁকজমকপূর্ণ মহারাসলীলা উৎসব।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "moulvibazar",
+        "manipuri raas lila & handloom craft",
+        "কমলগঞ্জের মণিপুরী রাসলীলা ও তাঁতশিল্প"
       ]
     }
   ],
   "stories": [
     {
-      "slug": "moulvibazar-short-history",
+      "slug": "moulvibazar-story-1",
       "districtSlug": "moulvibazar",
       "title": {
-        "en": "Tea Capital of Bengal",
-        "bn": "বাংলার চা রাজধানী মৌলভীবাজারের কথা"
+        "en": "Morning Gibbons in Lawachara Canopy",
+        "bn": "লাউয়াছড়ার ভোরবেলা ও বিরল উল্লুকের ডাক"
       },
       "summary": {
-        "en": "How 19th-century hill estates turned Sreemangal and Kamalganj into Bangladesh's tea heartland.",
-        "bn": "উনবিংশ শতাব্দীর পাহাড়ি চা বাগান কীভাবে মৌলভীবাজারকে দেশের চা রাজধানীতে পরিণত করেছে।"
+        "en": "Listening to western Hoolock gibbons echo across emerald trails at dawn.",
+        "bn": "সূর্যোদয়ের পরপরই রেইনফরেস্টের উঁচু ডালে বিপন্ন উল্লুক পরিবারের কোরাস।"
       },
       "body": {
-        "en": "With over 90 commercial tea gardens carpeting low hillocks between Lawachara and Madhabkunda, Moulvibazar produces the majority of Bangladesh's fine black and green teas while sheltering Baikka Beel's migratory waterbirds.",
-        "bn": "লাউয়াছড়া থেকে মাধবকুণ্ড পর্যন্ত ৯০টিরও বেশি চা বাগান নিয়ে মৌলভীবাজার দেশের অধিকাংশ চা উৎপাদন করে এবং বাইক্কা বিলে অতিথি পাখির অভয়াশ্রম রক্ষা করে।"
+        "en": "With just a few hundred remaining wild western Hoolock gibbons in Bangladesh, Lawachara's protected canopy lets quiet early-morning walkers spot canopy swings directly overhead.",
+        "bn": "বাংলাদেশে টিকে থাকা কয়েকশ বিপন্ন উল্লুকের প্রধান নিরাপদ আশ্রয় এই লাউয়াছড়া; ভোর ৬–৮টার মধ্যে এদের সবচেয়ে বেশি দেখা যায়।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "moulvibazar",
-        "moulvibazar history",
-        "tea capital of bengal",
-        "বাংলার চা রাজধানী মৌলভীবাজারের কথা"
+        "history",
+        "morning gibbons in lawachara canopy",
+        "লাউয়াছড়ার ভোরবেলা ও বিরল উল্লুকের ডাক"
+      ]
+    },
+    {
+      "slug": "moulvibazar-story-2",
+      "districtSlug": "moulvibazar",
+      "title": {
+        "en": "How Agar-Attar Put Sujanagar on World Maps",
+        "bn": "বড়লেখার সুজানগর থেকে বিশ্ববাজারে আগর-আতর"
+      },
+      "summary": {
+        "en": "Home-grown resin distillation sustaining centuries of master perfumers.",
+        "bn": "পারিবারিক কারখানায় তামা ও বাঁশের পাত্রে আগর কাঠ ফুটিয়ে তৈরি হয় দুষ্প্রাপ্য আতর।"
+      },
+      "body": {
+        "en": "Thousands of hillside Aquilaria agar plantations around Barlekha feed copper distilleries supplying royal fragrance houses in Dubai and Riyadh.",
+        "bn": "বড়লেখার হাজারো আগর বাগান ও কারখানা থেকে উৎপাদিত আতর মধ্যপ্রাচ্যে বাংলাদেশের গর্বিত রপ্তানি পণ্য।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "moulvibazar",
+        "history",
+        "how agar-attar put sujanagar on world maps",
+        "বড়লেখার সুজানগর থেকে বিশ্ববাজারে আগর-আতর"
       ]
     }
   ],
   "events": [
     {
-      "slug": "moulvibazar-annual-festival",
+      "slug": "moulvibazar-event-1",
       "districtSlug": "moulvibazar",
       "name": {
-        "en": "Moulvibazar Baishakhi & Winter Folk Fair",
-        "bn": "মৌলভীবাজার বৈশাখী ও শীতকালীন লোকমেলা"
+        "en": "Manipuri Maha Raas Lila Festival",
+        "bn": "ঐতিহ্যবাহী মণিপুরী মহারাসলীলা উৎসব"
       },
       "description": {
-        "en": "Seasonal cultural fair in Moulvibazar featuring local artisans, pitha stalls, folk music, and riverside gatherings.",
-        "bn": "মৌলভীবাজার জেলার ঐতিহ্যবাহী হস্তশিল্প, পিঠা উৎসব ও লোকসংগীতের বার্ষিক মেলা।"
+        "en": "Full-moon classical Raas dance marathon & handloom fair every Kartik Purnima at Kamalganj Madhabpur.",
+        "bn": "প্রতি কার্তিক পূর্ণিমায় কমলগঞ্জের মাধবপুরে ঐতিহ্যবাহী মণিপুরী রাসলীলা ও তাঁতমেলা।"
       },
-      "months": [4, 11, 12],
-      "banglaCalendarNote": {
-        "en": "1st Boishakh & Agrahayan",
-        "bn": "১লা বৈশাখ ও অগ্রহায়ণ"
-      },
+      "months": [11],
       "location": {
-        "en": "Moulvibazar Sadar Town",
-        "bn": "মৌলভীবাজার সদর"
+        "en": "Jora Mandap, Kamalganj",
+        "bn": "জোড়ামণ্ডপ, কমলগঞ্জ"
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["moulvibazar", "festival", "mela", "moulvibazar"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "moulvibazar",
+        "festival",
+        "manipuri maha raas lila festival",
+        "ঐতিহ্যবাহী মণিপুরী মহারাসলীলা উৎসব"
+      ]
     }
   ],
   "itineraries": [
     {
-      "slug": "moulvibazar-weekend-itinerary",
+      "slug": "moulvibazar-itinerary-1",
       "districtSlug": "moulvibazar",
       "title": {
-        "en": "2-Day Moulvibazar Explorer Plan",
-        "bn": "মৌলভীবাজার ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+        "en": "Tea Gardens, Lawachara Rainforest & Madhabkunda Weekend",
+        "bn": "শ্রীমঙ্গল চা-বাগান, লাউয়াছড়া ও মাধবকুণ্ড সপ্তাহান্তের ভ্রমণ"
       },
-      "durationDays": 2,
+      "durationDays": 3,
       "summary": {
-        "en": "A balanced two-day route from Dhaka covering Lawachara National Park, signature local dishes, and cultural landmarks.",
-        "bn": "ঢাকা থেকে যাতায়াতসহ লাউয়াছড়া জাতীয় উদ্যান, স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+        "en": "Day 1 Lawachara & Seven-Layer Tea; Day 2 Baikka Beel & Madhabpur Lake; Day 3 Madhabkunda & Barlekha Agar.",
+        "bn": "১ম দিন লাউয়াছড়া ও নীলকণ্ঠ চা; ২য় দিন বাইক্কা বিল ও মাধবপুর লেক; ৩য় দিন মাধবকুণ্ড ও বড়লেখা।"
       },
       "days": [
         {
           "dayNumber": 1,
           "title": {
-            "en": "Arrival & Lawachara National Park",
-            "bn": "আগমন ও লাউয়াছড়া জাতীয় উদ্যান"
+            "en": "Lawachara Gibbons & Seven-Layer Tea",
+            "bn": "লাউয়াছড়া বন ও সাত রঙের চা"
           },
-          "placeSlugs": ["lawachara-national-park"],
+          "placeSlugs": ["lawachara-national-park", "hum-hum-waterfall-and-btea"],
           "summary": {
-            "en": "Arrive from Dhaka, check into your local stay, explore Lawachara National Park, and enjoy Sreemangal Seven-Layer Tea & Tea-Garden Pineapple for dinner.",
-            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে লাউয়াছড়া জাতীয় উদ্যান ঘুরে দেখুন এবং রাতে শ্রীমঙ্গলের সাত রঙের চা ও আনারস উপভোগ করুন।"
+            "en": "Lawachara Gibbons & Seven-Layer Tea",
+            "bn": "লাউয়াছড়া বন ও সাত রঙের চা"
           }
         },
         {
           "dayNumber": 2,
           "title": {
-            "en": "Madhabkunda Waterfall & Return to Dhaka",
-            "bn": "মাধবকুণ্ড জলপ্রপাত ও ঢাকায় ফেরা"
+            "en": "Baikka Beel Dawn & Madhabpur Lotuses",
+            "bn": "বাইক্কা বিল ও মাধবপুর লেক"
+          },
+          "placeSlugs": ["baikkabeel-wetland-sanctuary", "madhabpur-lake-sreemangal"],
+          "summary": {
+            "en": "Baikka Beel Dawn & Madhabpur Lotuses",
+            "bn": "বাইক্কা বিল ও মাধবপুর লেক"
+          }
+        },
+        {
+          "dayNumber": 3,
+          "title": {
+            "en": "Madhabkunda Basalt Cascade",
+            "bn": "মাধবকুণ্ড জলপ্রপাত"
           },
           "placeSlugs": ["madhabkunda-waterfall"],
           "summary": {
-            "en": "Morning visit to Madhabkunda Waterfall, pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
-            "bn": "সকালে মাধবকুণ্ড জলপ্রপাত ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+            "en": "Madhabkunda Basalt Cascade",
+            "bn": "মাধবকুণ্ড জলপ্রপাত"
           }
         }
       ],
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["moulvibazar", "itinerary", "2 day plan", "moulvibazar"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "moulvibazar",
+        "itinerary",
+        "tea gardens, lawachara rainforest & madhabkunda weekend",
+        "শ্রীমঙ্গল চা-বাগান, লাউয়াছড়া ও মাধবকুণ্ড সপ্তাহান্তের ভ্রমণ"
+      ]
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest-moulvibazar-1",
+      "districtSlug": "moulvibazar",
+      "name": {
+        "en": "Nilkantha Tea Cabin (Original)",
+        "bn": "নীলকণ্ঠ টি কেবিন (আসল)"
+      },
+      "type": "tea-cabin",
+      "area": {
+        "en": "Ramnagar / Kalighat Rd",
+        "bn": "রামনগর / বিজিবি ক্যাম্প"
+      },
+      "address": {
+        "en": "Ramnagar Manipuri Para, Sreemangal",
+        "bn": "রামনগর মণিপুরী পাড়া, শ্রীমঙ্গল"
+      },
+      "signatureDishes": [
+        {
+          "en": "7-Layer Tea, Green Chili Tea & Biscuits",
+          "bn": "৭ স্তর চা ও মরিচ চা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 80,
+        "max": 200
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["moulvibazar", "nilkantha tea cabin (original)", "নীলকণ্ঠ টি কেবিন (আসল)"]
+    },
+    {
+      "id": "rest-moulvibazar-2",
+      "districtSlug": "moulvibazar",
+      "name": {
+        "en": "Kutum Bari Village Restaurant",
+        "bn": "কুটুমবাড়ি রেস্তোরাঁ"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Radhanagar",
+        "bn": "রাধানগর"
+      },
+      "address": {
+        "en": "Bhanugach Rd (En Route Grand Sultan), Sreemangal",
+        "bn": "ভানুগাছ রোড, রাধানগর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Baikka Beel Fish, Duck Roast & Bhorta",
+          "bn": "হাওরের মাছ, হাঁস ভুনা ও ভর্তা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 260,
+        "max": 580
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["moulvibazar", "kutum bari village restaurant", "কুটুমবাড়ি রেস্তোরাঁ"]
+    },
+    {
+      "id": "rest-moulvibazar-3",
+      "districtSlug": "moulvibazar",
+      "name": {
+        "en": "Panshi Restaurant Sreemangal",
+        "bn": "পানশী রেস্তোরাঁ (শ্রীমঙ্গল)"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "College Road",
+        "bn": "কলেজ রোড"
+      },
+      "address": {
+        "en": "College Road, Near Station Mor, Sreemangal",
+        "bn": "কলেজ রোড, শ্রীমঙ্গল"
+      },
+      "signatureDishes": [
+        {
+          "en": "Satkora Beef, Khichuri & Bamboo Chicken",
+          "bn": "সাতকরা গরু ও খিচুড়ি"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 250,
+        "max": 550
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["moulvibazar", "panshi restaurant sreemangal", "পানশী রেস্তোরাঁ (শ্রীমঙ্গল)"]
+    },
+    {
+      "id": "rest-moulvibazar-4",
+      "districtSlug": "moulvibazar",
+      "name": {
+        "en": "Pach Bhai & 5th Season",
+        "bn": "পাঁচ ভাই ও ফিফথ সিজন"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Habiganj / Station Rd",
+        "bn": "হবিগঞ্জ রোড"
+      },
+      "address": {
+        "en": "Station Road Junction, Sreemangal",
+        "bn": "স্টেশন রোড, শ্রীমঙ্গল"
+      },
+      "signatureDishes": [
+        {
+          "en": "Local Fish Thali & Mutton Tehari",
+          "bn": "দেশি মাছ ভাত ও তেহারি"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 220,
+        "max": 500
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["moulvibazar", "pach bhai & 5th season", "পাঁচ ভাই ও ফিফথ সিজন"]
+    },
+    {
+      "id": "rest-moulvibazar-5",
+      "districtSlug": "moulvibazar",
+      "name": {
+        "en": "Tea Heaven Lounge & BTRI Gate",
+        "bn": "টি হেভেন রেস্টুরেন্ট"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Moulvibazar Road",
+        "bn": "মৌলভীবাজার রোড"
+      },
+      "address": {
+        "en": "Tea Resort Gate Rd, Sreemangal",
+        "bn": "টি রিসোর্ট গেট রোড, শ্রীমঙ্গল"
+      },
+      "signatureDishes": [
+        {
+          "en": "Bangla / Chinese Platter & Fresh Pineapple Juice",
+          "bn": "বাংলা থালি ও তাজা আনারসের জুস"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 300,
+        "max": 700
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["moulvibazar", "tea heaven lounge & btri gate", "টি হেভেন রেস্টুরেন্ট"]
+    }
+  ],
+  "heritages": [
+    {
+      "slug": "moulvibazar-heritage-1",
+      "districtSlug": "moulvibazar",
+      "name": {
+        "en": "Sreemangal Tea Heritage & Manipuri Raas Sanctuary",
+        "bn": "শ্রীমঙ্গল চা ঐতিহ্য ও মণিপুরী রাস উৎসব"
+      },
+      "heritageType": "cultural",
+      "summary": {
+        "en": "Centuries-old tea estate landscape fused with Manipuri Raas Lila and Barlekha Agarwood craft.",
+        "bn": "চা-বাগানের ঐতিহ্য, মণিপুরী রাসলীলা ও বড়লেখার আগর-আতর শিল্পের সমন্বয়।"
+      },
+      "period": {
+        "en": "1854 – Present",
+        "bn": "১৮৫৪–বর্তমান"
+      },
+      "unescoFlag": false,
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "moulvibazar",
+        "sreemangal tea heritage & manipuri raas sanctuary",
+        "শ্রীমঙ্গল চা ঐতিহ্য ও মণিপুরী রাস উৎসব"
+      ]
     }
   ]
 }
