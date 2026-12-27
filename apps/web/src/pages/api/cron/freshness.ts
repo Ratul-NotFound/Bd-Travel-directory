@@ -1,4 +1,4 @@
-import { getDb, type CronTriggerSource, type DbLike } from "@64places/db";
+import { type CronTriggerSource, type DbLike } from "@64places/db";
 import type { DistrictBundle } from "@64places/schema";
 import type { APIRoute } from "astro";
 import { cronJsonResponse, verifyCronAuthorization } from "../../../lib/cron-auth.js";
@@ -8,6 +8,7 @@ import {
   resolveTriggerSource,
   type ExecuteFreshnessCheckOptions,
 } from "../../../lib/freshness-worker.js";
+import { getRuntimeDb } from "../../../lib/runtime-db.js";
 
 export const prerender = false;
 
@@ -45,7 +46,7 @@ export async function handleCronFreshness(
     return cronJsonResponse({ ok: false, code: "UNAUTHORIZED", message: "Unauthorized." }, 401);
   }
 
-  const db = resolveDbSafely(deps.getDb ?? getDb);
+  const db = resolveDbSafely(deps.getDb ?? getRuntimeDb);
   if (!db) {
     return cronJsonResponse(
       { ok: false, code: "DB_UNAVAILABLE", message: "Database is not configured." },

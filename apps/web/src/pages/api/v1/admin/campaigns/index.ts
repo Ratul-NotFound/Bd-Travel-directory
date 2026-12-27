@@ -3,7 +3,6 @@ import {
   InvalidPackageError,
   SlotFullError,
   createManualCampaign,
-  getDb,
   listCampaigns,
   type AdminCampaignFilters,
   type AdminCampaignListItem,
@@ -25,6 +24,7 @@ import { adminJsonResponse, requireAdminRole } from "../../../../../lib/admin-au
 import { TimeoutError, withTimeout } from "../../../../../lib/db-timeout.js";
 import { readBoundedTextBody } from "../../../../../lib/partner-api.js";
 import { hashIpForRateLimit } from "../../../../../lib/rate-limit.js";
+import { getRuntimeDb } from "../../../../../lib/runtime-db.js";
 
 export const prerender = false;
 
@@ -200,7 +200,7 @@ export async function handleAdminCampaignsGet(
     status = parsedStatus.data;
   }
 
-  const db = resolveDbSafely(deps.getDb ?? getDb);
+  const db = resolveDbSafely(deps.getDb ?? getRuntimeDb);
   if (!db) {
     return adminJsonResponse(
       { ok: false, code: "DB_UNAVAILABLE", message: "Database is not configured." },
@@ -298,7 +298,7 @@ export async function handleAdminCampaignsPost(
     );
   }
 
-  const db = resolveDbSafely(deps.getDb ?? getDb);
+  const db = resolveDbSafely(deps.getDb ?? getRuntimeDb);
   if (!db) {
     return adminJsonResponse(
       { ok: false, code: "DB_UNAVAILABLE", message: "Database is not configured." },

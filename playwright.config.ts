@@ -26,5 +26,15 @@ export default defineConfig({
     url: `${baseURL}/en/`,
     reuseExistingServer: !process.env.CI,
     timeout: 60_000,
+    ...(process.env.DATABASE_URL
+      ? {}
+      : {
+          env: {
+            ...process.env,
+            PLAYWRIGHT_TEST_STORE: "1",
+            SESSION_SECRET:
+              process.env.SESSION_SECRET || "playwright-e2e-local-secret-32-chars-min",
+          },
+        }),
   },
 });

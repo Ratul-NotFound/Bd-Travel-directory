@@ -4,7 +4,6 @@ import {
   ProposalNotFoundError,
   applyAutonomousProposalTransaction,
   dismissAutonomousProposal,
-  getDb,
   type ApplyAutonomousProposalParams,
   type ApplyAutonomousProposalResult,
   type AutonomousProposalRow,
@@ -20,6 +19,7 @@ import { adminJsonResponse, requireAdminRole } from "../../../../../lib/admin-au
 import { TimeoutError, withTimeout } from "../../../../../lib/db-timeout.js";
 import { readBoundedTextBody } from "../../../../../lib/partner-api.js";
 import { hashIpForRateLimit } from "../../../../../lib/rate-limit.js";
+import { getRuntimeDb } from "../../../../../lib/runtime-db.js";
 
 export const prerender = false;
 
@@ -161,7 +161,7 @@ export async function handleAdminProposalPost(
     );
   }
 
-  const db = resolveDbSafely(deps.getDb ?? getDb);
+  const db = resolveDbSafely(deps.getDb ?? getRuntimeDb);
   if (!db) {
     return adminJsonResponse(
       { ok: false, code: "DB_UNAVAILABLE", message: "Database is not configured." },

@@ -86,3 +86,18 @@ jobs:
           path: backups/*.ndjson
           if-no-files-found: ignore
           retention-days: 30
+
+      - name: Trigger live freshness sentinel (optional)
+        env:
+          PRODUCTION_SITE_URL: ${{ secrets.PRODUCTION_SITE_URL }}
+          CRON_SECRET: ${{ secrets.CRON_SECRET }}
+        run: |
+          if [ -z "${PRODUCTION_SITE_URL:-}" ] || [ -z "${CRON_SECRET:-}" ]; then
+            echo "::notice::Skipping live /api/cron/freshness ping because PRODUCTION_SITE_URL or CRON_SECRET is not configured."
+            exit 0
+          fi
+          TARGET_URL="${PRODUCTION_SITE_URL%/}/api/cron/freshness"
+          curl -fsS --max-time 30 -X POST \
+            -H "Authorization: Bearer ${CRON_SECRET}" \
+            "${TARGET_URL}"
+          echo "Triggered live freshness sentinel at ${TARGET_URL}" >> "$GITHUB_STEP_SUMMARY"

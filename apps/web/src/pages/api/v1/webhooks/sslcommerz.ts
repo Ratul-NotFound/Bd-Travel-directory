@@ -1,5 +1,4 @@
 import {
-  getDb,
   getPublicMonetizationSettings,
   verifyGatewayPayment,
   type DbLike,
@@ -9,6 +8,7 @@ import { SslcommerzIpnPayloadSchema, type MonetizationSettings } from "@64places
 import type { APIRoute } from "astro";
 import { TimeoutError, withTimeout } from "../../../../lib/db-timeout.js";
 import { partnerJsonResponse, readBoundedTextBody } from "../../../../lib/partner-api.js";
+import { getRuntimeDb } from "../../../../lib/runtime-db.js";
 import {
   validateSslcommerzTransaction,
   type SslcommerzConfig,
@@ -133,7 +133,7 @@ export async function handleSslcommerzWebhookPost(
     );
   }
 
-  const resolveDb = deps.getDb ?? getDb;
+  const resolveDb = deps.getDb ?? getRuntimeDb;
   let db: DbLike | null = null;
   try {
     db = resolveDb();

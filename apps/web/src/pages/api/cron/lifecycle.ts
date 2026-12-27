@@ -1,5 +1,4 @@
 import {
-  getDb,
   runLifecycleSweep,
   type CronTriggerSource,
   type DbLike,
@@ -12,6 +11,7 @@ import {
   cronJsonResponse,
   verifyCronAuthorization,
 } from "../../../lib/cron-auth.js";
+import { getRuntimeDb } from "../../../lib/runtime-db.js";
 
 export const prerender = false;
 
@@ -69,7 +69,7 @@ export async function handleCronLifecycle(
     return cronJsonResponse({ ok: false, code: "UNAUTHORIZED", message: "Unauthorized." }, 401);
   }
 
-  const db = resolveDbSafely(deps.getDb ?? getDb);
+  const db = resolveDbSafely(deps.getDb ?? getRuntimeDb);
   if (!db) {
     return cronJsonResponse(
       { ok: false, code: "DB_UNAVAILABLE", message: "Database is not configured." },

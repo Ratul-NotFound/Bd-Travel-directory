@@ -18,7 +18,6 @@ import {
   buildPackageSlug,
   buildSeedPricingPackages,
   checkSlotAvailability,
-  getDb,
   getPublicMonetizationSettings,
   listPricingPackages,
   type SlotAvailability,
@@ -29,6 +28,7 @@ import Badge from "../../../components/ui/Badge.astro";
 import { getContentSource } from "../../../lib/content/index.js";
 import { withTimeout } from "../../../lib/db-timeout.js";
 import { formatBdt, isSupportedLocale, localizedPath, toBanglaDigits } from "../../../lib/i18n.js";
+import { getRuntimeDb } from "../../../lib/runtime-db.js";
 import { isSslcommerzConfigured } from "../../../lib/sslcommerz.js";
 
 export const prerender = false;
@@ -106,7 +106,7 @@ const initialAvailabilityMap: Record<
 
 let dbAvailable = false;
 try {
-  const db = getDb();
+  const db = getRuntimeDb();
   if (db) {
     dbAvailable = true;
     const [loadedMonetization, loadedPackages, ...availabilities] = await withTimeout(

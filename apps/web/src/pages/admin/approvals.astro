@@ -1,8 +1,6 @@
 ---
 import {
-  getDb,
   hasAdminRole,
-  isDbConfigured,
   listPendingApprovals,
   type DbLike,
   type PendingApprovalItem,
@@ -13,6 +11,7 @@ import Badge from "../../components/ui/Badge.astro";
 import Card from "../../components/ui/Card.astro";
 import { getContentSource } from "../../lib/content/index.js";
 import { withTimeout } from "../../lib/db-timeout.js";
+import { getRuntimeDb, isRuntimeDbConfigured } from "../../lib/runtime-db.js";
 
 export const prerender = false;
 
@@ -22,10 +21,10 @@ Astro.response.headers.set("Cache-Control", "no-store");
 const adminUser = Astro.locals.adminUser ?? null;
 const canApprove = adminUser ? hasAdminRole(adminUser.role, ["super_admin", "finance"]) : false;
 
-const dbConfigured = isDbConfigured();
+const dbConfigured = isRuntimeDbConfigured();
 let db: DbLike | null = null;
 try {
-  db = getDb();
+  db = getRuntimeDb();
 } catch {
   db = null;
 }

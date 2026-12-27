@@ -12,6 +12,19 @@ export default defineConfig({
   site: "https://64places.bd",
   output: "static",
   adapter: useVercelAdapter ? vercel() : node({ mode: "standalone" }),
+  security: {
+    allowedDomains: [
+      { hostname: "64places.bd", protocol: "https" },
+      { hostname: "**.64places.bd", protocol: "https" },
+      { hostname: "**.vercel.app", protocol: "https" },
+      ...(useVercelAdapter
+        ? []
+        : [
+            { hostname: "127.0.0.1", protocol: "http", port: "4321" },
+            { hostname: "localhost", protocol: "http", port: "4321" },
+          ]),
+    ],
+  },
   integrations: [
     tailwind({
       applyBaseStyles: false,
@@ -39,9 +52,6 @@ export default defineConfig({
   i18n: {
     defaultLocale: "en",
     locales: ["en", "bn"],
-    routing: {
-      prefixDefaultLocale: true,
-      redirectToDefaultLocale: false,
-    },
+    routing: "manual",
   },
 });

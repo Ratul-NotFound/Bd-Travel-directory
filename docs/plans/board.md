@@ -87,3 +87,15 @@ Live coordination board owned by **Pod 1 (Program Manager / Orchestrator)** per 
 | **D5 & D6** | Khulna & Barishal (`Z-37..Z-52`)    | 16/16 full zilla dossiers (`100/100`)                                                                                                 | `DONE` | `1b117df`         |
 | **D7 & D8** | Rangpur & Mymensingh (`Z-53..Z-64`) | 12/12 full zilla dossiers; **64/64 districts at 100/100 completeness**                                                                | `DONE` | `e30478d`         |
 | **Phase D** | CI & Release Gate                   | CI completeness gate (`--min-score=95`), weekly freshness check, license register sync, 10-gate verification                          | `DONE` | Current commit    |
+
+---
+
+## 6. Phase 3 — Autonomous Monetization & Synced Admin Panel
+
+| Wave / Task   | Scope                       | Deliverable                                                                                                                                                                                             | Status | Commit / Evidence                                     |
+| ------------- | --------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ | ----------------------------------------------------- |
+| **Phase 3.1** | DB, Config & Edge APIs      | `@64places/config` tiers/caps, `@64places/schema` monetization contracts, `@64places/db` Drizzle schema/migrations/repos/seed, dual Vercel/Node adapter, `/api/v1/placements` + `/api/v1/track`         | `DONE` | `b056f2b`, `63ad4cc`, `490d5a9`, `a6cc842`, `9244b0c` |
+| **Phase 3.2** | Live Slots & Partner Portal | Zero-CLS `LivePromoSlot` / `LiveDistrictNotice` / `LiveAdSlot`, bilingual `/[lang]/partner/{apply,status}`, manual bKash/Nagad + SSLCommerz APIs & IPN webhook                                          | `DONE` | `01996a3`, `36dac07`, `0847026`                       |
+| **Phase 3.3** | Synced Admin Panel          | Scrypt RBAC sessions/CSRF middleware, `AdminLayout`, `/admin` executive KPIs, `/admin/approvals` 1-click TrxID verification, `/admin/campaigns`, `/admin/monetization`, `/admin/districts`              | `DONE` | `252a1b4`, `040940c`, `e63bf02`, `94e9a5d`, `655d5c6` |
+| **Phase 3.4** | Guarded Autonomous Engine   | `/api/cron/{lifecycle,freshness,ai-refresh}` with constant-time `CRON_SECRET` auth, `/admin/autonomy` queue & audit log viewer, SSRF & idempotency hardening                                            | `DONE` | `0e4ff31`, `e8c792b`, `22f279f`, `5213eae`            |
+| **Phase 3.5** | Deployment & Release QA     | `vercel.json` crons/headers, `.env.example`, `.github/workflows/weekly-maintenance.yml` freshness ping, isolated `PLAYWRIGHT_TEST_STORE`, `tests/e2e/monetization-admin.spec.ts` + 10-gate verification | `DONE` | Current commit                                        |

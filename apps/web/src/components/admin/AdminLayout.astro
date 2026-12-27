@@ -1,9 +1,10 @@
 ---
 import { BRAND_NAME } from "@64places/config";
-import { getAdminNavCounts, getDb, type AdminNavCounts } from "@64places/db";
+import { getAdminNavCounts, type AdminNavCounts } from "@64places/db";
 import "@fontsource-variable/fraunces";
 import "@fontsource-variable/plus-jakarta-sans";
 import { withTimeout } from "../../lib/db-timeout.js";
+import { getRuntimeDb } from "../../lib/runtime-db.js";
 import "../../styles/global.css";
 
 export type AdminNavSection = "overview" | "approvals" | "campaigns" | "monetization" | "districts" | "autonomy";
@@ -32,7 +33,7 @@ let navCounts: AdminNavCounts = providedNavCounts ?? {
 
 if (!providedNavCounts) {
   try {
-    const db = getDb();
+    const db = getRuntimeDb();
     if (db) {
       navCounts = await withTimeout(getAdminNavCounts(db), 2500);
     }

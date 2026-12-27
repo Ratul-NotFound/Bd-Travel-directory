@@ -2,7 +2,6 @@ import {
   DuplicateTrxIdError,
   InvalidPackageError,
   SlotFullError,
-  getDb,
   getPublicMonetizationSettings,
   submitPartnerApplication,
   type DbLike,
@@ -19,6 +18,7 @@ import {
   resolveRequestOrigin,
 } from "../../../../lib/partner-api.js";
 import { checkSlidingWindowRateLimit, hashIpForRateLimit } from "../../../../lib/rate-limit.js";
+import { getRuntimeDb } from "../../../../lib/runtime-db.js";
 import {
   initiateSslcommerzSession,
   isSslcommerzConfigured,
@@ -172,7 +172,7 @@ export async function handlePartnerApplyPost(
     );
   }
 
-  const resolveDb = deps.getDb ?? getDb;
+  const resolveDb = deps.getDb ?? getRuntimeDb;
   const submitApp = deps.submitPartnerApplication ?? submitPartnerApplication;
   const fetchMonetization = deps.getPublicMonetizationSettings ?? getPublicMonetizationSettings;
   const initiateGateway = deps.initiateSslcommerzSession ?? initiateSslcommerzSession;

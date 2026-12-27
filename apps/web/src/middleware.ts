@@ -1,4 +1,4 @@
-import { getDb, getSessionAdmin, type DbLike, type SafeAdminUser } from "@64places/db";
+import { getSessionAdmin, type DbLike, type SafeAdminUser } from "@64places/db";
 import type { APIContext, MiddlewareHandler, MiddlewareNext } from "astro";
 import {
   adminJsonResponse,
@@ -9,6 +9,7 @@ import {
   withAdminSecurityHeaders,
 } from "./lib/admin-auth.js";
 import { withTimeout } from "./lib/db-timeout.js";
+import { getRuntimeDb } from "./lib/runtime-db.js";
 
 const MIDDLEWARE_DB_TIMEOUT_MS = 3000;
 const SAFE_HTTP_METHODS = new Set(["GET", "HEAD", "OPTIONS"]);
@@ -56,7 +57,7 @@ export async function handleAdminMiddleware(
 
   if (isAdminPage || isAdminApi) {
     const rawToken = parseSessionCookie(request);
-    const db = resolveDbSafely(deps.getDb ?? getDb);
+    const db = resolveDbSafely(deps.getDb ?? getRuntimeDb);
     const lookupSession = deps.getSessionAdmin ?? getSessionAdmin;
     const timeoutMs = deps.timeoutMs ?? MIDDLEWARE_DB_TIMEOUT_MS;
 

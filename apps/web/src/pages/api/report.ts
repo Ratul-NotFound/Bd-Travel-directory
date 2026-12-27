@@ -1,7 +1,8 @@
-import { autonomousProposals, getDb, type DbLike } from "@64places/db";
+import { autonomousProposals, type DbLike } from "@64places/db";
 import type { APIRoute } from "astro";
 import { jsonResponse } from "../../../../../functions/api/_shared.js";
 import { withTimeout } from "../../lib/db-timeout.js";
+import { getRuntimeDb } from "../../lib/runtime-db.js";
 import { prepareSsrSubmission, type SsrSubmissionEnv } from "../../lib/ssr-submission.js";
 
 export const prerender = false;
@@ -28,7 +29,7 @@ export async function handleReportPost(
   }
 
   const { id, createdAt, data } = prepared;
-  const resolveDb = deps.getDb ?? getDb;
+  const resolveDb = deps.getDb ?? getRuntimeDb;
   const timeoutMs = deps.timeoutMs ?? REPORT_DB_TIMEOUT_MS;
 
   let stored = false;

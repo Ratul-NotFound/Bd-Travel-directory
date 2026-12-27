@@ -1,5 +1,5 @@
 import { DEFAULT_MONETIZATION_PUBLIC_CONFIG, type OfficialDistrictSlug } from "@64places/config";
-import { getDb, getPublicPlacementsForDistrict, type DbLike } from "@64places/db";
+import { getPublicPlacementsForDistrict, type DbLike } from "@64places/db";
 import {
   OfficialDistrictSlugSchema,
   type MonetizationSettings,
@@ -7,6 +7,7 @@ import {
 } from "@64places/schema";
 import type { APIRoute } from "astro";
 import { withTimeout } from "../../../lib/db-timeout.js";
+import { getRuntimeDb } from "../../../lib/runtime-db.js";
 
 export const prerender = false;
 
@@ -97,7 +98,7 @@ export async function handleGetPlacements(
   }
 
   const districtSlug = parsedDistrict.data;
-  const resolveDb = deps.getDb ?? getDb;
+  const resolveDb = deps.getDb ?? getRuntimeDb;
   const fetchPlacements = deps.getPublicPlacements ?? getPublicPlacementsForDistrict;
   const timeoutMs = deps.timeoutMs ?? PLACEMENTS_DB_TIMEOUT_MS;
 

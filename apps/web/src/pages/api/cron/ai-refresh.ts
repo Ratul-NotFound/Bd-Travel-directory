@@ -1,6 +1,5 @@
 import process from "node:process";
 import {
-  getDb,
   listOpenProposalsForAiRefresh,
   recordCronRun,
   upsertOpenProposal,
@@ -14,6 +13,7 @@ import { DistrictLiveOverrideInputSchema } from "@64places/schema";
 import type { APIRoute } from "astro";
 import { cronJsonResponse, verifyCronAuthorization } from "../../../lib/cron-auth.js";
 import { resolveDbSafely, resolveTriggerSource } from "../../../lib/freshness-worker.js";
+import { getRuntimeDb } from "../../../lib/runtime-db.js";
 
 export const prerender = false;
 
@@ -352,7 +352,7 @@ export async function handleCronAiRefresh(
     return cronJsonResponse({ ok: false, code: "UNAUTHORIZED", message: "Unauthorized." }, 401);
   }
 
-  const db = resolveDbSafely(deps.getDb ?? getDb);
+  const db = resolveDbSafely(deps.getDb ?? getRuntimeDb);
   if (!db) {
     return cronJsonResponse(
       { ok: false, code: "DB_UNAVAILABLE", message: "Database is not configured." },

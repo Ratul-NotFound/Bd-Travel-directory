@@ -1,10 +1,11 @@
 import { Buffer } from "node:buffer";
-import { getDb, recordPlacementEvent, type DbLike } from "@64places/db";
+import { recordPlacementEvent, type DbLike } from "@64places/db";
 import { PlacementTrackInputSchema } from "@64places/schema";
 import type { APIRoute } from "astro";
 import { getClientIp } from "../../../../../../functions/api/_shared.js";
 import { withTimeout } from "../../../lib/db-timeout.js";
 import { checkSlidingWindowRateLimit, hashIpForRateLimit } from "../../../lib/rate-limit.js";
+import { getRuntimeDb } from "../../../lib/runtime-db.js";
 
 export const prerender = false;
 
@@ -100,7 +101,7 @@ export async function handleTrackPost(
     });
   }
 
-  const resolveDb = deps.getDb ?? getDb;
+  const resolveDb = deps.getDb ?? getRuntimeDb;
   const recordEvent = deps.recordPlacementEvent ?? recordPlacementEvent;
   const timeoutMs = deps.timeoutMs ?? TRACK_DB_TIMEOUT_MS;
 

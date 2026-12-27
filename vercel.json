@@ -1,0 +1,106 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "crons": [
+    {
+      "path": "/api/cron/lifecycle",
+      "schedule": "5 18 * * *"
+    },
+    {
+      "path": "/api/cron/freshness",
+      "schedule": "0 3 * * 1"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; script-src 'self' 'wasm-unsafe-eval' https://challenges.cloudflare.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com 'sha256-RQ85+WQTJDGMb8ytaPaJ4NGAOfxPwaLQ3BPjhqiA7Qk=' 'sha256-pCsp/FmLWaHANxPZXjExPKtEoHW48Ai+pbmssHIPSmk=' 'sha256-sMddKYe+UmLz+ZRi4zVGwpl0eUxK0hMjUXXS+Zj4TmA=' 'sha256-txt9paRhwOUh1Cml/ucuE7l3nky2CsnG0ghA1NRS3cU=' 'sha256-5uA+66w9SUwNADg93hxUeU64QYhIx/tVBIs2pPlMeNM=' 'sha256-BZGsUgTMMv5bW8I5SgA3FlQuoNQ1Y5Kj1m5fjM3EyF4=' 'sha256-aQ1lNyh1EcyijZHvS/tvofHrAYs/TJg+HTWrhidVUFo=' 'sha256-i5MEUApsuOKBUJ8E5/vvZZHmHVbbVi+3EN1ynep7xt8=' 'sha256-RNMiB/g6uWCbILtjVdUHsmIvaUw9g9kwo/aIUnoiK2w=' 'sha256-Nktq8LKu1iAQn1WmuFwu2MDX+f8I2XB4yIVrL5+N2Iw=' 'sha256-pFUS5lcofUHtq2QR4JKPJlB0eBuJGZzGjfWWDF9MNsQ=' 'sha256-LPGQBXQe4jX+OHD16yCkvC1gPuTVw91O2Bb6dCvYQhY=' 'sha256-METNYY95pWde/xhnhP+Phir2EPaUCUyMN84Z5etMtVs=' 'sha256-C4KjNTjT8LPg1IXzCDRAy8N02m5i7TXyLr1OkJMy6yg=' 'sha256-ev/KWS7hoKlgsyf6yoT+rKrdNYtk6A/A5H3An6Giu1I=' 'sha256-Z41nNTYW67sYO69GvV+MauithvYVyyCl3YJd0xrOdkk=' 'sha256-aH00wLffBCsBWCmOsN3orvsCWqeMApb1pXdo+otTmNE=' 'sha256-pATbQokDAQfZz80esvlo0gtBJGzZSqp9GRzygAeXZoE='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'self' https://challenges.cloudflare.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com; frame-src https://challenges.cloudflare.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://tpc.googlesyndication.com; worker-src 'self'; manifest-src 'self'"
+        },
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=31536000; includeSubDomains; preload"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=(self)"
+        }
+      ]
+    },
+    {
+      "source": "/_astro/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/images/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/sw.js",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/admin",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow, noarchive"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        }
+      ]
+    },
+    {
+      "source": "/admin/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow, noarchive"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        }
+      ]
+    },
+    {
+      "source": "/api/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow, noarchive"
+        }
+      ]
+    }
+  ]
+}

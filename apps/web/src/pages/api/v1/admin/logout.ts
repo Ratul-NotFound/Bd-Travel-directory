@@ -1,4 +1,4 @@
-import { getDb, revokeSession, type DbLike } from "@64places/db";
+import { revokeSession, type DbLike } from "@64places/db";
 import type { APIRoute } from "astro";
 import {
   adminJsonResponse,
@@ -7,6 +7,7 @@ import {
   parseSessionCookie,
 } from "../../../../lib/admin-auth.js";
 import { withTimeout } from "../../../../lib/db-timeout.js";
+import { getRuntimeDb } from "../../../../lib/runtime-db.js";
 
 export const prerender = false;
 
@@ -34,7 +35,7 @@ export async function handleAdminLogoutPost(
   }
 
   const rawToken = parseSessionCookie(request);
-  const resolveDb = deps.getDb ?? getDb;
+  const resolveDb = deps.getDb ?? getRuntimeDb;
   let db: DbLike | null = null;
   try {
     db = resolveDb();

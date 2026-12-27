@@ -1,7 +1,6 @@
 import type { BoostSlot, OfficialDistrictSlug } from "@64places/config";
 import {
   checkSlotAvailability,
-  getDb,
   getPartnerStatusByTrackingCode,
   type DbLike,
   type PartnerTrackingStatus,
@@ -17,6 +16,7 @@ import {
   partnerJsonResponse,
 } from "../../../../lib/partner-api.js";
 import { checkSlidingWindowRateLimit, hashIpForRateLimit } from "../../../../lib/rate-limit.js";
+import { getRuntimeDb } from "../../../../lib/runtime-db.js";
 
 export const prerender = false;
 
@@ -75,7 +75,7 @@ export async function handlePartnerStatusGet(
   }
 
   const url = new URL(request.url);
-  const resolveDb = deps.getDb ?? getDb;
+  const resolveDb = deps.getDb ?? getRuntimeDb;
   const timeoutMs = deps.timeoutMs ?? STATUS_DB_TIMEOUT_MS;
 
   if (url.searchParams.get("availability") === "1") {

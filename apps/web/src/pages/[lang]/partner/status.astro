@@ -1,12 +1,13 @@
 ---
 import type { BoostSlot, PaymentProvider, SupportedLocale } from "@64places/config";
-import { getDb, getPartnerStatusByTrackingCode, type PartnerTrackingStatus } from "@64places/db";
+import { getPartnerStatusByTrackingCode, type PartnerTrackingStatus } from "@64places/db";
 import TrustPageLayout from "../../../components/layout/TrustPageLayout.astro";
 import Badge from "../../../components/ui/Badge.astro";
 import Card from "../../../components/ui/Card.astro";
 import { withTimeout } from "../../../lib/db-timeout.js";
 import { formatBdt, isSupportedLocale, localizedPath, toBanglaDigits } from "../../../lib/i18n.js";
 import { TRACKING_CODE_RE, normalizeTrackingCode } from "../../../lib/partner-api.js";
+import { getRuntimeDb } from "../../../lib/runtime-db.js";
 
 export const prerender = false;
 
@@ -39,7 +40,7 @@ if (normalizedCode) {
   } else {
     let db = null;
     try {
-      db = getDb();
+      db = getRuntimeDb();
     } catch {
       db = null;
     }

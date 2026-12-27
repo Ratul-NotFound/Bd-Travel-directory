@@ -1,9 +1,7 @@
 ---
 import { OFFICIAL_DISTRICT_SLUGS } from "@64places/config";
 import {
-  getDb,
   hasAdminRole,
-  isDbConfigured,
   listAllDistrictOverrides,
   listOpenUserReports,
   type AutonomousProposalRow,
@@ -15,6 +13,7 @@ import Badge from "../../components/ui/Badge.astro";
 import Card from "../../components/ui/Card.astro";
 import { getContentSource } from "../../lib/content/index.js";
 import { withTimeout } from "../../lib/db-timeout.js";
+import { getRuntimeDb, isRuntimeDbConfigured } from "../../lib/runtime-db.js";
 
 export const prerender = false;
 
@@ -51,10 +50,10 @@ const allDistrictOptions = [...OFFICIAL_DISTRICT_SLUGS]
   .map((slug) => ({ slug, label: formatDistrictName(slug) }))
   .sort((a, b) => a.label.localeCompare(b.label));
 
-const dbConfigured = isDbConfigured();
+const dbConfigured = isRuntimeDbConfigured();
 let db: DbLike | null = null;
 try {
-  db = getDb();
+  db = getRuntimeDb();
 } catch {
   db = null;
 }

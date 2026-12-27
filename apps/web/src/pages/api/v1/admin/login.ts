@@ -1,6 +1,5 @@
 import {
   authenticateAdmin,
-  getDb,
   type AdminAuthMeta,
   type AdminAuthResult,
   type DbLike,
@@ -18,6 +17,7 @@ import {
 import { TimeoutError, withTimeout } from "../../../../lib/db-timeout.js";
 import { readBoundedTextBody } from "../../../../lib/partner-api.js";
 import { checkSlidingWindowRateLimit, hashIpForRateLimit } from "../../../../lib/rate-limit.js";
+import { getRuntimeDb } from "../../../../lib/runtime-db.js";
 
 export const prerender = false;
 
@@ -125,7 +125,7 @@ export async function handleAdminLoginPost(
     );
   }
 
-  const resolveDb = deps.getDb ?? getDb;
+  const resolveDb = deps.getDb ?? getRuntimeDb;
   let db: DbLike | null = null;
   try {
     db = resolveDb();
