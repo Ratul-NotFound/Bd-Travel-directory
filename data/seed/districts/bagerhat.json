@@ -43,7 +43,11 @@
       "bn": "নভেম্বর–মার্চ ঐতিহাসিক মসজিদগুলো দেখার সেরা সময়; বর্ষায় নারকেল-সুপারির বাগানে অপূর্ব সবুজ।"
     },
     "foreignVisitorInfo": {
-      "permitRequired": false,
+      "permitRequired": true,
+      "permitDetails": {
+        "en": "Mandatory Forest Department permit applies for eastern Sundarbans entries via Mongla & Sarankhola; UNESCO Shat Gombuj & Bagerhat Museum welcome foreign visitors with standard gate tickets (BDT 200 foreign, BDT 100 SAARC).",
+        "bn": "মংলা ও শরণখোলা দিয়ে পূর্ব সুন্দরবনে প্রবেশে বন বিভাগের পূর্বানুমতি বাধ্যতামূলক; ষাট গম্বুজ ও বাগেরহাট জাদুঘরে বিদেশিদের ২০০ টাকা টিকিট প্রযোজ্য।"
+      },
       "atmAndCashNote": {
         "en": "ATMs operate in Bagerhat Sadar; carry BDT cash for local rickshaws, boats, and village eateries.",
         "bn": "বাগেরহাট সদরে এটিএম সুবিধা রয়েছে; স্থানীয় রিকশা, নৌকা ও বাজারের জন্য নগদ টাকা রাখুন।"
@@ -53,8 +57,8 @@
         "bn": "বাগেরহাট সদর ও প্রধান সড়কে ভালো ৪জি নেটওয়ার্ক পাওয়া যায়।"
       },
       "etiquetteAndSafety": {
-        "en": "UNESCO Shat Gombuj & Bagerhat Museum charge BDT 200 foreign entry (BDT 100 SAARC); combine easily with a Khulna city base.",
-        "bn": "ষাট গম্বুজ ও বাগেরহাট জাদুঘরে বিদেশিদের ২০০ টাকা ফি; খুলনায় অবস্থান করেও সহজেই একদিনে ঘোরা যায়।"
+        "en": "Mandatory Forest Department permit applies for eastern Sundarbans entries via Mongla & Sarankhola; UNESCO Shat Gombuj & Bagerhat Museum welcome foreign visitors with standard gate tickets (BDT 200 foreign, BDT 100 SAARC).",
+        "bn": "মংলা ও শরণখোলা দিয়ে পূর্ব সুন্দরবনে প্রবেশে বন বিভাগের পূর্বানুমতি বাধ্যতামূলক; ষাট গম্বুজ ও বাগেরহাট জাদুঘরে বিদেশিদের ২০০ টাকা টিকিট প্রযোজ্য।"
       },
       "touristPoliceContact": "01320-162999 / 999"
     },

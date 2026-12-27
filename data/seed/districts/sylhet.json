@@ -238,7 +238,7 @@
       ]
     },
     {
-      "slug": "jaflong-piyain-khasia",
+      "slug": "jaflong",
       "districtSlug": "sylhet",
       "name": {
         "en": "Jaflong Piyain Zero Point & Khasia Punji",
@@ -288,7 +288,7 @@
       "updatedAt": "2026-12-27",
       "searchAliases": [
         "sylhet",
-        "jaflong piyain khasia",
+        "jaflong",
         "jaflong piyain zero point & khasia punji",
         "জাফলং জিরো পয়েন্ট ও খাসিয়া পুঞ্জি"
       ]
@@ -905,6 +905,98 @@
       "lastVerified": "2026-12-27",
       "updatedAt": "2026-12-27",
       "searchAliases": ["sylhet", "dhaka", "bus", "dhaka to sylhet"]
+    },
+    {
+      "id": "dhaka-sylhet-multi-4",
+      "districtSlug": "sylhet",
+      "origin": "dhaka",
+      "summaryMode": "multi",
+      "easiestBadge": false,
+      "totalDistanceKm": 375,
+      "totalDurationMin": {
+        "min": 480,
+        "max": 552
+      },
+      "totalFareBdt": {
+        "min": 850,
+        "max": 2600
+      },
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Train (Shovon Chair) + Shared Sightseeing Leguna/CNG",
+            "bn": "ট্রেন (শোভন চেয়ার) + শেয়ার্ড লেগুনা/সিএনজি"
+          },
+          "fareBdt": {
+            "min": 950,
+            "max": 950
+          }
+        },
+        {
+          "className": {
+            "en": "Train (Snigdha AC) + Reserved Corridor CNG",
+            "bn": "ট্রেন (স্নিগ্ধা) + রিজার্ভ সিএনজি"
+          },
+          "fareBdt": {
+            "min": 2100,
+            "max": 2100
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Overnight Upaban Express arrival (05:30) connecting straight to Amberkhana -> Jaflong / Sada Pathor morning trips",
+        "bn": "রাতের উপবন এক্সপ্রেসে ভোরে পৌঁছে সরাসরি আম্বরখানা থেকে জাফলং/সাদা পাথর কানেক্টিং রুট"
+      },
+      "localLastMile": {
+        "en": "Direct station CNG connects to Amberkhana tourist stand in 15 min for Jaflong & Bholaganj shared transport",
+        "bn": "স্টেশন থেকে ১৫ মিনিটে আম্বরখানা ট্যুরিস্ট স্ট্যান্ড হয়ে সরাসরি জাফলং বা সাদা পাথর"
+      },
+      "bookingLinks": [],
+      "legs": [
+        {
+          "mode": "train",
+          "fromHub": {
+            "en": "Dhaka Kamalapur",
+            "bn": "ঢাকা কমলাপুর"
+          },
+          "toHub": {
+            "en": "Sylhet Railway Station",
+            "bn": "সিলেট রেলস্টেশন"
+          },
+          "operators": ["Upaban Express", "Parabat Express"],
+          "durationMin": {
+            "min": 390,
+            "max": 448
+          },
+          "fareBdt": {
+            "min": 375,
+            "max": 1350
+          }
+        },
+        {
+          "mode": "bus",
+          "fromHub": {
+            "en": "Amberkhana Stand, Sylhet",
+            "bn": "আম্বরখানা স্ট্যান্ড, সিলেট"
+          },
+          "toHub": {
+            "en": "Jaflong / Sada Pathor Gate",
+            "bn": "জাফলং / সাদা পাথর ঘাট"
+          },
+          "operators": ["Tamabil Tourist Coach", "Sylhet Express Coaster & CNG Transfer"],
+          "durationMin": {
+            "min": 90,
+            "max": 103
+          },
+          "fareBdt": {
+            "min": 450,
+            "max": 1400
+          }
+        }
+      ],
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["sylhet", "dhaka", "multi", "dhaka to sylhet"]
     }
   ],
   "stays": [
@@ -1087,7 +1179,7 @@
             "en": "Emerald Lalakhal & Jaflong Border",
             "bn": "লালাখাল ও জাফলং"
           },
-          "placeSlugs": ["lalakhal-emerald-canal", "jaflong-piyain-khasia"],
+          "placeSlugs": ["lalakhal-emerald-canal", "jaflong"],
           "summary": {
             "en": "Emerald Lalakhal & Jaflong Border",
             "bn": "লালাখাল ও জাফলং"

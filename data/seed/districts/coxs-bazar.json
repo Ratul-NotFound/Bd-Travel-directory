@@ -875,6 +875,99 @@
       "lastVerified": "2026-12-27",
       "updatedAt": "2026-12-27",
       "searchAliases": ["coxs-bazar", "dhaka", "bus", "dhaka to coxs-bazar"]
+    },
+    {
+      "id": "dhaka-coxs-bazar-multi-4",
+      "districtSlug": "coxs-bazar",
+      "origin": "dhaka",
+      "summaryMode": "multi",
+      "easiestBadge": false,
+      "totalDistanceKm": 485,
+      "totalDurationMin": {
+        "min": 720,
+        "max": 828
+      },
+      "totalFareBdt": {
+        "min": 2200,
+        "max": 5200
+      },
+      "fareClasses": [
+        {
+          "className": {
+            "en": "AC Bus to Teknaf/Jetty + Keari/Bay Cruise Upper Deck",
+            "bn": "টেকনাফ এসি বাস + কেয়ারি/কর্ণফুলী শিপ ডেক"
+          },
+          "fareBdt": {
+            "min": 3200,
+            "max": 3200
+          }
+        },
+        {
+          "className": {
+            "en": "Inani / Nuniarchhara Coastal Cruise Cabin",
+            "bn": "ইনানী/নুনিয়ারছড়া ক্রুজ শিপ কেবিন"
+          },
+          "fareBdt": {
+            "min": 4800,
+            "max": 4800
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Seasonal Nov–Mar sea-ship sailings departing BIWTA Nuniarchhara / Teknaf Damdamia Jetty around 07:00–09:30 AM daily",
+        "bn": "নভেম্বর–মার্চ শীত মৌসুমে সকাল ৭:০০–৯:৩০ মিনিটে টেকনাফ/কক্সবাজার জেটি থেকে সেন্টমার্টিন জাহাজ ছাড়ে"
+      },
+      "localLastMile": {
+        "en": "Island jetty opens straight into Bazaar & West Beach battery-vans (BDT 150)",
+        "bn": "সেন্টমার্টিন জেটি থেকেই বাজার ও পশ্চিম সৈকতে ভ্যান/হাঁটাপথে পৌঁছানো যায়"
+      },
+      "seasonalMonths": [11, 12, 1, 2, 3],
+      "bookingLinks": [],
+      "legs": [
+        {
+          "mode": "bus",
+          "fromHub": {
+            "en": "Dhaka (Fakirapul / Arambagh)",
+            "bn": "ঢাকা (ফকিরাপুল)"
+          },
+          "toHub": {
+            "en": "Teknaf Damdamia / Cox's Bazar Jetty",
+            "bn": "টেকনাফ দমদমিয়া / নুনিয়ারছড়া জেটি"
+          },
+          "operators": ["Saint Martin Hyundai", "Green Line", "Shyamoli NR"],
+          "durationMin": {
+            "min": 600,
+            "max": 690
+          },
+          "fareBdt": {
+            "min": 1100,
+            "max": 2400
+          }
+        },
+        {
+          "mode": "launch",
+          "fromHub": {
+            "en": "Teknaf / Nuniarchhara Jetty",
+            "bn": "টেকনাফ / নুনিয়ারছড়া জেটি"
+          },
+          "toHub": {
+            "en": "Saint Martin's Coral Jetty",
+            "bn": "সেন্টমার্টিন দ্বীপ জেটি"
+          },
+          "operators": ["Keari Sindbad", "Karnaphuli Express", "Bay One Cruise"],
+          "durationMin": {
+            "min": 120,
+            "max": 138
+          },
+          "fareBdt": {
+            "min": 1100,
+            "max": 3200
+          }
+        }
+      ],
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["coxs-bazar", "dhaka", "multi", "dhaka to coxs-bazar"]
     }
   ],
   "stays": [
