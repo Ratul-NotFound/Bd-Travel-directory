@@ -1096,6 +1096,20 @@ export async function rejectCampaignTransaction(
  * Lists boost campaigns across all 64 districts joined with partner, package, latest payment,
  * and summed 30-day impressions, clicks, and CTR.
  */
+const VALID_CAMPAIGN_STATUSES = new Set([
+  "pending_payment",
+  "pending_review",
+  "scheduled",
+  "active",
+  "paused",
+  "expired",
+  "rejected",
+]);
+
+const NON_MANAGEABLE_CAMPAIGN_STATUSES = new Set(["pending_payment", "pending_review", "rejected"]);
+
+const MANAGEABLE_TARGET_STATUSES = new Set(["active", "paused", "expired"]);
+
 export async function listCampaigns(
   db: DbLike,
   filters: AdminCampaignFilters = {},
@@ -1104,6 +1118,10 @@ export async function listCampaigns(
   const districtFilter = filters.districtSlug?.trim() || "";
   const statusFilter = filters.status?.trim() || "";
   const searchFilter = filters.search?.trim().toLowerCase() || "";
+
+  if (statusFilter && statusFilter !== "all" && !VALID_CAMPAIGN_STATUSES.has(statusFilter)) {
+    return [];
+  }
 
   const cutoffDateStr = new Date(now.getTime() - TRAILING_WINDOW_DAYS * MS_PER_DAY)
     .toISOString()
@@ -1289,18 +1307,21 @@ export async function updateCampaignState(
       throw new CampaignNotFoundError(params.campaignId);
     }
 
-    const nextStatus = params.status ?? campaign.status;
-    if (
-      params.status === "active" &&
-      (campaign.status === "pending_review" ||
-        campaign.status === "pending_payment" ||
-        campaign.status === "rejected")
-    ) {
+    if (NON_MANAGEABLE_CAMPAIGN_STATUSES.has(campaign.status)) {
       throw new InvalidCampaignStateError(
-        `Campaign in ${campaign.status} state requires payment approval before activation`,
+        `Campaign in ${campaign.status} state cannot be modified via campaign management`,
         campaign.status,
       );
     }
+
+    if (params.status !== undefined && !MANAGEABLE_TARGET_STATUSES.has(params.status)) {
+      throw new InvalidCampaignStateError(
+        `Campaign status cannot be set to ${params.status} via campaign management`,
+        campaign.status,
+      );
+    }
+
+    const nextStatus = params.status ?? campaign.status;
 
     if (nextStatus === "active" && campaign.status !== "active") {
       const slotCheck = await countActiveSlotsForDistrictSlot(

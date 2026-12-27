@@ -1,6 +1,8 @@
 import {
+  InvalidCampaignStateError,
   hashSessionToken,
   listPendingApprovals,
+  updateCampaignState,
   type BoostCampaignRow,
   type DbLike,
   type PartnerRow,
@@ -950,5 +952,103 @@ describe("Admin approvals & campaign management API", () => {
       available: true,
     });
     expect(pending[0]?.partner.nameBn).toBe("সী ক্রাউন রিসোর্ট");
+  });
+
+  it("blocks ALL updateCampaignState mutations on pending_review, pending_payment, and rejected campaigns and validates GET /campaigns query filters", async () => {
+    const seed = makeSeedStore();
+    const pendingPaymentCampaign: BoostCampaignRow = {
+      ...seed.pendingCampaign,
+      id: CAMPAIGN_ID_2,
+      trackingCode: "64P-2026-PPAY01",
+      status: "pending_payment",
+    };
+    const rejectedCampaign: BoostCampaignRow = {
+      ...seed.pendingCampaign,
+      id: CAMPAIGN_ID_3,
+      trackingCode: "64P-2026-REJ01",
+      status: "rejected",
+      rejectionReason: "Invalid TrxID",
+    };
+
+    const db = createTransactionalMockDb({
+      pricing_packages: [seed.pkg],
+      partners: [seed.partner],
+      boost_campaigns: [seed.pendingCampaign, pendingPaymentCampaign, rejectedCampaign],
+      payments: [seed.pendingPayment],
+    });
+
+    const modLocals = { adminUser: makeAdmin("moderator", ADMIN_MOD_ID), csrfToken: "ok" };
+
+    // Prevent 2-step bypass: PATCH { status: "paused" }, { status: "expired" }, { extendDays: 30 } on non-approved states
+    for (const targetId of [CAMPAIGN_ID, CAMPAIGN_ID_2, CAMPAIGN_ID_3]) {
+      for (const body of [
+        { status: "paused" },
+        { status: "expired" },
+        { extendDays: 30 },
+        { priorityWeight: 200 },
+      ]) {
+        const res = await handleAdminCampaignPatch(
+          {
+            params: { id: targetId },
+            request: new Request(`https://64places.bd/api/v1/admin/campaigns/${targetId}`, {
+              method: "PATCH",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify(body),
+            }),
+            locals: modLocals,
+          },
+          { getDb: () => db, now: SAMPLE_NOW },
+        );
+        expect(res.status).toBe(409);
+        const json = (await res.json()) as { ok: boolean; code: string };
+        expect(json.ok).toBe(false);
+        expect(json.code).toBe("INVALID_CAMPAIGN_STATE");
+      }
+    }
+
+    // Verify zero mutations occurred on non-approved campaigns
+    expect(db.store.boost_campaigns.find((c) => c.id === CAMPAIGN_ID)?.status).toBe(
+      "pending_review",
+    );
+    expect(db.store.boost_campaigns.find((c) => c.id === CAMPAIGN_ID_2)?.status).toBe(
+      "pending_payment",
+    );
+    expect(db.store.boost_campaigns.find((c) => c.id === CAMPAIGN_ID_3)?.status).toBe("rejected");
+    expect(db.store.audit_logs).toHaveLength(0);
+
+    // Direct repo guard also forbids setting status back to pending_review/pending_payment/rejected
+    await expect(
+      updateCampaignState(db, {
+        campaignId: CAMPAIGN_ID,
+        adminUserId: ADMIN_MOD_ID,
+        status: "pending_review" as unknown as "paused",
+        now: SAMPLE_NOW,
+      }),
+    ).rejects.toBeInstanceOf(InvalidCampaignStateError);
+
+    // Validate ?status= and ?district= on GET /api/v1/admin/campaigns
+    const bogusStatusRes = await handleAdminCampaignsGet(
+      {
+        request: new Request("https://64places.bd/api/v1/admin/campaigns?status=bogus"),
+        locals: modLocals,
+      },
+      { getDb: () => db, now: SAMPLE_NOW },
+    );
+    expect(bogusStatusRes.status).toBe(400);
+    const bogusStatusJson = (await bogusStatusRes.json()) as { ok: boolean; code: string };
+    expect(bogusStatusJson.ok).toBe(false);
+    expect(bogusStatusJson.code).toBe("INVALID_INPUT");
+
+    const bogusDistrictRes = await handleAdminCampaignsGet(
+      {
+        request: new Request("https://64places.bd/api/v1/admin/campaigns?district=atlantis"),
+        locals: modLocals,
+      },
+      { getDb: () => db, now: SAMPLE_NOW },
+    );
+    expect(bogusDistrictRes.status).toBe(400);
+    const bogusDistrictJson = (await bogusDistrictRes.json()) as { ok: boolean; code: string };
+    expect(bogusDistrictJson.ok).toBe(false);
+    expect(bogusDistrictJson.code).toBe("INVALID_INPUT");
   });
 });

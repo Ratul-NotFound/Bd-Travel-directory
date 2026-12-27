@@ -88,6 +88,19 @@ const ManualPartnerInputSchema = z
     }
   });
 
+const CampaignStatusFilterSchema = z.enum([
+  "all",
+  "pending_payment",
+  "pending_review",
+  "scheduled",
+  "active",
+  "paused",
+  "expired",
+  "rejected",
+]);
+
+const DistrictFilterSchema = z.union([z.literal("all"), OfficialDistrictSlugSchema]);
+
 const CreateManualCampaignBodySchema = z.object({
   districtSlug: OfficialDistrictSlugSchema,
   slot: BoostSlotSchema,
@@ -157,6 +170,36 @@ export async function handleAdminCampaignsGet(
     return roleError;
   }
 
+  const url = new URL(request.url);
+  const rawDistrict =
+    (url.searchParams.get("district") ?? url.searchParams.get("districtSlug"))?.trim() || undefined;
+  const rawStatus = url.searchParams.get("status")?.trim() || undefined;
+  const search = url.searchParams.get("search") ?? url.searchParams.get("q") ?? undefined;
+
+  let districtSlug: string | undefined;
+  if (rawDistrict !== undefined) {
+    const parsedDistrict = DistrictFilterSchema.safeParse(rawDistrict);
+    if (!parsedDistrict.success) {
+      return adminJsonResponse(
+        { ok: false, code: "INVALID_INPUT", message: "Invalid district filter parameter." },
+        400,
+      );
+    }
+    districtSlug = parsedDistrict.data;
+  }
+
+  let status: string | undefined;
+  if (rawStatus !== undefined) {
+    const parsedStatus = CampaignStatusFilterSchema.safeParse(rawStatus);
+    if (!parsedStatus.success) {
+      return adminJsonResponse(
+        { ok: false, code: "INVALID_INPUT", message: "Invalid status filter parameter." },
+        400,
+      );
+    }
+    status = parsedStatus.data;
+  }
+
   const db = resolveDbSafely(deps.getDb ?? getDb);
   if (!db) {
     return adminJsonResponse(
@@ -164,12 +207,6 @@ export async function handleAdminCampaignsGet(
       503,
     );
   }
-
-  const url = new URL(request.url);
-  const districtSlug =
-    url.searchParams.get("district") ?? url.searchParams.get("districtSlug") ?? undefined;
-  const status = url.searchParams.get("status") ?? undefined;
-  const search = url.searchParams.get("search") ?? url.searchParams.get("q") ?? undefined;
 
   const listFn = deps.listCampaigns ?? listCampaigns;
   const timeoutMs = deps.timeoutMs ?? CAMPAIGNS_DB_TIMEOUT_MS;
