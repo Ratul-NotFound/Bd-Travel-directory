@@ -18,6 +18,7 @@
     "format": "prettier --write .",
     "build": "pnpm -r build",
     "validate:seed": "tsx scripts/validate-seed.ts",
+    "audit:completeness": "tsx scripts/audit-completeness.ts",
     "check:budget": "tsx scripts/check-bundle-budget.ts",
     "check:csp": "tsx scripts/check-csp-hashes.ts"
   },
