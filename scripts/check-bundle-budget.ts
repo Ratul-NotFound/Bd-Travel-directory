@@ -317,7 +317,7 @@ async function walkHtmlFiles(
  * Fails loudly if `<distDir>` itself is missing, while returning `[]` when `_astro`
  * contains zero JS files (static zero-JS pages).
  */
-export async function collectAstroJsBundles(distDir: string): Promise<JsBundleFile[]> {
+export async function collectAstroJsBundles(distDir?: string): Promise<JsBundleFile[]> {
   const staticDir = resolveWebStaticDir(distDir);
   await assertDistDirectory(staticDir);
 
@@ -344,7 +344,7 @@ export async function collectAstroJsBundles(distDir: string): Promise<JsBundleFi
  * Scans every built HTML file in `<distDir>` (excluding `<distDir>/pagefind/`)
  * and resolves the gzipped size of each referenced `/_astro/*.js` script.
  */
-export async function collectPerRouteJsBudgets(distDir: string): Promise<RouteJsInput[]> {
+export async function collectPerRouteJsBudgets(distDir?: string): Promise<RouteJsInput[]> {
   const staticDir = resolveWebStaticDir(distDir);
   await assertDistDirectory(staticDir);
 
@@ -384,7 +384,7 @@ export async function checkBundleBudget(
   distDir?: string,
   maxBytes: number = DEFAULT_MAX_JS_GZIP_BYTES,
 ): Promise<BudgetEvaluation> {
-  const files = await collectAstroJsBundles(resolveWebStaticDir(distDir));
+  const files = await collectAstroJsBundles(distDir);
   return evaluatePageJsBudget(files, maxBytes);
 }
 
@@ -392,7 +392,7 @@ export async function checkPerRouteBundleBudget(
   distDir?: string,
   options: PerRouteBudgetOptions = {},
 ): Promise<PerRouteBudgetEvaluation> {
-  const routeInputs = await collectPerRouteJsBudgets(resolveWebStaticDir(distDir));
+  const routeInputs = await collectPerRouteJsBudgets(distDir);
   return evaluatePerRouteJsBudgets(routeInputs, options);
 }
 

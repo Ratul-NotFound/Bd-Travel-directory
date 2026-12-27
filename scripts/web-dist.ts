@@ -43,5 +43,3 @@ export function resolveWebStaticDir(rootOrDistDir?: string): string {
   }
   return resolved;
 }
-
-export const resolveWebDistStaticDir = resolveWebStaticDir;
