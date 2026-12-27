@@ -12,6 +12,7 @@ import { isRouteStale, type DistrictBundle } from "@64places/schema";
 import { LocalJsonContentSource } from "./content/local-source.js";
 
 const DEFAULT_CHECK_TIMEOUT_MS = 4_000;
+const MAX_REDIRECTS = 4;
 const LINK_CHECK_CONCURRENCY = 5;
 const STALE_ROUTE_THRESHOLD_DAYS = 90;
 const BD_UTC_OFFSET_MS = 6 * 3_600_000;
@@ -71,9 +72,10 @@ function isBlockedIpv4(host: string): boolean {
 }
 
 function isBlockedHost(rawHostname: string): boolean {
-  const normalized = rawHostname.toLowerCase();
-  const bare =
-    normalized.startsWith("[") && normalized.endsWith("]") ? normalized.slice(1, -1) : normalized;
+  const bare = rawHostname
+    .toLowerCase()
+    .replace(/^\[|\]$/g, "")
+    .replace(/\.+$/, "");
 
   if (!bare) {
     return true;
@@ -104,16 +106,10 @@ function isBlockedHost(rawHostname: string): boolean {
   return isBlockedIpv4(bare);
 }
 
-/**
- * Validates that `rawUrl` is a public `https://` target (blocking SSRF targets such as HTTP,
- * localhost, and private/metadata IP ranges) and performs a bounded `HEAD` request (falling back
- * to `GET` on HTTP `405`) with an `AbortController` timeout. Never throws unhandled rejections.
- */
-export async function checkUrlHealth(
+function validatePublicHttpsUrl(
   rawUrl: string,
-  timeoutMs: number = DEFAULT_CHECK_TIMEOUT_MS,
-  fetchImpl: typeof fetch = globalThis.fetch,
-): Promise<UrlHealthResult> {
+  baseUrl?: string,
+): { ok: true; url: string } | { ok: false; error: string } {
   const trimmed = rawUrl.trim();
   if (!trimmed) {
     return { ok: false, error: "INVALID_URL" };
@@ -121,7 +117,7 @@ export async function checkUrlHealth(
 
   let parsed: URL;
   try {
-    parsed = new URL(trimmed);
+    parsed = baseUrl ? new URL(trimmed, baseUrl) : new URL(trimmed);
   } catch {
     return { ok: false, error: "INVALID_URL" };
   }
@@ -134,65 +130,119 @@ export async function checkUrlHealth(
     return { ok: false, error: "SSRF_BLOCKED_HOST" };
   }
 
+  return { ok: true, url: parsed.toString() };
+}
+
+async function fetchHopWithAbort(
+  url: string,
+  signal: AbortSignal,
+  timeoutMs: number,
+  fetchImpl: typeof fetch,
+): Promise<Response> {
+  return new Promise<Response>((resolve, reject) => {
+    const onAbort = () => {
+      reject(new Error(`Request timed out after ${timeoutMs}ms`));
+    };
+    if (signal.aborted) {
+      onAbort();
+      return;
+    }
+    signal.addEventListener("abort", onAbort, { once: true });
+
+    Promise.resolve(
+      fetchImpl(url, {
+        method: "HEAD",
+        redirect: "manual",
+        signal,
+      }),
+    )
+      .then(async (res) => {
+        if (res.status === 405 && !signal.aborted) {
+          await res.body?.cancel().catch(() => {});
+          return fetchImpl(url, {
+            method: "GET",
+            redirect: "manual",
+            signal,
+          });
+        }
+        return res;
+      })
+      .then((res) => {
+        signal.removeEventListener("abort", onAbort);
+        resolve(res);
+      })
+      .catch((err) => {
+        signal.removeEventListener("abort", onAbort);
+        reject(err);
+      });
+  });
+}
+
+/**
+ * Validates that `rawUrl` is a public `https://` target (blocking SSRF targets such as HTTP,
+ * localhost, trailing-dot hostnames, and private/metadata IP ranges) and performs a bounded `HEAD`
+ * request (falling back to `GET` on HTTP `405`, and manually validating up to 4 redirects) with
+ * an `AbortController` timeout. Never throws unhandled rejections.
+ */
+export async function checkUrlHealth(
+  rawUrl: string,
+  timeoutMs: number = DEFAULT_CHECK_TIMEOUT_MS,
+  fetchImpl: typeof fetch = globalThis.fetch,
+): Promise<UrlHealthResult> {
+  const initialValidation = validatePublicHttpsUrl(rawUrl);
+  if (!initialValidation.ok) {
+    return { ok: false, error: initialValidation.error };
+  }
+
   const effectiveTimeoutMs =
     Number.isFinite(timeoutMs) && timeoutMs > 0 ? Math.floor(timeoutMs) : DEFAULT_CHECK_TIMEOUT_MS;
   const controller = new AbortController();
-  let timerId: ReturnType<typeof setTimeout> | undefined;
+  const timerId = setTimeout(() => {
+    controller.abort();
+  }, effectiveTimeoutMs);
 
   try {
-    const safeUrl = parsed.toString();
-    const response = await new Promise<Response>((resolve, reject) => {
-      const onAbort = () => {
-        reject(new Error(`Request timed out after ${effectiveTimeoutMs}ms`));
-      };
-      controller.signal.addEventListener("abort", onAbort, { once: true });
-      timerId = setTimeout(() => {
-        controller.abort();
-      }, effectiveTimeoutMs);
+    let currentUrl = initialValidation.url;
+    let redirects = 0;
 
-      Promise.resolve(
-        fetchImpl(safeUrl, {
-          method: "HEAD",
-          redirect: "follow",
-          signal: controller.signal,
-        }),
-      )
-        .then(async (res) => {
-          if (res.status === 405 && !controller.signal.aborted) {
-            await res.body?.cancel().catch(() => {});
-            return fetchImpl(safeUrl, {
-              method: "GET",
-              redirect: "follow",
-              signal: controller.signal,
-            });
-          }
-          return res;
-        })
-        .then((res) => {
-          controller.signal.removeEventListener("abort", onAbort);
-          resolve(res);
-        })
-        .catch((err) => {
-          controller.signal.removeEventListener("abort", onAbort);
-          reject(err);
-        });
-    });
+    while (true) {
+      const response = await fetchHopWithAbort(
+        currentUrl,
+        controller.signal,
+        effectiveTimeoutMs,
+        fetchImpl,
+      );
+      await response.body?.cancel().catch(() => {});
 
-    await response.body?.cancel().catch(() => {});
+      if (response.status >= 300 && response.status < 400) {
+        const location = response.headers.get("location")?.trim();
+        if (!location) {
+          return { ok: false, status: response.status, error: "REDIRECT_MISSING_LOCATION" };
+        }
+        if (redirects >= MAX_REDIRECTS) {
+          return { ok: false, status: response.status, error: "TOO_MANY_REDIRECTS" };
+        }
+        const nextValidation = validatePublicHttpsUrl(location, currentUrl);
+        if (!nextValidation.ok) {
+          return { ok: false, status: response.status, error: nextValidation.error };
+        }
+        currentUrl = nextValidation.url;
+        redirects += 1;
+        continue;
+      }
 
-    if (response.ok) {
-      return { ok: true, status: response.status };
+      if (response.ok) {
+        return { ok: true, status: response.status };
+      }
+      return { ok: false, status: response.status, error: `HTTP_${response.status}` };
     }
-    return { ok: false, status: response.status, error: `HTTP_${response.status}` };
   } catch (error) {
     if (controller.signal.aborted) {
       return { ok: false, error: `Request timed out after ${effectiveTimeoutMs}ms` };
     }
     return { ok: false, error: error instanceof Error ? error.message : String(error) };
   } finally {
-    if (timerId !== undefined) {
-      clearTimeout(timerId);
-    }
+    clearTimeout(timerId);
   }
 }
 

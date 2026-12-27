@@ -537,6 +537,10 @@ describe("checkUrlHealth & runWithConcurrency (Review Focus #3)", () => {
       "https://172.16.0.10/",
       "https://[::1]/",
       "https://localhost/api",
+      "https://localhost./health",
+      "https://foo.localhost./",
+      "https://metadata.google.internal./",
+      "https://printer.local./",
       "not-a-valid-url",
     ];
 
@@ -547,6 +551,58 @@ describe("checkUrlHealth & runWithConcurrency (Review Focus #3)", () => {
     }
 
     expect(fetchMock).not.toHaveBeenCalled();
+  });
+
+  it("blocks SSRF redirects to private/http targets without issuing a follow-up request and caps redirect hops", async () => {
+    const ssrfRedirectFetch = vi.fn().mockResolvedValueOnce(
+      new Response(null, {
+        status: 302,
+        headers: { Location: "http://169.254.169.254/latest/meta-data/" },
+      }),
+    );
+
+    const blockedRes = await checkUrlHealth(
+      "https://partner.example/",
+      1000,
+      ssrfRedirectFetch as unknown as typeof fetch,
+    );
+    expect(blockedRes.ok).toBe(false);
+    expect(blockedRes.status).toBe(302);
+    expect(ssrfRedirectFetch).toHaveBeenCalledTimes(1);
+    expect(ssrfRedirectFetch.mock.calls[0]?.[1]?.redirect).toBe("manual");
+
+    const safeRedirectFetch = vi
+      .fn()
+      .mockResolvedValueOnce(
+        new Response(null, {
+          status: 301,
+          headers: { Location: "https://partner.example/landing" },
+        }),
+      )
+      .mockResolvedValueOnce(new Response(null, { status: 200 }));
+
+    const okRes = await checkUrlHealth(
+      "https://partner.example/",
+      1000,
+      safeRedirectFetch as unknown as typeof fetch,
+    );
+    expect(okRes).toEqual({ ok: true, status: 200 });
+    expect(safeRedirectFetch).toHaveBeenCalledTimes(2);
+
+    const loopFetch = vi.fn(
+      async () =>
+        new Response(null, {
+          status: 302,
+          headers: { Location: "https://partner.example/next" },
+        }),
+    );
+    const loopRes = await checkUrlHealth(
+      "https://partner.example/",
+      1000,
+      loopFetch as unknown as typeof fetch,
+    );
+    expect(loopRes.ok).toBe(false);
+    expect(loopFetch.mock.calls.length).toBeLessThanOrEqual(5);
   });
 
   it("falls back to GET when HEAD returns 405 and returns ok for 200", async () => {
