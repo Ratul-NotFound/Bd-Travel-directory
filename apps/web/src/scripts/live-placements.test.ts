@@ -330,6 +330,41 @@ describe("buildFeaturedPartnerCard", () => {
     );
     expect(anchors.some((a) => (a.getAttribute("href") ?? "").startsWith("http://"))).toBe(false);
   });
+
+  it("renders accessible thumbnail <img> only for valid https imageUrl and hides cleanly on error", () => {
+    const { doc } = createFakeDocument();
+    const withImage = buildFeaturedPartnerCard(
+      { ...samplePartner, imageUrl: "https://cdn.example.com/lodge.jpg" },
+      "en",
+      { doc },
+    ) as unknown as FakeElementNode;
+
+    const imgs = collectAllNodes(withImage).filter((n) => n.tagName === "IMG");
+    expect(imgs).toHaveLength(1);
+    const img = imgs[0]!;
+    expect(img.getAttribute("src")).toBe("https://cdn.example.com/lodge.jpg");
+    expect(img.getAttribute("width")).toBe("56");
+    expect(img.getAttribute("height")).toBe("56");
+    expect(img.getAttribute("loading")).toBe("lazy");
+    expect(img.getAttribute("decoding")).toBe("async");
+    expect(img.getAttribute("alt")).toBe("");
+    expect(img.className).toContain(
+      "h-14 w-14 shrink-0 rounded-lg object-cover border border-border-subtle",
+    );
+
+    for (const handler of img.listeners.get("error") ?? []) {
+      handler({ target: img });
+    }
+    expect(img.hidden).toBe(true);
+    expect(img.classList.contains("hidden")).toBe(true);
+
+    const unsafeImage = buildFeaturedPartnerCard(
+      { ...samplePartner, imageUrl: "http://insecure.example/photo.jpg" },
+      "en",
+      { doc },
+    ) as unknown as FakeElementNode;
+    expect(collectAllNodes(unsafeImage).some((n) => n.tagName === "IMG")).toBe(false);
+  });
 });
 
 describe("buildDistrictOverrideBanner", () => {
@@ -519,5 +554,74 @@ describe("hydrateLiveDistrictPlacements", () => {
     const script = head.querySelector('script[src*="pagead2.googlesyndication.com"]');
     expect(script).not.toBeNull();
     expect(script?.src).toContain("ca-pub-1234567890123456");
+  });
+
+  it("initializes district-inline AdSense <ins> with slotId and pushes {} to window.adsbygoogle", async () => {
+    const fakeWindow: { adsbygoogle?: unknown[] } = {};
+    vi.stubGlobal("window", fakeWindow);
+    try {
+      const { doc, root } = createFakeDocument();
+      const districtRoot = createFakeNode("div");
+      districtRoot.setAttribute("data-live-district-root", "");
+      districtRoot.setAttribute("data-district-slug", "sylhet");
+      districtRoot.setAttribute("data-lang", "en");
+
+      const adSlotEl = createFakeNode("div");
+      adSlotEl.setAttribute("data-ad-slot", "");
+      adSlotEl.setAttribute("data-ad-slot-key", "district-inline");
+      adSlotEl.className = "hidden";
+
+      districtRoot.appendChild(adSlotEl);
+      root.appendChild(districtRoot);
+
+      const fetchMock = vi.fn().mockResolvedValue({
+        ok: true,
+        json: async () => ({
+          ok: true,
+          degraded: false,
+          districtSlug: "sylhet",
+          placements: { "stay-slot": [], "food-slot": [], "shop-slot": [], "hero-banner": [] },
+          overrides: [],
+          monetization: {
+            adsense: {
+              enabled: true,
+              publisherId: "ca-pub-1234567890123456",
+              density: "balanced",
+              slotIds: { "district-inline": "1122334455" },
+            },
+            affiliates: {
+              enabled: false,
+              bookingAid: "",
+              agodaCid: "",
+              gozayaanRef: "",
+              sharetripRef: "",
+              shohozRef: "",
+            },
+            payments: {
+              bkashNumber: "",
+              bkashType: "personal",
+              nagadNumber: "",
+              nagadType: "personal",
+              sslcommerzEnabled: false,
+              sslcommerzSandbox: true,
+            },
+            seasonalSpotlight: { month: 1, featuredDistrictSlugs: [], autoRotate: true },
+          },
+        }),
+      });
+
+      await hydrateLiveDistrictPlacements({
+        doc,
+        fetchImpl: fetchMock as unknown as typeof fetch,
+        sendBeaconImpl: vi.fn(),
+      });
+
+      const ins = adSlotEl.querySelector("ins");
+      expect(ins).not.toBeNull();
+      expect(ins?.getAttribute("data-ad-slot")).toBe("1122334455");
+      expect(fakeWindow.adsbygoogle).toEqual([{}]);
+    } finally {
+      vi.unstubAllGlobals();
+    }
   });
 });

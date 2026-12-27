@@ -20,6 +20,7 @@ import {
   checkSlotAvailability,
   getPublicMonetizationSettings,
   listPricingPackages,
+  pickSlotMaxCapacity,
   type SlotAvailability,
 } from "@64places/db";
 import { BoostSlotSchema, OfficialDistrictSlugSchema } from "@64places/schema";
@@ -71,6 +72,7 @@ let packageRows: Array<{
   slot: BoostSlot;
   durationDays: number;
   priceBdt: number;
+  maxSlotsPerDistrict: number;
   isActive: boolean;
 }> = buildSeedPricingPackages();
 
@@ -137,20 +139,35 @@ try {
   // Fail open with default seed pricing & availability preview.
 }
 
+const packageBySlug = new Map(packageRows.map((pkg) => [pkg.slug, pkg]));
 const priceLookup: Record<string, number> = {};
 for (const tier of DISTRICT_PRICING_TIERS) {
   for (const slot of BOOST_SLOTS) {
     for (const duration of BOOST_DURATION_DAYS) {
-      const fallback = getPackagePriceBdt(tier, slot, duration);
-      if (fallback !== null) {
-        priceLookup[buildPackageSlug(tier, slot, duration)] = fallback;
+      const slug = buildPackageSlug(tier, slot, duration);
+      const existingPkg = packageBySlug.get(slug);
+      if (existingPkg) {
+        if (existingPkg.isActive) {
+          priceLookup[slug] = existingPkg.priceBdt;
+        }
+      } else {
+        const fallback = getPackagePriceBdt(tier, slot, duration);
+        if (fallback !== null) {
+          priceLookup[slug] = fallback;
+        }
       }
     }
   }
 }
-for (const pkg of packageRows) {
-  if (pkg.isActive && (pkg.durationDays === 30 || pkg.durationDays === 90 || pkg.durationDays === 180)) {
-    priceLookup[pkg.slug] = pkg.priceBdt;
+
+const slotCaps: Record<DistrictPricingTier, Record<BoostSlot, number>> = {
+  tier_a: { ...SLOT_MAX_CAPACITY },
+  tier_b: { ...SLOT_MAX_CAPACITY },
+  tier_c: { ...SLOT_MAX_CAPACITY },
+};
+for (const tier of DISTRICT_PRICING_TIERS) {
+  for (const slot of BOOST_SLOTS) {
+    slotCaps[tier][slot] = pickSlotMaxCapacity(packageRows, tier, slot);
   }
 }
 
@@ -199,14 +216,24 @@ const accountTypeLabels: Record<"personal" | "merchant" | "agent", { en: string;
 };
 
 const initialTier = getDistrictPricingTier(initialDistrict);
-const initialPrice = priceLookup[buildPackageSlug(initialTier, initialSlot, 30)] ?? 1500;
-const initialAvail = initialAvailabilityMap[initialSlot];
+const slotHasActivePackage = (tier: DistrictPricingTier, slot: BoostSlot): boolean =>
+  BOOST_DURATION_DAYS.some((d) => typeof priceLookup[buildPackageSlug(tier, slot, d)] === "number");
+const resolvedInitialSlot: BoostSlot = slotHasActivePackage(initialTier, initialSlot)
+  ? initialSlot
+  : (BOOST_SLOTS.find((s) => slotHasActivePackage(initialTier, s)) ?? initialSlot);
+const resolvedInitialDuration =
+  BOOST_DURATION_DAYS.find(
+    (d) => typeof priceLookup[buildPackageSlug(initialTier, resolvedInitialSlot, d)] === "number",
+  ) ?? 30;
+const initialPrice = priceLookup[buildPackageSlug(initialTier, resolvedInitialSlot, resolvedInitialDuration)];
+const initialAvail = initialAvailabilityMap[resolvedInitialSlot];
 
 const clientBootstrapJson = JSON.stringify({
   lang,
   districtTiers: Object.fromEntries(districts.map((d) => [d.slug, d.tier])),
   priceLookup,
-  slotMaxCapacity: SLOT_MAX_CAPACITY,
+  slotMaxCapacity: slotCaps[initialTier],
+  slotCaps,
   tierNames: Object.fromEntries(
     DISTRICT_PRICING_TIERS.map((t) => [t, isBangla ? tierLabels[t].bn : tierLabels[t].en]),
   ),
@@ -234,6 +261,7 @@ const copy = isBangla
       selectedSlotLabel: "লাইভ স্লট",
       slotsOpenText: "টি স্লট খালি আছে",
       slotsFullText: "এই মুহূর্তে স্লট পূর্ণ",
+      unavailableLabel: "অনুপলব্ধ",
       paymentFailedBanner:
         "SSLCommerz পেমেন্ট সম্পন্ন হয়নি। আপনি চাইলে নিচে থেকে আবার চেষ্টা করতে পারেন অথবা বিকাশ/নগদে পেমেন্ট পাঠাতে পারেন।",
       paymentCancelledBanner:
@@ -315,6 +343,7 @@ const copy = isBangla
       selectedSlotLabel: "Live Slot Capacity",
       slotsOpenText: "slot(s) available",
       slotsFullText: "Slot currently full",
+      unavailableLabel: "Unavailable",
       paymentFailedBanner:
         "Your SSLCommerz payment did not complete. You can retry below or switch to manual bKash / Nagad.",
       paymentCancelledBanner:
@@ -437,17 +466,17 @@ const copy = isBangla
         <tbody class="divide-y divide-border-subtle">
           {
             DISTRICT_PRICING_TIERS.map((tier) => {
-              const p30 = priceLookup[buildPackageSlug(tier, "stay-slot", 30)] ?? 0;
-              const p90 = priceLookup[buildPackageSlug(tier, "stay-slot", 90)] ?? 0;
-              const p180 = priceLookup[buildPackageSlug(tier, "stay-slot", 180)] ?? 0;
-              const hero30 = priceLookup[buildPackageSlug(tier, "hero-banner", 30)] ?? 0;
+              const p30 = priceLookup[buildPackageSlug(tier, "stay-slot", 30)];
+              const p90 = priceLookup[buildPackageSlug(tier, "stay-slot", 90)];
+              const p180 = priceLookup[buildPackageSlug(tier, "stay-slot", 180)];
+              const hero30 = priceLookup[buildPackageSlug(tier, "hero-banner", 30)];
               const isSelectedTier = tier === initialTier;
               return (
                 <tr
                   data-pricing-row={tier}
                   class:list={[
                     "transition-colors",
-                    isSelectedTier ? "bg-river-soft/60" : "",
+                    isSelectedTier ? "bg-river-soft" : "",
                   ]}
                 >
                   <td class="py-3 pr-4 align-top">
@@ -459,10 +488,23 @@ const copy = isBangla
                     </div>
                   </td>
                   <td class="py-3 pr-4 align-top font-semibold text-ink whitespace-nowrap">
-                    {formatBdt(p30, lang)} / {formatBdt(p90, lang)} / {formatBdt(p180, lang)}
+                    {[p30, p90, p180].map((p, idx) => (
+                      <>
+                        {idx > 0 && " / "}
+                        {typeof p === "number" ? (
+                          formatBdt(p, lang)
+                        ) : (
+                          <span class="text-ink-muted">{copy.unavailableLabel}</span>
+                        )}
+                      </>
+                    ))}
                   </td>
                   <td class="py-3 align-top font-semibold text-ink whitespace-nowrap">
-                    {formatBdt(hero30, lang)}
+                    {typeof hero30 === "number" ? (
+                      formatBdt(hero30, lang)
+                    ) : (
+                      <span class="text-ink-muted">{copy.unavailableLabel}</span>
+                    )}
                   </td>
                 </tr>
               );
@@ -483,6 +525,7 @@ const copy = isBangla
     data-submitting={copy.submittingText}
     data-slots-open={copy.slotsOpenText}
     data-slots-full={copy.slotsFullText}
+    data-unavailable={copy.unavailableLabel}
     data-err-bilingual={copy.errRequiredBilingual}
     data-err-fields={copy.errRequiredFields}
     data-err-manual-payment={copy.errManualPayment}
@@ -508,7 +551,7 @@ const copy = isBangla
           {copy.selectedPriceLabel}
         </div>
         <div data-summary-price class="mt-1 text-lg font-extrabold text-river">
-          {formatBdt(initialPrice, lang)}
+          {typeof initialPrice === "number" ? formatBdt(initialPrice, lang) : copy.unavailableLabel}
         </div>
       </div>
       <div>
@@ -572,11 +615,20 @@ const copy = isBangla
               class="min-h-[44px] w-full rounded-md border border-border-strong bg-card px-3 text-sm font-medium text-ink"
             >
               {
-                BOOST_SLOTS.map((s) => (
-                  <option value={s} selected={s === initialSlot}>
-                    {isBangla ? slotLabels[s].bn : slotLabels[s].en}
-                  </option>
-                ))
+                BOOST_SLOTS.map((s) => {
+                  const activeForTier = slotHasActivePackage(initialTier, s);
+                  const label = isBangla ? slotLabels[s].bn : slotLabels[s].en;
+                  return (
+                    <option
+                      value={s}
+                      selected={s === resolvedInitialSlot}
+                      disabled={!activeForTier}
+                      data-base-label={label}
+                    >
+                      {activeForTier ? label : `${label} (${copy.unavailableLabel})`}
+                    </option>
+                  );
+                })
               }
             </select>
           </div>
@@ -589,11 +641,25 @@ const copy = isBangla
               class="min-h-[44px] w-full rounded-md border border-border-strong bg-card px-3 text-sm font-medium text-ink"
             >
               {
-                BOOST_DURATION_DAYS.map((days) => (
-                  <option value={String(days)}>
-                    {isBangla ? `${toBanglaDigits(days)} ${copy.daysUnit}` : `${days} ${copy.daysUnit}`}
-                  </option>
-                ))
+                BOOST_DURATION_DAYS.map((days) => {
+                  const isActiveCombo =
+                    typeof priceLookup[buildPackageSlug(initialTier, resolvedInitialSlot, days)] === "number";
+                  const isHeroDisallowed = resolvedInitialSlot === "hero-banner" && days !== 30;
+                  const label = isBangla
+                    ? `${toBanglaDigits(days)} ${copy.daysUnit}`
+                    : `${days} ${copy.daysUnit}`;
+                  return (
+                    <option
+                      value={String(days)}
+                      selected={days === resolvedInitialDuration}
+                      disabled={!isActiveCombo}
+                      hidden={isHeroDisallowed}
+                      data-base-label={label}
+                    >
+                      {isActiveCombo ? label : `${label} (${copy.unavailableLabel})`}
+                    </option>
+                  );
+                })
               }
             </select>
           </div>
@@ -950,6 +1016,7 @@ const copy = isBangla
       districtTiers: Record<string, string>;
       priceLookup: Record<string, number>;
       slotMaxCapacity: Record<string, number>;
+      slotCaps?: Record<string, Record<string, number>>;
       tierNames: Record<string, string>;
       initialAvailability: Record<
         string,
@@ -995,17 +1062,46 @@ const copy = isBangla
     const submittingLabel = root.dataset.submitting ?? "Submitting…";
     const slotsOpenText = root.dataset.slotsOpen ?? "slot(s) available";
     const slotsFullText = root.dataset.slotsFull ?? "Slot currently full";
+    const unavailableLabel = root.dataset.unavailable ?? "Unavailable";
+    let isSubmitting = false;
 
     const syncDurationOptions = () => {
-      if (!slotSelect || !durationSelect) return;
+      if (!districtSelect || !slotSelect || !durationSelect) return;
+      const tier = bootstrap.districtTiers[districtSelect.value] ?? "tier_c";
+
+      for (const opt of Array.from(slotSelect.options)) {
+        const baseLabel = opt.dataset.baseLabel ?? opt.textContent ?? opt.value;
+        opt.dataset.baseLabel = baseLabel;
+        const slotActive = ["30", "90", "180"].some(
+          (d) => typeof bootstrap.priceLookup[`${tier}:${opt.value}:${d}`] === "number",
+        );
+        opt.disabled = !slotActive;
+        opt.textContent = slotActive ? baseLabel : `${baseLabel} (${unavailableLabel})`;
+      }
+      if (slotSelect.selectedOptions[0]?.disabled) {
+        const firstEnabledSlot = Array.from(slotSelect.options).find((o) => !o.disabled);
+        if (firstEnabledSlot) {
+          slotSelect.value = firstEnabledSlot.value;
+        }
+      }
+
       const isHero = slotSelect.value === "hero-banner";
       for (const opt of Array.from(durationSelect.options)) {
-        const disabled = isHero && opt.value !== "30";
-        opt.disabled = disabled;
-        opt.hidden = disabled;
+        const baseLabel = opt.dataset.baseLabel ?? opt.textContent ?? opt.value;
+        opt.dataset.baseLabel = baseLabel;
+        const isActive =
+          typeof bootstrap.priceLookup[`${tier}:${slotSelect.value}:${opt.value}`] === "number";
+        opt.disabled = !isActive;
+        opt.hidden = isHero && opt.value !== "30";
+        opt.textContent = isActive ? baseLabel : `${baseLabel} (${unavailableLabel})`;
       }
-      if (isHero && durationSelect.value !== "30") {
-        durationSelect.value = "30";
+      if (durationSelect.selectedOptions[0]?.disabled) {
+        const firstEnabledDur = Array.from(durationSelect.options).find(
+          (o) => !o.disabled && !o.hidden,
+        );
+        if (firstEnabledDur) {
+          durationSelect.value = firstEnabledDur.value;
+        }
       }
     };
 
@@ -1014,16 +1110,20 @@ const copy = isBangla
       const tier = bootstrap.districtTiers[districtSelect.value] ?? "tier_c";
       const slug = `${tier}:${slotSelect.value}:${durationSelect.value}`;
       const price = bootstrap.priceLookup[slug];
+      const hasActivePackage = typeof price === "number";
 
       if (summaryTier) {
         summaryTier.textContent = bootstrap.tierNames[tier] ?? tier;
       }
       if (summaryPrice) {
-        summaryPrice.textContent = typeof price === "number" ? formatBdtClient(price) : "—";
+        summaryPrice.textContent = hasActivePackage ? formatBdtClient(price) : unavailableLabel;
+      }
+      if (submitBtn && !isSubmitting) {
+        submitBtn.disabled = !hasActivePackage;
       }
       for (const row of pricingRows) {
         const isCurrent = row.dataset.pricingRow === tier;
-        row.classList.toggle("bg-river-soft/60", isCurrent);
+        row.classList.toggle("bg-river-soft", isCurrent);
       }
     };
 
@@ -1047,7 +1147,8 @@ const copy = isBangla
       if (!districtSelect || !slotSelect) return;
       const district = districtSelect.value;
       const slot = slotSelect.value;
-      const maxSlots = bootstrap.slotMaxCapacity[slot] ?? 2;
+      const tier = bootstrap.districtTiers[district] ?? "tier_c";
+      const maxSlots = bootstrap.slotCaps?.[tier]?.[slot] ?? bootstrap.slotMaxCapacity[slot] ?? 2;
 
       try {
         const res = await fetch(
@@ -1094,6 +1195,7 @@ const copy = isBangla
     };
 
     districtSelect?.addEventListener("change", () => {
+      syncDurationOptions();
       syncPricingPreview();
       void refreshLiveAvailability();
     });
@@ -1194,12 +1296,21 @@ const copy = isBangla
         }
       }
 
+      const districtSlugVal = str("districtSlug");
+      const slotVal = str("slot");
+      const durationVal = str("durationDays");
+      const selectedTier = bootstrap.districtTiers[districtSlugVal] ?? "tier_c";
+      if (typeof bootstrap.priceLookup[`${selectedTier}:${slotVal}:${durationVal}`] !== "number") {
+        showError(unavailableLabel);
+        return;
+      }
+
       const payload: Record<string, unknown> = {
         lang: bootstrap.lang,
-        districtSlug: str("districtSlug"),
+        districtSlug: districtSlugVal,
         category: str("category"),
-        slot: str("slot"),
-        durationDays: Number(str("durationDays")),
+        slot: slotVal,
+        durationDays: Number(durationVal),
         priceRangeBdt,
         phone,
         ownerName,
@@ -1228,6 +1339,7 @@ const copy = isBangla
         payload.trxId = trxId;
       }
 
+      isSubmitting = true;
       if (submitBtn) {
         submitBtn.disabled = true;
         submitBtn.textContent = submittingLabel;
@@ -1287,10 +1399,11 @@ const copy = isBangla
       } catch {
         showError(root.dataset.errGeneric ?? "Network error.");
       } finally {
+        isSubmitting = false;
         if (submitBtn) {
-          submitBtn.disabled = false;
           syncPaymentUI();
         }
+        syncPricingPreview();
       }
     });
   }

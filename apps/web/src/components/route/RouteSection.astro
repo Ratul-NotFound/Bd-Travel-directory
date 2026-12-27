@@ -161,7 +161,7 @@ const copy = isBangla
               </div>
 
               {firstHub && lastHub && (
-                <div class="route-boarding-track flex flex-col gap-2 rounded-md border border-dashed border-border-strong bg-surface-muted/50 px-4 py-3 sm:flex-row sm:items-center sm:justify-between">
+                <div class="route-boarding-track flex flex-col gap-2 rounded-md border border-dashed border-border-strong px-4 py-3 sm:flex-row sm:items-center sm:justify-between">
                   <div class="flex flex-col">
                     <span class="font-mono text-[10px] font-bold uppercase tracking-widest text-ink-muted">
                       {isBangla ? "যাত্রা শুরু" : "DEPARTURE"}
@@ -173,11 +173,11 @@ const copy = isBangla
 
                   <div aria-hidden="true" class="flex items-center gap-2 sm:flex-1 sm:px-3">
                     <span class="h-2 w-2 shrink-0 rounded-full bg-river"></span>
-                    <span class="h-px flex-1 border-t-2 border-dashed border-river/50"></span>
+                    <span class="route-track-line h-px flex-1 border-t-2 border-dashed"></span>
                     <span class="rounded-full bg-card px-2 py-0.5 font-mono text-[11px] font-bold text-river shadow-sm">
                       {formatNum(route.totalDistanceKm)} {copy.distanceSuffix}
                     </span>
-                    <span class="h-px flex-1 border-t-2 border-dashed border-river/50"></span>
+                    <span class="route-track-line h-px flex-1 border-t-2 border-dashed"></span>
                     <span class="text-sm font-bold text-terracotta">→</span>
                   </div>
 
@@ -306,7 +306,7 @@ const copy = isBangla
               )}
 
               {route.fareClasses && route.fareClasses.length > 0 && (
-                <div class="flex flex-wrap items-center gap-2 rounded-md border border-border-subtle bg-surface-muted/40 px-3.5 py-2.5">
+                <div class="route-fare-classes flex flex-wrap items-center gap-2 rounded-md border border-border-subtle px-3.5 py-2.5">
                   <span class="text-xs font-bold text-ink">{copy.fareClassesLabel}</span>
                   {route.fareClasses.map((fc) => (
                     <Badge variant="neutral">
@@ -398,5 +398,17 @@ const copy = isBangla
 
   .route-tip {
     background-color: color-mix(in srgb, var(--accent-river-soft) 45%, var(--bg-card));
+  }
+
+  .route-boarding-track {
+    background-color: color-mix(in srgb, var(--bg-surface-muted) 50%, var(--bg-card));
+  }
+
+  .route-track-line {
+    border-color: color-mix(in srgb, var(--accent-river) 50%, transparent);
+  }
+
+  .route-fare-classes {
+    background-color: color-mix(in srgb, var(--bg-surface-muted) 40%, var(--bg-card));
   }
 </style>

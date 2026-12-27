@@ -114,9 +114,37 @@ export function buildFeaturedPartnerCard(
   badge.setAttribute("role", "note");
   header.appendChild(badge);
   header.appendChild(el(doc, "span", "text-xs font-semibold text-river", partner.priceRangeBdt));
-  card.appendChild(header);
 
-  card.appendChild(el(doc, "h3", "m-0 text-lg font-bold text-ink", pick(partner.name, lang)));
+  const safeImageUrl = sanitizeExternalUrl(partner.imageUrl);
+  const titleEl = el(doc, "h3", "m-0 text-lg font-bold text-ink", pick(partner.name, lang));
+  if (safeImageUrl) {
+    const topRow = el(doc, "div", "flex items-start gap-3");
+    const img = el(
+      doc,
+      "img",
+      "h-14 w-14 shrink-0 rounded-lg object-cover border border-border-subtle",
+    );
+    img.setAttribute("src", safeImageUrl);
+    img.setAttribute("width", "56");
+    img.setAttribute("height", "56");
+    img.setAttribute("loading", "lazy");
+    img.setAttribute("decoding", "async");
+    img.setAttribute("alt", "");
+    img.addEventListener("error", () => {
+      img.hidden = true;
+      img.classList.add("hidden");
+    });
+    const textCol = el(doc, "div", "flex min-w-0 flex-1 flex-col gap-1.5");
+    textCol.appendChild(header);
+    textCol.appendChild(titleEl);
+    topRow.appendChild(img);
+    topRow.appendChild(textCol);
+    card.appendChild(topRow);
+  } else {
+    card.appendChild(header);
+    card.appendChild(titleEl);
+  }
+
   card.appendChild(el(doc, "p", "m-0 text-sm text-ink-secondary", pick(partner.tagline, lang)));
   card.appendChild(el(doc, "p", "m-0 text-xs text-ink-muted", pick(partner.address, lang)));
 
@@ -302,12 +330,19 @@ function injectAdSenseSlots(
     ins.style.display = "block";
     ins.style.minHeight = "250px";
     ins.setAttribute("data-ad-client", adsense.publisherId);
-    const key = slotEl.dataset.adSlotKey ?? "district";
+    const key = slotEl.dataset.adSlotKey ?? "district-inline";
     const slotId = adsense.slotIds[key];
     if (slotId) ins.setAttribute("data-ad-slot", slotId);
     ins.setAttribute("data-ad-format", "auto");
     ins.setAttribute("data-full-width-responsive", "true");
     slotEl.appendChild(ins);
+    try {
+      const q = (window as unknown as { adsbygoogle?: unknown[] }).adsbygoogle ?? [];
+      (window as unknown as { adsbygoogle?: unknown[] }).adsbygoogle = q;
+      q.push({});
+    } catch {
+      // Ignore AdSense initialization errors if blocked by client extensions.
+    }
   });
 
   if (!doc.querySelector('script[src*="pagead2.googlesyndication.com"]')) {

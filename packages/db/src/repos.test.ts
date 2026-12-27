@@ -467,6 +467,64 @@ describe("@64places/db slot availability & partner application", () => {
     });
   });
 
+  it("honors dynamic pricing_packages.maxSlotsPerDistrict = 3 when 2 slots are used", async () => {
+    const db = createMockDb({
+      initial: {
+        pricing_packages: [
+          {
+            id: "pkg-stay-30",
+            slug: "tier_a:stay-slot:30",
+            districtTier: "tier_a",
+            slot: "stay-slot",
+            durationDays: 30,
+            priceBdt: 4500,
+            maxSlotsPerDistrict: 3,
+            isActive: true,
+          },
+          {
+            id: "pkg-stay-90",
+            slug: "tier_a:stay-slot:90",
+            districtTier: "tier_a",
+            slot: "stay-slot",
+            durationDays: 90,
+            priceBdt: 11500,
+            maxSlotsPerDistrict: 2,
+            isActive: true,
+          },
+        ],
+        boost_campaigns: [
+          {
+            id: "c1",
+            districtSlug: "coxs-bazar",
+            slot: "stay-slot",
+            status: "active",
+            startsAt: new Date("2026-12-01T00:00:00Z"),
+            endsAt: new Date("2027-01-10T00:00:00Z"),
+          },
+          {
+            id: "c2",
+            districtSlug: "coxs-bazar",
+            slot: "stay-slot",
+            status: "pending_review",
+            startsAt: null,
+            endsAt: null,
+          },
+        ],
+      },
+    });
+
+    const availability = await checkSlotAvailability(db, "coxs-bazar", "stay-slot", now);
+    expect(availability).toEqual({
+      available: true,
+      usedSlots: 2,
+      maxSlots: 3,
+      nextAvailableAt: null,
+    });
+
+    const applied = await submitPartnerApplication(db, makeValidApplyPayload(), now);
+    expect(applied.status).toBe("pending_review");
+  });
+
   it("submits valid manual bKash application and rejects duplicate normalized trxId", async () => {
     const db = createMockDb({
       initial: {

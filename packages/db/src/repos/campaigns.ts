@@ -4,6 +4,7 @@ import {
   getDistrictPricingTier,
   getPackagePriceBdt,
   type BoostSlot,
+  type DistrictPricingTier,
   type OfficialDistrictSlug,
 } from "@64places/config";
 import {
@@ -161,6 +162,56 @@ export function computeSlotAvailability(
 }
 
 /**
+ * Computes the effective max slot capacity for `(tier, slot)` from candidate `pricing_packages` rows.
+ */
+export function pickSlotMaxCapacity(
+  rows: ReadonlyArray<{
+    districtTier?: string | null;
+    slot?: string | null;
+    maxSlotsPerDistrict?: number | null;
+    isActive?: boolean | null;
+  }>,
+  tier: DistrictPricingTier,
+  slot: BoostSlot,
+): number {
+  const activeMatching = rows.filter(
+    (row) =>
+      row.districtTier === tier &&
+      row.slot === slot &&
+      row.isActive !== false &&
+      typeof row.maxSlotsPerDistrict === "number" &&
+      Number.isFinite(row.maxSlotsPerDistrict) &&
+      row.maxSlotsPerDistrict > 0,
+  );
+  if (activeMatching.length === 0) {
+    return SLOT_MAX_CAPACITY[slot];
+  }
+  return Math.max(...activeMatching.map((row) => row.maxSlotsPerDistrict as number));
+}
+
+/**
+ * Resolves the effective max slot capacity for `(tier, slot)` from `pricing_packages`,
+ * falling back to `SLOT_MAX_CAPACITY[slot]` when no active matching row exists.
+ */
+export async function resolveSlotMaxCapacity(
+  db: DbLike,
+  tier: DistrictPricingTier,
+  slot: BoostSlot,
+): Promise<number> {
+  const rows = await db
+    .select({
+      districtTier: pricingPackages.districtTier,
+      slot: pricingPackages.slot,
+      maxSlotsPerDistrict: pricingPackages.maxSlotsPerDistrict,
+      isActive: pricingPackages.isActive,
+    })
+    .from(pricingPackages)
+    .where(and(eq(pricingPackages.districtTier, tier), eq(pricingPackages.slot, slot)));
+
+  return pickSlotMaxCapacity(rows, tier, slot);
+}
+
+/**
  * Checks whether a district boost slot currently has remaining capacity.
  */
 export async function checkSlotAvailability(
@@ -169,23 +220,26 @@ export async function checkSlotAvailability(
   slot: BoostSlot,
   now: Date = new Date(),
 ): Promise<SlotAvailability> {
-  const maxSlots = SLOT_MAX_CAPACITY[slot];
-  const rows = await db
-    .select({
-      districtSlug: boostCampaigns.districtSlug,
-      slot: boostCampaigns.slot,
-      status: boostCampaigns.status,
-      startsAt: boostCampaigns.startsAt,
-      endsAt: boostCampaigns.endsAt,
-    })
-    .from(boostCampaigns)
-    .where(
-      and(
-        eq(boostCampaigns.districtSlug, districtSlug),
-        eq(boostCampaigns.slot, slot),
-        inArray(boostCampaigns.status, [...OCCUPYING_STATUSES]),
+  const tier = getDistrictPricingTier(districtSlug);
+  const [maxSlots, rows] = await Promise.all([
+    resolveSlotMaxCapacity(db, tier, slot),
+    db
+      .select({
+        districtSlug: boostCampaigns.districtSlug,
+        slot: boostCampaigns.slot,
+        status: boostCampaigns.status,
+        startsAt: boostCampaigns.startsAt,
+        endsAt: boostCampaigns.endsAt,
+      })
+      .from(boostCampaigns)
+      .where(
+        and(
+          eq(boostCampaigns.districtSlug, districtSlug),
+          eq(boostCampaigns.slot, slot),
+          inArray(boostCampaigns.status, [...OCCUPYING_STATUSES]),
+        ),
       ),
-    );
+  ]);
 
   const matching = rows.filter((row) => row.districtSlug === districtSlug && row.slot === slot);
   return computeSlotAvailability(matching, maxSlots, now);
@@ -481,14 +535,15 @@ export async function verifyGatewayPayment(
 }
 
 /**
- * Fetches live active placements (capped by `SLOT_MAX_CAPACITY`), active overrides, and safe monetization settings for a district.
+ * Fetches live active placements (capped by dynamic `maxSlotsPerDistrict`), active overrides, and safe monetization settings for a district.
  */
 export async function getPublicPlacementsForDistrict(
   db: DbLike,
   districtSlug: OfficialDistrictSlug,
   now: Date = new Date(),
 ): Promise<PublicPlacementsResponse> {
-  const [joinedRows, overrideRows, monetization] = await Promise.all([
+  const tier = getDistrictPricingTier(districtSlug);
+  const [joinedRows, overrideRows, monetization, tierPackageRows] = await Promise.all([
     db
       .select({
         campaign: boostCampaigns,
@@ -507,6 +562,15 @@ export async function getPublicPlacementsForDistrict(
       .orderBy(desc(boostCampaigns.priorityWeight), asc(boostCampaigns.createdAt)),
     listActiveDistrictOverrides(db, districtSlug, now),
     getPublicMonetizationSettings(db),
+    db
+      .select({
+        districtTier: pricingPackages.districtTier,
+        slot: pricingPackages.slot,
+        maxSlotsPerDistrict: pricingPackages.maxSlotsPerDistrict,
+        isActive: pricingPackages.isActive,
+      })
+      .from(pricingPackages)
+      .where(eq(pricingPackages.districtTier, tier)),
   ]);
 
   const nowMs = now.getTime();
@@ -545,9 +609,15 @@ export async function getPublicPlacementsForDistrict(
     "hero-banner": [],
   };
 
+  const slotMaxCache: Partial<Record<BoostSlot, number>> = {};
   for (const { campaign, partner } of activePairs) {
     const bucket = placements[campaign.slot];
-    if (bucket.length >= SLOT_MAX_CAPACITY[campaign.slot]) {
+    const maxCap = (slotMaxCache[campaign.slot] ??= pickSlotMaxCapacity(
+      tierPackageRows,
+      tier,
+      campaign.slot,
+    ));
+    if (bucket.length >= maxCap) {
       continue;
     }
     bucket.push({

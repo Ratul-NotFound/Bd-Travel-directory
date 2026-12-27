@@ -1,5 +1,4 @@
 import {
-  SLOT_MAX_CAPACITY,
   getDistrictPricingTier,
   getPackagePriceBdt,
   type BoostDurationDays,
@@ -25,7 +24,12 @@ import {
   type PaymentRow,
   type PricingPackageRow,
 } from "../schema.js";
-import { InvalidPackageError, SlotFullError } from "./campaigns.js";
+import {
+  InvalidPackageError,
+  SlotFullError,
+  pickSlotMaxCapacity,
+  resolveSlotMaxCapacity,
+} from "./campaigns.js";
 import { buildPackageSlug, buildSeedPricingPackages } from "./settings.js";
 
 const MS_PER_DAY = 86_400_000;
@@ -656,25 +660,28 @@ async function countActiveSlotsForDistrictSlot(
   now: Date,
   excludeCampaignId?: string,
 ): Promise<{ usedSlots: number; maxSlots: number; nextAvailableAt: Date | null }> {
-  const maxSlots = SLOT_MAX_CAPACITY[slot];
+  const tier = getDistrictPricingTier(districtSlug);
   const nowMs = now.getTime();
-  const rows = await db
-    .select({
-      id: boostCampaigns.id,
-      districtSlug: boostCampaigns.districtSlug,
-      slot: boostCampaigns.slot,
-      status: boostCampaigns.status,
-      startsAt: boostCampaigns.startsAt,
-      endsAt: boostCampaigns.endsAt,
-    })
-    .from(boostCampaigns)
-    .where(
-      and(
-        eq(boostCampaigns.districtSlug, districtSlug),
-        eq(boostCampaigns.slot, slot),
-        eq(boostCampaigns.status, "active"),
+  const [maxSlots, rows] = await Promise.all([
+    resolveSlotMaxCapacity(db, tier, slot),
+    db
+      .select({
+        id: boostCampaigns.id,
+        districtSlug: boostCampaigns.districtSlug,
+        slot: boostCampaigns.slot,
+        status: boostCampaigns.status,
+        startsAt: boostCampaigns.startsAt,
+        endsAt: boostCampaigns.endsAt,
+      })
+      .from(boostCampaigns)
+      .where(
+        and(
+          eq(boostCampaigns.districtSlug, districtSlug),
+          eq(boostCampaigns.slot, slot),
+          eq(boostCampaigns.status, "active"),
+        ),
       ),
-    );
+  ]);
 
   const activeMatching = rows.filter((row) => {
     if (excludeCampaignId && row.id === excludeCampaignId) {
@@ -746,26 +753,35 @@ export async function listPendingApprovals(
   const packageIds = Array.from(new Set(pendingCampaigns.map((c) => c.packageId)));
   const campaignIds = pendingCampaigns.map((c) => c.id);
 
-  const [partnerRows, packageRows, paymentRows, activeCampaignRows] = await Promise.all([
-    db.select().from(partners).where(inArray(partners.id, partnerIds)),
-    db.select().from(pricingPackages).where(inArray(pricingPackages.id, packageIds)),
-    db
-      .select()
-      .from(payments)
-      .where(inArray(payments.campaignId, campaignIds))
-      .orderBy(desc(payments.createdAt)),
-    db
-      .select({
-        id: boostCampaigns.id,
-        districtSlug: boostCampaigns.districtSlug,
-        slot: boostCampaigns.slot,
-        status: boostCampaigns.status,
-        startsAt: boostCampaigns.startsAt,
-        endsAt: boostCampaigns.endsAt,
-      })
-      .from(boostCampaigns)
-      .where(eq(boostCampaigns.status, "active")),
-  ]);
+  const [partnerRows, packageRows, allPackageRows, paymentRows, activeCampaignRows] =
+    await Promise.all([
+      db.select().from(partners).where(inArray(partners.id, partnerIds)),
+      db.select().from(pricingPackages).where(inArray(pricingPackages.id, packageIds)),
+      db
+        .select({
+          districtTier: pricingPackages.districtTier,
+          slot: pricingPackages.slot,
+          maxSlotsPerDistrict: pricingPackages.maxSlotsPerDistrict,
+          isActive: pricingPackages.isActive,
+        })
+        .from(pricingPackages),
+      db
+        .select()
+        .from(payments)
+        .where(inArray(payments.campaignId, campaignIds))
+        .orderBy(desc(payments.createdAt)),
+      db
+        .select({
+          id: boostCampaigns.id,
+          districtSlug: boostCampaigns.districtSlug,
+          slot: boostCampaigns.slot,
+          status: boostCampaigns.status,
+          startsAt: boostCampaigns.startsAt,
+          endsAt: boostCampaigns.endsAt,
+        })
+        .from(boostCampaigns)
+        .where(eq(boostCampaigns.status, "active")),
+    ]);
 
   const partnerById = new Map<string, PartnerRow>();
   for (const row of partnerRows) {
@@ -806,7 +822,11 @@ export async function listPendingApprovals(
     const latestPayment = selectLatestPayment(paymentsByCampaignId.get(campaign.id) ?? []);
     const key = `${campaign.districtSlug}:${campaign.slot}`;
     const activeRowsForSlot = activeByKey.get(key) ?? [];
-    const maxSlots = SLOT_MAX_CAPACITY[campaign.slot];
+    const maxSlots = pickSlotMaxCapacity(
+      allPackageRows,
+      getDistrictPricingTier(campaign.districtSlug),
+      campaign.slot,
+    );
     const usedSlots = activeRowsForSlot.length;
     let nextAvailableAt: Date | null = null;
     if (usedSlots >= maxSlots) {

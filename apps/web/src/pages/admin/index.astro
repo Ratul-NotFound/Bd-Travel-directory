@@ -165,7 +165,7 @@ const adminUser = Astro.locals.adminUser ?? null;
       dbNotice && (
         <div
           role="status"
-          class="rounded-lg border border-brass/35 bg-brass-soft p-4 text-sm text-ink"
+          class="notice-brass rounded-lg border bg-brass-soft p-4 text-sm text-ink"
         >
           <p class="font-semibold text-brass">{dbNotice.title}</p>
           <p class="mt-1 text-xs leading-relaxed text-ink-secondary">{dbNotice.body}</p>
@@ -201,7 +201,7 @@ const adminUser = Astro.locals.adminUser ?? null;
         padding="md"
         class:list={[
           "justify-between",
-          kpis.pendingApprovals > 0 ? "border-brass/50 bg-brass-soft/35" : "",
+          kpis.pendingApprovals > 0 ? "pending-card-highlight" : "",
         ]}
       >
         <div class="flex items-start justify-between gap-2">
@@ -378,7 +378,7 @@ const adminUser = Astro.locals.adminUser ?? null;
         <div class="overflow-x-auto">
           <table class="w-full border-collapse text-left text-sm">
             <thead>
-              <tr class="border-b border-border-subtle bg-surface-muted/60 text-xs font-bold uppercase tracking-wider text-ink-muted">
+              <tr class="border-b border-border-subtle bg-surface-muted text-xs font-bold uppercase tracking-wider text-ink-muted">
                 <th scope="col" class="px-4 py-3">District</th>
                 <th scope="col" class="px-3 py-3 text-right">Active</th>
                 <th scope="col" class="px-3 py-3 text-right">Clicks</th>
@@ -395,7 +395,7 @@ const adminUser = Astro.locals.adminUser ?? null;
                   </tr>
                 ) : (
                   kpis.topDistricts.map((district) => (
-                    <tr class="hover:bg-surface-muted/40">
+                    <tr class="hover:bg-surface-muted">
                       <td class="px-4 py-3">
                         <div class="font-semibold text-ink">
                           {formatDistrictName(district.districtSlug)}
@@ -449,7 +449,7 @@ const adminUser = Astro.locals.adminUser ?? null;
         <div class="overflow-x-auto">
           <table class="w-full border-collapse text-left text-sm">
             <thead>
-              <tr class="border-b border-border-subtle bg-surface-muted/60 text-xs font-bold uppercase tracking-wider text-ink-muted">
+              <tr class="border-b border-border-subtle bg-surface-muted text-xs font-bold uppercase tracking-wider text-ink-muted">
                 <th scope="col" class="px-4 py-3">Action</th>
                 <th scope="col" class="px-3 py-3">Actor</th>
                 <th scope="col" class="px-3 py-3">Target</th>
@@ -466,7 +466,7 @@ const adminUser = Astro.locals.adminUser ?? null;
                   </tr>
                 ) : (
                   kpis.recentAuditLogs.map((log) => (
-                    <tr class="hover:bg-surface-muted/40">
+                    <tr class="hover:bg-surface-muted">
                       <td class="px-4 py-3">
                         <div class="font-mono text-xs font-semibold text-ink">{log.action}</div>
                         <div class="mt-0.5 max-w-[14rem] truncate text-xs text-ink-muted">
@@ -496,3 +496,14 @@ const adminUser = Astro.locals.adminUser ?? null;
     </div>
   </div>
 </AdminLayout>
+
+<style>
+  .notice-brass {
+    border-color: color-mix(in srgb, var(--accent-brass) 35%, transparent);
+  }
+
+  .pending-card-highlight {
+    border-color: color-mix(in srgb, var(--accent-brass) 50%, transparent);
+    background-color: color-mix(in srgb, var(--accent-brass-soft) 35%, var(--bg-card));
+  }
+</style>

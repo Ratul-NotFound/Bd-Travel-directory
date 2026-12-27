@@ -203,7 +203,7 @@ const districtLabelsJson = JSON.stringify(
           <div class="border-b border-border-subtle pb-3">
             <h2 class="font-display text-xl font-bold text-ink">Publish Live District Override</h2>
             <p class="text-xs text-ink-secondary">
-              Immediately appears via <code>/api/v1/placements/:district</code> on matching public district
+              Immediately appears via <code>/api/v1/placements?district=&lt;slug&gt;</code> on matching public district
               pages.
             </p>
           </div>
@@ -360,7 +360,7 @@ const districtLabelsJson = JSON.stringify(
                     for="override-expires-at"
                     class="block text-xs font-bold uppercase tracking-wide text-ink-muted"
                   >
-                    Optional Expiry (Local Time)
+                    Optional Expiry (Asia/Dhaka)
                   </label>
                   <input
                     id="override-expires-at"
@@ -799,7 +799,11 @@ const districtLabelsJson = JSON.stringify(
       const rawLocalExpiry = str("expiresAtLocal");
       let expiresAt: string | null = null;
       if (rawLocalExpiry) {
-        const parsed = new Date(rawLocalExpiry);
+        const parsed = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$/.test(rawLocalExpiry)
+          ? new Date(`${rawLocalExpiry}:00+06:00`)
+          : /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}$/.test(rawLocalExpiry)
+            ? new Date(`${rawLocalExpiry}+06:00`)
+            : new Date(rawLocalExpiry);
         if (Number.isNaN(parsed.getTime())) {
           showFeedback("Invalid expiry date/time value.", "error");
           return;

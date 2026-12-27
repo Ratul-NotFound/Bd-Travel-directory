@@ -59,6 +59,8 @@ export {
   checkSlotAvailability,
   computeSlotAvailability,
   getPublicPlacementsForDistrict,
+  pickSlotMaxCapacity,
+  resolveSlotMaxCapacity,
   submitPartnerApplication,
   verifyGatewayPayment,
   type SlotAvailability,

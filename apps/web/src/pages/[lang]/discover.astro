@@ -143,7 +143,7 @@ const copy = isBangla
             <select
               id="discover-month"
               data-discover-month
-              class="min-h-[44px] rounded-md border border-border-strong bg-card px-3 text-sm text-ink"
+              class="min-h-[44px] rounded-md border border-border-strong bg-card px-3 py-2 leading-normal text-sm text-ink"
             >
               {months.map((m, idx) => <option value={idx}>{m}</option>)}
             </select>
@@ -156,11 +156,11 @@ const copy = isBangla
             <select
               id="discover-hours"
               data-discover-hours
-              class="min-h-[44px] rounded-md border border-border-strong bg-card px-3 text-sm text-ink"
+              class="min-h-[44px] rounded-md border border-border-strong bg-card px-3 py-2 leading-normal text-sm text-ink"
             >
               <option value="0">{isBangla ? "যেকোনো সময়" : "Any duration"}</option>
-              <option value="3">{isBangla ? "৩ ঘণ্টা (একদিনের ভ্রমণ)" : "<= 3 hrs (Day trip)"}</option>
-              <option value="6">{isBangla ? "৬ ঘণ্টা (উইকএন্ড)" : "<= 6 hrs (Weekend)"}</option>
+              <option value="3">{isBangla ? "৩ ঘণ্টা পর্যন্ত (একদিনের ভ্রমণ)" : "<= 3 hrs (Day trip)"}</option>
+              <option value="6">{isBangla ? "৬ ঘণ্টা পর্যন্ত (উইকএন্ড)" : "<= 6 hrs (Weekend)"}</option>
               <option value="9">{isBangla ? "৯ ঘণ্টা পর্যন্ত" : "<= 9 hrs"}</option>
             </select>
           </div>
@@ -172,7 +172,7 @@ const copy = isBangla
             <select
               id="discover-budget"
               data-discover-budget
-              class="min-h-[44px] rounded-md border border-border-strong bg-card px-3 text-sm text-ink"
+              class="min-h-[44px] rounded-md border border-border-strong bg-card px-3 py-2 leading-normal text-sm text-ink"
             >
               <option value="0">{isBangla ? "যেকোনো বাজেট" : "Any budget"}</option>
               <option value="1500">{isBangla ? "৳১,৫০০ পর্যন্ত (বাজেট)" : "<= ৳1,500 / day"}</option>
@@ -188,7 +188,7 @@ const copy = isBangla
             <select
               id="discover-div"
               data-discover-div
-              class="min-h-[38px] rounded-md border border-border-strong bg-card px-2.5 text-xs font-semibold text-ink"
+              class="min-h-[38px] rounded-md border border-border-strong bg-card px-2.5 py-2 leading-normal text-xs font-semibold text-ink"
             >
               <option value="">{isBangla ? "সকল বিভাগ" : "All 8 Divisions"}</option>
               {DIVISION_CODES.map((c) => <option value={c}>{pickText(DIVISION_META[c].name, lang)}</option>)}

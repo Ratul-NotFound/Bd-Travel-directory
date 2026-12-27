@@ -1059,9 +1059,36 @@ function buildFilterUrl(nextStatus: string): string {
           }
         }
 
+        const STATUS_BADGE_CLASSES: Record<string, readonly string[]> = {
+          active: ["badge-tint", "bg-paddy-soft", "text-paddy"],
+          paused: ["badge-tint", "bg-river-soft", "text-river"],
+          expired: ["bg-surface-muted", "text-ink-secondary", "border-border-subtle"],
+          pending_review: ["badge-tint", "bg-brass-soft", "text-brass"],
+          pending_payment: ["badge-tint", "bg-brass-soft", "text-brass"],
+          rejected: ["badge-tint", "bg-terracotta-soft", "text-terracotta"],
+        };
+        const ALL_STATUS_BADGE_CLASSES = [
+          "badge-tint",
+          "bg-paddy-soft",
+          "text-paddy",
+          "bg-river-soft",
+          "text-river",
+          "bg-surface-muted",
+          "text-ink-secondary",
+          "border-border-subtle",
+          "bg-brass-soft",
+          "text-brass",
+          "bg-terracotta-soft",
+          "text-terracotta",
+        ] as const;
+
         const statusBadge = row.querySelector<HTMLElement>("[data-row-status-badge] span");
         if (statusBadge) {
           statusBadge.textContent = updated.status;
+          statusBadge.classList.remove(...ALL_STATUS_BADGE_CLASSES);
+          statusBadge.classList.add(
+            ...(STATUS_BADGE_CLASSES[updated.status] ?? STATUS_BADGE_CLASSES.expired!),
+          );
         }
 
         const endsCell = row.querySelector<HTMLElement>(`[data-row-ends-at="${campaignId}"]`);

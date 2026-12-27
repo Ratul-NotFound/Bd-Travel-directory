@@ -91,6 +91,7 @@ function formatDisplayDate(date: Date | null): string {
     return isBangla ? "নির্ধারিত হয়নি" : "Pending activation";
   }
   return date.toLocaleDateString(isBangla ? "bn-BD" : "en-US", {
+    timeZone: "Asia/Dhaka",
     year: "numeric",
     month: "short",
     day: "numeric",
