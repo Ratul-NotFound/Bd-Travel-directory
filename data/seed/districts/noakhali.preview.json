@@ -8,21 +8,13 @@
     "division": "chattogram",
     "tier": "preview",
     "tagline": {
-      "en": "Bay island horizons of Nijhum Dwip deer sanctuaries and Bajra Shahi Mosque",
-      "bn": "নিঝুম দ্বীপের চিত্রা হরিণ, বজরা শাহী মসজিদ ও উপকূলীয় চরাঞ্চলের জেলা"
+      "en": "Nijhum Dwip spotted deer sanctuary, 1741 Bajra Shahi Mosque, Gandhi Ashram & Coconut Duck Curry",
+      "bn": "নিঝুম দ্বীপের চিত্রা হরিণ, ১৭৪১ সালের বজরা শাহী মসজিদ, গান্ধী আশ্রম ও নারকেল-হাঁস ভুনা"
     },
     "knownFor": [
       {
-        "en": "Nijhum Dwip National Park (Hatiya)",
-        "bn": "নিঝুম দ্বীপ জাতীয় উদ্যান"
-      },
-      {
-        "en": "Bajra Shahi Mosque",
-        "bn": "বজরা শাহী মসজিদ"
-      },
-      {
-        "en": "Gandhi Ashram Trust",
-        "bn": "গান্ধী আশ্রম"
+        "en": "Nijhum Dwip National Park, Bajra Shahi Mosque (1741), Gandhi Ashram & Khola Pitha",
+        "bn": "নিঝুম দ্বীপ জাতীয় উদ্যান, বজরা শাহী মসজিদ, গান্ধী আশ্রম ও খোলা পিঠা"
       }
     ],
     "distanceFromDhakaKm": 158,
@@ -33,8 +25,8 @@
     "heroMedia": {
       "url": "/images/photos/noakhali-hero.webp",
       "alt": {
-        "en": "Editorial vector vista representing Noakhali district in chattogram division",
-        "bn": "চট্টগ্রাম বিভাগের নোয়াখালী জেলার দৃশ্যপট"
+        "en": "Scenic landmark and cultural heritage of Noakhali District",
+        "bn": "নোয়াখালী জেলার ঐতিহাসিক ও প্রাকৃতিক দৃশ্যপট"
       },
       "credit": "Md Saiful Islam Khan (Aopu) (Wikimedia Commons)",
       "license": "cc-by-sa",
@@ -42,431 +34,1114 @@
       "height": 720,
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nijhum_Dwip.jpg"
     },
-    "bestMonths": [11, 12, 1, 2],
+    "bestMonths": [11, 12, 1, 2, 3],
     "nearbyDistrictSlugs": ["feni", "lakshmipur", "chattogram"],
-    "updatedAt": "2026-12-15",
-    "searchAliases": ["noakhali", "নোয়াখালী", "nijhum dwip", "hatiya", "bajra"]
+    "updatedAt": "2026-12-27",
+    "searchAliases": ["noakhali", "নোয়াখালী", "nijhum dwip", "hatiya", "bajra"],
+    "introStory": {
+      "en": "Stretching from Sonaimuri's Mughal terracotta mosques and Mahatma Gandhi's 1946 peace ashram to Hatiya and Nijhum Dwip's mangrove island deer sanctuary, Noakhali offers deep coastal culture and unforgettable coconut-spiced duck feasts.",
+      "bn": "সোনাইমুড়ীর বজরা শাহী মসজিদ ও গান্ধী আশ্রম থেকে হাতিয়া হয়ে মেঘনা-সাগর মোহনার নিঝুম দ্বীপ পর্যন্ত নোয়াখালী ঐতিহ্য ও উপকূলীয় প্রকৃতির অনন্য মিলনস্থল।"
+    },
+    "climateSummary": {
+      "en": "Calm sea crossings to Nijhum Dwip run from Nov to Mar; avoid rough Bay swells Jun–Sep.",
+      "bn": "নভেম্বর–মার্চ নিঝুম দ্বীপ ভ্রমণের সেরা সময়; জুনের দিকে সাগর উত্তাল থাকে।"
+    },
+    "upazilas": [
+      {
+        "en": "Noakhali Sadar (Maijdee)",
+        "bn": "Noakhali Sadar (Maijdee)"
+      },
+      {
+        "en": "Begumganj",
+        "bn": "Begumganj"
+      },
+      {
+        "en": "Sonaimuri",
+        "bn": "Sonaimuri"
+      },
+      {
+        "en": "Companiganj",
+        "bn": "Companiganj"
+      },
+      {
+        "en": "Hatiya",
+        "bn": "Hatiya"
+      },
+      {
+        "en": "Subarnachar",
+        "bn": "Subarnachar"
+      },
+      {
+        "en": "Chatkhil",
+        "bn": "Chatkhil"
+      },
+      {
+        "en": "Senbagh",
+        "bn": "Senbagh"
+      }
+    ],
+    "localTransportGuide": {
+      "en": "CNGs run from Maijdee / Chowmuhani north to Bajra Shahi Mosque (30 min) and Jayag Gandhi Ashram (40 min). For Nijhum Dwip, take Chairman Ghat sea-truck -> Hatiya Tamaraddi -> bike/trawler to Moktaria Ghat.",
+      "bn": "মাইজদী বা চৌমুহনী থেকে বজরা শাহী মসজিদ ৩০ মিনিট ও গান্ধী আশ্রম ৪০ মিনিট। নিঝুম দ্বীপে চেয়ারম্যান ঘাট সি-ট্রাকে হাতিয়া হয়ে মুক্তারিয়া ঘাটে ট্রলারে যেতে হয়।"
+    },
+    "dailyBudgetBdt": {
+      "budget": {
+        "min": 1050,
+        "max": 1500
+      },
+      "mid": {
+        "min": 2720,
+        "max": 4420
+      },
+      "luxury": {
+        "min": 5525,
+        "max": 10400
+      }
+    },
+    "emergencyContacts": {
+      "touristPolice": "01320-161001",
+      "districtHospital": "250 Bedded General Hospital Noakhali (0321-61401)",
+      "fireService": "16163 / 999"
+    },
+    "foreignVisitorInfo": {
+      "permitRequired": false,
+      "atmAndCashNote": {
+        "en": "ATMs operate in Noakhali Sadar; carry BDT cash for local rickshaws, boats, and village eateries.",
+        "bn": "নোয়াখালী সদরে এটিএম সুবিধা রয়েছে; স্থানীয় রিকশা, নৌকা ও বাজারের জন্য নগদ টাকা রাখুন।"
+      },
+      "networkCoverage": {
+        "en": "Reliable 4G mobile coverage across Noakhali Sadar and main tourist highways.",
+        "bn": "নোয়াখালী সদর ও প্রধান সড়কে ভালো ৪জি নেটওয়ার্ক পাওয়া যায়।"
+      },
+      "etiquetteAndSafety": {
+        "en": "Bajra & Gandhi Ashram require no permits; overnight Sadarghat launches (MV Tashrif / Farhan) run directly from Dhaka to Hatiya Tamaraddi Ghat.",
+        "bn": "বজরা ও গান্ধী আশ্রমে অনুমতি ছাড়াই যাওয়া যায়; ঢাকা সদরঘাট থেকে হাতিয়ার তমরদ্দি ঘাটে সরাসরি লঞ্চ চলাচল করে।"
+      },
+      "touristPoliceContact": "01320-161001"
+    },
+    "directoryTags": ["island", "nature", "heritage", "food", "river-cruise"]
   },
   "places": [
     {
       "slug": "nijhum-dwip-national-park",
       "districtSlug": "noakhali",
       "name": {
-        "en": "Nijhum Dwip National Park",
-        "bn": "নিঝুম দ্বীপ জাতীয় উদ্যান"
+        "en": "Nijhum Dwip National Park (Namabazar)",
+        "bn": "নিঝুম দ্বীপ জাতীয় উদ্যান (নামাবাজার)"
       },
       "category": "island",
       "coordinates": {
-        "lat": 22.8696,
-        "lng": 91.0994
+        "lat": 22.0548,
+        "lng": 91.0022
+      },
+      "upazila": {
+        "en": "Hatiya",
+        "bn": "Hatiya"
+      },
+      "howToReachFromSadar": {
+        "en": "Maijdee -> Chairman Ghat (1.5h) -> Sea-truck to Nalchira (1.5h) -> Bike to Moktaria -> 15 min boat to Nijhum Dwip.",
+        "bn": "মাইজদী -> চেয়ারম্যান ঘাট -> সি-ট্রাকে নলচিরা -> বাইকে মুক্তারিয়া -> ট্রলারে নিঝুম দ্বীপ।"
+      },
+      "recommendedDurationMin": {
+        "min": 240,
+        "max": 600
       },
       "story": {
-        "en": "Remote mangrove island at the mouth of the Meghna estuary famous for spotted deer herds, migratory shorebirds, and wild beaches.",
-        "bn": "মেঘনা মোহনায় অবস্থিত চিত্রা হরিণ, কেওড়া বন ও অতিথি পাখির স্বর্গরাজ্য নিঝুম দ্বীপ।"
+        "en": "Mangrove-fringed island sanctuary on the Bay rim famed for herds of wild spotted deer, Chokhakhali watchtower, and golden sunrise mudflats.",
+        "bn": "বঙ্গোপসাগর ও মেঘনার মোহনায় কেওড়া বনে ঘেরা দ্বীপ; বন্য চিত্রা হরিণের পাল, নামাবাজার সৈকত ও সূর্যোদয়ের জন্য বিখ্যাত।"
       },
       "openingHours": {
-        "en": "Best Nov–Mar",
-        "bn": "ভ্রমণের সেরা সময় নভেম্বর–মার্চ"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
-      "bestMonths": [11, 12, 1, 2],
+      "bestMonths": [11, 12, 1, 2, 3],
       "unescoFlag": false,
       "media": [
         {
           "url": "/images/photos/noakhali-hero.webp",
           "alt": {
-            "en": "Nijhum Dwip National Park",
-            "bn": "নিঝুম দ্বীপ জাতীয় উদ্যান"
+            "en": "Nijhum Dwip National Park (Namabazar)",
+            "bn": "নিঝুম দ্বীপ জাতীয় উদ্যান (নামাবাজার)"
           },
-          "credit": "Md Saiful Islam Khan (Aopu) (Wikimedia Commons)",
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nijhum_Dwip.jpg",
-          "width": 1280,
-          "height": 720
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "noakhali",
         "nijhum dwip national park",
-        "nijhum dwip national park",
-        "নিঝুম দ্বীপ জাতীয় উদ্যান"
+        "nijhum dwip national park (namabazar)",
+        "নিঝুম দ্বীপ জাতীয় উদ্যান (নামাবাজার)"
       ]
     },
     {
-      "slug": "gandhi-ashram-bajra-shahi-mosque",
+      "slug": "bajra-shahi-mosque",
       "districtSlug": "noakhali",
       "name": {
-        "en": "Bajra Shahi Mosque & Gandhi Ashram",
-        "bn": "বজরা শাহী মসজিদ ও গান্ধী আশ্রম"
+        "en": "Bajra Shahi Mosque (1741 CE)",
+        "bn": "বজরা শাহী মসজিদ (১৭৪১ খ্রি.)"
       },
       "category": "heritage",
       "coordinates": {
-        "lat": 22.8836,
-        "lng": 91.1134
+        "lat": 22.9998,
+        "lng": 91.0942
+      },
+      "upazila": {
+        "en": "Sonaimuri",
+        "bn": "Sonaimuri"
+      },
+      "howToReachFromSadar": {
+        "en": "25 min north from Chowmuhani via Sonaimuri highway then 10 min CNG west to Bajra (BDT 40).",
+        "bn": "চৌমুহনী-সোনাইমুড়ী সড়ক হয়ে বজরা বাসস্ট্যান্ড থেকে সিএনজিতে ১০ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 45,
+        "max": 75
       },
       "story": {
-        "en": "1741 Mughal mosque in Sonaimuri modeled on Delhi's Jama Masjid alongside Mahatma Gandhi's 1946 peace mission ashram in Jayag.",
-        "bn": "সোনাইমুড়ীর ১৭৪১ সালের মুঘল বজরা শাহী মসজিদ এবং জয়াগের ঐতিহাসিক গান্ধী আশ্রম।"
+        "en": "Three-domed Mughal gem built in 1741 by Amanullah during Emperor Muhammad Shah's reign, glowing in colorful glazed chinaware mosaics.",
+        "bn": "১৭৪১ সালে সম্রাট মুহাম্মদ শাহের আমলে আমানউল্লাহ নির্মিত রঙিন চিনামাটির কারুকাজখচিত মোঘল মসজিদ।"
       },
       "openingHours": {
-        "en": "09:00–17:00",
-        "bn": "সকাল ৯:০০–বিকাল ৫:০০"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
-      "bestMonths": [11, 12, 1, 2],
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/bajra-shahi-mosque.webp",
+          "alt": {
+            "en": "Bajra Shahi Mosque (1741 CE)",
+            "bn": "বজরা শাহী মসজিদ (১৭৪১ খ্রি.)"
+          },
+          "credit": "Kazi Rashed Abdallah (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Noakhali_BojraShahi_MG_3907.jpg",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "noakhali",
+        "bajra shahi mosque",
+        "bajra shahi mosque (1741 ce)",
+        "বজরা শাহী মসজিদ (১৭৪১ খ্রি.)"
+      ]
+    },
+    {
+      "slug": "gandhi-ashram-jayag",
+      "districtSlug": "noakhali",
+      "name": {
+        "en": "Gandhi Ashram Trust & Peace Museum",
+        "bn": "গান্ধী আশ্রম ট্রাস্ট ও জাদুঘর"
+      },
+      "category": "museum",
+      "coordinates": {
+        "lat": 23.0252,
+        "lng": 91.0642
+      },
+      "upazila": {
+        "en": "Sonaimuri (Jayag)",
+        "bn": "Sonaimuri (Jayag)"
+      },
+      "howToReachFromSadar": {
+        "en": "15 min CNG northwest from Sonaimuri Bazar to Jayag village (BDT 35).",
+        "bn": "সোনাইমুড়ী বাজার থেকে জয়গ গ্রামে সিএনজিতে ১৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 100
+      },
+      "story": {
+        "en": "Established where Mahatma Gandhi walked barefoot in 1946–47 for communal peace; displays rare photographs, spinning charkhas, and peace archives.",
+        "bn": "১৯৪৬–৪৭ সালে মহাত্মা গান্ধীর ঐতিহাসিক শান্তি পদযাত্রার স্মৃতিবাহী জাদুঘর ও গ্রামীণ উন্নয়ন কেন্দ্র।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/gandhi-ashram-noakhali.webp",
+          "alt": {
+            "en": "Gandhi Ashram Trust & Peace Museum",
+            "bn": "গান্ধী আশ্রম ট্রাস্ট ও জাদুঘর"
+          },
+          "credit": "Radman Siddiki (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gandhi_Memorial_Museum,_Bangladesh_02.jpg",
+          "width": 1200,
+          "height": 1600
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "noakhali",
+        "gandhi ashram jayag",
+        "gandhi ashram trust & peace museum",
+        "গান্ধী আশ্রম ট্রাস্ট ও জাদুঘর"
+      ]
+    },
+    {
+      "slug": "musapur-closure-beach",
+      "districtSlug": "noakhali",
+      "name": {
+        "en": "Musapur Closure & Mini Coast",
+        "bn": "মুসাপুর ক্লোজার সমুদ্র উপকূল"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 22.7422,
+        "lng": 91.3262
+      },
+      "upazila": {
+        "en": "Companiganj",
+        "bn": "Companiganj"
+      },
+      "howToReachFromSadar": {
+        "en": "Bus/CNG from Maijdee -> Basurhat (45 min) -> Auto to Musapur Regulator (30 min).",
+        "bn": "মাইজদী থেকে বসুরহাট হয়ে মুসাপুর ক্লোজারে সিএনজিতে মোট সোয়া ১ ঘণ্টা।"
+      },
+      "recommendedDurationMin": {
+        "min": 90,
+        "max": 150
+      },
+      "story": {
+        "en": "Coastal pine groves and 23-vent Feni River estuary embankment popular for family boating and Bay breeze picnics.",
+        "bn": "ঝাউবন ও ২৩ ভেন্টের রেগুলেটর সংলগ্ন উপকূলীয় সৈকত ও নৌ-ভ্রমণ কেন্দ্র।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/muhuri-dam-feni.webp",
+          "alt": {
+            "en": "Musapur Closure & Mini Coast",
+            "bn": "মুসাপুর ক্লোজার সমুদ্র উপকূল"
+          },
+          "credit": "Nibid Anowar (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wind_electricity_project_at_evening.jpg",
+          "width": 1200,
+          "height": 900
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "noakhali",
+        "musapur closure beach",
+        "musapur closure & mini coast",
+        "মুসাপুর ক্লোজার সমুদ্র উপকূল"
+      ]
+    },
+    {
+      "slug": "maijdee-boro-dighi",
+      "districtSlug": "noakhali",
+      "name": {
+        "en": "Maijdee Town Boro Dighi & Park",
+        "bn": "মাইজদী শহরের বড় দীঘি ও নোয়াখালী উদ্যান"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 22.8725,
+        "lng": 91.0982
+      },
+      "upazila": {
+        "en": "Noakhali Sadar (Maijdee)",
+        "bn": "Noakhali Sadar (Maijdee)"
+      },
+      "howToReachFromSadar": {
+        "en": "Walking distance or 5 min rickshaw from Maijdee Court Zero Point.",
+        "bn": "মাইজদী কোর্ট জিরো পয়েন্ট থেকে হাঁটাপথ বা ৫ মিনিটের রিকশা।"
+      },
+      "recommendedDurationMin": {
+        "min": 45,
+        "max": 75
+      },
+      "story": {
+        "en": "Town centerpiece lake around the planned Maijdee administrative core after the old Sudharam headquarters eroded into the Meghna.",
+        "bn": "পুরাতন সুধারাম শহর নদীগর্ভে বিলীন হওয়ার পর পরিকল্পিত নতুন মাইজদী শহরের প্রাণকেন্দ্রে অবস্থিত বিশাল দীঘি।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
       "unescoFlag": false,
       "media": [
         {
           "url": "/images/photos/noakhali-hero.webp",
           "alt": {
-            "en": "Bajra Shahi Mosque & Gandhi Ashram",
-            "bn": "বজরা শাহী মসজিদ ও গান্ধী আশ্রম"
+            "en": "Maijdee Town Boro Dighi & Park",
+            "bn": "মাইজদী শহরের বড় দীঘি ও নোয়াখালী উদ্যান"
           },
-          "credit": "Md Saiful Islam Khan (Aopu) (Wikimedia Commons)",
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nijhum_Dwip.jpg",
-          "width": 1280,
-          "height": 720
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "noakhali",
-        "gandhi ashram bajra shahi mosque",
-        "bajra shahi mosque & gandhi ashram",
-        "বজরা শাহী মসজিদ ও গান্ধী আশ্রম"
+        "maijdee boro dighi",
+        "maijdee town boro dighi & park",
+        "মাইজদী শহরের বড় দীঘি ও নোয়াখালী উদ্যান"
       ]
     }
   ],
   "foods": [
     {
-      "slug": "noakhali-narikel-naru-duck",
+      "slug": "noakhali-coconut-duck-curry",
       "districtSlug": "noakhali",
       "name": {
-        "en": "Noakhali Coconut Duck Curry & Mahish Curd",
-        "bn": "নারিকেল দুধে হাঁসের মাংস ও মহিষের দই"
+        "en": "Noakhali Narikel Hash Bhuna & Khola Pitha",
+        "bn": "নোয়াখালীর নারকেল হাঁস ভুনা ও খোলাজালি পিঠা"
       },
       "description": {
-        "en": "Slow-braised duck curry simmered in fresh coconut milk and spices, finished with Hatiya buffalo curd.",
-        "bn": "তাজা নারিকেলের দুধে রান্না করা হাঁসের মাংস ও হাতিয়ার মহিষের দই।"
+        "en": "Slow-braised country duck curry enriched with thick coconut milk paired with lacy earthen-pot khola pitha.",
+        "bn": "ঘন নারকেল দুধে ঝাল হাঁস ভুনা এবং মাটির খোলায় ভাজা পাতলা ও মচমচে খোলাজালি পিঠা।"
       },
       "priceRangeBdt": {
-        "min": 200,
-        "max": 450
+        "min": 280,
+        "max": 520
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Noakhali Heritage Kitchen",
-            "bn": "নোয়াখালী ঐতিহ্যবাহী খাবার"
+            "en": "Chowmuhani Duck & Pitha Corner",
+            "bn": "চৌমুহনী ও মাইজদী পিঠা-হাঁস ঘর"
           },
           "area": {
-            "en": "Maijdee Court & Chowmuhani",
-            "bn": "মাইজদী কোর্ট ও চৌমুহনী"
+            "en": "Maijdee Court",
+            "bn": "মাইজদী কোর্ট"
           }
         }
       ],
       "media": {
         "url": "/images/photos/barind-duck-curry.webp",
         "alt": {
-          "en": "Noakhali Coconut Duck Curry & Mahish Curd",
-          "bn": "নারিকেল দুধে হাঁসের মাংস ও মহিষের দই"
+          "en": "Noakhali Narikel Hash Bhuna & Khola Pitha",
+          "bn": "নোয়াখালীর নারকেল হাঁস ভুনা ও খোলাজালি পিঠা"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "noakhali",
-        "noakhali narikel naru duck",
-        "noakhali coconut duck curry & mahish curd",
-        "নারিকেল দুধে হাঁসের মাংস ও মহিষের দই"
+        "noakhali coconut duck curry",
+        "noakhali narikel hash bhuna & khola pitha",
+        "নোয়াখালীর নারকেল হাঁস ভুনা ও খোলাজালি পিঠা"
       ]
     },
     {
-      "slug": "noakhali-signature-specialty",
+      "slug": "hatiya-mahish-doi",
       "districtSlug": "noakhali",
       "name": {
-        "en": "Mezban Beef & Kala Bhuna Platter",
-        "bn": "চট্টগ্রামের মেজবানি মাংস ও কালা ভুনা"
+        "en": "Hatiya Charland Buffalo Curd & Ghee",
+        "bn": "হাতিয়ার মহিষের দই ও চরাঞ্চলের ঘি"
       },
       "description": {
-        "en": "Rich, slow-spiced beef bhuna simmered in traditional coastal spice blends with plain rice.",
-        "bn": "ঐতিহ্যবাহী মসলায় দীর্ঘক্ষণ কষানো ঘন কালচে মাংস ভুনা ও সাদা ভাত।"
+        "en": "Thick sweet-or-sour buffalo milk curd set in terracotta bowls across Hatiya and Nijhum Dwip.",
+        "bn": "হাতিয়ার চরাঞ্চলের বিশুদ্ধ মহিষের দুধের ঘন দই ও মাখন ঘি।"
       },
       "priceRangeBdt": {
-        "min": 220,
-        "max": 520
+        "min": 150,
+        "max": 420
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Noakhali Central Bazaar & Heritage Hotels",
-            "bn": "নোয়াখালী কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+            "en": "Oskhali Bazar Stalls",
+            "bn": "ওছখালী বাজার, হাতিয়া"
           },
           "area": {
-            "en": "Noakhali Sadar",
-            "bn": "নোয়াখালী সদর"
+            "en": "Hatiya",
+            "bn": "হাতিয়া"
           }
         }
       ],
       "media": {
-        "url": "/images/photos/khulna-chui-jhal-beef.webp",
+        "url": "/images/photos/bogurar-doi-gi.webp",
         "alt": {
-          "en": "Mezban Beef & Kala Bhuna Platter",
-          "bn": "চট্টগ্রামের মেজবানি মাংস ও কালা ভুনা"
+          "en": "Hatiya Charland Buffalo Curd & Ghee",
+          "bn": "হাতিয়ার মহিষের দই ও চরাঞ্চলের ঘি"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-26",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "noakhali",
-        "mezban beef & kala bhuna platter",
-        "চট্টগ্রামের মেজবানি মাংস ও কালা ভুনা"
+        "hatiya mahish doi",
+        "hatiya charland buffalo curd & ghee",
+        "হাতিয়ার মহিষের দই ও চরাঞ্চলের ঘি"
+      ]
+    },
+    {
+      "slug": "mati-handi-beef-meghna",
+      "districtSlug": "noakhali",
+      "name": {
+        "en": "Hatiya Coral Crab & Estuary Fish",
+        "bn": "হাতিয়ার কাঁকড়া ভুনা ও মোহনার কোরাল"
+      },
+      "description": {
+        "en": "Fresh Bay bhetki, coral fish, and mud-crab fries prepared crisp for Nijhum Dwip campers.",
+        "bn": "নিঝুম দ্বীপ ও হাতিয়ার টাটকা কোরাল মাছ ও কাঁকড়া ভুনা।"
+      },
+      "priceRangeBdt": {
+        "min": 280,
+        "max": 600
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Namabazar Eco Stalls",
+            "bn": "নামাবাজার হোটেল"
+          },
+          "area": {
+            "en": "Nijhum Dwip",
+            "bn": "নিঝুম দ্বীপ"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/coastal-kakra-bhuna.webp",
+        "alt": {
+          "en": "Hatiya Coral Crab & Estuary Fish",
+          "bn": "হাতিয়ার কাঁকড়া ভুনা ও মোহনার কোরাল"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "noakhali",
+        "mati handi beef meghna",
+        "hatiya coral crab & estuary fish",
+        "হাতিয়ার কাঁকড়া ভুনা ও মোহনার কোরাল"
       ]
     }
   ],
   "products": [],
   "routes": [
     {
-      "id": "dhaka-noakhali-train",
-      "districtSlug": "noakhali",
-      "origin": "dhaka",
-      "summaryMode": "train",
-      "easiestBadge": true,
-      "totalDistanceKm": 158,
-      "totalDurationMin": {
-        "min": 230,
-        "max": 311
-      },
-      "totalFareBdt": {
-        "min": 250,
-        "max": 700
-      },
-      "tips": {
-        "en": "Upakul Express train goes to Maijdee; Sadarghat launches go overnight to Hatiya for Nijhum Dwip.",
-        "bn": "উপকূল এক্সপ্রেসে মাইজদী এবং সদরঘাট থেকে লঞ্চে হাতিয়া হয়ে নিঝুম দ্বীপ যাওয়া যায়।"
-      },
-      "legs": [
-        {
-          "mode": "train",
-          "fromHub": {
-            "en": "Kamalapur / Sadarghat, Dhaka",
-            "bn": "কমলাপুর / সদরঘাট, ঢাকা"
-          },
-          "toHub": {
-            "en": "Noakhali Sadar",
-            "bn": "নোয়াখালী সদর"
-          },
-          "operators": [],
-          "durationMin": {
-            "min": 230,
-            "max": 311
-          },
-          "fareBdt": {
-            "min": 250,
-            "max": 700
-          },
-          "note": {
-            "en": "Upakul Express train goes to Maijdee; Sadarghat launches go overnight to Hatiya for Nijhum Dwip.",
-            "bn": "উপকূল এক্সপ্রেসে মাইজদী এবং সদরঘাট থেকে লঞ্চে হাতিয়া হয়ে নিঝুম দ্বীপ যাওয়া যায়।"
-          }
-        }
-      ],
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["noakhali", "dhaka", "train", "dhaka to noakhali"]
-    },
-    {
-      "id": "dhaka-noakhali-bus-alt",
+      "id": "dhaka-noakhali-bus-1",
       "districtSlug": "noakhali",
       "origin": "dhaka",
       "summaryMode": "bus",
-      "easiestBadge": false,
-      "totalDistanceKm": 158,
+      "easiestBadge": true,
+      "totalDistanceKm": 192,
       "totalDurationMin": {
-        "min": 190,
-        "max": 253
+        "min": 270,
+        "max": 311
       },
       "totalFareBdt": {
-        "min": 348,
-        "max": 664
+        "min": 450,
+        "max": 700
       },
-      "tips": {
-        "en": "Frequent AC and non-AC coaches depart Gabtoli, Mohakhali, or Sayedabad for Noakhali throughout the day.",
-        "bn": "ঢাকার গাবতলী, মহাখালী বা সায়েদাবাদ থেকে সারা দিন নোয়াখালী-গামী এসি ও নন-এসি বাস পাওয়া যায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Non-AC Chair Coach",
+            "bn": "নন-এসি চেয়ার কোচ"
+          },
+          "fareBdt": {
+            "min": 480,
+            "max": 480
+          }
+        },
+        {
+          "className": {
+            "en": "AC Business (Ekushey Express)",
+            "bn": "এসি কোচ (একুশে এক্সপ্রেস)"
+          },
+          "fareBdt": {
+            "min": 700,
+            "max": 700
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "05:30–23:30 every 30 min from Sayedabad to Sonapur / Maijdee",
+        "bn": "ভোর ৫:৩০–রাত ১১:৩০ (সায়দাবাদ থেকে প্রতি ৩০ মিনিটে)"
       },
+      "localLastMile": {
+        "en": "Drop at Sonaimuri for Bajra/Gandhi Ashram or Maijdee Court for Sadar",
+        "bn": "বজরা-গান্ধী আশ্রমের জন্য সোনাইমুড়ী ও সদরের জন্য মাইজদীতে নামুন"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "bus",
           "fromHub": {
-            "en": "Gabtoli / Sayedabad / Mohakhali Terminal, Dhaka",
-            "bn": "গাবতলী / সায়েদাবাদ / মহাখালী টার্মিনাল, ঢাকা"
+            "en": "Dhaka (Sayedabad)",
+            "bn": "ঢাকা (সায়দাবাদ)"
           },
           "toHub": {
-            "en": "Noakhali Bus Stand",
-            "bn": "নোয়াখালী বাস স্ট্যান্ড"
+            "en": "Noakhali (Maijdee/Sonapur)",
+            "bn": "নোয়াখালী (মাইজদী/সোনাপুর)"
           },
-          "operators": [],
+          "operators": ["Ekushey Express", "Himachal Express", "Lal Sobuj"],
           "durationMin": {
-            "min": 190,
-            "max": 253
+            "min": 270,
+            "max": 311
           },
           "fareBdt": {
-            "min": 348,
-            "max": 664
-          },
-          "note": {
-            "en": "Direct highway coach option with flexible departure times.",
-            "bn": "সরাসরি মহাসড়ক বাস রুট; সুবিধাজনক সময়ে ছাড়ে।"
+            "min": 450,
+            "max": 700
           }
         }
       ],
-      "lastVerified": "2026-12-26",
-      "updatedAt": "2026-12-26",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["noakhali", "dhaka", "bus", "dhaka to noakhali"]
+    },
+    {
+      "id": "dhaka-noakhali-launch-2",
+      "districtSlug": "noakhali",
+      "origin": "dhaka",
+      "summaryMode": "launch",
+      "easiestBadge": false,
+      "totalDistanceKm": 235,
+      "totalDurationMin": {
+        "min": 720,
+        "max": 828
+      },
+      "totalFareBdt": {
+        "min": 450,
+        "max": 2200
+      },
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Deck Passenger (Sadarghat -> Hatiya)",
+            "bn": "ডেক (সদরঘাট–হাতিয়া)"
+          },
+          "fareBdt": {
+            "min": 450,
+            "max": 450
+          }
+        },
+        {
+          "className": {
+            "en": "Single Cabin (MV Tashrif / Farhan)",
+            "bn": "সিঙ্গেল কেবিন (তাসরিফ / ফারহান)"
+          },
+          "fareBdt": {
+            "min": 1600,
+            "max": 1600
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "17:30 daily from Sadarghat to Hatiya Tamaraddi Ghat (arrives dawn ~05:30)",
+        "bn": "প্রতিদিন বিকেল ৫:৩০ সদরঘাট থেকে হাতিয়া তমরদ্দি ঘাট"
+      },
+      "localLastMile": {
+        "en": "Motorbike / auto from Tamaraddi to Moktaria Ghat (45 min) -> boat to Nijhum Dwip",
+        "bn": "তমরদ্দি থেকে মোটরসাইকেলে মুক্তারিয়া ঘাট -> ট্রলারে নিঝুম দ্বীপ"
+      },
+      "bookingLinks": [],
+      "legs": [
+        {
+          "mode": "launch",
+          "fromHub": {
+            "en": "Dhaka Sadarghat",
+            "bn": "ঢাকা সদরঘাট"
+          },
+          "toHub": {
+            "en": "Hatiya Tamaraddi Ghat",
+            "bn": "হাতিয়া তমরদ্দি ঘাট"
+          },
+          "operators": ["MV Tashrif", "MV Farhan"],
+          "durationMin": {
+            "min": 720,
+            "max": 828
+          },
+          "fareBdt": {
+            "min": 450,
+            "max": 2200
+          }
+        }
+      ],
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["noakhali", "dhaka", "launch", "dhaka to noakhali"]
     }
   ],
   "stays": [
     {
-      "id": "stay-noakhali-primary",
+      "id": "stay-noakhali-1",
       "districtSlug": "noakhali",
       "name": {
-        "en": "Nijhum Resort / Hotel Pubali Maijdee",
-        "bn": "নিঝুম রিসোর্ট / হোটেল পুবালী মাইজদী"
+        "en": "Purobi / Hotel Al-Amin International",
+        "bn": "হোটেল পুরবী ইন্টারন্যাশনাল"
       },
       "tier": "mid",
       "area": {
-        "en": "Maijdee & Nijhum Dwip",
-        "bn": "মাইজদী ও নিঝুম দ্বীপ"
+        "en": "Maijdee Court",
+        "bn": "মাইজদী কোর্ট"
       },
+      "address": {
+        "en": "Main Road, Maijdee, Noakhali",
+        "bn": "প্রধান সড়ক, মাইজদী"
+      },
+      "amenities": ["ac", "wifi"],
       "priceBandBdt": {
-        "min": 1500,
-        "max": 4500
+        "min": 1600,
+        "max": 3400
       },
       "isSponsored": false,
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["noakhali", "nijhum resort / hotel pubali maijdee"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "noakhali",
+        "purobi / hotel al-amin international",
+        "হোটেল পুরবী ইন্টারন্যাশনাল"
+      ]
+    },
+    {
+      "id": "stay-noakhali-2",
+      "districtSlug": "noakhali",
+      "name": {
+        "en": "Nijhum Island Resort (Awakash)",
+        "bn": "নিঝুম রিসোর্ট (অবকাশ পর্যটন)"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Namabazar, Nijhum Dwip",
+        "bn": "নামাবাজার, নিঝুম দ্বীপ"
+      },
+      "address": {
+        "en": "Namabazar Beach Rd, Hatiya",
+        "bn": "নামাবাজার, নিঝুম দ্বীপ"
+      },
+      "amenities": ["fan/ac", "campground", "dining"],
+      "priceBandBdt": {
+        "min": 1800,
+        "max": 4200
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["noakhali", "nijhum island resort (awakash)", "নিঝুম রিসোর্ট (অবকাশ পর্যটন)"]
+    },
+    {
+      "id": "stay-noakhali-3",
+      "districtSlug": "noakhali",
+      "name": {
+        "en": "Hotel Purobi & Chowmuhani Budget Inns",
+        "bn": "হোটেল পুরবী (চৌমুহনী)"
+      },
+      "tier": "budget",
+      "area": {
+        "en": "Chowmuhani",
+        "bn": "চৌমুহনী"
+      },
+      "address": {
+        "en": "Station Road, Chowmuhani",
+        "bn": "স্টেশন রোড, চৌমুহনী"
+      },
+      "amenities": ["wifi", "ac"],
+      "priceBandBdt": {
+        "min": 850,
+        "max": 1800
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["noakhali", "hotel purobi & chowmuhani budget inns", "হোটেল পুরবী (চৌমুহনী)"]
     }
   ],
   "traditions": [
     {
-      "slug": "noakhali-living-tradition",
+      "slug": "noakhali-tradition-1",
       "districtSlug": "noakhali",
       "name": {
-        "en": "Noakhali Kholapitha & Estuary Folklore",
-        "bn": "খোলাজা পিঠা ও উপকূলীয় লোকসংস্কৃতি"
+        "en": "Khola Pitha & Duck Culinary Craft",
+        "bn": "খোলাজালি পিঠা ও হাঁস ভুনার ঐতিহ্য"
       },
       "description": {
-        "en": "Lacy clay-griddle kholapitha pancakes paired with duck curry at coastal festivals.",
-        "bn": "মাটির খোলায় ভাজা জালি পিঠা (খোলাজা পিঠা) ও হাঁসের মাংসের ঐতিহ্যবাহী উৎসব।"
+        "en": "Rice-egg batter crisped inside unglazed earthen skillets is a signature household welcome dish across Noakhali.",
+        "bn": "মাটির খোলায় চাল ও ডিমের গোলার মচমচে খোলাজালি পিঠা নোয়াখালীর অনন্য আতিথেয়তা।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "noakhali",
-        "noakhali kholapitha & estuary folklore",
-        "খোলাজা পিঠা ও উপকূলীয় লোকসংস্কৃতি"
+        "khola pitha & duck culinary craft",
+        "খোলাজালি পিঠা ও হাঁস ভুনার ঐতিহ্য"
+      ]
+    },
+    {
+      "slug": "noakhali-tradition-2",
+      "districtSlug": "noakhali",
+      "name": {
+        "en": "Spotted Deer Conservation at Nijhum Dwip",
+        "bn": "নিঝুম দ্বীপের কেওড়া বনে হরিণ সংরক্ষণ"
+      },
+      "description": {
+        "en": "Four chital pairs introduced in 1978 grew into thousands roaming tidal keora groves.",
+        "bn": "১৯৭৮ সালে ছাড়া ৪ জোড়া চিত্রা হরিণ বংশবিস্তার করে আজ বিশাল অভয়ারণ্যে পরিণত।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "noakhali",
+        "spotted deer conservation at nijhum dwip",
+        "নিঝুম দ্বীপের কেওড়া বনে হরিণ সংরক্ষণ"
       ]
     }
   ],
   "stories": [
     {
-      "slug": "noakhali-short-history",
+      "slug": "noakhali-story-1",
       "districtSlug": "noakhali",
       "title": {
-        "en": "From Ancient Bhulua Kingdom to Nijhum Dwip",
-        "bn": "প্রাচীন ভুলুয়া রাজ্য থেকে নিঝুম দ্বীপ"
+        "en": "Mahatma Gandhi's 1946 Peace Walk in Jayag",
+        "bn": "জয়গে মহাত্মা গান্ধীর ১৯৪৬ সালের শান্তি পদযাত্রা"
       },
       "summary": {
-        "en": "An ever-shifting deltaic frontier of saints, mosques, and new islands.",
-        "bn": "ভুলুয়া পরগনা ও বঙ্গোপসাগরের বুকে জেগে ওঠা নতুন দ্বীপের ইতিহাস।"
+        "en": "Walking barefoot village to village, Gandhi inspired lasting rural development.",
+        "bn": "সাম্প্রদায়িক সম্প্রীতি ফেরাতে জয়গ গ্রামে অবস্থান ও গান্ধী আশ্রম প্রতিষ্ঠা।"
       },
       "body": {
-        "en": "Historically known as Bhulua, Noakhali weathered shifting river channels and cyclones to form fertile coastal plains and newly emerged islands like Nijhum Dwip.",
-        "bn": "প্রাচীন ভুলুয়া রাজ্য থেকে আজকের নোয়াখালী ও নিঝুম দ্বীপ—নদীভাঙন ও পলি জমে গড়ে ওঠা এক সংগ্রামী উপকূলীয় জনপদ।"
+        "en": "Staying across Noakhali for four months in 1946–47, Mahatma Gandhi turned Jayag zamindar estate into a training ashram still running today.",
+        "bn": "১৯৪৬–৪৭ সালে চার মাস অবস্থান করে তিনি যে গান্ধী আশ্রম প্রতিষ্ঠা করেন, তা আজও মানবকল্যাণে কাজ করছে।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "noakhali",
-        "noakhali history",
-        "from ancient bhulua kingdom to nijhum dwip",
-        "প্রাচীন ভুলুয়া রাজ্য থেকে নিঝুম দ্বীপ"
+        "history",
+        "mahatma gandhi's 1946 peace walk in jayag",
+        "জয়গে মহাত্মা গান্ধীর ১৯৪৬ সালের শান্তি পদযাত্রা"
+      ]
+    },
+    {
+      "slug": "noakhali-story-2",
+      "districtSlug": "noakhali",
+      "title": {
+        "en": "Sudharam & The Planned City of Maijdee",
+        "bn": "নদীগর্ভে বিলীন সুধারাম থেকে নতুন মাইজদী"
+      },
+      "summary": {
+        "en": "Old Noakhali slipped into the Meghna, giving birth to one of Bengal's earliest planned court towns.",
+        "bn": "পুরনো শহর মেঘনায় ভেঙে গেলে পরিকল্পিতভাবে গড়ে ওঠে আজকের মাইজদী।"
+      },
+      "body": {
+        "en": "When erosion claimed Sudharam in the 1940s, engineers laid out wide tree-lined avenues around the Central Boro Dighi in Maijdee.",
+        "bn": "১৯৪০-এর দশকে পুরনো সদর মেঘনায় তলিয়ে গেলে বড় দীঘিকে কেন্দ্র করে নতুন মাইজদী শহর নির্মিত হয়।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "noakhali",
+        "history",
+        "sudharam & the planned city of maijdee",
+        "নদীগর্ভে বিলীন সুধারাম থেকে নতুন মাইজদী"
       ]
     }
   ],
   "events": [
     {
-      "slug": "noakhali-annual-festival",
+      "slug": "noakhali-event-1",
       "districtSlug": "noakhali",
       "name": {
-        "en": "Noakhali Baishakhi & Winter Folk Fair",
-        "bn": "নোয়াখালী বৈশাখী ও শীতকালীন লোকমেলা"
+        "en": "Nijhum Dwip Winter Eco-Camp Season",
+        "bn": "নিঝুম দ্বীপ শীতকালীন ভ্রমণ মৌসুম"
       },
       "description": {
-        "en": "Seasonal cultural fair in Noakhali featuring local artisans, pitha stalls, folk music, and riverside gatherings.",
-        "bn": "নোয়াখালী জেলার ঐতিহ্যবাহী হস্তশিল্প, পিঠা উৎসব ও লোকসংগীতের বার্ষিক মেলা।"
+        "en": "Calm Bay tides and winter tent camps draw nature photographers to Namabazar.",
+        "bn": "শীতকালে শান্ত সাগর ও কেওড়া বনে হরিণ দেখার ক্যাম্পিং উৎসব।"
       },
-      "months": [4, 11, 12],
-      "banglaCalendarNote": {
-        "en": "1st Boishakh & Agrahayan",
-        "bn": "১লা বৈশাখ ও অগ্রহায়ণ"
-      },
+      "months": [12, 1, 2],
       "location": {
-        "en": "Noakhali Sadar Town",
-        "bn": "নোয়াখালী সদর"
+        "en": "Namabazar, Nijhum Dwip",
+        "bn": "নামাবাজার, নিঝুম দ্বীপ"
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["noakhali", "festival", "mela", "noakhali"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "noakhali",
+        "festival",
+        "nijhum dwip winter eco-camp season",
+        "নিঝুম দ্বীপ শীতকালীন ভ্রমণ মৌসুম"
+      ]
     }
   ],
   "itineraries": [
     {
-      "slug": "noakhali-weekend-itinerary",
+      "slug": "noakhali-itinerary-1",
       "districtSlug": "noakhali",
       "title": {
-        "en": "2-Day Noakhali Explorer Plan",
-        "bn": "নোয়াখালী ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+        "en": "Noakhali Mainland Heritage + Nijhum Dwip 3-Day Expedition",
+        "bn": "নোয়াখালী ঐতিহ্য ও নিঝুম দ্বীপ ৩ দিনের ভ্রমণ"
       },
       "durationDays": 2,
       "summary": {
-        "en": "A balanced two-day route from Dhaka covering Nijhum Dwip National Park, signature local dishes, and cultural landmarks.",
-        "bn": "ঢাকা থেকে যাতায়াতসহ নিঝুম দ্বীপ জাতীয় উদ্যান, স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+        "en": "Day 1 Bajra & Gandhi Ashram; Days 2–3 Hatiya launch, Nijhum Dwip forest, and coconut duck feasts.",
+        "bn": "প্রথম দিন বজরা ও গান্ধী আশ্রম; ২য়–৩য় দিন নিঝুম দ্বীপের কেওড়া বন ও হরিণ দর্শন।"
       },
       "days": [
         {
           "dayNumber": 1,
           "title": {
-            "en": "Arrival & Nijhum Dwip National Park",
-            "bn": "আগমন ও নিঝুম দ্বীপ জাতীয় উদ্যান"
+            "en": "Sonaimuri Mosques & Jayag",
+            "bn": "বজরা শাহী মসজিদ ও গান্ধী আশ্রম"
           },
-          "placeSlugs": ["nijhum-dwip-national-park"],
+          "placeSlugs": ["bajra-shahi-mosque", "gandhi-ashram-jayag", "maijdee-boro-dighi"],
           "summary": {
-            "en": "Arrive from Dhaka, check into your local stay, explore Nijhum Dwip National Park, and enjoy Noakhali Coconut Duck Curry & Mahish Curd for dinner.",
-            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে নিঝুম দ্বীপ জাতীয় উদ্যান ঘুরে দেখুন এবং রাতে নারিকেল দুধে হাঁসের মাংস ও মহিষের দই উপভোগ করুন।"
+            "en": "Sonaimuri Mosques & Jayag",
+            "bn": "বজরা শাহী মসজিদ ও গান্ধী আশ্রম"
           }
         },
         {
           "dayNumber": 2,
           "title": {
-            "en": "Bajra Shahi Mosque & Gandhi Ashram & Return to Dhaka",
-            "bn": "বজরা শাহী মসজিদ ও গান্ধী আশ্রম ও ঢাকায় ফেরা"
+            "en": "Hatiya Crossing to Nijhum Dwip",
+            "bn": "হাতিয়া ও নিঝুম দ্বীপ অভয়ারণ্য"
           },
-          "placeSlugs": ["gandhi-ashram-bajra-shahi-mosque"],
+          "placeSlugs": ["nijhum-dwip-national-park", "musapur-closure-beach"],
           "summary": {
-            "en": "Morning visit to Bajra Shahi Mosque & Gandhi Ashram, pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
-            "bn": "সকালে বজরা শাহী মসজিদ ও গান্ধী আশ্রম ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+            "en": "Hatiya Crossing to Nijhum Dwip",
+            "bn": "হাতিয়া ও নিঝুম দ্বীপ অভয়ারণ্য"
           }
         }
       ],
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["noakhali", "itinerary", "2 day plan", "noakhali"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "noakhali",
+        "itinerary",
+        "noakhali mainland heritage + nijhum dwip 3-day expedition",
+        "নোয়াখালী ঐতিহ্য ও নিঝুম দ্বীপ ৩ দিনের ভ্রমণ"
+      ]
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest-noakhali-1",
+      "districtSlug": "noakhali",
+      "name": {
+        "en": "Hotel Al-Farooq & Maijdee Kitchen",
+        "bn": "হোটেল আল-ফারুক ও মাইজদী কিচেন"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Maijdee Court",
+        "bn": "মাইজদী কোর্ট"
+      },
+      "address": {
+        "en": "Main Road, Opposite Town Hall, Maijdee",
+        "bn": "টাউন হলের বিপরীতে, মাইজদী"
+      },
+      "signatureDishes": [
+        {
+          "en": "Coconut Duck & Khola Pitha",
+          "bn": "নারকেল হাঁস ভুনা ও খোলাজালি"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 250,
+        "max": 520
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "noakhali",
+        "hotel al-farooq & maijdee kitchen",
+        "হোটেল আল-ফারুক ও মাইজদী কিচেন"
+      ]
+    },
+    {
+      "id": "rest-noakhali-2",
+      "districtSlug": "noakhali",
+      "name": {
+        "en": "Noor Jahan Hotel & Biryani",
+        "bn": "নূরজাহান হোটেল (চৌমুহনী)"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Chowmuhani",
+        "bn": "চৌমুহনী"
+      },
+      "address": {
+        "en": "Feni–Noakhali Rd, Chowmuhani",
+        "bn": "ফেনী–নোয়াখালী রোড, চৌমুহনী"
+      },
+      "signatureDishes": [
+        {
+          "en": "Mutton Biryani & Local Fish",
+          "bn": "খাসির বিরিয়ানি ও দেশি মাছ"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 220,
+        "max": 500
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["noakhali", "noor jahan hotel & biryani", "নূরজাহান হোটেল (চৌমুহনী)"]
+    },
+    {
+      "id": "rest-noakhali-3",
+      "districtSlug": "noakhali",
+      "name": {
+        "en": "World Trade / Royal Taste Dine",
+        "bn": "রয়েল টেস্ট রেস্তোরাঁ"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Maijdee Bazar",
+        "bn": "মাইজদী বাজার"
+      },
+      "address": {
+        "en": "Rashid Plaza, Maijdee Bazar",
+        "bn": "রশিদ প্লাজা, মাইজদী বাজার"
+      },
+      "signatureDishes": [
+        {
+          "en": "Beef Kala Bhuna & Chinese/Bangla Set",
+          "bn": "বিফ কালাভুনা ও সেট মেনু"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 280,
+        "max": 620
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["noakhali", "world trade / royal taste dine", "রয়েল টেস্ট রেস্তোরাঁ"]
+    },
+    {
+      "id": "rest-noakhali-4",
+      "districtSlug": "noakhali",
+      "name": {
+        "en": "Moharaj Sweets & Curd",
+        "bn": "মহারাজ সুইটস অ্যান্ড দই"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "Chowmuhani",
+        "bn": "চৌমুহনী"
+      },
+      "address": {
+        "en": "Karimpur Road, Chowmuhani",
+        "bn": "করিমপুর রোড, চৌমুহনী"
+      },
+      "signatureDishes": [
+        {
+          "en": "Buffalo Curd & Malai Chamcham",
+          "bn": "মহিষের দই ও মালাই চমচম"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 100,
+        "max": 300
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["noakhali", "moharaj sweets & curd", "মহারাজ সুইটস অ্যান্ড দই"]
+    },
+    {
+      "id": "rest-noakhali-5",
+      "districtSlug": "noakhali",
+      "name": {
+        "en": "Nijhum Dwip Namabazar Eco Kitchen",
+        "bn": "নামাবাজার দ্বীপ কিচেন"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Nijhum Dwip",
+        "bn": "নিঝুম দ্বীপ"
+      },
+      "address": {
+        "en": "Namabazar Ghat, Hatiya",
+        "bn": "নামাবাজার ঘাট, নিঝুম দ্বীপ"
+      },
+      "signatureDishes": [
+        {
+          "en": "Char Duck Curry & Coral Fish",
+          "bn": "চরের হাঁস ভুনা ও কোরাল"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 260,
+        "max": 550
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["noakhali", "nijhum dwip namabazar eco kitchen", "নামাবাজার দ্বীপ কিচেন"]
+    }
+  ],
+  "heritages": [
+    {
+      "slug": "noakhali-heritage-1",
+      "districtSlug": "noakhali",
+      "name": {
+        "en": "Bajra Shahi Mosque & Gandhi Peace Archive",
+        "bn": "বজরা শাহী মসজিদ ও গান্ধী আশ্রম"
+      },
+      "heritageType": "archaeological",
+      "summary": {
+        "en": "Mughal chinaware mosque architecture paired with 20th-century South Asian peace history.",
+        "bn": "১৭৪১ সালের মোঘল স্থাপত্য ও উপমহাদেশের শান্তি আন্দোলনের স্মৃতিচিহ্ন।"
+      },
+      "period": {
+        "en": "1741–1947 CE",
+        "bn": "১৭৪১–১৯৪৭"
+      },
+      "unescoFlag": false,
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "noakhali",
+        "bajra shahi mosque & gandhi peace archive",
+        "বজরা শাহী মসজিদ ও গান্ধী আশ্রম"
+      ]
     }
   ]
 }

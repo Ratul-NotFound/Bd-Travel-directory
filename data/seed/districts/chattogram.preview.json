@@ -8,21 +8,13 @@
     "division": "chattogram",
     "tier": "preview",
     "tagline": {
-      "en": "Historic maritime port flanked by Karnaphuli hills, Patenga shore, and Mezban feasts",
-      "bn": "কর্ণফুলী ও পাহাড়ঘেরা বন্দরনগরী, পতেঙ্গা সৈকত ও ঐতিহ্যবাহী মেজবানের শহর"
+      "en": "Bay port metropolis of Patenga sunsets, Sitakunda waterfalls, Foy's Lake & legendary Mezban beef",
+      "bn": "পতেঙ্গা সৈকত, সীতাকুণ্ড ঝরনা ও পাহাড়, ফয়েজ লেক এবং ঐতিহ্যবাহী মেজবানি খাবারের চট্টগ্রাম"
     },
     "knownFor": [
       {
-        "en": "Patenga Beach & Karnaphuli Estuary",
-        "bn": "পতেঙ্গা সমুদ্রসৈকত ও কর্ণফুলী মোহনা"
-      },
-      {
-        "en": "Chattogram Mezban feast",
-        "bn": "চট্টগ্রামের ঐতিহ্যবাহী মেজবান"
-      },
-      {
-        "en": "Foy's Lake & Batali Hill views",
-        "bn": "ফয়'স লেক ও বাটালি হিল"
+        "en": "Sitakunda Chandranath Hill, Patenga Sea Beach, Khoiyachora Falls & Chattogram Mezban Beef",
+        "bn": "সীতাকুণ্ড চন্দ্রনাথ পাহাড়, পতেঙ্গা সমুদ্র সৈকত, খৈয়াছড়া ঝরনা ও চট্টগ্রামের মেজবানি মাংস"
       }
     ],
     "distanceFromDhakaKm": 248,
@@ -33,8 +25,8 @@
     "heroMedia": {
       "url": "/images/photos/chattogram-hero.webp",
       "alt": {
-        "en": "Editorial vector vista representing Chattogram district in chattogram division",
-        "bn": "চট্টগ্রাম বিভাগের চট্টগ্রাম জেলার দৃশ্যপট"
+        "en": "Scenic landmark and cultural heritage of Chattogram District",
+        "bn": "চট্টগ্রাম জেলার ঐতিহাসিক ও প্রাকৃতিক দৃশ্যপট"
       },
       "credit": "Motiur Rahman Oni (Wikimedia Commons)",
       "license": "cc-by-sa",
@@ -44,76 +36,359 @@
     },
     "bestMonths": [10, 11, 12, 1, 2, 3],
     "nearbyDistrictSlugs": ["feni", "coxs-bazar", "bandarban", "rangamati", "khagrachari"],
-    "updatedAt": "2026-12-15",
-    "searchAliases": ["chattogram", "chittagong", "চট্টগ্রাম", "mezban", "patenga"]
+    "updatedAt": "2026-12-27",
+    "searchAliases": ["chattogram", "chittagong", "চট্টগ্রাম", "mezban", "patenga"],
+    "introStory": {
+      "en": "Ringed by green hill ridges, Karnaphuli port waters, and Bay of Bengal shorelines, Chattogram spans misty Sitakunda hikes and cascading Khoiyachora trails to lively Mezban feast halls across Agrabad and GEC.",
+      "bn": "কর্ণফুলী নদী, সবুজ পাহাড় ও বঙ্গোপসাগরের মিলনে চট্টগ্রাম বন্দরনগরী; সীতাকুণ্ডের পাহাড়-ঝরনা থেকে পতেঙ্গা ও ঐতিহাসিক মেজবানির স্বাদ—সবই এক জেলায়।"
+    },
+    "climateSummary": {
+      "en": "Monsoon Jul–Sep charges Sitakunda waterfalls; Oct–Mar is crisp for hiking and beach walks.",
+      "bn": "বর্ষায় সীতাকুণ্ডের ঝরনা পূর্ণ যৌবন পায়; অক্টোবর–মার্চ ট্রেকিং ও সমুদ্র ভ্রমণের সেরা সময়।"
+    },
+    "upazilas": [
+      {
+        "en": "Kotwali (City)",
+        "bn": "Kotwali (City)"
+      },
+      {
+        "en": "Sitakunda",
+        "bn": "Sitakunda"
+      },
+      {
+        "en": "Mirsarai",
+        "bn": "Mirsarai"
+      },
+      {
+        "en": "Patenga",
+        "bn": "Patenga"
+      },
+      {
+        "en": "Anwara",
+        "bn": "Anwara"
+      },
+      {
+        "en": "Patiya",
+        "bn": "Patiya"
+      },
+      {
+        "en": "Rangunia",
+        "bn": "Rangunia"
+      },
+      {
+        "en": "Hathazari",
+        "bn": "Hathazari"
+      }
+    ],
+    "localTransportGuide": {
+      "en": "From Dampara or GEC, CNGs reach Patenga Beach via Karnaphuli Tunnel route (35 min, BDT 250–350) and Foy's Lake (15 min, BDT 150). Local BRTC & city buses run hourly up Dhaka highway to Sitakunda Bazar & Khoiyachora.",
+      "bn": "জিইসি/দামপাড়া থেকে পতেঙ্গা ও কর্ণফুলী টানেল সিএনজিতে ৩৫ মিনিট, ফয়েজ লেক ১৫ মিনিট; সীতাকুণ্ড ও খৈয়াছড়ার জন্য ঢাকা মহাসড়কের বাস প্রতি ঘণ্টায় ছাড়ে।"
+    },
+    "dailyBudgetBdt": {
+      "budget": {
+        "min": 1330,
+        "max": 1900
+      },
+      "mid": {
+        "min": 3600,
+        "max": 5850
+      },
+      "luxury": {
+        "min": 9350,
+        "max": 17600
+      }
+    },
+    "emergencyContacts": {
+      "touristPolice": "01320-160799",
+      "districtHospital": "Chattogram Medical College Hospital (031-630335)",
+      "fireService": "16163 / 999"
+    },
+    "foreignVisitorInfo": {
+      "permitRequired": false,
+      "atmAndCashNote": {
+        "en": "ATMs operate in Chattogram Sadar; carry BDT cash for local rickshaws, boats, and village eateries.",
+        "bn": "চট্টগ্রাম সদরে এটিএম সুবিধা রয়েছে; স্থানীয় রিকশা, নৌকা ও বাজারের জন্য নগদ টাকা রাখুন।"
+      },
+      "networkCoverage": {
+        "en": "Reliable 4G mobile coverage across Chattogram Sadar and main tourist highways.",
+        "bn": "চট্টগ্রাম সদর ও প্রধান সড়কে ভালো ৪জি নেটওয়ার্ক পাওয়া যায়।"
+      },
+      "etiquetteAndSafety": {
+        "en": "Shah Amanat International Airport (CGP) connects directly with Dhaka, Cox's Bazar, and Middle East hubs; Sitakunda eco-hikes are open without hill-tract permits.",
+        "bn": "শাহ আমানত আন্তর্জাতিক বিমানবন্দরে নিয়মিত ফ্লাইট চলে; সীতাকুণ্ড ও মিরসরাই পাহাড়ে কোনো পারমিট লাগে না।"
+      },
+      "touristPoliceContact": "01320-160799"
+    },
+    "directoryTags": ["nature", "beach", "hill", "heritage", "food"]
   },
   "places": [
     {
       "slug": "patenga-sea-beach",
       "districtSlug": "chattogram",
       "name": {
-        "en": "Patenga Sea Beach",
-        "bn": "পতেঙ্গা সমুদ্রসৈকত"
+        "en": "Patenga Sea Beach & Outer Ring Promenade",
+        "bn": "পতেঙ্গা সমুদ্র সৈকত ও আউটার রিং রোড"
       },
       "category": "beach",
       "coordinates": {
-        "lat": 22.3569,
-        "lng": 91.7832
+        "lat": 22.2356,
+        "lng": 91.7908
+      },
+      "upazila": {
+        "en": "Patenga",
+        "bn": "Patenga"
+      },
+      "howToReachFromSadar": {
+        "en": "35 min CNG via Marine Drive / Outer Ring Road south of Airport (BDT 250–350).",
+        "bn": "বিমানবন্দর ও আউটার রিং রোড হয়ে সিএনজিতে ৩৫ মিনিট (২৫০–৩৫০ টাকা)।"
+      },
+      "recommendedDurationMin": {
+        "min": 90,
+        "max": 150
       },
       "story": {
-        "en": "Breezy coastal promenade where the Karnaphuli River meets the Bay of Bengal, framed by anchored cargo vessels and golden sunsets.",
-        "bn": "কর্ণফুলী নদী ও বঙ্গোপসাগরের মোহনায় গড়ে ওঠা চট্টগ্রামের জনপ্রিয় উপকূলীয় সৈকত ও সূর্যাস্ত দর্শনের স্থান।"
+        "en": "Where Karnaphuli shipping channels meet the Bay of Bengal; paved seawall terrace lined with spiced crab, peyaju, and speedboats.",
+        "bn": "কর্ণফুলী ও বঙ্গোপসাগরের মোহনায় বাঁধানো সৈকত; সন্ধ্যার সূর্যাস্ত, কাঁকড়া ভাজা ও স্পিডবোট ভ্রমণের জনপ্রিয় কেন্দ্র।"
       },
       "openingHours": {
-        "en": "Open 24h",
-        "bn": "২৪ ঘণ্টা খোলা"
-      },
-      "entryFeeBdt": {
-        "min": 0,
-        "max": 0
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
       "bestMonths": [10, 11, 12, 1, 2, 3],
       "unescoFlag": false,
       "media": [
         {
-          "url": "/images/photos/chattogram-hero.webp",
+          "url": "/images/photos/patenga-beach.webp",
           "alt": {
-            "en": "Sunset shoreline at Patenga Sea Beach in Chattogram",
-            "bn": "চট্টগ্রামের পতেঙ্গা সমুদ্রসৈকতের সূর্যাস্ত"
+            "en": "Patenga Sea Beach & Outer Ring Promenade",
+            "bn": "পতেঙ্গা সমুদ্র সৈকত ও আউটার রিং রোড"
           },
-          "credit": "Motiur Rahman Oni (Wikimedia Commons)",
-          "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Patenga_Sea_Beach,_Chittagong_22.jpg",
-          "width": 1280,
-          "height": 720
+          "credit": "Ziaul Hoque (Wikimedia Commons)",
+          "license": "cc-by",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sunset_at_Patenga_beach.jpg",
+          "width": 800,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["chattogram", "patenga sea beach", "patenga sea beach", "পতেঙ্গা সমুদ্রসৈকত"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "chattogram",
+        "patenga sea beach",
+        "patenga sea beach & outer ring promenade",
+        "পতেঙ্গা সমুদ্র সৈকত ও আউটার রিং রোড"
+      ]
+    },
+    {
+      "slug": "sitakunda-chandranath-hill",
+      "districtSlug": "chattogram",
+      "name": {
+        "en": "Sitakunda Chandranath Hill & Eco Park",
+        "bn": "সীতাকুণ্ড চন্দ্রনাথ পাহাড় ও ইকোপার্ক"
+      },
+      "category": "hill",
+      "coordinates": {
+        "lat": 22.6345,
+        "lng": 91.6762
+      },
+      "upazila": {
+        "en": "Sitakunda",
+        "bn": "Sitakunda"
+      },
+      "howToReachFromSadar": {
+        "en": "45 km north on Dhaka Highway -> Drop at Sitakunda Bazar -> CNG to Chandranath trailhead (10 min).",
+        "bn": "চট্টগ্রাম থেকে বাসে সীতাকুণ্ড বাজার (১ ঘণ্টা) -> সিএনজিতে পাহাড়ের পাদদেশ (১০ মিনিট)।"
+      },
+      "recommendedDurationMin": {
+        "min": 150,
+        "max": 240
+      },
+      "story": {
+        "en": "1,020-ft pilgrimage peak crowned by Chandranath Temple with sweeping views of Sandwip Channel clouds and Sahasradhara cascades.",
+        "bn": "১,০২০ ফুট উঁচু ঐতিহাসিক চন্দ্রনাথ শৃঙ্গ ও প্রাচীন মন্দির; সীতাকুণ্ড ইকোপার্কের সহস্রধারা ঝরনা ও মেঘলা দৃশ্যের জন্য খ্যাত।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/sitakunda-chandranath.webp",
+          "alt": {
+            "en": "Sitakunda Chandranath Hill & Eco Park",
+            "bn": "সীতাকুণ্ড চন্দ্রনাথ পাহাড় ও ইকোপার্ক"
+          },
+          "credit": "Hasib (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chandranath_Hill_8716480_10129392.jpg",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "chattogram",
+        "sitakunda chandranath hill",
+        "sitakunda chandranath hill & eco park",
+        "সীতাকুণ্ড চন্দ্রনাথ পাহাড় ও ইকোপার্ক"
+      ]
     },
     {
       "slug": "foys-lake-chattogram",
       "districtSlug": "chattogram",
       "name": {
-        "en": "Foy's Lake & Batali Hill",
-        "bn": "ফয়েজ লেক ও বাটালি হিল"
+        "en": "Foy's Lake & Concord Hills",
+        "bn": "ফয়েজ লেক"
       },
       "category": "nature",
       "coordinates": {
-        "lat": 22.3719,
-        "lng": 91.7982
+        "lat": 22.3688,
+        "lng": 91.7975
+      },
+      "upazila": {
+        "en": "Pahartali",
+        "bn": "Pahartali"
+      },
+      "howToReachFromSadar": {
+        "en": "15 min CNG from GEC Circle or Railway Station along Zakir Hossain Road.",
+        "bn": "জিইসি বা রেল স্টেশন থেকে জাকির হোসেন রোড হয়ে সিএনজিতে ১৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 120,
+        "max": 200
       },
       "story": {
-        "en": "Serene 1924 railway-built hill lake surrounded by tropical ridges, paired with panoramic city-and-port views from Batali Hill.",
-        "bn": "১৯২৪ সালে আসাম-বেঙ্গল রেলওয়ে নির্মিত পাহাড়ি হ্রদ ও শহরের সর্বোচ্চ বিন্দু বাটালি হিলের দৃশ্যপট।"
-      },
-      "openingHours": {
-        "en": "09:30–18:00 daily",
-        "bn": "প্রতিদিন সকাল ৯:৩০–সন্ধ্যা ৬:০০"
+        "en": "Man-made hill-rimmed lake dug in 1924 by Assam-Bengal Railway engineers, offering quiet hillside kayaking and boat rides.",
+        "bn": "১৯২৪ সালে আসাম-বেঙ্গল রেলওয়ে নির্মিত পাহাড়ঘেরা কৃত্রিম হ্রদ, নৌকা ভ্রমণ ও রিসোর্টের জন্য জনপ্রিয়।"
       },
       "entryFeeBdt": {
-        "min": 300,
-        "max": 600
+        "min": 350,
+        "max": 350
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/foys-lake-chattogram.webp",
+          "alt": {
+            "en": "Foy's Lake & Concord Hills",
+            "bn": "ফয়েজ লেক"
+          },
+          "credit": "Moheen Reeyad (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Foy%27s_Lake,_Chattogram_(03).jpg",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "chattogram",
+        "foys lake chattogram",
+        "foy's lake & concord hills",
+        "ফয়েজ লেক"
+      ]
+    },
+    {
+      "slug": "khoiyachora-waterfall",
+      "districtSlug": "chattogram",
+      "name": {
+        "en": "Khoiyachora Nine-Tier Waterfall",
+        "bn": "খৈয়াছড়া ঝরনা (নয় ধাপ)"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 22.7685,
+        "lng": 91.6152
+      },
+      "upazila": {
+        "en": "Mirsarai",
+        "bn": "Mirsarai"
+      },
+      "howToReachFromSadar": {
+        "en": "Highway bus north to Boro Takia Bazar -> CNG + 45 min stream trek into Mirsarai hills.",
+        "bn": "মিরসরাই বড়তাকিয়া বাজারে নেমে সিএনজি ও ৪৫ মিনিটের ঝিরিপথে ট্রেকিং।"
+      },
+      "recommendedDurationMin": {
+        "min": 180,
+        "max": 300
+      },
+      "story": {
+        "en": "Nine-step jungle cascade tucked inside Mirsarai hill folds — nicknamed Bangladesh's 'Queen of Waterfalls'.",
+        "bn": "মিরসরাই পাহাড়ের গহীনে নয়টি ধাপের মনোরম ঝরনা; ঝরনার রানী নামে পরিচিত।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "safetyNote": {
+        "en": "Hire local trail guide and avoid steep rocky steps during flash floods.",
+        "bn": "বর্ষায় পিচ্ছিল পাথরে সাবধানে চলুন ও গাইড সঙ্গে রাখুন।"
+      },
+      "media": [
+        {
+          "url": "/images/photos/shuvolong-waterfall.webp",
+          "alt": {
+            "en": "Khoiyachora Nine-Tier Waterfall",
+            "bn": "খৈয়াছড়া ঝরনা (নয় ধাপ)"
+          },
+          "credit": "Salim_Khandoker (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shuvolong_waterfall,_Rangamati_.jpg",
+          "width": 600,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "chattogram",
+        "khoiyachora waterfall",
+        "khoiyachora nine-tier waterfall",
+        "খৈয়াছড়া ঝরনা (নয় ধাপ)"
+      ]
+    },
+    {
+      "slug": "guliakhali-and-ethnological-museum",
+      "districtSlug": "chattogram",
+      "name": {
+        "en": "Guliakhali Sea Beach & Ethnological Museum",
+        "bn": "গুলিয়াখালী সৈকত ও জাতিতাত্ত্বিক জাদুঘর"
+      },
+      "category": "museum",
+      "coordinates": {
+        "lat": 22.6054,
+        "lng": 91.6221
+      },
+      "upazila": {
+        "en": "Agrabad / Sitakunda Coast",
+        "bn": "Agrabad / Sitakunda Coast"
+      },
+      "howToReachFromSadar": {
+        "en": "Ethnological Museum is centrally in Agrabad Badamtoli; Guliakhali beach lies 15 min west of Sitakunda Bazar.",
+        "bn": "জাতিতাত্ত্বিক জাদুঘর আগ্রাবাদে; গুলিয়াখালী সবুজ ঘাসের সৈকত সীতাকুণ্ড বাজার থেকে ১৫ মিনিটের পথ।"
+      },
+      "recommendedDurationMin": {
+        "min": 90,
+        "max": 150
+      },
+      "story": {
+        "en": "Agrabad's Ethnological Museum showcases Bangladesh's diverse indigenous heritage, while Sitakunda's Guliakhali frames emerald tidal grass carpets.",
+        "bn": "আগ্রাবাদ জাতিতাত্ত্বিক জাদুঘরে দেশের বিভিন্ন নৃগোষ্ঠীর নিদর্শন ও সীতাকুণ্ডের সবুজ ঘাসে মোড়া গুলিয়াখালী সৈকত।"
+      },
+      "entryFeeBdt": {
+        "min": 30,
+        "max": 30
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
       "bestMonths": [10, 11, 12, 1, 2, 3],
       "unescoFlag": false,
@@ -121,376 +396,868 @@
         {
           "url": "/images/photos/chattogram-hero.webp",
           "alt": {
-            "en": "Hills and port vista of Chattogram city",
-            "bn": "চট্টগ্রামের পাহাড়ি উপত্যকা ও প্রকৃতি"
+            "en": "Guliakhali Sea Beach & Ethnological Museum",
+            "bn": "গুলিয়াখালী সৈকত ও জাতিতাত্ত্বিক জাদুঘর"
           },
-          "credit": "Motiur Rahman Oni (Wikimedia Commons)",
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Patenga_Sea_Beach,_Chittagong_22.jpg",
-          "width": 1280,
-          "height": 720
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "chattogram",
-        "foys lake chattogram",
-        "foy's lake & batali hill",
-        "ফয়েজ লেক ও বাটালি হিল"
+        "guliakhali and ethnological museum",
+        "guliakhali sea beach & ethnological museum",
+        "গুলিয়াখালী সৈকত ও জাতিতাত্ত্বিক জাদুঘর"
       ]
     }
   ],
   "foods": [
     {
-      "slug": "chattogram-mezbani-kala-bhuna",
+      "slug": "chattogram-mezban-beef",
       "districtSlug": "chattogram",
       "name": {
-        "en": "Mezbani Beef & Kala Bhuna",
-        "bn": "চট্টগ্রামের ঐতিহ্যবাহী মেজবানি ও কালাভুনা"
+        "en": "Chattogram Mezban Beef & Chhonar Dal",
+        "bn": "চট্টগ্রামের ঐতিহ্যবাহী মেজবানি মাংস ও ছোলার ডাল"
       },
       "description": {
-        "en": "Chattogram's fiery spice-rich slow-braised beef feast served with white rice, chana dal, and nalli nihari.",
-        "bn": "চট্টগ্রামের ঐতিহ্যবাহী মেজবান উৎসবের মশলাদার গরুর মাংস, কালাভুনা ও চনার ডাল।"
+        "en": "Slow-simmered spicy beef spiced with nutmeg, cardamom, and toasted cumin served with spiced Bengal-gram curry and bone-marrow nala.",
+        "bn": "গরম মসলা ও জায়ফল-জয়িত্রীতে ধীমে আঁচে রান্না মেজবানি মাংস, বুটের ডাল ও চনার নলা।"
       },
       "priceRangeBdt": {
-        "min": 280,
-        "max": 550
+        "min": 320,
+        "max": 650
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Mezzan Haile Aaiyun / Haatkhola",
-            "bn": "মেজ্জান হাইলে আইয়ুন / হাটখোলা"
+            "en": "Mezban Haile Aiyun",
+            "bn": "মেজবান হাইলে আইয়ুন"
           },
           "area": {
-            "en": "GEC Circle & Nasirabad, Chattogram",
-            "bn": "জিইসি মোড় ও নাসিরাবাদ, চট্টগ্রাম"
+            "en": "Jamalkhan / Halishahar",
+            "bn": "জামালখান / হালিশহর"
+          }
+        },
+        {
+          "name": {
+            "en": "Hotel Zaman (Chawkbazar)",
+            "bn": "হোটেল জামান"
+          },
+          "area": {
+            "en": "Chawkbazar",
+            "bn": "চকবাজার"
           }
         }
       ],
       "media": {
-        "url": "/images/photos/khulna-chui-jhal-beef.webp",
+        "url": "/images/photos/kacchi-biryani.webp",
         "alt": {
-          "en": "Rich spiced Mezbani and Kala Bhuna beef curry",
-          "bn": "চট্টগ্রামের মেজবানি গরুর মাংস ও কালাভুনা"
+          "en": "Chattogram Mezban Beef & Chhonar Dal",
+          "bn": "চট্টগ্রামের ঐতিহ্যবাহী মেজবানি মাংস ও ছোলার ডাল"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "chattogram",
-        "chattogram mezbani kala bhuna",
-        "mezbani beef & kala bhuna",
-        "চট্টগ্রামের ঐতিহ্যবাহী মেজবানি ও কালাভুনা"
+        "chattogram mezban beef",
+        "chattogram mezban beef & chhonar dal",
+        "চট্টগ্রামের ঐতিহ্যবাহী মেজবানি মাংস ও ছোলার ডাল"
       ]
     },
     {
-      "slug": "chattogram-signature-specialty",
+      "slug": "chattogram-kala-bhuna",
       "districtSlug": "chattogram",
       "name": {
-        "en": "Mezban Beef & Kala Bhuna Platter",
-        "bn": "চট্টগ্রামের মেজবানি মাংস ও কালা ভুনা"
+        "en": "Authentic Chatgaiya Kala Bhuna",
+        "bn": "খাঁটি চাটগাঁইয়া কালা ভুনা"
       },
       "description": {
-        "en": "Rich, slow-spiced beef bhuna simmered in traditional coastal spice blends with plain rice.",
-        "bn": "ঐতিহ্যবাহী মসলায় দীর্ঘক্ষণ কষানো ঘন কালচে মাংস ভুনা ও সাদা ভাত।"
+        "en": "Jet-black caramelized beef roasted for hours in dark spices and mustard oil — served hot with steamed rice.",
+        "bn": "সরিষার তেল ও ভাজা মসলায় দীর্ঘক্ষণ কষানো কালো রঙের সুস্বাদু গরুর মাংস।"
       },
       "priceRangeBdt": {
-        "min": 220,
-        "max": 520
+        "min": 350,
+        "max": 700
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Chattogram Central Bazaar & Heritage Hotels",
-            "bn": "চট্টগ্রাম কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+            "en": "Handi Restaurant",
+            "bn": "হান্ডি রেস্তোরাঁ"
           },
           "area": {
-            "en": "Chattogram Sadar",
-            "bn": "চট্টগ্রাম সদর"
+            "en": "GEC Circle",
+            "bn": "জিইসি মোড়"
           }
         }
       ],
       "media": {
-        "url": "/images/photos/khulna-chui-jhal-beef.webp",
+        "url": "/images/photos/satkora-beef.webp",
         "alt": {
-          "en": "Mezban Beef & Kala Bhuna Platter",
-          "bn": "চট্টগ্রামের মেজবানি মাংস ও কালা ভুনা"
+          "en": "Authentic Chatgaiya Kala Bhuna",
+          "bn": "খাঁটি চাটগাঁইয়া কালা ভুনা"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-26",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "chattogram",
-        "mezban beef & kala bhuna platter",
-        "চট্টগ্রামের মেজবানি মাংস ও কালা ভুনা"
+        "chattogram kala bhuna",
+        "authentic chatgaiya kala bhuna",
+        "খাঁটি চাটগাঁইয়া কালা ভুনা"
+      ]
+    },
+    {
+      "slug": "patenga-crab-bella-biscuit",
+      "districtSlug": "chattogram",
+      "name": {
+        "en": "Patenga Crispy Crab & Bella Biscuit (Gani Bakery)",
+        "bn": "পতেঙ্গার কাঁকড়া ভাজা ও চন্দনপুরার বেলা বিস্কুট"
+      },
+      "description": {
+        "en": "Charcoal-spiced sea crabs along Patenga jetty alongside 150-year-old wood-fired Chandanpura Bella biscuits dipped in milk tea.",
+        "bn": "পতেঙ্গা পাড়ের মচমচে কাঁকড়া ও ১৮৮০ সাল থেকে প্রচলিত চন্দনপুরার মাটির তন্দুরে ভাজা বেলা বিস্কুট।"
+      },
+      "priceRangeBdt": {
+        "min": 60,
+        "max": 350
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Gani Bakery (Chandanpura)",
+            "bn": "গনি বেকারি (চন্দনপুরা)"
+          },
+          "area": {
+            "en": "Chandanpura",
+            "bn": "চন্দনপুরা"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/coastal-kakra-bhuna.webp",
+        "alt": {
+          "en": "Patenga Crispy Crab & Bella Biscuit (Gani Bakery)",
+          "bn": "পতেঙ্গার কাঁকড়া ভাজা ও চন্দনপুরার বেলা বিস্কুট"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "chattogram",
+        "patenga crab bella biscuit",
+        "patenga crispy crab & bella biscuit (gani bakery)",
+        "পতেঙ্গার কাঁকড়া ভাজা ও চন্দনপুরার বেলা বিস্কুট"
       ]
     }
   ],
   "products": [],
   "routes": [
     {
-      "id": "dhaka-chattogram-train",
+      "id": "dhaka-chattogram-train-1",
       "districtSlug": "chattogram",
       "origin": "dhaka",
       "summaryMode": "train",
       "easiestBadge": true,
-      "totalDistanceKm": 248,
+      "totalDistanceKm": 320,
       "totalDurationMin": {
-        "min": 255,
+        "min": 300,
         "max": 345
       },
       "totalFareBdt": {
-        "min": 345,
-        "max": 1300
+        "min": 405,
+        "max": 1400
       },
-      "tips": {
-        "en": "Also 45-minute domestic flights available daily to Shah Amanat Airport.",
-        "bn": "ঢাকা থেকে প্রতিদিন মাত্র ৪৫ মিনিটের অভ্যন্তরীণ ফ্লাইটও রয়েছে।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Shovon Chair (Subarna / Sonar Bangla)",
+            "bn": "শোভন চেয়ার"
+          },
+          "fareBdt": {
+            "min": 405,
+            "max": 405
+          }
+        },
+        {
+          "className": {
+            "en": "Snigdha (AC Chair)",
+            "bn": "স্নিগ্ধা (এসি চেয়ার)"
+          },
+          "fareBdt": {
+            "min": 855,
+            "max": 855
+          }
+        },
+        {
+          "className": {
+            "en": "AC Berth (Turna Overnight)",
+            "bn": "এসি বার্থ (তূর্ণা)"
+          },
+          "fareBdt": {
+            "min": 1400,
+            "max": 1400
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Non-stop Subarna (16:30) & Sonar Bangla (07:00) plus Mahanagar & Turna from Kamalapur",
+        "bn": "কমলাপুর থেকে সোনার বাংলা (সকাল ৭টা), সুবর্ণা (বিকেল ৪:৩০), মহানগর ও তূর্ণা"
       },
+      "localLastMile": {
+        "en": "Station Road sits centrally; CNG to GEC or Agrabad BDT 100–150",
+        "bn": "স্টেশন রোড থেকে জিইসি বা আগ্রাবাদ সিএনজিতে ১০০–১৫০ টাকা"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "train",
           "fromHub": {
-            "en": "Kamalapur Railway Station, Dhaka",
-            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+            "en": "Dhaka Kamalapur",
+            "bn": "ঢাকা কমলাপুর"
           },
           "toHub": {
-            "en": "Chattogram Sites",
-            "bn": "চট্টগ্রাম দর্শনীয় স্থান"
+            "en": "Chattogram Junction",
+            "bn": "চট্টগ্রাম স্টেশন"
           },
-          "operators": [],
+          "operators": ["Subarna Express", "Sonar Bangla Express", "Turna Nishita", "Mahanagar"],
           "durationMin": {
-            "min": 255,
+            "min": 300,
             "max": 345
           },
           "fareBdt": {
-            "min": 345,
-            "max": 1300
-          },
-          "note": {
-            "en": "Board Subarna Express, Sonar Bangla Express, or Cox's Bazar Express non-stop from Dhaka Kamalapur to Chattogram Station.",
-            "bn": "কমলাপুর থেকে সুবর্ণ, সোনার বাংলা বা পর্যটক এক্সপ্রেস ট্রেনে ৫ ঘণ্টায় সরাসরি চট্টগ্রাম স্টেশনে পৌঁছান।"
+            "min": 405,
+            "max": 1400
           }
         }
       ],
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["chattogram", "dhaka", "train", "dhaka to chattogram"]
     },
     {
-      "id": "dhaka-chattogram-bus-alt",
+      "id": "dhaka-chattogram-air-2",
+      "districtSlug": "chattogram",
+      "origin": "dhaka",
+      "summaryMode": "air",
+      "easiestBadge": false,
+      "totalDistanceKm": 225,
+      "totalDurationMin": {
+        "min": 50,
+        "max": 57
+      },
+      "totalFareBdt": {
+        "min": 3800,
+        "max": 6500
+      },
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Economy Domestic Jet/Dash-8",
+            "bn": "ইকোনমি ফ্লাইট"
+          },
+          "fareBdt": {
+            "min": 4200,
+            "max": 4200
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "10+ daily flights DAC -> CGP (07:00–21:30)",
+        "bn": "ঢাকা (DAC) -> চট্টগ্রাম (CGP) প্রতিদিন ১০টির বেশি ফ্লাইট"
+      },
+      "localLastMile": {
+        "en": "Patenga Sea Beach lies 15 min from CGP Terminal; city center 30 min via Ring Road",
+        "bn": "বিমানবন্দর থেকে পতেঙ্গা সৈকত ১৫ মিনিট; শহর ৩০ মিনিট"
+      },
+      "bookingLinks": [],
+      "legs": [
+        {
+          "mode": "air",
+          "fromHub": {
+            "en": "Dhaka Airport (DAC)",
+            "bn": "ঢাকা বিমানবন্দর (DAC)"
+          },
+          "toHub": {
+            "en": "Shah Amanat Airport (CGP)",
+            "bn": "শাহ আমানত বিমানবন্দর (CGP)"
+          },
+          "operators": ["Biman Bangladesh", "US-Bangla Airlines", "Novoair", "Air Astra"],
+          "durationMin": {
+            "min": 50,
+            "max": 57
+          },
+          "fareBdt": {
+            "min": 3800,
+            "max": 6500
+          }
+        }
+      ],
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["chattogram", "dhaka", "air", "dhaka to chattogram"]
+    },
+    {
+      "id": "dhaka-chattogram-bus-3",
       "districtSlug": "chattogram",
       "origin": "dhaka",
       "summaryMode": "bus",
       "easiestBadge": false,
       "totalDistanceKm": 248,
       "totalDurationMin": {
-        "min": 298,
-        "max": 397
+        "min": 330,
+        "max": 379
       },
       "totalFareBdt": {
-        "min": 546,
-        "max": 1042
+        "min": 680,
+        "max": 1650
       },
-      "tips": {
-        "en": "Frequent AC and non-AC coaches depart Gabtoli, Mohakhali, or Sayedabad for Chattogram throughout the day.",
-        "bn": "ঢাকার গাবতলী, মহাখালী বা সায়েদাবাদ থেকে সারা দিন চট্টগ্রাম-গামী এসি ও নন-এসি বাস পাওয়া যায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Non-AC Coach (Hanif / Shyamoli)",
+            "bn": "নন-এসি কোচ"
+          },
+          "fareBdt": {
+            "min": 680,
+            "max": 680
+          }
+        },
+        {
+          "className": {
+            "en": "AC Business Sleeper (Green Line / Soudia)",
+            "bn": "এসি বিজনেস / স্লিপার"
+          },
+          "fareBdt": {
+            "min": 1450,
+            "max": 1450
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Every 15 min 24/7 from Sayedabad, Arambagh & Kalyanpur to Dampara / AK Khan",
+        "bn": "আরামবাগ-সায়দাবাদ থেকে দিন-রাত প্রতি ১৫ মিনিটে বাস ছাড়ে"
       },
+      "localLastMile": {
+        "en": "AK Khan Gate connects to Sitakunda north; Dampara sits right beside GEC & Jamalkhan",
+        "bn": "একে খান গেট ও দামপাড়া শহরের প্রধান বাস হাব"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "bus",
           "fromHub": {
-            "en": "Gabtoli / Sayedabad / Mohakhali Terminal, Dhaka",
-            "bn": "গাবতলী / সায়েদাবাদ / মহাখালী টার্মিনাল, ঢাকা"
+            "en": "Dhaka (Arambagh/Sayedabad)",
+            "bn": "ঢাকা (আরামবাগ/সায়দাবাদ)"
           },
           "toHub": {
-            "en": "Chattogram Bus Stand",
-            "bn": "চট্টগ্রাম বাস স্ট্যান্ড"
+            "en": "Chattogram (Dampara/AK Khan)",
+            "bn": "চট্টগ্রাম (দামপাড়া)"
           },
-          "operators": [],
+          "operators": ["Green Line", "Shyamoli", "Hanif", "Soudia", "Desh Travels"],
           "durationMin": {
-            "min": 298,
-            "max": 397
+            "min": 330,
+            "max": 379
           },
           "fareBdt": {
-            "min": 546,
-            "max": 1042
-          },
-          "note": {
-            "en": "Direct highway coach option with flexible departure times.",
-            "bn": "সরাসরি মহাসড়ক বাস রুট; সুবিধাজনক সময়ে ছাড়ে।"
+            "min": 680,
+            "max": 1650
           }
         }
       ],
-      "lastVerified": "2026-12-26",
-      "updatedAt": "2026-12-26",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["chattogram", "dhaka", "bus", "dhaka to chattogram"]
     }
   ],
   "stays": [
     {
-      "id": "stay-chattogram-peninsula",
+      "id": "stay-chattogram-1",
+      "districtSlug": "chattogram",
       "name": {
-        "en": "The Peninsula Chittagong / Radisson Blu",
-        "bn": "দ্য পেনিনসুলা চিটাগাং / র‍্যাডিসন ব্লু"
+        "en": "Radisson Blu Chattogram Bay View",
+        "bn": "র‍্যাডিসন ব্লু চট্টগ্রাম বে ভিউ"
       },
       "tier": "luxury",
       "area": {
-        "en": "GEC Circle & Lalkhan Bazar, Chattogram",
-        "bn": "জিইসি মোড় ও লালখান বাজার"
+        "en": "Lalkhan Bazar",
+        "bn": "লালখান বাজার"
       },
+      "address": {
+        "en": "Shahid Saifuddin Khaled Rd, Lalkhan Bazar",
+        "bn": "লালখান বাজার, চট্টগ্রাম"
+      },
+      "amenities": ["ac", "wifi", "pool", "spa", "restaurant"],
       "priceBandBdt": {
-        "min": 7000,
-        "max": 22000
+        "min": 14500,
+        "max": 28000
       },
-      "districtSlug": "chattogram",
       "isSponsored": false,
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["chattogram", "the peninsula chittagong / radisson blu"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "chattogram",
+        "radisson blu chattogram bay view",
+        "র‍্যাডিসন ব্লু চট্টগ্রাম বে ভিউ"
+      ]
     },
     {
-      "id": "stay-chattogram-mid",
+      "id": "stay-chattogram-2",
+      "districtSlug": "chattogram",
       "name": {
-        "en": "Hotel Agrabad / Asian SR Hotel",
-        "bn": "হোটেল আগ্রাবাদ / এশিয়ান এসআর হোটেল"
+        "en": "The Peninsula Chittagong",
+        "bn": "দ্য পেনিনসুলা চিটাগাং"
+      },
+      "tier": "luxury",
+      "area": {
+        "en": "GEC Circle",
+        "bn": "জিইসি মোড়"
+      },
+      "address": {
+        "en": "486/B CDA Avenue, GEC Circle, Chattogram",
+        "bn": "জিইসি মোড়, সিডিএ এভিনিউ"
+      },
+      "amenities": ["ac", "wifi", "pool", "gym", "restaurant"],
+      "priceBandBdt": {
+        "min": 9500,
+        "max": 18000
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["chattogram", "the peninsula chittagong", "দ্য পেনিনসুলা চিটাগাং"]
+    },
+    {
+      "id": "stay-chattogram-3",
+      "districtSlug": "chattogram",
+      "name": {
+        "en": "Well Park Residence & Hotel Agrabad",
+        "bn": "ওয়েল পার্ক রেসিডেন্স"
       },
       "tier": "mid",
       "area": {
-        "en": "Agrabad & Station Road, Chattogram",
-        "bn": "আগ্রাবাদ ও স্টেশন রোড"
+        "en": "O.R. Nizam Rd / Agrabad",
+        "bn": "ও. আর. নিজাম রোড"
       },
+      "address": {
+        "en": "Road 01, Nasirabad, O.R. Nizam Road",
+        "bn": "ও. আর. নিজাম রোড, নাসিরাবাদ"
+      },
+      "amenities": ["ac", "wifi", "breakfast"],
       "priceBandBdt": {
-        "min": 2200,
-        "max": 6000
+        "min": 4000,
+        "max": 7500
       },
-      "districtSlug": "chattogram",
       "isSponsored": false,
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["chattogram", "hotel agrabad / asian sr hotel"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["chattogram", "well park residence & hotel agrabad", "ওয়েল পার্ক রেসিডেন্স"]
+    },
+    {
+      "id": "stay-chattogram-4",
+      "districtSlug": "chattogram",
+      "name": {
+        "en": "Parjatan Motel Shaikat",
+        "bn": "পর্যটন মোটেল সৈকত"
+      },
+      "tier": "budget",
+      "area": {
+        "en": "Station Road",
+        "bn": "স্টেশন রোড"
+      },
+      "address": {
+        "en": "Opposite Chattogram Railway Station",
+        "bn": "চট্টগ্রাম রেল স্টেশনের বিপরীতে"
+      },
+      "amenities": ["ac", "wifi", "parking"],
+      "priceBandBdt": {
+        "min": 1800,
+        "max": 3500
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["chattogram", "parjatan motel shaikat", "পর্যটন মোটেল সৈকত"]
     }
   ],
   "traditions": [
     {
-      "slug": "chattogram-living-tradition",
+      "slug": "chattogram-tradition-1",
       "districtSlug": "chattogram",
       "name": {
-        "en": "Mezban Hospitality & Jabbarer Boli Khela",
-        "bn": "মেজবান সংস্কৃতি ও জব্বারের বলীখেলা"
+        "en": "Chatgaiya Mezban Tradition",
+        "bn": "চাটগাঁইয়া মেজবান আতিথেয়তা"
       },
       "description": {
-        "en": "Every April 25 since 1909, Laldighi Maidan hosts Jabbarer Boli Khela traditional wrestling alongside year-round Mezban community feasts.",
-        "bn": "১৯০৯ সাল থেকে প্রতি বৈশাখে লালদীঘি ময়দানে জব্বারের বলীখেলা এবং চট্টগ্রামের ঐতিহ্যবাহী মেজবান ভোজ আয়োজিত হয়।"
+        "en": "Communal feasting tradition where thousands dine side by side on white rice, chhonar dal, and fiery beef stew regardless of status.",
+        "bn": "সাদা ভাত, চনার ডাল ও ঝাল মেজবানি মাংসে ধনী-দরিদ্র নির্বিশেষে সম্মিলিত গণভোজের শতবর্ষী সংস্কৃতি।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["chattogram", "chatgaiya mezban tradition", "চাটগাঁইয়া মেজবান আতিথেয়তা"]
+    },
+    {
+      "slug": "chattogram-tradition-2",
+      "districtSlug": "chattogram",
+      "name": {
+        "en": "Jabbarer Boli Khela (Traditional Wrestling)",
+        "bn": "জব্বারের বলীখেলা"
+      },
+      "description": {
+        "en": "Century-old mud-ring wrestling tournament held every 12th Boishakh at Laldighi Maidan since 1909.",
+        "bn": "১৯০৯ সাল থেকে প্রতি বছর ১২ই বৈশাখ লালদীঘি ময়দানে অনুষ্ঠিত ঐতিহ্যবাহী মল্লযুদ্ধ ও মেলা।"
+      },
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "chattogram",
-        "mezban hospitality & jabbarer boli khela",
-        "মেজবান সংস্কৃতি ও জব্বারের বলীখেলা"
+        "jabbarer boli khela (traditional wrestling)",
+        "জব্বারের বলীখেলা"
       ]
     }
   ],
   "stories": [
     {
-      "slug": "chattogram-short-history",
+      "slug": "chattogram-story-1",
       "districtSlug": "chattogram",
       "title": {
-        "en": "Porto Grande: Ancient Maritime Gateway of Bengal",
-        "bn": "পোর্তো গ্রান্ডে: বাংলার প্রাচীন সমুদ্রবন্দরের ইতিহাস"
+        "en": "Porto Grande: Medieval Port of Bengal",
+        "bn": "পর্তো গ্র্যান্ডে ও কর্ণফুলী বাণিজ্য বন্দর"
       },
       "summary": {
-        "en": "Two millennia of Arab, Portuguese, Mughal, and British maritime trade along the Karnaphuli.",
-        "bn": "আরব, পর্তুগিজ ও মোগল আমলের ঐতিহাসিক সমুদ্রবন্দর চট্টগ্রামের দুই সহস্রাব্দের ইতিহাস।"
+        "en": "Arab, Portuguese, and Arakanese navigators anchored here centuries before rail.",
+        "bn": "আরব ও পর্তুগিজ বণিকদের হাত ধরে প্রাচীন বাংলার প্রধান সমুদ্রবন্দরের ইতিহাস।"
       },
       "body": {
-        "en": "Visited by Arab sailors from the 9th century and named 'Porto Grande' (Great Port) by 16th-century Portuguese merchants, Chattogram served as the maritime jewel of Bengal before becoming Bangladesh's commercial seaport.",
-        "bn": "নবম শতাব্দী থেকে আরব বণিকদের আগমন এবং ষোড়শ শতকে পর্তুগিজদের দেওয়া 'পোর্তো গ্রান্ডে' বা বৃহৎ বন্দর নাম থেকে চট্টগ্রাম বাংলার প্রধান সমুদ্রবন্দর হিসেবে বিকাশ লাভ করে।"
+        "en": "Known as Samandar to Ibn Battuta and Porto Grande to 16th-century Portuguese traders, Chattogram's natural estuary harbor anchored sea trade across Asia.",
+        "bn": "ইবনে বতুতার বর্ণনায় 'সমন্দর' ও পর্তুগিজদের কাছে 'পর্তো গ্র্যান্ডে' নামে পরিচিত চট্টগ্রাম শত শত বছর ধরে এশিয়ার সামুদ্রিক বাণিজ্য সামলেছে।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "chattogram",
-        "chattogram history",
-        "porto grande: ancient maritime gateway of bengal",
-        "পোর্তো গ্রান্ডে: বাংলার প্রাচীন সমুদ্রবন্দরের ইতিহাস"
+        "history",
+        "porto grande: medieval port of bengal",
+        "পর্তো গ্র্যান্ডে ও কর্ণফুলী বাণিজ্য বন্দর"
+      ]
+    },
+    {
+      "slug": "chattogram-story-2",
+      "districtSlug": "chattogram",
+      "title": {
+        "en": "Karnaphuli Tunnel & Modern Connectivity",
+        "bn": "কর্ণফুলী টানেল ও দক্ষিণ চট্টগ্রাম সংযোগ"
+      },
+      "summary": {
+        "en": "South Asia's first underwater road tunnel links Patenga straight to Anwara's Parki coast.",
+        "bn": "দক্ষিণ এশিয়ার প্রথম নদীর তলদেশের টানেল পতেঙ্গা ও আনোয়ারার পারকি সৈকতকে সংযুক্ত করেছে।"
+      },
+      "body": {
+        "en": "Opened beneath the Karnaphuli channel, the Bangabandhu Sheikh Mujibur Rahman Tunnel turns a 2-hour ferry detour into a 10-minute crossing.",
+        "bn": "কর্ণফুলীর তলদেশে নির্মিত টানেলের ফলে পতেঙ্গা থেকে আনোয়ারা ও কক্সবাজার যাত্রা আরও দ্রুত হয়েছে।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "chattogram",
+        "history",
+        "karnaphuli tunnel & modern connectivity",
+        "কর্ণফুলী টানেল ও দক্ষিণ চট্টগ্রাম সংযোগ"
       ]
     }
   ],
   "events": [
     {
-      "slug": "chattogram-annual-festival",
+      "slug": "chattogram-event-1",
       "districtSlug": "chattogram",
       "name": {
-        "en": "Chattogram Baishakhi & Winter Folk Fair",
-        "bn": "চট্টগ্রাম বৈশাখী ও শীতকালীন লোকমেলা"
+        "en": "Jabbarer Boli Khela & Boishakhi Mela",
+        "bn": "ঐতিহ্যবাহী জব্বারের বলীখেলা"
       },
       "description": {
-        "en": "Seasonal cultural fair in Chattogram featuring local artisans, pitha stalls, folk music, and riverside gatherings.",
-        "bn": "চট্টগ্রাম জেলার ঐতিহ্যবাহী হস্তশিল্প, পিঠা উৎসব ও লোকসংগীতের বার্ষিক মেলা।"
+        "en": "Three-day wrestling championship and craft fair at Laldighi Maidan every April.",
+        "bn": "প্রতি বৈশাখে লালদীঘি ময়দানে ৩ দিনের মল্লযুদ্ধ ও বৈশাখী মেলা।"
       },
-      "months": [4, 11, 12],
-      "banglaCalendarNote": {
-        "en": "1st Boishakh & Agrahayan",
-        "bn": "১লা বৈশাখ ও অগ্রহায়ণ"
-      },
+      "months": [4],
       "location": {
-        "en": "Chattogram Sadar Town",
-        "bn": "চট্টগ্রাম সদর"
+        "en": "Laldighi Maidan",
+        "bn": "লালদীঘি ময়দান"
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["chattogram", "festival", "mela", "chattogram"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "chattogram",
+        "festival",
+        "jabbarer boli khela & boishakhi mela",
+        "ঐতিহ্যবাহী জব্বারের বলীখেলা"
+      ]
     }
   ],
   "itineraries": [
     {
-      "slug": "chattogram-weekend-itinerary",
+      "slug": "chattogram-itinerary-1",
       "districtSlug": "chattogram",
       "title": {
-        "en": "2-Day Chattogram Explorer Plan",
-        "bn": "চট্টগ্রাম ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+        "en": "Chattogram Sea, Sitakunda Falls & Mezban 2-Day Loop",
+        "bn": "চট্টগ্রাম পাহাড়, ঝরনা, সৈকত ও মেজবান ২ দিনের ভ্রমণ"
       },
       "durationDays": 2,
       "summary": {
-        "en": "A balanced two-day route from Dhaka covering Patenga Sea Beach, signature local dishes, and cultural landmarks.",
-        "bn": "ঢাকা থেকে যাতায়াতসহ পতেঙ্গা সমুদ্রসৈকত, স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+        "en": "Day 1 Sitakunda Chandranath & Khoiyachora waterfalls; Day 2 Foy's Lake, Mezban feast & Patenga sunset.",
+        "bn": "১ম দিন সীতাকুণ্ড ও খৈয়াছড়া ঝরনা; ২য় দিন ফয়েজ লেক, মেজবানি ভোজ ও পতেঙ্গা সূর্যাস্ত।"
       },
       "days": [
         {
           "dayNumber": 1,
           "title": {
-            "en": "Arrival & Patenga Sea Beach",
-            "bn": "আগমন ও পতেঙ্গা সমুদ্রসৈকত"
+            "en": "Sitakunda Hills & Khoiyachora Cascades",
+            "bn": "সীতাকুণ্ড পাহাড় ও খৈয়াছড়া"
           },
-          "placeSlugs": ["patenga-sea-beach"],
+          "placeSlugs": ["khoiyachora-waterfall", "sitakunda-chandranath-hill"],
           "summary": {
-            "en": "Arrive from Dhaka, check into your local stay, explore Patenga Sea Beach, and enjoy Mezbani Beef & Kala Bhuna for dinner.",
-            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে পতেঙ্গা সমুদ্রসৈকত ঘুরে দেখুন এবং রাতে চট্টগ্রামের ঐতিহ্যবাহী মেজবানি ও কালাভুনা উপভোগ করুন।"
+            "en": "Sitakunda Hills & Khoiyachora Cascades",
+            "bn": "সীতাকুণ্ড পাহাড় ও খৈয়াছড়া"
           }
         },
         {
           "dayNumber": 2,
           "title": {
-            "en": "Foy's Lake & Batali Hill & Return to Dhaka",
-            "bn": "ফয়েজ লেক ও বাটালি হিল ও ঢাকায় ফেরা"
+            "en": "City Heritage, Foy's Lake & Patenga Dusk",
+            "bn": "ফয়েজ লেক, জাদুঘর ও পতেঙ্গা"
           },
-          "placeSlugs": ["foys-lake-chattogram"],
+          "placeSlugs": [
+            "foys-lake-chattogram",
+            "guliakhali-and-ethnological-museum",
+            "patenga-sea-beach"
+          ],
           "summary": {
-            "en": "Morning visit to Foy's Lake & Batali Hill, pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
-            "bn": "সকালে ফয়েজ লেক ও বাটালি হিল ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+            "en": "City Heritage, Foy's Lake & Patenga Dusk",
+            "bn": "ফয়েজ লেক, জাদুঘর ও পতেঙ্গা"
           }
         }
       ],
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["chattogram", "itinerary", "2 day plan", "chattogram"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "chattogram",
+        "itinerary",
+        "chattogram sea, sitakunda falls & mezban 2-day loop",
+        "চট্টগ্রাম পাহাড়, ঝরনা, সৈকত ও মেজবান ২ দিনের ভ্রমণ"
+      ]
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest-chattogram-1",
+      "districtSlug": "chattogram",
+      "name": {
+        "en": "Mezban Haile Aiyun",
+        "bn": "মেজবান হাইলে আইয়ুন"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Jamalkhan / Halishahar",
+        "bn": "জামালখান / হালিশহর"
+      },
+      "address": {
+        "en": "Cheragi Pahar Circle, Jamalkhan, Chattogram",
+        "bn": "চেরাগী পাহাড়, জামালখান"
+      },
+      "signatureDishes": [
+        {
+          "en": "Authentic Mezban Beef Thali",
+          "bn": "ঐতিহ্যবাহী মেজবান থালি ও চনার নলা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 350,
+        "max": 750
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["chattogram", "mezban haile aiyun", "মেজবান হাইলে আইয়ুন"]
+    },
+    {
+      "id": "rest-chattogram-2",
+      "districtSlug": "chattogram",
+      "name": {
+        "en": "Handi Restaurant",
+        "bn": "হান্ডি রেস্তোরাঁ"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "GEC / Nasirabad",
+        "bn": "জিইসি মোড়"
+      },
+      "address": {
+        "en": "CDA Avenue, Near GEC Circle, Chattogram",
+        "bn": "সিডিএ এভিনিউ, জিইসি মোড়"
+      },
+      "signatureDishes": [
+        {
+          "en": "Kala Bhuna, Hyderabadi Biryani & Durus Kura",
+          "bn": "কালা ভুনা ও দুরুস কুরা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 400,
+        "max": 900
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["chattogram", "handi restaurant", "হান্ডি রেস্তোরাঁ"]
+    },
+    {
+      "id": "rest-chattogram-3",
+      "districtSlug": "chattogram",
+      "name": {
+        "en": "Hotel Zaman & Sweets",
+        "bn": "হোটেল জামান (চকবাজার)"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Chawkbazar",
+        "bn": "চকবাজার"
+      },
+      "address": {
+        "en": "Chawkbazar Oli Khan Mosque Mor",
+        "bn": "চকবাজার অলি খাঁ মসজিদ মোড়"
+      },
+      "signatureDishes": [
+        {
+          "en": "Akhni Biryani & Mezban Plate",
+          "bn": "আখনি বিরিয়ানি ও মেজবান প্লেট"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 250,
+        "max": 550
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["chattogram", "hotel zaman & sweets", "হোটেল জামান (চকবাজার)"]
+    },
+    {
+      "id": "rest-chattogram-4",
+      "districtSlug": "chattogram",
+      "name": {
+        "en": "The Pavilion (Peninsula)",
+        "bn": "দ্য প্যাভিলিয়ন"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "GEC Circle",
+        "bn": "জিইসি মোড়"
+      },
+      "address": {
+        "en": "Bulbul Center, CDA Avenue, GEC",
+        "bn": "সিডিএ এভিনিউ, জিইসি"
+      },
+      "signatureDishes": [
+        {
+          "en": "Bay Seafood & Continental Buffet",
+          "bn": "সামুদ্রিক মাছ ও বুফে"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 900,
+        "max": 2200
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["chattogram", "the pavilion (peninsula)", "দ্য প্যাভিলিয়ন"]
+    },
+    {
+      "id": "rest-chattogram-5",
+      "districtSlug": "chattogram",
+      "name": {
+        "en": "Gani Bakery (Est. 1880s)",
+        "bn": "গনি বেকারি (চন্দনপুরা)"
+      },
+      "type": "tea-cabin",
+      "area": {
+        "en": "Chandanpura",
+        "bn": "চন্দনপুরা"
+      },
+      "address": {
+        "en": "Nawab Sirajuddaulah Rd, Chandanpura",
+        "bn": "চন্দনপুরা প্রধান সড়ক, চট্টগ্রাম"
+      },
+      "signatureDishes": [
+        {
+          "en": "Traditional Bella Biscuit & Tea",
+          "bn": "বেলা বিস্কুট ও মালাই চা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 50,
+        "max": 180
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["chattogram", "gani bakery (est. 1880s)", "গনি বেকারি (চন্দনপুরা)"]
+    }
+  ],
+  "heritages": [
+    {
+      "slug": "chattogram-heritage-1",
+      "districtSlug": "chattogram",
+      "name": {
+        "en": "Surya Sen European Club Raid & Ethnological Heritage",
+        "bn": "চট্টগ্রাম যুব বিদ্রোহ ও জাতিতাত্ত্বিক ঐতিহ্য"
+      },
+      "heritageType": "archaeological",
+      "summary": {
+        "en": "1930 Armoury Raid landmarks at Pahartali alongside centuries-old Chandanpura & Anderkilla mosques.",
+        "bn": "মাস্টারদা সূর্য সেনের চট্টগ্রাম যুব বিদ্রোহের স্মৃতি এবং চন্দনপুরা-আন্দরকিল্লার স্থাপত্য।"
+      },
+      "period": {
+        "en": "17th–20th century CE",
+        "bn": "১৭শ–২০শ শতক"
+      },
+      "unescoFlag": false,
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "chattogram",
+        "surya sen european club raid & ethnological heritage",
+        "চট্টগ্রাম যুব বিদ্রোহ ও জাতিতাত্ত্বিক ঐতিহ্য"
+      ]
     }
   ]
 }

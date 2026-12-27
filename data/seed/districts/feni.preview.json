@@ -8,21 +8,13 @@
     "division": "chattogram",
     "tier": "preview",
     "tagline": {
-      "en": "Compact highway gateway linking Dhaka, Cumilla, Noakhali, and Chattogram",
-      "bn": "ঢাকা-চট্টগ্রাম মহাসড়কের প্রাণকেন্দ্র ও সবুজ ফেনী নদীর জনপদ"
+      "en": "Muhuri wind turbines & dam estuary, Bijoy Singh Dighi, Shamsher Gazi kella & Khondol sweets",
+      "bn": "মুহুরী প্রজেক্ট ও বায়ুবিদ্যুৎ কেন্দ্র, বিজয় সিংহ দীঘি, শমসের গাজীর সুড়ঙ্গ ও খণ্ডলের মিষ্টি"
     },
     "knownFor": [
       {
-        "en": "Muhuri Project river dam",
-        "bn": "মুহুরী প্রজেক্ট"
-      },
-      {
-        "en": "Bijoy Singh Dighi",
-        "bn": "বিজয় সিংহ দিঘি"
-      },
-      {
-        "en": "Feni Mahipal transit hub",
-        "bn": "মহিপাল জংশন"
+        "en": "Muhuri Project Estuary & Wind Mill, Bijoy Singh Dighi, Shamsher Gazi Kella & Khondol sweets",
+        "bn": "মুহুরী প্রকল্প ও বায়ুবিদ্যুৎ কেন্দ্র, বিজয় সিংহ দীঘি, শমসের গাজীর কেল্লা ও খণ্ডলের মিষ্টি"
       }
     ],
     "distanceFromDhakaKm": 152,
@@ -33,8 +25,8 @@
     "heroMedia": {
       "url": "/images/photos/feni-hero.webp",
       "alt": {
-        "en": "Editorial vector vista representing Feni district in chattogram division",
-        "bn": "চট্টগ্রাম বিভাগের ফেনী জেলার দৃশ্যপট"
+        "en": "Scenic landmark and cultural heritage of Feni District",
+        "bn": "ফেনী জেলার ঐতিহাসিক ও প্রাকৃতিক দৃশ্যপট"
       },
       "credit": "Tahsab0209 (Wikimedia Commons)",
       "license": "cc-by-sa",
@@ -42,431 +34,1082 @@
       "height": 720,
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asgar_Ali_Chowdhury_Mosque.JPG"
     },
-    "bestMonths": [10, 11, 12, 1, 2],
+    "bestMonths": [11, 12, 1, 2, 3],
     "nearbyDistrictSlugs": ["comilla", "noakhali", "chattogram"],
-    "updatedAt": "2026-12-15",
-    "searchAliases": ["feni", "ফেনী", "muhuri"]
+    "updatedAt": "2026-12-27",
+    "searchAliases": ["feni", "ফেনী", "muhuri"],
+    "introStory": {
+      "en": "Sitting cleanly at the crossroads between Dhaka, Cumilla, and Chattogram, Feni pairs the sweeping coastal Muhuri Regulator & Wind Turbines with medieval resistance lore of Shamsher Gazi and serene colonial tanks.",
+      "bn": "ঢাকা-চট্টগ্রাম করিডোরের কেন্দ্রস্থলে ফেনী জেলা মুহুরী নদীর বিশাল প্রজেক্ট ও বায়ুবিদ্যুৎ কেন্দ্র, বিজয় সিংহ দীঘি এবং ভাটির বীর শমসের গাজীর ইতিহাসে সমৃদ্ধ।"
+    },
+    "climateSummary": {
+      "en": "Pleasant coastal breezes at Muhuri Dam; winter Nov–Feb brings calm clear skies.",
+      "bn": "মুহুরী প্রকল্পে সারাবছর স্নিগ্ধ সামুদ্রিক বাতাস; নভেম্বর–ফেব্রুয়ারি সবচেয়ে আরামদায়ক।"
+    },
+    "upazilas": [
+      {
+        "en": "Feni Sadar",
+        "bn": "Feni Sadar"
+      },
+      {
+        "en": "Sonagazi",
+        "bn": "Sonagazi"
+      },
+      {
+        "en": "Chhagalnaiya",
+        "bn": "Chhagalnaiya"
+      },
+      {
+        "en": "Parshuram",
+        "bn": "Parshuram"
+      },
+      {
+        "en": "Fulgazi",
+        "bn": "Fulgazi"
+      },
+      {
+        "en": "Daganbhuiyan",
+        "bn": "Daganbhuiyan"
+      }
+    ],
+    "localTransportGuide": {
+      "en": "From Mohipal Bus Hub or Trunk Road Zero Point, CNGs take 10 min to Bijoy Singh Dighi (BDT 20) and 45–55 min to Muhuri Dam Project via Sonagazi (BDT 80 shared / 500 reserved).",
+      "bn": "মহিপালে নেমে বিজয় সিংহ দীঘিতে সিএনজিতে ১০ মিনিট (২০ টাকা) এবং সোনাগাজী হয়ে মুহুরী প্রজেক্ট ৪৫–৫৫ মিনিট (রিজার্ভ ৫০০ টাকা)।"
+    },
+    "dailyBudgetBdt": {
+      "budget": {
+        "min": 980,
+        "max": 1400
+      },
+      "mid": {
+        "min": 2400,
+        "max": 3900
+      },
+      "luxury": {
+        "min": 4675,
+        "max": 8800
+      }
+    },
+    "emergencyContacts": {
+      "touristPolice": "01320-161001",
+      "districtHospital": "Feni 250 Bed General Hospital (0331-74031)",
+      "fireService": "16163 / 999"
+    },
+    "foreignVisitorInfo": {
+      "permitRequired": false,
+      "atmAndCashNote": {
+        "en": "ATMs operate in Feni Sadar; carry BDT cash for local rickshaws, boats, and village eateries.",
+        "bn": "ফেনী সদরে এটিএম সুবিধা রয়েছে; স্থানীয় রিকশা, নৌকা ও বাজারের জন্য নগদ টাকা রাখুন।"
+      },
+      "networkCoverage": {
+        "en": "Reliable 4G mobile coverage across Feni Sadar and main tourist highways.",
+        "bn": "ফেনী সদর ও প্রধান সড়কে ভালো ৪জি নেটওয়ার্ক পাওয়া যায়।"
+      },
+      "etiquetteAndSafety": {
+        "en": "Easy midway break between Dhaka and Chattogram via Star Line coaches; zero permit restrictions anywhere in Feni.",
+        "bn": "ঢাকা–চট্টগ্রাম মহাসড়কে স্টার লাইন বাসে সহজেই যাতায়াতযোগ্য; ভ্রমণে কোনো অনুমতির প্রয়োজন নেই।"
+      },
+      "touristPoliceContact": "01320-161001"
+    },
+    "directoryTags": ["nature", "heritage", "day-trip", "food", "river-cruise"]
   },
   "places": [
     {
-      "slug": "bijoy-singh-dighi-feni",
+      "slug": "muhuri-project-estuary",
       "districtSlug": "feni",
       "name": {
-        "en": "Bijoy Singh Dighi & Muhuri Dam",
-        "bn": "বিজয় সিংহ দিঘি ও মুহুরী প্রজেক্ট"
+        "en": "Muhuri Irrigation Project & Wind Turbines",
+        "bn": "মুহুরী প্রজেক্ট ও বায়ুবিদ্যুৎ কেন্দ্র"
       },
       "category": "nature",
       "coordinates": {
-        "lat": 23.0159,
-        "lng": 91.3976
+        "lat": 22.7905,
+        "lng": 91.4512
+      },
+      "upazila": {
+        "en": "Sonagazi",
+        "bn": "Sonagazi"
+      },
+      "howToReachFromSadar": {
+        "en": "Shared CNG or bus to Sonagazi Bazar then auto straight to 40-gate Regulator (50 min).",
+        "bn": "ফেনী থেকে সোনাগাজী বাজার হয়ে সিএনজিতে ৫০ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 90,
+        "max": 150
       },
       "story": {
-        "en": "Expansive 38-acre historic reservoir in Feni town and the breezy Muhuri Irrigation Dam estuary in Sonagazi.",
-        "bn": "৩৮ একর বিস্তৃত ঐতিহাসিক বিজয় সিংহ দিঘি এবং সোনাগাজীর মনোরম মুহুরী সেচ প্রকল্প ও মোহনা।"
+        "en": "40-gate cross-dam across the Muhuri–Feni river estuary where Bangladesh's pioneering wind power turbines spin over vast winter bird mudflats.",
+        "bn": "ফেনী ও মুহুরী নদীর মোহনায় ৪০ ভেন্টের রেগুলেটর বাঁধ এবং দেশের প্রথম বায়ুবিদ্যুৎ কেন্দ্র; শীতে পরিযায়ী পাখির কলকাকলিতে মুখর থাকে।"
       },
       "openingHours": {
-        "en": "Open all day",
-        "bn": "সারা দিন খোলা"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
-      "bestMonths": [10, 11, 12, 1, 2],
+      "bestMonths": [11, 12, 1, 2, 3],
       "unescoFlag": false,
       "media": [
         {
-          "url": "/images/photos/feni-hero.webp",
+          "url": "/images/photos/muhuri-dam-feni.webp",
           "alt": {
-            "en": "Bijoy Singh Dighi & Muhuri Dam",
-            "bn": "বিজয় সিংহ দিঘি ও মুহুরী প্রজেক্ট"
+            "en": "Muhuri Irrigation Project & Wind Turbines",
+            "bn": "মুহুরী প্রজেক্ট ও বায়ুবিদ্যুৎ কেন্দ্র"
           },
-          "credit": "Tahsab0209 (Wikimedia Commons)",
+          "credit": "Nibid Anowar (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asgar_Ali_Chowdhury_Mosque.JPG",
-          "width": 1280,
-          "height": 720
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wind_electricity_project_at_evening.jpg",
+          "width": 1200,
+          "height": 900
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "feni",
-        "bijoy singh dighi feni",
-        "bijoy singh dighi & muhuri dam",
-        "বিজয় সিংহ দিঘি ও মুহুরী প্রজেক্ট"
+        "muhuri project estuary",
+        "muhuri irrigation project & wind turbines",
+        "মুহুরী প্রজেক্ট ও বায়ুবিদ্যুৎ কেন্দ্র"
       ]
     },
     {
-      "slug": "shamsheer-gazi-shrine-chhagalnaiya",
+      "slug": "bijoy-singh-dighi",
       "districtSlug": "feni",
       "name": {
-        "en": "Shamsher Gazi's Tunnel & Shiloa",
-        "bn": "শমসের গাজীর কেল্লা ও শিলুয়া"
+        "en": "Bijoy Singh Dighi",
+        "bn": "বিজয় সিংহ দীঘি"
       },
-      "category": "heritage",
+      "category": "nature",
       "coordinates": {
-        "lat": 23.0299,
-        "lng": 91.4116
+        "lat": 23.0252,
+        "lng": 91.3782
+      },
+      "upazila": {
+        "en": "Feni Sadar (Bijoypur)",
+        "bn": "Feni Sadar (Bijoypur)"
+      },
+      "howToReachFromSadar": {
+        "en": "10 min auto west of Mohipal Flyover near Circuit House.",
+        "bn": "মহিপালে ফ্লাইওভারের পশ্চিম পাশে সার্কিট হাউস সংলগ্ন ১০ মিনিটের পথ।"
+      },
+      "recommendedDurationMin": {
+        "min": 45,
+        "max": 80
       },
       "story": {
-        "en": "18th-century folk hero Shamsher Gazi's historic site in Chhagalnaiya alongside ancient Shiloa stone relics.",
-        "bn": "ছাগলনাইয়ায় ভাটির বাঘ খ্যাত শমসের গাজীর ঐতিহাসিক কেল্লা ও প্রাচীন শিলুয়ার শীল।"
+        "en": "37.5-acre serene square reservoir credited to Sena ruler Vijaya Sena, encircled by mature tree promenades.",
+        "bn": "৩৭.৫ একর আয়তনের বিশাল ঐতিহাসিক দীঘি; সবুজ গাছগাছালিতে ঘেরা পাড় বিকেলের ভ্রমণপিপাসুদের প্রিয়।"
       },
       "openingHours": {
-        "en": "08:00–17:00",
-        "bn": "সকাল ৮:০০–বিকাল ৫:০০"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
-      "bestMonths": [10, 11, 12, 1, 2],
+      "bestMonths": [11, 12, 1, 2, 3],
       "unescoFlag": false,
       "media": [
         {
           "url": "/images/photos/feni-hero.webp",
           "alt": {
-            "en": "Shamsher Gazi's Tunnel & Shiloa",
-            "bn": "শমসের গাজীর কেল্লা ও শিলুয়া"
+            "en": "Bijoy Singh Dighi",
+            "bn": "বিজয় সিংহ দীঘি"
           },
-          "credit": "Tahsab0209 (Wikimedia Commons)",
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asgar_Ali_Chowdhury_Mosque.JPG",
-          "width": 1280,
-          "height": 720
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["feni", "bijoy singh dighi", "bijoy singh dighi", "বিজয় সিংহ দীঘি"]
+    },
+    {
+      "slug": "shamsher-gazi-tunnel",
+      "districtSlug": "feni",
+      "name": {
+        "en": "Shamsher Gazi's Tunnel & Dighi (Kella)",
+        "bn": "শমসের গাজীর সুড়ঙ্গ ও বাঁশের কেল্লা"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 23.0352,
+        "lng": 91.5452
+      },
+      "upazila": {
+        "en": "Chhagalnaiya",
+        "bn": "Chhagalnaiya"
+      },
+      "howToReachFromSadar": {
+        "en": "CNG from Mohipal to Chhagalnaiya Shubhopur (35 min, BDT 50).",
+        "bn": "মহিপালে থেকে ছাগলনাইয়া শুভপুর সিএনজিতে ৩৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 45,
+        "max": 75
+      },
+      "story": {
+        "en": "18th-century subterranean brick tunnel and pond linked to peasant rebel Shamsher Gazi, known as the Tiger of Bhati.",
+        "bn": "ভাটির বাঘ খ্যাত ১৮শ শতকের ব্রিটিশবিরোধী বীর শমসের গাজীর স্মৃতিবিজড়িত ঐতিহাসিক সুড়ঙ্গ ও দীঘি।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/feni-hero.webp",
+          "alt": {
+            "en": "Shamsher Gazi's Tunnel & Dighi (Kella)",
+            "bn": "শমসের গাজীর সুড়ঙ্গ ও বাঁশের কেল্লা"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "feni",
-        "shamsheer gazi shrine chhagalnaiya",
-        "shamsher gazi's tunnel & shiloa",
-        "শমসের গাজীর কেল্লা ও শিলুয়া"
+        "shamsher gazi tunnel",
+        "shamsher gazi's tunnel & dighi (kella)",
+        "শমসের গাজীর সুড়ঙ্গ ও বাঁশের কেল্লা"
+      ]
+    },
+    {
+      "slug": "chand-gazi-bhuiyan-mosque",
+      "districtSlug": "feni",
+      "name": {
+        "en": "Chand Gazi Bhuiyan Mosque (1712)",
+        "bn": "চাঁদ গাজী ভূঁইয়া মসজিদ"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 23.0421,
+        "lng": 91.5212
+      },
+      "upazila": {
+        "en": "Chhagalnaiya",
+        "bn": "Chhagalnaiya"
+      },
+      "howToReachFromSadar": {
+        "en": "5 min auto from Chhagalnaiya Bazar near Matua Jagannath Mandir.",
+        "bn": "ছাগলনাইয়া বাজার থেকে মাত্র ৫ মিনিটের রিকশা/অটো পথ।"
+      },
+      "recommendedDurationMin": {
+        "min": 35,
+        "max": 60
+      },
+      "story": {
+        "en": "Early 18th-century three-domed Mughal mosque showcasing fine lime-plaster mihrab niches and terraced arches.",
+        "bn": "১৭১২ সালে নির্মিত তিন গম্বুজবিশিষ্ট মোঘল আমলের ঐতিহাসিক মসজিদ।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/bajra-shahi-mosque.webp",
+          "alt": {
+            "en": "Chand Gazi Bhuiyan Mosque (1712)",
+            "bn": "চাঁদ গাজী ভূঁইয়া মসজিদ"
+          },
+          "credit": "Kazi Rashed Abdallah (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Noakhali_BojraShahi_MG_3907.jpg",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "feni",
+        "chand gazi bhuiyan mosque",
+        "chand gazi bhuiyan mosque (1712)",
+        "চাঁদ গাজী ভূঁইয়া মসজিদ"
+      ]
+    },
+    {
+      "slug": "shiloa-archaeological-site",
+      "districtSlug": "feni",
+      "name": {
+        "en": "Shiloa Ancient Stone Sanctuary",
+        "bn": "শিলুয়া প্রাচীন শিলা ও মঠ"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 22.9951,
+        "lng": 91.5012
+      },
+      "upazila": {
+        "en": "Chhagalnaiya",
+        "bn": "Chhagalnaiya"
+      },
+      "howToReachFromSadar": {
+        "en": "25 min CNG east from Feni Sadar toward Shiloa village.",
+        "bn": "ফেনী সদর থেকে পূর্বে শিলুয়া গ্রামে সিএনজিতে ২৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 35,
+        "max": 50
+      },
+      "story": {
+        "en": "Protected 2nd-century BCE stone inscriptions and ruins protected by the Department of Archaeology.",
+        "bn": "খ্রিস্টপূর্ব ২য় শতকের প্রাচীন শিলাখণ্ড ও প্রত্নতত্ত্ব অধিদপ্তর সংরক্ষিত ঐতিহাসিক ঢিবি।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/shalban-vihara.webp",
+          "alt": {
+            "en": "Shiloa Ancient Stone Sanctuary",
+            "bn": "শিলুয়া প্রাচীন শিলা ও মঠ"
+          },
+          "credit": "Shahidul Hasan Roman (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shalban_Bihar_Buddhist_Monastery.jpg",
+          "width": 1200,
+          "height": 529
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "feni",
+        "shiloa archaeological site",
+        "shiloa ancient stone sanctuary",
+        "শিলুয়া প্রাচীন শিলা ও মঠ"
       ]
     }
   ],
   "foods": [
     {
-      "slug": "feni-mahish-dahi-khondol",
+      "slug": "feni-khondol-sweets",
       "districtSlug": "feni",
       "name": {
-        "en": "Feni Buffalo Curd & Khondol Sweets",
-        "bn": "ফেনীর মহিষের দই ও খন্ডল মিষ্টি"
+        "en": "Chhagalnaiya Khondol Sweet (Poach-Shaped Chhena)",
+        "bn": "ছাগলনাইয়া ও পরশুরামের খণ্ডলের মিষ্টি"
       },
       "description": {
-        "en": "Thick creamy buffalo-milk curd and warm deep-fried khondol sweets served across Trunk Road.",
-        "bn": "সোনাগাজীর ঘন মহিষের দই ও ফেনীর ঐতিহ্যবাহী গরম খন্ডল মিষ্টি।"
+        "en": "Feni's signature velvety hot-served sweetmeat soaked in light cardamom milk syrup from Parshuram–Khondol.",
+        "bn": "পরশুরামের খণ্ডল বাজারের জগদ্বিখ্যাত নরম, গরম ও রসালো ছানার মিষ্টি।"
       },
       "priceRangeBdt": {
-        "min": 150,
-        "max": 350
+        "min": 320,
+        "max": 550
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Feni Heritage Kitchen",
-            "bn": "ফেনী ঐতিহ্যবাহী খাবার"
+            "en": "Khondol Mistanna (Trunk Road)",
+            "bn": "খণ্ডলের মিষ্টি ঘর (ট্রাঙ্ক রোড)"
           },
           "area": {
-            "en": "Trunk Road & Sonagazi",
-            "bn": "ট্রাঙ্ক রোড ও সোনাগাজী"
+            "en": "Feni Sadar",
+            "bn": "সদর"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/cumilla-rasmalai.webp",
+        "alt": {
+          "en": "Chhagalnaiya Khondol Sweet (Poach-Shaped Chhena)",
+          "bn": "ছাগলনাইয়া ও পরশুরামের খণ্ডলের মিষ্টি"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "feni",
+        "feni khondol sweets",
+        "chhagalnaiya khondol sweet (poach-shaped chhena)",
+        "ছাগলনাইয়া ও পরশুরামের খণ্ডলের মিষ্টি"
+      ]
+    },
+    {
+      "slug": "feni-buffalo-curd",
+      "districtSlug": "feni",
+      "name": {
+        "en": "Sonagazi Buffalo Ghee & Sweet Curd",
+        "bn": "সোনাগাজীর মহিষের দই ও খাঁটি ঘি"
+      },
+      "description": {
+        "en": "Dense charland curd and clarified buffalo butter prized alongside warm bhuna khichuri.",
+        "bn": "চরাঞ্চলের খাঁটি মহিষের দই ও ঘি; ফেনী থেকে উপহার হিসেবে সর্বাধিক জনপ্রিয়।"
+      },
+      "priceRangeBdt": {
+        "min": 150,
+        "max": 600
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Star Line Food World",
+            "bn": "স্টার লাইন ফুড ওয়ার্ল্ড"
+          },
+          "area": {
+            "en": "SSK Road",
+            "bn": "এসএসকে রোড"
           }
         }
       ],
       "media": {
         "url": "/images/photos/bogurar-doi-gi.webp",
         "alt": {
-          "en": "Feni Buffalo Curd & Khondol Sweets",
-          "bn": "ফেনীর মহিষের দই ও খন্ডল মিষ্টি"
+          "en": "Sonagazi Buffalo Ghee & Sweet Curd",
+          "bn": "সোনাগাজীর মহিষের দই ও খাঁটি ঘি"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "feni",
-        "feni mahish dahi khondol",
-        "feni buffalo curd & khondol sweets",
-        "ফেনীর মহিষের দই ও খন্ডল মিষ্টি"
+        "feni buffalo curd",
+        "sonagazi buffalo ghee & sweet curd",
+        "সোনাগাজীর মহিষের দই ও খাঁটি ঘি"
       ]
     },
     {
-      "slug": "feni-signature-specialty",
+      "slug": "muhuri-fish-fry",
       "districtSlug": "feni",
       "name": {
-        "en": "Mezban Beef & Kala Bhuna Platter",
-        "bn": "চট্টগ্রামের মেজবানি মাংস ও কালা ভুনা"
+        "en": "Muhuri Dam River Bhetki & Chingri Fry",
+        "bn": "মুহুরী প্রজেক্টের তাজা মাছ ভাজা"
       },
       "description": {
-        "en": "Rich, slow-spiced beef bhuna simmered in traditional coastal spice blends with plain rice.",
-        "bn": "ঐতিহ্যবাহী মসলায় দীর্ঘক্ষণ কষানো ঘন কালচে মাংস ভুনা ও সাদা ভাত।"
+        "en": "Fresh river catches grilled crispy over charcoal stalls right at Muhuri cross-dam.",
+        "bn": "মুহুরী বাঁধের পাড়ে টাটকা নদীর মাছ ও গলদা চিংড়ি ভাজা।"
       },
       "priceRangeBdt": {
-        "min": 220,
-        "max": 520
+        "min": 250,
+        "max": 550
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Feni Central Bazaar & Heritage Hotels",
-            "bn": "ফেনী কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+            "en": "Muhuri Ghat Boat Sheds",
+            "bn": "মুহুরী ঘাট রেস্তোরাঁ"
           },
           "area": {
-            "en": "Feni Sadar",
-            "bn": "ফেনী সদর"
+            "en": "Sonagazi",
+            "bn": "সোনাগাজী"
           }
         }
       ],
       "media": {
-        "url": "/images/photos/khulna-chui-jhal-beef.webp",
+        "url": "/images/photos/bangladesh-hilsa-ilish.webp",
         "alt": {
-          "en": "Mezban Beef & Kala Bhuna Platter",
-          "bn": "চট্টগ্রামের মেজবানি মাংস ও কালা ভুনা"
+          "en": "Muhuri Dam River Bhetki & Chingri Fry",
+          "bn": "মুহুরী প্রজেক্টের তাজা মাছ ভাজা"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-26",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "feni",
-        "mezban beef & kala bhuna platter",
-        "চট্টগ্রামের মেজবানি মাংস ও কালা ভুনা"
+        "muhuri fish fry",
+        "muhuri dam river bhetki & chingri fry",
+        "মুহুরী প্রজেক্টের তাজা মাছ ভাজা"
       ]
     }
   ],
   "products": [],
   "routes": [
     {
-      "id": "dhaka-feni-train",
-      "districtSlug": "feni",
-      "origin": "dhaka",
-      "summaryMode": "train",
-      "easiestBadge": true,
-      "totalDistanceKm": 152,
-      "totalDurationMin": {
-        "min": 179,
-        "max": 241
-      },
-      "totalFareBdt": {
-        "min": 250,
-        "max": 580
-      },
-      "tips": {
-        "en": "Dhaka–Chattogram trains and Star Line AC buses run every 30 minutes.",
-        "bn": "চট্টগ্রামগামী ট্রেন ও স্টার লাইন এসি বাসে সাড়ে ৩ ঘণ্টায় ফেনী যাওয়া যায়।"
-      },
-      "legs": [
-        {
-          "mode": "train",
-          "fromHub": {
-            "en": "Kamalapur / Sayedabad, Dhaka",
-            "bn": "কমলাপুর / সায়েদাবাদ, ঢাকা"
-          },
-          "toHub": {
-            "en": "Feni Sadar",
-            "bn": "ফেনী সদর"
-          },
-          "operators": [],
-          "durationMin": {
-            "min": 179,
-            "max": 241
-          },
-          "fareBdt": {
-            "min": 250,
-            "max": 580
-          },
-          "note": {
-            "en": "Dhaka–Chattogram trains and Star Line AC buses run every 30 minutes.",
-            "bn": "চট্টগ্রামগামী ট্রেন ও স্টার লাইন এসি বাসে সাড়ে ৩ ঘণ্টায় ফেনী যাওয়া যায়।"
-          }
-        }
-      ],
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["feni", "dhaka", "train", "dhaka to feni"]
-    },
-    {
-      "id": "dhaka-feni-bus-alt",
+      "id": "dhaka-feni-bus-1",
       "districtSlug": "feni",
       "origin": "dhaka",
       "summaryMode": "bus",
-      "easiestBadge": false,
-      "totalDistanceKm": 152,
+      "easiestBadge": true,
+      "totalDistanceKm": 158,
       "totalDurationMin": {
-        "min": 183,
-        "max": 244
+        "min": 210,
+        "max": 241
       },
       "totalFareBdt": {
-        "min": 334,
-        "max": 638
+        "min": 350,
+        "max": 600
       },
-      "tips": {
-        "en": "Frequent AC and non-AC coaches depart Gabtoli, Mohakhali, or Sayedabad for Feni throughout the day.",
-        "bn": "ঢাকার গাবতলী, মহাখালী বা সায়েদাবাদ থেকে সারা দিন ফেনী-গামী এসি ও নন-এসি বাস পাওয়া যায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Non-AC Chair Coach (Star Line)",
+            "bn": "নন-এসি চেয়ার কোচ (স্টার লাইন)"
+          },
+          "fareBdt": {
+            "min": 360,
+            "max": 360
+          }
+        },
+        {
+          "className": {
+            "en": "AC Coach (Star Line / Ena)",
+            "bn": "এসি কোচ (স্টার লাইন / এনা)"
+          },
+          "fareBdt": {
+            "min": 600,
+            "max": 600
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "05:30–23:30 every 20 min from Sayedabad & Kamalapur counters",
+        "bn": "ভোর ৫:৩০–রাত ১১:৩০ (সায়দাবাদ/কমলাপুর থেকে স্টার লাইন)"
       },
+      "localLastMile": {
+        "en": "Star Line drops right in Feni Town or Mohipal Flyover",
+        "bn": "স্টার লাইন বাস সরাসরি ফেনী শহর ও মহিপালে নামে"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "bus",
           "fromHub": {
-            "en": "Gabtoli / Sayedabad / Mohakhali Terminal, Dhaka",
-            "bn": "গাবতলী / সায়েদাবাদ / মহাখালী টার্মিনাল, ঢাকা"
+            "en": "Dhaka (Sayedabad/Kamalapur)",
+            "bn": "ঢাকা (সায়দাবাদ)"
           },
           "toHub": {
-            "en": "Feni Bus Stand",
-            "bn": "ফেনী বাস স্ট্যান্ড"
+            "en": "Feni (Mohipal / Trunk Rd)",
+            "bn": "ফেনী (মহিপালে)"
           },
-          "operators": [],
+          "operators": ["Star Line Special", "Ena Transport", "Desh Travels"],
           "durationMin": {
-            "min": 183,
-            "max": 244
+            "min": 210,
+            "max": 241
           },
           "fareBdt": {
-            "min": 334,
-            "max": 638
-          },
-          "note": {
-            "en": "Direct highway coach option with flexible departure times.",
-            "bn": "সরাসরি মহাসড়ক বাস রুট; সুবিধাজনক সময়ে ছাড়ে।"
+            "min": 350,
+            "max": 600
           }
         }
       ],
-      "lastVerified": "2026-12-26",
-      "updatedAt": "2026-12-26",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["feni", "dhaka", "bus", "dhaka to feni"]
+    },
+    {
+      "id": "dhaka-feni-train-2",
+      "districtSlug": "feni",
+      "origin": "dhaka",
+      "summaryMode": "train",
+      "easiestBadge": false,
+      "totalDistanceKm": 230,
+      "totalDurationMin": {
+        "min": 240,
+        "max": 276
+      },
+      "totalFareBdt": {
+        "min": 270,
+        "max": 650
+      },
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Shovon Chair",
+            "bn": "শোভন চেয়ার"
+          },
+          "fareBdt": {
+            "min": 280,
+            "max": 280
+          }
+        },
+        {
+          "className": {
+            "en": "Snigdha (AC Chair)",
+            "bn": "স্নিগ্ধা (এসি)"
+          },
+          "fareBdt": {
+            "min": 535,
+            "max": 535
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Daily Chattogram intercity trains from Kamalapur (Turna, Mahanagar, Chattala)",
+        "bn": "ঢাকা–চট্টগ্রাম রুটের মহানগর, তূর্ণা ও চট্টলা এক্সপ্রেস ফেনী স্টেশনে থামে"
+      },
+      "localLastMile": {
+        "en": "Feni Junction sits 5 min rickshaw ride from Trunk Road",
+        "bn": "ফেনী জংশন থেকে ট্রাঙ্ক রোড রিকশায় ৫ মিনিট"
+      },
+      "bookingLinks": [],
+      "legs": [
+        {
+          "mode": "train",
+          "fromHub": {
+            "en": "Dhaka Kamalapur",
+            "bn": "ঢাকা কমলাপুর"
+          },
+          "toHub": {
+            "en": "Feni Junction",
+            "bn": "ফেনী জংশন"
+          },
+          "operators": ["Bangladesh Railway (Mahanagar / Turna / Chattala Express)"],
+          "durationMin": {
+            "min": 240,
+            "max": 276
+          },
+          "fareBdt": {
+            "min": 270,
+            "max": 650
+          }
+        }
+      ],
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["feni", "dhaka", "train", "dhaka to feni"]
     }
   ],
   "stays": [
     {
-      "id": "stay-feni-primary",
+      "id": "stay-feni-1",
       "districtSlug": "feni",
       "name": {
-        "en": "Hotel Best Inn / Grand Sultan Feni",
-        "bn": "হোটেল বেস্ট ইন, ফেনী"
+        "en": "Feni Regency Hotel & Resort",
+        "bn": "ফেনী রিজেন্সি হোটেল"
+      },
+      "tier": "luxury",
+      "area": {
+        "en": "Mohipal",
+        "bn": "মহিপালে"
+      },
+      "address": {
+        "en": "Dhaka–Chattogram Highway, Mohipal, Feni",
+        "bn": "মহিপালে, ঢাকা-চট্টগ্রাম মহাসড়ক"
+      },
+      "amenities": ["ac", "wifi", "restaurant", "parking"],
+      "priceBandBdt": {
+        "min": 3800,
+        "max": 7500
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["feni", "feni regency hotel & resort", "ফেনী রিজেন্সি হোটেল"]
+    },
+    {
+      "id": "stay-feni-2",
+      "districtSlug": "feni",
+      "name": {
+        "en": "Hotel Mid Town Residential",
+        "bn": "হোটেল মিড টাউন আবাসিক"
       },
       "tier": "mid",
       "area": {
-        "en": "Shahid Shahidullah Kaisar Road",
-        "bn": "শহীদ শহীদুল্লা কায়সার রোড"
+        "en": "SSK Road",
+        "bn": "এসএসকে রোড"
       },
+      "address": {
+        "en": "Shaheed Shahidullah Kaiser Road, Feni",
+        "bn": "এসএসকে রোড, ফেনী"
+      },
+      "amenities": ["ac", "wifi"],
       "priceBandBdt": {
-        "min": 1500,
-        "max": 4200
+        "min": 1600,
+        "max": 3200
       },
       "isSponsored": false,
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["feni", "hotel best inn / grand sultan feni"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["feni", "hotel mid town residential", "হোটেল মিড টাউন আবাসিক"]
+    },
+    {
+      "id": "stay-feni-3",
+      "districtSlug": "feni",
+      "name": {
+        "en": "Hotel Al-Rahman & Muhuri Rest House",
+        "bn": "হোটেল আল-রহমান আবাসিক"
+      },
+      "tier": "budget",
+      "area": {
+        "en": "Trunk Road",
+        "bn": "ট্রাঙ্ক রোড"
+      },
+      "address": {
+        "en": "Trunk Road, Feni Sadar",
+        "bn": "ট্রাঙ্ক রোড, ফেনী"
+      },
+      "amenities": ["ac", "wifi"],
+      "priceBandBdt": {
+        "min": 950,
+        "max": 2000
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["feni", "hotel al-rahman & muhuri rest house", "হোটেল আল-রহমান আবাসিক"]
     }
   ],
   "traditions": [
     {
-      "slug": "feni-living-tradition",
+      "slug": "feni-tradition-1",
       "districtSlug": "feni",
       "name": {
-        "en": "Muhuri Estuary Boatmen & Folk Ballads",
-        "bn": "মুহুরী নদীর সংস্কৃতি ও পুঁথিপাঠ"
+        "en": "Khondol Sweetmaking Lineage",
+        "bn": "খণ্ডলের মিষ্টি তৈরির শতবর্ষী ধারা"
       },
       "description": {
-        "en": "Estuary fishing heritage and ballads celebrating 18th-century rebel ruler Shamsher Gazi.",
-        "bn": "ভাটির বাঘ শমসের গাজীকে ঘিরে প্রচলিত পুঁথি ও লোকগাথা।"
+        "en": "Artisan sweet makers in Parshuram preserve soft hot chhena preparation unique to eastern Noakhali-Feni.",
+        "bn": "পরশুরাম এলাকার কারিগররা বিশেষ প্রক্রিয়ায় তৈরি করেন ঐতিহ্যবাহী গরম খণ্ডলের মিষ্টি।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["feni", "khondol sweetmaking lineage", "খণ্ডলের মিষ্টি তৈরির শতবর্ষী ধারা"]
+    },
+    {
+      "slug": "feni-tradition-2",
+      "districtSlug": "feni",
+      "name": {
+        "en": "Sonagazi Winter Waterbird Conservation",
+        "bn": "মুহুরী চরের শীতকালীন পাখি সুরক্ষা"
+      },
+      "description": {
+        "en": "Local fishermen and youth teams protect migratory geese and ducks visiting the Muhuri mudflats each winter.",
+        "bn": "শীতকালে মুহুরী মোহনায় আসা হাজারো পরিযায়ী পাখি রক্ষায় স্থানীয়দের সম্মিলিত উদ্যোগ।"
+      },
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "feni",
-        "muhuri estuary boatmen & folk ballads",
-        "মুহুরী নদীর সংস্কৃতি ও পুঁথিপাঠ"
+        "sonagazi winter waterbird conservation",
+        "মুহুরী চরের শীতকালীন পাখি সুরক্ষা"
       ]
     }
   ],
   "stories": [
     {
-      "slug": "feni-short-history",
+      "slug": "feni-story-1",
       "districtSlug": "feni",
       "title": {
-        "en": "Shamsher Gazi: Tiger of the Bhati",
-        "bn": "ভাটির বাঘ শমসের গাজীর বীরত্বগাথা"
+        "en": "Shamsher Gazi: Tiger of Bhati",
+        "bn": "ভাটির বাঘ শমসের গাজীর ইতিহাস"
       },
       "summary": {
-        "en": "The 18th-century peasant leader who ruled Tripura & Chakla Roshnabad.",
-        "bn": "১৮শ শতকের অকুতোভয় কৃষক নেতা শমসের গাজীর ইতিহাস।"
+        "en": "Peasant warrior who ruled Chakla Roshnabad and challenged British East India rule.",
+        "bn": "১৮শ শতকে সাধারণ কৃষক পরিবার থেকে উঠে আসা বীর শাসক শমসের গাজীর গল্প।"
       },
       "body": {
-        "en": "Rising from a peasant family in Chhagalnaiya in the 1740s, Shamsher Gazi defeated feudal armies to establish tax-free land reforms before facing Nawab Mir Qasim's forces.",
-        "bn": "১৭৪০-এর দশকে ছাগলনাইয়া থেকে উঠে আসা শমসের গাজী সামন্তদের পরাজিত করে জনকল্যাণমূলক শাসন প্রতিষ্ঠা করেছিলেন।"
+        "en": "Rising from Chhagalnaiya in the 1740s, Shamsher Gazi remitted taxes for poor farmers and dug deep reservoirs across Tripura and Feni.",
+        "bn": "১৭৪০-এর দশকে ছাগলনাইয়া থেকে তিনি দরিদ্র কৃষকদের খাজনা মওকুফ করেন এবং বহু দীঘি খনন করেন।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "feni",
-        "feni history",
-        "shamsher gazi: tiger of the bhati",
-        "ভাটির বাঘ শমসের গাজীর বীরত্বগাথা"
+        "history",
+        "shamsher gazi: tiger of bhati",
+        "ভাটির বাঘ শমসের গাজীর ইতিহাস"
+      ]
+    },
+    {
+      "slug": "feni-story-2",
+      "districtSlug": "feni",
+      "title": {
+        "en": "Pioneering Wind Power at Muhuri",
+        "bn": "মুহুরী উপকূলে দেশের প্রথম বায়ুবিদ্যুৎ"
+      },
+      "summary": {
+        "en": "Tall turbines turning beside the 40-vent tidal cross-dam.",
+        "bn": "সোনাগাজী উপকূলে ৪০ গেটের স্লুইস গেটের পাশে প্রথম বায়ু ও সৌর বিদ্যুৎ প্রকল্প।"
+      },
+      "body": {
+        "en": "Commissioned along the sweeping estuarine embankment, Muhuri combines green energy tourism with endless coastal horizon views.",
+        "bn": "মুহুরী প্রজেক্ট আজ ফেনী অঞ্চলের সবচেয়ে বড় ইকো-ট্যুরিজম ও সবুজ শক্তির প্রতীক।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "feni",
+        "history",
+        "pioneering wind power at muhuri",
+        "মুহুরী উপকূলে দেশের প্রথম বায়ুবিদ্যুৎ"
       ]
     }
   ],
   "events": [
     {
-      "slug": "feni-annual-festival",
+      "slug": "feni-event-1",
       "districtSlug": "feni",
       "name": {
-        "en": "Feni Baishakhi & Winter Folk Fair",
-        "bn": "ফেনী বৈশাখী ও শীতকালীন লোকমেলা"
+        "en": "Muhuri Winter Sunset & Migratory Fair",
+        "bn": "মুহুরী শীতকালীন ভ্রমণ উৎসব"
       },
       "description": {
-        "en": "Seasonal cultural fair in Feni featuring local artisans, pitha stalls, folk music, and riverside gatherings.",
-        "bn": "ফেনী জেলার ঐতিহ্যবাহী হস্তশিল্প, পিঠা উৎসব ও লোকসংগীতের বার্ষিক মেলা।"
+        "en": "Peak winter weekend gatherings watching flocks and wind turbines at Muhuri Dam.",
+        "bn": "শীতের বিকেলে মুহুরী প্রজেক্টে পাখি ও বায়ুবিদ্যুৎ ঘিরে ভ্রমণ উৎসব।"
       },
-      "months": [4, 11, 12],
-      "banglaCalendarNote": {
-        "en": "1st Boishakh & Agrahayan",
-        "bn": "১লা বৈশাখ ও অগ্রহায়ণ"
-      },
+      "months": [12, 1],
       "location": {
-        "en": "Feni Sadar Town",
-        "bn": "ফেনী সদর"
+        "en": "Muhuri Dam, Sonagazi",
+        "bn": "মুহুরী প্রজেক্ট, সোনাগাজী"
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["feni", "festival", "mela", "feni"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "feni",
+        "festival",
+        "muhuri winter sunset & migratory fair",
+        "মুহুরী শীতকালীন ভ্রমণ উৎসব"
+      ]
     }
   ],
   "itineraries": [
     {
-      "slug": "feni-weekend-itinerary",
+      "slug": "feni-itinerary-1",
       "districtSlug": "feni",
       "title": {
-        "en": "2-Day Feni Explorer Plan",
-        "bn": "ফেনী ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+        "en": "Feni Dams, Windmills & Chhagalnaiya History Loop",
+        "bn": "ফেনী মুহুরী প্রজেক্ট, বিজয় সিংহ দীঘি ও ইতিহাস ভ্রমণ"
       },
-      "durationDays": 2,
+      "durationDays": 1,
       "summary": {
-        "en": "A balanced two-day route from Dhaka covering Bijoy Singh Dighi & Muhuri Dam, signature local dishes, and cultural landmarks.",
-        "bn": "ঢাকা থেকে যাতায়াতসহ বিজয় সিংহ দিঘি ও মুহুরী প্রজেক্ট, স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+        "en": "Morning Bijoy Singh Dighi walk, Chhagalnaiya heritage, Khondol sweets, and Muhuri Dam sunset.",
+        "bn": "বিজয় সিংহ দীঘি, ছাগলনাইয়ার প্রাচীন স্থাপত্য, খণ্ডলের মিষ্টি ও মুহুরী প্রজেক্টে সূর্যাস্ত।"
       },
       "days": [
         {
           "dayNumber": 1,
           "title": {
-            "en": "Arrival & Bijoy Singh Dighi & Muhuri Dam",
-            "bn": "আগমন ও বিজয় সিংহ দিঘি ও মুহুরী প্রজেক্ট"
+            "en": "Bijoy Singh to Muhuri Sunset",
+            "bn": "বিজয় সিংহ দীঘি থেকে মুহুরী সূর্যাস্ত"
           },
-          "placeSlugs": ["bijoy-singh-dighi-feni"],
+          "placeSlugs": [
+            "bijoy-singh-dighi",
+            "chand-gazi-bhuiyan-mosque",
+            "shamsher-gazi-tunnel",
+            "muhuri-project-estuary"
+          ],
           "summary": {
-            "en": "Arrive from Dhaka, check into your local stay, explore Bijoy Singh Dighi & Muhuri Dam, and enjoy Feni Buffalo Curd & Khondol Sweets for dinner.",
-            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে বিজয় সিংহ দিঘি ও মুহুরী প্রজেক্ট ঘুরে দেখুন এবং রাতে ফেনীর মহিষের দই ও খন্ডল মিষ্টি উপভোগ করুন।"
-          }
-        },
-        {
-          "dayNumber": 2,
-          "title": {
-            "en": "Shamsher Gazi's Tunnel & Shiloa & Return to Dhaka",
-            "bn": "শমসের গাজীর কেল্লা ও শিলুয়া ও ঢাকায় ফেরা"
-          },
-          "placeSlugs": ["shamsheer-gazi-shrine-chhagalnaiya"],
-          "summary": {
-            "en": "Morning visit to Shamsher Gazi's Tunnel & Shiloa, pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
-            "bn": "সকালে শমসের গাজীর কেল্লা ও শিলুয়া ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+            "en": "Bijoy Singh to Muhuri Sunset",
+            "bn": "বিজয় সিংহ দীঘি থেকে মুহুরী সূর্যাস্ত"
           }
         }
       ],
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["feni", "itinerary", "2 day plan", "feni"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "feni",
+        "itinerary",
+        "feni dams, windmills & chhagalnaiya history loop",
+        "ফেনী মুহুরী প্রজেক্ট, বিজয় সিংহ দীঘি ও ইতিহাস ভ্রমণ"
+      ]
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest-feni-1",
+      "districtSlug": "feni",
+      "name": {
+        "en": "Nabir Hotel & Restaurant",
+        "bn": "নবির হোটেল অ্যান্ড রেস্টুরেন্ট"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Trunk Road",
+        "bn": "ট্রাঙ্ক রোড"
+      },
+      "address": {
+        "en": "Trunk Road Zero Point, Feni",
+        "bn": "ট্রাঙ্ক রোড জিরো পয়েন্ট, ফেনী"
+      },
+      "signatureDishes": [
+        {
+          "en": "Feni Style Kala Bhuna & Rice",
+          "bn": "কালা ভুনা ও নদীর মাছ ভাত"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 200,
+        "max": 450
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["feni", "nabir hotel & restaurant", "নবির হোটেল অ্যান্ড রেস্টুরেন্ট"]
+    },
+    {
+      "id": "rest-feni-2",
+      "districtSlug": "feni",
+      "name": {
+        "en": "Star Line Sweets & Bakery",
+        "bn": "স্টার লাইন সুইটস অ্যান্ড বেকারি"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "SSK Road",
+        "bn": "এসএসকে রোড"
+      },
+      "address": {
+        "en": "Shaheed Shahidullah Kaiser Road, Feni",
+        "bn": "এসএসকে রোড, ফেনী"
+      },
+      "signatureDishes": [
+        {
+          "en": "Buffalo Curd, Ghee & Bakery",
+          "bn": "মহিষের দই, ঘি ও কেক"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 150,
+        "max": 420
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["feni", "star line sweets & bakery", "স্টার লাইন সুইটস অ্যান্ড বেকারি"]
+    },
+    {
+      "id": "rest-feni-3",
+      "districtSlug": "feni",
+      "name": {
+        "en": "Mezzanine Dine & Lounge",
+        "bn": "মেজানাইন ডাইন"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Mizan Road",
+        "bn": "মিজান রোড"
+      },
+      "address": {
+        "en": "Mizan Road, Feni Sadar",
+        "bn": "মিজান রোড, ফেনী সদর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Smoked Chicken Platter & Pasta",
+          "bn": "স্মোকড চিকেন প্ল্যাটার"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 320,
+        "max": 750
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["feni", "mezzanine dine & lounge", "মেজানাইন ডাইন"]
+    },
+    {
+      "id": "rest-feni-4",
+      "districtSlug": "feni",
+      "name": {
+        "en": "Hajir Sweeter Mela (Khondol)",
+        "bn": "হাজীর সুইটার মেলা (খণ্ডল স্পেশাল)"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "Academy Road",
+        "bn": "একাডেমি রোড"
+      },
+      "address": {
+        "en": "Academy Road, Feni",
+        "bn": "একাডেমি রোড, ফেনী"
+      },
+      "signatureDishes": [
+        {
+          "en": "Authentic Khondol Sweets",
+          "bn": "আসল খণ্ডলের মিষ্টি"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 120,
+        "max": 350
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["feni", "hajir sweeter mela (khondol)", "হাজীর সুইটার মেলা (খণ্ডল স্পেশাল)"]
+    },
+    {
+      "id": "rest-feni-5",
+      "districtSlug": "feni",
+      "name": {
+        "en": "Muhuri Project Fish Kitchen",
+        "bn": "মুহুরী প্রজেক্ট ফিশ কিচেন"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Muhuri Dam",
+        "bn": "মুহুরী বাঁধ"
+      },
+      "address": {
+        "en": "Muhuri Regulator Approach, Sonagazi",
+        "bn": "মুহুরী প্রজেক্ট ঘাট, সোনাগাজী"
+      },
+      "signatureDishes": [
+        {
+          "en": "Crispy Rupchanda & Estuary Curry",
+          "bn": "নদীর মাছ ভাজা ও ঝোল"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 250,
+        "max": 600
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["feni", "muhuri project fish kitchen", "মুহুরী প্রজেক্ট ফিশ কিচেন"]
+    }
+  ],
+  "heritages": [
+    {
+      "slug": "feni-heritage-1",
+      "districtSlug": "feni",
+      "name": {
+        "en": "Chand Gazi & Shamsher Gazi Monuments",
+        "bn": "চাঁদ গাজী ও শমসের গাজী স্থাপত্য"
+      },
+      "heritageType": "archaeological",
+      "summary": {
+        "en": "18th-century Chhagalnaiya mosque, tank, and resistance tunnels.",
+        "bn": "ছাগলনাইয়ার ১৮শ শতকের মসজিদ, দীঘি ও ঐতিহাসিক সুড়ঙ্গ।"
+      },
+      "period": {
+        "en": "1712–1758 CE",
+        "bn": "১৭১২–১৭৫৮ খ্রিষ্টাব্দ"
+      },
+      "unescoFlag": false,
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "feni",
+        "chand gazi & shamsher gazi monuments",
+        "চাঁদ গাজী ও শমসের গাজী স্থাপত্য"
+      ]
     }
   ]
 }

@@ -8,25 +8,13 @@
     "division": "chattogram",
     "tier": "flagship",
     "tagline": {
-      "en": "Cloud-wrapped ridges, Sangu River valleys, and living indigenous hill cultures",
-      "bn": "মেঘে ঢাকা গিরিশৃঙ্গ, সাঙ্গু নদীর উপত্যকা ও পাহাড়ি জনগোষ্ঠীর সংস্কৃতির ভূমি"
+      "en": "Cloud summits of Nilgiri, emerald crater Boga Lake, Nafakhum gorge & Golden Temple spires",
+      "bn": "নীলগিরির মেঘরাজ্য, বগালেক, নাফাখুম জলপ্রপাত ও স্বর্ণমন্দিরের শৈলশহর বান্দরবান"
     },
     "knownFor": [
       {
-        "en": "Nilgiri & Nilachal cloud ridges",
-        "bn": "নীলগিরি ও নীলাচল মেঘের চূড়া"
-      },
-      {
-        "en": "Boga Lake & Keokradong trails",
-        "bn": "বগা লেক ও কেওক্রাডং ট্রেইল"
-      },
-      {
-        "en": "Nafakhum & Sangu River valley",
-        "bn": "নাফাখুম ও সাঙ্গু নদী"
-      },
-      {
-        "en": "Marma, Mro, Bawm & Tripura crafts",
-        "bn": "মারমা, ম্রো, বম ও ত্রিপুরা কারুশিল্প"
+        "en": "Nilgiri Hills, Boga Lake & Keokradong, Nafakhum Waterfall, Buddha Dhatu Jadi & Marma Mundi",
+        "bn": "নীলগিরি, বগালেক, নাফাখুম, বুদ্ধ ধাতু জাদি (স্বর্ণমন্দির) ও মারমা মুন্ডি"
       }
     ],
     "distanceFromDhakaKm": 316,
@@ -46,36 +34,36 @@
       "height": 720
     },
     "introStory": {
-      "en": "Home to Bangladesh's highest peaks, Bandarban winds from the Sangu River town upward through bamboo ridges to Chimbuk, Nilgiri, and Boga Lake. Its hill bazaars and villages reflect the enduring textile, music, and farming traditions of Marma, Mro, Bawm, Chak, and Tripura communities.",
-      "bn": "বাংলাদেশের সর্বোচ্চ পর্বতশ্রেণির আবাস বান্দরবান সাঙ্গু নদীর তীর থেকে চিম্বুক, নীলগিরি ও বগা লেক পর্যন্ত বিস্তৃত। এখানকার পাহাড়ি হাট ও পল্লীতে টিকে আছে মারমা, ম্রো, বম, চাক ও ত্রিপুরা সম্প্রদায়ের ঐতিহ্যবাহী বুনন ও জীবনধারা।"
+      "en": "Home to Bangladesh's loftiest ridges above Sangu River bends, Bandarban pairs misty skyways at Nilgiri and Chimbuk with sacred Marma pagoda spires, crater-like Boga Lake, and turquoise canoe gorges leading to Nafakhum.",
+      "bn": "সাঙ্গু নদীর বাঁকে দেশের উচ্চতম পর্বতশ্রেণির জেলা বান্দরবান; নীলগিরি-নীলাচল, স্বর্ণমন্দির, রহস্যময় বগালেক এবং থানচি-নাফাখুম গিরিপথ অ্যাডভেঞ্চারপ্রেমীদের তীর্থ।"
     },
-    "bestMonths": [10, 11, 12, 1, 2],
+    "bestMonths": [10, 11, 12, 1, 2, 3],
     "climateSummary": {
-      "en": "Cool, crisp cloud seas prevail from October to February—best for Nilgiri and trekking. Monsoon (June–September) swells Sangu waterfalls but triggers frequent landslides and trail closures.",
-      "bn": "অক্টোবর থেকে ফেব্রুয়ারি পর্যন্ত শীতল আবহাওয়া ও মেঘ দেখার সেরা সময়। বর্ষায় ঝর্ণাগুলো প্রাণবন্ত হলেও ভূমিধসের ঝুঁকি থাকে।"
+      "en": "Oct–Mar crisp golden mountain mornings & dry trails; monsoon Jun–Sep offers surging waterfalls and Sangu rafts.",
+      "bn": "অক্টোবর–মার্চ ট্রেকিংয়ের সেরা মৌসুম; বর্ষায় সাঙ্গু নদী ও ঝরনা থাকে উত্তাল রূপে।"
     },
     "foreignVisitorInfo": {
       "permitRequired": true,
       "permitDetails": {
-        "en": "Foreign passport holders require prior clearance / NOC from the Ministry of Home Affairs and Bandarban Deputy Commissioner (DC) Office (apply 7–10 days in advance with passport, Bangladesh visa copy, and day-by-day itinerary). Register at army/police checkpoints and hire an authorized local guide for Thanchi, Ruma, or remote trails. Bangladeshi citizens do not need a CHT entry permit for town visits, though upazila security registration applies.",
-        "bn": "বিদেশি নাগরিকদের বান্দরবান ভ্রমণের জন্য স্বরাষ্ট্র মন্ত্রণালয় ও বান্দরবান জেলা প্রশাসকের কার্যালয় থেকে ৭–১০ দিন আগে পূর্বানুমতি (এনওসি) নেওয়া আবশ্যক। পাসপোর্ট, ভিসার কপি ও ভ্রমণসূচি জমা দিতে হয় এবং থানচি বা রুমার মতো দুর্গম পথে অনুমোদিত স্থানীয় গাইড নিতে হয়।"
+        "en": "Mandatory Foreign Permit: International tourists must secure formal CHT travel clearance via Ministry of Home Affairs / Bandarban DC Office well in advance before checking into Nilgiri, Ruma, or Thanchi.",
+        "bn": "বিদেশি পর্যটকদের বান্দরবান (বিশেষত নীলগিরি, রুমা, থানচি) ভ্রমণে স্বরাষ্ট্র মন্ত্রণালয় ও জেলা প্রশাসকের পূর্বানুমতি বাধ্যতামূলক।"
       },
       "atmAndCashNote": {
-        "en": "International ATMs exist only in Bandarban town. Carry sufficient BDT cash before leaving for Ruma, Thanchi, or Nilgiri.",
-        "bn": "বান্দরবান শহরে এটিএম থাকলেও রুমা, থানচি বা নীলগিরিতে যাওয়ার আগে পর্যাপ্ত নগদ টাকা সাথে নিন।"
+        "en": "ATMs operate in Bandarban Sadar; carry BDT cash for local rickshaws, boats, and village eateries.",
+        "bn": "বান্দরবান সদরে এটিএম সুবিধা রয়েছে; স্থানীয় রিকশা, নৌকা ও বাজারের জন্য নগদ টাকা রাখুন।"
       },
       "networkCoverage": {
-        "en": "4G works reliably in Bandarban town; Robi/Teletalk give sporadic coverage along Nilgiri, while deep Sangu gorges have zero signal.",
-        "bn": "শহরে ৪জি ভালো থাকে; নীলগিরি পথে রবি/টেলিটক মাঝেমধ্যে পাওয়া যায় এবং দুর্গম পাহাড়ে নেটওয়ার্ক থাকে না।"
+        "en": "Reliable 4G mobile coverage across Bandarban Sadar and main tourist highways.",
+        "bn": "বান্দরবান সদর ও প্রধান সড়কে ভালো ৪জি নেটওয়ার্ক পাওয়া যায়।"
       },
       "etiquetteAndSafety": {
-        "en": "Always ask permission before photographing indigenous residents or entering religious temples (Buddha Dhatu Jadi). Confirm active trail advisories before visiting Ruma or Thanchi.",
-        "bn": "স্থানীয় আদিবাসী জনগোষ্ঠীর ছবি তোলার আগে অনুমতি নিন এবং স্বর্ণমন্দিরে শালীন পোশাক পরুন। রুমা বা থানচি যাওয়ার আগে সর্বশেষ প্রশাসনিক নির্দেশনা যাচাই করুন।"
+        "en": "Mandatory Foreign Permit: International tourists must secure formal CHT travel clearance via Ministry of Home Affairs / Bandarban DC Office well in advance before checking into Nilgiri, Ruma, or Thanchi.",
+        "bn": "বিদেশি পর্যটকদের বান্দরবান (বিশেষত নীলগিরি, রুমা, থানচি) ভ্রমণে স্বরাষ্ট্র মন্ত্রণালয় ও জেলা প্রশাসকের পূর্বানুমতি বাধ্যতামূলক।"
       },
-      "touristPoliceContact": "+8801320222222 (Emergency: 999)"
+      "touristPoliceContact": "01320-160998"
     },
     "nearbyDistrictSlugs": ["rangamati", "coxs-bazar", "chattogram"],
-    "updatedAt": "2026-12-15",
+    "updatedAt": "2026-12-27",
     "searchAliases": [
       "bandarban",
       "বান্দরবান",
@@ -84,227 +72,561 @@
       "nafakhum",
       "chander gari",
       "sangu"
-    ]
+    ],
+    "upazilas": [
+      {
+        "en": "Bandarban Sadar",
+        "bn": "Bandarban Sadar"
+      },
+      {
+        "en": "Ruma",
+        "bn": "Ruma"
+      },
+      {
+        "en": "Thanchi",
+        "bn": "Thanchi"
+      },
+      {
+        "en": "Rowangchhari",
+        "bn": "Rowangchhari"
+      },
+      {
+        "en": "Lama",
+        "bn": "Lama"
+      },
+      {
+        "en": "Alikadam",
+        "bn": "Alikadam"
+      },
+      {
+        "en": "Naikhongchhari",
+        "bn": "Naikhongchhari"
+      }
+    ],
+    "localTransportGuide": {
+      "en": "Hire Chander Gari (4WD jeep) from Bandarban Sadar Jeep Stand for fixed circuits: Sadar–Nilachal–Golden Temple–Meghla (BDT 2,500–3,000); Nilgiri–Chimbuk full-day (BDT 4,500–5,500). Ruma (Boga Lake) and Thanchi (Nafakhum) require registering NID with certified local guides and Army checkposts.",
+      "bn": "বান্দরবান বাসস্ট্যান্ড থেকে নীলাচল-স্বর্ণমন্দির-মেঘলা সার্কিটে চাঁদের গাড়ি ২,৫০০–৩,০০০ টাকা এবং নীলগিরি ৪,৫০০–৫,৫০০ টাকা। রুমা-বগালেক ও থানচি-নাফাখুমে গাইড ও আর্মি চেকপোস্টে এনআইডি নিবন্ধন বাধ্যতামূলক।"
+    },
+    "dailyBudgetBdt": {
+      "budget": {
+        "min": 1400,
+        "max": 2000
+      },
+      "mid": {
+        "min": 3840,
+        "max": 6240
+      },
+      "luxury": {
+        "min": 10200,
+        "max": 19200
+      }
+    },
+    "emergencyContacts": {
+      "touristPolice": "01320-160998",
+      "districtHospital": "Bandarban Sadar Hospital (0361-62333)",
+      "fireService": "16163 / 999"
+    },
+    "directoryTags": ["hill", "nature", "heritage", "food"]
   },
   "places": [
     {
-      "slug": "nilgiri-hill",
+      "slug": "nilgiri-peak-bandarban",
       "districtSlug": "bandarban",
       "name": {
-        "en": "Nilgiri Hill Station",
-        "bn": "নীলগিরি পাহাড়"
+        "en": "Nilgiri Hilltop Cloud Station (2,200 ft)",
+        "bn": "নীলগিরি পাহাড় (২,২০০ ফুট)"
       },
       "category": "hill",
       "coordinates": {
-        "lat": 21.9154,
-        "lng": 92.3237
+        "lat": 21.9114,
+        "lng": 92.3238
+      },
+      "upazila": {
+        "en": "Thanchi Road (Sadar/Chimbuk)",
+        "bn": "Thanchi Road (Sadar/Chimbuk)"
+      },
+      "howToReachFromSadar": {
+        "en": "2 hrs scenic ridge climb south via Chimbuk in 4WD Chander Gari (47 km from Sadar).",
+        "bn": "বান্দরবান সদর থেকে চিম্বুক হয়ে ৪৭ কিমি দক্ষিণে চাঁদের গাড়িতে প্রায় ২ ঘণ্টা।"
+      },
+      "recommendedDurationMin": {
+        "min": 90,
+        "max": 180
       },
       "story": {
-        "en": "Perched roughly 2,200 feet along the Chimbuk–Thanchi road, Nilgiri floats directly inside morning valley clouds with sweeping views east toward the Sangu basin.",
-        "bn": "চিম্বুক-থানচি সড়কের প্রায় ২,২০০ ফুট উঁচুতে অবস্থিত নীলগিরি থেকে ভোরের মেঘ ও সাঙ্গু উপত্যকার অসাধারণ দৃশ্য দেখা যায়।"
+        "en": "Sweeping mountain crest managed by Bangladesh Army where morning clouds literally brush hand-held tea cups above the Sangu river valley.",
+        "bn": "সাঙ্গু উপত্যকার ২,২০০ ফুট ওপরে অবস্থিত নীলগিরি পর্যটন কেন্দ্র; মেঘের ভেতর চা পানের অভিজ্ঞতা অনন্য।"
       },
       "entryFeeBdt": {
-        "min": 50,
+        "min": 100,
         "max": 100
       },
       "openingHours": {
-        "en": "6:00 AM - 6:00 PM daily",
-        "bn": "প্রতিদিন সকাল ৬:০০টা - সন্ধ্যা ৬:০০টা"
-      },
-      "bestMonths": [10, 11, 12, 1, 2],
-      "unescoFlag": false,
-      "media": [
-        {
-          "url": "/images/photos/nilgiri-hill.webp",
-          "alt": {
-            "en": "Wooden ridge viewpoint surrounded by white valley clouds at Nilgiri, Bandarban",
-            "bn": "নীলগিরির পাহাড়চূড়ায় সাদা মেঘে ঘেরা দৃশ্যপট"
-          },
-          "credit": "Ferdous (Wikimedia Commons)",
-          "license": "cc-by-sa",
-          "width": 1280,
-          "height": 720,
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Views_from_nilgiri_hill,_Bandarban.jpg"
-        }
-      ],
-      "updatedAt": "2026-12-15",
-      "searchAliases": ["nilgiri", "নীলগিরি", "chimbuk"]
-    },
-    {
-      "slug": "boga-lake",
-      "districtSlug": "bandarban",
-      "name": {
-        "en": "Boga Lake (Bagakain)",
-        "bn": "বগা লেক"
-      },
-      "category": "hill",
-      "coordinates": {
-        "lat": 21.9776,
-        "lng": 92.4673
-      },
-      "story": {
-        "en": "A high-altitude blue lake cradled by steep forest ridges above Ruma Bazaar, serving as basecamp for hikes toward Keokradong and Bawm village homestays.",
-        "bn": "রুমা বাজারের উঁচু পাহাড়ে অবস্থিত নীল জলের প্রাকৃতিক হ্রদ বগা লেক, যা কেওক্রাডং অভিযানের প্রধান যাত্রাবিরতি।"
-      },
-      "entryFeeBdt": {
-        "min": 0,
-        "max": 100
-      },
-      "openingHours": {
-        "en": "Daylight entry; check local Ruma advisory",
-        "bn": "দিনের বেলায় প্রবেশ; রুমার নির্দেশনা মেনে চলুন"
-      },
-      "bestMonths": [11, 12, 1, 2],
-      "unescoFlag": false,
-      "safetyNote": {
-        "en": "Mandatory guide registration at Ruma Bazaar checkpost before departing for Boga Lake.",
-        "bn": "বগা লেক যাওয়ার আগে রুমা বাজার চেকপোস্টে গাইডসহ নিবন্ধন বাধ্যতামূলক।"
-      },
-      "media": [
-        {
-          "url": "/images/photos/boga-lake.webp",
-          "alt": {
-            "en": "Deep blue crater lake ringed by terraced green ridges at Boga Lake",
-            "bn": "সবুজ পাহাড়ঘেরা নীল জলের বগা লেক"
-          },
-          "credit": "Masum Ibn Musa (Wikimedia Commons)",
-          "license": "cc-by-sa",
-          "width": 1280,
-          "height": 720,
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boga_Lake_at_Bandarban,_Bangladesh.JPG"
-        }
-      ],
-      "updatedAt": "2026-12-15",
-      "searchAliases": ["boga lake", "bagakain", "বগা লেক", "ruma"]
-    },
-    {
-      "slug": "buddha-dhatu-jadi",
-      "districtSlug": "bandarban",
-      "name": {
-        "en": "Buddha Dhatu Jadi (Golden Temple)",
-        "bn": "বুদ্ধ ধাতু জাদি (স্বর্ণমন্দির)"
-      },
-      "category": "religious",
-      "coordinates": {
-        "lat": 22.1774,
-        "lng": 92.1999
-      },
-      "story": {
-        "en": "Set atop a hilltop overlooking Balaghata, this gleaming Theravada Buddhist shrine honors Marma architectural craftsmanship and peaceful panoramic views.",
-        "bn": "বালাঘাটার পাহাড়চূড়ায় অবস্থিত থেরবাদ বৌদ্ধদের স্বর্ণমন্দির মারমা স্থাপত্যশৈলী ও শান্ত পরিবেশের জন্য পরিচিত।"
-      },
-      "entryFeeBdt": {
-        "min": 50,
-        "max": 100
-      },
-      "openingHours": {
-        "en": "8:00 AM - 6:00 PM daily",
-        "bn": "প্রতিদিন সকাল ৮:০০টা - সন্ধ্যা ৬:০০টা"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
       "bestMonths": [10, 11, 12, 1, 2, 3],
       "unescoFlag": false,
       "media": [
         {
-          "url": "/images/photos/buddha-dhatu-jadi.webp",
+          "url": "/images/photos/nilgiri-hill.webp",
           "alt": {
-            "en": "Golden Buddhist spire shining on a hilltop above Balaghata in Bandarban",
-            "bn": "বালাঘাটার পাহাড়ে সোনালি বুদ্ধ ধাতু জাদি মন্দির"
+            "en": "Nilgiri Hilltop Cloud Station (2,200 ft)",
+            "bn": "নীলগিরি পাহাড় (২,২০০ ফুট)"
           },
-          "credit": "Azimronnie (Wikimedia Commons)",
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "width": 1280,
-          "height": 720,
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buddha_Dhatu_Jadi_05.jpg"
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-15",
-      "searchAliases": ["swarna mandir", "golden temple", "স্বর্ণমন্দির"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "bandarban",
+        "nilgiri peak bandarban",
+        "nilgiri hilltop cloud station (2,200 ft)",
+        "নীলগিরি পাহাড় (২,২০০ ফুট)"
+      ]
+    },
+    {
+      "slug": "buddha-dhatu-jadi-golden-temple",
+      "districtSlug": "bandarban",
+      "name": {
+        "en": "Buddha Dhatu Jadi (Golden Temple)",
+        "bn": "বুদ্ধ ধাতু জাদি (স্বর্ণমন্দির)"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 22.2289,
+        "lng": 92.2016
+      },
+      "upazila": {
+        "en": "Balaghata (Sadar)",
+        "bn": "Balaghata (Sadar)"
+      },
+      "howToReachFromSadar": {
+        "en": "15 min CNG northeast along Balaghata Rd (BDT 150–200 roundtrip); modest knee/shoulder dress required.",
+        "bn": "সদর থেকে বালাঘাটা রোডে সিএনজিতে ১৫ মিনিট (শালীন পোশাক বাধ্যতামূলক)।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 90
+      },
+      "story": {
+        "en": "Gilded Arakanese-style Theravada hilltop pagoda housing Bangladesh's second-largest Buddha statue atop Pulpara summit.",
+        "bn": "পুলপাড়া পাহাড়ের চূড়ায় আরাকান স্থাপত্যশৈলীতে নির্মিত দেশের অন্যতম বৃহৎ স্বর্ণমন্দির।"
+      },
+      "entryFeeBdt": {
+        "min": 50,
+        "max": 50
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/golden-temple-bandarban.webp",
+          "alt": {
+            "en": "Buddha Dhatu Jadi (Golden Temple)",
+            "bn": "বুদ্ধ ধাতু জাদি (স্বর্ণমন্দির)"
+          },
+          "credit": "Moheen Reeyad (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buddha_Dhatu_Jadi_(01).jpg",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "bandarban",
+        "buddha dhatu jadi golden temple",
+        "buddha dhatu jadi (golden temple)",
+        "বুদ্ধ ধাতু জাদি (স্বর্ণমন্দির)"
+      ]
+    },
+    {
+      "slug": "boga-lake-ruma",
+      "districtSlug": "bandarban",
+      "name": {
+        "en": "Boga Lake (Bagakain Crater)",
+        "bn": "বগালেক (বগাকাইন হ্রদ)"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 21.9794,
+        "lng": 92.4706
+      },
+      "upazila": {
+        "en": "Ruma",
+        "bn": "Ruma"
+      },
+      "howToReachFromSadar": {
+        "en": "Bus/Jeep to Ruma Bazar (2.5h) -> register local guide & army checkpost -> 4WD jeep ascent up steep track to Boga Lake.",
+        "bn": "সদর থেকে রুমা বাজার (২.৫ ঘণ্টা) -> গাইড ও চেকপোস্ট নিবন্ধন -> ফোর-হুইলার জিপে বগালেক।"
+      },
+      "recommendedDurationMin": {
+        "min": 300,
+        "max": 720
+      },
+      "story": {
+        "en": "Emerald oval mountain lake cradled at ~1,250 ft inside Bawm village ridges — basecamp for Keokradong trekkers.",
+        "bn": "সমুদ্রপৃষ্ঠ থেকে প্রায় ১,২৫০ ফুট উঁচুতে বম পাড়া সংলগ্ন রহস্যময় নীল পানির প্রাকৃতিক হ্রদ; কেওক্রাডং যাত্রার ভিত্তি।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/boga-lake-bandarban.webp",
+          "alt": {
+            "en": "Boga Lake (Bagakain Crater)",
+            "bn": "বগালেক (বগাকাইন হ্রদ)"
+          },
+          "credit": "redgwan (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boga_lake_bandarban_bangladesh.png",
+          "width": 1200,
+          "height": 228
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "bandarban",
+        "boga lake ruma",
+        "boga lake (bagakain crater)",
+        "বগালেক (বগাকাইন হ্রদ)"
+      ]
+    },
+    {
+      "slug": "nilachal-sunset-ridge",
+      "districtSlug": "bandarban",
+      "name": {
+        "en": "Nilachal Cloud Viewpoint (Tigerpara)",
+        "bn": "নীলাচল মেঘ দর্শন কেন্দ্র"
+      },
+      "category": "hill",
+      "coordinates": {
+        "lat": 22.1765,
+        "lng": 92.2015
+      },
+      "upazila": {
+        "en": "Bandarban Sadar",
+        "bn": "Bandarban Sadar"
+      },
+      "howToReachFromSadar": {
+        "en": "20 min CNG uphill south of Bandarban town past Meghla Complex.",
+        "bn": "বান্দরবান শহর থেকে মেঘলা পেরিয়ে সিএনজিতে মাত্র ২০ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 120
+      },
+      "story": {
+        "en": "1,650-ft amphitheater overlooking Bandarban town roofs, Sangu river loops, and golden twilight cloud seas.",
+        "bn": "শহর থেকে সবচেয়ে কাছের ১,৬৫০ ফুট উঁচু পাহাড়চূড়া; সূর্যাস্ত ও মেঘের ভেলা দেখার সেরা স্থান।"
+      },
+      "entryFeeBdt": {
+        "min": 50,
+        "max": 50
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/bandarban.webp",
+          "alt": {
+            "en": "Nilachal Cloud Viewpoint (Tigerpara)",
+            "bn": "নীলাচল মেঘ দর্শন কেন্দ্র"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "bandarban",
+        "nilachal sunset ridge",
+        "nilachal cloud viewpoint (tigerpara)",
+        "নীলাচল মেঘ দর্শন কেন্দ্র"
+      ]
+    },
+    {
+      "slug": "nafakhum-sangu-remakri",
+      "districtSlug": "bandarban",
+      "name": {
+        "en": "Nafakhum Waterfall & Remakri Canyon",
+        "bn": "নাফাখুম জলপ্রপাত ও রেমাক্রি গিরিপথ"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 21.7012,
+        "lng": 92.4638
+      },
+      "upazila": {
+        "en": "Thanchi",
+        "bn": "Thanchi"
+      },
+      "howToReachFromSadar": {
+        "en": "3.5 hr road journey to Thanchi -> register guide -> long wooden boat up Sangu rapids (2.5h) + 2.5 hr Remakri stream hike.",
+        "bn": "থানচি পৌঁছে গাইডসহ সাঙ্গু নদীতে নৌকায় রেমাক্রি (২.৫ ঘণ্টা) এবং পায়ে হেঁটে ২.৫ ঘণ্টার রোমাঞ্চকর ট্রেক।"
+      },
+      "recommendedDurationMin": {
+        "min": 360,
+        "max": 840
+      },
+      "story": {
+        "en": "Dubbed the 'Niagara of Bangladesh', where turquoise Remakri waters plunge across wide sculpted limestone ledges deep in Thanchi wilderness.",
+        "bn": "বাংলাদেশের 'বাংলার নায়াগ্রা' খ্যাত জলপ্রপাত; রেমাক্রি খালের স্বচ্ছ নীল জলরাশি চওড়া পাথুরে ধাপে আছড়ে পড়ে।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "safetyNote": {
+        "en": "Check BGB/Army trail clearance status at Thanchi before heading toward Remakri.",
+        "bn": "যাত্রার পূর্বে থানচি চেকপোস্টে বর্তমান নিরাপত্তা অনুমতি যাচাই করুন।"
+      },
+      "media": [
+        {
+          "url": "/images/photos/shuvolong-waterfall.webp",
+          "alt": {
+            "en": "Nafakhum Waterfall & Remakri Canyon",
+            "bn": "নাফাখুম জলপ্রপাত ও রেমাক্রি গিরিপথ"
+          },
+          "credit": "Salim_Khandoker (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shuvolong_waterfall,_Rangamati_.jpg",
+          "width": 600,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "bandarban",
+        "nafakhum sangu remakri",
+        "nafakhum waterfall & remakri canyon",
+        "নাফাখুম জলপ্রপাত ও রেমাক্রি গিরিপথ"
+      ]
+    },
+    {
+      "slug": "meghla-and-shailopropat",
+      "districtSlug": "bandarban",
+      "name": {
+        "en": "Meghla Hanging Bridges & Shailopropat Stream",
+        "bn": "মেঘলা পর্যটন কমপ্লেক্স ও শৈলপ্রপাত"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 22.1482,
+        "lng": 92.2125
+      },
+      "upazila": {
+        "en": "Bandarban Sadar / Milanchhari",
+        "bn": "Bandarban Sadar / Milanchhari"
+      },
+      "howToReachFromSadar": {
+        "en": "Meghla sits 10 min from Sadar; Shailopropat lies 20 min along Chimbuk Road.",
+        "bn": "মেঘলা শহর থেকে ১০ মিনিট ও শৈলপ্রপাত চিম্বুক সড়কে ২০ মিনিটের পথ।"
+      },
+      "recommendedDurationMin": {
+        "min": 90,
+        "max": 150
+      },
+      "story": {
+        "en": "Twin cable bridges and mini-zoo lake at Meghla paired with the ice-cold crystal boulder cascade of Shailopropat along Chimbuk ascent.",
+        "bn": "মেঘলা হ্রদের জোড়া ঝুলন্ত সেতু ও চিম্বুক পথের শীতল পাথুরে প্রাকৃতিক ঝরনা শৈলপ্রপাত।"
+      },
+      "entryFeeBdt": {
+        "min": 50,
+        "max": 50
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/bandarban.webp",
+          "alt": {
+            "en": "Meghla Hanging Bridges & Shailopropat Stream",
+            "bn": "মেঘলা পর্যটন কমপ্লেক্স ও শৈলপ্রপাত"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "bandarban",
+        "meghla and shailopropat",
+        "meghla hanging bridges & shailopropat stream",
+        "মেঘলা পর্যটন কমপ্লেক্স ও শৈলপ্রপাত"
+      ]
     }
   ],
   "foods": [
     {
-      "slug": "mundi-hill-noodles",
+      "slug": "marma-mundi-hill-noodles",
       "districtSlug": "bandarban",
       "name": {
-        "en": "Marma Mundi Noodle Soup",
-        "bn": "মারমা মুন্ডি"
+        "en": "Bandarban Marma Mundi & Binni Rice",
+        "bn": "মারমা ঐতিহ্যবাহী মুন্ডি ও বিন্নি ভাত"
       },
       "description": {
-        "en": "Handmade rice noodles ladled with savory broth, dried shrimp powder, crushed chili, fresh cilantro, and lime—Bandarban's favorite evening bowl.",
-        "bn": "হাতে তৈরি চালের নুডলসের সাথে ঝাল ঝোল, চিংড়ি গুঁড়া, ধনেপাতা ও লেবুর রস দিয়ে পরিবেশিত বান্দরবানের জনপ্রিয় খাবার।"
+        "en": "Hand-pressed rice noodles steeped in aromatic herbal dry-fish broth topped with lemon, coriander, and green chillies.",
+        "bn": "হাতে তৈরি চালের নুডলস, সুগন্ধি লেবুপাতা-শুঁটকি ঝোল ও কাঁচামরিচে পরিবেশিত জনপ্রিয় পাহাড়ি নাস্তা।"
       },
       "priceRangeBdt": {
-        "min": 50,
-        "max": 120
+        "min": 60,
+        "max": 180
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Ujanipara Evening Stalls",
-            "bn": "উজানীপাড়া মুন্ডি দোকান"
+            "en": "Uzani Para Marma Market",
+            "bn": "উজানীপাড়া মারমা বাজার"
           },
           "area": {
-            "en": "Ujanipara, Bandarban Town",
-            "bn": "উজানীপাড়া, বান্দরবান শহর"
+            "en": "Bandarban Sadar",
+            "bn": "সদর"
           }
         }
       ],
       "media": {
         "url": "/images/photos/mundi-hill-noodles.webp",
         "alt": {
-          "en": "Warm ceramic bowl of Marma mundi rice noodles topped with lime and herbs",
-          "bn": "লেবু ও ভেষজসহ মারমা মুন্ডি নুডলসের বাটি"
+          "en": "Bandarban Marma Mundi & Binni Rice",
+          "bn": "মারমা ঐতিহ্যবাহী মুন্ডি ও বিন্নি ভাত"
         },
-        "credit": "NeoBatfreak (Wikimedia Commons)",
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
-        "width": 960,
-        "height": 720,
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Teochew_rice_noodle_soup_(%E6%BD%AE%E5%B7%9E%E7%B2%BF%E6%A2%9D).jpg"
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-15",
-      "searchAliases": ["mundi", "মুন্ডি", "marma food"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "bandarban",
+        "marma mundi hill noodles",
+        "bandarban marma mundi & binni rice",
+        "মারমা ঐতিহ্যবাহী মুন্ডি ও বিন্নি ভাত"
+      ]
     },
     {
-      "slug": "bamboo-chicken",
+      "slug": "bandarban-bamboo-shot-nappi",
       "districtSlug": "bandarban",
       "name": {
-        "en": "Bamboo Chicken (Chunga Murgi)",
-        "bn": "বাঁশের ভেতর মুরগি রান্না"
+        "en": "Bashkorol & Hill Bamboo Shoot Pork/Chicken Curry",
+        "bn": "বাঁশকোড়ল ভুনা ও পাহাড়ি ব্যাম্বু চিকেন"
       },
       "description": {
-        "en": "Free-range chicken marinated with ginger, turmeric, and green bird's-eye chilies, sealed inside green bamboo tubes and slow-roasted over wood embers.",
-        "bn": "কাঁচা বাঁশের চোঙের ভেতর আদা, হলুদ ও কাঁচামরিচ দিয়ে মশলাদার মুরগি কাঠকয়লার আঁচে পুড়িয়ে রান্না করা পাহাড়ি পদ।"
+        "en": "Fresh hill bamboo shoots stewed with smoked hill chicken and wild herbs along Ruma & Sangu kitchens.",
+        "bn": "বগালেক ও রুমা পাড়ার কচি বাঁশকোড়ল এবং মুরগি-ডিম ভর্তার স্বাদ।"
       },
       "priceRangeBdt": {
-        "min": 350,
-        "max": 650
+        "min": 220,
+        "max": 480
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Hillview Tribal Kitchen",
-            "bn": "স্থানীয় পাহাড়ি রান্নাঘর"
+            "en": "Tajingdong / Ruposhi Bangla",
+            "bn": "তাজিংডং ও রূপসী বাংলা রেস্তোরাঁ"
           },
           "area": {
-            "en": "Bandarban Town & Nilgiri Road",
-            "bn": "বান্দরবান শহর ও নীলগিরি সড়ক"
+            "en": "Traffic Mor",
+            "bn": "ট্রাফিক মোড়"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/bamboo-shot-curry.webp",
+        "alt": {
+          "en": "Bashkorol & Hill Bamboo Shoot Pork/Chicken Curry",
+          "bn": "বাঁশকোড়ল ভুনা ও পাহাড়ি ব্যাম্বু চিকেন"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "bandarban",
+        "bandarban bamboo shot nappi",
+        "bashkorol & hill bamboo shoot pork/chicken curry",
+        "বাঁশকোড়ল ভুনা ও পাহাড়ি ব্যাম্বু চিকেন"
+      ]
+    },
+    {
+      "slug": "bandarban-sangu-kakra-bhat",
+      "districtSlug": "bandarban",
+      "name": {
+        "en": "Sangu River Crab & Hill-Grown Jhum Rice",
+        "bn": "সাঙ্গু নদীর কাঁকড়া ও জুম চালের ভাত"
+      },
+      "description": {
+        "en": "Fragrant upland jhum rice paired with roasted hill chicken, papaya bharta, and sweet Chimbuk bananas.",
+        "bn": "সুগন্ধি জুম ধানের ভাত, পেঁপে ভর্তা এবং পাহাড়ি সাগর কলা।"
+      },
+      "priceRangeBdt": {
+        "min": 200,
+        "max": 420
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Sairu Ridge Dining / Chimbuk Stalls",
+            "bn": "সাইরু ডাইনিং / চিম্বুক"
+          },
+          "area": {
+            "en": "Chimbuk Road",
+            "bn": "চিম্বুক রোড"
           }
         }
       ],
       "media": {
         "url": "/images/photos/bamboo-chicken.webp",
         "alt": {
-          "en": "Roasted green bamboo sections steaming with spiced hill chicken",
-          "bn": "কয়লায় পোড়ানো কাঁচা বাঁশের ভেতর পাহাড়ি মুরগি"
+          "en": "Sangu River Crab & Hill-Grown Jhum Rice",
+          "bn": "সাঙ্গু নদীর কাঁকড়া ও জুম চালের ভাত"
         },
-        "credit": "PattayaPatrol (Wikimedia Commons)",
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
-        "width": 960,
-        "height": 720,
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:DZ3_0611_Fresh_marinated_squid_skewers_ready_for_the_grill_at_a_Thai_street-food_stall_in_Sattahip.jpg"
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-15",
-      "searchAliases": ["bamboo chicken", "chunga murgi", "বাঁশে মুরগি"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "bandarban",
+        "bandarban sangu kakra bhat",
+        "sangu river crab & hill-grown jhum rice",
+        "সাঙ্গু নদীর কাঁকড়া ও জুম চালের ভাত"
+      ]
     }
   ],
   "products": [
@@ -346,305 +668,623 @@
   ],
   "routes": [
     {
-      "id": "dhaka-to-bandarban-bus",
+      "id": "dhaka-bandarban-bus-1",
       "districtSlug": "bandarban",
       "origin": "dhaka",
       "summaryMode": "bus",
       "easiestBadge": true,
       "totalDistanceKm": 316,
       "totalDurationMin": {
-        "min": 450,
-        "max": 540
+        "min": 460,
+        "max": 529
       },
       "totalFareBdt": {
-        "min": 850,
-        "max": 1850
+        "min": 800,
+        "max": 1800
       },
-      "tips": {
-        "en": "Overnight AC/Non-AC coaches leave Fakirapool/Sayedabad around 10–11 PM and reach Bandarban dawn.",
-        "bn": "রাত ১০–১১টার বাসে ফকিরাপুল বা সায়েদাবাদ থেকে রওনা হলে ভোরে বান্দরবান পৌঁছানো যায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Non-AC Chair Coach",
+            "bn": "নন-এসি চেয়ার কোচ"
+          },
+          "fareBdt": {
+            "min": 850,
+            "max": 850
+          }
+        },
+        {
+          "className": {
+            "en": "AC Business / Sleeper (Saint Martin / Hanif / Shyamoli)",
+            "bn": "এসি কোচ / স্লিপার"
+          },
+          "fareBdt": {
+            "min": 1650,
+            "max": 1650
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "21:30–23:45 overnight every night from Fakirapul / Arambagh / Kalyanpur, arriving dawn 06:00 AM",
+        "bn": "রাত ৯:৩০–১১:৪৫ (আরামবাগ-ফকিরাপুল থেকে সরাসরি, ভোরে পৌঁছায়)"
       },
+      "localLastMile": {
+        "en": "Jeep Stand right beside Bandarban Bus Terminal dispatches Chander Garis for Nilachal/Nilgiri immediately",
+        "bn": "বাস টার্মিনাল থেকেই নীলগিরি-নীলাচলের চাঁদের গাড়ি ছাড়ে"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "bus",
           "fromHub": {
-            "en": "Sayedabad & Fakirapool Bus Terminal, Dhaka",
-            "bn": "সায়েদাবাদ ও ফকিরাপুল বাস টার্মিনাল, ঢাকা"
+            "en": "Dhaka (Fakirapul/Arambagh)",
+            "bn": "ঢাকা (ফকিরাপুল)"
           },
           "toHub": {
-            "en": "Bandarban Bus Station",
-            "bn": "বান্দরবান বাস স্টেশন"
+            "en": "Bandarban Bus Terminal",
+            "bn": "বান্দরবান বাসস্ট্যান্ড"
           },
-          "operators": ["Saint Martin Paribahan", "Shyamoli NR", "S. Alam", "Dolphin"],
+          "operators": [
+            "Hanif Enterprise",
+            "Shyamoli NR",
+            "Saint Martin Paribahan",
+            "Soudia",
+            "Unique"
+          ],
           "durationMin": {
-            "min": 450,
-            "max": 540
+            "min": 460,
+            "max": 529
           },
           "fareBdt": {
-            "min": 850,
-            "max": 1850
+            "min": 800,
+            "max": 1800
           }
         }
       ],
-      "lastVerified": "2026-12-15",
-      "searchAliases": ["dhaka bandarban bus", "ঢাকা বান্দরবান বাস"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["bandarban", "dhaka", "bus", "dhaka to bandarban"]
     },
     {
-      "id": "dhaka-to-bandarban-nilgiri-multi",
+      "id": "dhaka-bandarban-train-2",
       "districtSlug": "bandarban",
       "origin": "dhaka",
-      "summaryMode": "multi",
+      "summaryMode": "train",
       "easiestBadge": false,
-      "totalDistanceKm": 363,
+      "totalDistanceKm": 380,
       "totalDurationMin": {
-        "min": 570,
-        "max": 690
+        "min": 450,
+        "max": 518
       },
       "totalFareBdt": {
-        "min": 1450,
-        "max": 4500
+        "min": 520,
+        "max": 1200
       },
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Train to Chattogram + Purbani / Purbachal Hill Bus",
+            "bn": "চট্টগ্রাম পর্যন্ত ট্রেন + পূর্বাণী বাস"
+          },
+          "fareBdt": {
+            "min": 580,
+            "max": 580
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Take Sonar Bangla / Turna train to Chattogram -> switch at Bahaddarhat / Natun Bridge to Purbani bus (2.5h)",
+        "bn": "চট্টগ্রাম স্টেশন থেকে বহদ্দারহাট বা নতুন ব্রিজ হয়ে পূর্বাণী বাসে ২.৫ ঘণ্টা"
+      },
+      "localLastMile": {
+        "en": "Buses enter Bandarban Sadar Bus Terminal across Keranihat",
+        "bn": "কেরানিহাট হয়ে সরাসরি বান্দরবান বাসস্ট্যান্ডে প্রবেশ"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "train",
           "fromHub": {
-            "en": "Kamalapur Railway Station, Dhaka",
-            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+            "en": "Dhaka Kamalapur",
+            "bn": "ঢাকা কমলাপুর"
           },
           "toHub": {
-            "en": "Chattogram Railway Station",
-            "bn": "চট্টগ্রাম রেলওয়ে স্টেশন"
+            "en": "Chattogram Station",
+            "bn": "চট্টগ্রাম স্টেশন"
           },
-          "operators": ["Suborna Express", "Turna Express"],
+          "operators": ["Sonar Bangla Express", "Turna Nishita"],
           "durationMin": {
             "min": 300,
-            "max": 360
+            "max": 345
           },
           "fareBdt": {
             "min": 405,
-            "max": 1200
+            "max": 900
           }
         },
         {
           "mode": "bus",
           "fromHub": {
-            "en": "Bahaddarhat / Dampara, Chattogram",
-            "bn": "বহদ্দারহাট / দামপাড়া, চট্টগ্রাম"
+            "en": "Chattogram (Bahaddarhat/Natun Bridge)",
+            "bn": "চট্টগ্রাম (নতুন ব্রিজ)"
           },
           "toHub": {
-            "en": "Bandarban Town & Nilgiri Chander Gari",
-            "bn": "বান্দরবান শহর ও নীলগিরি চান্দের গাড়ি"
+            "en": "Bandarban",
+            "bn": "বান্দরবান"
           },
-          "operators": ["Purbani", "Local Reserved Chander Gari"],
+          "operators": ["Purbani Service", "Purbachal"],
           "durationMin": {
-            "min": 270,
-            "max": 330
+            "min": 150,
+            "max": 173
           },
           "fareBdt": {
-            "min": 1045,
-            "max": 3300
+            "min": 150,
+            "max": 220
           }
         }
       ],
-      "lastVerified": "2026-12-15",
-      "searchAliases": ["chander gari", "nilgiri route", "চান্দের গাড়ি"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["bandarban", "dhaka", "train", "dhaka to bandarban"]
     }
   ],
   "stays": [
     {
-      "id": "bandarban-sairu",
+      "id": "stay-bandarban-1",
       "districtSlug": "bandarban",
       "name": {
         "en": "Sairu Hill Resort",
         "bn": "সাইরু হিল রিসোর্ট"
       },
-      "tier": "eco-resort",
+      "tier": "luxury",
       "area": {
-        "en": "Chimbuk Road, Bandarban",
-        "bn": "চিম্বুক রোড, বান্দরবান"
+        "en": "Chimbuk Road (Shailopropat Y-Junction)",
+        "bn": "চিম্বুক রোড"
       },
+      "address": {
+        "en": "Milanchhari–Chimbuk Rd, 18 km from Bandarban Sadar",
+        "bn": "চিম্বুক রোড (সদর থেকে ১৮ কিমি)"
+      },
+      "amenities": ["ac", "wifi", "pool", "mountain-view", "restaurant"],
       "priceBandBdt": {
-        "min": 9000,
-        "max": 20000
+        "min": 14000,
+        "max": 28000
       },
       "isSponsored": false,
-      "lastVerified": "2026-12-15",
-      "searchAliases": ["sairu", "hill resort bandarban"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["bandarban", "sairu hill resort", "সাইরু হিল রিসোর্ট"]
     },
     {
-      "id": "bandarban-hillview",
+      "id": "stay-bandarban-2",
       "districtSlug": "bandarban",
       "name": {
-        "en": "Hotel Hill View",
-        "bn": "হোটেল হিল ভিউ"
+        "en": "Holiday Inn Resort & Venus Resort",
+        "bn": "হলিডে ইন রিসোর্ট ও ভেনাস রিসোর্ট"
       },
       "tier": "mid",
       "area": {
-        "en": "Bandarban Town",
-        "bn": "বান্দরবান শহর"
+        "en": "Meghla / Nilachal Rd",
+        "bn": "মেঘলা / নীলাচল রোড"
       },
+      "address": {
+        "en": "Meghla Tourism Belt, Bandarban Sadar",
+        "bn": "মেঘলা পর্যটন এলাকা, বান্দরবান"
+      },
+      "amenities": ["ac", "wifi", "restaurant", "garden"],
       "priceBandBdt": {
-        "min": 2800,
-        "max": 5500
+        "min": 3500,
+        "max": 8000
       },
       "isSponsored": false,
-      "lastVerified": "2026-12-15",
-      "searchAliases": ["hill view bandarban"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "bandarban",
+        "holiday inn resort & venus resort",
+        "হলিডে ইন রিসোর্ট ও ভেনাস রিসোর্ট"
+      ]
+    },
+    {
+      "id": "stay-bandarban-3",
+      "districtSlug": "bandarban",
+      "name": {
+        "en": "Hotel Hillview Residential & Parjatan Motel",
+        "bn": "হোটেল হিলভিউ ও পর্যটন মোটেল"
+      },
+      "tier": "budget",
+      "area": {
+        "en": "Bus Stand / Meghla",
+        "bn": "বাসস্ট্যান্ড / মেঘলা"
+      },
+      "address": {
+        "en": "Main Bus Stand Road, Bandarban Sadar",
+        "bn": "বাসস্ট্যান্ড রোড, বান্দরবান সদর"
+      },
+      "amenities": ["ac", "wifi"],
+      "priceBandBdt": {
+        "min": 1400,
+        "max": 3600
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "bandarban",
+        "hotel hillview residential & parjatan motel",
+        "হোটেল হিলভিউ ও পর্যটন মোটেল"
+      ]
     }
   ],
   "itineraries": [
     {
-      "slug": "bandarban-2-day-clouds",
+      "slug": "bandarban-itinerary-1",
       "districtSlug": "bandarban",
       "title": {
-        "en": "2-Day Bandarban: Cloud Ridges & Temples",
-        "bn": "বান্দরবানে ২ দিন: মেঘের পাহাড় ও স্বর্ণমন্দির"
+        "en": "Nilgiri, Golden Temple & Boga Lake 3-Day Highland Loop",
+        "bn": "বান্দরবান নীলগিরি, স্বর্ণমন্দির ও বগালেক ৩ দিনের ভ্রমণ"
       },
       "durationDays": 2,
       "summary": {
-        "en": "Accessible town-based itinerary covering Golden Temple and dawn views at Nilgiri.",
-        "bn": "শহরকেন্দ্রিক সহজ ভ্রমণসূচিতে স্বর্ণমন্দির ও নীলগিরির ভোরের মেঘ দর্শন।"
+        "en": "Day 1 Nilachal & Golden Temple; Day 2 Nilgiri sunrise & Chimbuk; Day 3 Ruma Boga Lake excursion.",
+        "bn": "১ম দিন নীলাচল ও স্বর্ণমন্দির; ২য় দিন নীলগিরি-চিম্বুক; ৩য় দিন বগালেক।"
       },
       "days": [
         {
           "dayNumber": 1,
           "title": {
-            "en": "Balaghata & Town Markets",
-            "bn": "বালাঘাটা ও বাজার"
+            "en": "Golden Temple, Meghla & Nilachal Dusk",
+            "bn": "স্বর্ণমন্দির, মেঘলা ও নীলাচল"
           },
-          "placeSlugs": ["buddha-dhatu-jadi"],
+          "placeSlugs": [
+            "buddha-dhatu-jadi-golden-temple",
+            "meghla-and-shailopropat",
+            "nilachal-sunset-ridge"
+          ],
           "summary": {
-            "en": "Golden Temple visit followed by evening mundi at Ujanipara.",
-            "bn": "স্বর্ণমন্দির ঘুরে সন্ধ্যায় উজানীপাড়ায় মুন্ডি।"
+            "en": "Golden Temple, Meghla & Nilachal Dusk",
+            "bn": "স্বর্ণমন্দির, মেঘলা ও নীলাচল"
           }
         },
         {
           "dayNumber": 2,
           "title": {
-            "en": "Nilgiri Dawn Drive",
-            "bn": "নীলগিরি ভোরের যাত্রা"
+            "en": "Chimbuk & Nilgiri Cloud Peak",
+            "bn": "নীলগিরি মেঘের রাজ্য"
           },
-          "placeSlugs": ["nilgiri-hill"],
+          "placeSlugs": ["nilgiri-peak-bandarban", "boga-lake-ruma"],
           "summary": {
-            "en": "Depart early by chander gari for sunrise above the clouds.",
-            "bn": "ভোরে চান্দের গাড়িতে নীলগিরি সূর্যোদয়।"
+            "en": "Chimbuk & Nilgiri Cloud Peak",
+            "bn": "নীলগিরি মেঘের রাজ্য"
           }
         }
       ],
-      "updatedAt": "2026-12-15",
-      "searchAliases": ["bandarban 2 day"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "bandarban",
+        "itinerary",
+        "nilgiri, golden temple & boga lake 3-day highland loop",
+        "বান্দরবান নীলগিরি, স্বর্ণমন্দির ও বগালেক ৩ দিনের ভ্রমণ"
+      ]
     }
   ],
   "traditions": [
     {
-      "slug": "bohmong-rajpunyah-festival",
+      "slug": "bandarban-tradition-1",
       "districtSlug": "bandarban",
       "name": {
-        "en": "Bohmong Circle Rajpunyah & Sangrai",
-        "bn": "বোমাং সার্কেলের রাজপুণ্যাহ ও সাংগ্রাই"
+        "en": "Sangrai Water Splashing & 11 Ethnic Communities",
+        "bn": "সাংগ্রাই জলকেলি ও ১১টি নৃগোষ্ঠীর সম্প্রীতি"
       },
       "description": {
-        "en": "Bandarban is home to over a dozen indigenous communities—including Marma, Mro, Bawm, and Tripura—who gather for the historic Bohmong Rajpunyah tribute fair in winter and Sangrai New Year water festivities in April.",
-        "bn": "মারমা, ম্রো, বম ও ত্রিপুরাসহ বহু ক্ষুদ্র নৃগোষ্ঠীর আবাস বান্দরবানে শীতকালে ঐতিহ্যবাহী বোমাং রাজপুণ্যাহ এবং এপ্রিলে সাংগ্রাই উৎসব পালিত হয়।"
+        "en": "Marma, Bawm, Mro, Tripura, Khumi, Chak, and seven other hill nations preserve distinct weave motifs and New Year water blessings.",
+        "bn": "মারমা, বম, ম্রো, ত্রিপুরা, খুমিসহ ১১টি ক্ষুদ্র নৃগোষ্ঠীর সাংগ্রাই জলকেলি ও ঐতিহ্যবাহী উৎসব।"
       },
-      "seasonality": {
-        "en": "December–January (Rajpunyah) & Mid-April (Sangrai)",
-        "bn": "ডিসেম্বর–জানুয়ারি (রাজপুণ্যাহ) এবং এপ্রিলের মাঝামাঝি (সাংগ্রাই)"
-      },
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["rajpunyah", "bohmong", "marma", "sangrai", "রাজপুণ্যাহ", "সাংগ্রাই"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "bandarban",
+        "sangrai water splashing & 11 ethnic communities",
+        "সাংগ্রাই জলকেলি ও ১১টি নৃগোষ্ঠীর সম্প্রীতি"
+      ]
     },
     {
-      "slug": "jhum-harvest-hill-weaving",
+      "slug": "bandarban-tradition-2",
       "districtSlug": "bandarban",
       "name": {
-        "en": "Jhum Slope Cultivation & Backstrap Looms",
-        "bn": "জুম চাষ ও কোমর-তাঁত বুনন ঐতিহ্য"
+        "en": "Bawm Wooden Cottage Hospitality at Boga Lake",
+        "bn": "বগালেক বম পাড়ার আতিথেয়তা"
       },
       "description": {
-        "en": "Steep hill slopes burst into emerald green during the monsoon Jhum rice, ginger, and cotton season, while village artisans weave bold geometric shawls and wraps on portable backstrap looms.",
-        "bn": "বর্ষায় পাহাড়ের ঢালে ঐতিহ্যবাহী জুম চাষ এবং গ্রামাঞ্চলে কোমর-তাঁতে জ্যামিতিক নকশার চাদর ও কাপড় বোনা বান্দরবানের জীবনধারার অবিচ্ছেদ্য অংশ।"
+        "en": "High-mountain Christian Bawm villages run community homestays heating hearth meals before sunrise treks.",
+        "bn": "পাহাড়ের বম জনগোষ্ঠীর কাঠের কটেজে নিরাপদ থাকা ও অতিথিপরায়ণ পরিবেশ।"
       },
-      "seasonality": {
-        "en": "Jhum harvest September–October; weaving year-round",
-        "bn": "জুম ফসল তোলা সেপ্টেম্বর–অক্টোবরে; তাঁত বুনন সারা বছর"
-      },
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["jhum", "backstrap loom", "hill weaving", "জুম চাষ", "কোমর তাঁত"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "bandarban",
+        "bawm wooden cottage hospitality at boga lake",
+        "বগালেক বম পাড়ার আতিথেয়তা"
+      ]
     }
   ],
   "stories": [
     {
-      "slug": "sangu-valley-bohmong-history",
+      "slug": "bandarban-story-1",
       "districtSlug": "bandarban",
       "title": {
-        "en": "The Sangu River & Bohmong Hill Kingdom",
-        "bn": "সাঙ্গু নদী ও বোমাং পার্বত্য ইতিহাসের কথা"
+        "en": "Touching Clouds at Nilgiri",
+        "bn": "নীলগিরির চূড়ায় মেঘ ছোঁয়ার গল্প"
       },
       "summary": {
-        "en": "How the Bohmong Circle chieftaincy and eleven hill communities shaped Bandarban's living heritage.",
-        "bn": "সাঙ্গু উপত্যকায় বোমাং সার্কেল ও এগারোটি নৃগোষ্ঠীর সমন্বিত ইতিহাসের সংক্ষিপ্ত বিবরণ।"
+        "en": "When low clouds drift below your feet at dawn across Sangu valleys.",
+        "bn": "ভোরের প্রথম আলোয় পায়ের নিচে সাদা মেঘের সমুদ্র জমে থাকার দৃশ্য।"
       },
       "body": {
-        "en": "Carved by the winding Sangu River—one of the few rivers originating inside Bangladesh—Bandarban evolved as the seat of the Bohmong Circle chieftaincy since the early 17th century. Its mist-covered ridges remain home to Marma, Mro, Bawm, Khyang, Khumi, and Tripura villages connected by highland trails.",
-        "bn": "দেশের অভ্যন্তরে উৎপন্ন অন্যতম নদী সাঙ্গুর তীরে সপ্তদশ শতক থেকে গড়ে ওঠে ঐতিহাসিক বোমাং সার্কেল। মেঘাচ্ছন্ন এই পাহাড়ি জনপদে মারমা, ম্রো, বম, খিয়াং, খুমি ও ত্রিপুরা জনগোষ্ঠীর শতাব্দীপ্রাচীন সংস্কৃতি আজও অক্ষুণ্ণ রয়েছে।"
+        "en": "At 2,200 feet above the Bay of Bengal, southern sea moisture collides cleanly with Chimbuk mountains every dawn from July through November.",
+        "bn": "বঙ্গোপসাগর থেকে উড়ে আসা মেঘ চিম্বুক-নীলগিরির গায় এসে আটকে তৈরি করে অপার্থিব মেঘের গালিচা।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
-        "bohmong history",
-        "sangu river",
-        "bandarban history",
-        "বোমাং",
-        "বান্দরবানের ইতিহাস"
+        "bandarban",
+        "history",
+        "touching clouds at nilgiri",
+        "নীলগিরির চূড়ায় মেঘ ছোঁয়ার গল্প"
       ]
     },
     {
-      "slug": "bandarban-bohmong-circle-heritage",
+      "slug": "bandarban-story-2",
+      "districtSlug": "bandarban",
       "title": {
-        "en": "Bohmong Circle Chiefs & Eleven Indigenous Communities",
-        "bn": "বোমাং সার্কেল ও ১১টি ক্ষুদ্র নৃগোষ্ঠীর সংস্কৃতি"
+        "en": "Up the Sangu Canyon to Nafakhum",
+        "bn": "সাঙ্গু নদী বেয়ে নাফাখুমের গিরিপথে"
       },
       "summary": {
-        "en": "Centuries of Sangu valley history, Buddhist viharas, and the royal Rajpunyah winter tribute festival.",
-        "bn": "সাঙ্গু উপত্যকার শতবর্ষী ইতিহাস, বৌদ্ধ বিহার ও ঐতিহাসিক রাজপুন্যাহ উৎসব।"
+        "en": "Engine canoes threading emerald boulder rapids past towering cliffs.",
+        "bn": "থানচি থেকে নৌকায় দুর্গম পাথুরে সাঙ্গু চ্যানেল পেরিয়ে নাফাখুম পৌঁছানোর গল্প।"
       },
       "body": {
-        "en": "Anchored along the Sangu River, Bandarban is home to the historic Bohmong Circle chieftainship and eleven hill communities—including Marma, Mro, Bawm, Chak, and Khumi—each preserving distinct languages, textiles, and bamboo-stilt architecture.",
-        "bn": "সাঙ্গু নদীর তীরে অবস্থিত বান্দরবান ঐতিহাসিক বোমাং সার্কেল এবং মারমা, ম্রো, বম, চাক ও খুমি সহ ১১টি ক্ষুদ্র নৃগোষ্ঠীর বৈচিত্র্যময় ভাষা ও সংস্কৃতির আবাসস্থল।"
+        "en": "Carved by emerald monsoon currents through solid sandstone, the Thanchi–Remakri river run remains Bangladesh's wildest overland canoe journey.",
+        "bn": "তিন্দু-রাজাপাথরের বড় বড় শিলাখণ্ড পাশ কাটিয়ে রেমাক্রি পৌঁছানো বাংলাদেশের সবচেয়ে রোমাঞ্চকর জলযাত্রা।"
       },
-      "districtSlug": "bandarban",
-      "updatedAt": "2026-12-26",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "bandarban",
-        "bandarban bohmong circle heritage",
-        "bohmong circle chiefs & eleven indigenous communities",
-        "বোমাং সার্কেল ও ১১টি ক্ষুদ্র নৃগোষ্ঠীর সংস্কৃতি"
+        "history",
+        "up the sangu canyon to nafakhum",
+        "সাঙ্গু নদী বেয়ে নাফাখুমের গিরিপথে"
       ]
     }
   ],
   "events": [
     {
-      "slug": "bandarban-annual-festival",
+      "slug": "bandarban-event-1",
       "districtSlug": "bandarban",
       "name": {
         "en": "Sangrai Water Festival & Rajpunyah",
-        "bn": "সাংগ্রাই জলকেলি ও রাজপুন্যাহ"
+        "bn": "সাংগ্রাই জলকেলি ও রাজপুণ্যাহ"
       },
       "description": {
-        "en": "Marma New Year water blessings in April and the Bohmong Circle royal Rajpunyah gathering.",
-        "bn": "এপ্রিলে মারমা সম্প্রদায়ের সাংগ্রাই জলকেলি উৎসব এবং বোমাং রাজার ঐতিহাসিক রাজপুন্যাহ।"
+        "en": "Mid-April street water blessings across Rajar Math alongside annual Bohmong Circle ceremonial harvest gathering.",
+        "bn": "এপ্রিলে রাজার মাঠে ঐতিহ্যবাহী সাংগ্রাই জলকেলি ও বাৎসরিক রাজপুণ্যাহ মেলা।"
       },
       "months": [4, 12],
-      "banglaCalendarNote": {
-        "en": "Chaitra–Boishakh",
-        "bn": "চৈত্র-বৈশাখ"
-      },
       "location": {
-        "en": "Rajbari Maidan, Bandarban",
-        "bn": "রাজবাড়ি মাঠ, বান্দরবান"
+        "en": "Rajar Math & Ujani Para",
+        "bn": "রাজার মাঠ ও উজানীপাড়া"
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["bandarban", "festival", "mela", "bandarban"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "bandarban",
+        "festival",
+        "sangrai water festival & rajpunyah",
+        "সাংগ্রাই জলকেলি ও রাজপুণ্যাহ"
+      ]
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest-bandarban-1",
+      "districtSlug": "bandarban",
+      "name": {
+        "en": "Tajingdong Restaurant & Bamboo Grill",
+        "bn": "তাজিংডং রেস্তোরাঁ"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Traffic Mor",
+        "bn": "ট্রাফিক মোড়"
+      },
+      "address": {
+        "en": "Main Bazar Road, Traffic Mor, Bandarban",
+        "bn": "ট্রাফিক মোড়, বান্দরবান সদর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Bamboo Chicken, Mundi & Hill Thali",
+          "bn": "ব্যাম্বু চিকেন ও পাহাড়ি থালি"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 280,
+        "max": 600
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["bandarban", "tajingdong restaurant & bamboo grill", "তাজিংডং রেস্তোরাঁ"]
+    },
+    {
+      "id": "rest-bandarban-2",
+      "districtSlug": "bandarban",
+      "name": {
+        "en": "Ruposhi Bangla Restaurant",
+        "bn": "রূপসী বাংলা রেস্তোরাঁ"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Bandarban Bazar",
+        "bn": "বান্দরবান বাজার"
+      },
+      "address": {
+        "en": "Bus Stand–Bazar Main Rd, Bandarban",
+        "bn": "বাসস্ট্যান্ড রোড, বান্দরবান"
+      },
+      "signatureDishes": [
+        {
+          "en": "Duck Curry, Rupchanda & Rice",
+          "bn": "হাঁস ভুনা ও বাংলা খাবার"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 220,
+        "max": 520
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["bandarban", "ruposhi bangla restaurant", "রূপসী বাংলা রেস্তোরাঁ"]
+    },
+    {
+      "id": "rest-bandarban-3",
+      "districtSlug": "bandarban",
+      "name": {
+        "en": "Khabar Ghor (Traffic Mor)",
+        "bn": "খাবার ঘর রেস্টুরেন্ট"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Traffic Mor",
+        "bn": "ট্রাফিক মোড়"
+      },
+      "address": {
+        "en": "Opposite Sonali Bank, Traffic Mor",
+        "bn": "সোনালী ব্যাংকের বিপরীতে, ট্রাফিক মোড়"
+      },
+      "signatureDishes": [
+        {
+          "en": "Early Breakfast Khichuri & Beef Kala Bhuna",
+          "bn": "ভোরের খিচুড়ি ও কালা ভুনা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 180,
+        "max": 420
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["bandarban", "khabar ghor (traffic mor)", "খাবার ঘর রেস্টুরেন্ট"]
+    },
+    {
+      "id": "rest-bandarban-4",
+      "districtSlug": "bandarban",
+      "name": {
+        "en": "Sairu Ridge Restaurant",
+        "bn": "সাইরু হিল রিজোর্ট রেস্টুরেন্ট"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Y Junction, Chimbuk Rd",
+        "bn": "ওয়াই জংশন, চিম্বুক রোড"
+      },
+      "address": {
+        "en": "18 km South on Chimbuk–Nilgiri Rd",
+        "bn": "চিম্বুক–নীলগিরি রোড, ১৮তম কিমি"
+      },
+      "signatureDishes": [
+        {
+          "en": "Mountain-View Fusion & Grilled Fish",
+          "bn": "পাহাড়চূড়ায় গ্রিল ফিশ ও ফিউশন প্ল্যাটার"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 750,
+        "max": 1800
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["bandarban", "sairu ridge restaurant", "সাইরু হিল রিজোর্ট রেস্টুরেন্ট"]
+    },
+    {
+      "id": "rest-bandarban-5",
+      "districtSlug": "bandarban",
+      "name": {
+        "en": "Boga Lake Bawm Community Homestay Kitchen",
+        "bn": "বগালেক বম পাড়া কটেজ রান্নাঘর"
+      },
+      "type": "local-bazaar",
+      "area": {
+        "en": "Boga Lake",
+        "bn": "বগালেক"
+      },
+      "address": {
+        "en": "Siam / Lala Cottage, Boga Lake Para, Ruma",
+        "bn": "বগালেক বম পাড়া, রুমা"
+      },
+      "signatureDishes": [
+        {
+          "en": "Woodfire Jhum Rice, Egg Bhorta & Dal",
+          "bn": "মাটির চুলায় জুম চালের ভাত ও আলু-ডিম ভর্তা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 180,
+        "max": 350
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "bandarban",
+        "boga lake bawm community homestay kitchen",
+        "বগালেক বম পাড়া কটেজ রান্নাঘর"
+      ]
+    }
+  ],
+  "heritages": [
+    {
+      "slug": "bandarban-heritage-1",
+      "districtSlug": "bandarban",
+      "name": {
+        "en": "Marma Royal Circle & Arakanese Pagoda Craft",
+        "bn": "বোমাং রাজত্ব ও আরাকান বৌদ্ধ স্থাপত্য"
+      },
+      "heritageType": "archaeological",
+      "summary": {
+        "en": "Bohmong Raja seat alongside gilded Buddha Dhatu Jadi temple artistry.",
+        "bn": "ঐতিহ্যবাহী বোমাং সার্কেল রাজপরিবার ও স্বর্ণমন্দিরের কারুকার্য।"
+      },
+      "period": {
+        "en": "17th century – Present",
+        "bn": "১৭শ শতক–বর্তমান"
+      },
+      "unescoFlag": false,
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "bandarban",
+        "marma royal circle & arakanese pagoda craft",
+        "বোমাং রাজত্ব ও আরাকান বৌদ্ধ স্থাপত্য"
+      ]
     }
   ]
 }

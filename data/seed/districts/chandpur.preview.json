@@ -8,21 +8,13 @@
     "division": "chattogram",
     "tier": "preview",
     "tagline": {
-      "en": "Three-river confluence (Padma–Meghna–Dakatia) celebrated as Bangladesh's Ilish capital",
-      "bn": "পদ্মা-মেঘনা-ডাকাতিয়ার মোহনা ও ইলিশের বাড়ি খ্যাত নদীবন্দর"
+      "en": "Ilish City of Bangladesh where Padma, Meghna & Dakatia collide in sweeping river sunsets",
+      "bn": "পদ্মা-মেঘনা-ডাকাতিয়ার মোহনা ও ইলিশের রাজধানী চাঁদপুর"
     },
     "knownFor": [
       {
-        "en": "Boro Station Molhead confluence",
-        "bn": "বড় স্টেশন মোলহেড তিন নদীর মোহনা"
-      },
-      {
-        "en": "Fresh Padma-Meghna Ilish (GI)",
-        "bn": "চাঁদপুরের ইলিশ (জিআই)"
-      },
-      {
-        "en": "Rupsha & Lohagarh zamindar sites",
-        "bn": "লোহাগড় মঠ ও ঐতিহ্য"
+        "en": "GI Padma-Meghna Ilish, Boro Station Mohona sunset, Mini Cox's Bazar & Hajiganj Boro Mosque",
+        "bn": "জিআই চাঁদপুরের ইলিশ, বড় স্টেশন মোহনা, মিনি কক্সবাজার ও হাজীগঞ্জ বড় মসজিদ"
       }
     ],
     "distanceFromDhakaKm": 112,
@@ -33,8 +25,8 @@
     "heroMedia": {
       "url": "/images/photos/chandpur-hero.webp",
       "alt": {
-        "en": "Editorial vector vista representing Chandpur district in chattogram division",
-        "bn": "চট্টগ্রাম বিভাগের চাঁদপুর জেলার দৃশ্যপট"
+        "en": "Scenic landmark and cultural heritage of Chandpur District",
+        "bn": "চাঁদপুর জেলার ঐতিহাসিক ও প্রাকৃতিক দৃশ্যপট"
       },
       "credit": "MahbubPathan (Wikimedia Commons)",
       "license": "cc-by-sa",
@@ -42,92 +34,190 @@
       "height": 720,
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%B0%E0%A7%82%E0%A6%AA%E0%A6%B8%E0%A6%BE_%E0%A6%9C%E0%A6%AE%E0%A6%BF%E0%A6%A6%E0%A6%BE%E0%A6%B0_%E0%A6%AC%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF%E0%A6%B0_%E0%A6%AE%E0%A7%82%E0%A6%B2_%E0%A6%AD%E0%A6%AC%E0%A6%A8_%E0%A7%A6%E0%A7%A8.jpg"
     },
-    "bestMonths": [8, 9, 10, 11, 12],
+    "bestMonths": [8, 9, 10, 11, 12, 1, 2],
     "nearbyDistrictSlugs": ["comilla", "lakshmipur", "shariatpur", "munshiganj"],
-    "updatedAt": "2026-12-15",
-    "searchAliases": ["chandpur", "চাঁদপুর", "ilish", "hilsa", "molhead"]
+    "updatedAt": "2026-12-27",
+    "searchAliases": ["chandpur", "চাঁদপুর", "ilish", "hilsa", "molhead"],
+    "introStory": {
+      "en": "Nicknamed the City of Hilsa, Chandpur stands dramatically at the triangular confluence of the Padma, Meghna, and Dakatia rivers — alive with launch whistles, Boro Station grilled ilish stalls, and Hajiganj's historic brick mosque.",
+      "bn": "পদ্মা, মেঘনা ও ডাকাতিয়ার ত্রিবেণী মোহনায় অবস্থিত চাঁদপুর বাংলাদেশের 'ইলিশের বাড়ি'; বড় স্টেশন মোহনার সূর্যাস্ত, লঞ্চ ভ্রমণ ও হাজীগঞ্জ বড় মসজিদ এ জেলার প্রধান আকর্ষণ।"
+    },
+    "climateSummary": {
+      "en": "Strong evening river winds year-round; Jul–Oct peaks for fresh Ilish harvest.",
+      "bn": "বছরজুড়ে নদীর শীতল বাতাস; জুলাই–অক্টোবর টাটকা ইলিশের ভরা মৌসুম।"
+    },
+    "upazilas": [
+      {
+        "en": "Chandpur Sadar",
+        "bn": "Chandpur Sadar"
+      },
+      {
+        "en": "Hajiganj",
+        "bn": "Hajiganj"
+      },
+      {
+        "en": "Matlab Uttar",
+        "bn": "Matlab Uttar"
+      },
+      {
+        "en": "Matlab Dakshin",
+        "bn": "Matlab Dakshin"
+      },
+      {
+        "en": "Faridganj",
+        "bn": "Faridganj"
+      },
+      {
+        "en": "Shahrasti",
+        "bn": "Shahrasti"
+      },
+      {
+        "en": "Haimchar",
+        "bn": "Haimchar"
+      },
+      {
+        "en": "Kachua",
+        "bn": "Kachua"
+      }
+    ],
+    "localTransportGuide": {
+      "en": "Sadarghat launch terminal lands directly at Chandpur Launch Ghat & Boro Station Mohona (walking distance); CNG autos run from Kalibari to Hajiganj Boro Mosque (35 min, BDT 50).",
+      "bn": "ঢাকা থেকে লঞ্চ সরাসরি বড় স্টেশন মোহনার কাছেই ঘাটে ভিড়ে; কালীবাড়ি থেকে হাজীগঞ্জ বড় মসজিদ সিএনজিতে ৩৫ মিনিট (৫০ টাকা)।"
+    },
+    "dailyBudgetBdt": {
+      "budget": {
+        "min": 1050,
+        "max": 1500
+      },
+      "mid": {
+        "min": 2720,
+        "max": 4420
+      },
+      "luxury": {
+        "min": 5525,
+        "max": 10400
+      }
+    },
+    "emergencyContacts": {
+      "touristPolice": "01320-161001",
+      "districtHospital": "Chandpur 250 Bed General Hospital (0841-63233)",
+      "fireService": "16163 / 999"
+    },
+    "foreignVisitorInfo": {
+      "permitRequired": false,
+      "atmAndCashNote": {
+        "en": "ATMs operate in Chandpur Sadar; carry BDT cash for local rickshaws, boats, and village eateries.",
+        "bn": "চাঁদপুর সদরে এটিএম সুবিধা রয়েছে; স্থানীয় রিকশা, নৌকা ও বাজারের জন্য নগদ টাকা রাখুন।"
+      },
+      "networkCoverage": {
+        "en": "Reliable 4G mobile coverage across Chandpur Sadar and main tourist highways.",
+        "bn": "চাঁদপুর সদর ও প্রধান সড়কে ভালো ৪জি নেটওয়ার্ক পাওয়া যায়।"
+      },
+      "etiquetteAndSafety": {
+        "en": "Taking a daylight BIWTA ferry/launch from Sadarghat to Chandpur (3–3.5 hrs) is one of Bangladesh's top river journeys for international travelers.",
+        "bn": "ঢাকা সদরঘাট থেকে দিনের বেলার বিলাসবহুল লঞ্চে পদ্মা-মেঘনা পাড়ি দিয়ে চাঁদপুর যাওয়া অত্যন্ত রোমাঞ্চকর।"
+      },
+      "touristPoliceContact": "01320-161001"
+    },
+    "directoryTags": ["river-cruise", "food", "nature", "heritage", "day-trip"]
   },
   "places": [
     {
-      "slug": "boro-station-mohana",
+      "slug": "boro-station-mohona",
       "districtSlug": "chandpur",
       "name": {
-        "en": "Boro Station Mohana (Three-River Confluence)",
-        "bn": "বড় স্টেশন মোলহেড (তিন নদীর মোহনা)"
+        "en": "Boro Station Mohona (Triveni Confluence)",
+        "bn": "বড় স্টেশন মোলহেড (ত্রিমোহনা)"
       },
       "category": "nature",
       "coordinates": {
-        "lat": 23.2333,
-        "lng": 90.6713
+        "lat": 23.2292,
+        "lng": 90.6352
+      },
+      "upazila": {
+        "en": "Chandpur Sadar",
+        "bn": "Chandpur Sadar"
+      },
+      "howToReachFromSadar": {
+        "en": "5 min auto from Launch Ghat or Kalibari Mor; steps from Boro Station railway spur.",
+        "bn": "লঞ্চ ঘাট বা কালীবাড়ি মোড় থেকে রিকশায় ৫ মিনিট; বড় স্টেশন রেললাইনের শেষ প্রান্তে।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 120
       },
       "story": {
-        "en": "Where the mighty Padma, Meghna, and Dakatia rivers collide into a dramatic churning horizon famous for golden sunsets and hilsa trawlers.",
-        "bn": "পদ্মা, মেঘনা ও ডাকাতিয়া নদীর বিশাল মিলনস্থল, যেখানে ইলিশ ধরা নৌকা ও মনোমুগ্ধকর সূর্যাস্ত দেখা যায়।"
+        "en": "Protective stone-block cape marking the dramatic collision of Padma, Meghna, and Dakatia rivers beside the 1971 Raktadhara Memorial.",
+        "bn": "পদ্মা, মেঘনা ও ডাকাতিয়া নদীর উত্তাল সঙ্গমস্থল; রক্তধারা মুক্তিযুদ্ধ স্মৃতিসৌধ ও সূর্যাস্তের জন্য বিখ্যাত।"
       },
       "openingHours": {
-        "en": "Open 24h",
-        "bn": "২৪ ঘণ্টা খোলা"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
-      "entryFeeBdt": {
-        "min": 0,
-        "max": 0
-      },
-      "bestMonths": [8, 9, 10, 11, 12],
+      "bestMonths": [8, 9, 10, 11, 12, 1, 2],
       "unescoFlag": false,
       "media": [
         {
-          "url": "/images/photos/mini-coxs-bazar-chandpur.webp",
+          "url": "/images/photos/boro-station-chandpur.webp",
           "alt": {
-            "en": "Confluence of Padma and Meghna rivers at Chandpur",
-            "bn": "চাঁদপুরের বড় স্টেশন তিন নদীর মোহনা"
+            "en": "Boro Station Mohona (Triveni Confluence)",
+            "bn": "বড় স্টেশন মোলহেড (ত্রিমোহনা)"
           },
-          "credit": "Nurunnaby Chowdhury (Hasive) (Wikimedia Commons)",
+          "credit": "Humayra Binte Asheque (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fishing_boat_at_Meghna_river_(2).jpg",
-          "width": 1280,
-          "height": 720
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Horizon..._where_sky_and_water_meets.jpg",
+          "width": 1200,
+          "height": 674
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "chandpur",
-        "boro station mohana",
-        "boro station mohana (three-river confluence)",
-        "বড় স্টেশন মোলহেড (তিন নদীর মোহনা)"
+        "boro station mohona",
+        "boro station mohona (triveni confluence)",
+        "বড় স্টেশন মোলহেড (ত্রিমোহনা)"
       ]
     },
     {
       "slug": "mini-coxs-bazar-chandpur",
       "districtSlug": "chandpur",
       "name": {
-        "en": "Chandpur River Char (Mini Cox's Bazar)",
-        "bn": "চাঁদপুর রক্তকরবী / মিনি কক্সবাজার চর"
+        "en": "Mini Cox's Bazar (Rajrajeshwar Char)",
+        "bn": "মিনি কক্সবাজার (রাজরাজেশ্বর চর)"
       },
-      "category": "nature",
+      "category": "island",
       "coordinates": {
-        "lat": 23.2483,
-        "lng": 90.6863
+        "lat": 23.2085,
+        "lng": 90.6012
+      },
+      "upazila": {
+        "en": "Chandpur Sadar (River Char)",
+        "bn": "Chandpur Sadar (River Char)"
+      },
+      "howToReachFromSadar": {
+        "en": "Engine trawler from Boro Station Ghat takes 20–25 min across the Meghna confluence (BDT 800–1200 roundtrip boat).",
+        "bn": "বড় স্টেশন ঘাট থেকে ইঞ্জিন ট্রলারে মেঘনা পেরিয়ে ২০–২৫ মিনিট (রিজার্ভ ট্রলার ৮০০–১২০০ টাকা)।"
+      },
+      "recommendedDurationMin": {
+        "min": 90,
+        "max": 150
       },
       "story": {
-        "en": "A sweeping sandy river island opposite Boro Station reached in 15 minutes by country boat across the Meghna.",
-        "bn": "বড় স্টেশনের বিপরীতে মেঘনা নদীর বুকে জেগে ওঠা বিস্তীর্ণ বালুচর, যেখানে ট্রলারে ১৫ মিনিটে যাওয়া যায়।"
+        "en": "Emerging white sandy river island opposite Boro Station offering swimming in crystal winter currents and sweeping panorama of passing launches.",
+        "bn": "মোহনার ওপারে জেগে ওঠা বিস্তীর্ণ বালুচর, যেখানে শীতকালে নির্মল পানি ও সমুদ্রসৈকতের মতো আবহ উপভোগ করা যায়।"
       },
       "openingHours": {
-        "en": "Daylight hours",
-        "bn": "দিনের বেলা ভ্রমণযোগ্য"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
-      "entryFeeBdt": {
-        "min": 0,
-        "max": 0
-      },
-      "bestMonths": [8, 9, 10, 11, 12],
+      "bestMonths": [8, 9, 10, 11, 12, 1, 2],
       "unescoFlag": false,
       "media": [
         {
           "url": "/images/photos/mini-coxs-bazar-chandpur.webp",
           "alt": {
-            "en": "Sandy river char island at Chandpur",
-            "bn": "চাঁদপুরের মেঘনা চরের বালুচর"
+            "en": "Mini Cox's Bazar (Rajrajeshwar Char)",
+            "bn": "মিনি কক্সবাজার (রাজরাজেশ্বর চর)"
           },
           "credit": "Nurunnaby Chowdhury (Hasive) (Wikimedia Commons)",
           "license": "cc-by-sa",
@@ -136,107 +226,333 @@
           "height": 720
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "chandpur",
         "mini coxs bazar chandpur",
-        "chandpur river char (mini cox's bazar)",
-        "চাঁদপুর রক্তকরবী / মিনি কক্সবাজার চর"
+        "mini cox's bazar (rajrajeshwar char)",
+        "মিনি কক্সবাজার (রাজরাজেশ্বর চর)"
+      ]
+    },
+    {
+      "slug": "hajiganj-boro-mosque",
+      "districtSlug": "chandpur",
+      "name": {
+        "en": "Hajiganj Historic Boro Mosque",
+        "bn": "হাজীগঞ্জ ঐতিহাসিক বড় মসজিদ"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 23.2494,
+        "lng": 90.8482
+      },
+      "upazila": {
+        "en": "Hajiganj",
+        "bn": "Hajiganj"
+      },
+      "howToReachFromSadar": {
+        "en": "Local bus or CNG from Chandpur Bus Stand east along Comilla highway (35 min, BDT 50).",
+        "bn": "চাঁদপুর বাসস্ট্যান্ড থেকে কুমিল্লা মহাসড়কে সিএনজিতে ৩৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 45,
+        "max": 75
+      },
+      "story": {
+        "en": "Founded in 1931 by Ahmad Ali Patwari, featuring one of Bangladesh's tallest minarets (122 ft) overlooking the Dakatia River.",
+        "bn": "১৯৩১ সালে আহমাদ আলী পাটোয়ারী নির্মিত ১২২ ফুট উঁচু মিনারসমৃদ্ধ ঐতিহাসিক মসজিদ।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [8, 9, 10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/hajiganj-boro-mosque.webp",
+          "alt": {
+            "en": "Hajiganj Historic Boro Mosque",
+            "bn": "হাজীগঞ্জ ঐতিহাসিক বড় মসজিদ"
+          },
+          "credit": "DelwarHossain (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hajigonj_big_mosque.jpg",
+          "width": 1200,
+          "height": 734
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "chandpur",
+        "hajiganj boro mosque",
+        "hajiganj historic boro mosque",
+        "হাজীগঞ্জ ঐতিহাসিক বড় মসজিদ"
+      ]
+    },
+    {
+      "slug": "rupasha-zamindar-bari",
+      "districtSlug": "chandpur",
+      "name": {
+        "en": "Rupasha Zamindar Bari",
+        "bn": "রূপসা জমিদার বাড়ি"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 23.2045,
+        "lng": 90.7932
+      },
+      "upazila": {
+        "en": "Faridganj",
+        "bn": "Faridganj"
+      },
+      "howToReachFromSadar": {
+        "en": "CNG from Chadpur Stand via Faridganj Bazar to Rupasha (45 min, BDT 70).",
+        "bn": "চাঁদপুর থেকে ফরিদগঞ্জ বাজার হয়ে রূপসা গ্রামে সিএনজিতে ৪৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 50,
+        "max": 90
+      },
+      "story": {
+        "en": "Centuries-old benevolent zamindari estate noted for ornate archways, old mosques, and zero peasant oppression during the British era.",
+        "bn": "ব্রিটিশ আমলের জনহিতৈষী রূপসা জমিদার বংশের কারুকার্যময় প্রাসাদ ও প্রাচীন মসজিদ।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [8, 9, 10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/chandpur-hero.webp",
+          "alt": {
+            "en": "Rupasha Zamindar Bari",
+            "bn": "রূপসা জমিদার বাড়ি"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "chandpur",
+        "rupasha zamindar bari",
+        "rupasha zamindar bari",
+        "রূপসা জমিদার বাড়ি"
+      ]
+    },
+    {
+      "slug": "lohagorh-math",
+      "districtSlug": "chandpur",
+      "name": {
+        "en": "Lohagorh Math (Ancient Brick Spire)",
+        "bn": "লোহাগড় মঠ"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 23.2175,
+        "lng": 90.7421
+      },
+      "upazila": {
+        "en": "Faridganj",
+        "bn": "Faridganj"
+      },
+      "howToReachFromSadar": {
+        "en": "CNG via Faridganj–Chandpur road to Lohagorh Dakatia bend (30 min).",
+        "bn": "ফরিদগঞ্জ সড়ক ধরে ডাকাতিয়া নদীর বাঁকে অবস্থিত লোহাগড় গ্রাম (৩০ মিনিট)।"
+      },
+      "recommendedDurationMin": {
+        "min": 40,
+        "max": 60
+      },
+      "story": {
+        "en": "18th-century soaring octagonal brick temple spire rising above paddy palms along the Dakatia River.",
+        "bn": "ডাকাতিয়া নদীর তীরে প্রায় ৫০০ বছরের ঐতিহ্যবাহী সুউচ্চ ইটের মঠ ও লোকগাথা।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [8, 9, 10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/mini-coxs-bazar-chandpur.webp",
+          "alt": {
+            "en": "Lohagorh Math (Ancient Brick Spire)",
+            "bn": "লোহাগড় মঠ"
+          },
+          "credit": "Nurunnaby Chowdhury (Hasive) (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fishing_boat_at_Meghna_river_(2).jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "chandpur",
+        "lohagorh math",
+        "lohagorh math (ancient brick spire)",
+        "লোহাগড় মঠ"
       ]
     }
   ],
   "foods": [
     {
-      "slug": "chandpur-padma-ilish-fry",
+      "slug": "chandpur-padma-ilish",
       "districtSlug": "chandpur",
       "name": {
-        "en": "Chandpur Padma-Meghna Shorshe Ilish & Fry",
-        "bn": "চাঁদপুরের পদ্মা-মেঘনার সরষে ইলিশ ও ভাজা"
+        "en": "Chandpur GI Meghna Ilish Fry & Shorshe Ilish",
+        "bn": "চাঁদপুরের জিআই ইলিশ ভাজা ও সরষে ইলিশ"
       },
       "description": {
-        "en": "Bangladesh's prized silver Hilsa cooked fresh off the boat at Boro Station with golden mustard oil, chili, and hot steamed rice.",
-        "bn": "তিন নদীর মোহনা থেকে ধরা তাজা রুপালি ইলিশ ভাজা, সরষে ইলিশ ও গরম ভাত।"
+        "en": "Silver hilsa caught right at the Padma-Meghna confluence — prized nationwide for unmatched marbling and rich oil.",
+        "bn": "পদ্মা-মেঘনার মোহনার রুপালি ইলিশ ভাজা, সরষে ইলিশ ও ডিম-তেল ভাত।"
       },
       "priceRangeBdt": {
-        "min": 350,
-        "max": 750
+        "min": 450,
+        "max": 1400
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Boro Station Ghat Fish Hotels",
-            "bn": "বড় স্টেশন মাছের আড়ত সংলগ্ন হোটেল"
+            "en": "Boro Station Fish Ghat Restaurants",
+            "bn": "বড় স্টেশন মাছঘাট"
           },
           "area": {
-            "en": "Boro Station Mohana, Chandpur",
-            "bn": "বড় স্টেশন মোহনা, চাঁদপুর"
+            "en": "Mohona",
+            "bn": "মোহনা"
+          }
+        },
+        {
+          "name": {
+            "en": "Hotel Taj Mahal",
+            "bn": "হোটেল তাজমহল"
+          },
+          "area": {
+            "en": "Kalibari",
+            "bn": "কালীবাড়ি"
           }
         }
       ],
       "media": {
         "url": "/images/photos/bangladesh-hilsa-ilish.webp",
         "alt": {
-          "en": "Fresh silver Padma Hilsa fish in Chandpur",
-          "bn": "চাঁদপুরের রুপালি পদ্মা-মেঘনার ইলিশ"
+          "en": "Chandpur GI Meghna Ilish Fry & Shorshe Ilish",
+          "bn": "চাঁদপুরের জিআই ইলিশ ভাজা ও সরষে ইলিশ"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "chandpur",
-        "chandpur padma ilish fry",
-        "chandpur padma-meghna shorshe ilish & fry",
-        "চাঁদপুরের পদ্মা-মেঘনার সরষে ইলিশ ও ভাজা"
+        "chandpur padma ilish",
+        "chandpur gi meghna ilish fry & shorshe ilish",
+        "চাঁদপুরের জিআই ইলিশ ভাজা ও সরষে ইলিশ"
       ]
     },
     {
-      "slug": "chandpur-signature-specialty",
+      "slug": "one-minute-icecream",
       "districtSlug": "chandpur",
       "name": {
-        "en": "Mezban Beef & Kala Bhuna Platter",
-        "bn": "চট্টগ্রামের মেজবানি মাংস ও কালা ভুনা"
+        "en": "Aolad's Famous One-Minute Ice Cream",
+        "bn": "আওলাদের বিখ্যাত ওয়ান-মিনিট আইসক্রিম"
       },
       "description": {
-        "en": "Rich, slow-spiced beef bhuna simmered in traditional coastal spice blends with plain rice.",
-        "bn": "ঐতিহ্যবাহী মসলায় দীর্ঘক্ষণ কষানো ঘন কালচে মাংস ভুনা ও সাদা ভাত।"
+        "en": "Hand-churned pure milk block ice cream served since the 1960s near Chandpur launch & rail quarters.",
+        "bn": "খাঁটি দুধের তৈরি ঐতিহ্যবাহী ব্লক আইসক্রিম; অর্ডারের এক মিনিটেই পরিবেশন।"
       },
       "priceRangeBdt": {
-        "min": 220,
-        "max": 520
+        "min": 40,
+        "max": 80
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Chandpur Central Bazaar & Heritage Hotels",
-            "bn": "চাঁদপুর কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+            "en": "One-Minute Ice Cream (Aolad)",
+            "bn": "ওয়ান মিনিট আইসক্রিম"
           },
           "area": {
-            "en": "Chandpur Sadar",
-            "bn": "চাঁদপুর সদর"
+            "en": "Station Road",
+            "bn": "স্টেশন রোড"
           }
         }
       ],
       "media": {
-        "url": "/images/photos/khulna-chui-jhal-beef.webp",
+        "url": "/images/photos/chandpur-hero.webp",
         "alt": {
-          "en": "Mezban Beef & Kala Bhuna Platter",
-          "bn": "চট্টগ্রামের মেজবানি মাংস ও কালা ভুনা"
+          "en": "Aolad's Famous One-Minute Ice Cream",
+          "bn": "আওলাদের বিখ্যাত ওয়ান-মিনিট আইসক্রিম"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-26",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "chandpur",
-        "mezban beef & kala bhuna platter",
-        "চট্টগ্রামের মেজবানি মাংস ও কালা ভুনা"
+        "one minute icecream",
+        "aolad's famous one-minute ice cream",
+        "আওলাদের বিখ্যাত ওয়ান-মিনিট আইসক্রিম"
+      ]
+    },
+    {
+      "slug": "matlab-buffalo-curd",
+      "districtSlug": "chandpur",
+      "name": {
+        "en": "Matlab Buffalo Curd & Matka Tea",
+        "bn": "মতলবের মহিষের দই ও মালাই চা"
+      },
+      "description": {
+        "en": "Thick charland buffalo yogurt enjoyed alongside crispy river-shrimp fries along Mohona Promenade.",
+        "bn": "চরাঞ্চলের খাঁটি মহিষের দুধের ঘন দই ও মোহনা পাড়ের মালাই চা।"
+      },
+      "priceRangeBdt": {
+        "min": 80,
+        "max": 200
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Mohona Riverfront Stalls",
+            "bn": "মোহনা পাড়ের দোকান"
+          },
+          "area": {
+            "en": "Mohona",
+            "bn": "মোহনা"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/bogurar-doi-gi.webp",
+        "alt": {
+          "en": "Matlab Buffalo Curd & Matka Tea",
+          "bn": "মতলবের মহিষের দই ও মালাই চা"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "chandpur",
+        "matlab buffalo curd",
+        "matlab buffalo curd & matka tea",
+        "মতলবের মহিষের দই ও মালাই চা"
       ]
     }
   ],
@@ -283,238 +599,569 @@
   ],
   "routes": [
     {
-      "id": "dhaka-chandpur-launch",
+      "id": "dhaka-chandpur-launch-1",
       "districtSlug": "chandpur",
       "origin": "dhaka",
       "summaryMode": "launch",
       "easiestBadge": true,
-      "totalDistanceKm": 112,
+      "totalDistanceKm": 92,
       "totalDurationMin": {
-        "min": 166,
-        "max": 224
+        "min": 200,
+        "max": 230
       },
       "totalFareBdt": {
         "min": 150,
-        "max": 1200
+        "max": 2000
       },
-      "tips": {
-        "en": "22-day annual Hilsa breeding ban usually falls in October.",
-        "bn": "প্রতি বছর অক্টোবরে ২২ দিনের ইলিশ প্রজনন নিষেধাজ্ঞা থাকে।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Deck Passenger",
+            "bn": "ডেক শ্রেণি"
+          },
+          "fareBdt": {
+            "min": 150,
+            "max": 150
+          }
+        },
+        {
+          "className": {
+            "en": "AC Business / Single Cabin",
+            "bn": "এসি বিজনেস চেয়ার / সিঙ্গেল কেবিন"
+          },
+          "fareBdt": {
+            "min": 600,
+            "max": 600
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "06:30–23:30 almost hourly from Sadarghat (Dhaka) to Chandpur Launch Ghat",
+        "bn": "ভোর ৬:৩০–রাত ১১:৩০ (সদরঘাট থেকে প্রতি ঘণ্টায় চাঁদপুরগামী লঞ্চ)"
       },
+      "localLastMile": {
+        "en": "Chandpur Launch Ghat lands steps from Boro Station Ilish Market & Mohona",
+        "bn": "লঞ্চ ঘাট থেকে বড় স্টেশন ও ইলিশ মাছঘাট হাঁটাপথ"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "launch",
           "fromHub": {
-            "en": "Sadarghat Launch Terminal, Dhaka",
-            "bn": "সদরঘাট লঞ্চ টার্মিনাল, ঢাকা"
+            "en": "Dhaka Sadarghat",
+            "bn": "ঢাকা সদরঘাট"
           },
           "toHub": {
-            "en": "Chandpur Sites",
-            "bn": "চাঁদপুর দর্শনীয় স্থান"
+            "en": "Chandpur Launch Ghat",
+            "bn": "চাঁদপুর লঞ্চ ঘাট"
           },
-          "operators": [],
+          "operators": ["MV Bogdadia", "MV Sonar Tori", "MV Imam Hasan", "MV Eagle"],
           "durationMin": {
-            "min": 166,
-            "max": 224
+            "min": 200,
+            "max": 230
           },
           "fareBdt": {
             "min": 150,
-            "max": 1200
-          },
-          "note": {
-            "en": "Take a fast daytime launch (Sonar Tori, Bogdadia, or Raf-Raf) from Sadarghat directly to Chandpur Ghat (~3.25 hrs).",
-            "bn": "সদরঘাট থেকে দিনের বেলার সোনার তরী বা বোগদাদিয়া লঞ্চে মাত্র সোয়া ৩ ঘণ্টায় চাঁদপুর ঘাটে নামুন।"
+            "max": 2000
           }
         }
       ],
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["chandpur", "dhaka", "launch", "dhaka to chandpur"]
     },
     {
-      "id": "dhaka-chandpur-bus-alt",
+      "id": "dhaka-chandpur-bus-2",
       "districtSlug": "chandpur",
       "origin": "dhaka",
       "summaryMode": "bus",
       "easiestBadge": false,
-      "totalDistanceKm": 112,
+      "totalDistanceKm": 118,
       "totalDurationMin": {
-        "min": 134,
-        "max": 179
+        "min": 210,
+        "max": 241
       },
       "totalFareBdt": {
-        "min": 246,
-        "max": 470
+        "min": 300,
+        "max": 420
       },
-      "tips": {
-        "en": "Frequent AC and non-AC coaches depart Gabtoli, Mohakhali, or Sayedabad for Chandpur throughout the day.",
-        "bn": "ঢাকার গাবতলী, মহাখালী বা সায়েদাবাদ থেকে সারা দিন চাঁদপুর-গামী এসি ও নন-এসি বাস পাওয়া যায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Direct AC / Chair Coach",
+            "bn": "সরাসরি চেয়ার/এসি কোচ"
+          },
+          "fareBdt": {
+            "min": 350,
+            "max": 350
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "06:00–22:00 every 30 min from Sayedabad via Daudkandi / Matlab",
+        "bn": "ভোর ৬:০০–রাত ১০:০০ (সায়দাবাদ থেকে দাউদকান্দি-মতলব হয়ে)"
       },
+      "localLastMile": {
+        "en": "Drop at Bashundhara / Wapda Stand -> CNG 10 min to Mohona",
+        "bn": "বাসস্ট্যান্ড থেকে সিএনজিতে ১০ মিনিটে বড় স্টেশন"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "bus",
           "fromHub": {
-            "en": "Gabtoli / Sayedabad / Mohakhali Terminal, Dhaka",
-            "bn": "গাবতলী / সায়েদাবাদ / মহাখালী টার্মিনাল, ঢাকা"
+            "en": "Dhaka (Sayedabad)",
+            "bn": "ঢাকা (সায়দাবাদ)"
           },
           "toHub": {
             "en": "Chandpur Bus Stand",
-            "bn": "চাঁদপুর বাস স্ট্যান্ড"
+            "bn": "চাঁদপুর বাসস্ট্যান্ড"
           },
-          "operators": [],
+          "operators": ["Padma Express", "Bogdadia Bus", "Jannat Paribahan"],
           "durationMin": {
-            "min": 134,
-            "max": 179
+            "min": 210,
+            "max": 241
           },
           "fareBdt": {
-            "min": 246,
-            "max": 470
-          },
-          "note": {
-            "en": "Direct highway coach option with flexible departure times.",
-            "bn": "সরাসরি মহাসড়ক বাস রুট; সুবিধাজনক সময়ে ছাড়ে।"
+            "min": 300,
+            "max": 420
           }
         }
       ],
-      "lastVerified": "2026-12-26",
-      "updatedAt": "2026-12-26",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["chandpur", "dhaka", "bus", "dhaka to chandpur"]
     }
   ],
   "stays": [
     {
-      "id": "stay-chandpur-grand-hilsha",
+      "id": "stay-chandpur-1",
+      "districtSlug": "chandpur",
       "name": {
-        "en": "Hotel Grand Hilsha / Tajmahal",
-        "bn": "হোটেল গ্র্যান্ড হিলশা / তাজমহল"
+        "en": "Hotel Grand Hilsha",
+        "bn": "হোটেল গ্র্যান্ড ইলিশ"
       },
       "tier": "mid",
       "area": {
-        "en": "Kalibari & Station Road, Chandpur",
-        "bn": "কালীবাড়ি ও স্টেশন রোড, চাঁদপুর"
+        "en": "Kalibari",
+        "bn": "কালীবাড়ি"
       },
+      "address": {
+        "en": "Station Road, Near Shapath Chattar, Chandpur",
+        "bn": "স্টেশন রোড, শপথ চত্বরের কাছে"
+      },
+      "amenities": ["ac", "wifi", "restaurant"],
       "priceBandBdt": {
-        "min": 1500,
-        "max": 4500
+        "min": 2500,
+        "max": 5200
       },
-      "districtSlug": "chandpur",
       "isSponsored": false,
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["chandpur", "hotel grand hilsha / tajmahal"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["chandpur", "hotel grand hilsha", "হোটেল গ্র্যান্ড ইলিশ"]
+    },
+    {
+      "id": "stay-chandpur-2",
+      "districtSlug": "chandpur",
+      "name": {
+        "en": "Hotel Taj Mahal Residential",
+        "bn": "হোটেল তাজমহল আবাসিক"
+      },
+      "tier": "budget",
+      "area": {
+        "en": "Station Road",
+        "bn": "স্টেশন রোড"
+      },
+      "address": {
+        "en": "Kalibari Station Road, Chandpur",
+        "bn": "কালীবাড়ি স্টেশন রোড, চাঁদপুর"
+      },
+      "amenities": ["ac", "wifi"],
+      "priceBandBdt": {
+        "min": 1100,
+        "max": 2400
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["chandpur", "hotel taj mahal residential", "হোটেল তাজমহল আবাসিক"]
+    },
+    {
+      "id": "stay-chandpur-3",
+      "districtSlug": "chandpur",
+      "name": {
+        "en": "Hotel Akash & Launch Ghat Inns",
+        "bn": "হোটেল আকাশ আবাসিক"
+      },
+      "tier": "budget",
+      "area": {
+        "en": "Launch Ghat",
+        "bn": "লঞ্চ ঘাট"
+      },
+      "address": {
+        "en": "Launch Terminal Road, Chandpur",
+        "bn": "লঞ্চ টার্মিনাল রোড, চাঁদপুর"
+      },
+      "amenities": ["wifi", "fan/ac"],
+      "priceBandBdt": {
+        "min": 850,
+        "max": 1900
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["chandpur", "hotel akash & launch ghat inns", "হোটেল আকাশ আবাসিক"]
     }
   ],
   "traditions": [
     {
-      "slug": "chandpur-living-tradition",
+      "slug": "chandpur-tradition-1",
       "districtSlug": "chandpur",
       "name": {
-        "en": "City of Hilsa Fishermen & Boatmen",
-        "bn": "ইলিশের শহর ও জেলেদের নদী-সংস্কৃতি"
+        "en": "Boro Station Ilish Wholesale & Boat Crafts",
+        "bn": "বড় স্টেশন ইলিশ আড়ত ও বেদে-জেলে সংস্কৃতি"
       },
       "description": {
-        "en": "Known nationwide as the 'City of Hilsa', Chandpur's Boro Station fish market hums from dawn as wooden trawlers offload silver catches.",
-        "bn": "‘ইলিশের বাড়ি চাঁদপুর’ নামে খ্যাত এই জেলার বড় স্টেশন মাছের ঘাটে ভোর থেকেই রুপালি ইলিশের বেচাকেনা চলে।"
+        "en": "Dawn auctions where crimson-and-silver hilsa baskets unload directly off Padma-Meghna chandi boats.",
+        "bn": "ভোরে পদ্মা-মেঘনার জেলেদের নৌকা থেকে নামা ইলিশের জমজমাট ডাক ও বেচাকেনা।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "chandpur",
-        "city of hilsa fishermen & boatmen",
-        "ইলিশের শহর ও জেলেদের নদী-সংস্কৃতি"
+        "boro station ilish wholesale & boat crafts",
+        "বড় স্টেশন ইলিশ আড়ত ও বেদে-জেলে সংস্কৃতি"
+      ]
+    },
+    {
+      "slug": "chandpur-tradition-2",
+      "districtSlug": "chandpur",
+      "name": {
+        "en": "Sadarghat–Chandpur River Steamship Legacy",
+        "bn": "ঐতিহ্যবাহী নদী স্টিমার ও লঞ্চ ঐতিহ্য"
+      },
+      "description": {
+        "en": "A century of paddle steamers and double-decker launches anchoring Chandpur as Bengal's eastern water gateway.",
+        "bn": "শতবর্ষী স্টিমার ঘাট ও নদীপথ যোগাযোগে চাঁদপুর ছিল পূর্ব বাংলার প্রধান নদীবন্দর।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "chandpur",
+        "sadarghat–chandpur river steamship legacy",
+        "ঐতিহ্যবাহী নদী স্টিমার ও লঞ্চ ঐতিহ্য"
       ]
     }
   ],
   "stories": [
     {
-      "slug": "chandpur-short-history",
+      "slug": "chandpur-story-1",
       "districtSlug": "chandpur",
       "title": {
-        "en": "Railway Terminus at the Meghna Confluence",
-        "bn": "মেঘনা মোহনায় আসাম-বেঙ্গল রেল ও স্টিমার ঘাটের ইতিহাস"
+        "en": "Why Chandpur Ilish Tastes Different",
+        "bn": "চাঁদপুরের ইলিশের অনন্য স্বাদের রহস্য"
       },
       "summary": {
-        "en": "How British-era steamboats and rail lines made Chandpur Bengal's historic eastern river junction.",
-        "bn": "ব্রিটিশ আমলের স্টিমার ও রেল সংযোগ কীভাবে চাঁদপুরকে পূর্ব বাংলার অন্যতম নদীবন্দরে পরিণত করেছিল।"
+        "en": "Freshwater algae at the triple-river confluence fuels rich omega oils.",
+        "bn": "পদ্মা-মেঘনা-ডাকাতিয়ার মিঠা পানির প্ল্যাঙ্কটনে গড়ে ওঠে চাঁদপুরের ইলিশের অতুলনীয় স্বাদ।"
       },
       "body": {
-        "en": "Built in 1895 as the Assam-Bengal Railway riverhead connecting Goalundo steamers to Chattogram and Sylhet trains, Boro Station shaped Chandpur into a bustling riverine town and Bangladesh's capital of Hilsa.",
-        "bn": "১৮৯৫ সালে আসাম-বেঙ্গল রেলওয়ের স্টিমার ঘাট হিসেবে গড়ে ওঠা বড় স্টেশন চাঁদপুরকে পূর্ব বাংলার অন্যতম গুরুত্বপূর্ণ নদী-বাণিজ্য ও ইলিশ কেন্দ্রে রূপান্তরিত করে।"
+        "en": "Hilsa migrating inland from the Bay of Bengal reach peak fat marbling right as they meet the turbulent freshwater eddy off Boro Station.",
+        "bn": "বঙ্গোপসাগর থেকে উজানে আসা ইলিশ পদ্মা-মেঘনার মিঠাপানিতে প্রবেশ করে সবচেয়ে সুস্বাদু চর্বি সঞ্চয় করে।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "chandpur",
-        "chandpur history",
-        "railway terminus at the meghna confluence",
-        "মেঘনা মোহনায় আসাম-বেঙ্গল রেল ও স্টিমার ঘাটের ইতিহাস"
+        "history",
+        "why chandpur ilish tastes different",
+        "চাঁদপুরের ইলিশের অনন্য স্বাদের রহস্য"
+      ]
+    },
+    {
+      "slug": "chandpur-story-2",
+      "districtSlug": "chandpur",
+      "title": {
+        "en": "One-Minute Ice Cream Since the 1960s",
+        "bn": "ষাটের দশকের ওয়ান-মিনিট আইসক্রিম গল্প"
+      },
+      "summary": {
+        "en": "No launch trip ends without Aolad's hand-churned milk bar near Station Road.",
+        "bn": "চাঁদপুর ভ্রমণ অসম্পূর্ণ থাকে স্টেশন রোডের বিখ্যাত ওয়ান-মিনিট আইসক্রিম ছাড়া।"
+      },
+      "body": {
+        "en": "Prepared fresh in brine-chilled metal cylinders and sliced to order in under a minute, this railway-quarter parlor became an icon for river travelers.",
+        "bn": "কোনো প্রিজারভেটিভ ছাড়া খাঁটি দুধে তৈরি ও বরফ-লবণের পাত্রে জমা আইসক্রিমটি আজও সমান জনপ্রিয়।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "chandpur",
+        "history",
+        "one-minute ice cream since the 1960s",
+        "ষাটের দশকের ওয়ান-মিনিট আইসক্রিম গল্প"
       ]
     }
   ],
   "events": [
     {
-      "slug": "chandpur-annual-festival",
+      "slug": "chandpur-event-1",
       "districtSlug": "chandpur",
       "name": {
-        "en": "Chandpur Baishakhi & Winter Folk Fair",
-        "bn": "চাঁদপুর বৈশাখী ও শীতকালীন লোকমেলা"
+        "en": "Chandpur Ilish Utsab",
+        "bn": "চাঁদপুর ইলিশ উৎসব"
       },
       "description": {
-        "en": "Seasonal cultural fair in Chandpur featuring local artisans, pitha stalls, folk music, and riverside gatherings.",
-        "bn": "চাঁদপুর জেলার ঐতিহ্যবাহী হস্তশিল্প, পিঠা উৎসব ও লোকসংগীতের বার্ষিক মেলা।"
+        "en": "Peak-season hilsa culinary festival, river safety exhibition, and cultural stage at Boro Station Mohona.",
+        "bn": "ভরা মৌসুমে বড় স্টেশন মোলহেডে ইলিশ রন্ধন প্রদর্শনী ও সাংস্কৃতিক উৎসব।"
       },
-      "months": [4, 11, 12],
-      "banglaCalendarNote": {
-        "en": "1st Boishakh & Agrahayan",
-        "bn": "১লা বৈশাখ ও অগ্রহায়ণ"
-      },
+      "months": [9, 10],
       "location": {
-        "en": "Chandpur Sadar Town",
-        "bn": "চাঁদপুর সদর"
+        "en": "Boro Station Mohona",
+        "bn": "বড় স্টেশন মোলহেড"
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["chandpur", "festival", "mela", "chandpur"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["chandpur", "festival", "chandpur ilish utsab", "চাঁদপুর ইলিশ উৎসব"]
     }
   ],
   "itineraries": [
     {
-      "slug": "chandpur-weekend-itinerary",
+      "slug": "chandpur-itinerary-1",
       "districtSlug": "chandpur",
       "title": {
-        "en": "2-Day Chandpur Explorer Plan",
-        "bn": "চাঁদপুর ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+        "en": "Same-Day Dhaka Launch & Chandpur Ilish Expedition",
+        "bn": "সদরঘাট থেকে লঞ্চে একদিনে চাঁদপুর ইলিশ ভ্রমণ"
       },
-      "durationDays": 2,
+      "durationDays": 1,
       "summary": {
-        "en": "A balanced two-day route from Dhaka covering Boro Station Mohana (Three-River Confluence), signature local dishes, and cultural landmarks.",
-        "bn": "ঢাকা থেকে যাতায়াতসহ বড় স্টেশন মোলহেড (তিন নদীর মোহনা), স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+        "en": "Morning launch out, Mini Cox's Bazar boat ride, fresh Boro Station Ilish lunch, and twilight return cruise.",
+        "bn": "সকালে লঞ্চে যাত্রা, মিনি কক্সবাজার চর, বড় স্টেশনে তাজা ইলিশ ভোজ ও সন্ধ্যার লঞ্চে ফেরা।"
       },
       "days": [
         {
           "dayNumber": 1,
           "title": {
-            "en": "Arrival & Boro Station Mohana (Three-River Confluence)",
-            "bn": "আগমন ও বড় স্টেশন মোলহেড (তিন নদীর মোহনা)"
+            "en": "Padma-Meghna Mohona & Hajiganj",
+            "bn": "মোহনা, মিনি কক্সবাজার ও হাজীগঞ্জ"
           },
-          "placeSlugs": ["boro-station-mohana"],
+          "placeSlugs": [
+            "boro-station-mohona",
+            "mini-coxs-bazar-chandpur",
+            "hajiganj-boro-mosque",
+            "rupasha-zamindar-bari"
+          ],
           "summary": {
-            "en": "Arrive from Dhaka, check into your local stay, explore Boro Station Mohana (Three-River Confluence), and enjoy Chandpur Padma-Meghna Shorshe Ilish & Fry for dinner.",
-            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে বড় স্টেশন মোলহেড (তিন নদীর মোহনা) ঘুরে দেখুন এবং রাতে চাঁদপুরের পদ্মা-মেঘনার সরষে ইলিশ ও ভাজা উপভোগ করুন।"
-          }
-        },
-        {
-          "dayNumber": 2,
-          "title": {
-            "en": "Chandpur River Char (Mini Cox's Bazar) & Return to Dhaka",
-            "bn": "চাঁদপুর রক্তকরবী / মিনি কক্সবাজার চর ও ঢাকায় ফেরা"
-          },
-          "placeSlugs": ["mini-coxs-bazar-chandpur"],
-          "summary": {
-            "en": "Morning visit to Chandpur River Char (Mini Cox's Bazar), pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
-            "bn": "সকালে চাঁদপুর রক্তকরবী / মিনি কক্সবাজার চর ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+            "en": "Padma-Meghna Mohona & Hajiganj",
+            "bn": "মোহনা, মিনি কক্সবাজার ও হাজীগঞ্জ"
           }
         }
       ],
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["chandpur", "itinerary", "2 day plan", "chandpur"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "chandpur",
+        "itinerary",
+        "same-day dhaka launch & chandpur ilish expedition",
+        "সদরঘাট থেকে লঞ্চে একদিনে চাঁদপুর ইলিশ ভ্রমণ"
+      ]
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest-chandpur-1",
+      "districtSlug": "chandpur",
+      "name": {
+        "en": "Boro Station Fish Ghat Grill",
+        "bn": "বড় স্টেশন মাছঘাট ইলিশ ভাজা ঘর"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Boro Station",
+        "bn": "বড় স্টেশন"
+      },
+      "address": {
+        "en": "Fish Wholesale Ghat, Boro Station, Chandpur",
+        "bn": "ইলিশ মাছঘাট, বড় স্টেশন"
+      },
+      "signatureDishes": [
+        {
+          "en": "Fresh fried Meghna Ilish & Egg",
+          "bn": "টাটকা মেঘনা ইলিশ ভাজা ও ইলিশ ডিম"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 350,
+        "max": 850
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["chandpur", "boro station fish ghat grill", "বড় স্টেশন মাছঘাট ইলিশ ভাজা ঘর"]
+    },
+    {
+      "id": "rest-chandpur-2",
+      "districtSlug": "chandpur",
+      "name": {
+        "en": "Hotel Taj Mahal & Restaurant",
+        "bn": "হোটেল তাজমহল অ্যান্ড রেস্টুরেন্ট"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Kalibari",
+        "bn": "কালীবাড়ি"
+      },
+      "address": {
+        "en": "Kalibari Station Road, Chandpur",
+        "bn": "কালীবাড়ি স্টেশন রোড"
+      },
+      "signatureDishes": [
+        {
+          "en": "Shorshe Ilish & Mutton Tehari",
+          "bn": "সরষে ইলিশ ও খাসির তেহারি"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 250,
+        "max": 600
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["chandpur", "hotel taj mahal & restaurant", "হোটেল তাজমহল অ্যান্ড রেস্টুরেন্ট"]
+    },
+    {
+      "id": "rest-chandpur-3",
+      "districtSlug": "chandpur",
+      "name": {
+        "en": "One-Minute Ice Cream & Bakery",
+        "bn": "ওয়ান-মিনিট আইসক্রিম (আওলাদ)"
+      },
+      "type": "tea-cabin",
+      "area": {
+        "en": "Station Road",
+        "bn": "স্টেশন রোড"
+      },
+      "address": {
+        "en": "Railway Palli, Station Road, Chandpur",
+        "bn": "রেলওয়ে পল্লী, স্টেশন রোড"
+      },
+      "signatureDishes": [
+        {
+          "en": "Original Milk Slab Ice Cream",
+          "bn": "আসল দুধের ব্লক আইসক্রিম"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 40,
+        "max": 120
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["chandpur", "one-minute ice cream & bakery", "ওয়ান-মিনিট আইসক্রিম (আওলাদ)"]
+    },
+    {
+      "id": "rest-chandpur-4",
+      "districtSlug": "chandpur",
+      "name": {
+        "en": "Meghna Riverfront Kitchen",
+        "bn": "মেঘনা রিভারফ্রন্ট কিচেন"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Launch Ghat",
+        "bn": "লঞ্চ ঘাট"
+      },
+      "address": {
+        "en": "Steamer Ghat Road, Chandpur",
+        "bn": "স্টিমার ঘাট রোড, চাঁদপুর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Ilish Paturi & Prawn Bhuna",
+          "bn": "ইলিশ পাতুরি ও চিংড়ি ভুনা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 300,
+        "max": 700
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["chandpur", "meghna riverfront kitchen", "মেঘনা রিভারফ্রন্ট কিচেন"]
+    },
+    {
+      "id": "rest-chandpur-5",
+      "districtSlug": "chandpur",
+      "name": {
+        "en": "Roshomoy Sweets & Curd House",
+        "bn": "রসময় সুইটস অ্যান্ড দই"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "Shapath Chattar",
+        "bn": "শপথ চত্বর"
+      },
+      "address": {
+        "en": "Comilla Road, Shapath Chattar, Chandpur",
+        "bn": "শপথ চত্বর, চাঁদপুর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Malai Curry Sweets & Buffalo Curd",
+          "bn": "মালাইকারি ও মহিষের দই"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 100,
+        "max": 280
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["chandpur", "roshomoy sweets & curd house", "রসময় সুইটস অ্যান্ড দই"]
+    }
+  ],
+  "heritages": [
+    {
+      "slug": "chandpur-heritage-1",
+      "districtSlug": "chandpur",
+      "name": {
+        "en": "Padma-Meghna Confluence & Raktadhara 1971",
+        "bn": "ত্রিমোহনা ও রক্তধারা মুক্তিযুদ্ধ স্মৃতিসৌধ"
+      },
+      "heritageType": "archaeological",
+      "summary": {
+        "en": "Historic river harbor and 1971 Liberation War river martyrdom site at Boro Station.",
+        "bn": "১৯৭১ সালের মহান মুক্তিযুদ্ধে নদীপথে আত্মত্যাগের স্মৃতিবাহী রক্তধারা ও মোহনা।"
+      },
+      "period": {
+        "en": "1971 Liberation War",
+        "bn": "মুক্তিযুদ্ধ (১৯৭১)"
+      },
+      "unescoFlag": false,
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "chandpur",
+        "padma-meghna confluence & raktadhara 1971",
+        "ত্রিমোহনা ও রক্তধারা মুক্তিযুদ্ধ স্মৃতিসৌধ"
+      ]
     }
   ]
 }

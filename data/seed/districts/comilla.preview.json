@@ -8,21 +8,13 @@
     "division": "chattogram",
     "tier": "preview",
     "tagline": {
-      "en": "Mainamati Buddhist ruins, GI-certified Rasmalai, and hand-spun Khadi textiles",
-      "bn": "ময়নামতি শালবন বিহার, জিআই স্বীকৃত রসমালাই ও খাদি কাপড়ের জনপদ"
+      "en": "Buddhist Mainamati viharas, War Cemetery calm, Khadi looms, and Matri Bhandar Rasmalai",
+      "bn": "ময়নামতির বৌদ্ধ বিহার, ওয়ার সিমেট্রি, খাদি বস্ত্র ও মাতৃ ভাণ্ডারের রসমালাই"
     },
     "knownFor": [
       {
-        "en": "Shalban Vihara (Mainamati)",
-        "bn": "শালবন বৌদ্ধ বিহার (ময়নামতি)"
-      },
-      {
-        "en": "Cumilla Rasmalai (GI)",
-        "bn": "কুমিল্লার রসমালাই (জিআই)"
-      },
-      {
-        "en": "Handloom Khadi cotton",
-        "bn": "কুমিল্লার খাদি কাপড়"
+        "en": "8th-century Shalban Vihara, Mainamati War Cemetery, GI Khadi textiles & Cumilla Rasmalai",
+        "bn": "৮ম শতকের শালবন বিহার, ময়নামতি ওয়ার সিমেট্রি, খাদি বস্ত্র ও কুমিল্লার রসমালাই"
       }
     ],
     "distanceFromDhakaKm": 97,
@@ -33,8 +25,8 @@
     "heroMedia": {
       "url": "/images/photos/comilla-hero.webp",
       "alt": {
-        "en": "Editorial vector vista representing Cumilla district in chattogram division",
-        "bn": "চট্টগ্রাম বিভাগের কুমিল্লা জেলার দৃশ্যপট"
+        "en": "Scenic landmark and cultural heritage of Cumilla District",
+        "bn": "কুমিল্লা জেলার ঐতিহাসিক ও প্রাকৃতিক দৃশ্যপট"
       },
       "credit": "Sakib Ahmed Nasim (Wikimedia Commons)",
       "license": "cc-by-sa",
@@ -42,10 +34,88 @@
       "height": 720,
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shalbon-vihara-04-by-Sakib-Ahmed-Nasim.jpg"
     },
-    "bestMonths": [10, 11, 12, 1, 2, 3],
+    "bestMonths": [11, 12, 1, 2, 3],
     "nearbyDistrictSlugs": ["brahmanbaria", "chandpur", "feni", "narayanganj"],
-    "updatedAt": "2026-12-15",
-    "searchAliases": ["comilla", "cumilla", "কুমিল্লা", "rasmalai", "mainamati", "khadi"]
+    "updatedAt": "2026-12-27",
+    "searchAliases": ["comilla", "cumilla", "কুমিল্লা", "rasmalai", "mainamati", "khadi"],
+    "introStory": {
+      "en": "Anchored along the Gumti plain and Lalmai-Mainamati ridge, Cumilla preserves the ancient Buddhist university kingdom of Samatata alongside WWII Commonwealth graves, lush BARD hillsides, and Bangladesh's most prized GI sweetmeat and Khadi craft heritage.",
+      "bn": "গোমতী নদী ও লালমাই-ময়নামতি পাহাড়শ্রেণির কোলে কুমিল্লা প্রাচীন সমতট রাজ্যের বৌদ্ধ বিহার, দ্বিতীয় বিশ্বযুদ্ধের কমনওয়েলথ সমাধিক্ষেত্র, বার্ড ও খাদি-রসমালাই ঐতিহ্যে সমৃদ্ধ।"
+    },
+    "climateSummary": {
+      "en": "Warm humid summer; crisp golden morning fog across Lalmai hills from Nov to Feb.",
+      "bn": "গ্রীষ্মে উষ্ণ আর্দ্র; নভেম্বর–ফেব্রুয়ারিতে লালমাই পাহাড়ে স্নিগ্ধ শীতের কুয়াশা থাকে।"
+    },
+    "upazilas": [
+      {
+        "en": "Cumilla Adarsha Sadar",
+        "bn": "Cumilla Adarsha Sadar"
+      },
+      {
+        "en": "Cumilla Sadar Dakshin",
+        "bn": "Cumilla Sadar Dakshin"
+      },
+      {
+        "en": "Kotbari / Lalmai",
+        "bn": "Kotbari / Lalmai"
+      },
+      {
+        "en": "Daudkandi",
+        "bn": "Daudkandi"
+      },
+      {
+        "en": "Chauddagram",
+        "bn": "Chauddagram"
+      },
+      {
+        "en": "Chandina",
+        "bn": "Chandina"
+      },
+      {
+        "en": "Debidwar",
+        "bn": "Debidwar"
+      }
+    ],
+    "localTransportGuide": {
+      "en": "Auto-rickshaws and CNGs run every 5 minutes from Tomchhom Bridge or Kandirpar to Kotbari (Shalban Vihara & BARD, 20–25 min, BDT 30 shared / 200 reserved) and Mainamati War Cemetery on Sylhet highway.",
+      "bn": "টমছম ব্রিজ বা কান্দিরপাড় থেকে কোটবাড়ি শালবন বিহার ও বার্ড-এ সিএনজি-অটোতে ২০–২৫ মিনিট লাগে (শেয়ার্ড ৩০ টাকা, রিজার্ভ ২০০ টাকা)।"
+    },
+    "dailyBudgetBdt": {
+      "budget": {
+        "min": 1050,
+        "max": 1500
+      },
+      "mid": {
+        "min": 2720,
+        "max": 4420
+      },
+      "luxury": {
+        "min": 6120,
+        "max": 11520
+      }
+    },
+    "emergencyContacts": {
+      "touristPolice": "01320-161001",
+      "districtHospital": "Cumilla Medical College Hospital (081-65562)",
+      "fireService": "16163 / 999"
+    },
+    "foreignVisitorInfo": {
+      "permitRequired": false,
+      "atmAndCashNote": {
+        "en": "ATMs operate in Cumilla Sadar; carry BDT cash for local rickshaws, boats, and village eateries.",
+        "bn": "কুমিল্লা সদরে এটিএম সুবিধা রয়েছে; স্থানীয় রিকশা, নৌকা ও বাজারের জন্য নগদ টাকা রাখুন।"
+      },
+      "networkCoverage": {
+        "en": "Reliable 4G mobile coverage across Cumilla Sadar and main tourist highways.",
+        "bn": "কুমিল্লা সদর ও প্রধান সড়কে ভালো ৪জি নেটওয়ার্ক পাওয়া যায়।"
+      },
+      "etiquetteAndSafety": {
+        "en": "Foreign passport holders pay BDT 200 entry at Shalban Vihara & Mainamati Museum; Mainamati War Cemetery is free and open 07:00–17:00.",
+        "bn": "বিদেশি পর্যটকদের শালবন বিহার ও ময়নামতি জাদুঘরে ২০০ টাকা টিকেট প্রযোজ্য; ময়নামতি ওয়ার সিমেট্রি সকলের জন্য উন্মুক্ত।"
+      },
+      "touristPoliceContact": "01320-161001"
+    },
+    "directoryTags": ["heritage", "food", "craft", "day-trip", "nature"]
   },
   "places": [
     {
@@ -53,81 +123,105 @@
       "districtSlug": "comilla",
       "name": {
         "en": "Shalban Vihara & Mainamati Museum",
-        "bn": "শালবন বিহার ও ময়নামতি জাদুঘর"
+        "bn": "শালবন বৌদ্ধ বিহার ও ময়নামতি জাদুঘর"
       },
       "category": "heritage",
       "coordinates": {
-        "lat": 23.4607,
-        "lng": 91.1809
+        "lat": 23.4258,
+        "lng": 91.1369
+      },
+      "upazila": {
+        "en": "Kotbari (Adarsha Sadar)",
+        "bn": "Kotbari (Adarsha Sadar)"
+      },
+      "howToReachFromSadar": {
+        "en": "Shared CNG or battery auto from Tomchhom Bridge via Kotbari Road (20 min, BDT 25–30).",
+        "bn": "টমছম ব্রিজ থেকে কোটবাড়ি রোডে সিএনজি বা অটোতে ২০ মিনিট (ভাড়া ২৫–৩০ টাকা)।"
+      },
+      "recommendedDurationMin": {
+        "min": 120,
+        "max": 180
       },
       "story": {
-        "en": "8th-century Buddhist monastery complex built by Deva dynasty kings along the red-clay Lalmai hills, housing 115 monastic cells.",
-        "bn": "লালমাই পাহাড়ের লাল মাটিতে অষ্টম শতকে দেব বংশের রাজাদের নির্মিত ১১৫ কক্ষবিশিষ্ট ঐতিহাসিক বৌদ্ধ বিহার।"
-      },
-      "openingHours": {
-        "en": "09:00–17:00 (closed Sunday)",
-        "bn": "সকাল ৯:০০–বিকাল ৫:০০ (রবিবার বন্ধ)"
+        "en": "Built by Deva dynasty ruler Bhavadeva in the 8th century, this square cruciform monastery houses 115 monastic cells, terracotta plaques, and the adjacent Mainamati Museum.",
+        "bn": "৮ম শতকে দেব বংশের রাজা ভবদেব নির্মিত বর্গাকার ১১৫টি ভিক্ষুকক্ষবিশিষ্ট শালবন বিহার এবং সংলগ্ন ময়নামতি জাদুঘর সমতটের বৌদ্ধ সভ্যতার প্রধান সাক্ষী।"
       },
       "entryFeeBdt": {
-        "min": 20,
+        "min": 30,
+        "max": 30
+      },
+      "foreignEntryFeeBdt": {
+        "min": 200,
         "max": 200
       },
-      "bestMonths": [10, 11, 12, 1, 2, 3],
+      "openingHours": {
+        "en": "09:00–17:00 (Closed Sunday)",
+        "bn": "সকাল ৯:০০–বিকাল ৫:০০ (রবিবার বন্ধ)"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
       "unescoFlag": false,
       "media": [
         {
-          "url": "/images/photos/comilla-hero.webp",
+          "url": "/images/photos/shalban-vihara.webp",
           "alt": {
-            "en": "Red brick ruins of Shalban Vihara in Cumilla",
-            "bn": "কুমিল্লার শালবন বিহারের প্রাচীন ধ্বংসাবশেষ"
+            "en": "Shalban Vihara & Mainamati Museum",
+            "bn": "শালবন বৌদ্ধ বিহার ও ময়নামতি জাদুঘর"
           },
-          "credit": "Sakib Ahmed Nasim (Wikimedia Commons)",
+          "credit": "Shahidul Hasan Roman (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shalbon-vihara-04-by-Sakib-Ahmed-Nasim.jpg",
-          "width": 1280,
-          "height": 720
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shalban_Bihar_Buddhist_Monastery.jpg",
+          "width": 1200,
+          "height": 529
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "comilla",
         "shalban vihara",
         "shalban vihara & mainamati museum",
-        "শালবন বিহার ও ময়নামতি জাদুঘর"
+        "শালবন বৌদ্ধ বিহার ও ময়নামতি জাদুঘর"
       ]
     },
     {
-      "slug": "moynamoti-war-cemetery",
+      "slug": "mainamati-war-cemetery",
       "districtSlug": "comilla",
       "name": {
         "en": "Mainamati Commonwealth War Cemetery",
-        "bn": "ময়নামতি ওয়ার সিমেট্রি"
+        "bn": "ময়নামতি ওয়ার সিমেট্রি"
       },
       "category": "heritage",
       "coordinates": {
-        "lat": 23.4757,
-        "lng": 91.1959
+        "lat": 23.4706,
+        "lng": 91.1246
+      },
+      "upazila": {
+        "en": "Mainamati Cantonment",
+        "bn": "Mainamati Cantonment"
+      },
+      "howToReachFromSadar": {
+        "en": "Dhaka–Sylhet highway bus/CNG north past Cantonment Gate (25 min from Kandirpar, BDT 40).",
+        "bn": "কান্দিরপাড় থেকে ময়নামতি ক্যান্টনমেন্ট হয়ে সিএনজি বা বাসে ২৫ মিনিট (ভাড়া ৪০ টাকা)।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 90
       },
       "story": {
-        "en": "Peaceful terraced hillside memorial honoring 736 World War II Commonwealth and Allied soldiers amid frangipani trees.",
-        "bn": "দ্বিতীয় বিশ্বযুদ্ধে নিহত ৭৩৬ জন সেনার সমাধি নিয়ে গড়ে ওঠা সুশৃঙ্খল ও শান্ত পরিবেশের ঐতিহাসিক সমাধিক্ষেত্র।"
+        "en": "Manicured garden cemetery maintained by the Commonwealth War Graves Commission honoring 736 WWII soldiers across British, Indian, and East African regiments.",
+        "bn": "দ্বিতীয় বিশ্বযুদ্ধে মিত্রবাহিনীর ৭৩৬ জন সৈনিকের সমাধিস্থল; কমনওয়েলথ ওয়ার গ্রেভস কমিশন কর্তৃক সুশৃঙ্খল বাগানে সংরক্ষিত।"
       },
       "openingHours": {
-        "en": "07:00–17:00 daily",
-        "bn": "প্রতিদিন সকাল ৭:০০–বিকাল ৫:০০"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
-      "entryFeeBdt": {
-        "min": 0,
-        "max": 0
-      },
-      "bestMonths": [10, 11, 12, 1, 2, 3],
+      "bestMonths": [11, 12, 1, 2, 3],
       "unescoFlag": false,
       "media": [
         {
           "url": "/images/photos/moynamoti-war-cemetery.webp",
           "alt": {
-            "en": "Mainamati War Cemetery manicured lawns in Cumilla",
-            "bn": "কুমিল্লার ময়নামতি ওয়ার সিমেট্রির সবুজ প্রাঙ্গণ"
+            "en": "Mainamati Commonwealth War Cemetery",
+            "bn": "ময়নামতি ওয়ার সিমেট্রি"
           },
           "credit": "CAPTAIN RAJU (Wikimedia Commons)",
           "license": "cc-by-sa",
@@ -136,107 +230,347 @@
           "height": 720
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "comilla",
-        "moynamoti war cemetery",
+        "mainamati war cemetery",
         "mainamati commonwealth war cemetery",
-        "ময়নামতি ওয়ার সিমেট্রি"
+        "ময়নামতি ওয়ার সিমেট্রি"
+      ]
+    },
+    {
+      "slug": "rupban-mura-kotbari",
+      "districtSlug": "comilla",
+      "name": {
+        "en": "Rupban Mura & Itakhola Mura",
+        "bn": "রূপবান মুড়া ও ইটাখোলা মুড়া"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 23.4375,
+        "lng": 91.1322
+      },
+      "upazila": {
+        "en": "Kotbari",
+        "bn": "Kotbari"
+      },
+      "howToReachFromSadar": {
+        "en": "Located right along Kotbari–BARD road 1.5 km north of Shalban Vihara.",
+        "bn": "শালবন বিহার থেকে ১.৫ কিমি উত্তরে কোটবাড়ি-বার্ড সড়কের পাশেই অবস্থিত।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 90
+      },
+      "story": {
+        "en": "Twin 7th–8th century brick stupa and cruciform shrine mounds set on forested red-soil hills facing each other across Kotbari road.",
+        "bn": "লাল মাটির টিলায় ৭ম–৮ম শতকের স্তূপ ও ক্রুশাকৃতির মন্দির ধ্বংসাবশেষ, কোটবাড়ি সড়কের দুই পাশে অবস্থিত।"
+      },
+      "entryFeeBdt": {
+        "min": 20,
+        "max": 20
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/comilla-hero.webp",
+          "alt": {
+            "en": "Rupban Mura & Itakhola Mura",
+            "bn": "রূপবান মুড়া ও ইটাখোলা মুড়া"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "comilla",
+        "rupban mura kotbari",
+        "rupban mura & itakhola mura",
+        "রূপবান মুড়া ও ইটাখোলা মুড়া"
+      ]
+    },
+    {
+      "slug": "dharmasagar-dighi",
+      "districtSlug": "comilla",
+      "name": {
+        "en": "Dharmasagar Dighi & Town Park",
+        "bn": "ধর্মসাগর দীঘি ও নগর উদ্যান"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 23.4628,
+        "lng": 91.1782
+      },
+      "upazila": {
+        "en": "Cumilla Sadar",
+        "bn": "Cumilla Sadar"
+      },
+      "howToReachFromSadar": {
+        "en": "5 min rickshaw ride or 10 min walk north from Kandirpar Zero Point.",
+        "bn": "কান্দিরপাড় জিরো পয়েন্ট থেকে রিকশায় ৫ মিনিট বা হাঁটাপথে ১০ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 45,
+        "max": 90
+      },
+      "story": {
+        "en": "Excavated in 1458 by Maharaja Dharma Manikya of Tripura, this historic lake is framed by banyan walkways, Rani Kuthi, and Nazrul Institute terrace.",
+        "bn": "১৪৫৮ সালে ত্রিপুরার মহারাজা ধর্মমাণিক্য খননকৃত এই ঐতিহাসিক দীঘির পাড়ে রানী কুঠি, নজরুল ইনস্টিটিউট ও ছায়াঘেরা হাঁটার পথ রয়েছে।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/dharmasagar-cumilla.webp",
+          "alt": {
+            "en": "Dharmasagar Dighi & Town Park",
+            "bn": "ধর্মসাগর দীঘি ও নগর উদ্যান"
+          },
+          "credit": "Shahidul Hasan Roman (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dharmasagar_Park,_Comilla_2019-04-08_(3).jpg",
+          "width": 1200,
+          "height": 675
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "comilla",
+        "dharmasagar dighi",
+        "dharmasagar dighi & town park",
+        "ধর্মসাগর দীঘি ও নগর উদ্যান"
+      ]
+    },
+    {
+      "slug": "bard-lalmai-hills",
+      "districtSlug": "comilla",
+      "name": {
+        "en": "BARD Campus & Lalmai Botanical Hills",
+        "bn": "বার্ড (BARD) ও লালমাই পাহাড়"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 23.4342,
+        "lng": 91.1235
+      },
+      "upazila": {
+        "en": "Kotbari",
+        "bn": "Kotbari"
+      },
+      "howToReachFromSadar": {
+        "en": "10 min auto ride west of Shalban Vihara inside Akhter Hameed Khan Academy grounds.",
+        "bn": "শালবন বিহারের পাশেই অটোরিকশায় ১০ মিনিটের পথ।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 120
+      },
+      "story": {
+        "en": "Tree-canopied hillside campus founded in 1959 by Dr. Akhter Hameed Khan, famous for towering rain-tree avenues, Nilachal viewpoint, and Lalmai terracotta crafts.",
+        "bn": "১৯৫৯ সালে ড. আখতার হামিদ খান প্রতিষ্ঠিত বার্ড প্রাঙ্গণের শাল-সেগুন বন, নীলাচল টিলা ও শান্ত সবুজ পরিবেশ দর্শনার্থীদের প্রিয়।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/shalban-vihara.webp",
+          "alt": {
+            "en": "BARD Campus & Lalmai Botanical Hills",
+            "bn": "বার্ড (BARD) ও লালমাই পাহাড়"
+          },
+          "credit": "Shahidul Hasan Roman (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shalban_Bihar_Buddhist_Monastery.jpg",
+          "width": 1200,
+          "height": 529
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "comilla",
+        "bard lalmai hills",
+        "bard campus & lalmai botanical hills",
+        "বার্ড (BARD) ও লালমাই পাহাড়"
       ]
     }
   ],
   "foods": [
     {
-      "slug": "cumilla-original-rasmalai",
+      "slug": "cumilla-rasmalai",
       "districtSlug": "comilla",
       "name": {
-        "en": "Matri Bhandar Cumilla Rasmalai",
-        "bn": "মাতৃভাণ্ডারের কুমিল্লার রসমালাই"
+        "en": "Cumilla Matri Bhandar Rasmalai (GI)",
+        "bn": "কুমিল্লার মাতৃ ভাণ্ডারের রসমালাই (GI)"
       },
       "description": {
-        "en": "GI-certified mini chhana dumplings simmered in thick saffron-scented condensed milk—served in clay bowls since 1930.",
-        "bn": "১৯৩০ সাল থেকে খাঁটি ছানা ও ঘন দুধের ক্ষীরে তৈরি কুমিল্লার জিআই স্বীকৃত ঐতিহ্যবাহী রসমালাই।"
+        "en": "Micro-chhena dumplings slow-steeped in reduced caramelized kheer milk — officially recognized GI heritage.",
+        "bn": "খাঁটি দুধের ঘন মালাইয়ে ডোবানো ছোট দানাদার ছানার মিষ্টি; বাংলাদেশের ভৌগোলিক নির্দেশক (GI) পণ্য।"
       },
       "priceRangeBdt": {
-        "min": 150,
-        "max": 350
+        "min": 340,
+        "max": 680
       },
       "whereToTry": [
         {
           "name": {
             "en": "Matri Bhandar (Original)",
-            "bn": "মাতৃভাণ্ডার (আসল)"
+            "bn": "মাতৃ ভাণ্ডার (আসল)"
           },
           "area": {
-            "en": "Manoharpur, Kandirpar, Cumilla",
-            "bn": "মনোহরপুর, কান্দিরপাড়, কুমিল্লা"
+            "en": "Monoharpur",
+            "bn": "মনোহরপুর"
+          }
+        },
+        {
+          "name": {
+            "en": "Bhagabati Pera Bhandar",
+            "bn": "ভগবতী পেড়া ভাণ্ডার"
+          },
+          "area": {
+            "en": "Monoharpur",
+            "bn": "মনোহরপুর"
           }
         }
       ],
       "media": {
         "url": "/images/photos/cumilla-rasmalai.webp",
         "alt": {
-          "en": "Authentic Cumilla Rasmalai in creamy milk",
-          "bn": "কুমিল্লার ঐতিহ্যবাহী রসমালাই"
+          "en": "Cumilla Matri Bhandar Rasmalai (GI)",
+          "bn": "কুমিল্লার মাতৃ ভাণ্ডারের রসমালাই (GI)"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "comilla",
-        "cumilla original rasmalai",
-        "matri bhandar cumilla rasmalai",
-        "মাতৃভাণ্ডারের কুমিল্লার রসমালাই"
+        "cumilla rasmalai",
+        "cumilla matri bhandar rasmalai (gi)",
+        "কুমিল্লার মাতৃ ভাণ্ডারের রসমালাই (GI)"
       ]
     },
     {
-      "slug": "comilla-signature-specialty",
+      "slug": "cumilla-khadi-pera",
       "districtSlug": "comilla",
       "name": {
-        "en": "Mezban Beef & Kala Bhuna Platter",
-        "bn": "চট্টগ্রামের মেজবানি মাংস ও কালা ভুনা"
+        "en": "Monoharpur Pera & Chhena Sandesh",
+        "bn": "মনোহরপুরের পেড়া ও ছানা সন্দেশ"
       },
       "description": {
-        "en": "Rich, slow-spiced beef bhuna simmered in traditional coastal spice blends with plain rice.",
-        "bn": "ঐতিহ্যবাহী মসলায় দীর্ঘক্ষণ কষানো ঘন কালচে মাংস ভুনা ও সাদা ভাত।"
+        "en": "Caramel-cooked dense milk pera pressed in wooden molds alongside fresh hot jilapi and khaja.",
+        "bn": "কাঠের ছাঁচে তৈরি ঘন দুধের পেড়া ও সদ্য ভাজা জিলাপি-খাজা।"
       },
       "priceRangeBdt": {
-        "min": 220,
+        "min": 300,
         "max": 520
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Cumilla Central Bazaar & Heritage Hotels",
-            "bn": "কুমিল্লা কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+            "en": "Sheetal Bhandar",
+            "bn": "শীতল ভাণ্ডার"
           },
           "area": {
-            "en": "Cumilla Sadar",
-            "bn": "কুমিল্লা সদর"
+            "en": "Monoharpur",
+            "bn": "মনোহরপুর"
+          }
+        },
+        {
+          "name": {
+            "en": "Jalajog Sweets",
+            "bn": "জলযোগ মিষ্টান্ন"
+          },
+          "area": {
+            "en": "Kandirpar",
+            "bn": "কান্দিরপাড়"
           }
         }
       ],
       "media": {
-        "url": "/images/photos/khulna-chui-jhal-beef.webp",
+        "url": "/images/photos/cumilla-rasmalai.webp",
         "alt": {
-          "en": "Mezban Beef & Kala Bhuna Platter",
-          "bn": "চট্টগ্রামের মেজবানি মাংস ও কালা ভুনা"
+          "en": "Monoharpur Pera & Chhena Sandesh",
+          "bn": "মনোহরপুরের পেড়া ও ছানা সন্দেশ"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-26",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "comilla",
-        "mezban beef & kala bhuna platter",
-        "চট্টগ্রামের মেজবানি মাংস ও কালা ভুনা"
+        "cumilla khadi pera",
+        "monoharpur pera & chhena sandesh",
+        "মনোহরপুরের পেড়া ও ছানা সন্দেশ"
+      ]
+    },
+    {
+      "slug": "kotbari-khichuri-duck",
+      "districtSlug": "comilla",
+      "name": {
+        "en": "Bhuna Khichuri & Highway Fresh Meal",
+        "bn": "কোটবাড়ি ভুনা খিচুড়ি ও হাইওয়ে বাঙালি খাবার"
+      },
+      "description": {
+        "en": "Spicy moong-dal khichuri paired with country chicken roast, Gumti river fish curry, and eggplant bharta.",
+        "bn": "গোমতীর মাছ, দেশি মুরগির ঝাল রোস্ট ও বেগুন ভর্তার সাথে ভুনা খিচুড়ি।"
+      },
+      "priceRangeBdt": {
+        "min": 220,
+        "max": 450
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Hotel Nurjahan Highway",
+            "bn": "হোটেল নূরজাহান (পদুয়ার বাজার)"
+          },
+          "area": {
+            "en": "Paduar Bazar",
+            "bn": "পদুয়ার বাজার"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/kacchi-biryani.webp",
+        "alt": {
+          "en": "Bhuna Khichuri & Highway Fresh Meal",
+          "bn": "কোটবাড়ি ভুনা খিচুড়ি ও হাইওয়ে বাঙালি খাবার"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "comilla",
+        "kotbari khichuri duck",
+        "bhuna khichuri & highway fresh meal",
+        "কোটবাড়ি ভুনা খিচুড়ি ও হাইওয়ে বাঙালি খাবার"
       ]
     }
   ],
@@ -283,234 +617,581 @@
   ],
   "routes": [
     {
-      "id": "dhaka-comilla-bus",
+      "id": "dhaka-comilla-bus-1",
       "districtSlug": "comilla",
       "origin": "dhaka",
       "summaryMode": "bus",
       "easiestBadge": true,
       "totalDistanceKm": 97,
       "totalDurationMin": {
-        "min": 128,
+        "min": 150,
         "max": 173
       },
       "totalFareBdt": {
-        "min": 250,
+        "min": 280,
         "max": 450
       },
-      "tips": {
-        "en": "Easy day trip from Dhaka; leave by 07:00 to beat highway traffic.",
-        "bn": "ঢাকা থেকে এক দিনের সহজ ভ্রমণ; যানজট এড়াতে সকাল ৭টায় বের হন।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Non-AC Chair Coach",
+            "bn": "নন-এসি চেয়ার কোচ"
+          },
+          "fareBdt": {
+            "min": 280,
+            "max": 280
+          }
+        },
+        {
+          "className": {
+            "en": "AC Business / Prime Coach",
+            "bn": "এসি কোচ (রয়েল / তিশা)"
+          },
+          "fareBdt": {
+            "min": 450,
+            "max": 450
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "05:30–23:30 every 15 mins (Sayedabad / Kamalapur)",
+        "bn": "ভোর ৫:৩০–রাত ১১:৩০ (সায়দাবাদ / কমলাপুর থেকে প্রতি ১৫ মিনিটে)"
       },
+      "localLastMile": {
+        "en": "Drop at Paduar Bazar / Alekharchar -> CNG to Kotbari (15 min) or Kandirpar",
+        "bn": "পদুয়ার বাজার/আলেখারচর নেমে সিএনজিতে কোটবাড়ি বা কান্দিরপাড়"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "bus",
           "fromHub": {
-            "en": "Sayedabad / Jatrabari, Dhaka",
-            "bn": "সায়েদাবাদ / যাত্রাবাড়ী, ঢাকা"
+            "en": "Dhaka (Sayedabad/Tiketoli)",
+            "bn": "ঢাকা (সায়দাবাদ)"
           },
           "toHub": {
-            "en": "Cumilla Sites",
-            "bn": "কুমিল্লা দর্শনীয় স্থান"
+            "en": "Cumilla (Paduar Bazar)",
+            "bn": "কুমিল্লা (পদুয়ার বাজার)"
           },
-          "operators": [],
+          "operators": ["Tisha Transport", "Asia Line", "Royal Coach", "Prime Plus"],
           "durationMin": {
-            "min": 128,
+            "min": 150,
             "max": 173
           },
           "fareBdt": {
-            "min": 250,
+            "min": 280,
             "max": 450
-          },
-          "note": {
-            "en": "Board Asia Aircon or Tisha Plus bus via Dhaka–Chattogram Highway to Kotbari / Kandirpar.",
-            "bn": "ঢাকা–চট্টগ্রাম মহাসড়কে এশিয়া বা তিশা বাসে আড়াই ঘণ্টায় কোটবাড়ি বা কান্দিরপাড় নামুন।"
           }
         }
       ],
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["comilla", "dhaka", "bus", "dhaka to comilla"]
     },
     {
-      "id": "dhaka-comilla-train-alt",
+      "id": "dhaka-comilla-train-2",
       "districtSlug": "comilla",
       "origin": "dhaka",
       "summaryMode": "train",
       "easiestBadge": false,
-      "totalDistanceKm": 97,
+      "totalDistanceKm": 138,
       "totalDurationMin": {
-        "min": 104,
-        "max": 139
+        "min": 185,
+        "max": 213
       },
       "totalFareBdt": {
-        "min": 136,
-        "max": 437
+        "min": 180,
+        "max": 480
       },
-      "tips": {
-        "en": "Intercity rail services connect Kamalapur/Airport stations toward the Cumilla corridor; verify seat availability on eticket.railway.gov.bd.",
-        "bn": "কমলাপুর ও বিমানবন্দর স্টেশন থেকে এই রুটে আন্তঃনগর ট্রেন চলাচল করে; ভ্রমণের আগে বাংলাদেশ রেলওয়ে ই-টিকিটে আসন যাচাই করুন।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Shovon Chair (Intercity)",
+            "bn": "শোভন চেয়ার"
+          },
+          "fareBdt": {
+            "min": 235,
+            "max": 235
+          }
+        },
+        {
+          "className": {
+            "en": "Snigdha (AC Chair)",
+            "bn": "স্নিগ্ধা (এসি চেয়ার)"
+          },
+          "fareBdt": {
+            "min": 455,
+            "max": 455
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Multiple Chattogram-bound intercity & commuter trains daily from Kamalapur",
+        "bn": "কমলাপুর থেকে প্রতিদিন একাধিক আন্তঃনগর ট্রেন (মহানগর, চট্টলা, তূর্ণা)"
       },
+      "localLastMile": {
+        "en": "Cumilla Station is 8 min by rickshaw from Kandirpar / Dharmasagar",
+        "bn": "কুমিল্লা স্টেশন থেকে কান্দিরপাড় রিকশায় ৮ মিনিট"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "train",
           "fromHub": {
-            "en": "Kamalapur Railway Station, Dhaka",
-            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+            "en": "Dhaka Kamalapur",
+            "bn": "ঢাকা কমলাপুর"
           },
           "toHub": {
-            "en": "Cumilla Railway Corridor",
-            "bn": "কুমিল্লা রেলওয়ে করিডোর"
+            "en": "Cumilla Junction",
+            "bn": "কুমিল্লা স্টেশন"
           },
-          "operators": [],
+          "operators": ["Bangladesh Railway (Mahanagar / Chattala / Upakul Express)"],
           "durationMin": {
-            "min": 104,
-            "max": 139
+            "min": 185,
+            "max": 213
           },
           "fareBdt": {
-            "min": 136,
-            "max": 437
-          },
-          "note": {
-            "en": "Comfortable rail option; take a local CNG from the nearest junction station if required.",
-            "bn": "আরামদায়ক রেল রুট; প্রয়োজনে নিকটবর্তী জংশন স্টেশন থেকে সিএনজিতে সদরে যাওয়া যায়।"
+            "min": 180,
+            "max": 480
           }
         }
       ],
-      "lastVerified": "2026-12-26",
-      "updatedAt": "2026-12-26",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["comilla", "dhaka", "train", "dhaka to comilla"]
     }
   ],
   "stays": [
     {
-      "id": "stay-comilla-bard",
+      "id": "stay-comilla-1",
+      "districtSlug": "comilla",
       "name": {
-        "en": "BARD Guest House / Cumilla Club",
-        "bn": "বার্ড গেস্ট হাউস / হোটেল লালমাই"
+        "en": "Hotel Noorjahan Grand",
+        "bn": "হোটেল নূরজাহান গ্র্যান্ড"
+      },
+      "tier": "luxury",
+      "area": {
+        "en": "Paduar Bazar Bishwa Road",
+        "bn": "পদুয়ার বাজার বিশ্বরোড"
+      },
+      "address": {
+        "en": "Dhaka–Chattogram Highway, Paduar Bazar, Cumilla",
+        "bn": "পদুয়ার বাজার বিশ্বরোড, কুমিল্লা"
+      },
+      "amenities": ["ac", "wifi", "restaurant", "parking"],
+      "priceBandBdt": {
+        "min": 4500,
+        "max": 9500
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["comilla", "hotel noorjahan grand", "হোটেল নূরজাহান গ্র্যান্ড"]
+    },
+    {
+      "id": "stay-comilla-2",
+      "districtSlug": "comilla",
+      "name": {
+        "en": "BARD Guest House (Lalmai)",
+        "bn": "বার্ড গেস্ট হাউস (লালমাই)"
       },
       "tier": "mid",
       "area": {
-        "en": "Kotbari & Kandirpar, Cumilla",
-        "bn": "কোটবাড়ি ও কান্দিরপাড়, কুমিল্লা"
+        "en": "Kotbari",
+        "bn": "কোটবাড়ি"
+      },
+      "address": {
+        "en": "BARD Campus, Kotbari, Cumilla",
+        "bn": "বার্ড প্রাঙ্গণ, কোটবাড়ি, কুমিল্লা"
+      },
+      "amenities": ["ac", "garden", "canteen", "security"],
+      "contactNote": {
+        "en": "Pre-booking required via BARD reception",
+        "bn": "অগ্রিম বুকিং প্রয়োজন (বার্ড অভ্যর্থনা)"
       },
       "priceBandBdt": {
-        "min": 1500,
-        "max": 4000
+        "min": 2200,
+        "max": 4200
       },
-      "districtSlug": "comilla",
       "isSponsored": false,
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["comilla", "bard guest house / cumilla club"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["comilla", "bard guest house (lalmai)", "বার্ড গেস্ট হাউস (লালমাই)"]
+    },
+    {
+      "id": "stay-comilla-3",
+      "districtSlug": "comilla",
+      "name": {
+        "en": "Hotel X & Kandirpar Inns",
+        "bn": "হোটেল এক্স ও কান্দিরপাড় আবাসিক"
+      },
+      "tier": "budget",
+      "area": {
+        "en": "Racecourse / Kandirpar",
+        "bn": "রেসকোর্স / কান্দিরপাড়"
+      },
+      "address": {
+        "en": "Jhautala / Kandirpar Main Rd, Cumilla",
+        "bn": "ঝাউতলা / কান্দিরপাড়, কুমিল্লা"
+      },
+      "amenities": ["ac", "wifi"],
+      "priceBandBdt": {
+        "min": 1200,
+        "max": 2800
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["comilla", "hotel x & kandirpar inns", "হোটেল এক্স ও কান্দিরপাড় আবাসিক"]
     }
   ],
   "traditions": [
     {
-      "slug": "comilla-living-tradition",
+      "slug": "comilla-tradition-1",
       "districtSlug": "comilla",
       "name": {
-        "en": "Cumilla Khadi Handspun Cotton",
-        "bn": "কুমিল্লার ঐতিহ্যবাহী খাদি কাপড়"
+        "en": "Cumilla Khadi Handloom (GI)",
+        "bn": "কুমিল্লার খাদি বস্ত্র (GI ঐতিহ্য)"
       },
       "description": {
-        "en": "Revived during the 1921 Swadeshi movement, Chandina and Cumilla weavers still hand-spin breathable khadi cotton for Panjabis and shawls.",
-        "bn": "১৯২১ সালের স্বদেশী আন্দোলনে জনপ্রিয় হয়ে ওঠা কুমিল্লা ও চান্দিনার হাতে বোনা খাদি বস্ত্র আজও দেশজুড়ে সমাদৃত।"
+        "en": "Hand-spun and hand-woven cotton fabrics popularized during the 1921 Swadeshi movement and still woven across Chandina and Mainamati.",
+        "bn": "চান্দিনা ও ময়নামতির হস্তচালিত তাঁতে বোনা শতবর্ষী খাদি কাপড়, যা স্বদেশী আন্দোলন থেকে বিশ্বখ্যাত।"
       },
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["comilla", "cumilla khadi handspun cotton", "কুমিল্লার ঐতিহ্যবাহী খাদি কাপড়"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["comilla", "cumilla khadi handloom (gi)", "কুমিল্লার খাদি বস্ত্র (GI ঐতিহ্য)"]
+    },
+    {
+      "slug": "comilla-tradition-2",
+      "districtSlug": "comilla",
+      "name": {
+        "en": "Lalmai Bamboo & Cane Basketry",
+        "bn": "লালমাইয়ের বাঁশ ও বেত শিল্প"
+      },
+      "description": {
+        "en": "Fine split-bamboo winnowing trays, lampshades, and decorative baskets sold outside BARD and Kotbari.",
+        "bn": "কোটবাড়ি ও লালমাই এলাকায় প্রজন্ম পরম্পরায় নির্মিত শৌখিন বাঁশ-বেতের গৃহসজ্জা পণ্য।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["comilla", "lalmai bamboo & cane basketry", "লালমাইয়ের বাঁশ ও বেত শিল্প"]
     }
   ],
   "stories": [
     {
-      "slug": "comilla-short-history",
+      "slug": "comilla-story-1",
       "districtSlug": "comilla",
       "title": {
-        "en": "Samatata Kingdom on the Lalmai Ridge",
-        "bn": "লালমাই পাহাড়ের প্রাচীন সমতট রাজ্য"
+        "en": "Samatata's Lost Buddhist University",
+        "bn": "প্রাচীন সমতটের বৌদ্ধ বিদ্যাপীঠ"
       },
       "summary": {
-        "en": "How 7th–12th century Buddhist rulers turned Mainamati into eastern Bengal's royal capital.",
-        "bn": "সপ্তম থেকে দ্বাদশ শতক পর্যন্ত সমতট রাজ্যের রাজধানী ময়নামতি ও শালবন বিহারের ইতিহাস।"
+        "en": "Before Dhaka rose, the Lalmai hills held a thriving monastic center.",
+        "bn": "ঢাকা শহরের বহু আগে লালমাই পাহাড় ছিল বাংলার অন্যতম প্রধান বৌদ্ধ জ্ঞানচর্চা কেন্দ্র।"
       },
       "body": {
-        "en": "Excavations across the 18km Lalmai-Mainamati ridge uncovered gold coins, bronze Buddha statues, and monastic universities of ancient Samatata, alongside the 1930s legacy of poet Kazi Nazrul Islam's stays in Cumilla.",
-        "bn": "লালমাই-ময়নামতি অঞ্চলে খননে প্রাচীন সমতট রাজ্যের স্বর্ণমুদ্রা, ব্রোঞ্জমূর্তি ও বৌদ্ধ বিশ্ববিদ্যালয়ের নিদর্শন পাওয়া গেছে, যা পরবর্তীতে কাজী নজরুল ইসলামের স্মৃতিবিজড়িত শহরে পরিণত হয়।"
+        "en": "Copperplates and silver coins recovered at Shalban Vihara illuminate the Khadga and Deva kings who ruled eastern Bengal from 650 to 900 CE.",
+        "bn": "শালবন বিহারে প্রাপ্ত তাম্রশাসন ও রৌপ্যমুদ্রা খড়্গ ও দেব রাজবংশের শাসনামলের সমৃদ্ধ ইতিহাস উন্মোচন করে।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "comilla",
-        "comilla history",
-        "samatata kingdom on the lalmai ridge",
-        "লালমাই পাহাড়ের প্রাচীন সমতট রাজ্য"
+        "history",
+        "samatata's lost buddhist university",
+        "প্রাচীন সমতটের বৌদ্ধ বিদ্যাপীঠ"
+      ]
+    },
+    {
+      "slug": "comilla-story-2",
+      "districtSlug": "comilla",
+      "title": {
+        "en": "Why Khadi Never Left Rajganj",
+        "bn": "রাজগঞ্জের খাদির অমলিন গল্প"
+      },
+      "summary": {
+        "en": "Coarse yarn became an emblem of self-reliance for an entire century.",
+        "bn": "স্বদেশী আন্দোলনের সুতাকাটা খাদি আজও কুমিল্লার প্রধান অর্থনৈতিক ও সাংস্কৃতিক পরিচয়।"
+      },
+      "body": {
+        "en": "From Gandhian spinning wheels in 1921 to modern block-printed panjabis, Rajganj's Khadi lanes remain busy daily.",
+        "bn": "১৯২১ সালের চরকা থেকে আজকের আধুনিক নকশার পাঞ্জাবি—রাজগঞ্জ খাদি মার্কেটে প্রতিদিন শত শত ক্রেতার ভিড় জমে।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "comilla",
+        "history",
+        "why khadi never left rajganj",
+        "রাজগঞ্জের খাদির অমলিন গল্প"
       ]
     }
   ],
   "events": [
     {
-      "slug": "comilla-annual-festival",
+      "slug": "comilla-event-1",
       "districtSlug": "comilla",
       "name": {
-        "en": "Cumilla Baishakhi & Winter Folk Fair",
-        "bn": "কুমিল্লা বৈশাখী ও শীতকালীন লোকমেলা"
+        "en": "Mainamati Buddhist & Craft Mela",
+        "bn": "ময়নামতি সংস্কৃতি ও খাদি মেলা"
       },
       "description": {
-        "en": "Seasonal cultural fair in Cumilla featuring local artisans, pitha stalls, folk music, and riverside gatherings.",
-        "bn": "কুমিল্লা জেলার ঐতিহ্যবাহী হস্তশিল্প, পিঠা উৎসব ও লোকসংগীতের বার্ষিক মেলা।"
+        "en": "Winter weekend gathering at Kotbari celebrating Khadi weavers, folk Baul troupes, and local pottery.",
+        "bn": "শীতকালে কোটবাড়িতে খাদি বস্ত্র, মৃৎশিল্প ও লোকসংগীতের উৎসবমুখর আয়োজন।"
       },
-      "months": [4, 11, 12],
-      "banglaCalendarNote": {
-        "en": "1st Boishakh & Agrahayan",
-        "bn": "১লা বৈশাখ ও অগ্রহায়ণ"
-      },
+      "months": [12, 1, 2],
       "location": {
-        "en": "Cumilla Sadar Town",
-        "bn": "কুমিল্লা সদর"
+        "en": "Kotbari & Town Hall",
+        "bn": "কোটবাড়ি ও টাউন হল"
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["comilla", "festival", "mela", "cumilla"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "comilla",
+        "festival",
+        "mainamati buddhist & craft mela",
+        "ময়নামতি সংস্কৃতি ও খাদি মেলা"
+      ]
     }
   ],
   "itineraries": [
     {
-      "slug": "comilla-weekend-itinerary",
+      "slug": "comilla-itinerary-1",
       "districtSlug": "comilla",
       "title": {
-        "en": "2-Day Cumilla Explorer Plan",
-        "bn": "কুমিল্লা ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+        "en": "Full-Day Cumilla Heritage, Hills & Rasmalai Loop",
+        "bn": "একদিনে কুমিল্লা ঐতিহ্য, লালমাই ও রসমালাই ভ্রমণ"
       },
-      "durationDays": 2,
+      "durationDays": 1,
       "summary": {
-        "en": "A balanced two-day route from Dhaka covering Shalban Vihara & Mainamati Museum, signature local dishes, and cultural landmarks.",
-        "bn": "ঢাকা থেকে যাতায়াতসহ শালবন বিহার ও ময়নামতি জাদুঘর, স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+        "en": "Day trip from Dhaka covering Kotbari ruins, WWII cemetery, BARD greenery, and Dharmasagar evening.",
+        "bn": "ঢাকা থেকে একদিনে শালবন বিহার, ওয়ার সিমেট্রি, বার্ড, ধর্মসাগর ও মনোহরপুর রসমালাই ভ্রমণ।"
       },
       "days": [
         {
           "dayNumber": 1,
           "title": {
-            "en": "Arrival & Shalban Vihara & Mainamati Museum",
-            "bn": "আগমন ও শালবন বিহার ও ময়নামতি জাদুঘর"
+            "en": "Kotbari Ruins to Kandirpar Sweets",
+            "bn": "কোটবাড়ি প্রত্নতত্ত্ব থেকে কান্দিরপাড় মিষ্টান্ন"
           },
-          "placeSlugs": ["shalban-vihara"],
+          "placeSlugs": [
+            "shalban-vihara",
+            "rupban-mura-kotbari",
+            "bard-lalmai-hills",
+            "mainamati-war-cemetery",
+            "dharmasagar-dighi"
+          ],
           "summary": {
-            "en": "Arrive from Dhaka, check into your local stay, explore Shalban Vihara & Mainamati Museum, and enjoy Matri Bhandar Cumilla Rasmalai for dinner.",
-            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে শালবন বিহার ও ময়নামতি জাদুঘর ঘুরে দেখুন এবং রাতে মাতৃভাণ্ডারের কুমিল্লার রসমালাই উপভোগ করুন।"
-          }
-        },
-        {
-          "dayNumber": 2,
-          "title": {
-            "en": "Mainamati Commonwealth War Cemetery & Return to Dhaka",
-            "bn": "ময়নামতি ওয়ার সিমেট্রি ও ঢাকায় ফেরা"
-          },
-          "placeSlugs": ["moynamoti-war-cemetery"],
-          "summary": {
-            "en": "Morning visit to Mainamati Commonwealth War Cemetery, pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
-            "bn": "সকালে ময়নামতি ওয়ার সিমেট্রি ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+            "en": "Kotbari Ruins to Kandirpar Sweets",
+            "bn": "কোটবাড়ি প্রত্নতত্ত্ব থেকে কান্দিরপাড় মিষ্টান্ন"
           }
         }
       ],
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["comilla", "itinerary", "2 day plan", "cumilla"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "comilla",
+        "itinerary",
+        "full-day cumilla heritage, hills & rasmalai loop",
+        "একদিনে কুমিল্লা ঐতিহ্য, লালমাই ও রসমালাই ভ্রমণ"
+      ]
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest-comilla-1",
+      "districtSlug": "comilla",
+      "name": {
+        "en": "Matri Bhandar (Est. 1930)",
+        "bn": "মাতৃ ভাণ্ডার (স্থাপিত ১৯৩০)"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "Monoharpur, Kandirpar",
+        "bn": "মনোহরপুর, কান্দিরপাড়"
+      },
+      "address": {
+        "en": "Monoharpur Rd (no branches elsewhere)",
+        "bn": "মনোহরপুর রোড (অন্য কোনো শাখা নেই)"
+      },
+      "signatureDishes": [
+        {
+          "en": "Authentic GI Rasmalai & Chhena",
+          "bn": "আসল রসমালাই ও ছানামুখী"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 150,
+        "max": 400
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["comilla", "matri bhandar (est. 1930)", "মাতৃ ভাণ্ডার (স্থাপিত ১৯৩০)"]
+    },
+    {
+      "id": "rest-comilla-2",
+      "districtSlug": "comilla",
+      "name": {
+        "en": "Bhagabati Pera Bhandar",
+        "bn": "ভগবতী পেড়া ভাণ্ডার"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "Monoharpur",
+        "bn": "মনোহরপুর"
+      },
+      "address": {
+        "en": "Opposite Rajrajeshwari Kali Bari, Monoharpur",
+        "bn": "রাজরাজেশ্বরী কালীবাড়ির বিপরীতে, মনোহরপুর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Kheer Pera & Rasmalai",
+          "bn": "ক্ষীর পেড়া ও রসমালাই"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 140,
+        "max": 350
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["comilla", "bhagabati pera bhandar", "ভগবতী পেড়া ভাণ্ডার"]
+    },
+    {
+      "id": "rest-comilla-3",
+      "districtSlug": "comilla",
+      "name": {
+        "en": "Hotel Nurjahan Restaurant",
+        "bn": "হোটেল নূরজাহান রেস্তোরাঁ"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Paduar Bazar Bishwa Road",
+        "bn": "পদুয়ার বাজার বিশ্বরোড"
+      },
+      "address": {
+        "en": "Dhaka–Chattogram Highway, Paduar Bazar",
+        "bn": "ঢাকা–চট্টগ্রাম মহাসড়ক, পদুয়ার বাজার"
+      },
+      "signatureDishes": [
+        {
+          "en": "Mutton Tehari & Gumti Boal Curry",
+          "bn": "খাসির তেহারি ও গোমতীর বোয়াল ভুনা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 250,
+        "max": 600
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["comilla", "hotel nurjahan restaurant", "হোটেল নূরজাহান রেস্তোরাঁ"]
+    },
+    {
+      "id": "rest-comilla-4",
+      "districtSlug": "comilla",
+      "name": {
+        "en": "Miami Dine-In Restaurant",
+        "bn": "মায়ামি ডাইন-ইন রেস্তোরাঁ"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Alekharchar, Cantt",
+        "bn": "আলেখারচর, ক্যান্টনমেন্ট"
+      },
+      "address": {
+        "en": "Dhaka–Chattogram Highway, Alekharchar",
+        "bn": "আলেখারচর, ঢাকা–চট্টগ্রাম মহাসড়ক"
+      },
+      "signatureDishes": [
+        {
+          "en": "Bengali Thali & Grilled Platter",
+          "bn": "বাঙালি থালি ও গ্রিল প্ল্যাটার"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 300,
+        "max": 750
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["comilla", "miami dine-in restaurant", "মায়ামি ডাইন-ইন রেস্তোরাঁ"]
+    },
+    {
+      "id": "rest-comilla-5",
+      "districtSlug": "comilla",
+      "name": {
+        "en": "Sheetal Bhandar & Khadi House",
+        "bn": "শীতল ভাণ্ডার ও খাদি কুটির"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "Kandirpar",
+        "bn": "কান্দিরপাড়"
+      },
+      "address": {
+        "en": "Rajganj–Monoharpur Crossing, Cumilla",
+        "bn": "রাজগঞ্জ–মনোহরপুর মোড়, কুমিল্লা"
+      },
+      "signatureDishes": [
+        {
+          "en": "Sponge Rasgulla & Malai Chamcham",
+          "bn": "স্পঞ্জ রসগোল্লা ও মালাই চমচম"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 120,
+        "max": 320
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["comilla", "sheetal bhandar & khadi house", "শীতল ভাণ্ডার ও খাদি কুটির"]
+    }
+  ],
+  "heritages": [
+    {
+      "slug": "comilla-heritage-1",
+      "districtSlug": "comilla",
+      "name": {
+        "en": "Mainamati-Lalmai Archaeological Belt",
+        "bn": "ময়নামতি-লালমাই প্রত্নতাত্ত্বিক বলয়"
+      },
+      "heritageType": "archaeological",
+      "summary": {
+        "en": "Over 50 catalogued Buddhist and early-medieval mounds stretching 17 km along the Lalmai ridge.",
+        "bn": "১৭ কিমি লালমাই পাহাড়জুড়ে ৫০টিরও বেশি প্রাচীন বৌদ্ধ বিহার ও স্তূপ ধ্বংসাবশেষ।"
+      },
+      "period": {
+        "en": "7th–12th century CE",
+        "bn": "৭ম–১২শ শতক"
+      },
+      "unescoFlag": false,
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "comilla",
+        "mainamati-lalmai archaeological belt",
+        "ময়নামতি-লালমাই প্রত্নতাত্ত্বিক বলয়"
+      ]
     }
   ]
 }

@@ -8,21 +8,13 @@
     "division": "chattogram",
     "tier": "preview",
     "tagline": {
-      "en": "Alutila mystery cave, Risang Waterfall, and scenic mountain road to Sajek",
-      "bn": "আলুটিলা গুহা, রিছাং ঝর্ণা ও সাজেক যাওয়ার পাহাড়ি প্রবেশদ্বার"
+      "en": "Alutila limestone cave, misty Risang cascade, Debota Pukur & primary gateway to Sajek clouds",
+      "bn": "আলুটিলা রহস্যময় গুহা, রিছাং ঝরনা, দেবতা পুকুর ও সাজেকের মেঘরাজ্যের প্রবেশদ্বার খাগড়াছড়ি"
     },
     "knownFor": [
       {
-        "en": "Alutila Cave & Suspension Bridge",
-        "bn": "আলুটিলা গুহা ও ঝুলন্ত সেতু"
-      },
-      {
-        "en": "Risang Waterfall",
-        "bn": "রিছাং ঝর্ণা"
-      },
-      {
-        "en": "Primary road gateway to Sajek Valley",
-        "bn": "সাজেক ভ্যালি যাওয়ার সড়কপথ"
+        "en": "Alutila Cave, Risang Waterfall, Sajek Gateway via Dighinala, Tareng & Bamboo Chicken",
+        "bn": "আলুটিলা গুহা, রিছাং ঝরনা, দিঘীনালা-সাজেক রুট ও বাঁশের ভেতর মুরগি রান্না"
       }
     ],
     "distanceFromDhakaKm": 272,
@@ -33,8 +25,8 @@
     "heroMedia": {
       "url": "/images/photos/khagrachari-hero.webp",
       "alt": {
-        "en": "Editorial vector vista representing Khagrachari district in chattogram division",
-        "bn": "চট্টগ্রাম বিভাগের খাগড়াছড়ি জেলার দৃশ্যপট"
+        "en": "Scenic landmark and cultural heritage of Khagrachari District",
+        "bn": "খাগড়াছড়ি জেলার ঐতিহাসিক ও প্রাকৃতিক দৃশ্যপট"
       },
       "credit": "Press Information Department (Wikimedia Commons)",
       "license": "cc0",
@@ -46,99 +38,301 @@
     "foreignVisitorInfo": {
       "permitRequired": true,
       "permitDetails": {
-        "en": "Foreign passport holders require prior CHT clearance / NOC from the Ministry of Home Affairs and Khagrachari DC Office (apply 7–10 days ahead with passport, visa copy, and itinerary). Army/BGB checkpoints verify clearance on routes toward Dighinala and Sajek Valley.",
-        "bn": "বিদেশি নাগরিকদের খাগড়াছড়ি ভ্রমণ এবং দীঘিনালা-সাজেক সড়ক ব্যবহারের জন্য স্বরাষ্ট্র মন্ত্রণালয় ও জেলা প্রশাসকের কার্যালয় থেকে ৭–১০ দিন আগে পূর্বানুমতি (এনওসি) নেওয়া বাধ্যতামূলক।"
+        "en": "Important: Non-Bangladeshi passport holders must obtain a Chittagong Hill Tracts Foreign Entry Permit (Ministry of Home Affairs / DC office clearance at least 7–10 days ahead) before traveling beyond Guimara/Matiranga.",
+        "bn": "বিদেশি নাগরিকদের খাগড়াছড়ি ও পার্বত্য চট্টগ্রামে ভ্রমণের আগে স্বরাষ্ট্র মন্ত্রণালয়/ডিসি অফিস থেকে বাধ্যতামূলক অনুমতিপত্র নিতে হয়।"
       },
       "atmAndCashNote": {
-        "en": "ATMs operate in Khagrachari town (Shapla Chattar); withdraw BDT cash before leaving for Alutila or Sajek.",
-        "bn": "শাপলা চত্বরে এটিএম আছে; আলুটিলা বা সাজেক যাওয়ার আগে নগদ টাকা সাথে নিন।"
+        "en": "ATMs operate in Khagrachari Sadar; carry BDT cash for local rickshaws, boats, and village eateries.",
+        "bn": "খাগড়াছড়ি সদরে এটিএম সুবিধা রয়েছে; স্থানীয় রিকশা, নৌকা ও বাজারের জন্য নগদ টাকা রাখুন।"
       },
       "networkCoverage": {
-        "en": "4G available in Khagrachari town; hill ridges drop intermittently (Robi/Teletalk strongest).",
-        "bn": "খাগড়াছড়ি শহরে ৪জি থাকে; পাহাড়ি পথে রবি/টেলিটক তুলনামূলক ভালো কাজ করে।"
+        "en": "Reliable 4G mobile coverage across Khagrachari Sadar and main tourist highways.",
+        "bn": "খাগড়াছড়ি সদর ও প্রধান সড়কে ভালো ৪জি নেটওয়ার্ক পাওয়া যায়।"
       },
       "etiquetteAndSafety": {
-        "en": "Seek consent before photographing Tripura, Chakma, or Marma villagers. Carry torches and gripped sandals for Alutila Cave.",
-        "bn": "স্থানীয় জনগোষ্ঠীর ছবি তোলার আগে অনুমতি নিন এবং আলুটিলা গুহায় টর্চ ও গ্রিপযুক্ত জুতা ব্যবহার করুন।"
+        "en": "Important: Non-Bangladeshi passport holders must obtain a Chittagong Hill Tracts Foreign Entry Permit (Ministry of Home Affairs / DC office clearance at least 7–10 days ahead) before traveling beyond Guimara/Matiranga.",
+        "bn": "বিদেশি নাগরিকদের খাগড়াছড়ি ও পার্বত্য চট্টগ্রামে ভ্রমণের আগে স্বরাষ্ট্র মন্ত্রণালয়/ডিসি অফিস থেকে বাধ্যতামূলক অনুমতিপত্র নিতে হয়।"
       },
-      "touristPoliceContact": "+8801320222222 (Emergency: 999)"
+      "touristPoliceContact": "01320-160999"
     },
     "nearbyDistrictSlugs": ["rangamati", "chattogram", "feni"],
-    "updatedAt": "2026-12-15",
-    "searchAliases": ["khagrachari", "khagrachhari", "খাগড়াছড়ি", "alutila", "risang", "sajek"]
+    "updatedAt": "2026-12-27",
+    "searchAliases": ["khagrachari", "khagrachhari", "খাগড়াছড়ি", "alutila", "risang", "sajek"],
+    "introStory": {
+      "en": "Sculpted by green bamboo valleys along the Chengi River, Khagrachari welcomes travelers with natural torchlit Alutila cavern treks, cool hillside waterfalls at Risang, Chakma-Tripura-Marma crafts, and Chander Gari convoys rising toward Sajek.",
+      "bn": "চেঙ্গী নদীর উপত্যকায় অবস্থিত খাগড়াছড়ি আলুটিলা প্রাকৃতিক গুহা, রিছাং ঝরনা, দেবতা পুকুর ও সাজেক ভ্যালি যাত্রার প্রধান প্রাণকেন্দ্র; চাকমা-ত্রিপুরা-মারমা সংস্কৃতিতে সমৃদ্ধ।"
+    },
+    "climateSummary": {
+      "en": "Mist settles over morning valleys Oct–Feb; monsoon turns Risang & Tareng dramatic green.",
+      "bn": "অক্টোবর–ফেব্রুয়ারিতে সকালের কুয়াশা ও মেঘ; বর্ষায় পাহাড়ি ঝরনাগুলো পূর্ণ হয়ে ওঠে।"
+    },
+    "upazilas": [
+      {
+        "en": "Khagrachari Sadar",
+        "bn": "Khagrachari Sadar"
+      },
+      {
+        "en": "Dighinala",
+        "bn": "Dighinala"
+      },
+      {
+        "en": "Matiranga",
+        "bn": "Matiranga"
+      },
+      {
+        "en": "Panchhari",
+        "bn": "Panchhari"
+      },
+      {
+        "en": "Mahalchhari",
+        "bn": "Mahalchhari"
+      },
+      {
+        "en": "Ramgarh",
+        "bn": "Ramgarh"
+      },
+      {
+        "en": "Manikchhari",
+        "bn": "Manikchhari"
+      },
+      {
+        "en": "Guimara",
+        "bn": "Guimara"
+      }
+    ],
+    "localTransportGuide": {
+      "en": "Hire Chander Gari (4WD open jeep) or CNG from Shapla Chattar Stand for a fixed half-day circuit covering Alutila, Risang, Hanging Bridge & Horticulture Park (BDT 1,500–2,200 CNG; 3,500–4,500 Chander Gari). Sajek jeeps depart Dighinala Army checkpost in escorted convoys (10:00 AM & 02:30 PM).",
+      "bn": "শাপলা চত্বর থেকে আলুটিলা-রিছাং-ঝুলন্ত সেতু ঘুরতে সিএনজি ১,৫০০–২,২০০ টাকা বা চাঁদের গাড়ি ৩,৫০০–৪,৫০০ টাকা। সাজেকের গাড়ি দিঘীনালা আর্মি এসকর্টে সকাল ১০টা ও দুপুর ২:৩০-এ ছাড়ে।"
+    },
+    "dailyBudgetBdt": {
+      "budget": {
+        "min": 1190,
+        "max": 1700
+      },
+      "mid": {
+        "min": 2880,
+        "max": 4680
+      },
+      "luxury": {
+        "min": 6120,
+        "max": 11520
+      }
+    },
+    "emergencyContacts": {
+      "touristPolice": "01320-160999",
+      "districtHospital": "Khagrachari Sadar Hospital (0371-61401)",
+      "fireService": "16163 / 999"
+    },
+    "directoryTags": ["hill", "nature", "heritage", "food"]
   },
   "places": [
     {
-      "slug": "alutila-cave",
+      "slug": "alutila-mysterious-cave",
       "districtSlug": "khagrachari",
       "name": {
-        "en": "Alutila Mysterious Cave",
-        "bn": "আলুটিলা রহস্যময় সুড়ঙ্গ গুহা"
+        "en": "Alutila Mysterious Cave & Tareng Ridge",
+        "bn": "আলুটিলা রহস্যময় গুহা ও তারেং"
       },
       "category": "nature",
       "coordinates": {
-        "lat": 23.1193,
-        "lng": 91.9847
+        "lat": 23.0812,
+        "lng": 91.9642
+      },
+      "upazila": {
+        "en": "Matiranga",
+        "bn": "Matiranga"
+      },
+      "howToReachFromSadar": {
+        "en": "15 min ride west of Shapla Chattar up Alutila hilltop on Chattogram highway (CNG BDT 150).",
+        "bn": "শাপলা চত্বর থেকে চট্টগ্রাম মহাসড়ক ধরে পশ্চিমে ১৫ মিনিট (সিএনজি ১৫০ টাকা)।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 110
       },
       "story": {
-        "en": "A 100-meter natural dark limestone cavern carved through forested hills above Khagrachari town, traversed by bamboo torchlight.",
-        "bn": "খাগড়াছড়ির সবুজ পাহাড়ের ভেতর প্রাকৃতিকভাবে সৃষ্ট ১০০ মিটার দীর্ঘ সুড়ঙ্গ গুহা, যা মশাল বা টর্চ জ্বালিয়ে পার হতে হয়।"
+        "en": "100-meter pitch-dark natural limestone cavern cut by an underground stream — traversed barefoot carrying blazing bamboo torches (moshals).",
+        "bn": "প্রাকৃতিক পাথুরে পাহাড়ের ভেতর প্রায় ১০০ মিটার দীর্ঘ অন্ধকার সুড়ঙ্গ গুহা; মশাল জ্বেলে শীতল জলধারার ওপর দিয়ে হেঁটে পাড়ি দিতে হয়।"
+      },
+      "entryFeeBdt": {
+        "min": 50,
+        "max": 50
       },
       "openingHours": {
         "en": "08:00–17:30 daily",
         "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
-      "entryFeeBdt": {
-        "min": 30,
-        "max": 100
-      },
       "bestMonths": [9, 10, 11, 12, 1, 2],
       "unescoFlag": false,
       "media": [
         {
-          "url": "/images/photos/khagrachari-hero.webp",
+          "url": "/images/photos/alutila-khagrachari.webp",
           "alt": {
-            "en": "Alutila forest hill cave steps in Khagrachari",
-            "bn": "খাগড়াছড়ির আলুটিলা পাহাড় ও গুহার প্রবেশপথ"
+            "en": "Alutila Mysterious Cave & Tareng Ridge",
+            "bn": "আলুটিলা রহস্যময় গুহা ও তারেং"
           },
-          "credit": "Press Information Department (Wikimedia Commons)",
-          "license": "cc0",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Distribution_of_agricultural_machinery_Khagrachhari_Hill_District_Council_2023-10-01_(PID-0013373).jpg",
-          "width": 1280,
-          "height": 720
+          "credit": "Pratim chakma (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Inside_view_of_Alutila_mysterious_cave,_Khagrachari,_Chittagong_Hill_Tracts.JPG",
+          "width": 1200,
+          "height": 900
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "khagrachari",
-        "alutila cave",
         "alutila mysterious cave",
-        "আলুটিলা রহস্যময় সুড়ঙ্গ গুহা"
+        "alutila mysterious cave & tareng ridge",
+        "আলুটিলা রহস্যময় গুহা ও তারেং"
       ]
     },
     {
-      "slug": "richang-waterfall",
+      "slug": "risang-waterfall",
       "districtSlug": "khagrachari",
       "name": {
-        "en": "Risang Waterfall",
-        "bn": "রিসাং ঝরনা"
+        "en": "Risang Natural Rock-Slide Waterfall",
+        "bn": "রিছাং ঝরনা"
       },
       "category": "nature",
       "coordinates": {
-        "lat": 23.1343,
-        "lng": 91.9997
+        "lat": 23.0725,
+        "lng": 91.9255
+      },
+      "upazila": {
+        "en": "Matiranga",
+        "bn": "Matiranga"
+      },
+      "howToReachFromSadar": {
+        "en": "15 min past Alutila Cave -> walk down paved steps or local bike taxi down the green gorge.",
+        "bn": "আলুটিলা গুহা পেরিয়ে ১০ কিমি দূরে মূল সড়ক থেকে সিঁড়ি ও ট্রেইল ধরে ২০ মিনিট নিচে নামা।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 120
       },
       "story": {
-        "en": "Stepped natural rock-slide waterfall tucked in Matiranga hills, popular for sliding down smooth stone cascades.",
-        "bn": "মাটিরাঙ্গা পাহাড়ের কোলে অবস্থিত মসৃণ পাথুরে ঢালু ঝরনা, যেখানে পর্যটকরা প্রাকৃতিক ওয়াটার স্লাইড উপভোগ করেন।"
+        "en": "40-degree natural sandstone water-slide where crystal hill streams tumble over moss-free rock terraces amid bamboo groves.",
+        "bn": "পাহাড়ি ঢালে প্রাকৃতিক পাথরের ঢালু স্লাইডবিশিষ্ট ঝরনা; পর্যটকদের স্নান ও প্রকৃতি উপভোগের প্রিয় স্থান।"
       },
       "openingHours": {
-        "en": "08:00–17:00 daily",
-        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:০০"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [9, 10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/shuvolong-waterfall.webp",
+          "alt": {
+            "en": "Risang Natural Rock-Slide Waterfall",
+            "bn": "রিছাং ঝরনা"
+          },
+          "credit": "Salim_Khandoker (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shuvolong_waterfall,_Rangamati_.jpg",
+          "width": 600,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "khagrachari",
+        "risang waterfall",
+        "risang natural rock-slide waterfall",
+        "রিছাং ঝরনা"
+      ]
+    },
+    {
+      "slug": "sajek-dighinala-corridor",
+      "districtSlug": "khagrachari",
+      "name": {
+        "en": "Dighinala Gateway & Cloud Ridge (Sajek Route)",
+        "bn": "দিঘীনালা ও সাজেক মেঘপথ করিডোর"
+      },
+      "category": "hill",
+      "coordinates": {
+        "lat": 23.2612,
+        "lng": 92.0752
+      },
+      "upazila": {
+        "en": "Dighinala",
+        "bn": "Dighinala"
+      },
+      "howToReachFromSadar": {
+        "en": "45 min north to Dighinala Bazar -> join 10:00 AM / 02:30 PM Chander Gari convoy east across Baghaichhari hills.",
+        "bn": "খাগড়াছড়ি থেকে দিঘীনালা ৪৫ মিনিট -> সকাল ১০টা ও দুপুর ২:৩০ আর্মি এসকর্টে চাঁদের গাড়িতে মেঘের রাজ্যে যাত্রা।"
+      },
+      "recommendedDurationMin": {
+        "min": 180,
+        "max": 360
+      },
+      "story": {
+        "en": "High-altitude Chander Gari roller-coaster ascent from Khagrachari through Dighinala mist toward Bangladesh's iconic cloud valleys.",
+        "bn": "দিঘীনালা হয়ে উঁচু পাহাড়ি মেঘে ভেসে সাজেক উপত্যকায় যাওয়ার রোমাঞ্চকর চাঁদের গাড়ি যাত্রা।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [9, 10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/sajek-valley.webp",
+          "alt": {
+            "en": "Dighinala Gateway & Cloud Ridge (Sajek Route)",
+            "bn": "দিঘীনালা ও সাজেক মেঘপথ করিডোর"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "khagrachari",
+        "sajek dighinala corridor",
+        "dighinala gateway & cloud ridge (sajek route)",
+        "দিঘীনালা ও সাজেক মেঘপথ করিডোর"
+      ]
+    },
+    {
+      "slug": "horticulture-hanging-bridge",
+      "districtSlug": "khagrachari",
+      "name": {
+        "en": "Zilla Parishad Horticulture Park & Hanging Bridge",
+        "bn": "জেলা পরিষদ হর্টিকালচার পার্ক ও ঝুলন্ত সেতু"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 23.1185,
+        "lng": 91.9762
+      },
+      "upazila": {
+        "en": "Khagrachari Sadar",
+        "bn": "Khagrachari Sadar"
+      },
+      "howToReachFromSadar": {
+        "en": "10 min CNG from Shapla Chattar toward Zero Mile.",
+        "bn": "শাপলা চত্বর থেকে জিরো মাইল সংলগ্ন ১০ মিনিটের পথ।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 90
+      },
+      "story": {
+        "en": "Hilltop botanical garden spanned by a vibrant lakeside cable suspension bridge overlooking bamboo valleys.",
+        "bn": "হ্রদ ও সবুজ পাহাড়ের ওপর নির্মিত রঙিন ঝুলন্ত সেতু ও উদ্যান।"
       },
       "entryFeeBdt": {
-        "min": 20,
-        "max": 50
+        "min": 30,
+        "max": 30
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
       "bestMonths": [9, 10, 11, 12, 1, 2],
       "unescoFlag": false,
@@ -146,35 +340,96 @@
         {
           "url": "/images/photos/khagrachari-hero.webp",
           "alt": {
-            "en": "Green hills and cascade around Khagrachari",
-            "bn": "খাগড়াছড়ির সবুজ পাহাড়ি ঝরনা"
+            "en": "Zilla Parishad Horticulture Park & Hanging Bridge",
+            "bn": "জেলা পরিষদ হর্টিকালচার পার্ক ও ঝুলন্ত সেতু"
           },
-          "credit": "Press Information Department (Wikimedia Commons)",
-          "license": "cc0",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Distribution_of_agricultural_machinery_Khagrachhari_Hill_District_Council_2023-10-01_(PID-0013373).jpg",
-          "width": 1280,
-          "height": 720
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["khagrachari", "richang waterfall", "risang waterfall", "রিসাং ঝরনা"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "khagrachari",
+        "horticulture hanging bridge",
+        "zilla parishad horticulture park & hanging bridge",
+        "জেলা পরিষদ হর্টিকালচার পার্ক ও ঝুলন্ত সেতু"
+      ]
+    },
+    {
+      "slug": "debota-pukur-lake",
+      "districtSlug": "khagrachari",
+      "name": {
+        "en": "Debota Pukur (Sacred Hilltop Lake)",
+        "bn": "দেবতা পুকুর"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 22.9712,
+        "lng": 92.0085
+      },
+      "upazila": {
+        "en": "Mahalchhari (Nunchhari)",
+        "bn": "Mahalchhari (Nunchhari)"
+      },
+      "howToReachFromSadar": {
+        "en": "35 min south along Khagrachari–Rangamati highway to Maischhari -> 20 min stair hike up Tripura hills.",
+        "bn": "রাঙ্গামাটি মহাসড়কের নুনছড়ি হয়ে সিঁড়ি ভেঙে পাহাড়চূড়ায় অবস্থিত।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 110
+      },
+      "story": {
+        "en": "Crystal freshwater crater lake sitting remarkably at ~1,000 ft elevation on a forested ridge, revered in Tripura folklore.",
+        "bn": "সমতল থেকে প্রায় ১,০০০ ফুট উঁচু পাহাড়চূড়ায় সারা বছর স্বচ্ছ পানিতে ভরা প্রাকৃতিক পুকুর ও ত্রিপুরা জনগোষ্ঠীর পবিত্র স্থান।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [9, 10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/boga-lake.webp",
+          "alt": {
+            "en": "Debota Pukur (Sacred Hilltop Lake)",
+            "bn": "দেবতা পুকুর"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "khagrachari",
+        "debota pukur lake",
+        "debota pukur (sacred hilltop lake)",
+        "দেবতা পুকুর"
+      ]
     }
   ],
   "foods": [
     {
-      "slug": "khagrachari-banshkoral-chicken",
+      "slug": "khagrachari-bamboo-chicken",
       "districtSlug": "khagrachari",
       "name": {
-        "en": "Bamboo Shoot Pork/Chicken & Chakma Hebang",
-        "bn": "বাঁশকোড়ল ও পাহাড়ি হেবাং"
+        "en": "Bamboo Chicken (Chunga Chicken) & Mundi",
+        "bn": "বাঁশের ভেতর রান্না ব্যাম্বু চিকেন ও মুন্ডি"
       },
       "description": {
-        "en": "Tender bamboo shoots cooked with hill spices and steamed banana-leaf wrapped fish or chicken.",
-        "bn": "কচি বাঁশকোড়ল ভাজি ও কলাপাতায় ভাপে রান্না ঐতিহ্যবাহী পাহাড়ি হেবাং।"
+        "en": "Spiced hill chicken sealed inside green muli-bamboo tubes and roasted directly over charcoal with indigenous sabarang herbs.",
+        "bn": "কচি বাঁশের চোঙায় পাহাড়ি মসলা ও সাবারাং পাতায় মুরগির মাংস পুড়িয়ে তৈরি ঐতিহ্যবাহী পদ।"
       },
       "priceRangeBdt": {
-        "min": 180,
-        "max": 350
+        "min": 280,
+        "max": 520
       },
       "whereToTry": [
         {
@@ -183,313 +438,725 @@
             "bn": "সিস্টেম রেস্তোরাঁ"
           },
           "area": {
-            "en": "Pankhaiya Para, Khagrachari",
-            "bn": "পানখাইয়া পাড়া, খাগড়াছড়ি"
+            "en": "Pankhaiyapara",
+            "bn": "পানখাইয়াপাড়া"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/bamboo-chicken.webp",
+        "alt": {
+          "en": "Bamboo Chicken (Chunga Chicken) & Mundi",
+          "bn": "বাঁশের ভেতর রান্না ব্যাম্বু চিকেন ও মুন্ডি"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "khagrachari",
+        "khagrachari bamboo chicken",
+        "bamboo chicken (chunga chicken) & mundi",
+        "বাঁশের ভেতর রান্না ব্যাম্বু চিকেন ও মুন্ডি"
+      ]
+    },
+    {
+      "slug": "hebang-bamboo-shoots",
+      "districtSlug": "khagrachari",
+      "name": {
+        "en": "Bashkorol (Bamboo Shoot Curry) & Banana-Leaf Hebang",
+        "bn": "বাঁশকোড়ল ভাজি ও কলাপাতার হেবাং"
+      },
+      "description": {
+        "en": "Tender fermented bamboo shoots and river fish steamed in banana-leaf packets over embers.",
+        "bn": "বাঁশের কচি কোড়ল এবং কলাপাতায় মোড়ানো ঝাল-টক হেবাং।"
+      },
+      "priceRangeBdt": {
+        "min": 180,
+        "max": 380
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "System / Izor Kitchen",
+            "bn": "সিস্টেম / ইজর রেস্টুরেন্ট"
+          },
+          "area": {
+            "en": "Pankhaiyapara",
+            "bn": "পানখাইয়াপাড়া"
           }
         }
       ],
       "media": {
         "url": "/images/photos/bamboo-shot-curry.webp",
         "alt": {
-          "en": "Hill bamboo shoot and spiced curry",
-          "bn": "পাহাড়ি বাঁশকোড়ল ও ঐতিহ্যবাহী পদ"
+          "en": "Bashkorol (Bamboo Shoot Curry) & Banana-Leaf Hebang",
+          "bn": "বাঁশকোড়ল ভাজি ও কলাপাতার হেবাং"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "khagrachari",
-        "khagrachari banshkoral chicken",
-        "bamboo shoot pork/chicken & chakma hebang",
-        "বাঁশকোড়ল ও পাহাড়ি হেবাং"
+        "hebang bamboo shoots",
+        "bashkorol (bamboo shoot curry) & banana-leaf hebang",
+        "বাঁশকোড়ল ভাজি ও কলাপাতার হেবাং"
       ]
     },
     {
-      "slug": "khagrachari-signature-specialty",
+      "slug": "khagrachari-mundi-peda",
       "districtSlug": "khagrachari",
       "name": {
-        "en": "Mezban Beef & Kala Bhuna Platter",
-        "bn": "চট্টগ্রামের মেজবানি মাংস ও কালা ভুনা"
+        "en": "Chakma Mundi Rice Noodles & Hill Pineapple",
+        "bn": "পাহাড়ি মুন্ডি ও মধুরস আনারস"
       },
       "description": {
-        "en": "Rich, slow-spiced beef bhuna simmered in traditional coastal spice blends with plain rice.",
-        "bn": "ঐতিহ্যবাহী মসলায় দীর্ঘক্ষণ কষানো ঘন কালচে মাংস ভুনা ও সাদা ভাত।"
+        "en": "Silky handmade rice noodles topped with dry-fish broth, crushed chillies, and fresh sweet hillside pineapples.",
+        "bn": "গরম শুঁটকি-লেবু স্যুপসহ চালের নুডলস 'মুন্ডি' এবং সুমিষ্ট পাহাড়ি আনারস।"
       },
       "priceRangeBdt": {
-        "min": 220,
-        "max": 520
+        "min": 70,
+        "max": 180
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Khagrachari Central Bazaar & Heritage Hotels",
-            "bn": "খাগড়াছড়ি কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+            "en": "Pankhaiyapara Hill Stalls",
+            "bn": "পানখাইয়াপাড়া"
           },
           "area": {
             "en": "Khagrachari Sadar",
-            "bn": "খাগড়াছড়ি সদর"
+            "bn": "সদর"
           }
         }
       ],
       "media": {
-        "url": "/images/photos/khulna-chui-jhal-beef.webp",
+        "url": "/images/photos/mundi-hill-noodles.webp",
         "alt": {
-          "en": "Mezban Beef & Kala Bhuna Platter",
-          "bn": "চট্টগ্রামের মেজবানি মাংস ও কালা ভুনা"
+          "en": "Chakma Mundi Rice Noodles & Hill Pineapple",
+          "bn": "পাহাড়ি মুন্ডি ও মধুরস আনারস"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-26",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "khagrachari",
-        "mezban beef & kala bhuna platter",
-        "চট্টগ্রামের মেজবানি মাংস ও কালা ভুনা"
+        "khagrachari mundi peda",
+        "chakma mundi rice noodles & hill pineapple",
+        "পাহাড়ি মুন্ডি ও মধুরস আনারস"
       ]
     }
   ],
   "products": [],
   "routes": [
     {
-      "id": "dhaka-khagrachari-bus",
+      "id": "dhaka-khagrachari-bus-1",
       "districtSlug": "khagrachari",
       "origin": "dhaka",
       "summaryMode": "bus",
       "easiestBadge": true,
-      "totalDistanceKm": 272,
+      "totalDistanceKm": 268,
       "totalDurationMin": {
-        "min": 357,
-        "max": 483
+        "min": 390,
+        "max": 448
       },
       "totalFareBdt": {
-        "min": 800,
-        "max": 1450
+        "min": 650,
+        "max": 1400
       },
-      "tips": {
-        "en": "Foreigners require advance Ministry of Home Affairs / DC permit before entering CHT.",
-        "bn": "বিদেশি পর্যটকদের পার্বত্য চট্টগ্রামে প্রবেশের আগে সরকারি অনুমতি নেওয়া বাধ্যতামূলক।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Non-AC Coach (Shanti / Hanif / Shyamoli)",
+            "bn": "নন-এসি কোচ (শান্তি / হানিফ)"
+          },
+          "fareBdt": {
+            "min": 680,
+            "max": 680
+          }
+        },
+        {
+          "className": {
+            "en": "AC Coach (Saint Martin / Shanti)",
+            "bn": "এসি কোচ (সেন্টমার্টিন / শান্তি)"
+          },
+          "fareBdt": {
+            "min": 1300,
+            "max": 1300
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Morning (07:30–10:30) and Overnight (21:30–23:30) from Fakirapul / Arambagh / Kalyanpur",
+        "bn": "সকাল ৭:৩০–১০:৩০ ও রাত ৯:৩০–১১:৩০ (আরামবাগ-ফকিরাপুল-কল্যাণপুর)"
       },
+      "localLastMile": {
+        "en": "Arrive Shapla Chattar at ~06:00 AM -> book System lunch & full-day Chander Gari",
+        "bn": "শাপলা চত্বরে নেমে সকালের নাস্তা সেরে চাঁদের গাড়ি বা সিএনজি নিন"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "bus",
           "fromHub": {
-            "en": "Sayedabad / Arambagh Bus Counter, Dhaka",
-            "bn": "সায়েদাবাদ / আরামবাগ বাস কাউন্টার, ঢাকা"
+            "en": "Dhaka (Arambagh/Sayedabad)",
+            "bn": "ঢাকা (আরামবাগ)"
           },
           "toHub": {
-            "en": "Khagrachari Sites",
-            "bn": "খাগড়াছড়ি দর্শনীয় স্থান"
+            "en": "Khagrachari (Shapla Chattar)",
+            "bn": "খাগড়াছড়ি (শাপলা চত্বর)"
           },
-          "operators": [],
+          "operators": ["Shanti Paribahan", "Saint Martin Hyundai", "Hanif Enterprise", "Soudia"],
           "durationMin": {
-            "min": 357,
-            "max": 483
+            "min": 390,
+            "max": 448
           },
           "fareBdt": {
-            "min": 800,
-            "max": 1450
-          },
-          "note": {
-            "en": "Take a direct overnight coach (Shanti Paribahan, Saintmartin, Shyamoli) from Dhaka to Khagrachari Shapla Chattar.",
-            "bn": "ঢাকা থেকে শান্তি পরিবহন বা শ্যামলী বাসে সরাসরি খাগড়াছড়ি শাপলা চত্বরে পৌঁছান।"
+            "min": 650,
+            "max": 1400
           }
         }
       ],
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["khagrachari", "dhaka", "bus", "dhaka to khagrachari"]
     },
     {
-      "id": "dhaka-khagrachari-train-alt",
+      "id": "dhaka-khagrachari-train-2",
       "districtSlug": "khagrachari",
       "origin": "dhaka",
       "summaryMode": "train",
       "easiestBadge": false,
-      "totalDistanceKm": 272,
+      "totalDistanceKm": 310,
       "totalDurationMin": {
-        "min": 293,
-        "max": 391
+        "min": 420,
+        "max": 483
       },
       "totalFareBdt": {
-        "min": 381,
-        "max": 1224
+        "min": 450,
+        "max": 950
       },
-      "tips": {
-        "en": "Intercity rail services connect Kamalapur/Airport stations toward the Khagrachari corridor; verify seat availability on eticket.railway.gov.bd.",
-        "bn": "কমলাপুর ও বিমানবন্দর স্টেশন থেকে এই রুটে আন্তঃনগর ট্রেন চলাচল করে; ভ্রমণের আগে বাংলাদেশ রেলওয়ে ই-টিকিটে আসন যাচাই করুন।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Train to Feni + Local Coach via Ramgarh",
+            "bn": "ফেনী পর্যন্ত ট্রেন + রামগড় হয়ে বাস"
+          },
+          "fareBdt": {
+            "min": 520,
+            "max": 520
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Board Feni-bound express -> transfer at Mohipal onto Ramgarh–Khagrachari hill coach (2.5h)",
+        "bn": "ফেনী নেমে মহিপালে রামগড়-খাগড়াছড়ি বাসে ২.৫ ঘণ্টায় পৌঁছানো যায়"
       },
+      "localLastMile": {
+        "en": "Feni–Khagrachari coaches pass Matiranga & Alutila directly into Shapla Chattar",
+        "bn": "রামগড়-মাটিরাঙ্গা হয়ে সরাসরি শাপলা চত্বরে নামে"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "train",
           "fromHub": {
-            "en": "Kamalapur Railway Station, Dhaka",
-            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+            "en": "Dhaka Kamalapur",
+            "bn": "ঢাকা কমলাপুর"
           },
           "toHub": {
-            "en": "Khagrachari Railway Corridor",
-            "bn": "খাগড়াছড়ি রেলওয়ে করিডোর"
+            "en": "Feni Junction",
+            "bn": "ফেনী জংশন"
           },
-          "operators": [],
+          "operators": ["Bangladesh Railway"],
           "durationMin": {
-            "min": 293,
-            "max": 391
+            "min": 240,
+            "max": 276
           },
           "fareBdt": {
-            "min": 381,
-            "max": 1224
+            "min": 270,
+            "max": 540
+          }
+        },
+        {
+          "mode": "bus",
+          "fromHub": {
+            "en": "Feni (Mohipal)",
+            "bn": "ফেনী (মহিপালে)"
           },
-          "note": {
-            "en": "Comfortable rail option; take a local CNG from the nearest junction station if required.",
-            "bn": "আরামদায়ক রেল রুট; প্রয়োজনে নিকটবর্তী জংশন স্টেশন থেকে সিএনজিতে সদরে যাওয়া যায়।"
+          "toHub": {
+            "en": "Khagrachari",
+            "bn": "খাগড়াছড়ি"
+          },
+          "operators": ["Shanti Paribahan (Local)", "Pahari Coach"],
+          "durationMin": {
+            "min": 165,
+            "max": 190
+          },
+          "fareBdt": {
+            "min": 180,
+            "max": 250
           }
         }
       ],
-      "lastVerified": "2026-12-26",
-      "updatedAt": "2026-12-26",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["khagrachari", "dhaka", "train", "dhaka to khagrachari"]
     }
   ],
   "stays": [
     {
-      "id": "stay-khagrachari-parjatan",
+      "id": "stay-khagrachari-1",
+      "districtSlug": "khagrachari",
       "name": {
-        "en": "Parjatan Motel / Hotel Eco Chari",
-        "bn": "পর্যটন মোটেল / হোটেল ইকো ছড়ি"
+        "en": "Parjatan Motel Khagrachari",
+        "bn": "পর্যটন মোটেল খাগড়াছড়ি"
       },
       "tier": "mid",
       "area": {
-        "en": "Zero Mile & Chengi River, Khagrachari",
-        "bn": "জিরো মাইল ও চেঙ্গী নদীর তীর"
+        "en": "Zero Mile",
+        "bn": "জিরো মাইল"
       },
+      "address": {
+        "en": "Chengi Riverbank, Narikel Bagan, Khagrachari",
+        "bn": "চেঙ্গী নদীর পাড়, জিরো মাইল"
+      },
+      "amenities": ["ac", "wifi", "restaurant", "parking"],
       "priceBandBdt": {
-        "min": 2000,
-        "max": 4500
+        "min": 2500,
+        "max": 5200
       },
-      "districtSlug": "khagrachari",
       "isSponsored": false,
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["khagrachari", "parjatan motel / hotel eco chari"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["khagrachari", "parjatan motel khagrachari", "পর্যটন মোটেল খাগড়াছড়ি"]
+    },
+    {
+      "id": "stay-khagrachari-2",
+      "districtSlug": "khagrachari",
+      "name": {
+        "en": "Hotel Gaia & Aranya Bilash",
+        "bn": "হোটেল গাইয়া ও অরণ্য বিলাস"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Shapla Chattar / Zero Mile",
+        "bn": "শাপলা চত্বর"
+      },
+      "address": {
+        "en": "Narikel Bagan Main Road, Khagrachari",
+        "bn": "নারিকেল বাগান রোড, খাগড়াছড়ি"
+      },
+      "amenities": ["ac", "wifi", "restaurant"],
+      "priceBandBdt": {
+        "min": 2200,
+        "max": 4800
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["khagrachari", "hotel gaia & aranya bilash", "হোটেল গাইয়া ও অরণ্য বিলাস"]
+    },
+    {
+      "id": "stay-khagrachari-3",
+      "districtSlug": "khagrachari",
+      "name": {
+        "en": "Hotel Ecomoy & Green Star",
+        "bn": "হোটেল ইকোময় ও গ্রীন স্টার"
+      },
+      "tier": "budget",
+      "area": {
+        "en": "Shapla Chattar",
+        "bn": "শাপলা চত্বর"
+      },
+      "address": {
+        "en": "Shapla Chattar Main Road, Khagrachari",
+        "bn": "শাপলা চত্বর, খাগড়াছড়ি"
+      },
+      "amenities": ["ac", "wifi"],
+      "priceBandBdt": {
+        "min": 950,
+        "max": 2200
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["khagrachari", "hotel ecomoy & green star", "হোটেল ইকোময় ও গ্রীন স্টার"]
     }
   ],
   "traditions": [
     {
-      "slug": "khagrachari-living-tradition",
+      "slug": "khagrachari-tradition-1",
       "districtSlug": "khagrachari",
       "name": {
-        "en": "Baisu, Sangrai & Bizu (Boishabi)",
-        "bn": "ত্রিপুরা, মারমা ও চাকমাদের বৈসাবি উৎসব"
+        "en": "Biju, Boisuk & Sangrai New Year (Boishabi)",
+        "bn": "বিজু, বৈসুক ও সাংগ্রাই (বৈসাবি)"
       },
       "description": {
-        "en": "Every April, Khagrachari's Tripura, Marma, and Chakma communities unite for Boishabi—three days of floral water blessings and hill folk dances.",
-        "bn": "চৈত্র সংক্রান্তি ও নববর্ষে খাগড়াছড়ির ত্রিপুরা, মারমা ও চাকমা জনগোষ্ঠী সম্মিলিতভাবে বৈসাবি উৎসব পালন করে।"
+        "en": "Three-day spring water festival held mid-April across Chakma, Tripura, and Marma villages along the Chengi River.",
+        "bn": "চৈত্র-বৈশাখে চাকমা, ত্রিপুরা ও মারমা জনগোষ্ঠীর ঐতিহ্যবাহী বর্ষবরণ ও জলকেলি উৎসব।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "khagrachari",
-        "baisu, sangrai & bizu (boishabi)",
-        "ত্রিপুরা, মারমা ও চাকমাদের বৈসাবি উৎসব"
+        "biju, boisuk & sangrai new year (boishabi)",
+        "বিজু, বৈসুক ও সাংগ্রাই (বৈসাবি)"
+      ]
+    },
+    {
+      "slug": "khagrachari-tradition-2",
+      "districtSlug": "khagrachari",
+      "name": {
+        "en": "Backstrap Pinon-Hadi & Bamboo Weaving",
+        "bn": "কোমরতাঁতে পিনন-হাদি বুনন"
+      },
+      "description": {
+        "en": "Geometric indigo, crimson, and marigold hill textiles woven manually on wooden backstrap looms.",
+        "bn": "পাহাড়ি নারীদের কোমরতাঁতে হাতে বোনা নকশাদার পিনন-হাদি ও গামছা।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "khagrachari",
+        "backstrap pinon-hadi & bamboo weaving",
+        "কোমরতাঁতে পিনন-হাদি বুনন"
       ]
     }
   ],
   "stories": [
     {
-      "slug": "khagrachari-short-history",
+      "slug": "khagrachari-story-1",
       "districtSlug": "khagrachari",
       "title": {
-        "en": "The Chengi River Valley Gateway",
-        "bn": "চেঙ্গী উপত্যকার ইতিহাস"
+        "en": "Inside Alutila With Blazing Moshals",
+        "bn": "মশাল হাতে আলুটিলা গুহা জয়ের রোমাঞ্চ"
       },
       "summary": {
-        "en": "How Khagrachari became the cultural crossroads for northern Chittagong Hill Tracts and Sajek.",
-        "bn": "চেঙ্গী নদীর অববাহিকায় খাগড়াছড়ির পাহাড়ি জনপদ ও সাজেক ভ্রমণের প্রবেশদ্বারের ইতিহাস।"
+        "en": "Stepping into 100 meters of living cave stream beneath the Matiranga ridge.",
+        "bn": "পাথুরে পাহাড়ের তলদেশে মশালের আলোয় ঠান্ডা ঝিরিপথ পাড়ি দেওয়ার অভিজ্ঞতা।"
       },
       "body": {
-        "en": "Named after wild khagra reeds along the Chengi River, Khagrachari bridges Tripura, Chakma, and Marma traditions and serves as the primary jeep route up to the cloud ridges of Sajek.",
-        "bn": "চেঙ্গী নদীর তীরের খাগড়া বন থেকে নামকরণ হওয়া খাগড়াছড়ি ত্রিপুরা, চাকমা ও মারমা সংস্কৃতির মিলনস্থল এবং সাজেক ভ্যালির প্রধান যাতায়াত পথ।"
+        "en": "No electric wires light the interior — travelers buy split-bamboo kerosene torches at the gate and wade ankle-deep across icy spring flow to exit on the far valley slope.",
+        "bn": "বিদ্যুতের আলোহীন গুহার ভেতরে মশাল জ্বালিয়ে প্রবাহমান ঠান্ডা পানির ওপর দিয়ে হেঁটে বের হওয়ার রোমাঞ্চ সারাজীবন মনে থাকে।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "khagrachari",
-        "khagrachari history",
-        "the chengi river valley gateway",
-        "চেঙ্গী উপত্যকার ইতিহাস"
+        "history",
+        "inside alutila with blazing moshals",
+        "মশাল হাতে আলুটিলা গুহা জয়ের রোমাঞ্চ"
+      ]
+    },
+    {
+      "slug": "khagrachari-story-2",
+      "districtSlug": "khagrachari",
+      "title": {
+        "en": "Why Convoy Escorts Guide Sajek",
+        "bn": "দিঘীনালা আর্মি এসকর্ট ও সাজেক যাত্রা"
+      },
+      "summary": {
+        "en": "Single-lane cloud ridge roads stay orderly through scheduled morning and afternoon departures.",
+        "bn": "খাড়া পাহাড়ি সড়কে শৃঙ্খলা ও নিরাপত্তার জন্য প্রতিদিন নির্দিষ্ট সময়ে কনভয় চলাচল করে।"
+      },
+      "body": {
+        "en": "Twice daily from Baghaichhari checkpost, dozens of Chander Garis climb side-by-side through mist toward the hilltops.",
+        "bn": "প্রতিদিন সকাল ১০টা ও দুপুর ২:৩০-এ বাঘাইহাট আর্মি চেকপোস্ট থেকে সারিবদ্ধ চাঁদের গাড়ি পাহাড়ে ওঠে।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "khagrachari",
+        "history",
+        "why convoy escorts guide sajek",
+        "দিঘীনালা আর্মি এসকর্ট ও সাজেক যাত্রা"
       ]
     }
   ],
   "events": [
     {
-      "slug": "khagrachari-annual-festival",
+      "slug": "khagrachari-event-1",
       "districtSlug": "khagrachari",
       "name": {
-        "en": "Boisabi Hill New Year Festival",
-        "bn": "খাগড়াছড়ি বৈসাবি উৎসব"
+        "en": "Boishabi Hill Festival",
+        "bn": "বৈসাবি উৎসব (খাগড়াছড়ি)"
       },
       "description": {
-        "en": "Tripura Baisu, Marma Sangrai, and Chakma Biju festivities along the Chengi River.",
-        "bn": "চেঙ্গী নদীর তীরে ত্রিপুরা, মারমা ও চাকমা সম্প্রদায়ের বর্ণিল বৈসাবি উৎসব।"
+        "en": "Panta/Pajan tasting, Chengi flower-floating morning, and traditional hill dances every April 12–15.",
+        "bn": "প্রতি বছর ১২–১৫ এপ্রিল চেঙ্গী নদীতে ফুল ভাসানো ও ঐতিহ্যবাহী নৃত্য-উৎসব।"
       },
       "months": [4],
-      "banglaCalendarNote": {
-        "en": "Mid-April",
-        "bn": "মধ্য এপ্রিল"
-      },
       "location": {
-        "en": "Chengi River & Khagrachari Town",
-        "bn": "চেঙ্গী নদী ও খাগড়াছড়ি শহর"
+        "en": "Khagrachari Chengi Ghat & Pankhaiyapara",
+        "bn": "চেঙ্গী ঘাট ও পানখাইয়াপাড়া"
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["khagrachari", "festival", "mela", "khagrachari"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "khagrachari",
+        "festival",
+        "boishabi hill festival",
+        "বৈসাবি উৎসব (খাগড়াছড়ি)"
+      ]
     }
   ],
   "itineraries": [
     {
-      "slug": "khagrachari-weekend-itinerary",
+      "slug": "khagrachari-itinerary-1",
       "districtSlug": "khagrachari",
       "title": {
-        "en": "2-Day Khagrachari Explorer Plan",
-        "bn": "খাগড়াছড়ি ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+        "en": "Alutila, Risang Falls & Indigenous Feast Circuit",
+        "bn": "আলুটিলা গুহা, রিছাং ঝরনা ও পাহাড়ি খাবার ১ দিনের ভ্রমণ"
       },
-      "durationDays": 2,
+      "durationDays": 1,
       "summary": {
-        "en": "A balanced two-day route from Dhaka covering Alutila Mysterious Cave, signature local dishes, and cultural landmarks.",
-        "bn": "ঢাকা থেকে যাতায়াতসহ আলুটিলা রহস্যময় সুড়ঙ্গ গুহা, স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+        "en": "Cover all five core Khagrachari wonders cleanly on a one-day Chander Gari loop before heading to Sajek.",
+        "bn": "সাজেক যাত্রার আগে বা পরের ১ দিনে খাগড়াছড়ির গুহা, ঝরনা, ঝুলন্ত সেতু ও সিস্টেম রেস্তোরাঁ।"
       },
       "days": [
         {
           "dayNumber": 1,
           "title": {
-            "en": "Arrival & Alutila Mysterious Cave",
-            "bn": "আগমন ও আলুটিলা রহস্যময় সুড়ঙ্গ গুহা"
+            "en": "Torches, Waterfalls & Hilltop Crater",
+            "bn": "আলুটিলা গুহা, রিছাং ও দেবতা পুকুর"
           },
-          "placeSlugs": ["alutila-cave"],
+          "placeSlugs": [
+            "alutila-mysterious-cave",
+            "risang-waterfall",
+            "horticulture-hanging-bridge",
+            "debota-pukur-lake"
+          ],
           "summary": {
-            "en": "Arrive from Dhaka, check into your local stay, explore Alutila Mysterious Cave, and enjoy Bamboo Shoot Pork/Chicken & Chakma Hebang for dinner.",
-            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে আলুটিলা রহস্যময় সুড়ঙ্গ গুহা ঘুরে দেখুন এবং রাতে বাঁশকোড়ল ও পাহাড়ি হেবাং উপভোগ করুন।"
-          }
-        },
-        {
-          "dayNumber": 2,
-          "title": {
-            "en": "Risang Waterfall & Return to Dhaka",
-            "bn": "রিসাং ঝরনা ও ঢাকায় ফেরা"
-          },
-          "placeSlugs": ["richang-waterfall"],
-          "summary": {
-            "en": "Morning visit to Risang Waterfall, pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
-            "bn": "সকালে রিসাং ঝরনা ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+            "en": "Torches, Waterfalls & Hilltop Crater",
+            "bn": "আলুটিলা গুহা, রিছাং ও দেবতা পুকুর"
           }
         }
       ],
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["khagrachari", "itinerary", "2 day plan", "khagrachari"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "khagrachari",
+        "itinerary",
+        "alutila, risang falls & indigenous feast circuit",
+        "আলুটিলা গুহা, রিছাং ঝরনা ও পাহাড়ি খাবার ১ দিনের ভ্রমণ"
+      ]
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest-khagrachari-1",
+      "districtSlug": "khagrachari",
+      "name": {
+        "en": "System Restaurant (Pankhaiyapara)",
+        "bn": "সিস্টেম রেস্তোরাঁ (পানখাইয়াপাড়া)"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Pankhaiyapara",
+        "bn": "পানখাইয়াপাড়া"
+      },
+      "address": {
+        "en": "Pankhaiyapara Road, Khagrachari Sadar",
+        "bn": "পানখাইয়াপাড়া সড়ক, খাগড়াছড়ি"
+      },
+      "signatureDishes": [
+        {
+          "en": "Bamboo Chicken, Hebang & Duck Thali",
+          "bn": "ব্যাম্বু চিকেন, হেবাং ও পাহাড়ি হাঁস ভুনা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 320,
+        "max": 650
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "khagrachari",
+        "system restaurant (pankhaiyapara)",
+        "সিস্টেম রেস্তোরাঁ (পানখাইয়াপাড়া)"
+      ]
+    },
+    {
+      "id": "rest-khagrachari-2",
+      "districtSlug": "khagrachari",
+      "name": {
+        "en": "Izor Indigenous Dining",
+        "bn": "ইজর রেস্তোরাঁ"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Pankhaiyapara",
+        "bn": "পানখাইয়াপাড়া"
+      },
+      "address": {
+        "en": "Adjacent to System Lane, Pankhaiyapara",
+        "bn": "পানখাইয়াপাড়া, খাগড়াছড়ি"
+      },
+      "signatureDishes": [
+        {
+          "en": "Bashkorol & Binni Rice Platter",
+          "bn": "বাঁশকোড়ল, বিন্নি ভাত ও পাহাড়ি পদ"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 280,
+        "max": 580
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["khagrachari", "izor indigenous dining", "ইজর রেস্তোরাঁ"]
+    },
+    {
+      "id": "rest-khagrachari-3",
+      "districtSlug": "khagrachari",
+      "name": {
+        "en": "Champa Ful & Montola Café",
+        "bn": "মনতোলা ও চম্পাফুল রেস্তোরাঁ"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Shapla Chattar",
+        "bn": "শাপলা চত্বর"
+      },
+      "address": {
+        "en": "College Road, Shapla Chattar, Khagrachari",
+        "bn": "শাপলা চত্বর, খাগড়াছড়ি"
+      },
+      "signatureDishes": [
+        {
+          "en": "Khichuri, Tea & Hill Fruits",
+          "bn": "খিচুড়ি, চা ও পাহাড়ি ফল"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 180,
+        "max": 400
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["khagrachari", "champa ful & montola café", "মনতোলা ও চম্পাফুল রেস্তোরাঁ"]
+    },
+    {
+      "id": "rest-khagrachari-4",
+      "districtSlug": "khagrachari",
+      "name": {
+        "en": "Dighinala Bazar Bamboo Kitchen",
+        "bn": "দিঘীনালা বাজার ব্যাম্বু কিচেন"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Dighinala",
+        "bn": "দিঘীনালা"
+      },
+      "address": {
+        "en": "Main Bazar near Bus Terminal, Dighinala",
+        "bn": "বাস টার্মিনাল বাজার, দিঘীনালা"
+      },
+      "signatureDishes": [
+        {
+          "en": "Breakfast Khichuri & Bamboo Curry before Sajek convoy",
+          "bn": "সাজেক যাত্রার আগে গরম খিচুড়ি"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 150,
+        "max": 350
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "khagrachari",
+        "dighinala bazar bamboo kitchen",
+        "দিঘীনালা বাজার ব্যাম্বু কিচেন"
+      ]
+    },
+    {
+      "id": "rest-khagrachari-5",
+      "districtSlug": "khagrachari",
+      "name": {
+        "en": "Alutila Hilltop Tea & Snacks",
+        "bn": "আলুটিলা টিলা চা ও আনারস ঘাট"
+      },
+      "type": "tea-cabin",
+      "area": {
+        "en": "Alutila",
+        "bn": "আলুটিলা"
+      },
+      "address": {
+        "en": "Alutila Tourism Complex Gate, Matiranga",
+        "bn": "আলুটিলা পর্যটন গেট, মাটিরাঙ্গা"
+      },
+      "signatureDishes": [
+        {
+          "en": "Fresh Pineapple Slices, Tea & Roasted Corn",
+          "bn": "পাহাড়ি আনারস, ভুট্টা ও চা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 50,
+        "max": 150
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["khagrachari", "alutila hilltop tea & snacks", "আলুটিলা টিলা চা ও আনারস ঘাট"]
+    }
+  ],
+  "heritages": [
+    {
+      "slug": "khagrachari-heritage-1",
+      "districtSlug": "khagrachari",
+      "name": {
+        "en": "Boishabi Heritage & Tripod Backstrap Weaves",
+        "bn": "বৈসাবি ও পাহাড়ি কোমরতাঁত ঐতিহ্য"
+      },
+      "heritageType": "cultural",
+      "summary": {
+        "en": "Shared cultural New Year rituals and hand-spun hill textiles uniting three hill communities.",
+        "bn": "তিনটি ক্ষুদ্র নৃগোষ্ঠীর যৌথ বর্ষবরণ উৎসব ও ঐতিহ্যবাহী কোমরতাঁত বুননশিল্প।"
+      },
+      "period": {
+        "en": "Centuries-old living heritage",
+        "bn": "শতাব্দী প্রাচীন জীবন্ত ঐতিহ্য"
+      },
+      "unescoFlag": false,
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "khagrachari",
+        "boishabi heritage & tripod backstrap weaves",
+        "বৈসাবি ও পাহাড়ি কোমরতাঁত ঐতিহ্য"
+      ]
     }
   ]
 }

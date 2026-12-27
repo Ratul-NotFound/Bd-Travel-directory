@@ -8,21 +8,13 @@
     "division": "chattogram",
     "tier": "preview",
     "tagline": {
-      "en": "Classical music heritage on the Titas River and home of Chhanamukhi sweets",
-      "bn": "তিতাস নদীর তীরে সুরের জনপদ ও ছানামুখী মিষ্টির ঐতিহ্যবাহী জেলা"
+      "en": "Titas River heritage, Ustad Alauddin Khan's classical music cradle, Mughal mosques & GI Chanamukhi",
+      "bn": "তিতাস নদীর পাড়, ওস্তাদ আলাউদ্দিন খাঁর সংগীত ভূমি, মোঘল মসজিদ ও জিআই ছানামুখী"
     },
     "knownFor": [
       {
-        "en": "Titas River cultural heritage",
-        "bn": "তিতাস নদীর ঐতিহ্য"
-      },
-      {
-        "en": "Arifail & Kharampur shrines",
-        "bn": "আরিফাইল ও খরমপুর মাজার"
-      },
-      {
-        "en": "Chhanamukhi & tarka sweets",
-        "bn": "ব্রাহ্মণবাড়িয়ার ছানামুখী"
+        "en": "GI Chanamukhi sweets, Arifil Shahi Mosque, Haripur Boro Bari & Titas River heritage",
+        "bn": "জিআই ছানামুখী মিষ্টি, আরিফাইল শাহী মসজিদ, হরিপুর বড় বাড়ি ও তিতাসের ঐতিহ্য"
       }
     ],
     "distanceFromDhakaKm": 108,
@@ -33,8 +25,8 @@
     "heroMedia": {
       "url": "/images/photos/brahmanbaria-hero.webp",
       "alt": {
-        "en": "Editorial vector vista representing Brahmanbaria district in chattogram division",
-        "bn": "চট্টগ্রাম বিভাগের ব্রাহ্মণবাড়িয়া জেলার দৃশ্যপট"
+        "en": "Scenic landmark and cultural heritage of Brahmanbaria District",
+        "bn": "ব্রাহ্মণবাড়িয়া জেলার ঐতিহাসিক ও প্রাকৃতিক দৃশ্যপট"
       },
       "credit": "Mohammad Hedayet Sarker (Wikimedia Commons)",
       "license": "cc-by-sa",
@@ -42,431 +34,1109 @@
       "height": 720,
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%B9%E0%A6%B0%E0%A6%BF%E0%A6%AA%E0%A7%81%E0%A6%B0_%E0%A6%AC%E0%A6%A1%E0%A6%BC%E0%A6%AC%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF_02.jpg"
     },
-    "bestMonths": [10, 11, 12, 1, 2],
+    "bestMonths": [11, 12, 1, 2, 8, 9],
     "nearbyDistrictSlugs": ["narsingdi", "kishoreganj", "habiganj", "comilla"],
-    "updatedAt": "2026-12-15",
-    "searchAliases": ["brahmanbaria", "bbaria", "ব্রাহ্মণবাড়িয়া", "chhanamukhi", "titas"]
+    "updatedAt": "2026-12-27",
+    "searchAliases": ["brahmanbaria", "bbaria", "ব্রাহ্মণবাড়িয়া", "chhanamukhi", "titas"],
+    "introStory": {
+      "en": "Bordering Meghna and braided by the Titas River, Brahmanbaria gifted the subcontinent classical maestro Ustad Alauddin Khan, Adwaita Mallabarman's 'Titas Ekti Nadir Naam', terracotta Sarail mosques, and square-cut GI Chanamukhi sweets.",
+      "bn": "তিতাস বিধৌত ব্রাহ্মণবাড়িয়া সুরসম্রাট ওস্তাদ আলাউদ্দিন খাঁ, অদ্বৈত মল্লবর্মণের 'তিতাস একটি নদীর নাম', সরাইলের ঐতিহাসিক মসজিদ এবং জিআই ছানামুখীর জন্মভূমি।"
+    },
+    "climateSummary": {
+      "en": "Riverine breeze cools winter evenings; monsoon brings wide haor waters across Nasirnagar.",
+      "bn": "শীতে মনোরম নদী-হাওয়া ও বর্ষায় নাসিরনগরের হাওর-বিল পূর্ণ হয়ে ওঠে।"
+    },
+    "upazilas": [
+      {
+        "en": "Brahmanbaria Sadar",
+        "bn": "Brahmanbaria Sadar"
+      },
+      {
+        "en": "Ashuganj",
+        "bn": "Ashuganj"
+      },
+      {
+        "en": "Sarail",
+        "bn": "Sarail"
+      },
+      {
+        "en": "Nasirnagar",
+        "bn": "Nasirnagar"
+      },
+      {
+        "en": "Kasba",
+        "bn": "Kasba"
+      },
+      {
+        "en": "Nabinagar",
+        "bn": "Nabinagar"
+      },
+      {
+        "en": "Akhaura",
+        "bn": "Akhaura"
+      },
+      {
+        "en": "Bancharampur",
+        "bn": "Bancharampur"
+      }
+    ],
+    "localTransportGuide": {
+      "en": "Brahmanbaria Station sits centrally near Town Hall; CNG auto-rickshaws connect to Sarail/Arifil (25 min, BDT 50) and Haripur/Nasirnagar (45 min) along the Sylhet highway.",
+      "bn": "ব্রাহ্মণবাড়িয়া স্টেশন শহরের কেন্দ্রে; সিএনজিতে সরাইল/আরিফাইল ২৫ মিনিট (৫০ টাকা) ও হরিপুর-নাসিরনগর ৪৫ মিনিট।"
+    },
+    "dailyBudgetBdt": {
+      "budget": {
+        "min": 980,
+        "max": 1400
+      },
+      "mid": {
+        "min": 2400,
+        "max": 3900
+      },
+      "luxury": {
+        "min": 4675,
+        "max": 8800
+      }
+    },
+    "emergencyContacts": {
+      "touristPolice": "01320-161001",
+      "districtHospital": "250 Bedded General Hospital Brahmanbaria (0851-58321)",
+      "fireService": "16163 / 999"
+    },
+    "foreignVisitorInfo": {
+      "permitRequired": false,
+      "atmAndCashNote": {
+        "en": "ATMs operate in Brahmanbaria Sadar; carry BDT cash for local rickshaws, boats, and village eateries.",
+        "bn": "ব্রাহ্মণবাড়িয়া সদরে এটিএম সুবিধা রয়েছে; স্থানীয় রিকশা, নৌকা ও বাজারের জন্য নগদ টাকা রাখুন।"
+      },
+      "networkCoverage": {
+        "en": "Reliable 4G mobile coverage across Brahmanbaria Sadar and main tourist highways.",
+        "bn": "ব্রাহ্মণবাড়িয়া সদর ও প্রধান সড়কে ভালো ৪জি নেটওয়ার্ক পাওয়া যায়।"
+      },
+      "etiquetteAndSafety": {
+        "en": "Akhaura land port connects onward to Agartala (India); Haripur & Arifil heritage sites have free public access during daylight.",
+        "bn": "আখাউড়া স্থলবন্দর হয়ে ভারতে যাতায়াত সুবিধা রয়েছে; ঐতিহাসিক মসজিদ ও জমিদার বাড়িতে প্রবেশ বিনামূল্যে।"
+      },
+      "touristPoliceContact": "01320-161001"
+    },
+    "directoryTags": ["heritage", "food", "nature", "day-trip", "river-cruise"]
   },
   "places": [
     {
-      "slug": "arifil-mosque-sarail",
+      "slug": "haripur-zamindar-bari",
       "districtSlug": "brahmanbaria",
       "name": {
-        "en": "Arifil Mughal Mosque & Titas Riverfront",
-        "bn": "আরিফাইল শাহী মসজিদ ও তিতাস নদী"
-      },
-      "category": "religious",
-      "coordinates": {
-        "lat": 23.9608,
-        "lng": 91.1115
-      },
-      "story": {
-        "en": "1662 three-domed Mughal mosque in Sarail with twin shrines, beside the lyrical Titas River.",
-        "bn": "সরাইলের ১৬৬২ সালের ঐতিহাসিক আরিফাইল শাহী মসজিদ ও আদ্বৈত মল্লবর্মণের তিতাস নদী।"
-      },
-      "openingHours": {
-        "en": "08:00–17:30",
-        "bn": "সকাল ৮:০০–বিকাল ৫:৩০"
-      },
-      "bestMonths": [10, 11, 12, 1, 2],
-      "unescoFlag": false,
-      "media": [
-        {
-          "url": "/images/photos/brahmanbaria-hero.webp",
-          "alt": {
-            "en": "Arifil Mughal Mosque & Titas Riverfront",
-            "bn": "আরিফাইল শাহী মসজিদ ও তিতাস নদী"
-          },
-          "credit": "Mohammad Hedayet Sarker (Wikimedia Commons)",
-          "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%B9%E0%A6%B0%E0%A6%BF%E0%A6%AA%E0%A7%81%E0%A6%B0_%E0%A6%AC%E0%A6%A1%E0%A6%BC%E0%A6%AC%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF_02.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "updatedAt": "2026-12-25",
-      "searchAliases": [
-        "brahmanbaria",
-        "arifil mosque sarail",
-        "arifil mughal mosque & titas riverfront",
-        "আরিফাইল শাহী মসজিদ ও তিতাস নদী"
-      ]
-    },
-    {
-      "slug": "khardaha-kalibari-akhaura-border",
-      "districtSlug": "brahmanbaria",
-      "name": {
-        "en": "Kolla Shaheed Shrine & Ustad Alauddin Khan Museum",
-        "bn": "কল্লা শহীদ মাজার ও ওস্তাদ আলাউদ্দিন খাঁ জাদুঘর"
+        "en": "Haripur Boro Bari (Zamindar Palace)",
+        "bn": "হরিপুর বড় বাড়ি (জমিদার বাড়ি)"
       },
       "category": "heritage",
       "coordinates": {
-        "lat": 23.9748,
-        "lng": 91.1255
+        "lat": 24.1605,
+        "lng": 91.2014
+      },
+      "upazila": {
+        "en": "Nasirnagar",
+        "bn": "Nasirnagar"
+      },
+      "howToReachFromSadar": {
+        "en": "CNG from Brahmanbaria Madhabpur/Sarail road to Haripur village beside Titas River (45–55 min).",
+        "bn": "ব্রাহ্মণবাড়িয়া থেকে মাধবপুর-সরাইল সড়ক হয়ে হরিপুর তিতাস পাড়ে সিএনজিতে ৪৫–৫৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 110
       },
       "story": {
-        "en": "Tributes to classical sitar legend Ustad Alauddin Khan alongside peaceful Akhaura border wetlands.",
-        "bn": "উপমহাদেশের প্রখ্যাত সুরসম্রাট ওস্তাদ আলাউদ্দিন খাঁ স্মৃতি কেন্দ্র ও আখাউড়ার প্রাকৃতিক দৃশ্য।"
+        "en": "Colonial red-brick zamindar mansion erected in 1299 BS on the quiet banks of the Titas River, celebrated in film shoots and restored arches.",
+        "bn": "তিতাস নদীর নির্জন তীরে ১২৯৯ বঙ্গাব্দে নির্মিত কারুকার্যময় জমিদার বাড়ি, যা ঐতিহাসিক ও চলচ্চিত্র শুটিংয়ের জন্য খ্যাত।"
       },
       "openingHours": {
-        "en": "09:00–17:00",
-        "bn": "সকাল ৯:০০–বিকাল ৫:০০"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
-      "bestMonths": [10, 11, 12, 1, 2],
+      "bestMonths": [11, 12, 1, 2, 8, 9],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/haripur-zamindar-bari.webp",
+          "alt": {
+            "en": "Haripur Boro Bari (Zamindar Palace)",
+            "bn": "হরিপুর বড় বাড়ি (জমিদার বাড়ি)"
+          },
+          "credit": "Redmin (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Haripur_Zamindar_Bari_06.jpg",
+          "width": 1200,
+          "height": 900
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "brahmanbaria",
+        "haripur zamindar bari",
+        "haripur boro bari (zamindar palace)",
+        "হরিপুর বড় বাড়ি (জমিদার বাড়ি)"
+      ]
+    },
+    {
+      "slug": "arifil-shahi-mosque",
+      "districtSlug": "brahmanbaria",
+      "name": {
+        "en": "Arifil Shahi Mosque & Jora Kobor",
+        "bn": "আরিফাইল শাহী মসজিদ ও জোড়া কবর"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 24.0865,
+        "lng": 91.1194
+      },
+      "upazila": {
+        "en": "Sarail",
+        "bn": "Sarail"
+      },
+      "howToReachFromSadar": {
+        "en": "CNG from Kawatoli or Bishwa Road Mor to Sarail Arifil village (25 min).",
+        "bn": "কাউতলী বা বিশ্বরোড মোড় থেকে সরাইল আরিফাইল গ্রামে সিএনজিতে ২৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 45,
+        "max": 75
+      },
+      "story": {
+        "en": "Built in 1662 CE by Shah Arif in Mughal three-domed style beside twin monumental graves and Sagar Dighi lake.",
+        "bn": "১৬৬২ খ্রিষ্টাব্দে শাহ আরিফ নির্মিত তিন গম্বুজবিশিষ্ট মোঘল মসজিদ, পাশে রহস্যময় জোড়া কবর ও সাগরদীঘি অবস্থিত।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 8, 9],
       "unescoFlag": false,
       "media": [
         {
           "url": "/images/photos/brahmanbaria-hero.webp",
           "alt": {
-            "en": "Kolla Shaheed Shrine & Ustad Alauddin Khan Museum",
-            "bn": "কল্লা শহীদ মাজার ও ওস্তাদ আলাউদ্দিন খাঁ জাদুঘর"
+            "en": "Arifil Shahi Mosque & Jora Kobor",
+            "bn": "আরিফাইল শাহী মসজিদ ও জোড়া কবর"
           },
-          "credit": "Mohammad Hedayet Sarker (Wikimedia Commons)",
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%B9%E0%A6%B0%E0%A6%BF%E0%A6%AA%E0%A7%81%E0%A6%B0_%E0%A6%AC%E0%A6%A1%E0%A6%BC%E0%A6%AC%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF_02.jpg",
-          "width": 1280,
-          "height": 720
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "brahmanbaria",
-        "khardaha kalibari akhaura border",
-        "kolla shaheed shrine & ustad alauddin khan museum",
-        "কল্লা শহীদ মাজার ও ওস্তাদ আলাউদ্দিন খাঁ জাদুঘর"
+        "arifil shahi mosque",
+        "arifil shahi mosque & jora kobor",
+        "আরিফাইল শাহী মসজিদ ও জোড়া কবর"
+      ]
+    },
+    {
+      "slug": "alauddin-sangeetangan",
+      "districtSlug": "brahmanbaria",
+      "name": {
+        "en": "Ustad Alauddin Khan Sangeetangan & Museum",
+        "bn": "ওস্তাদ আলাউদ্দিন খাঁ সংগীতাঙ্গন ও জাদুঘর"
+      },
+      "category": "museum",
+      "coordinates": {
+        "lat": 23.9636,
+        "lng": 91.1144
+      },
+      "upazila": {
+        "en": "Sadar (Kumarshil Mor)",
+        "bn": "Sadar (Kumarshil Mor)"
+      },
+      "howToReachFromSadar": {
+        "en": "5 min rickshaw from Brahmanbaria Rail Station inside Kumarshil Mor.",
+        "bn": "ব্রাহ্মণবাড়িয়া রেল স্টেশন থেকে কুমারশীল মোড়ে রিকশায় ৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 45,
+        "max": 70
+      },
+      "story": {
+        "en": "Memorial conservatory and gallery displaying rare sarod instruments, letters, and archival photos of the Senia Maihar Gharana founder.",
+        "bn": "সুরসম্রাট ওস্তাদ আলাউদ্দিন খাঁর ব্যবহৃত সরোদ, দুষ্প্রাপ্য ছবি ও সংগীত নিদর্শনের সংগ্রহশালা।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 8, 9],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/haripur-zamindar-bari.webp",
+          "alt": {
+            "en": "Ustad Alauddin Khan Sangeetangan & Museum",
+            "bn": "ওস্তাদ আলাউদ্দিন খাঁ সংগীতাঙ্গন ও জাদুঘর"
+          },
+          "credit": "Redmin (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Haripur_Zamindar_Bari_06.jpg",
+          "width": 1200,
+          "height": 900
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "brahmanbaria",
+        "alauddin sangeetangan",
+        "ustad alauddin khan sangeetangan & museum",
+        "ওস্তাদ আলাউদ্দিন খাঁ সংগীতাঙ্গন ও জাদুঘর"
+      ]
+    },
+    {
+      "slug": "kolla-shaheed-mazar",
+      "districtSlug": "brahmanbaria",
+      "name": {
+        "en": "Kolla Shaheed Bir Muktijoddha Mazar (Kharampur)",
+        "bn": "খরমপুর কেল্লা শহীদ মাজার"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 23.8615,
+        "lng": 91.2016
+      },
+      "upazila": {
+        "en": "Akhaura",
+        "bn": "Akhaura"
+      },
+      "howToReachFromSadar": {
+        "en": "Commuter train or CNG from Sadar to Akhaura Kharampur (30 min).",
+        "bn": "সদর থেকে আখাউড়া খরমপুরে ট্রেন বা সিএনজিতে ৩০ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 45,
+        "max": 75
+      },
+      "story": {
+        "en": "Centuries-old riverine shrine of Hazrat Syed Ahmad Gesudaraz on the Howrah-Titas edge, drawing massive annual Urs gatherings.",
+        "bn": "হযরত সৈয়দ আহমদ গেসুদারাজ (র.)-এর মাজার ও ঐতিহাসিক বাৎসরিক ওরস কেন্দ্র।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 8, 9],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/brahmanbaria-hero.webp",
+          "alt": {
+            "en": "Kolla Shaheed Bir Muktijoddha Mazar (Kharampur)",
+            "bn": "খরমপুর কেল্লা শহীদ মাজার"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "brahmanbaria",
+        "kolla shaheed mazar",
+        "kolla shaheed bir muktijoddha mazar (kharampur)",
+        "খরমপুর কেল্লা শহীদ মাজার"
+      ]
+    },
+    {
+      "slug": "titas-riverfront-gokarno",
+      "districtSlug": "brahmanbaria",
+      "name": {
+        "en": "Titas Riverfront & Anderson Khal Promenade",
+        "bn": "তিতাস নদী তীর ও এন্ডারসন খাল ঘাট"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 23.9722,
+        "lng": 91.1168
+      },
+      "upazila": {
+        "en": "Sadar",
+        "bn": "Sadar"
+      },
+      "howToReachFromSadar": {
+        "en": "5 min rickshaw from Kachari Para toward Gokarno Ghat / Anandabazar.",
+        "bn": "কাছারিপাড়া থেকে গোকর্ণ ঘাট বা আনন্দবাজারের দিকে রিকশায় ৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 100
+      },
+      "story": {
+        "en": "Evening country boats glide along the classic Titas River immortalized by Adwaita Mallabarman.",
+        "bn": "অদ্বৈত মল্লবর্মণের অমর উপন্যাসে বর্ণিত তিতাস নদীর পাড়ে সন্ধ্যার নৌকা ভ্রমণ ও আনন্দবাজারের ঐতিহ্য।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 8, 9],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/boro-station-chandpur.webp",
+          "alt": {
+            "en": "Titas Riverfront & Anderson Khal Promenade",
+            "bn": "তিতাস নদী তীর ও এন্ডারসন খাল ঘাট"
+          },
+          "credit": "Humayra Binte Asheque (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Horizon..._where_sky_and_water_meets.jpg",
+          "width": 1200,
+          "height": 674
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "brahmanbaria",
+        "titas riverfront gokarno",
+        "titas riverfront & anderson khal promenade",
+        "তিতাস নদী তীর ও এন্ডারসন খাল ঘাট"
       ]
     }
   ],
   "foods": [
     {
-      "slug": "brahmanbaria-chanamukhi-sweet",
+      "slug": "chanamukhi-gi",
       "districtSlug": "brahmanbaria",
       "name": {
-        "en": "Brahmanbaria Chanamukhi Sweet",
-        "bn": "ব্রাহ্মণবাড়িয়ার ঐতিহ্যবাহী ছানামুখী"
+        "en": "Brahmanbaria Chanamukhi Sweet (GI)",
+        "bn": "ব্রাহ্মণবাড়িয়ার ছানামুখী (GI স্বীকৃত)"
       },
       "description": {
-        "en": "Signature square-cut milk-curd cubes glazed in fragrant sugar syrup, famous since the 19th century.",
-        "bn": "খাঁটি দুধের ছানা ও এলাচ-চিনির সিরায় তৈরি ব্রাহ্মণবাড়িয়ার শতবর্ষী ছানামুখী মিষ্টি।"
+        "en": "Dense sugar-glazed cubes crafted from hand-pressed cow-milk chhena — over 150 years old.",
+        "bn": "শতবর্ষী ঐতিহ্যের চারকোনা চিনির শিরায় মোড়ানো ঘন ছানার মিষ্টি; ২০২৪ সালে GI স্বীকৃতিপ্রাপ্ত।"
       },
       "priceRangeBdt": {
-        "min": 450,
-        "max": 750
+        "min": 650,
+        "max": 850
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Brahmanbaria Heritage Kitchen",
-            "bn": "ব্রাহ্মণবাড়িয়া ঐতিহ্যবাহী খাবার"
+            "en": "Adarsha Matri Bhandar",
+            "bn": "আদর্শ মাতৃ ভাণ্ডার"
           },
           "area": {
-            "en": "Kachari Para & Anandabazar",
-            "bn": "কাচারী পাড়া ও আনন্দবাজার"
+            "en": "Kachari Para",
+            "bn": "কাছারি পাড়া"
+          }
+        },
+        {
+          "name": {
+            "en": "Mohadev Patti Mistanna",
+            "bn": "মহাদেব পট্টি মিষ্টান্ন"
+          },
+          "area": {
+            "en": "Sadar",
+            "bn": "সদর"
           }
         }
       ],
       "media": {
-        "url": "/images/photos/naogaon-pera-sondesh.webp",
+        "url": "/images/photos/cumilla-rasmalai.webp",
         "alt": {
-          "en": "Brahmanbaria Chanamukhi Sweet",
-          "bn": "ব্রাহ্মণবাড়িয়ার ঐতিহ্যবাহী ছানামুখী"
+          "en": "Brahmanbaria Chanamukhi Sweet (GI)",
+          "bn": "ব্রাহ্মণবাড়িয়ার ছানামুখী (GI স্বীকৃত)"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "brahmanbaria",
-        "brahmanbaria chanamukhi sweet",
-        "brahmanbaria chanamukhi sweet",
-        "ব্রাহ্মণবাড়িয়ার ঐতিহ্যবাহী ছানামুখী"
+        "chanamukhi gi",
+        "brahmanbaria chanamukhi sweet (gi)",
+        "ব্রাহ্মণবাড়িয়ার ছানামুখী (GI স্বীকৃত)"
       ]
     },
     {
-      "slug": "brahmanbaria-signature-specialty",
+      "slug": "titas-river-fish-meal",
       "districtSlug": "brahmanbaria",
       "name": {
-        "en": "Mezban Beef & Kala Bhuna Platter",
-        "bn": "চট্টগ্রামের মেজবানি মাংস ও কালা ভুনা"
+        "en": "Titas River Pabda & Boal Bhuna",
+        "bn": "তিতাস নদীর পাবদা ও বোয়াল ভুনা"
       },
       "description": {
-        "en": "Rich, slow-spiced beef bhuna simmered in traditional coastal spice blends with plain rice.",
-        "bn": "ঐতিহ্যবাহী মসলায় দীর্ঘক্ষণ কষানো ঘন কালচে মাংস ভুনা ও সাদা ভাত।"
+        "en": "Fresh river catfish stewed with mustard oil, garlic, and tender kalonji spice at Anandabazar eateries.",
+        "bn": "আনন্দবাজারের তাজা পাবদা, বোয়াল ও আইড় মাছের সরিষার তেলে ঝাল ভুনা।"
       },
       "priceRangeBdt": {
-        "min": 220,
-        "max": 520
+        "min": 250,
+        "max": 480
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Brahmanbaria Central Bazaar & Heritage Hotels",
-            "bn": "ব্রাহ্মণবাড়িয়া কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+            "en": "Shapla Hotel & Restaurant",
+            "bn": "শাপলা হোটেল"
           },
           "area": {
-            "en": "Brahmanbaria Sadar",
-            "bn": "ব্রাহ্মণবাড়িয়া সদর"
+            "en": "TA Road",
+            "bn": "টিএ রোড"
           }
         }
       ],
       "media": {
-        "url": "/images/photos/khulna-chui-jhal-beef.webp",
+        "url": "/images/photos/bangladesh-hilsa-ilish.webp",
         "alt": {
-          "en": "Mezban Beef & Kala Bhuna Platter",
-          "bn": "চট্টগ্রামের মেজবানি মাংস ও কালা ভুনা"
+          "en": "Titas River Pabda & Boal Bhuna",
+          "bn": "তিতাস নদীর পাবদা ও বোয়াল ভুনা"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-26",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "brahmanbaria",
-        "mezban beef & kala bhuna platter",
-        "চট্টগ্রামের মেজবানি মাংস ও কালা ভুনা"
+        "titas river fish meal",
+        "titas river pabda & boal bhuna",
+        "তিতাস নদীর পাবদা ও বোয়াল ভুনা"
+      ]
+    },
+    {
+      "slug": "ashuganj-roshogolla",
+      "districtSlug": "brahmanbaria",
+      "name": {
+        "en": "Ashuganj Hot Clay-Pot Curd & Pitha",
+        "bn": "আশুগঞ্জ ঘাটের মাটির হাঁড়ির দই ও পিঠা"
+      },
+      "description": {
+        "en": "Creamy buffalo milk yogurt and puffed rice snacks served beside Meghna River ferries.",
+        "bn": "মেঘনা ঘাটের ঘন দই ও শীতকালীন চিতই-ভাপা পিঠা।"
+      },
+      "priceRangeBdt": {
+        "min": 100,
+        "max": 240
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Meghna Ghat Stalls",
+            "bn": "আশুগঞ্জ মেঘনা ঘাট"
+          },
+          "area": {
+            "en": "Ashuganj",
+            "bn": "আশুগঞ্জ"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/bogurar-doi-gi.webp",
+        "alt": {
+          "en": "Ashuganj Hot Clay-Pot Curd & Pitha",
+          "bn": "আশুগঞ্জ ঘাটের মাটির হাঁড়ির দই ও পিঠা"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "brahmanbaria",
+        "ashuganj roshogolla",
+        "ashuganj hot clay-pot curd & pitha",
+        "আশুগঞ্জ ঘাটের মাটির হাঁড়ির দই ও পিঠা"
       ]
     }
   ],
   "products": [],
   "routes": [
     {
-      "id": "dhaka-brahmanbaria-train",
+      "id": "dhaka-brahmanbaria-train-1",
       "districtSlug": "brahmanbaria",
       "origin": "dhaka",
       "summaryMode": "train",
       "easiestBadge": true,
-      "totalDistanceKm": 108,
+      "totalDistanceKm": 112,
       "totalDurationMin": {
-        "min": 102,
-        "max": 138
+        "min": 135,
+        "max": 155
       },
       "totalFareBdt": {
-        "min": 130,
-        "max": 380
+        "min": 135,
+        "max": 410
       },
-      "tips": {
-        "en": "Mahanagar, Chattala, and Subarna Express reach Brahmanbaria in ~2 hours.",
-        "bn": "মহানগর ও চট্টগ্রামগামী আন্তঃনগর ট্রেনে মাত্র ২ ঘণ্টায় ব্রাহ্মণবাড়িয়া যাওয়া যায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Shovon Chair",
+            "bn": "শোভন চেয়ার"
+          },
+          "fareBdt": {
+            "min": 195,
+            "max": 195
+          }
+        },
+        {
+          "className": {
+            "en": "Snigdha (AC Chair)",
+            "bn": "স্নিগ্ধা (এসি)"
+          },
+          "fareBdt": {
+            "min": 375,
+            "max": 375
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Daily trains from 06:30 to 23:00 (Mahanagar, Titas Commuter, Chattala, Parabat)",
+        "bn": "ভোর ৬:৩০–রাত ১১:০০ (মহানগর, তিতাস কমিউটার, চট্টলা ও উপকূল)"
       },
+      "localLastMile": {
+        "en": "Exit directly into Brahmanbaria Sadar; rickshaws BDT 30 to Town Hall & Kachari Para",
+        "bn": "স্টেশন থেকে রিকশায় ৫ মিনিটে শহর ও কাছারি পাড়া"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "train",
           "fromHub": {
-            "en": "Kamalapur Railway Station, Dhaka",
-            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+            "en": "Dhaka Kamalapur",
+            "bn": "ঢাকা কমলাপুর"
           },
           "toHub": {
-            "en": "Brahmanbaria Sadar",
-            "bn": "ব্রাহ্মণবাড়িয়া সদর"
+            "en": "Brahmanbaria Station",
+            "bn": "ব্রাহ্মণবাড়িয়া স্টেশন"
           },
-          "operators": [],
+          "operators": [
+            "Bangladesh Railway (Mahanagar Provati / Titas Commuter / Chattala Express)"
+          ],
           "durationMin": {
-            "min": 102,
-            "max": 138
+            "min": 135,
+            "max": 155
           },
           "fareBdt": {
-            "min": 130,
-            "max": 380
-          },
-          "note": {
-            "en": "Mahanagar, Chattala, and Subarna Express reach Brahmanbaria in ~2 hours.",
-            "bn": "মহানগর ও চট্টগ্রামগামী আন্তঃনগর ট্রেনে মাত্র ২ ঘণ্টায় ব্রাহ্মণবাড়িয়া যাওয়া যায়।"
+            "min": 135,
+            "max": 410
           }
         }
       ],
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["brahmanbaria", "dhaka", "train", "dhaka to brahmanbaria"]
     },
     {
-      "id": "dhaka-brahmanbaria-bus-alt",
+      "id": "dhaka-brahmanbaria-bus-2",
       "districtSlug": "brahmanbaria",
       "origin": "dhaka",
       "summaryMode": "bus",
       "easiestBadge": false,
-      "totalDistanceKm": 108,
+      "totalDistanceKm": 109,
       "totalDurationMin": {
-        "min": 130,
-        "max": 173
+        "min": 170,
+        "max": 195
       },
       "totalFareBdt": {
-        "min": 238,
-        "max": 454
+        "min": 250,
+        "max": 350
       },
-      "tips": {
-        "en": "Frequent AC and non-AC coaches depart Gabtoli, Mohakhali, or Sayedabad for Brahmanbaria throughout the day.",
-        "bn": "ঢাকার গাবতলী, মহাখালী বা সায়েদাবাদ থেকে সারা দিন ব্রাহ্মণবাড়িয়া-গামী এসি ও নন-এসি বাস পাওয়া যায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Chair Coach (Tisha / Royal)",
+            "bn": "চেয়ার কোচ (তিশা / রয়েল)"
+          },
+          "fareBdt": {
+            "min": 280,
+            "max": 280
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "06:00–22:00 every 20 min from Sayedabad & Abdullahpur",
+        "bn": "ভোর ৬:০০–রাত ১০:০০ (সায়দাবাদ ও আব্দুল্লাহপুর থেকে প্রতি ২০ মিনিটে)"
       },
+      "localLastMile": {
+        "en": "Drop at Bishwa Road Mor or Kawatoli Bus Stand; CNG BDT 20–40 into town",
+        "bn": "বিশ্বরোড মোড় বা কাউতলী নেমে সিএনজিতে শহরে প্রবেশ"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "bus",
           "fromHub": {
-            "en": "Gabtoli / Sayedabad / Mohakhali Terminal, Dhaka",
-            "bn": "গাবতলী / সায়েদাবাদ / মহাখালী টার্মিনাল, ঢাকা"
+            "en": "Dhaka (Sayedabad/Kanchpur)",
+            "bn": "ঢাকা (সায়দাবাদ)"
           },
           "toHub": {
-            "en": "Brahmanbaria Bus Stand",
-            "bn": "ব্রাহ্মণবাড়িয়া বাস স্ট্যান্ড"
+            "en": "Brahmanbaria (Bishwa Road)",
+            "bn": "ব্রাহ্মণবাড়িয়া (বিশ্বরোড)"
           },
-          "operators": [],
+          "operators": ["Tisha Transport", "Sohag / Royal Coach", "Laurel Paribahan"],
           "durationMin": {
-            "min": 130,
-            "max": 173
+            "min": 170,
+            "max": 195
           },
           "fareBdt": {
-            "min": 238,
-            "max": 454
-          },
-          "note": {
-            "en": "Direct highway coach option with flexible departure times.",
-            "bn": "সরাসরি মহাসড়ক বাস রুট; সুবিধাজনক সময়ে ছাড়ে।"
+            "min": 250,
+            "max": 350
           }
         }
       ],
-      "lastVerified": "2026-12-26",
-      "updatedAt": "2026-12-26",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["brahmanbaria", "dhaka", "bus", "dhaka to brahmanbaria"]
     }
   ],
   "stays": [
     {
-      "id": "stay-brahmanbaria-primary",
+      "id": "stay-brahmanbaria-1",
       "districtSlug": "brahmanbaria",
       "name": {
-        "en": "Hotel Grand A. Rahman / Hotel Titas",
-        "bn": "হোটেল গ্র্যান্ড এ. রহমান / হোটেল তিতাস"
+        "en": "Hotel Grand A. Rahman",
+        "bn": "হোটেল গ্র্যান্ড এ. রহমান"
       },
       "tier": "mid",
       "area": {
-        "en": "Station Road, Brahmanbaria",
-        "bn": "স্টেশন রোড, ব্রাহ্মণবাড়িয়া"
+        "en": "Kumarshil Mor",
+        "bn": "কুমারশীল মোড়"
       },
+      "address": {
+        "en": "TA Road, Kumarshil Mor, Brahmanbaria",
+        "bn": "টিএ রোড, কুমারশীল মোড়"
+      },
+      "amenities": ["ac", "wifi", "restaurant"],
       "priceBandBdt": {
-        "min": 1600,
+        "min": 2200,
         "max": 4500
       },
       "isSponsored": false,
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["brahmanbaria", "hotel grand a. rahman / hotel titas"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["brahmanbaria", "hotel grand a. rahman", "হোটেল গ্র্যান্ড এ. রহমান"]
+    },
+    {
+      "id": "stay-brahmanbaria-2",
+      "districtSlug": "brahmanbaria",
+      "name": {
+        "en": "Hotel Asha & Ashiana Inn",
+        "bn": "হোটেল আশা আবাসিক"
+      },
+      "tier": "budget",
+      "area": {
+        "en": "Kalibari Mor",
+        "bn": "কালীবাড়ি মোড়"
+      },
+      "address": {
+        "en": "Opposite Rail Gate, Kalibari Mor",
+        "bn": "রেলগেটের বিপরীতে, কালীবাড়ি মোড়"
+      },
+      "amenities": ["ac", "wifi"],
+      "priceBandBdt": {
+        "min": 900,
+        "max": 2000
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["brahmanbaria", "hotel asha & ashiana inn", "হোটেল আশা আবাসিক"]
+    },
+    {
+      "id": "stay-brahmanbaria-3",
+      "districtSlug": "brahmanbaria",
+      "name": {
+        "en": "Ujan Bhati Eco & Family Cottages",
+        "bn": "উজান ভাটি ইকো কটেজ"
+      },
+      "tier": "luxury",
+      "area": {
+        "en": "Sarail Bishwa Road",
+        "bn": "সরাইল বিশ্বরোড"
+      },
+      "address": {
+        "en": "Sarail Highway Side, Brahmanbaria",
+        "bn": "সরাইল বিশ্বরোড সংলগ্ন, ব্রাহ্মণবাড়িয়া"
+      },
+      "amenities": ["ac", "wifi", "parking", "restaurant"],
+      "priceBandBdt": {
+        "min": 4000,
+        "max": 8500
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["brahmanbaria", "ujan bhati eco & family cottages", "উজান ভাটি ইকো কটেজ"]
     }
   ],
   "traditions": [
     {
-      "slug": "brahmanbaria-living-tradition",
+      "slug": "brahmanbaria-tradition-1",
       "districtSlug": "brahmanbaria",
       "name": {
-        "en": "Maihar Gharana Classical Music & Sarail Hound",
-        "bn": "আলাউদ্দিন খাঁর সংগীত ঐতিহ্য ও পুতুল নাচ"
+        "en": "Brahmanbaria Classical Sangeet Heritage",
+        "bn": "শাস্ত্রীয় সংগীতের মক্কা"
       },
       "description": {
-        "en": "Birthplace of Ustad Alauddin Khan and traditional Bengali string puppet theater.",
-        "bn": "সুরসম্রাট ওস্তাদ আলাউদ্দিন খাঁ, আয়েত আলী খাঁ এবং ঐতিহ্যবাহী পুতুল নাচের তীর্থভূমি।"
+        "en": "Birthplace of Ustad Alauddin Khan, Ustad Ayet Ali Khan, and the Maihar-Titas classical sarod lineage.",
+        "bn": "ওস্তাদ আলাউদ্দিন খাঁ ও আয়েত আলী খাঁর সরোদ ও শাস্ত্রীয় সংগীত সাধনার শতবর্ষী পরম্পরা।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "brahmanbaria",
-        "maihar gharana classical music & sarail hound",
-        "আলাউদ্দিন খাঁর সংগীত ঐতিহ্য ও পুতুল নাচ"
+        "brahmanbaria classical sangeet heritage",
+        "শাস্ত্রীয় সংগীতের মক্কা"
+      ]
+    },
+    {
+      "slug": "brahmanbaria-tradition-2",
+      "districtSlug": "brahmanbaria",
+      "name": {
+        "en": "Titas Boat Race (Nouka Baich)",
+        "bn": "তিতাস নদীর ঐতিহ্যবাহী নৌকাবাইচ"
+      },
+      "description": {
+        "en": "Monsoon longboat regattas drawing riverside crowds every Bhadra month.",
+        "bn": "ভাদ্র মাসে তিতাস নদীতে গ্রামীণ বৈঠা ও শারিগানের উৎসবমুখর নৌকাবাইচ।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "brahmanbaria",
+        "titas boat race (nouka baich)",
+        "তিতাস নদীর ঐতিহ্যবাহী নৌকাবাইচ"
       ]
     }
   ],
   "stories": [
     {
-      "slug": "brahmanbaria-short-history",
+      "slug": "brahmanbaria-story-1",
       "districtSlug": "brahmanbaria",
       "title": {
-        "en": "Titas Ekti Nadir Naam & Subcontinental Music",
-        "bn": "তিতাস একটি নদীর নাম ও সুরের রাজধানী"
+        "en": "Titas Ekti Nadir Naam",
+        "bn": "তিতাস একটি নদীর নাম ও অদ্বৈত মল্লবর্মণ"
       },
       "summary": {
-        "en": "From Titas fishermen to Ravi Shankar's guru Ustad Alauddin Khan.",
-        "bn": "অদ্বৈত মল্লবর্মণের তিতাস ও ওস্তাদ আলাউদ্দিন খাঁর জন্মভূমি।"
+        "en": "A fisherfolk river epic that turned Brahmanbaria's Titas into literature.",
+        "bn": "গোকর্ণঘাটের জেলে জীবন থেকে উঠে আসা বাংলা সাহিত্যের অন্যতম কালজয়ী উপন্যাস।"
       },
       "body": {
-        "en": "Immortalized in Advaita Mallabarman's novel Titas Ekti Nadir Naam, Brahmanbaria also nurtured Ustad Alauddin Khan, whose disciples reshaped Indian classical music.",
-        "bn": "অদ্বৈত মল্লবর্মণের 'তিতাস একটি নদীর নাম' ও ওস্তাদ আলাউদ্দিন খাঁর সুরসাধনা ব্রাহ্মণবাড়িয়াকে অনন্য উচ্চতায় নিয়ে গেছে।"
+        "en": "Adwaita Mallabarman captured the Malo fishing communities of Gokarno Ghat along the meandering Titas before his untimely passing.",
+        "bn": "গোকর্ণঘাটের মালো জেলেদের সুখ-দুঃখ ও নদীনির্ভর জীবন নিয়ে রচিত উপন্যাস আজও তিতাস তীরকে জীবন্ত রাখে।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "brahmanbaria",
-        "brahmanbaria history",
-        "titas ekti nadir naam & subcontinental music",
-        "তিতাস একটি নদীর নাম ও সুরের রাজধানী"
+        "history",
+        "titas ekti nadir naam",
+        "তিতাস একটি নদীর নাম ও অদ্বৈত মল্লবর্মণ"
+      ]
+    },
+    {
+      "slug": "brahmanbaria-story-2",
+      "districtSlug": "brahmanbaria",
+      "title": {
+        "en": "From Chhena Cubes to GI Registry",
+        "bn": "ছানামুখীর জিআই স্বীকৃতির ইতিহাস"
+      },
+      "summary": {
+        "en": "Mahadev Beara's century-old milk craft earned official national GI protection.",
+        "bn": "দেড় শতাব্দী পুরোনো ছানামুখী মিষ্টি ব্রাহ্মণবাড়িয়ার একান্ত ভৌগোলিক ঐতিহ্য।"
+      },
+      "body": {
+        "en": "Prepared by drying fresh chhena under heavy wooden presses before simmering cubes in thick sugar syrup, authentic Chanamukhi lasts days without refrigeration.",
+        "bn": "চাপ দিয়ে ছানা শুকিয়ে ঘন শিরায় পাক দেওয়ায় আসল ছানামুখী কয়েকদিন ভালো থাকে।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "brahmanbaria",
+        "history",
+        "from chhena cubes to gi registry",
+        "ছানামুখীর জিআই স্বীকৃতির ইতিহাস"
       ]
     }
   ],
   "events": [
     {
-      "slug": "brahmanbaria-annual-festival",
+      "slug": "brahmanbaria-event-1",
       "districtSlug": "brahmanbaria",
       "name": {
-        "en": "Brahmanbaria Baishakhi & Winter Folk Fair",
-        "bn": "ব্রাহ্মণবাড়িয়া বৈশাখী ও শীতকালীন লোকমেলা"
+        "en": "Titas Nouka Baich & Alauddin Smriti Utsab",
+        "bn": "তিতাস নৌকাবাইচ ও আলাউদ্দিন স্মৃতি উৎসব"
       },
       "description": {
-        "en": "Seasonal cultural fair in Brahmanbaria featuring local artisans, pitha stalls, folk music, and riverside gatherings.",
-        "bn": "ব্রাহ্মণবাড়িয়া জেলার ঐতিহ্যবাহী হস্তশিল্প, পিঠা উৎসব ও লোকসংগীতের বার্ষিক মেলা।"
+        "en": "Annual monsoon boat races alongside autumn classical instrumental concerts.",
+        "bn": "বর্ষার নৌকাবাইচ ও শরতে ওস্তাদ আলাউদ্দিন খাঁ স্মরণে উচ্চাঙ্গ সংগীত উৎসব।"
       },
-      "months": [4, 11, 12],
-      "banglaCalendarNote": {
-        "en": "1st Boishakh & Agrahayan",
-        "bn": "১লা বৈশাখ ও অগ্রহায়ণ"
-      },
+      "months": [8, 9, 10],
       "location": {
-        "en": "Brahmanbaria Sadar Town",
-        "bn": "ব্রাহ্মণবাড়িয়া সদর"
+        "en": "Titas Ghat & Town Hall",
+        "bn": "তিতাস ঘাট ও টাউন হল"
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["brahmanbaria", "festival", "mela", "brahmanbaria"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "brahmanbaria",
+        "festival",
+        "titas nouka baich & alauddin smriti utsab",
+        "তিতাস নৌকাবাইচ ও আলাউদ্দিন স্মৃতি উৎসব"
+      ]
     }
   ],
   "itineraries": [
     {
-      "slug": "brahmanbaria-weekend-itinerary",
+      "slug": "brahmanbaria-itinerary-1",
       "districtSlug": "brahmanbaria",
       "title": {
-        "en": "2-Day Brahmanbaria Explorer Plan",
-        "bn": "ব্রাহ্মণবাড়িয়া ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+        "en": "Brahmanbaria Titas, Zamindar Bari & Chanamukhi Day Trip",
+        "bn": "ব্রাহ্মণবাড়িয়া তিতাস, জমিদার বাড়ি ও ছানামুখী ভ্রমণ"
       },
-      "durationDays": 2,
+      "durationDays": 1,
       "summary": {
-        "en": "A balanced two-day route from Dhaka covering Arifil Mughal Mosque & Titas Riverfront, signature local dishes, and cultural landmarks.",
-        "bn": "ঢাকা থেকে যাতায়াতসহ আরিফাইল শাহী মসজিদ ও তিতাস নদী, স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+        "en": "Morning train to Sadar, Sarail Arifil Mosque, Haripur palace sunset, and Chanamukhi tasting.",
+        "bn": "সকালে ট্রেনে সরাইল আরিফাইল, হরিপুর জমিদার বাড়ি, তিতাস ঘাট ও কাছারি পাড়ার ছানামুখী।"
       },
       "days": [
         {
           "dayNumber": 1,
           "title": {
-            "en": "Arrival & Arifil Mughal Mosque & Titas Riverfront",
-            "bn": "আগমন ও আরিফাইল শাহী মসজিদ ও তিতাস নদী"
+            "en": "Arifil Mosque to Haripur & Titas Sunset",
+            "bn": "আরিফাইল মসজিদ থেকে হরিপুর ও তিতাস তীর"
           },
-          "placeSlugs": ["arifil-mosque-sarail"],
+          "placeSlugs": [
+            "alauddin-sangeetangan",
+            "arifil-shahi-mosque",
+            "haripur-zamindar-bari",
+            "titas-riverfront-gokarno"
+          ],
           "summary": {
-            "en": "Arrive from Dhaka, check into your local stay, explore Arifil Mughal Mosque & Titas Riverfront, and enjoy Brahmanbaria Chanamukhi Sweet for dinner.",
-            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে আরিফাইল শাহী মসজিদ ও তিতাস নদী ঘুরে দেখুন এবং রাতে ব্রাহ্মণবাড়িয়ার ঐতিহ্যবাহী ছানামুখী উপভোগ করুন।"
-          }
-        },
-        {
-          "dayNumber": 2,
-          "title": {
-            "en": "Kolla Shaheed Shrine & Ustad Alauddin Khan Museum & Return to Dhaka",
-            "bn": "কল্লা শহীদ মাজার ও ওস্তাদ আলাউদ্দিন খাঁ জাদুঘর ও ঢাকায় ফেরা"
-          },
-          "placeSlugs": ["khardaha-kalibari-akhaura-border"],
-          "summary": {
-            "en": "Morning visit to Kolla Shaheed Shrine & Ustad Alauddin Khan Museum, pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
-            "bn": "সকালে কল্লা শহীদ মাজার ও ওস্তাদ আলাউদ্দিন খাঁ জাদুঘর ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+            "en": "Arifil Mosque to Haripur & Titas Sunset",
+            "bn": "আরিফাইল মসজিদ থেকে হরিপুর ও তিতাস তীর"
           }
         }
       ],
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["brahmanbaria", "itinerary", "2 day plan", "brahmanbaria"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "brahmanbaria",
+        "itinerary",
+        "brahmanbaria titas, zamindar bari & chanamukhi day trip",
+        "ব্রাহ্মণবাড়িয়া তিতাস, জমিদার বাড়ি ও ছানামুখী ভ্রমণ"
+      ]
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest-brahmanbaria-1",
+      "districtSlug": "brahmanbaria",
+      "name": {
+        "en": "Adarsha Matri Bhandar (Chanamukhi)",
+        "bn": "আদর্শ মাতৃ ভাণ্ডার"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "Kachari Para",
+        "bn": "কাছারি পাড়া"
+      },
+      "address": {
+        "en": "Main Road, Kachari Para, Brahmanbaria",
+        "bn": "প্রধান সড়ক, কাছারি পাড়া, ব্রাহ্মণবাড়িয়া"
+      },
+      "signatureDishes": [
+        {
+          "en": "GI Chanamukhi (Per kg / Half kg)",
+          "bn": "আসল জিআই ছানামুখী"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 180,
+        "max": 450
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["brahmanbaria", "adarsha matri bhandar (chanamukhi)", "আদর্শ মাতৃ ভাণ্ডার"]
+    },
+    {
+      "id": "rest-brahmanbaria-2",
+      "districtSlug": "brahmanbaria",
+      "name": {
+        "en": "Shapla Hotel & Restaurant",
+        "bn": "শাপলা হোটেল অ্যান্ড রেস্টুরেন্ট"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "TA Road",
+        "bn": "টিএ রোড"
+      },
+      "address": {
+        "en": "Kalibari–TA Road, Brahmanbaria Sadar",
+        "bn": "কালীবাড়ি–টিএ রোড, সদর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Titas Fish Curry & Mutton Bhuna",
+          "bn": "তিতাসের মাছ ও খাসির ভুনা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 200,
+        "max": 450
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["brahmanbaria", "shapla hotel & restaurant", "শাপলা হোটেল অ্যান্ড রেস্টুরেন্ট"]
+    },
+    {
+      "id": "rest-brahmanbaria-3",
+      "districtSlug": "brahmanbaria",
+      "name": {
+        "en": "Ujan Bhati Highway Resort Dine",
+        "bn": "উজান ভাটি রেস্টুরেন্ট"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Bishwa Road, Sarail",
+        "bn": "বিশ্বরোড, সরাইল"
+      },
+      "address": {
+        "en": "Dhaka–Sylhet Highway, Kuttu Para",
+        "bn": "ঢাকা–সিলেট মহাসড়ক, কুট্টুপাড়া"
+      },
+      "signatureDishes": [
+        {
+          "en": "Haor Boal & Duck Curry",
+          "bn": "হাওরের বোয়াল ও হাঁস ভুনা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 300,
+        "max": 650
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["brahmanbaria", "ujan bhati highway resort dine", "উজান ভাটি রেস্টুরেন্ট"]
+    },
+    {
+      "id": "rest-brahmanbaria-4",
+      "districtSlug": "brahmanbaria",
+      "name": {
+        "en": "Mohadev Patti Mistanna Bhandar",
+        "bn": "মহাদেব পট্টি মিষ্টান্ন ভাণ্ডার"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "Gokarno Road",
+        "bn": "গোকর্ণ রোড"
+      },
+      "address": {
+        "en": "Anandabazar Market Lane",
+        "bn": "আনন্দবাজার বাজার লেন"
+      },
+      "signatureDishes": [
+        {
+          "en": "Chanamukhi & Kachagolla",
+          "bn": "ছানামুখী ও কাঁচাগোল্লা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 120,
+        "max": 320
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "brahmanbaria",
+        "mohadev patti mistanna bhandar",
+        "মহাদেব পট্টি মিষ্টান্ন ভাণ্ডার"
+      ]
+    },
+    {
+      "id": "rest-brahmanbaria-5",
+      "districtSlug": "brahmanbaria",
+      "name": {
+        "en": "Brahmanbaria Kitchen & Grill",
+        "bn": "ব্রাহ্মণবাড়িয়া কিচেন অ্যান্ড গ্রিল"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Kumarshil Mor",
+        "bn": "কুমারশীল মোড়"
+      },
+      "address": {
+        "en": "Jail Road, Kumarshil Mor",
+        "bn": "জেল রোড, কুমারশীল মোড়"
+      },
+      "signatureDishes": [
+        {
+          "en": "Kacchi Biryani & Tandoori",
+          "bn": "কাচ্চি বিরিয়ানি ও তন্দুরি"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 280,
+        "max": 600
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "brahmanbaria",
+        "brahmanbaria kitchen & grill",
+        "ব্রাহ্মণবাড়িয়া কিচেন অ্যান্ড গ্রিল"
+      ]
+    }
+  ],
+  "heritages": [
+    {
+      "slug": "brahmanbaria-heritage-1",
+      "districtSlug": "brahmanbaria",
+      "name": {
+        "en": "Sultanate & Mughal Architecture of Sarail-Nasirnagar",
+        "bn": "সরাইল-নাসিরনগরের সুলতানি ও জমিদার স্থাপত্য"
+      },
+      "heritageType": "archaeological",
+      "summary": {
+        "en": "Arifil Shahi Mosque (1662) and Haripur Boro Bari represent eastern Bengal riverine brickwork.",
+        "bn": "১৬৬২ সালের আরিফাইল মসজিদ এবং হরিপুর জমিদার বাড়ি তিতাস তীরের প্রাচীন স্থাপত্য নিদর্শন।"
+      },
+      "period": {
+        "en": "17th–19th century CE",
+        "bn": "১৭শ–১৯শ শতক"
+      },
+      "unescoFlag": false,
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "brahmanbaria",
+        "sultanate & mughal architecture of sarail-nasirnagar",
+        "সরাইল-নাসিরনগরের সুলতানি ও জমিদার স্থাপত্য"
+      ]
     }
   ]
 }

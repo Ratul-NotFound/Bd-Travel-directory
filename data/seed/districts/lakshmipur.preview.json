@@ -8,21 +8,13 @@
     "division": "chattogram",
     "tier": "preview",
     "tagline": {
-      "en": "Meghna riverfront orchards of betel nut, coconut, and historic Dalal Bazar",
-      "bn": "সুপারি ও নারিকেল বাগানে ঘেরা মেঘনাপাড়ের শান্ত জেলা লক্ষ্মীপুর"
+      "en": "Land of betel-nut groves, coconut canals, Meghna sunsets at Maju Chowdhury's Hat & Dalal Bazar",
+      "bn": "সুপারি ও নারকেলের বাগান, মজু চৌধুরীর হাট মেঘনা ঘাট এবং দালাল বাজার জমিদার বাড়ি"
     },
     "knownFor": [
       {
-        "en": "Meghna Matir Hat riverfront",
-        "bn": "মতিরহাট মেঘনা তীর"
-      },
-      {
-        "en": "Dalal Bazar Zamindar House",
-        "bn": "দালাল বাজার জমিদার বাড়ি"
-      },
-      {
-        "en": "Soybean & betel-nut groves",
-        "bn": "সুপারি ও নারিকেল বাগান"
+        "en": "Dalal Bazar Zamindar Bari, Alexander Meghna Bank, Maju Chowdhury's Hat & Betel-Coconut groves",
+        "bn": "দালাল বাজার জমিদার বাড়ি, আলেকজান্ডার মেঘনা পাড়, মজু চৌধুরীর হাট ও সুপারি-নারকেল"
       }
     ],
     "distanceFromDhakaKm": 138,
@@ -33,8 +25,8 @@
     "heroMedia": {
       "url": "/images/photos/lakshmipur-hero.webp",
       "alt": {
-        "en": "Editorial vector vista representing Lakshmipur district in chattogram division",
-        "bn": "চট্টগ্রাম বিভাগের লক্ষ্মীপুর জেলার দৃশ্যপট"
+        "en": "Scenic landmark and cultural heritage of Lakshmipur District",
+        "bn": "লক্ষ্মীপুর জেলার ঐতিহাসিক ও প্রাকৃতিক দৃশ্যপট"
       },
       "credit": "আহসান হাবীব (Wikimedia Commons)",
       "license": "cc-by-sa",
@@ -42,431 +34,1096 @@
       "height": 720,
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Road_to_Dhaka_from_Lakshmipur_at_dust,_Photo--_Ahsan.jpg"
     },
-    "bestMonths": [10, 11, 12, 1, 2],
+    "bestMonths": [11, 12, 1, 2, 3],
     "nearbyDistrictSlugs": ["chandpur", "noakhali", "bhola"],
-    "updatedAt": "2026-12-15",
-    "searchAliases": ["lakshmipur", "laxmipur", "লক্ষ্মীপুর", "matir hat"]
+    "updatedAt": "2026-12-27",
+    "searchAliases": ["lakshmipur", "laxmipur", "লক্ষ্মীপুর", "matir hat"],
+    "introStory": {
+      "en": "Lined with towering betel-nut and coconut palms along the Lower Meghna estuary, Lakshmipur blends colonial indigo-era ruins at Dalal Bazar, sprawling Khoashagar Dighi folklore, and gateway ferries to Bhola Island.",
+      "bn": "মেঘনার মোহনাঘেঁষা লক্ষ্মীপুর জেলা সুপারি-নারকেলের ছায়ায় দালাল বাজার জমিদার বাড়ি, খোয়াসাগর দীঘি এবং ভোলা যাওয়ার প্রধান নদীবন্দর মজু চৌধুরীর হাটের জন্য পরিচিত।"
+    },
+    "climateSummary": {
+      "en": "Estuarine sea breeze year-round; cool crisp mornings Dec–Feb.",
+      "bn": "নদী ও উপকূলীয় হাওয়ায় মনোরম আবহাওয়া; ডিসেম্বর–ফেব্রুয়ারিতে আরামদায়ক শীত।"
+    },
+    "upazilas": [
+      {
+        "en": "Lakshmipur Sadar",
+        "bn": "Lakshmipur Sadar"
+      },
+      {
+        "en": "Raipur",
+        "bn": "Raipur"
+      },
+      {
+        "en": "Ramganj",
+        "bn": "Ramganj"
+      },
+      {
+        "en": "Ramgati",
+        "bn": "Ramgati"
+      },
+      {
+        "en": "Kamalnagar",
+        "bn": "Kamalnagar"
+      }
+    ],
+    "localTransportGuide": {
+      "en": "CNGs from Jhummur Bus Stand run west to Dalal Bazar (12 min, BDT 25), south to Maju Chowdhury's Hat (25 min, BDT 40), and toward Alexander Meghna bank (45 min).",
+      "bn": "ঝুমুর স্ট্যান্ড থেকে দালাল বাজার সিএনজিতে ১২ মিনিট (২৫ টাকা), মজু চৌধুরীর হাট ২৫ মিনিট (৪০ টাকা) এবং আলেকজান্ডার মেঘনা তীর ৪৫ মিনিট।"
+    },
+    "dailyBudgetBdt": {
+      "budget": {
+        "min": 910,
+        "max": 1300
+      },
+      "mid": {
+        "min": 2160,
+        "max": 3510
+      },
+      "luxury": {
+        "min": 4250,
+        "max": 8000
+      }
+    },
+    "emergencyContacts": {
+      "touristPolice": "01320-161001",
+      "districtHospital": "Lakshmipur Sadar Hospital (0381-61224)",
+      "fireService": "16163 / 999"
+    },
+    "foreignVisitorInfo": {
+      "permitRequired": false,
+      "atmAndCashNote": {
+        "en": "ATMs operate in Lakshmipur Sadar; carry BDT cash for local rickshaws, boats, and village eateries.",
+        "bn": "লক্ষ্মীপুর সদরে এটিএম সুবিধা রয়েছে; স্থানীয় রিকশা, নৌকা ও বাজারের জন্য নগদ টাকা রাখুন।"
+      },
+      "networkCoverage": {
+        "en": "Reliable 4G mobile coverage across Lakshmipur Sadar and main tourist highways.",
+        "bn": "লক্ষ্মীপুর সদর ও প্রধান সড়কে ভালো ৪জি নেটওয়ার্ক পাওয়া যায়।"
+      },
+      "etiquetteAndSafety": {
+        "en": "Maju Chowdhury's Hat offers ferries/sea-trucks to Bhola's Ilsha Ghat; avoid crossing estuary in rough monsoon squalls.",
+        "bn": "মজু চৌধুরীর হাট ঘাট থেকে ভোলার ইলিশা ঘাটে সি-ট্রাক ও ফেরি চলাচল করে; বর্ষায় আবহাওয়া দেখে পারাপার করুন।"
+      },
+      "touristPoliceContact": "01320-161001"
+    },
+    "directoryTags": ["heritage", "nature", "river-cruise", "food"]
   },
   "places": [
     {
-      "slug": "dalal-bazar-jamindar-bari",
+      "slug": "dalal-bazar-zamindar-bari",
       "districtSlug": "lakshmipur",
       "name": {
-        "en": "Dalal Bazar Zamindar Bari & Khoashagar Dighi",
-        "bn": "দালাল বাজার জমিদার বাড়ি ও খোয়াসাগর দিঘি"
+        "en": "Dalal Bazar Zamindar Bari",
+        "bn": "দালাল বাজার জমিদার বাড়ি"
       },
       "category": "heritage",
       "coordinates": {
-        "lat": 22.9447,
-        "lng": 90.8282
+        "lat": 22.9592,
+        "lng": 90.8012
+      },
+      "upazila": {
+        "en": "Lakshmipur Sadar",
+        "bn": "Lakshmipur Sadar"
+      },
+      "howToReachFromSadar": {
+        "en": "12 min CNG along Lakshmipur–Raipur road west of town (BDT 25).",
+        "bn": "লক্ষ্মীপুর-রায়পুর রোড ধরে শহরের পশ্চিমে সিএনজিতে ১২ মিনিট (২৫ টাকা)।"
+      },
+      "recommendedDurationMin": {
+        "min": 45,
+        "max": 80
       },
       "story": {
-        "en": "19th-century brick palace ruins in Dalal Bazar beside the vast mist-draped Khoashagar Dighi.",
-        "bn": "দালাল বাজারের প্রাচীন জমিদার বাড়ি ও বিশাল খোয়াসাগর দিঘি।"
+        "en": "5-acre 18th-century estate built by cloth trader Laxmi Narayan Vaishnav with twin gatehouse arches, stone temple steps, and ancient treasury.",
+        "bn": "৫ একর জায়গাজুড়ে লক্ষ্মী নারায়ণ বৈষ্ণব নির্মিত ১৮শ শতকের জমিদার বাড়ি ও প্রাচীন মন্দির-আঙ্গিনা।"
       },
       "openingHours": {
-        "en": "08:00–17:30",
-        "bn": "সকাল ৮:০০–বিকাল ৫:৩০"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
-      "bestMonths": [10, 11, 12, 1, 2],
+      "bestMonths": [11, 12, 1, 2, 3],
       "unescoFlag": false,
       "media": [
         {
           "url": "/images/photos/lakshmipur-hero.webp",
           "alt": {
-            "en": "Dalal Bazar Zamindar Bari & Khoashagar Dighi",
-            "bn": "দালাল বাজার জমিদার বাড়ি ও খোয়াসাগর দিঘি"
+            "en": "Dalal Bazar Zamindar Bari",
+            "bn": "দালাল বাজার জমিদার বাড়ি"
           },
-          "credit": "আহসান হাবীব (Wikimedia Commons)",
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Road_to_Dhaka_from_Lakshmipur_at_dust,_Photo--_Ahsan.jpg",
-          "width": 1280,
-          "height": 720
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "lakshmipur",
-        "dalal bazar jamindar bari",
-        "dalal bazar zamindar bari & khoashagar dighi",
-        "দালাল বাজার জমিদার বাড়ি ও খোয়াসাগর দিঘি"
+        "dalal bazar zamindar bari",
+        "dalal bazar zamindar bari",
+        "দালাল বাজার জমিদার বাড়ি"
       ]
     },
     {
-      "slug": "matiarkhat-meghna-alexandra",
+      "slug": "khoashagar-dighi",
       "districtSlug": "lakshmipur",
       "name": {
-        "en": "Maju Chowdhury's Hat & Alexander Meghna Bank",
-        "bn": "মজু চৌধুরীর হাট ও আলেকজান্ডার মেঘনা তীর"
+        "en": "Khoashagar Dighi",
+        "bn": "খোয়াসাগর দীঘি"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 22.9614,
+        "lng": 90.7932
+      },
+      "upazila": {
+        "en": "Dalal Bazar",
+        "bn": "Dalal Bazar"
+      },
+      "howToReachFromSadar": {
+        "en": "Beside Dalal Bazar Zamindar Bari along the main Raipur highway.",
+        "bn": "দালাল বাজার জমিদার বাড়ির পাশেই রায়পুর মহাসড়ক ঘেঁষে অবস্থিত।"
+      },
+      "recommendedDurationMin": {
+        "min": 30,
+        "max": 60
+      },
+      "story": {
+        "en": "22-acre medieval reservoir named after the morning fog rising across its waters, excavated by Dalal Bazar zamindars in 1755.",
+        "bn": "১৭৫৫ সালে খননকৃত ২২ একরের বিশাল দীঘি, শীতের ভোরে ঘন কুয়াশায় ঢাকা দৃশ্যের জন্য নামকরণ।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/dharmasagar-cumilla.webp",
+          "alt": {
+            "en": "Khoashagar Dighi",
+            "bn": "খোয়াসাগর দীঘি"
+          },
+          "credit": "Shahidul Hasan Roman (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dharmasagar_Park,_Comilla_2019-04-08_(3).jpg",
+          "width": 1200,
+          "height": 675
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["lakshmipur", "khoashagar dighi", "khoashagar dighi", "খোয়াসাগর দীঘি"]
+    },
+    {
+      "slug": "maju-chowdhurys-hat",
+      "districtSlug": "lakshmipur",
+      "name": {
+        "en": "Maju Chowdhury's Hat Meghna Ghat",
+        "bn": "মজু চৌধুরীর হাট মেঘনা ঘাট"
       },
       "category": "nature",
       "coordinates": {
-        "lat": 22.9587,
-        "lng": 90.8422
+        "lat": 22.8781,
+        "lng": 90.7712
+      },
+      "upazila": {
+        "en": "Lakshmipur Sadar",
+        "bn": "Lakshmipur Sadar"
+      },
+      "howToReachFromSadar": {
+        "en": "25 min CNG south from Jhummur Stand to the Meghna bank.",
+        "bn": "ঝুমুর স্ট্যান্ড থেকে দক্ষিণে সিএনজিতে ২৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 90
       },
       "story": {
-        "en": "Breezy Meghna estuary viewpoints where river launches cross toward Bhola Island.",
-        "bn": "ভোলার উদ্দেশ্যে লঞ্চ ছাড়ার মজু চৌধুরীর হাট ও মেঘনা তীরের মনোরম সূর্যাস্ত।"
+        "en": "Major eastern gateway across the Lower Meghna estuary, vibrant with sunset fishing boats and sea-truck departures toward Bhola.",
+        "bn": "লোয়ার মেঘনা উপকূলের প্রধান নদীবন্দর ও সূর্যাস্ত দর্শন স্থান; এখান থেকে ভোলাগামী সি-ট্রাক ছাড়ে।"
       },
       "openingHours": {
-        "en": "Open all day",
-        "bn": "সারা দিন খোলা"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
-      "bestMonths": [10, 11, 12, 1, 2],
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/boro-station-chandpur.webp",
+          "alt": {
+            "en": "Maju Chowdhury's Hat Meghna Ghat",
+            "bn": "মজু চৌধুরীর হাট মেঘনা ঘাট"
+          },
+          "credit": "Humayra Binte Asheque (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Horizon..._where_sky_and_water_meets.jpg",
+          "width": 1200,
+          "height": 674
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "lakshmipur",
+        "maju chowdhurys hat",
+        "maju chowdhury's hat meghna ghat",
+        "মজু চৌধুরীর হাট মেঘনা ঘাট"
+      ]
+    },
+    {
+      "slug": "alexander-meghna-bank",
+      "districtSlug": "lakshmipur",
+      "name": {
+        "en": "Alexander Meghna Coastal Embankment",
+        "bn": "আলেকজান্ডার মেঘনা তীররক্ষা বাঁধ"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 22.6621,
+        "lng": 90.8925
+      },
+      "upazila": {
+        "en": "Ramgati",
+        "bn": "Ramgati"
+      },
+      "howToReachFromSadar": {
+        "en": "CNG/bus south via Bhawaniganj to Ramgati Alexander (45–55 min, BDT 70).",
+        "bn": "লক্ষ্মীপুর থেকে ভবানীগঞ্জ হয়ে আলেকজান্ডারে সিএনজিতে ৪৫–৫৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 110
+      },
+      "story": {
+        "en": "Dramatic tidal riverfront block promenade resembling a coastal sea dike with crisp bay winds and afternoon street snacks.",
+        "bn": "সাগর মোহনাসদৃশ মেঘনার বিশাল জলরাশি ও ব্লক বাঁধ, বিকেলে ভ্রমণপ্রেমীদের ভিড়ে মুখর থাকে।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
       "unescoFlag": false,
       "media": [
         {
           "url": "/images/photos/lakshmipur-hero.webp",
           "alt": {
-            "en": "Maju Chowdhury's Hat & Alexander Meghna Bank",
-            "bn": "মজু চৌধুরীর হাট ও আলেকজান্ডার মেঘনা তীর"
+            "en": "Alexander Meghna Coastal Embankment",
+            "bn": "আলেকজান্ডার মেঘনা তীররক্ষা বাঁধ"
           },
-          "credit": "আহসান হাবীব (Wikimedia Commons)",
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Road_to_Dhaka_from_Lakshmipur_at_dust,_Photo--_Ahsan.jpg",
-          "width": 1280,
-          "height": 720
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "lakshmipur",
-        "matiarkhat meghna alexandra",
-        "maju chowdhury's hat & alexander meghna bank",
-        "মজু চৌধুরীর হাট ও আলেকজান্ডার মেঘনা তীর"
+        "alexander meghna bank",
+        "alexander meghna coastal embankment",
+        "আলেকজান্ডার মেঘনা তীররক্ষা বাঁধ"
+      ]
+    },
+    {
+      "slug": "tiyarkali-matiarhat",
+      "districtSlug": "lakshmipur",
+      "name": {
+        "en": "Matiarhat Ilish Ghat & River Promenade",
+        "bn": "মতিয়ারহাট ইলিশ ঘাট ও নদী পাড়"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 22.7351,
+        "lng": 90.8542
+      },
+      "upazila": {
+        "en": "Kamalnagar",
+        "bn": "Kamalnagar"
+      },
+      "howToReachFromSadar": {
+        "en": "35 min CNG south toward Kamalnagar.",
+        "bn": "কমলনগর অভিমুখে সিএনজিতে ৩৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 45,
+        "max": 80
+      },
+      "story": {
+        "en": "Bustling afternoon fish landing where small artisanal boats bring Ramgati ilish, chingri, and fresh estuary catches.",
+        "bn": "বিকেলের জেলে নৌকা থেকে টাটকা ইলিশ ও চিংড়ি নামানোর প্রাণবন্ত নদীতীর।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/bangladesh-hilsa-ilish.webp",
+          "alt": {
+            "en": "Matiarhat Ilish Ghat & River Promenade",
+            "bn": "মতিয়ারহাট ইলিশ ঘাট ও নদী পাড়"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "lakshmipur",
+        "tiyarkali matiarhat",
+        "matiarhat ilish ghat & river promenade",
+        "মতিয়ারহাট ইলিশ ঘাট ও নদী পাড়"
       ]
     }
   ],
   "foods": [
     {
-      "slug": "lakshmipur-mahish-dahi-betel",
+      "slug": "ramgati-meghna-ilish",
       "districtSlug": "lakshmipur",
       "name": {
-        "en": "Ramgati Meghna Ilish & Buffalo Curd",
-        "bn": "রামগতির মেঘনার ইলিশ ও মহিষের দই"
+        "en": "Ramgati Estuary Ilish & Chingri Curry",
+        "bn": "রামগতির মেঘনা ইলিশ ও গলদা"
       },
       "description": {
-        "en": "Silver Meghna hilsa from Ramgati paired with char-land buffalo curd and coconut pitha.",
-        "bn": "রামগতির মেঘনা নদীর তাজা ইলিশ ও চর অঞ্চলের খাঁটি মহিষের দই।"
+        "en": "Tender brackish-water Ilish simmered with coconut milk and green chillies.",
+        "bn": "নারকেলের দুধ ও কাঁচামরিচে রান্না করা রামগতির টাটকা ইলিশ।"
       },
       "priceRangeBdt": {
-        "min": 220,
-        "max": 600
+        "min": 350,
+        "max": 750
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Lakshmipur Heritage Kitchen",
-            "bn": "লক্ষ্মীপুর ঐতিহ্যবাহী খাবার"
+            "en": "Maju Chowdhury Ghat Hotels",
+            "bn": "মজু চৌধুরীর হাট হোটেল"
           },
           "area": {
-            "en": "Maju Chowdhury's Hat & Jhumur",
-            "bn": "মজু চৌধুরীর হাট ও ঝুমুর"
+            "en": "Sadar South",
+            "bn": "সদর দক্ষিণ"
           }
         }
       ],
       "media": {
         "url": "/images/photos/bangladesh-hilsa-ilish.webp",
         "alt": {
-          "en": "Ramgati Meghna Ilish & Buffalo Curd",
-          "bn": "রামগতির মেঘনার ইলিশ ও মহিষের দই"
+          "en": "Ramgati Estuary Ilish & Chingri Curry",
+          "bn": "রামগতির মেঘনা ইলিশ ও গলদা"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "lakshmipur",
-        "lakshmipur mahish dahi betel",
-        "ramgati meghna ilish & buffalo curd",
-        "রামগতির মেঘনার ইলিশ ও মহিষের দই"
+        "ramgati meghna ilish",
+        "ramgati estuary ilish & chingri curry",
+        "রামগতির মেঘনা ইলিশ ও গলদা"
       ]
     },
     {
-      "slug": "lakshmipur-signature-specialty",
+      "slug": "lakshmipur-buffalo-curd",
       "districtSlug": "lakshmipur",
       "name": {
-        "en": "Mezban Beef & Kala Bhuna Platter",
-        "bn": "চট্টগ্রামের মেজবানি মাংস ও কালা ভুনা"
+        "en": "Charland Buffalo Curd & Soyabean Chira",
+        "bn": "চরাঞ্চলের মহিষের দই ও নারকেল নাড়ু"
       },
       "description": {
-        "en": "Rich, slow-spiced beef bhuna simmered in traditional coastal spice blends with plain rice.",
-        "bn": "ঐতিহ্যবাহী মসলায় দীর্ঘক্ষণ কষানো ঘন কালচে মাংস ভুনা ও সাদা ভাত।"
+        "en": "Rich buffalo yogurt paired with Lakshmipur grated-coconut jaggery sweets.",
+        "bn": "খাঁটি মহিষের দই এবং স্থানীয় গুড়-নারকেলের নাড়ু ও চিড়া।"
       },
       "priceRangeBdt": {
-        "min": 220,
-        "max": 520
+        "min": 100,
+        "max": 240
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Lakshmipur Central Bazaar & Heritage Hotels",
-            "bn": "লক্ষ্মীপুর কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+            "en": "Madhumita Sweets",
+            "bn": "মধুমিতা সুইটস"
           },
           "area": {
-            "en": "Lakshmipur Sadar",
-            "bn": "লক্ষ্মীপুর সদর"
+            "en": "Chawk Bazar",
+            "bn": "চকবাজার"
           }
         }
       ],
       "media": {
-        "url": "/images/photos/khulna-chui-jhal-beef.webp",
+        "url": "/images/photos/bogurar-doi-gi.webp",
         "alt": {
-          "en": "Mezban Beef & Kala Bhuna Platter",
-          "bn": "চট্টগ্রামের মেজবানি মাংস ও কালা ভুনা"
+          "en": "Charland Buffalo Curd & Soyabean Chira",
+          "bn": "চরাঞ্চলের মহিষের দই ও নারকেল নাড়ু"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-26",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "lakshmipur",
-        "mezban beef & kala bhuna platter",
-        "চট্টগ্রামের মেজবানি মাংস ও কালা ভুনা"
+        "lakshmipur buffalo curd",
+        "charland buffalo curd & soyabean chira",
+        "চরাঞ্চলের মহিষের দই ও নারকেল নাড়ু"
+      ]
+    },
+    {
+      "slug": "coconut-chitoi-pitha",
+      "districtSlug": "lakshmipur",
+      "name": {
+        "en": "Shakhchor Coconut & Khejurer Gur Pitha",
+        "bn": "শাকচরের নারকেল-খেজুর গুড়ের পিঠা"
+      },
+      "description": {
+        "en": "Steaming winter chitoi dipped in grated coconut milk and date-palm syrup.",
+        "bn": "নারকেল দুধে ভেজানো গরম চিতই পিঠা ও খেজুরের গুড়।"
+      },
+      "priceRangeBdt": {
+        "min": 80,
+        "max": 180
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Jhumur Pitha Ghar",
+            "bn": "ঝুমুর পিঠা ঘর"
+          },
+          "area": {
+            "en": "Jhumur Stand",
+            "bn": "ঝুমুর স্ট্যান্ড"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/coconut-pitha-bagerhat.webp",
+        "alt": {
+          "en": "Shakhchor Coconut & Khejurer Gur Pitha",
+          "bn": "শাকচরের নারকেল-খেজুর গুড়ের পিঠা"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "lakshmipur",
+        "coconut chitoi pitha",
+        "shakhchor coconut & khejurer gur pitha",
+        "শাকচরের নারকেল-খেজুর গুড়ের পিঠা"
       ]
     }
   ],
   "products": [],
   "routes": [
     {
-      "id": "dhaka-lakshmipur-bus",
+      "id": "dhaka-lakshmipur-bus-1",
       "districtSlug": "lakshmipur",
       "origin": "dhaka",
       "summaryMode": "bus",
       "easiestBadge": true,
-      "totalDistanceKm": 138,
+      "totalDistanceKm": 190,
       "totalDurationMin": {
-        "min": 204,
-        "max": 276
+        "min": 270,
+        "max": 311
       },
       "totalFareBdt": {
         "min": 450,
         "max": 750
       },
-      "tips": {
-        "en": "Direct AC/non-AC buses via Cumilla–Chandpur take 4–4.5 hours.",
-        "bn": "সায়েদাবাদ থেকে সরাসরি বাসে ৪–৪.৫ ঘণ্টায় লক্ষ্মীপুর যাওয়া যায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Non-AC Coach (Jonaki / Econo)",
+            "bn": "নন-এসি কোচ (জোনাকি / ইকোনো)"
+          },
+          "fareBdt": {
+            "min": 480,
+            "max": 480
+          }
+        },
+        {
+          "className": {
+            "en": "AC Coach (Dhaka Express / Econo AC)",
+            "bn": "এসি কোচ (ঢাকা এক্সপ্রেস)"
+          },
+          "fareBdt": {
+            "min": 750,
+            "max": 750
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "05:30–23:30 every 30 min from Sayedabad via Cumilla–Chandpur/Noakhali corridor",
+        "bn": "ভোর ৫:৩০–রাত ১১:৩০ (সায়দাবাদ থেকে কুমিল্লা হয়ে)"
       },
+      "localLastMile": {
+        "en": "Drop at Jhummur Stand -> CNG to Sadar (BDT 20) or Dalal Bazar (BDT 25)",
+        "bn": "ঝুমুর স্ট্যান্ড নেমে সিএনজিতে শহর বা দালাল বাজার"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "bus",
           "fromHub": {
-            "en": "Sayedabad Bus Terminal, Dhaka",
-            "bn": "সায়েদাবাদ বাস টার্মিনাল, ঢাকা"
+            "en": "Dhaka (Sayedabad)",
+            "bn": "ঢাকা (সায়দাবাদ)"
           },
           "toHub": {
-            "en": "Lakshmipur Sadar",
-            "bn": "লক্ষ্মীপুর সদর"
+            "en": "Lakshmipur (Jhummur Stand)",
+            "bn": "লক্ষ্মীপুর (ঝুমুর স্ট্যান্ড)"
           },
-          "operators": [],
+          "operators": ["Econo Service", "Jonaki Express", "Dhaka Express"],
           "durationMin": {
-            "min": 204,
-            "max": 276
+            "min": 270,
+            "max": 311
           },
           "fareBdt": {
             "min": 450,
             "max": 750
-          },
-          "note": {
-            "en": "Direct AC/non-AC buses via Cumilla–Chandpur take 4–4.5 hours.",
-            "bn": "সায়েদাবাদ থেকে সরাসরি বাসে ৪–৪.৫ ঘণ্টায় লক্ষ্মীপুর যাওয়া যায়।"
           }
         }
       ],
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["lakshmipur", "dhaka", "bus", "dhaka to lakshmipur"]
     },
     {
-      "id": "dhaka-lakshmipur-train-alt",
+      "id": "dhaka-lakshmipur-launch-2",
       "districtSlug": "lakshmipur",
       "origin": "dhaka",
-      "summaryMode": "train",
+      "summaryMode": "launch",
       "easiestBadge": false,
-      "totalDistanceKm": 138,
+      "totalDistanceKm": 155,
       "totalDurationMin": {
-        "min": 149,
-        "max": 199
+        "min": 360,
+        "max": 414
       },
       "totalFareBdt": {
-        "min": 193,
-        "max": 621
+        "min": 350,
+        "max": 1400
       },
-      "tips": {
-        "en": "Intercity rail services connect Kamalapur/Airport stations toward the Lakshmipur corridor; verify seat availability on eticket.railway.gov.bd.",
-        "bn": "কমলাপুর ও বিমানবন্দর স্টেশন থেকে এই রুটে আন্তঃনগর ট্রেন চলাচল করে; ভ্রমণের আগে বাংলাদেশ রেলওয়ে ই-টিকিটে আসন যাচাই করুন।"
-      },
-      "legs": [
+      "fareClasses": [
         {
-          "mode": "train",
-          "fromHub": {
-            "en": "Kamalapur Railway Station, Dhaka",
-            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
-          },
-          "toHub": {
-            "en": "Lakshmipur Railway Corridor",
-            "bn": "লক্ষ্মীপুর রেলওয়ে করিডোর"
-          },
-          "operators": [],
-          "durationMin": {
-            "min": 149,
-            "max": 199
+          "className": {
+            "en": "Launch to Chandpur/Ilsha + CNG/Sea-truck",
+            "bn": "চাঁদপুর হয়ে সিএনজি / ইলিশা হয়ে সি-ট্রাক"
           },
           "fareBdt": {
-            "min": 193,
-            "max": 621
-          },
-          "note": {
-            "en": "Comfortable rail option; take a local CNG from the nearest junction station if required.",
-            "bn": "আরামদায়ক রেল রুট; প্রয়োজনে নিকটবর্তী জংশন স্টেশন থেকে সিএনজিতে সদরে যাওয়া যায়।"
+            "min": 420,
+            "max": 420
           }
         }
       ],
-      "lastVerified": "2026-12-26",
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["lakshmipur", "dhaka", "train", "dhaka to lakshmipur"]
+      "departureWindow": {
+        "en": "Morning launch Sadarghat -> Chandpur (3h) + 1h 40m road link, or via Bhola",
+        "bn": "সদরঘাট থেকে চাঁদপুর লঞ্চে নেমে সড়কপথে রায়পুর হয়ে লক্ষ্মীপুর"
+      },
+      "localLastMile": {
+        "en": "Chandpur Launch Ghat connects via Raipur highway bus every 15 mins",
+        "bn": "চাঁদপুর ঘাট থেকে রায়পুর হয়ে প্রতি ১৫ মিনিটে বাস"
+      },
+      "bookingLinks": [],
+      "legs": [
+        {
+          "mode": "launch",
+          "fromHub": {
+            "en": "Dhaka Sadarghat",
+            "bn": "ঢাকা সদরঘাট"
+          },
+          "toHub": {
+            "en": "Chandpur Ghat",
+            "bn": "চাঁদপুর ঘাট"
+          },
+          "operators": ["MV Bogdadia", "MV Sonar Tori"],
+          "durationMin": {
+            "min": 200,
+            "max": 230
+          },
+          "fareBdt": {
+            "min": 150,
+            "max": 800
+          }
+        },
+        {
+          "mode": "bus",
+          "fromHub": {
+            "en": "Chandpur",
+            "bn": "চাঁদপুর"
+          },
+          "toHub": {
+            "en": "Lakshmipur",
+            "bn": "লক্ষ্মীপুর"
+          },
+          "operators": ["Chandpur–Lakshmipur Shuttle"],
+          "durationMin": {
+            "min": 90,
+            "max": 103
+          },
+          "fareBdt": {
+            "min": 120,
+            "max": 180
+          }
+        }
+      ],
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["lakshmipur", "dhaka", "launch", "dhaka to lakshmipur"]
     }
   ],
   "stays": [
     {
-      "id": "stay-lakshmipur-primary",
+      "id": "stay-lakshmipur-1",
       "districtSlug": "lakshmipur",
       "name": {
-        "en": "Hotel Somrat / Circuit House Road",
-        "bn": "হোটেল সম্রাট, লক্ষ্মীপুর"
+        "en": "Star Guest House",
+        "bn": "স্টার গেস্ট হাউস"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Uttar Temuhani",
+        "bn": "উত্তর তেমুহনী"
+      },
+      "address": {
+        "en": "College Road, Uttar Temuhani, Lakshmipur",
+        "bn": "কলেজ রোড, উত্তর তেমুহনী"
+      },
+      "amenities": ["ac", "wifi"],
+      "priceBandBdt": {
+        "min": 1800,
+        "max": 3500
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["lakshmipur", "star guest house", "স্টার গেস্ট হাউস"]
+    },
+    {
+      "id": "stay-lakshmipur-2",
+      "districtSlug": "lakshmipur",
+      "name": {
+        "en": "Hotel Al-Chishti & Sadar Inns",
+        "bn": "হোটেল আল-চিশতী আবাসিক"
       },
       "tier": "budget",
       "area": {
-        "en": "Uttar Temuhoni, Lakshmipur",
-        "bn": "উত্তর তেমুহনী"
+        "en": "Chawk Bazar",
+        "bn": "চকবাজার"
       },
+      "address": {
+        "en": "Bazar Main Road, Lakshmipur Sadar",
+        "bn": "বাজার মেইন রোড, সদর"
+      },
+      "amenities": ["ac", "wifi"],
       "priceBandBdt": {
-        "min": 1000,
-        "max": 2800
+        "min": 950,
+        "max": 2100
       },
       "isSponsored": false,
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["lakshmipur", "hotel somrat / circuit house road"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["lakshmipur", "hotel al-chishti & sadar inns", "হোটেল আল-চিশতী আবাসিক"]
+    },
+    {
+      "id": "stay-lakshmipur-3",
+      "districtSlug": "lakshmipur",
+      "name": {
+        "en": "Soinik / Parjatan District Rest House",
+        "bn": "সার্কিট হাউস ও জেলা পরিষদ ডাকবাংলো"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Collectorate Area",
+        "bn": "কালেক্টরেট এলাকা"
+      },
+      "address": {
+        "en": "DC Office Road, Lakshmipur",
+        "bn": "ডিসি অফিস রোড, লক্ষ্মীপুর"
+      },
+      "amenities": ["ac", "garden", "security"],
+      "priceBandBdt": {
+        "min": 2000,
+        "max": 4000
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "lakshmipur",
+        "soinik / parjatan district rest house",
+        "সার্কিট হাউস ও জেলা পরিষদ ডাকবাংলো"
+      ]
     }
   ],
   "traditions": [
     {
-      "slug": "lakshmipur-living-tradition",
+      "slug": "lakshmipur-tradition-1",
       "districtSlug": "lakshmipur",
       "name": {
-        "en": "Coconut & Betel-Nut Orchard Craft",
-        "bn": "নারিকেল-সুপারি বাগান ও শীতলপাটি"
+        "en": "Betel Nut & Coconut Belt Economy",
+        "bn": "সুপারি ও নারকেল বাগান সংস্কৃতি"
       },
       "description": {
-        "en": "Bangladesh's leading coconut and betel-nut belt along the lower Meghna estuary.",
-        "bn": "মেঘনা উপকূলের বিস্তৃত নারিকেল ও সুপারি বাগান এবং গ্রামীণ হস্তশিল্প।"
+        "en": "Bangladesh's highest betel-nut and coconut density drives courtyard drying racks and seasonal river trading.",
+        "bn": "দেশের অন্যতম বৃহৎ সুপারি ও নারকেল উৎপাদনকারী অঞ্চল, যা গ্রামীণ অর্থনীতির প্রাণ।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "lakshmipur",
-        "coconut & betel-nut orchard craft",
-        "নারিকেল-সুপারি বাগান ও শীতলপাটি"
+        "betel nut & coconut belt economy",
+        "সুপারি ও নারকেল বাগান সংস্কৃতি"
       ]
+    },
+    {
+      "slug": "lakshmipur-tradition-2",
+      "districtSlug": "lakshmipur",
+      "name": {
+        "en": "Soyabean Charland Farming",
+        "bn": "সয়াবিন ল্যান্ড ও চরাঞ্চল কৃষি"
+      },
+      "description": {
+        "en": "Ramgati and Kamalnagar supply a huge share of domestic winter soyabean harvests.",
+        "bn": "রামগতি ও কমলনগরের চরাঞ্চলে ব্যাপক সয়াবিন চাষের কারণে একে 'সয়াবিন ল্যান্ড' বলা হয়।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["lakshmipur", "soyabean charland farming", "সয়াবিন ল্যান্ড ও চরাঞ্চল কৃষি"]
     }
   ],
   "stories": [
     {
-      "slug": "lakshmipur-short-history",
+      "slug": "lakshmipur-story-1",
       "districtSlug": "lakshmipur",
       "title": {
-        "en": "Meghna Riverlands & Dalal Bazar Merchants",
-        "bn": "মেঘনা উপকূল ও দালাল বাজারের ইতিহাস"
+        "en": "Origin of Khoashagar Dighi",
+        "bn": "খোয়াসাগর দীঘির নামকরণ"
       },
       "summary": {
-        "en": "From indigo trade depots to fertile coastal char lands.",
-        "bn": "নীলকুঠি ও বাণিজ্যিক বাজার থেকে মেঘনা উপকূলের জনপদ।"
+        "en": "How morning winter mist turned an 18th-century tank into local legend.",
+        "bn": "শীতের কুয়াশায় ঢাকা বিস্তীর্ণ জলরাশি থেকে দীঘিটির নামকরণ হয়।"
       },
       "body": {
-        "en": "Built along the shifting Meghna estuary, Lakshmipur flourished through coconut, betel-nut, and river trade anchored at Dalal Bazar and Raipur.",
-        "bn": "মেঘনা নদীর পলিবাহিত লক্ষ্মীপুর দালাল বাজার ও রায়পুরের নারিকেল-সুপারি ও নৌ-বাণিজ্যের জন্য সুপরিচিত।"
+        "en": "Because the opposite shore disappears in dense winter mist, locals called the vast waterbody Khoashagar ('Sea of Fog').",
+        "bn": "দীঘির এক পাড় থেকে অন্য পাড় কুয়াশায় ঢাকা পড়ে যাওয়ায় স্থানীয়রা একে 'খোয়াসাগর' নামে ডাকতেন।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "lakshmipur",
-        "lakshmipur history",
-        "meghna riverlands & dalal bazar merchants",
-        "মেঘনা উপকূল ও দালাল বাজারের ইতিহাস"
+        "history",
+        "origin of khoashagar dighi",
+        "খোয়াসাগর দীঘির নামকরণ"
+      ]
+    },
+    {
+      "slug": "lakshmipur-story-2",
+      "districtSlug": "lakshmipur",
+      "title": {
+        "en": "Estuary Gateway to Bhola",
+        "bn": "মেঘনার বুকে ভোলা ও লক্ষ্মীপুরের সেতুবন্ধন"
+      },
+      "summary": {
+        "en": "Ferries across the Lower Meghna tie Barishal and Chattogram divisions together.",
+        "bn": "মজু চৌধুরীর হাট ঘাট দক্ষিণাঞ্চল ও পূর্বাঞ্চলের মধ্যকার গুরুত্বপূর্ণ নৌ-সংযোগ।"
+      },
+      "body": {
+        "en": "Every day thousands of passengers and produce trucks board coastal sea-trucks linking Lakshmipur directly with Bhola.",
+        "bn": "প্রতিদিন হাজারো যাত্রী ও পণ্যবাহী যান মজু চৌধুরীর হাট থেকে ভোলা হয়ে বরিশালের সাথে যুক্ত হয়।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "lakshmipur",
+        "history",
+        "estuary gateway to bhola",
+        "মেঘনার বুকে ভোলা ও লক্ষ্মীপুরের সেতুবন্ধন"
       ]
     }
   ],
   "events": [
     {
-      "slug": "lakshmipur-annual-festival",
+      "slug": "lakshmipur-event-1",
       "districtSlug": "lakshmipur",
       "name": {
-        "en": "Lakshmipur Baishakhi & Winter Folk Fair",
-        "bn": "লক্ষ্মীপুর বৈশাখী ও শীতকালীন লোকমেলা"
+        "en": "Meghna River & Betel Harvest Mela",
+        "bn": "দালাল বাজার শীতকালীন মেলা"
       },
       "description": {
-        "en": "Seasonal cultural fair in Lakshmipur featuring local artisans, pitha stalls, folk music, and riverside gatherings.",
-        "bn": "লক্ষ্মীপুর জেলার ঐতিহ্যবাহী হস্তশিল্প, পিঠা উৎসব ও লোকসংগীতের বার্ষিক মেলা।"
+        "en": "Winter handicraft and rural agricultural bazaar along Khoashagar bank.",
+        "bn": "শীতকালে খোয়াসাগর দীঘির পাড়ে গ্রামীণ হস্তশিল্প ও কৃষি মেলা।"
       },
-      "months": [4, 11, 12],
-      "banglaCalendarNote": {
-        "en": "1st Boishakh & Agrahayan",
-        "bn": "১লা বৈশাখ ও অগ্রহায়ণ"
-      },
+      "months": [12, 1],
       "location": {
-        "en": "Lakshmipur Sadar Town",
-        "bn": "লক্ষ্মীপুর সদর"
+        "en": "Dalal Bazar",
+        "bn": "দালাল বাজার"
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["lakshmipur", "festival", "mela", "lakshmipur"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "lakshmipur",
+        "festival",
+        "meghna river & betel harvest mela",
+        "দালাল বাজার শীতকালীন মেলা"
+      ]
     }
   ],
   "itineraries": [
     {
-      "slug": "lakshmipur-weekend-itinerary",
+      "slug": "lakshmipur-itinerary-1",
       "districtSlug": "lakshmipur",
       "title": {
-        "en": "2-Day Lakshmipur Explorer Plan",
-        "bn": "লক্ষ্মীপুর ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+        "en": "Lakshmipur Heritage & Meghna Sunset Trail",
+        "bn": "লক্ষ্মীপুর ঐতিহ্য ও মেঘনা সূর্যাস্ত ভ্রমণ"
       },
-      "durationDays": 2,
+      "durationDays": 1,
       "summary": {
-        "en": "A balanced two-day route from Dhaka covering Dalal Bazar Zamindar Bari & Khoashagar Dighi, signature local dishes, and cultural landmarks.",
-        "bn": "ঢাকা থেকে যাতায়াতসহ দালাল বাজার জমিদার বাড়ি ও খোয়াসাগর দিঘি, স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+        "en": "Dalal Bazar ruins, Khoashagar misty bank, Maju Chowdhury Hat boats, and Alexander coastline.",
+        "bn": "দালাল বাজার জমিদার বাড়ি, খোয়াসাগর দীঘি, মজু চৌধুরীর হাট ও আলেকজান্ডার মেঘনা বাঁধ।"
       },
       "days": [
         {
           "dayNumber": 1,
           "title": {
-            "en": "Arrival & Dalal Bazar Zamindar Bari & Khoashagar Dighi",
-            "bn": "আগমন ও দালাল বাজার জমিদার বাড়ি ও খোয়াসাগর দিঘি"
+            "en": "Dalal Bazar to Alexander Estuary",
+            "bn": "দালাল বাজার থেকে আলেকজান্ডার তীর"
           },
-          "placeSlugs": ["dalal-bazar-jamindar-bari"],
+          "placeSlugs": [
+            "dalal-bazar-zamindar-bari",
+            "khoashagar-dighi",
+            "maju-chowdhurys-hat",
+            "alexander-meghna-bank"
+          ],
           "summary": {
-            "en": "Arrive from Dhaka, check into your local stay, explore Dalal Bazar Zamindar Bari & Khoashagar Dighi, and enjoy Ramgati Meghna Ilish & Buffalo Curd for dinner.",
-            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে দালাল বাজার জমিদার বাড়ি ও খোয়াসাগর দিঘি ঘুরে দেখুন এবং রাতে রামগতির মেঘনার ইলিশ ও মহিষের দই উপভোগ করুন।"
-          }
-        },
-        {
-          "dayNumber": 2,
-          "title": {
-            "en": "Maju Chowdhury's Hat & Alexander Meghna Bank & Return to Dhaka",
-            "bn": "মজু চৌধুরীর হাট ও আলেকজান্ডার মেঘনা তীর ও ঢাকায় ফেরা"
-          },
-          "placeSlugs": ["matiarkhat-meghna-alexandra"],
-          "summary": {
-            "en": "Morning visit to Maju Chowdhury's Hat & Alexander Meghna Bank, pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
-            "bn": "সকালে মজু চৌধুরীর হাট ও আলেকজান্ডার মেঘনা তীর ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+            "en": "Dalal Bazar to Alexander Estuary",
+            "bn": "দালাল বাজার থেকে আলেকজান্ডার তীর"
           }
         }
       ],
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["lakshmipur", "itinerary", "2 day plan", "lakshmipur"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "lakshmipur",
+        "itinerary",
+        "lakshmipur heritage & meghna sunset trail",
+        "লক্ষ্মীপুর ঐতিহ্য ও মেঘনা সূর্যাস্ত ভ্রমণ"
+      ]
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest-lakshmipur-1",
+      "districtSlug": "lakshmipur",
+      "name": {
+        "en": "Hotel Tajmahal & Bengali Kitchen",
+        "bn": "হোটেল তাজমহল অ্যান্ড বাঙালি কিচেন"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Jhumur Stand",
+        "bn": "ঝুমুর স্ট্যান্ড"
+      },
+      "address": {
+        "en": "Dhaka–Lakshmipur Highway, Jhumur Stand",
+        "bn": "ঝুমুর স্ট্যান্ড, লক্ষ্মীপুর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Ramgati Ilish & Duck Curry",
+          "bn": "রামগতির ইলিশ ও হাঁস ভুনা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 220,
+        "max": 520
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "lakshmipur",
+        "hotel tajmahal & bengali kitchen",
+        "হোটেল তাজমহল অ্যান্ড বাঙালি কিচেন"
+      ]
+    },
+    {
+      "id": "rest-lakshmipur-2",
+      "districtSlug": "lakshmipur",
+      "name": {
+        "en": "Madhumita Sweets & Curd House",
+        "bn": "মধুমিতা সুইটস অ্যান্ড দই ঘর"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "Chawk Bazar",
+        "bn": "চকবাজার"
+      },
+      "address": {
+        "en": "Chawk Bazar Main Lane, Lakshmipur",
+        "bn": "চকবাজার মেইন রোড, লক্ষ্মীপুর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Buffalo Curd & Rashogolla",
+          "bn": "মহিষের দই ও রসগোল্লা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 100,
+        "max": 280
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["lakshmipur", "madhumita sweets & curd house", "মধুমিতা সুইটস অ্যান্ড দই ঘর"]
+    },
+    {
+      "id": "rest-lakshmipur-3",
+      "districtSlug": "lakshmipur",
+      "name": {
+        "en": "Meghna View Fish Kitchen",
+        "bn": "মেঘনা ভিউ ফিশ কিচেন"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Maju Chowdhury Hat",
+        "bn": "মজু চৌধুরীর হাট"
+      },
+      "address": {
+        "en": "Launch Ghat Bazar, Maju Chowdhury's Hat",
+        "bn": "লঞ্চঘাট বাজার, মজু চৌধুরীর হাট"
+      },
+      "signatureDishes": [
+        {
+          "en": "Fried Meghna Ilish & Prawn",
+          "bn": "মেঘনার ইলিশ ভাজা ও চিংড়ি"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 300,
+        "max": 700
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["lakshmipur", "meghna view fish kitchen", "মেঘনা ভিউ ফিশ কিচেন"]
+    },
+    {
+      "id": "rest-lakshmipur-4",
+      "districtSlug": "lakshmipur",
+      "name": {
+        "en": "Food Village Lakshmipur",
+        "bn": "ফুড ভিলেজ লক্ষ্মীপুর"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Uttar Temuhani",
+        "bn": "উত্তর তেমুহনী"
+      },
+      "address": {
+        "en": "Uttar Temuhani, Lakshmipur Sadar",
+        "bn": "উত্তর তেমুহনী, সদর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Kacchi & Grill Platter",
+          "bn": "কাচ্চি ও গ্রিল প্ল্যাটার"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 260,
+        "max": 550
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["lakshmipur", "food village lakshmipur", "ফুড ভিলেজ লক্ষ্মীপুর"]
+    },
+    {
+      "id": "rest-lakshmipur-5",
+      "districtSlug": "lakshmipur",
+      "name": {
+        "en": "Dalal Bazar Mistanna Bhandar",
+        "bn": "দালাল বাজার মিষ্টান্ন ভাণ্ডার"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "Dalal Bazar",
+        "bn": "দালাল বাজার"
+      },
+      "address": {
+        "en": "Bazar Road, Dalal Bazar, Lakshmipur",
+        "bn": "বাজার রোড, দালাল বাজার"
+      },
+      "signatureDishes": [
+        {
+          "en": "Balushai & Chomchom",
+          "bn": "বালুসাই ও চমচম"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 90,
+        "max": 220
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["lakshmipur", "dalal bazar mistanna bhandar", "দালাল বাজার মিষ্টান্ন ভাণ্ডার"]
+    }
+  ],
+  "heritages": [
+    {
+      "slug": "lakshmipur-heritage-1",
+      "districtSlug": "lakshmipur",
+      "name": {
+        "en": "Dalal Bazar Estate & Tita Khan Mosque",
+        "bn": "দালাল বাজার জমিদার বাড়ি ও প্রাচীন মসজিদ"
+      },
+      "heritageType": "archaeological",
+      "summary": {
+        "en": "18th-century zamindari architecture and early river-trade town heritage.",
+        "bn": "১৮শ শতকের জমিদারি স্থাপত্য ও প্রাচীন বণিক জনপদের নিদর্শন।"
+      },
+      "period": {
+        "en": "1750s–1850s",
+        "bn": "১৮শ–১৯শ শতক"
+      },
+      "unescoFlag": false,
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "lakshmipur",
+        "dalal bazar estate & tita khan mosque",
+        "দালাল বাজার জমিদার বাড়ি ও প্রাচীন মসজিদ"
+      ]
     }
   ]
 }

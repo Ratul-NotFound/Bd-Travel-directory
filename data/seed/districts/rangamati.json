@@ -8,25 +8,13 @@
     "division": "chattogram",
     "tier": "flagship",
     "tagline": {
-      "en": "Emerald Kaptai Lake islands, hanging bridges, and Chakma lakeside craft heritage",
-      "bn": "সবুজ পাহাড়ঘেরা কাপ্তাই হ্রদ, ঝুলন্ত সেতু ও চাকমা সংস্কৃতির হ্রদ-নগরী"
+      "en": "Emerald Kaptai Lake cruises, iconic Hanging Bridge, Shuvolong gorge & cloud peaks of Sajek Valley",
+      "bn": "কাপ্তাই হ্রদের নীল জলরাশি, ঝুলন্ত সেতু, শুভলং ঝরনা ও মেঘের উপত্যকা সাজেক"
     },
     "knownFor": [
       {
-        "en": "Kaptai Lake boat cruises & islands",
-        "bn": "কাপ্তাই হ্রদে নৌভ্রমণ ও দ্বীপ"
-      },
-      {
-        "en": "Shuvolong Waterfall & Hanging Bridge",
-        "bn": "শুভলং ঝর্ণা ও ঝুলন্ত সেতু"
-      },
-      {
-        "en": "Sajek Valley cloud corridor (via Baghaichhari)",
-        "bn": "সাজেক ভ্যালি (বাঘাইছড়ি উপজেলা)"
-      },
-      {
-        "en": "Chakma & Marma handloom crafts",
-        "bn": "চাকমা ও মারমা হস্তশিল্প"
+        "en": "Kaptai Lake & Hanging Bridge, Shuvolong Waterfall, Rajban Vihara & Sajek Cloud Valley",
+        "bn": "কাপ্তাই হ্রদ ও ঝুলন্ত সেতু, শুভলং ঝরনা, রাজবন বিহার ও সাজেক ভ্যালি"
       }
     ],
     "distanceFromDhakaKm": 305,
@@ -46,62 +34,136 @@
       "height": 720
     },
     "introStory": {
-      "en": "Spread across misty peninsulas on Kaptai Lake—Bangladesh's largest artificial reservoir—Rangamati invites unhurried wooden-boat journeys past Shuvolong cliffs, Buddhist monasteries, bamboo markets, and the iconic Chakma Rajbari.",
-      "bn": "বাংলাদেশের বৃহত্তম কৃত্রিম হ্রদ কাপ্তাইয়ের উপদ্বীপে গড়ে ওঠা রাঙামাটিতে রয়েছে শুভলংয়ের পাহাড়ি ঝর্ণা, বৌদ্ধ বিহার, বাঁশের কারুশিল্প বাজার ও ঐতিহাসিক চাকমা রাজবাড়ি।"
+      "en": "Lake capital of the Chittagong Hill Tracts, Rangamati wraps calm emerald fjords of Kaptai Lake around bamboo islets, sacred Buddhist temples of Rajban Vihara, Shuvolong cliff waterfalls, and — high on its northern border ridge — Sajek Valley.",
+      "bn": "সবুজ পাহাড় ও কাপ্তাই হ্রদের নীল জলরাশিতে ঘেরা রাঙ্গামাটি পার্বত্য জেলা ঝুলন্ত সেতু, শুভলং ঝরনা, রাজবন বিহার এবং উত্তরের রুইলুই-কংলাক মেঘের উপত্যকা সাজেক নিয়ে ভ্রমণকারীদের স্বপ্নভূমি।"
     },
-    "bestMonths": [10, 11, 12, 1, 2, 3],
+    "bestMonths": [9, 10, 11, 12, 1, 2],
     "climateSummary": {
-      "en": "October–March is crisp and dry for lake boating and Sajek cloud views. Monsoon rains (June–September) replenish Shuvolong Waterfall to its dramatic peak.",
-      "bn": "অক্টোবর-মার্চ নৌভ্রমণ ও সাজেকের মেঘ দেখার সেরা সময়। বর্ষায় শুভলং ঝর্ণা সবচেয়ে প্রাণবন্ত রূপ নেয়।"
+      "en": "Cool mist crowns Kaptai & Sajek Oct–Feb; monsoon Jul–Sep turns Shuvolong into thunderous cascades.",
+      "bn": "অক্টোবর–ফেব্রুয়ারিতে হ্রদ ও সাজেকে মেঘ-কুয়াশার খেলা; বর্ষায় শুভলং ঝরনা থাকে প্রবল স্রোতময়।"
     },
     "foreignVisitorInfo": {
       "permitRequired": true,
       "permitDetails": {
-        "en": "Foreign passport holders require prior CHT entry clearance / NOC from the Ministry of Home Affairs and Rangamati DC Office (7–10 days advance application with passport, visa copy, and itinerary). Check in at local police/BGB points, including Baghaichhari if traveling onward to Sajek Valley.",
-        "bn": "বিদেশি পর্যটকদের রাঙামাটি ও সাজেক ভ্যালি ভ্রমণের জন্য স্বরাষ্ট্র মন্ত্রণালয় ও জেলা প্রশাসকের কার্যালয় থেকে ৭–১০ দিন আগে পূর্বানুমতি (এনওসি) নিতে হয়। পাসপোর্ট, ভিসার কপি ও ভ্রমণসূচি সাথে রাখা আবশ্যক।"
+        "en": "Foreign travelers require Ministry of Home Affairs / District Administration Hill Tracts security clearance 10 days before travel; Boat excursions must register names at Reserve Bazar tourist jetty.",
+        "bn": "বিদেশি পর্যটকদের পার্বত্য চট্টগ্রাম ভ্রমণে স্বরাষ্ট্র মন্ত্রণালয়/জেলা প্রশাসকের পূর্বানুমতি ও রিজার্ভ বাজার জেটিতে নিবন্ধন বাধ্যতামূলক।"
       },
       "atmAndCashNote": {
-        "en": "Use ATMs in Banarupa and Reserve Bazar before boarding Kaptai Lake boats or heading north toward Sajek.",
-        "bn": "কাপ্তাই হ্রদে নৌকা ভ্রমণ বা সাজেক যাওয়ার আগে বনরূপা ও রিজার্ভ বাজার থেকে নগদ টাকা তুলে নিন।"
+        "en": "ATMs operate in Rangamati Sadar; carry BDT cash for local rickshaws, boats, and village eateries.",
+        "bn": "রাঙামাটি সদরে এটিএম সুবিধা রয়েছে; স্থানীয় রিকশা, নৌকা ও বাজারের জন্য নগদ টাকা রাখুন।"
       },
       "networkCoverage": {
-        "en": "Good 4G in Rangamati town; signal drops on outer Kaptai channels and parts of the Sajek ridge (Robi/Teletalk strongest).",
-        "bn": "রাঙামাটি শহরে ৪জি পাওয়া যায়; হ্রদের ভেতরের অংশে ও সাজেকে রবি/টেলিটক তুলনামূলক ভালো কাজ করে।"
+        "en": "Reliable 4G mobile coverage across Rangamati Sadar and main tourist highways.",
+        "bn": "রাঙামাটি সদর ও প্রধান সড়কে ভালো ৪জি নেটওয়ার্ক পাওয়া যায়।"
       },
       "etiquetteAndSafety": {
-        "en": "Wear lifejackets during breezy Kaptai crossings and seek consent before photographing Chakma and Marma households.",
-        "bn": "হ্রদ পারাপারে লাইফজ্যাকেট ব্যবহার করুন এবং স্থানীয় বাসিন্দাদের ছবি তোলার আগে অনুমতি নিন।"
+        "en": "Foreign travelers require Ministry of Home Affairs / District Administration Hill Tracts security clearance 10 days before travel; Boat excursions must register names at Reserve Bazar tourist jetty.",
+        "bn": "বিদেশি পর্যটকদের পার্বত্য চট্টগ্রাম ভ্রমণে স্বরাষ্ট্র মন্ত্রণালয়/জেলা প্রশাসকের পূর্বানুমতি ও রিজার্ভ বাজার জেটিতে নিবন্ধন বাধ্যতামূলক।"
       },
-      "touristPoliceContact": "+8801320222222 (Emergency: 999)"
+      "touristPoliceContact": "01320-160949"
     },
     "nearbyDistrictSlugs": ["khagrachari", "bandarban", "chattogram"],
-    "updatedAt": "2026-12-15",
-    "searchAliases": ["rangamati", "রাঙামাটি", "kaptai lake", "sajek", "shuvolong"]
+    "updatedAt": "2026-12-27",
+    "searchAliases": ["rangamati", "রাঙামাটি", "kaptai lake", "sajek", "shuvolong"],
+    "upazilas": [
+      {
+        "en": "Rangamati Sadar",
+        "bn": "Rangamati Sadar"
+      },
+      {
+        "en": "Kaptai",
+        "bn": "Kaptai"
+      },
+      {
+        "en": "Baghaichhari (Sajek)",
+        "bn": "Baghaichhari (Sajek)"
+      },
+      {
+        "en": "Barkal",
+        "bn": "Barkal"
+      },
+      {
+        "en": "Longadu",
+        "bn": "Longadu"
+      },
+      {
+        "en": "Naniarchar",
+        "bn": "Naniarchar"
+      },
+      {
+        "en": "Rajasthali",
+        "bn": "Rajasthali"
+      },
+      {
+        "en": "Belaichhari",
+        "bn": "Belaichhari"
+      },
+      {
+        "en": "Kauwkhali",
+        "bn": "Kauwkhali"
+      },
+      {
+        "en": "Juraichhari",
+        "bn": "Juraichhari"
+      }
+    ],
+    "localTransportGuide": {
+      "en": "From Reserve Bazar or Tobolchhari Ghat, reserve a wooden motorboat (BDT 2,000–3,500 full-day depending on size) for Shuvolong Waterfall, Hanging Bridge, and Peda Ting Ting Island. For Sajek (Ruilui & Konglak), access is primarily via Khagrachari->Dighinala Army convoy.",
+      "bn": "রিজার্ভ বাজার বা তবলছড়ি ঘাট থেকে ট্রলার ভাড়া করে (২,০০০–৩,৫০০ টাকা) শুভলং ঝরনা, ঝুলন্ত সেতু ও পেদা টিং টিং ঘুরতে পারেন; তবে সাজেক যেতে খাগড়াছড়ি-দিঘীনালা রুট সহজতর।"
+    },
+    "dailyBudgetBdt": {
+      "budget": {
+        "min": 1330,
+        "max": 1900
+      },
+      "mid": {
+        "min": 3600,
+        "max": 5850
+      },
+      "luxury": {
+        "min": 8075,
+        "max": 15200
+      }
+    },
+    "emergencyContacts": {
+      "touristPolice": "01320-160949",
+      "districtHospital": "Rangamati General Hospital (0351-62393)",
+      "fireService": "16163 / 999"
+    },
+    "directoryTags": ["hill", "nature", "river-cruise", "heritage", "craft"]
   },
   "places": [
     {
-      "slug": "kaptai-lake",
+      "slug": "kaptai-lake-boat-cruise",
       "districtSlug": "rangamati",
       "name": {
-        "en": "Kaptai Lake",
-        "bn": "কাপ্তাই হ্রদ"
+        "en": "Kaptai Lake Archipelago & Peda Ting Ting",
+        "bn": "কাপ্তাই হ্রদ ও পেদা টিং টিং দ্বীপ"
       },
       "category": "nature",
       "coordinates": {
-        "lat": 22.6333,
-        "lng": 92.2167
+        "lat": 22.6552,
+        "lng": 92.2014
+      },
+      "upazila": {
+        "en": "Rangamati Sadar",
+        "bn": "Rangamati Sadar"
+      },
+      "howToReachFromSadar": {
+        "en": "Board motorboat from Reserve Bazar or Parjatan Boat Ghat (15–30 min sail across Kaptai Lake).",
+        "bn": "রিজার্ভ বাজার বা পর্যটন ঘাট থেকে ইঞ্জিন বোটে ১৫–৩০ মিনিটের নৌ-যাত্রা।"
+      },
+      "recommendedDurationMin": {
+        "min": 150,
+        "max": 300
       },
       "story": {
-        "en": "Winding between emerald hills and submerged river valleys, Kaptai Lake rewards full-day wooden boat hires connecting islets, Shuvolong, and lakeside eateries.",
-        "bn": "সবুজ পাহাড় ও ডুবন্ত উপত্যকার মাঝ দিয়ে বয়ে যাওয়া কাপ্তাই হ্রদে নৌকা নিয়ে সারাদিন দ্বীপ, শুভলং ও পাহাড়ি রেস্তোরাঁ ঘোরা যায়।"
-      },
-      "entryFeeBdt": {
-        "min": 0,
-        "max": 50
+        "en": "Largest man-made lake in South Asia (688 sq km) dotted with inhabited forested islands, hilltop restaurants, and submerged valley panoramas.",
+        "bn": "দক্ষিণ এশিয়ার বৃহত্তম কৃত্রিম হ্রদ; ছোট ছোট দ্বীপ, বৌদ্ধ বিহার ও দ্বীপ-রেস্তোরাঁয় নৌভ্রমণের স্বর্গরাজ্য।"
       },
       "openingHours": {
-        "en": "7:00 AM - 5:30 PM boating recommended",
-        "bn": "সকাল ৭:০০টা - বিকাল ৫:৩০টা নৌভ্রমণের উপযুক্ত সময়"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
       "bestMonths": [9, 10, 11, 12, 1, 2],
       "unescoFlag": false,
@@ -109,194 +171,462 @@
         {
           "url": "/images/photos/kaptai-lake.webp",
           "alt": {
-            "en": "Calm emerald surface of Kaptai Lake curving beneath misty hill silhouettes",
-            "bn": "কুয়াশাচ্ছন্ন পাহাড়ের নিচে শান্ত কাপ্তাই হ্রদের সবুজ জল"
+            "en": "Kaptai Lake Archipelago & Peda Ting Ting",
+            "bn": "কাপ্তাই হ্রদ ও পেদা টিং টিং দ্বীপ"
           },
-          "credit": "Ferdous (Wikimedia Commons)",
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "width": 1280,
-          "height": 720,
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boat_in_kaptai_lake,_rangamati.jpg"
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-15",
-      "searchAliases": ["kaptai", "কাপ্তাই লেক", "hanging bridge"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "rangamati",
+        "kaptai lake boat cruise",
+        "kaptai lake archipelago & peda ting ting",
+        "কাপ্তাই হ্রদ ও পেদা টিং টিং দ্বীপ"
+      ]
+    },
+    {
+      "slug": "rangamati-hanging-bridge",
+      "districtSlug": "rangamati",
+      "name": {
+        "en": "Rangamati Suspension (Hanging) Bridge",
+        "bn": "রাঙ্গামাটি ঝুলন্ত সেতু"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 22.6256,
+        "lng": 92.1932
+      },
+      "upazila": {
+        "en": "Tobolchhari (Sadar)",
+        "bn": "Tobolchhari (Sadar)"
+      },
+      "howToReachFromSadar": {
+        "en": "10 min CNG from Reserve Bazar / Vedvedi to Parjatan Holiday Complex.",
+        "bn": "রিজার্ভ বাজার বা ভেদভেদী থেকে তবলছড়ি পর্যটন কমপ্লেক্সে সিএনজিতে ১০ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 45,
+        "max": 90
+      },
+      "story": {
+        "en": "335-foot iconic steel-cable footbridge linking twin forested hilltops over serene Kaptai Bay waters — emblem of Rangamati tourism.",
+        "bn": "কাপ্তাই হ্রদের দুই পাহাড়কে যুক্ত করা ৩৩৫ ফুট দীর্ঘ প্রতীকী ঝুলন্ত সেতু; পর্যটন হলিডে কমপ্লেক্স সংলগ্ন।"
+      },
+      "entryFeeBdt": {
+        "min": 20,
+        "max": 20
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [9, 10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/rangamati.webp",
+          "alt": {
+            "en": "Rangamati Suspension (Hanging) Bridge",
+            "bn": "রাঙ্গামাটি ঝুলন্ত সেতু"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "rangamati",
+        "rangamati hanging bridge",
+        "rangamati suspension (hanging) bridge",
+        "রাঙ্গামাটি ঝুলন্ত সেতু"
+      ]
     },
     {
       "slug": "shuvolong-waterfall",
       "districtSlug": "rangamati",
       "name": {
-        "en": "Shuvolong Waterfall",
-        "bn": "শুভলং ঝর্ণা"
+        "en": "Shuvolong Gorge & Waterfall",
+        "bn": "শুভলং ঝরনা"
       },
-      "category": "hill",
+      "category": "nature",
       "coordinates": {
-        "lat": 22.7107,
-        "lng": 92.2537
+        "lat": 22.7124,
+        "lng": 92.2634
+      },
+      "upazila": {
+        "en": "Barkal",
+        "bn": "Barkal"
+      },
+      "howToReachFromSadar": {
+        "en": "45–60 min speed/motorboat cruise east from Reserve Bazar through towering cliff narrows.",
+        "bn": "রিজার্ভ বাজার থেকে ইঞ্জিন নৌকা বা স্পিডবোটে ৪৫–৬০ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 120
       },
       "story": {
-        "en": "Reached through a narrow sandstone gorge along Kaptai Lake, Shuvolong plunges dramatically during and immediately after the monsoon season.",
-        "bn": "কাপ্তাই হ্রদের সরু পাথুরে গিরিপথ দিয়ে পৌঁছানো শুভলং ঝর্ণা বর্ষা ও শরতে দারুণ রূপ ধারণ করে।"
+        "en": "300-foot sheer rock cliff cascading directly toward Kaptai Lake waters flanked by narrow canyon bends.",
+        "bn": "খাড়া পাহাড়ি গিরিখাত বেয়ে ৩০০ ফুট ওপর থেকে কাপ্তাই হ্রদে আছড়ে পড়া নয়নাভিরাম ঝরনা।"
       },
       "entryFeeBdt": {
         "min": 20,
-        "max": 50
+        "max": 20
       },
       "openingHours": {
-        "en": "8:00 AM - 5:00 PM daily",
-        "bn": "প্রতিদিন সকাল ৮:০০টা - বিকাল ৫:০০টা"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
-      "bestMonths": [7, 8, 9, 10],
+      "bestMonths": [9, 10, 11, 12, 1, 2],
       "unescoFlag": false,
       "media": [
         {
           "url": "/images/photos/shuvolong-waterfall.webp",
           "alt": {
-            "en": "Tall waterfall cascading down dark slate cliffs surrounded by forest in Shuvolong",
-            "bn": "শুভলংয়ের সবুজ পাহাড় বেয়ে নামা উঁচু ঝর্ণা"
+            "en": "Shuvolong Gorge & Waterfall",
+            "bn": "শুভলং ঝরনা"
           },
           "credit": "Salim_Khandoker (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "width": 1280,
-          "height": 720,
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shuvolong_waterfall,_Rangamati_.jpg"
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shuvolong_waterfall,_Rangamati_.jpg",
+          "width": 600,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-15",
-      "searchAliases": ["shuvolong", "subolong", "শুভলং ঝর্ণা"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "rangamati",
+        "shuvolong waterfall",
+        "shuvolong gorge & waterfall",
+        "শুভলং ঝরনা"
+      ]
     },
     {
-      "slug": "sajek-valley",
+      "slug": "sajek-valley-ruilui-konglak",
       "districtSlug": "rangamati",
       "name": {
-        "en": "Sajek Valley",
-        "bn": "সাজেক ভ্যালি"
+        "en": "Sajek Valley (Ruilui & Konglak Para)",
+        "bn": "সাজেক ভ্যালি (রুইলুই ও কংলাক পাড়া)"
       },
       "category": "hill",
       "coordinates": {
         "lat": 23.3818,
-        "lng": 92.2938
+        "lng": 92.2932
+      },
+      "upazila": {
+        "en": "Baghaichhari",
+        "bn": "Baghaichhari"
+      },
+      "howToReachFromSadar": {
+        "en": "Accessible primarily overland via Khagrachari -> Dighinala -> Baghaihat convoy (approx 3.5 hrs from Khagrachari).",
+        "bn": "প্রধানত খাগড়াছড়ি ও দিঘীনালা হয়ে বাঘাইহাট কনভয়ে প্রায় ৩.৫ ঘণ্টায় পৌঁছাতে হয়।"
+      },
+      "recommendedDurationMin": {
+        "min": 360,
+        "max": 900
       },
       "story": {
-        "en": "Officially in Baghaichhari upazila of Rangamati (most commonly reached via Khagrachhari road), Ruilui and Konglak ridges float above morning seas of cloud.",
-        "bn": "প্রশাসনিকভাবে রাঙামাটির বাঘাইছড়িতে অবস্থিত (খাগড়াছড়ি হয়ে যাতায়াত সহজ) সাজেক ভ্যালির রুইলুই ও কংলাক পাড়া মেঘে ঢাকা ভোরের জন্য বিখ্যাত।"
+        "en": "Perched at ~1,800 ft on Kasalong mountain spine, Sajek lets visitors wake inside floating clouds overlooking Mizoram blue peaks from Konglak summit.",
+        "bn": "সমুদ্রপৃষ্ঠ থেকে ১,৮০০ ফুট উঁচুতে অবস্থিত 'মেঘের রাজ্য' সাজেক; রুইলুই পাড়া ও কংলাক চূড়া থেকে সূর্যোদয়-মেঘের ভেলা দেখা যায়।"
       },
       "entryFeeBdt": {
         "min": 50,
-        "max": 100
+        "max": 50
       },
       "openingHours": {
-        "en": "Two daily convoy escorts from Baghaihat",
-        "bn": "বাঘাইহাট থেকে দিনে দুবার এসকর্ট চলাচল"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
       "bestMonths": [9, 10, 11, 12, 1, 2],
       "unescoFlag": false,
-      "safetyNote": {
-        "en": "Verify Baghaihat convoy timings and CHT foreign permit rules before traveling.",
-        "bn": "যাত্রার আগে বাঘাইহাট এসকর্টের সময় ও পারমিট নীতিমালা যাচাই করুন।"
-      },
       "media": [
         {
           "url": "/images/photos/sajek-valley.webp",
           "alt": {
-            "en": "Timber cottages lining a ridge above drifting morning clouds at Sajek Valley",
-            "bn": "মেঘের ওপরে রুইলুই পাড়ার কাঠের কটেজ ও পাহাড়ি পথ"
+            "en": "Sajek Valley (Ruilui & Konglak Para)",
+            "bn": "সাজেক ভ্যালি (রুইলুই ও কংলাক পাড়া)"
           },
-          "credit": "Ahnaf010 (Wikimedia Commons)",
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "width": 1280,
-          "height": 720,
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sajek_Valley_00.jpg"
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-15",
-      "searchAliases": ["sajek", "সাজেক", "konglak", "ruilui"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "rangamati",
+        "sajek valley ruilui konglak",
+        "sajek valley (ruilui & konglak para)",
+        "সাজেক ভ্যালি (রুইলুই ও কংলাক পাড়া)"
+      ]
+    },
+    {
+      "slug": "rajban-vihara",
+      "districtSlug": "rangamati",
+      "name": {
+        "en": "Rajban Vihara & Chakma Rajbari",
+        "bn": "রাজবন বিহার ও চাকমা রাজবাড়ি"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 22.6542,
+        "lng": 92.1852
+      },
+      "upazila": {
+        "en": "Rangamati Sadar",
+        "bn": "Rangamati Sadar"
+      },
+      "howToReachFromSadar": {
+        "en": "10 min auto across Kaptai spur or 10 min boat landing at Rajbari Ghat.",
+        "bn": "শহর থেকে রিজার্ভ বাজার/তবলছড়ি হয়ে ১০ মিনিটের নৌপথ বা অটো।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 110
+      },
+      "story": {
+        "en": "Foremost Theravada Buddhist monastery complex in Bangladesh beside the ancestral palace garden of the Chakma Circle.",
+        "bn": "বাংলাদেশের অন্যতম প্রধান বৌদ্ধ বিহার ও সাধক বনভান্তের পবিত্র প্রাঙ্গণ; সংলগ্ন চাকমা রাজার ঐতিহ্যবাহী বাড়ি।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [9, 10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/buddha-dhatu-jadi.webp",
+          "alt": {
+            "en": "Rajban Vihara & Chakma Rajbari",
+            "bn": "রাজবন বিহার ও চাকমা রাজবাড়ি"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "rangamati",
+        "rajban vihara",
+        "rajban vihara & chakma rajbari",
+        "রাজবন বিহার ও চাকমা রাজবাড়ি"
+      ]
+    },
+    {
+      "slug": "kaptai-kayak-and-polwel-park",
+      "districtSlug": "rangamati",
+      "name": {
+        "en": "Polwel Love Point & Kaptai Kayak Club",
+        "bn": "পলওয়েল পার্ক ও কাপ্তাই কায়াক ক্লাব"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 22.5082,
+        "lng": 92.2265
+      },
+      "upazila": {
+        "en": "Sadar / Kaptai",
+        "bn": "Sadar / Kaptai"
+      },
+      "howToReachFromSadar": {
+        "en": "Polwel Park sits near DC Bungalow (10 min CNG); Kaptai Kayak Club is 45 min south along Scenic Kaptai Link Road (BDT 80 CNG).",
+        "bn": "পলওয়েল পার্ক ডিসি বাংলো সংলগ্ন; কাপ্তাই কায়াক ক্লাব কাপ্তাই-রাঙ্গামাটি পাহাড়ি সড়কে ৪৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 90,
+        "max": 180
+      },
+      "story": {
+        "en": "Serene lakeside amphitheater at Polwel alongside Kaptai's wooden jetty where travelers paddle flatwater kayaks into quiet mountain coves.",
+        "bn": "পলওয়েল পার্কের হ্রদ-বাগান এবং কাপ্তাই লেকে শান্ত পরিবেশে কায়াকিং করার জনপ্রিয় কেন্দ্র।"
+      },
+      "entryFeeBdt": {
+        "min": 40,
+        "max": 40
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [9, 10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/kaptai-lake.webp",
+          "alt": {
+            "en": "Polwel Love Point & Kaptai Kayak Club",
+            "bn": "পলওয়েল পার্ক ও কাপ্তাই কায়াক ক্লাব"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "rangamati",
+        "kaptai kayak and polwel park",
+        "polwel love point & kaptai kayak club",
+        "পলওয়েল পার্ক ও কাপ্তাই কায়াক ক্লাব"
+      ]
     }
   ],
   "foods": [
     {
-      "slug": "bamboo-shot-curry",
+      "slug": "kaptai-lake-fish-curry",
       "districtSlug": "rangamati",
       "name": {
-        "en": "Bamboo Shoot Curry (Banshkoral)",
-        "bn": "বাঁশকোড়ল রান্না"
+        "en": "Kaptai Fresh Kechki, Boal & Bamboo-Baked Fish",
+        "bn": "কাপ্তাই হ্রদের কাঁচকি চচ্চড়ি ও বাঁশপোড়া মাছ"
       },
       "description": {
-        "en": "Tender young bamboo shoots simmered with dried fish, green chili, and indigenous herbs—a classic monsoon-and-autumn hill delicacy.",
-        "bn": "কচি বাঁশকোড়ল, শুঁটকি ও পাহাড়ি ভেষজ মশলা দিয়ে রান্না করা রাঙামাটির ঐতিহ্যবাহী পদ।"
+        "en": "Sun-fresh tiny kechki fried crisp with green chillies or large lake chital smoked over island charcoal.",
+        "bn": "হ্রদের টাটকা কাঁচকি মাছের ঝাল চচ্চড়ি ও দ্বীপ-রেস্তোরাঁর বাঁশে পোড়া মাছ।"
       },
       "priceRangeBdt": {
-        "min": 150,
-        "max": 350
+        "min": 250,
+        "max": 600
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Peda Ting Ting Lakeside Kitchen",
-            "bn": "পেদা টিং টিং"
+            "en": "Peda Ting Ting Island Restaurant",
+            "bn": "পেদা টিং টিং দ্বীপ রেস্তোরাঁ"
           },
           "area": {
-            "en": "Kaptai Lake Islet",
-            "bn": "কাপ্তাই হ্রদ দ্বীপ"
-          }
-        }
-      ],
-      "media": {
-        "url": "/images/photos/bamboo-shot-curry.webp",
-        "alt": {
-          "en": "Clay plate of tender bamboo shoot curry garnished with green chilies",
-          "bn": "মাটির থালায় পরিবেশিত পাহাড়ি বাঁশকোড়ল ভাজি ও তরকারি"
-        },
-        "credit": "Takeaway (Wikimedia Commons)",
-        "license": "cc-by-sa",
-        "width": 960,
-        "height": 720,
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phat_no_mai_sai_khai.jpg"
-      },
-      "updatedAt": "2026-12-15",
-      "searchAliases": ["banshkoral", "bamboo shoot", "বাঁশকোড়ল", "peda ting ting"]
-    },
-    {
-      "slug": "kaptai-freshwater-fish",
-      "districtSlug": "rangamati",
-      "name": {
-        "en": "Grilled Kaptai Lake Fish",
-        "bn": "কাপ্তাই হ্রদের তাজা মাছ ভুনা"
-      },
-      "description": {
-        "en": "Fresh chapila, rui, and ayre caught daily in Kaptai Lake, cooked light with local hill coriander (sabarrang) and lime leaf.",
-        "bn": "কাপ্তাই হ্রদ থেকে ধরা তাজা চাপিলা, রুই বা আইড় মাছ স্থানীয় সাবারাং পাতা ও লেবুপাতা দিয়ে রান্না।"
-      },
-      "priceRangeBdt": {
-        "min": 220,
-        "max": 500
-      },
-      "whereToTry": [
-        {
-          "name": {
-            "en": "Reserve Bazar Ghat Eateries",
-            "bn": "রিজার্ভ বাজার ঘাট রেস্তোরাঁ"
-          },
-          "area": {
-            "en": "Reserve Bazar, Rangamati",
-            "bn": "রিজার্ভ বাজার, রাঙামাটি"
+            "en": "Kaptai Lake",
+            "bn": "কাপ্তাই হ্রদ"
           }
         }
       ],
       "media": {
         "url": "/images/photos/kaptai-freshwater-fish.webp",
         "alt": {
-          "en": "Fresh grilled lake fish seasoned with aromatic herbs and citrus",
-          "bn": "সাবারাং ও লেবুপাতা দিয়ে রান্না কাপ্তাই হ্রদের মাছ"
+          "en": "Kaptai Fresh Kechki, Boal & Bamboo-Baked Fish",
+          "bn": "কাপ্তাই হ্রদের কাঁচকি চচ্চড়ি ও বাঁশপোড়া মাছ"
         },
-        "credit": "goanfishcurryrice2 (Wikimedia Commons)",
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
-        "width": 960,
-        "height": 720,
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Goan_Mackerel_Fish_Curry_Plate.jpg"
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-15",
-      "searchAliases": ["kaptai fish", "sabarrang", "কাপ্তাই মাছ"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "rangamati",
+        "kaptai lake fish curry",
+        "kaptai fresh kechki, boal & bamboo-baked fish",
+        "কাপ্তাই হ্রদের কাঁচকি চচ্চড়ি ও বাঁশপোড়া মাছ"
+      ]
+    },
+    {
+      "slug": "hill-pajon-bamboo-shoot",
+      "districtSlug": "rangamati",
+      "name": {
+        "en": "Chakma Bamboo Chicken, Pajan & Binni Rice",
+        "bn": "ব্যাম্বু চিকেন, পাঁচন ও পাহাড়ি বিন্নি ভাত"
+      },
+      "description": {
+        "en": "Sticky fragrant pink binni rice served alongside charcoal-roasted bamboo chicken and 30-herb Biju Pajan curry.",
+        "bn": "সুগন্ধি লাল বিন্নি চালের ভাতের সাথে বাঁশের ব্যাম্বু চিকেন ও পাহাড়ি সবজির মিশ্রণ।"
+      },
+      "priceRangeBdt": {
+        "min": 280,
+        "max": 580
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Sabarang Restaurant",
+            "bn": "সাবারাং রেস্তোরাঁ"
+          },
+          "area": {
+            "en": "Reserve Bazar",
+            "bn": "রিজার্ভ বাজার"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/bamboo-chicken.webp",
+        "alt": {
+          "en": "Chakma Bamboo Chicken, Pajan & Binni Rice",
+          "bn": "ব্যাম্বু চিকেন, পাঁচন ও পাহাড়ি বিন্নি ভাত"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "rangamati",
+        "hill pajon bamboo shoot",
+        "chakma bamboo chicken, pajan & binni rice",
+        "ব্যাম্বু চিকেন, পাঁচন ও পাহাড়ি বিন্নি ভাত"
+      ]
+    },
+    {
+      "slug": "mountain-cashew-honey-tea",
+      "districtSlug": "rangamati",
+      "name": {
+        "en": "Sajek Hill Papaya, Cashew & Green Tea",
+        "bn": "সাজেকের পাহাড়ি পেঁপে, কাজুবাদাম ও গ্রিন টি"
+      },
+      "description": {
+        "en": "Organic sun-sweetened hill pineapples, roasted Rangamati cashews, and honey-lemongrass infusions.",
+        "bn": "রাঙ্গামাটির পাহাড়ি আনারস, ভাজা কাজুবাদাম ও লেমনগ্রাস পাহাড়ি চা।"
+      },
+      "priceRangeBdt": {
+        "min": 100,
+        "max": 350
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Mejang / Chimney Cafe",
+            "bn": "মেজাং ও চিমনি ক্যাফে"
+          },
+          "area": {
+            "en": "Rangamati / Sajek",
+            "bn": "রাঙ্গামাটি / সাজেক"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/seven-layer-tea.webp",
+        "alt": {
+          "en": "Sajek Hill Papaya, Cashew & Green Tea",
+          "bn": "সাজেকের পাহাড়ি পেঁপে, কাজুবাদাম ও গ্রিন টি"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "rangamati",
+        "mountain cashew honey tea",
+        "sajek hill papaya, cashew & green tea",
+        "সাজেকের পাহাড়ি পেঁপে, কাজুবাদাম ও গ্রিন টি"
+      ]
     }
   ],
   "products": [
@@ -338,113 +668,195 @@
   ],
   "routes": [
     {
-      "id": "dhaka-to-rangamati-bus",
+      "id": "dhaka-rangamati-bus-1",
       "districtSlug": "rangamati",
       "origin": "dhaka",
       "summaryMode": "bus",
       "easiestBadge": true,
-      "totalDistanceKm": 305,
+      "totalDistanceKm": 308,
       "totalDurationMin": {
         "min": 450,
-        "max": 540
+        "max": 518
       },
       "totalFareBdt": {
-        "min": 850,
+        "min": 750,
         "max": 1800
       },
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Non-AC Chair Coach",
+            "bn": "নন-এসি চেয়ার কোচ"
+          },
+          "fareBdt": {
+            "min": 800,
+            "max": 800
+          }
+        },
+        {
+          "className": {
+            "en": "AC Business Class (Shyamoli / Hanif / Saint Martin)",
+            "bn": "এসি কোচ"
+          },
+          "fareBdt": {
+            "min": 1600,
+            "max": 1600
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Daytime & Overnight (22:00–23:30) coaches from Sayedabad, Arambagh & Kalyanpur",
+        "bn": "আরামবাগ-সায়দাবাদ থেকে রাত ১০:০০–১১:৩০ ও সকালের এসি/নন-এসি বাস"
+      },
+      "localLastMile": {
+        "en": "Drop at Reserve Bazar or Vedvedi; CNG BDT 40–100 to Parjatan or Boat Ghat",
+        "bn": "রিজার্ভ বাজার বা তবলছড়ি নেমে সিএনজিতে হোটেল ও বোট ঘাট"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "bus",
           "fromHub": {
-            "en": "Sayedabad / Fakirapool Bus Terminal, Dhaka",
-            "bn": "সায়েদাবাদ / ফকিরাপুল বাস টার্মিনাল, ঢাকা"
+            "en": "Dhaka (Arambagh/Sayedabad)",
+            "bn": "ঢাকা (আরামবাগ)"
           },
           "toHub": {
-            "en": "Reserve Bazar / Banarupa, Rangamati",
-            "bn": "রিজার্ভ বাজার / বনরূপা, রাঙামাটি"
+            "en": "Rangamati (Reserve Bazar)",
+            "bn": "রাঙ্গামাটি (রিজার্ভ বাজার)"
           },
-          "operators": ["Shyamoli NR", "Hanif Enterprise", "Saint Martin Paribahan", "Dolphin"],
+          "operators": [
+            "Shyamoli NR",
+            "Hanif Enterprise",
+            "Saint Martin Paribahan",
+            "Soudia",
+            "Dolphin"
+          ],
           "durationMin": {
             "min": 450,
-            "max": 540
+            "max": 518
           },
           "fareBdt": {
-            "min": 850,
+            "min": 750,
             "max": 1800
           }
         }
       ],
-      "lastVerified": "2026-12-15",
-      "searchAliases": ["dhaka rangamati bus", "ঢাকা রাঙামাটি বাস"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["rangamati", "dhaka", "bus", "dhaka to rangamati"]
     },
     {
-      "id": "dhaka-to-rangamati-sajek-multi",
+      "id": "dhaka-rangamati-train-2",
       "districtSlug": "rangamati",
       "origin": "dhaka",
-      "summaryMode": "multi",
+      "summaryMode": "train",
       "easiestBadge": false,
-      "totalDistanceKm": 350,
+      "totalDistanceKm": 390,
       "totalDurationMin": {
-        "min": 570,
-        "max": 660
+        "min": 450,
+        "max": 518
       },
       "totalFareBdt": {
-        "min": 1350,
-        "max": 3200
+        "min": 520,
+        "max": 1200
       },
-      "tips": {
-        "en": "Sajek Valley is accessed most directly via Khagrachhari Dighinala road with scheduled morning/afternoon escorts.",
-        "bn": "খাগড়াছড়ির দীঘিনালা সড়ক দিয়ে এসকর্টে সাজেক ভ্যালি যাওয়া সবচেয়ে সহজ।"
-      },
-      "legs": [
+      "fareClasses": [
         {
-          "mode": "bus",
-          "fromHub": {
-            "en": "Gabtoli / Sayedabad Bus Terminal, Dhaka",
-            "bn": "গাবতলী / সায়েদাবাদ বাস টার্মিনাল, ঢাকা"
-          },
-          "toHub": {
-            "en": "Khagrachhari Town (Shapla Chattar)",
-            "bn": "খাগড়াছড়ি শহর (শাপলা চত্বর)"
-          },
-          "operators": ["Shanti Paribahan", "Ena Transport", "Shyamoli NR"],
-          "durationMin": {
-            "min": 420,
-            "max": 480
+          "className": {
+            "en": "Express Train to Chattogram + Pahari Bus to Rangamati",
+            "bn": "চট্টগ্রাম পর্যন্ত ট্রেন + পাহাড়িকা বাস"
           },
           "fareBdt": {
-            "min": 850,
-            "max": 1650
+            "min": 560,
+            "max": 560
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Take Sonar Bangla / Subarna Express to Chattogram -> Pahari bus from Oxygen / Bahaddarhat (2.5h)",
+        "bn": "সোনার বাংলা/সুবর্ণায় চট্টগ্রাম নেমে অক্সিজেন মোড় থেকে পাহাড়িকা বাসে ২.৫ ঘণ্টায় রাঙ্গামাটি"
+      },
+      "localLastMile": {
+        "en": "Oxygen Gate -> Kaptai/Rangamati direct buses run every 20 mins",
+        "bn": "অক্সিজেন মোড় থেকে প্রতি ২০ মিনিটে রাঙ্গামাটি বাস ছাড়ে"
+      },
+      "bookingLinks": [],
+      "legs": [
+        {
+          "mode": "train",
+          "fromHub": {
+            "en": "Dhaka Kamalapur",
+            "bn": "ঢাকা কমলাপুর"
+          },
+          "toHub": {
+            "en": "Chattogram Station",
+            "bn": "চট্টগ্রাম স্টেশন"
+          },
+          "operators": ["Sonar Bangla Express", "Subarna Express"],
+          "durationMin": {
+            "min": 300,
+            "max": 345
+          },
+          "fareBdt": {
+            "min": 405,
+            "max": 900
           }
         },
         {
           "mode": "bus",
           "fromHub": {
-            "en": "Khagrachhari Shapla Chattar",
-            "bn": "খাগড়াছড়ি শাপলা চত্বর"
+            "en": "Chattogram (Oxygen Gate)",
+            "bn": "চট্টগ্রাম (অক্সিজেন মোড়)"
           },
           "toHub": {
-            "en": "Sajek Valley (Ruilui Para)",
-            "bn": "সাজেক ভ্যালি (রুইলুই পাড়া)"
+            "en": "Rangamati",
+            "bn": "রাঙ্গামাটি"
           },
-          "operators": ["Local Chander Gari (Shared/Reserved)"],
+          "operators": ["Pahari Bus Service"],
           "durationMin": {
-            "min": 150,
-            "max": 180
+            "min": 140,
+            "max": 161
           },
           "fareBdt": {
-            "min": 500,
-            "max": 1550
+            "min": 130,
+            "max": 200
           }
         }
       ],
-      "lastVerified": "2026-12-15",
-      "searchAliases": ["dhaka sajek route", "সাজেক যাওয়ার উপায়"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["rangamati", "dhaka", "train", "dhaka to rangamati"]
     }
   ],
   "stays": [
     {
-      "id": "rangamati-parjatan",
+      "id": "stay-rangamati-1",
+      "districtSlug": "rangamati",
+      "name": {
+        "en": "Aronnak Holiday Resort",
+        "bn": "অরণ্যক হলিডে রিসোর্ট"
+      },
+      "tier": "luxury",
+      "area": {
+        "en": "Cantt Hill Lakeview",
+        "bn": "সেনানিবাস হ্রদপাড়"
+      },
+      "address": {
+        "en": "Kaptai Lake Peninsula, Rangamati",
+        "bn": "কাপ্তাই হ্রদ উপদ্বীপ, রাঙ্গামাটি"
+      },
+      "amenities": ["ac", "wifi", "pool", "lakeview", "restaurant"],
+      "priceBandBdt": {
+        "min": 5500,
+        "max": 12000
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["rangamati", "aronnak holiday resort", "অরণ্যক হলিডে রিসোর্ট"]
+    },
+    {
+      "id": "stay-rangamati-2",
       "districtSlug": "rangamati",
       "name": {
         "en": "Parjatan Holiday Complex",
@@ -452,191 +864,429 @@
       },
       "tier": "mid",
       "area": {
-        "en": "Deer Park / Hanging Bridge, Rangamati",
-        "bn": "ঝুলন্ত সেতু এলাকা, রাঙামাটি"
+        "en": "Tobolchhari",
+        "bn": "তবলছড়ি"
       },
+      "address": {
+        "en": "Beside Hanging Bridge, Tobolchhari, Rangamati",
+        "bn": "ঝুলন্ত সেতু সংলগ্ন, তবলছড়ি"
+      },
+      "amenities": ["ac", "wifi", "lakeview", "parking"],
       "priceBandBdt": {
-        "min": 3000,
-        "max": 7200
+        "min": 2500,
+        "max": 6000
       },
       "isSponsored": false,
-      "lastVerified": "2026-12-15",
-      "searchAliases": ["parjatan rangamati"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["rangamati", "parjatan holiday complex", "পর্যটন হলিডে কমপ্লেক্স"]
     },
     {
-      "id": "rangamati-aronnok",
+      "id": "stay-rangamati-3",
       "districtSlug": "rangamati",
       "name": {
-        "en": "Aronnok Holiday Resort",
-        "bn": "আরণ্যক হলিডে রিসোর্ট"
+        "en": "Hotel Nadisa International & Aronnobash",
+        "bn": "হোটেল নাদিসা ও অরণ্যবাস"
       },
-      "tier": "eco-resort",
+      "tier": "budget",
       "area": {
-        "en": "Kaptai Lake Peninsula",
-        "bn": "কাপ্তাই হ্রদ উপদ্বীপ"
+        "en": "Reserve Bazar / Sajek",
+        "bn": "রিজার্ভ বাজার / সাজেক"
       },
+      "address": {
+        "en": "Reserve Bazar Main Rd, Rangamati Sadar",
+        "bn": "রিজার্ভ বাজার, রাঙ্গামাটি সদর"
+      },
+      "amenities": ["ac", "wifi"],
       "priceBandBdt": {
-        "min": 4500,
-        "max": 11500
+        "min": 1300,
+        "max": 3200
       },
       "isSponsored": false,
-      "lastVerified": "2026-12-15",
-      "searchAliases": ["aronnok rangamati", "kaptai resort"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "rangamati",
+        "hotel nadisa international & aronnobash",
+        "হোটেল নাদিসা ও অরণ্যবাস"
+      ]
     }
   ],
   "itineraries": [
     {
-      "slug": "rangamati-2-day-lake",
+      "slug": "rangamati-itinerary-1",
       "districtSlug": "rangamati",
       "title": {
-        "en": "2-Day Rangamati: Lake, Falls & Rajbari",
-        "bn": "রাঙামাটিতে ২ দিন: কাপ্তাই হ্রদ ও শুভলং"
+        "en": "Kaptai Cruise, Shuvolong Falls & Sajek Cloud Highlands (3 Days)",
+        "bn": "কাপ্তাই হ্রদ, শুভলং ঝরনা ও সাজেক ভ্যালি ৩ দিনের ভ্রমণ"
       },
       "durationDays": 2,
       "summary": {
-        "en": "Cruising Kaptai Lake to Shuvolong with optional onward extension to Sajek.",
-        "bn": "কাপ্তাই হ্রদে নৌভ্রমণ ও শুভলং ঝর্ণার ২ দিনের পরিকল্পনা।"
+        "en": "Day 1 Kaptai Lake boat loop; Day 2–3 Sajek cloud sunrise and Konglak peak.",
+        "bn": "১ম দিন হ্রদ নৌভ্রমণ, শুভলং ও রাজবন বিহার; ২য়–৩য় দিন সাজেকের মেঘ ও সূর্যোদয়।"
       },
       "days": [
         {
           "dayNumber": 1,
           "title": {
-            "en": "Kaptai Lake Cruise",
-            "bn": "কাপ্তাই হ্রদে নৌভ্রমণ"
+            "en": "Kaptai Lake, Hanging Bridge & Shuvolong",
+            "bn": "ঝুলন্ত সেতু, শুভলং ও পেদা টিং টিং"
           },
-          "placeSlugs": ["kaptai-lake", "shuvolong-waterfall"],
+          "placeSlugs": [
+            "rangamati-hanging-bridge",
+            "kaptai-lake-boat-cruise",
+            "shuvolong-waterfall",
+            "rajban-vihara",
+            "kaptai-kayak-and-polwel-park"
+          ],
           "summary": {
-            "en": "Full-day wooden boat cruise past Shuvolong and lakeside lunch.",
-            "bn": "নৌকায় শুভলং ঝর্ণা ও দ্বীপে দুপুরের খাবার।"
+            "en": "Kaptai Lake, Hanging Bridge & Shuvolong",
+            "bn": "ঝুলন্ত সেতু, শুভলং ও পেদা টিং টিং"
           }
         },
         {
           "dayNumber": 2,
           "title": {
-            "en": "Sajek / Ridge Extension",
-            "bn": "সাজেক ভ্যালি যাত্রা"
+            "en": "Overland Cloud Trail to Sajek",
+            "bn": "মেঘের রাজ্য সাজেক ভ্যালি"
           },
-          "placeSlugs": ["sajek-valley"],
+          "placeSlugs": ["sajek-valley-ruilui-konglak"],
           "summary": {
-            "en": "Morning transfer north for Konglak sunrise clouds.",
-            "bn": "উত্তরের পথে সাজেক ও কংলাক পাহাড় দর্শন।"
+            "en": "Overland Cloud Trail to Sajek",
+            "bn": "মেঘের রাজ্য সাজেক ভ্যালি"
           }
         }
       ],
-      "updatedAt": "2026-12-15",
-      "searchAliases": ["rangamati 2 day"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "rangamati",
+        "itinerary",
+        "kaptai cruise, shuvolong falls & sajek cloud highlands (3 days)",
+        "কাপ্তাই হ্রদ, শুভলং ঝরনা ও সাজেক ভ্যালি ৩ দিনের ভ্রমণ"
+      ]
     }
   ],
   "traditions": [
     {
-      "slug": "chakma-bizu-new-year-festival",
+      "slug": "rangamati-tradition-1",
       "districtSlug": "rangamati",
       "name": {
-        "en": "Chakma Bizu New Year Festival",
-        "bn": "চাকমা সম্প্রদায়ের বিজু উৎসব"
+        "en": "Chakma Backstrap Loom Textiles (Pinon-Hadi)",
+        "bn": "চাকমা কোমরতাঁত বয়নশিল্প (পিনন-হাদি)"
       },
       "description": {
-        "en": "Rangamati's biggest three-day spring celebration begins with Phul Bizu—floating marigolds and wild hill blossoms on Kaptai Lake at dawn—followed by Mul Bizu hospitality serving Panchon vegetable stew to every visitor.",
-        "bn": "কাপ্তাই হ্রদে ভোরবেলা ফুল ভাসিয়ে ফুল বিজু দিয়ে শুরু হওয়া তিন দিনের বিজু উৎসবে প্রতিটি ঘরে ঐতিহ্যবাহী পাজন রান্না ও অতিথি আপ্যায়ন চলে।"
+        "en": "Vibrant handwoven ceremonial wraps embroidered using traditional Bain pattern books.",
+        "bn": "রঙিন আলং (নকশার বই) দেখে কোমরতাঁতে বোনা ঐতিহ্যবাহী পিনন-হাদি ও শাল।"
       },
-      "seasonality": {
-        "en": "April 12–14 (Chaitra Sankranti to Bengali New Year)",
-        "bn": "১২–১৪ এপ্রিল (চৈত্র সংক্রান্তি থেকে পহেলা বৈশাখ)"
-      },
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["bizu", "phul bizu", "chakma", "panchon", "বিজু", "ফুল বিজু"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "rangamati",
+        "chakma backstrap loom textiles (pinon-hadi)",
+        "চাকমা কোমরতাঁত বয়নশিল্প (পিনন-হাদি)"
+      ]
     },
     {
-      "slug": "chakma-pinon-hadi-loom-tradition",
+      "slug": "rangamati-tradition-2",
       "districtSlug": "rangamati",
       "name": {
-        "en": "Pinon-Hadi Backstrap Textile Tradition",
-        "bn": "পিনন-হাদি কোমর-তাঁত বস্ত্র ঐতিহ্য"
+        "en": "Kaptai Lake Fishing & Bamboo Rafting",
+        "bn": "হ্রদের মাছ ধরা ও বাঁশের ভেলা সংস্কৃতি"
       },
       "description": {
-        "en": "Chakma women preserve intricate traditional motif books (Alam) to hand-weave crimson, indigo, and black Pinon wrap skirts and Hadi breast cloths on wooden backstrap looms overlooking Kaptai Lake.",
-        "bn": "ঐতিহ্যবাহী নকশার খাতা 'আলম' অনুসরণ করে চাকমা নারীরা কোমর-তাঁতে লাল, নীল ও কালো রঙের দৃষ্টিনন্দন পিনন ও হাদি বুনন করেন।"
+        "en": "Hillside families transport timber and fresh harvests across submerged fjords using bamboo rafts.",
+        "bn": "পাহাড়ি খাল-হ্রদ বেয়ে বাঁশের ভেলায় কাঠ ও ফসল পরিবহনের শতাব্দী-প্রাচীন রীতি।"
       },
-      "seasonality": {
-        "en": "Year-round across Rajban Vihara & Tabalchari markets",
-        "bn": "সারা বছর রাজবন বিহার ও তবলছড়ি বাজারে দেখা যায়"
-      },
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["pinon hadi", "alam", "chakma weaving", "পিনন হাদি", "আলম"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "rangamati",
+        "kaptai lake fishing & bamboo rafting",
+        "হ্রদের মাছ ধরা ও বাঁশের ভেলা সংস্কৃতি"
+      ]
     }
   ],
   "stories": [
     {
-      "slug": "chakma-raj-and-kaptai-valley-history",
+      "slug": "rangamati-story-1",
       "districtSlug": "rangamati",
       "title": {
-        "en": "Chakma Circle & the Making of Kaptai Lake",
-        "bn": "চাকমা সার্কেল ও কাপ্তাই হ্রদ সৃষ্টির ইতিহাস"
+        "en": "The Reservoir That Reshaped a Valley",
+        "bn": "যেভাবে তৈরি হলো দক্ষিণ এশিয়ার বৃহত্তম কাপ্তাই হ্রদ"
       },
       "summary": {
-        "en": "The story of Old Rangamati's submerged royal palace and the emerald lake valley visible today.",
-        "bn": "পুরাতন রাঙামাটির রাজপ্রাসাদ এবং ১৯৬০-এর দশকে কাপ্তাই বাঁধ নির্মাণে সৃষ্ট বিশাল হ্রদের ইতিহাস।"
+        "en": "Hydroelectric waters flooded historic Chakma palace valleys in 1960, leaving mountain peaks as islands.",
+        "bn": "১৯৬০ সালে কর্ণফুলী জলবিদ্যুৎ বাঁধের ফলে উপত্যকা প্লাবিত হয়ে পাহাড়ের চূড়াগুলো দ্বীপে পরিণত হয়।"
       },
       "body": {
-        "en": "Established as the Chakma Circle royal capital in the late 19th century, Rangamati's original river valley and royal palace were transformed forever in 1960 when the Kaptai hydroelectric dam flooded 655 square kilometers of hills into South Asia's largest man-made lake—turning hilltop ridges into serene emerald islands.",
-        "bn": "উনবিংশ শতকের শেষভাগে চাকমা সার্কেলের রাজধানী হিসেবে গড়ে ওঠা রাঙামাটির আদি উপত্যকা ও রাজবাড়ি ১৯৬০ সালে কাপ্তাই জলবিদ্যুৎ বাঁধ নির্মাণের পর প্লাবিত হয়। সেই জলরাশিই আজকের ৬৫৫ বর্গকিলোমিটার বিস্তৃত কাপ্তাই হ্রদ ও সবুজ দ্বীপপুঞ্জের জন্ম দেয়।"
+        "en": "Underneath Kaptai Lake's calm surface still sleep portions of the old Chakma Rajbari; floating peaks became today's Rajban Vihara and Peda Ting Ting.",
+        "bn": "কাপ্তাই হ্রদের স্বচ্ছ পানির নিচে আজও পুরনো রাজবাড়ির স্মৃতি রয়ে গেছে, আর উঁচু টিলাগুলো হয়ে উঠেছে পর্যটন দ্বীপ।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
-        "kaptai dam",
-        "chakma circle",
-        "rangamati history",
-        "কাপ্তাই বাঁধ",
-        "রাঙামাটির ইতিহাস"
+        "rangamati",
+        "history",
+        "the reservoir that reshaped a valley",
+        "যেভাবে তৈরি হলো দক্ষিণ এশিয়ার বৃহত্তম কাপ্তাই হ্রদ"
       ]
     },
     {
-      "slug": "rangamati-karpas-mahal-kaptai-lake",
+      "slug": "rangamati-story-2",
+      "districtSlug": "rangamati",
       "title": {
-        "en": "From Karpas Mahal to Kaptai Lake's Submerged Palace",
-        "bn": "কার্পাস মহল থেকে কাপ্তাই হ্রদে নিমজ্জিত চাকমা রাজবাড়ি"
+        "en": "Sunset Over the Konglak Cloud Ridge",
+        "bn": "কংলাক পাহাড়ের ওপর মেঘ-সূর্যাস্তের কাব্য"
       },
       "summary": {
-        "en": "How the 1960s Kaptai dam transformed Rangamati's valleys into a vast emerald archipelago.",
-        "bn": "১৯৬০-এর দশকে কাপ্তাই বাঁধ নির্মাণের ফলে কীভাবে রাঙামাটির উপত্যকা বিশাল সবুজ হ্রদে পরিণত হয়।"
+        "en": "Standing above the cloud deck at Sajek's highest village peak.",
+        "bn": "সাজেকের সর্বোচ্চ শৃঙ্গ কংলাক পাড়া থেকে পায়ের নিচে মেঘের সমুদ্র দেখার অভিজ্ঞতা।"
       },
       "body": {
-        "en": "Historically called Karpas Mahal for its hill cotton trade under Chakma rajas, Rangamati saw its old palace submerged beneath the Karnaphuli reservoir in the early 1960s, leaving hilltop islands like Rajban Vihara and Shuvolong.",
-        "bn": "কার্পাস তুলার জন্য খ্যাত চাকমা রাজবংশের প্রাচীন রাজধানী ১৯৬০-এর দশকে কাপ্তাই বাঁধের জলে তলিয়ে গেলে পাহাড়ের চূড়াগুলো দ্বীপে পরিণত হয়।"
+        "en": "As evening cools across Lushai-border hills, cotton-thick mist rises through valleys until only wooden cottage roofs remain visible.",
+        "bn": "সন্ধ্যার সাথে সাথে উপত্যকা ভেদ করে সাদা মেঘ উঠে আসে পায়ের নিচে, মনে হয় আকাশেই ভাসছে পুরো গ্রাম।"
       },
-      "districtSlug": "rangamati",
-      "updatedAt": "2026-12-26",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "rangamati",
-        "rangamati karpas mahal kaptai lake",
-        "from karpas mahal to kaptai lake's submerged palace",
-        "কার্পাস মহল থেকে কাপ্তাই হ্রদে নিমজ্জিত চাকমা রাজবাড়ি"
+        "history",
+        "sunset over the konglak cloud ridge",
+        "কংলাক পাহাড়ের ওপর মেঘ-সূর্যাস্তের কাব্য"
       ]
     }
   ],
   "events": [
     {
-      "slug": "rangamati-annual-festival",
+      "slug": "rangamati-event-1",
       "districtSlug": "rangamati",
       "name": {
-        "en": "Biju–Sangrai–Baisabi (Boisabi) Festival",
-        "bn": "বিজু-সাংগ্রাই-বৈসাবি (বৈসাবি) উৎসব"
+        "en": "Biju Festival & Kothin Chibor Dan",
+        "bn": "বিজু উৎসব ও কঠিন চীবর দান"
       },
       "description": {
-        "en": "Three-day hill New Year celebration featuring river flower offerings (Phul Biju), traditional games, and pazon feasts.",
-        "bn": "নদীতে ফুল ভাসানো (ফুল বিজু), ঐতিহ্যবাহী খেলাধুলা ও পাচন ভোজের তিন দিনব্যাপী পাহাড়ি নববর্ষ।"
+        "en": "Mid-April spring boat festival on Kaptai Lake and autumn overnight 24-hour robe-weaving ceremony at Rajban Vihara.",
+        "bn": "এপ্রিলে বিজু উৎসব এবং শরতে রাজবন বিহারে ২৪ ঘণ্টায় বোনা পবিত্র কঠিন চীবর দান।"
       },
-      "months": [4],
-      "banglaCalendarNote": {
-        "en": "29 Chaitra – 1 Boishakh",
-        "bn": "২৯ চৈত্র – ১ বৈশাখ"
-      },
+      "months": [4, 10, 11],
       "location": {
-        "en": "Kaptai Lake & Rajban Vihara",
-        "bn": "কাপ্তাই হ্রদ ও রাজবন বিহার"
+        "en": "Rajban Vihara & Kaptai Ghat",
+        "bn": "রাজবন বিহার ও কাপ্তাই ঘাট"
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["rangamati", "festival", "mela", "rangamati"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "rangamati",
+        "festival",
+        "biju festival & kothin chibor dan",
+        "বিজু উৎসব ও কঠিন চীবর দান"
+      ]
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest-rangamati-1",
+      "districtSlug": "rangamati",
+      "name": {
+        "en": "Peda Ting Ting Island Restaurant",
+        "bn": "পেদা টিং টিং দ্বীপ রেস্তোরাঁ"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Kaptai Lake Island",
+        "bn": "কাপ্তাই হ্রদের দ্বীপ"
+      },
+      "address": {
+        "en": "Sadar Kaptai Lake Boat Route, Rangamati",
+        "bn": "কাপ্তাই হ্রদ নৌ-পথ, রাঙ্গামাটি"
+      },
+      "signatureDishes": [
+        {
+          "en": "Kechki Fry, Bamboo Chicken & Chapa Fish",
+          "bn": "কাঁচকি ভাজা, ব্যাম্বু চিকেন ও চাপা মাছ"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 350,
+        "max": 750
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "rangamati",
+        "peda ting ting island restaurant",
+        "পেদা টিং টিং দ্বীপ রেস্তোরাঁ"
+      ]
+    },
+    {
+      "id": "rest-rangamati-2",
+      "districtSlug": "rangamati",
+      "name": {
+        "en": "Mejang Hill Stilt Restaurant",
+        "bn": "মেজাং মাচাং রেস্তোরাঁ"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Asambasti",
+        "bn": "আসামবস্তি"
+      },
+      "address": {
+        "en": "Asambasti–Kaptai Link Rd, Rangamati",
+        "bn": "আসামবস্তি সড়ক, রাঙ্গামাটি"
+      },
+      "signatureDishes": [
+        {
+          "en": "Indigenous Thali & Kaptai Rupchanda",
+          "bn": "আদিবাসী থালি ও লেক ভিউ খাবার"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 300,
+        "max": 680
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["rangamati", "mejang hill stilt restaurant", "মেজাং মাচাং রেস্তোরাঁ"]
+    },
+    {
+      "id": "rest-rangamati-3",
+      "districtSlug": "rangamati",
+      "name": {
+        "en": "Sabarang Restaurant",
+        "bn": "সাবারাং রেস্তোরাঁ"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Tabalchhari / Reserve Bazar",
+        "bn": "রিজার্ভ বাজার"
+      },
+      "address": {
+        "en": "Main Market Road, Rangamati Sadar",
+        "bn": "প্রধান বাজার সড়ক, রাঙ্গামাটি"
+      },
+      "signatureDishes": [
+        {
+          "en": "Chakma Nappi Curry & Binni Bhaat",
+          "bn": "চাকমা ঐতিহ্যবাহী খাবার ও বিন্নি ভাত"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 250,
+        "max": 520
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["rangamati", "sabarang restaurant", "সাবারাং রেস্তোরাঁ"]
+    },
+    {
+      "id": "rest-rangamati-4",
+      "districtSlug": "rangamati",
+      "name": {
+        "en": "Chang Pang Lake Kitchen",
+        "bn": "চাং পাং রেস্টুরেন্ট"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Shuvolong Island",
+        "bn": "শুভলং দ্বীপ"
+      },
+      "address": {
+        "en": "Island Pier near Shuvolong Channel",
+        "bn": "শুভলং চ্যানেলের দ্বীপ ঘাট"
+      },
+      "signatureDishes": [
+        {
+          "en": "Bamboo Chicken & Kaptai Boal",
+          "bn": "ব্যাম্বু চিকেন ও কাপ্তাই বোয়াল"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 320,
+        "max": 700
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["rangamati", "chang pang lake kitchen", "চাং পাং রেস্টুরেন্ট"]
+    },
+    {
+      "id": "rest-rangamati-5",
+      "districtSlug": "rangamati",
+      "name": {
+        "en": "Kafta / Maroon Sajek Cloud Kitchen",
+        "bn": "মারাতি ও রুনরুই সাজেক কিচেন"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Ruilui Para, Sajek",
+        "bn": "রুইলুই পাড়া, সাজেক"
+      },
+      "address": {
+        "en": "Main Ridge Lane, Ruilui Para, Sajek",
+        "bn": "রুইলুই পাড়া মেইন রোড, সাজেক"
+      },
+      "signatureDishes": [
+        {
+          "en": "Bamboo Biryani, Khichuri & Cloud Tea",
+          "bn": "ব্যাম্বু বিরিয়ানি ও গরম খিচুড়ি"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 280,
+        "max": 550
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "rangamati",
+        "kafta / maroon sajek cloud kitchen",
+        "মারাতি ও রুনরুই সাজেক কিচেন"
+      ]
+    }
+  ],
+  "heritages": [
+    {
+      "slug": "rangamati-heritage-1",
+      "districtSlug": "rangamati",
+      "name": {
+        "en": "Chakma Kingdom & Rajban Theravada Heritage",
+        "bn": "চাকমা রাজত্ব ও রাজবন বিহার ঐতিহ্য"
+      },
+      "heritageType": "archaeological",
+      "summary": {
+        "en": "Historic hill-circle seat, monastery relics, and living Pinon-Hadi textile craftsmanship.",
+        "bn": "পার্বত্য চাকমা সার্কেলের ঐতিহ্যবাহী আসন ও বৌদ্ধ স্থাপত্য।"
+      },
+      "period": {
+        "en": "18th century – Present",
+        "bn": "১৮শ শতক–বর্তমান"
+      },
+      "unescoFlag": false,
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "rangamati",
+        "chakma kingdom & rajban theravada heritage",
+        "চাকমা রাজত্ব ও রাজবন বিহার ঐতিহ্য"
+      ]
     }
   ]
 }
