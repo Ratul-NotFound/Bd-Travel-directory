@@ -8,21 +8,13 @@
     "division": "rangpur",
     "tier": "preview",
     "tagline": {
-      "en": "Teesta Barrage horizons, Tin Bigha Corridor, and northern borderland calm",
-      "bn": "তিস্তা ব্যারেজ, তিন বিঘা করিডোর ও শান্ত উত্তরের সীমান্ত জেলা"
+      "en": "Tin Bigha Corridor & Dahagram enclave, Teesta Barrage sunsets, Kakina Rajbari & WWII Airfield",
+      "bn": "তিন বিঘা করিডোর ও দহগ্রাম-আঙ্গরপোতা, তিস্তা ব্যারেজ, কাকিনা রাজবাড়ি ও দ্বিতীয় বিশ্বযুদ্ধ বিমানবন্দরের লালমনিরহাট"
     },
     "knownFor": [
       {
-        "en": "Teesta Barrage viewpoints",
-        "bn": "তিস্তা ব্যারেজ"
-      },
-      {
-        "en": "Tin Bigha Corridor (Patgram)",
-        "bn": "তিন বিঘা করিডোর"
-      },
-      {
-        "en": "Burimari land port",
-        "bn": "বুড়িমারী স্থলবন্দর"
+        "en": "Tin Bigha Corridor (Dahagram-Angorpota), Teesta Barrage, Kakina Zamindar Bari & Tushbhandar/Bhawaiya",
+        "bn": "তিন বিঘা করিডোর, দহগ্রাম-আঙ্গরপোতা, তিস্তা ব্যারেজ, কাকিনা রাজবাড়ি ও ভাওয়াইয়া"
       }
     ],
     "distanceFromDhakaKm": 342,
@@ -33,8 +25,8 @@
     "heroMedia": {
       "url": "/images/photos/lalmonirhat-hero.webp",
       "alt": {
-        "en": "Editorial vector vista representing Lalmonirhat district in rangpur division",
-        "bn": "রংপুর বিভাগের লালমনিরহাট জেলার দৃশ্যপট"
+        "en": "Scenic landmark and cultural heritage of Lalmonirhat District",
+        "bn": "লালমনিরহাট জেলার ঐতিহাসিক ও প্রাকৃতিক দৃশ্যপট"
       },
       "credit": "Sayom Shakib (Wikimedia Commons)",
       "license": "cc-by-sa",
@@ -42,431 +34,1114 @@
       "height": 720,
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tiny_epic.JPG"
     },
-    "bestMonths": [10, 11, 12, 1, 2],
+    "bestMonths": [11, 12, 1, 2, 3],
     "nearbyDistrictSlugs": ["nilphamari", "rangpur", "kurigram"],
-    "updatedAt": "2026-12-15",
-    "searchAliases": ["lalmonirhat", "লালমনিরহাট", "teesta", "tin bigha"]
+    "updatedAt": "2026-12-27",
+    "searchAliases": ["lalmonirhat", "লালমনিরহাট", "teesta", "tin bigha"],
+    "introStory": {
+      "en": "Anchored along the meeting of swift Himalayan Teesta and Dharla channels, frontier Lalmonirhat draws fascinated travelers to the historic Tin Bigha Corridor linking Dahagram-Angorpota enclave, sprawling Teesta Barrage sandbars at Hatibandha, ruined colonial gates at Kakina, and the overgrown runway of a 1931 WWII airfield.",
+      "bn": "তিস্তা ও ধরলা নদীবেষ্টিত সীমান্ত জেলা লালমনিরহাট—এখানে আছে ঐতিহাসিক তিন বিঘা করিডোর ও দহগ্রাম-আঙ্গরপোতা, হাতীবান্ধার বিশাল তিস্তা ব্যারেজ, কাকিনা জমিদার বাড়ি এবং দ্বিতীয় বিশ্বযুদ্ধের পরিত্যক্ত বিমানবন্দর।"
+    },
+    "climateSummary": {
+      "en": "Nov–Feb offers crisp snow-capped Himalayan glimpses across Teesta Barrage & smooth border highway travel.",
+      "bn": "নভেম্বর–ফেব্রুয়ারিতে তিস্তা ব্যারেজ থেকে পরিষ্কার দিনে হিমালয়ের চূড়াও দেখা যায়।"
+    },
+    "upazilas": [
+      {
+        "en": "Lalmonirhat Sadar",
+        "bn": "Lalmonirhat Sadar"
+      },
+      {
+        "en": "Patgram (Tin Bigha/Burimari)",
+        "bn": "Patgram (Tin Bigha/Burimari)"
+      },
+      {
+        "en": "Hatibandha (Teesta Barrage)",
+        "bn": "Hatibandha (Teesta Barrage)"
+      },
+      {
+        "en": "Kaliganj (Kakina)",
+        "bn": "Kaliganj (Kakina)"
+      },
+      {
+        "en": "Aditmari",
+        "bn": "Aditmari"
+      }
+    ],
+    "localTransportGuide": {
+      "en": "Burimari highway buses & trains run straight along Sadar -> Aditmari -> Kakina (30 min) -> Hatibandha Teesta Barrage (1.2 hrs) -> Patgram Tin Bigha Corridor (2 hrs). From Patgram Bazar, battery autos take 20 min straight up Tin Bigha Corridor Gate.",
+      "bn": "বুড়িমারী মহাসড়কে লালমনিরহাট থেকে কাকিনা ৩০ মিনিট, হাতীবান্ধা তিস্তা ব্যারেজ সোয়া ১ ঘণ্টা এবং পাটগ্রাম ২ ঘণ্টা—পাটগ্রাম থেকে অটোতে ২০ মিনিটে তিন বিঘা করিডোর।"
+    },
+    "dailyBudgetBdt": {
+      "budget": {
+        "min": 910,
+        "max": 1300
+      },
+      "mid": {
+        "min": 2160,
+        "max": 3510
+      },
+      "luxury": {
+        "min": 4250,
+        "max": 8000
+      }
+    },
+    "emergencyContacts": {
+      "touristPolice": "01320-164999 / 999",
+      "districtHospital": "Lalmonirhat 100 Bed Sadar Hospital (0591-61401)",
+      "fireService": "16163 / 999"
+    },
+    "foreignVisitorInfo": {
+      "permitRequired": false,
+      "atmAndCashNote": {
+        "en": "ATMs operate in Lalmonirhat Sadar; carry BDT cash for local rickshaws, boats, and village eateries.",
+        "bn": "লালমনিরহাট সদরে এটিএম সুবিধা রয়েছে; স্থানীয় রিকশা, নৌকা ও বাজারের জন্য নগদ টাকা রাখুন।"
+      },
+      "networkCoverage": {
+        "en": "Reliable 4G mobile coverage across Lalmonirhat Sadar and main tourist highways.",
+        "bn": "লালমনিরহাট সদর ও প্রধান সড়কে ভালো ৪জি নেটওয়ার্ক পাওয়া যায়।"
+      },
+      "etiquetteAndSafety": {
+        "en": "Carry original NID/Passport when approaching Tin Bigha Corridor & Dahagram checkposts; domestic tourists enter Dahagram freely 24/7 via corridor.",
+        "bn": "তিন বিঘা করিডোর ও দহগ্রাম ভ্রমণে মূল এনআইডি/পাসপোর্ট সঙ্গে রাখুন।"
+      },
+      "touristPoliceContact": "01320-164999 / 999"
+    },
+    "directoryTags": ["nature", "heritage", "day-trip", "food"]
   },
   "places": [
     {
-      "slug": "teesta-barrage-dalia",
+      "slug": "tin-bigha-corridor-dahagram",
       "districtSlug": "lalmonirhat",
       "name": {
-        "en": "Teesta Barrage & Tin Bigha Corridor",
-        "bn": "তিস্তা ব্যারেজ ও তিন বিঘা করিডোর"
-      },
-      "category": "nature",
-      "coordinates": {
-        "lat": 25.9923,
-        "lng": 89.2847
-      },
-      "story": {
-        "en": "Expansive flood-control barrage across the emerald Teesta River alongside the historic Dahagram–Angarpota enclave corridor.",
-        "bn": "তিস্তা নদীর বুকে বিশাল তিস্তা ব্যারেজ ও ঐতিহাসিক দহগ্রাম-আঙ্গরপোতা তিন বিঘা করিডোর।"
-      },
-      "openingHours": {
-        "en": "07:00–17:30",
-        "bn": "সকাল ৭:০০–বিকাল ৫:৩০"
-      },
-      "bestMonths": [10, 11, 12, 1, 2],
-      "unescoFlag": false,
-      "media": [
-        {
-          "url": "/images/photos/lalmonirhat-hero.webp",
-          "alt": {
-            "en": "Teesta Barrage & Tin Bigha Corridor",
-            "bn": "তিস্তা ব্যারেজ ও তিন বিঘা করিডোর"
-          },
-          "credit": "Sayom Shakib (Wikimedia Commons)",
-          "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tiny_epic.JPG",
-          "width": 1280,
-          "height": 720
-        }
-      ],
-      "updatedAt": "2026-12-25",
-      "searchAliases": [
-        "lalmonirhat",
-        "teesta barrage dalia",
-        "teesta barrage & tin bigha corridor",
-        "তিস্তা ব্যারেজ ও তিন বিঘা করিডোর"
-      ]
-    },
-    {
-      "slug": "harano-mosque-kakina-rajbari",
-      "districtSlug": "lalmonirhat",
-      "name": {
-        "en": "69 AH Lost Mosque & Kakina Rajbari",
-        "bn": "হারানো মসজিদ (৬৯ হিজরি) ও কাকিনা রাজবাড়ি"
+        "en": "Tin Bigha Corridor & Dahagram-Angorpota",
+        "bn": "তিন বিঘা করিডোর ও দহগ্রাম-আঙ্গরপোতা"
       },
       "category": "heritage",
       "coordinates": {
-        "lat": 26.0063,
-        "lng": 89.2987
+        "lat": 26.3118,
+        "lng": 89.0172
+      },
+      "upazila": {
+        "en": "Patgram",
+        "bn": "Patgram"
+      },
+      "howToReachFromSadar": {
+        "en": "2 hr highway coach/train north to Patgram -> 20 min easy-bike west to Tin Bigha checkpoint.",
+        "bn": "পাটগ্রাম বাজার থেকে অটোতে মাত্র ২০ মিনিট পশ্চিমে তিন বিঘা করিডোর।"
+      },
+      "recommendedDurationMin": {
+        "min": 90,
+        "max": 150
       },
       "story": {
-        "en": "Remarkable ancient mosque foundation discovered in Panchagram alongside historic Kakina zamindar ruins in Kaliganj.",
-        "bn": "পঞ্চগ্রামে আবিষ্কৃত ৬৯ হিজরির প্রাচীন হারানো মসজিদ ও কাকিনা জমিদার বাড়ি।"
+        "en": "178-meter-by-85-meter corridor leased to Bangladesh connecting mainland Patgram cleanly to the lush Dahagram-Angorpota enclave overlooking the Teesta River.",
+        "bn": "দহগ্রাম-আঙ্গরপোতার সাথে মূল ভূখণ্ডের সংযোগকারী ঐতিহাসিক ১৭৮x৮৫ মিটার করিডোর; পাশে তিস্তা নদী ও গ্রামীণ সৌন্দর্য।"
       },
       "openingHours": {
-        "en": "08:00–17:00",
-        "bn": "সকাল ৮:০০–বিকাল ৫:০০"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
-      "bestMonths": [10, 11, 12, 1, 2],
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/teesta-barrage-lalmonirhat.webp",
+          "alt": {
+            "en": "Tin Bigha Corridor & Dahagram-Angorpota",
+            "bn": "তিন বিঘা করিডোর ও দহগ্রাম-আঙ্গরপোতা"
+          },
+          "credit": "Nasif05 (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kangchenjunga_From_Teesta_Barrage.jpg",
+          "width": 1200,
+          "height": 900
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "lalmonirhat",
+        "tin bigha corridor dahagram",
+        "tin bigha corridor & dahagram-angorpota",
+        "তিন বিঘা করিডোর ও দহগ্রাম-আঙ্গরপোতা"
+      ]
+    },
+    {
+      "slug": "hatibandha-teesta-barrage-point",
+      "districtSlug": "lalmonirhat",
+      "name": {
+        "en": "Hatibandha Teesta Barrage & Sandbar",
+        "bn": "তিস্তা ব্যারেজ ও অবসর পিকনিক স্পট (হাতীবান্ধা)"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 26.1742,
+        "lng": 89.0518
+      },
+      "upazila": {
+        "en": "Hatibandha (Gaddimari)",
+        "bn": "Hatibandha (Gaddimari)"
+      },
+      "howToReachFromSadar": {
+        "en": "1.2 hr north along Lalmonirhat–Burimari highway to Boro Khata -> 15 min west to Barrage.",
+        "bn": "বুড়িমারী সড়কের বড়খাতা হয়ে পশ্চিমে ১৫ মিনিটে তিস্তা ব্যারেজ ও অবসর বাংলো।"
+      },
+      "recommendedDurationMin": {
+        "min": 90,
+        "max": 150
+      },
+      "story": {
+        "en": "Scenic northern bank overlooking the shimmering 44-gate Teesta Barrage beside BPC Oboshor Resort lawns and crystal-morning Kanchenjunga glints.",
+        "bn": "তিস্তা ব্যারেজের উত্তর পাড় ও পর্যটন কর্পোরেশনের অবসর পার্ক; পরিষ্কার শীতে কাঞ্চনজঙ্ঘার চূড়াও দৃশ্যমান।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/teesta-barrage-lalmonirhat.webp",
+          "alt": {
+            "en": "Hatibandha Teesta Barrage & Sandbar",
+            "bn": "তিস্তা ব্যারেজ ও অবসর পিকনিক স্পট (হাতীবান্ধা)"
+          },
+          "credit": "Nasif05 (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kangchenjunga_From_Teesta_Barrage.jpg",
+          "width": 1200,
+          "height": 900
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "lalmonirhat",
+        "hatibandha teesta barrage point",
+        "hatibandha teesta barrage & sandbar",
+        "তিস্তা ব্যারেজ ও অবসর পিকনিক স্পট (হাতীবান্ধা)"
+      ]
+    },
+    {
+      "slug": "kakina-zamindar-bari-kaliganj",
+      "districtSlug": "lalmonirhat",
+      "name": {
+        "en": "Kakina Zamindar Bari & Poet Sheikh Fazlul Karim House",
+        "bn": "কাকিনা জমিদার বাড়ি ও কবি শেখ ফজলল করিম বাড়ি"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 25.9552,
+        "lng": 89.2422
+      },
+      "upazila": {
+        "en": "Kaliganj",
+        "bn": "Kaliganj"
+      },
+      "howToReachFromSadar": {
+        "en": "35 min northwest along highway directly into Kakina Bazar.",
+        "bn": "লালমনিরহাট থেকে কাকিনা বাজারে বাস/সিএনজিতে ৩৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 50,
+        "max": 85
+      },
+      "story": {
+        "en": "Surviving colonial arches, Haowa-khana pavilion, and literary home of early 20th-century Rangpur poet Sheikh Fazlul Karim.",
+        "bn": "কাকিনা জমিদারদের হাওয়াখানা, তোরণ ও সাহিত্যিক শেখ ফজলল করিমের স্মৃতিবিজড়িত ভিটা।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/haripur-zamindar-bari.webp",
+          "alt": {
+            "en": "Kakina Zamindar Bari & Poet Sheikh Fazlul Karim House",
+            "bn": "কাকিনা জমিদার বাড়ি ও কবি শেখ ফজলল করিম বাড়ি"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "lalmonirhat",
+        "kakina zamindar bari kaliganj",
+        "kakina zamindar bari & poet sheikh fazlul karim house",
+        "কাকিনা জমিদার বাড়ি ও কবি শেখ ফজলল করিম বাড়ি"
+      ]
+    },
+    {
+      "slug": "tushbhandar-estate-and-mogolhat",
+      "districtSlug": "lalmonirhat",
+      "name": {
+        "en": "Tushbhandar Estate & Mogolhat Dharla Confluence",
+        "bn": "তুষভাণ্ডার জমিদার বাড়ি ও মোগলহাট ধরলা তীর"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 25.9482,
+        "lng": 89.4902
+      },
+      "upazila": {
+        "en": "Sadar / Kaliganj",
+        "bn": "Sadar / Kaliganj"
+      },
+      "howToReachFromSadar": {
+        "en": "25 min east along Dharla river embankment to Mogolhat land port; Tushbhandar sits 25 min northwest.",
+        "bn": "মোগলহাট ধরলা পাড় পূর্বে ২৫ মিনিট ও তুষভাণ্ডার পশ্চিমে ২৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 110
+      },
+      "story": {
+        "en": "400-year-old Tushbhandar zamindar estate paired with Mogolhat's tranquil Dharla River border views and British rail ruins.",
+        "bn": "৪০০ বছরের প্রাচীন তুষভাণ্ডার জমিদার ঐতিহ্য এবং ধরলা নদীর মোগলহাট স্থলবন্দর।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
       "unescoFlag": false,
       "media": [
         {
           "url": "/images/photos/lalmonirhat-hero.webp",
           "alt": {
-            "en": "69 AH Lost Mosque & Kakina Rajbari",
-            "bn": "হারানো মসজিদ (৬৯ হিজরি) ও কাকিনা রাজবাড়ি"
+            "en": "Tushbhandar Estate & Mogolhat Dharla Confluence",
+            "bn": "তুষভাণ্ডার জমিদার বাড়ি ও মোগলহাট ধরলা তীর"
           },
-          "credit": "Sayom Shakib (Wikimedia Commons)",
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tiny_epic.JPG",
-          "width": 1280,
-          "height": 720
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "lalmonirhat",
-        "harano mosque kakina rajbari",
-        "69 ah lost mosque & kakina rajbari",
-        "হারানো মসজিদ (৬৯ হিজরি) ও কাকিনা রাজবাড়ি"
+        "tushbhandar estate and mogolhat",
+        "tushbhandar estate & mogolhat dharla confluence",
+        "তুষভাণ্ডার জমিদার বাড়ি ও মোগলহাট ধরলা তীর"
+      ]
+    },
+    {
+      "slug": "lalmonirhat-wwii-airfield-teesta-rail-bridge",
+      "districtSlug": "lalmonirhat",
+      "name": {
+        "en": "1931 WWII Airfield & 1901 Kaunia-Teesta Steel Bridge",
+        "bn": "দ্বিতীয় বিশ্বযুদ্ধের বিমানবন্দর ও ১৯০১ তিস্তা রেলসেতু"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 25.8872,
+        "lng": 89.4295
+      },
+      "upazila": {
+        "en": "Lalmonirhat Sadar",
+        "bn": "Lalmonirhat Sadar"
+      },
+      "howToReachFromSadar": {
+        "en": "Airfield ruins sit 10 min west off Mahendranagar; historic 1901 Teesta Railway Truss Bridge sits 15 min south at Kaunia border.",
+        "bn": "বিমানবন্দর শহরের পাশেই মহেন্দ্রনগরে; ঐতিহাসিক তিস্তা সেতু দক্ষিণে ১৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 100
+      },
+      "story": {
+        "en": "Constructed in 1931 and expanded as Asia's vast 1941–45 WWII Allied airbase beside the 1901 two-thousand-foot Teesta railway steel bridge.",
+        "bn": "১৯৩১ সালে নির্মিত দ্বিতীয় বিশ্বযুদ্ধের মিত্রবাহিনীর বিশাল বিমানঘাঁটি এবং ১৯০১ সালের ঐতিহাসিক তিস্তা রেলসেতু।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/hardinge-bridge-pabna.webp",
+          "alt": {
+            "en": "1931 WWII Airfield & 1901 Kaunia-Teesta Steel Bridge",
+            "bn": "দ্বিতীয় বিশ্বযুদ্ধের বিমানবন্দর ও ১৯০১ তিস্তা রেলসেতু"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "lalmonirhat",
+        "lalmonirhat wwii airfield teesta rail bridge",
+        "1931 wwii airfield & 1901 kaunia-teesta steel bridge",
+        "দ্বিতীয় বিশ্বযুদ্ধের বিমানবন্দর ও ১৯০১ তিস্তা রেলসেতু"
       ]
     }
   ],
   "foods": [
     {
-      "slug": "lalmonirhat-teesta-fish-shidal",
+      "slug": "teesta-bairali-bhorta-sidol",
       "districtSlug": "lalmonirhat",
       "name": {
-        "en": "Teesta Bairali Fish & Northern Shidal Bhorta",
-        "bn": "তিস্তার বৈরালি মাছ ও সিঁদল ভর্তা"
+        "en": "Teesta Barrage Crisp Bairali Fish & Northern Sidol",
+        "bn": "তিস্তার সুস্বাদু বৈরালী মাছ ও শিদল ভর্তা"
       },
       "description": {
-        "en": "Delicate golden bairali fish from the Teesta River and traditional sun-cured shidal spice paste.",
-        "bn": "তিস্তা নদীর সুস্বাদু বৈরালি মাছ ও উত্তরাঞ্চলের ঐতিহ্যবাহী সিঁদল ভর্তা।"
+        "en": "Fresh fast-stream Teesta bairali fish fried golden alongside pungent northern taro-fish sidol and hot rice.",
+        "bn": "তিস্তার রূপালি বৈরালী মাছ ভাজা ও উত্তরাঞ্চলের ঐতিহ্যবাহী শিদল ভর্তা।"
       },
       "priceRangeBdt": {
-        "min": 150,
-        "max": 350
+        "min": 200,
+        "max": 450
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Lalmonirhat Heritage Kitchen",
-            "bn": "লালমনিরহাট ঐতিহ্যবাহী খাবার"
+            "en": "Teesta Barrage Oboshor & Hatibandha",
+            "bn": "তিস্তা ঘাট ও হাতীবান্ধা"
           },
           "area": {
-            "en": "Mission More & Hatibandha",
-            "bn": "মিশন মোড় ও হাতীবান্ধা"
+            "en": "Hatibandha",
+            "bn": "হাতীবান্ধা"
           }
         }
       ],
       "media": {
-        "url": "/images/photos/shutki-bhorta.webp",
+        "url": "/images/photos/bangladesh-hilsa-ilish.webp",
         "alt": {
-          "en": "Teesta Bairali Fish & Northern Shidal Bhorta",
-          "bn": "তিস্তার বৈরালি মাছ ও সিঁদল ভর্তা"
+          "en": "Teesta Barrage Crisp Bairali Fish & Northern Sidol",
+          "bn": "তিস্তার সুস্বাদু বৈরালী মাছ ও শিদল ভর্তা"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "lalmonirhat",
-        "lalmonirhat teesta fish shidal",
-        "teesta bairali fish & northern shidal bhorta",
-        "তিস্তার বৈরালি মাছ ও সিঁদল ভর্তা"
+        "teesta bairali bhorta sidol",
+        "teesta barrage crisp bairali fish & northern sidol",
+        "তিস্তার সুস্বাদু বৈরালী মাছ ও শিদল ভর্তা"
       ]
     },
     {
-      "slug": "lalmonirhat-signature-specialty",
+      "slug": "lalmonirhat-bhuna-duck-bhapa-pitha",
       "districtSlug": "lalmonirhat",
       "name": {
-        "en": "Shidal Bhorta & Fragrant Polao",
-        "bn": "উত্তরাঞ্চলের সিঁদল ভর্তা ও ভাত"
+        "en": "Tushbhandar Country Duck Curry & Kheer Pitha",
+        "bn": "তুষভাণ্ডারের হাঁস ভুনা ও ভাপা পিঠা"
       },
       "description": {
-        "en": "Savory roasted shidal paste tempered with garlic, mustard oil, and green chilies over steaming rice.",
-        "bn": "সরিষার তেল, রসুন ও কাঁচামরিচে মাখানো ঐতিহ্যবাহী সিঁদল ভর্তা ও গরম ভাত।"
+        "en": "Winter slow-cooked duck served with steaming date-jaggery pithas in Mission Mor & Patgram kitchens.",
+        "bn": "মিশন মোড় ও পাটগ্রামে শীতের হাঁস ভুনা এবং খেজুর গুড়ের ভাপা পিঠা।"
       },
       "priceRangeBdt": {
-        "min": 80,
-        "max": 220
+        "min": 180,
+        "max": 400
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Lalmonirhat Central Bazaar & Heritage Hotels",
-            "bn": "লালমনিরহাট কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+            "en": "Mission Mor / Sadiq Restaurant",
+            "bn": "মিশন মোড় বাঙালি হোটেল"
           },
           "area": {
-            "en": "Lalmonirhat Sadar",
-            "bn": "লালমনিরহাট সদর"
+            "en": "Mission Mor",
+            "bn": "মিশন মোড়"
           }
         }
       ],
       "media": {
-        "url": "/images/photos/shutki-bhorta.webp",
+        "url": "/images/photos/barind-duck-curry.webp",
         "alt": {
-          "en": "Shidal Bhorta & Fragrant Polao",
-          "bn": "উত্তরাঞ্চলের সিঁদল ভর্তা ও ভাত"
+          "en": "Tushbhandar Country Duck Curry & Kheer Pitha",
+          "bn": "তুষভাণ্ডারের হাঁস ভুনা ও ভাপা পিঠা"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-26",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "lalmonirhat",
-        "shidal bhorta & fragrant polao",
-        "উত্তরাঞ্চলের সিঁদল ভর্তা ও ভাত"
+        "lalmonirhat bhuna duck bhapa pitha",
+        "tushbhandar country duck curry & kheer pitha",
+        "তুষভাণ্ডারের হাঁস ভুনা ও ভাপা পিঠা"
+      ]
+    },
+    {
+      "slug": "lalmonirhat-malai-doi-chhena",
+      "districtSlug": "lalmonirhat",
+      "name": {
+        "en": "Patgram Shahi Doi & Kalojam",
+        "bn": "পাটগ্রাম ও লালমনিরহাটের দই-কালোজাম"
+      },
+      "description": {
+        "en": "Firm northern sweet yogurt & mawa sweets crafted daily in Purana Bazar.",
+        "bn": "পুরাতন বাজারের খাঁটি দুধের দই ও কালোজাম।"
+      },
+      "priceRangeBdt": {
+        "min": 90,
+        "max": 240
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Gopal Mistanna Lalmonirhat",
+            "bn": "গোপাল মিষ্টান্ন ভাণ্ডার"
+          },
+          "area": {
+            "en": "Gosala / Station Rd",
+            "bn": "স্টেশন রোড"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/bogurar-doi-gi.webp",
+        "alt": {
+          "en": "Patgram Shahi Doi & Kalojam",
+          "bn": "পাটগ্রাম ও লালমনিরহাটের দই-কালোজাম"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "lalmonirhat",
+        "lalmonirhat malai doi chhena",
+        "patgram shahi doi & kalojam",
+        "পাটগ্রাম ও লালমনিরহাটের দই-কালোজাম"
       ]
     }
   ],
   "products": [],
   "routes": [
     {
-      "id": "dhaka-lalmonirhat-train",
+      "id": "dhaka-lalmonirhat-train-1",
       "districtSlug": "lalmonirhat",
       "origin": "dhaka",
       "summaryMode": "train",
       "easiestBadge": true,
-      "totalDistanceKm": 342,
+      "totalDistanceKm": 410,
       "totalDurationMin": {
-        "min": 408,
-        "max": 552
+        "min": 500,
+        "max": 575
       },
       "totalFareBdt": {
-        "min": 480,
-        "max": 1450
+        "min": 525,
+        "max": 1650
       },
-      "tips": {
-        "en": "Lalmoni Express & Burimari Express run directly from Dhaka.",
-        "bn": "লালমনি ও বুড়িমারী এক্সপ্রেসে সরাসরি লালমনিরহাট যাওয়া যায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Shovon Chair (Lalmoni / Burimari Express)",
+            "bn": "শোভন চেয়ার (লালমনি / বুড়িমারী)"
+          },
+          "fareBdt": {
+            "min": 525,
+            "max": 525
+          }
+        },
+        {
+          "className": {
+            "en": "Snigdha (AC Chair)",
+            "bn": "স্নিগ্ধা (এসি)"
+          },
+          "fareBdt": {
+            "min": 1007,
+            "max": 1007
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Lalmoni Express (21:45) goes straight to Lalmonirhat; Burimari Express (08:30) runs all the way across Hatibandha & Patgram to Burimari!",
+        "bn": "লালমনি এক্সপ্রেস (রাত ৯:৪৫) সরাসরি লালমনিরহাট এবং বুড়িমারী এক্সপ্রেস হাতীবান্ধা-পাটগ্রাম পর্যন্ত যায়!"
       },
+      "localLastMile": {
+        "en": "Patgram & Hatibandha Stations serve Teesta Barrage & Tin Bigha cleanly",
+        "bn": "পাটগ্রাম ও হাতীবান্ধা স্টেশন থেকেই তিস্তা ব্যারেজ ও তিন বিঘায় যাওয়া সহজ"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "train",
           "fromHub": {
-            "en": "Kamalapur Railway Station, Dhaka",
-            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+            "en": "Dhaka Kamalapur",
+            "bn": "ঢাকা কমলাপুর"
           },
           "toHub": {
-            "en": "Lalmonirhat Sadar",
-            "bn": "লালমনিরহাট সদর"
+            "en": "Lalmonirhat / Patgram",
+            "bn": "লালমনিরহাট / পাটগ্রাম"
           },
-          "operators": [],
+          "operators": ["Lalmoni Express", "Burimari Express"],
           "durationMin": {
-            "min": 408,
-            "max": 552
+            "min": 500,
+            "max": 575
           },
           "fareBdt": {
-            "min": 480,
-            "max": 1450
-          },
-          "note": {
-            "en": "Lalmoni Express & Burimari Express run directly from Dhaka.",
-            "bn": "লালমনি ও বুড়িমারী এক্সপ্রেসে সরাসরি লালমনিরহাট যাওয়া যায়।"
+            "min": 525,
+            "max": 1650
           }
         }
       ],
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["lalmonirhat", "dhaka", "train", "dhaka to lalmonirhat"]
     },
     {
-      "id": "dhaka-lalmonirhat-bus-alt",
+      "id": "dhaka-lalmonirhat-bus-2",
       "districtSlug": "lalmonirhat",
       "origin": "dhaka",
       "summaryMode": "bus",
       "easiestBadge": false,
-      "totalDistanceKm": 342,
+      "totalDistanceKm": 345,
       "totalDurationMin": {
-        "min": 410,
-        "max": 547
+        "min": 440,
+        "max": 506
       },
       "totalFareBdt": {
-        "min": 752,
-        "max": 1436
+        "min": 850,
+        "max": 1600
       },
-      "tips": {
-        "en": "Frequent AC and non-AC coaches depart Gabtoli, Mohakhali, or Sayedabad for Lalmonirhat throughout the day.",
-        "bn": "ঢাকার গাবতলী, মহাখালী বা সায়েদাবাদ থেকে সারা দিন লালমনিরহাট-গামী এসি ও নন-এসি বাস পাওয়া যায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Non-AC Coach (Hanif / Shyamoli / Barkat / Shah Ali)",
+            "bn": "নন-এসি কোচ"
+          },
+          "fareBdt": {
+            "min": 880,
+            "max": 880
+          }
+        },
+        {
+          "className": {
+            "en": "AC Coach (Hanif / Nabil)",
+            "bn": "এসি কোচ"
+          },
+          "fareBdt": {
+            "min": 1500,
+            "max": 1500
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Hourly daytime & overnight departures from Gabtoli & Kalyanpur directly to Mission Mor & Patgram/Burimari",
+        "bn": "গাবতলী-কল্যাণপুর থেকে সরাসরি লালমনিরহাট ও বুড়িমারীগামী বাস"
       },
+      "localLastMile": {
+        "en": "Mission Mor drops centrally near town hotels; Burimari buses stop at Kakina, Hatibandha & Patgram",
+        "bn": "বুড়িমারীগামী বাস কাকিনা, হাতীবান্ধা ও পাটগ্রামে থামে"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "bus",
           "fromHub": {
-            "en": "Gabtoli / Sayedabad / Mohakhali Terminal, Dhaka",
-            "bn": "গাবতলী / সায়েদাবাদ / মহাখালী টার্মিনাল, ঢাকা"
+            "en": "Dhaka (Kalyanpur/Gabtoli)",
+            "bn": "ঢাকা (কল্যাণপুর)"
           },
           "toHub": {
-            "en": "Lalmonirhat Bus Stand",
-            "bn": "লালমনিরহাট বাস স্ট্যান্ড"
+            "en": "Lalmonirhat / Patgram",
+            "bn": "লালমনিরহাট / পাটগ্রাম"
           },
-          "operators": [],
+          "operators": ["Hanif Enterprise", "Shyamoli NR", "Barkat Travels", "Shah Ali"],
           "durationMin": {
-            "min": 410,
-            "max": 547
+            "min": 440,
+            "max": 506
           },
           "fareBdt": {
-            "min": 752,
-            "max": 1436
-          },
-          "note": {
-            "en": "Direct highway coach option with flexible departure times.",
-            "bn": "সরাসরি মহাসড়ক বাস রুট; সুবিধাজনক সময়ে ছাড়ে।"
+            "min": 850,
+            "max": 1600
           }
         }
       ],
-      "lastVerified": "2026-12-26",
-      "updatedAt": "2026-12-26",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["lalmonirhat", "dhaka", "bus", "dhaka to lalmonirhat"]
     }
   ],
   "stays": [
     {
-      "id": "stay-lalmonirhat-primary",
+      "id": "stay-lalmonirhat-1",
       "districtSlug": "lalmonirhat",
       "name": {
-        "en": "Teesta Tourist Rest House / Hotel Khan",
-        "bn": "তিস্তা পর্যটন রেস্ট হাউস / লালমনিরহাট"
+        "en": "Teesta Barrage BPC / Water Board Oboshor Rest House",
+        "bn": "তিস্তা ব্যারেজ অবসর রেস্ট হাউস"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Hatibandha Barrage",
+        "bn": "তিস্তা ব্যারেজ"
+      },
+      "address": {
+        "en": "North Bank, Teesta Barrage, Hatibandha",
+        "bn": "তিস্তা ব্যারেজ, হাতীবান্ধা"
+      },
+      "amenities": ["ac", "riverview", "garden", "parking"],
+      "priceBandBdt": {
+        "min": 1800,
+        "max": 3800
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "lalmonirhat",
+        "teesta barrage bpc / water board oboshor rest house",
+        "তিস্তা ব্যারেজ অবসর রেস্ট হাউস"
+      ]
+    },
+    {
+      "id": "stay-lalmonirhat-2",
+      "districtSlug": "lalmonirhat",
+      "name": {
+        "en": "Hotel Al-Taj & Khan Residential",
+        "bn": "হোটেল আল-তাজ ও খান আবাসিক"
       },
       "tier": "budget",
       "area": {
-        "en": "Mission More & Dalia",
-        "bn": "মিশন মোড় ও ডালিয়া"
+        "en": "Mission Mor",
+        "bn": "মিশন মোড়"
       },
+      "address": {
+        "en": "Mission Mor, Lalmonirhat Sadar",
+        "bn": "মিশন মোড়, লালমনিরহাট"
+      },
+      "amenities": ["ac", "wifi"],
       "priceBandBdt": {
-        "min": 1000,
-        "max": 3000
+        "min": 950,
+        "max": 2200
       },
       "isSponsored": false,
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["lalmonirhat", "teesta tourist rest house / hotel khan"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "lalmonirhat",
+        "hotel al-taj & khan residential",
+        "হোটেল আল-তাজ ও খান আবাসিক"
+      ]
+    },
+    {
+      "id": "stay-lalmonirhat-3",
+      "districtSlug": "lalmonirhat",
+      "name": {
+        "en": "Hotel Sadiq & Patgram Guest House",
+        "bn": "হোটেল সাদিক (পাটগ্রাম)"
+      },
+      "tier": "budget",
+      "area": {
+        "en": "Patgram (Near Tin Bigha)",
+        "bn": "পাটগ্রাম"
+      },
+      "address": {
+        "en": "Bypass Road, Patgram, Lalmonirhat",
+        "bn": "বাইপাস রোড, পাটগ্রাম"
+      },
+      "amenities": ["wifi", "fan/ac"],
+      "priceBandBdt": {
+        "min": 800,
+        "max": 1800
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["lalmonirhat", "hotel sadiq & patgram guest house", "হোটেল সাদিক (পাটগ্রাম)"]
     }
   ],
   "traditions": [
     {
-      "slug": "lalmonirhat-living-tradition",
+      "slug": "lalmonirhat-tradition-1",
       "districtSlug": "lalmonirhat",
       "name": {
-        "en": "Shidal Craft & Kushan Folk Theatre",
-        "bn": "সিঁদল শিল্প ও কুশান পালাগান"
+        "en": "Bhawaiya Dotara Songs of Dharla-Teesta",
+        "bn": "তিস্তা-ধরলা তীরের ভাওয়াইয়া গান"
       },
       "description": {
-        "en": "Fermented taro-and-fish shidal preparation and lively Kushan folk drama.",
-        "bn": "গ্রামবাংলার ঐতিহ্যবাহী সিঁদল তৈরি ও কুশান পালাগানের আসর।"
+        "en": "Poet Abbasuddin Ahmed & Harishchandra Paul traditions preserve melodic longing ballads along rural river ferries.",
+        "bn": "আব্বাসউদ্দীন আহমদ ও স্থানীয় ভাওয়াইয়া শিল্পীদের দোতারার সুরে গাঁথা লোকসংস্কৃতি।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "lalmonirhat",
-        "shidal craft & kushan folk theatre",
-        "সিঁদল শিল্প ও কুশান পালাগান"
+        "bhawaiya dotara songs of dharla-teesta",
+        "তিস্তা-ধরলা তীরের ভাওয়াইয়া গান"
+      ]
+    },
+    {
+      "slug": "lalmonirhat-tradition-2",
+      "districtSlug": "lalmonirhat",
+      "name": {
+        "en": "Tin Bigha Enclave Cross-Border Life",
+        "bn": "ছিটমহল ও তিন বিঘা মানবতার ঐতিহ্য"
+      },
+      "description": {
+        "en": "Long isolated by borders, Dahagram-Angorpota villagers pioneered resilient river commerce after the 2011 24-hour corridor opening.",
+        "bn": "২০১১ সালে করিডোর ২৪ ঘণ্টা উন্মুক্ত হওয়ার পর দহগ্রামের মানুষের স্বাভাবিক জীবন ও আতিথেয়তা।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "lalmonirhat",
+        "tin bigha enclave cross-border life",
+        "ছিটমহল ও তিন বিঘা মানবতার ঐতিহ্য"
       ]
     }
   ],
   "stories": [
     {
-      "slug": "lalmonirhat-short-history",
+      "slug": "lalmonirhat-story-1",
       "districtSlug": "lalmonirhat",
       "title": {
-        "en": "Dahagram–Angarpota & the 69 AH Lost Mosque",
-        "bn": "দহগ্রাম-আঙ্গরপোতা ও হারানো মসজিদের ইতিহাস"
+        "en": "The Corridor That Linked 18,000 People",
+        "bn": "দহগ্রাম-আঙ্গরপোতার জীবনরেখা তিন বিঘা করিডোর"
       },
       "summary": {
-        "en": "Ancient Islamic relics and historic borderland enclave resolution.",
-        "bn": "প্রাচীন মসজিদের নিদর্শন ও ছিটমহল ইতিহাসের লালমনিরহাট।"
+        "en": "Once restricted to alternating daylight hours, Tin Bigha opened 24/7 in 2011 uniting Dahagram cleanly.",
+        "bn": "আগে নির্দিষ্ট ঘণ্টা খোলা থাকলেও ২০১১ থেকে ২৪ ঘণ্টা খোলা থাকায় বদলে গেছে দহগ্রামের জীবন।"
       },
       "body": {
-        "en": "Straddling the Teesta valley, Lalmonirhat drew international attention for the Tin Bigha Corridor linking Dahagram-Angarpota and the archaeological discovery of the Lost Mosque in Panchagram.",
-        "bn": "তিস্তা উপত্যকার লালমনিরহাট তিন বিঘা করিডোর ও পঞ্চগ্রামের প্রাচীন হারানো মসজিদের জন্য বিশেষ পরিচিত।"
+        "en": "Today colorful electric vans cross effortlessly beneath dual national flags to tour Dahagram's fertile rice-banana banks along the Teesta.",
+        "bn": "দুই দেশের সীমান্ত চৌকি পেরিয়ে এখন নির্বিঘ্নে যাওয়া যায় দহগ্রামে।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "lalmonirhat",
-        "lalmonirhat history",
-        "dahagram–angarpota & the 69 ah lost mosque",
-        "দহগ্রাম-আঙ্গরপোতা ও হারানো মসজিদের ইতিহাস"
+        "history",
+        "the corridor that linked 18,000 people",
+        "দহগ্রাম-আঙ্গরপোতার জীবনরেখা তিন বিঘা করিডোর"
+      ]
+    },
+    {
+      "slug": "lalmonirhat-story-2",
+      "districtSlug": "lalmonirhat",
+      "title": {
+        "en": "Silent Concrete Runways from 1944",
+        "bn": "১৯৪৪-এর দ্বিতীয় বিশ্বযুদ্ধের পরিত্যক্ত রানওয়ে"
+      },
+      "summary": {
+        "en": "Allied supply planes flew over Burma from brick-and-concrete strips beside Mahendranagar.",
+        "bn": "দ্বিতীয় বিশ্বযুদ্ধে আসাম ও বার্মা ফ্রন্টে বিমান অভিযানের ঐতিহাসিক ঘাঁটি ছিল লালমনিরহাট।"
+      },
+      "body": {
+        "en": "Sprawling over 1,100 acres, the wide wartime runways remain an intriguing historical landmark right on the edge of town.",
+        "bn": "প্রায় ১,১০০ একরের সুবিশাল রানওয়েটি আজও ইতিহাসের নীরব সাক্ষী।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "lalmonirhat",
+        "history",
+        "silent concrete runways from 1944",
+        "১৯৪৪-এর দ্বিতীয় বিশ্বযুদ্ধের পরিত্যক্ত রানওয়ে"
       ]
     }
   ],
   "events": [
     {
-      "slug": "lalmonirhat-annual-festival",
+      "slug": "lalmonirhat-event-1",
       "districtSlug": "lalmonirhat",
       "name": {
-        "en": "Lalmonirhat Baishakhi & Winter Folk Fair",
-        "bn": "লালমনিরহাট বৈশাখী ও শীতকালীন লোকমেলা"
+        "en": "Lalmonirhat Bhawaiya Festival & Tushbhandar Mela",
+        "bn": "লালমনিরহাট ভাওয়াইয়া উৎসব ও মেলার মৌসুম"
       },
       "description": {
-        "en": "Seasonal cultural fair in Lalmonirhat featuring local artisans, pitha stalls, folk music, and riverside gatherings.",
-        "bn": "লালমনিরহাট জেলার ঐতিহ্যবাহী হস্তশিল্প, পিঠা উৎসব ও লোকসংগীতের বার্ষিক মেলা।"
+        "en": "Winter folk concerts honoring Bhawaiya dotara masters alongside Kakina & Aditmari village fairs.",
+        "bn": "শীতকালে জেলা শহরে ভাওয়াইয়া উৎসব ও গ্রামীণ মেলা।"
       },
-      "months": [4, 11, 12],
-      "banglaCalendarNote": {
-        "en": "1st Boishakh & Agrahayan",
-        "bn": "১লা বৈশাখ ও অগ্রহায়ণ"
-      },
+      "months": [12, 1],
       "location": {
-        "en": "Lalmonirhat Sadar Town",
-        "bn": "লালমনিরহাট সদর"
+        "en": "Lalmonirhat Shilpakala & Kakina",
+        "bn": "সদর ও কাকিনা"
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["lalmonirhat", "festival", "mela", "lalmonirhat"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "lalmonirhat",
+        "festival",
+        "lalmonirhat bhawaiya festival & tushbhandar mela",
+        "লালমনিরহাট ভাওয়াইয়া উৎসব ও মেলার মৌসুম"
+      ]
     }
   ],
   "itineraries": [
     {
-      "slug": "lalmonirhat-weekend-itinerary",
+      "slug": "lalmonirhat-itinerary-1",
       "districtSlug": "lalmonirhat",
       "title": {
-        "en": "2-Day Lalmonirhat Explorer Plan",
-        "bn": "লালমনিরহাট ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+        "en": "Tin Bigha Corridor, Teesta Barrage & Kakina 2-Day Frontier Loop",
+        "bn": "তিন বিঘা করিডোর, তিস্তা ব্যারেজ ও কাকিনা ২ দিনের ভ্রমণ"
       },
       "durationDays": 2,
       "summary": {
-        "en": "A balanced two-day route from Dhaka covering Teesta Barrage & Tin Bigha Corridor, signature local dishes, and cultural landmarks.",
-        "bn": "ঢাকা থেকে যাতায়াতসহ তিস্তা ব্যারেজ ও তিন বিঘা করিডোর, স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+        "en": "Day 1 Burimari Express to Patgram Tin Bigha & Dahagram; Day 2 Hatibandha Teesta Barrage, Kakina Rajbari & 1931 Airfield.",
+        "bn": "১ম দিন পাটগ্রাম ও তিন বিঘা করিডোর-দহগ্রাম; ২য় দিন তিস্তা ব্যারেজ, কাকিনা ও বিমানবন্দর।"
       },
       "days": [
         {
           "dayNumber": 1,
           "title": {
-            "en": "Arrival & Teesta Barrage & Tin Bigha Corridor",
-            "bn": "আগমন ও তিস্তা ব্যারেজ ও তিন বিঘা করিডোর"
+            "en": "Tin Bigha & Dahagram Enclave",
+            "bn": "তিন বিঘা করিডোর ও দহগ্রাম"
           },
-          "placeSlugs": ["teesta-barrage-dalia"],
+          "placeSlugs": ["tin-bigha-corridor-dahagram", "hatibandha-teesta-barrage-point"],
           "summary": {
-            "en": "Arrive from Dhaka, check into your local stay, explore Teesta Barrage & Tin Bigha Corridor, and enjoy Teesta Bairali Fish & Northern Shidal Bhorta for dinner.",
-            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে তিস্তা ব্যারেজ ও তিন বিঘা করিডোর ঘুরে দেখুন এবং রাতে তিস্তার বৈরালি মাছ ও সিঁদল ভর্তা উপভোগ করুন।"
+            "en": "Tin Bigha & Dahagram Enclave",
+            "bn": "তিন বিঘা করিডোর ও দহগ্রাম"
           }
         },
         {
           "dayNumber": 2,
           "title": {
-            "en": "69 AH Lost Mosque & Kakina Rajbari & Return to Dhaka",
-            "bn": "হারানো মসজিদ (৬৯ হিজরি) ও কাকিনা রাজবাড়ি ও ঢাকায় ফেরা"
+            "en": "Kakina Estate, Mogolhat & WWII Airfield",
+            "bn": "কাকিনা, মোগলহাট ও বিশ্বযুদ্ধ এয়ারফিল্ড"
           },
-          "placeSlugs": ["harano-mosque-kakina-rajbari"],
+          "placeSlugs": [
+            "kakina-zamindar-bari-kaliganj",
+            "tushbhandar-estate-and-mogolhat",
+            "lalmonirhat-wwii-airfield-teesta-rail-bridge"
+          ],
           "summary": {
-            "en": "Morning visit to 69 AH Lost Mosque & Kakina Rajbari, pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
-            "bn": "সকালে হারানো মসজিদ (৬৯ হিজরি) ও কাকিনা রাজবাড়ি ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+            "en": "Kakina Estate, Mogolhat & WWII Airfield",
+            "bn": "কাকিনা, মোগলহাট ও বিশ্বযুদ্ধ এয়ারফিল্ড"
           }
         }
       ],
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["lalmonirhat", "itinerary", "2 day plan", "lalmonirhat"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "lalmonirhat",
+        "itinerary",
+        "tin bigha corridor, teesta barrage & kakina 2-day frontier loop",
+        "তিন বিঘা করিডোর, তিস্তা ব্যারেজ ও কাকিনা ২ দিনের ভ্রমণ"
+      ]
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest-lalmonirhat-1",
+      "districtSlug": "lalmonirhat",
+      "name": {
+        "en": "Hotel Al-Taj / Star Village Dine",
+        "bn": "হোটেল আল-তাজ ও স্টার ভিলেজ"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Mission Mor",
+        "bn": "মিশন মোড়"
+      },
+      "address": {
+        "en": "Mission Mor Highway, Lalmonirhat Sadar",
+        "bn": "মিশন মোড়, লালমনিরহাট"
+      },
+      "signatureDishes": [
+        {
+          "en": "Teesta Fish Curry, Kacchi & Roast",
+          "bn": "তিস্তার মাছ, কাচ্চি ও রোস্ট"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 200,
+        "max": 480
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "lalmonirhat",
+        "hotel al-taj / star village dine",
+        "হোটেল আল-তাজ ও স্টার ভিলেজ"
+      ]
+    },
+    {
+      "id": "rest-lalmonirhat-2",
+      "districtSlug": "lalmonirhat",
+      "name": {
+        "en": "Teesta Oboshor Ghat Kitchen",
+        "bn": "তিস্তা অবসর ঘাট রেস্তোরাঁ"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Hatibandha Barrage",
+        "bn": "তিস্তা ব্যারেজ"
+      },
+      "address": {
+        "en": "Gaddimari Barrage Approach, Hatibandha",
+        "bn": "তিস্তা ব্যারেজ, হাতীবান্ধা"
+      },
+      "signatureDishes": [
+        {
+          "en": "Crispy Bairali Fry, Boal & Bhorta Thali",
+          "bn": "বৈরালী মাছ ভাজা ও বোয়াল"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 200,
+        "max": 450
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["lalmonirhat", "teesta oboshor ghat kitchen", "তিস্তা অবসর ঘাট রেস্তোরাঁ"]
+    },
+    {
+      "id": "rest-lalmonirhat-3",
+      "districtSlug": "lalmonirhat",
+      "name": {
+        "en": "Patgram Tin Bigha Border Kitchen",
+        "bn": "পাটগ্রাম তিন বিঘা হোটেল"
+      },
+      "type": "local-bazaar",
+      "area": {
+        "en": "Patgram Bazar",
+        "bn": "পাটগ্রাম"
+      },
+      "address": {
+        "en": "Main Bazar Road, Patgram, Lalmonirhat",
+        "bn": "পাটগ্রাম বাজার, লালমনিরহাট"
+      },
+      "signatureDishes": [
+        {
+          "en": "Morning Khichuri, Mutton & Local Fish",
+          "bn": "ভুনা খিচুড়ি ও খাসির মাংস"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 160,
+        "max": 380
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["lalmonirhat", "patgram tin bigha border kitchen", "পাটগ্রাম তিন বিঘা হোটেল"]
+    },
+    {
+      "id": "rest-lalmonirhat-4",
+      "districtSlug": "lalmonirhat",
+      "name": {
+        "en": "Gopal Mistanna Bhandar",
+        "bn": "গোপাল মিষ্টান্ন ভাণ্ডার"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "Station Rd",
+        "bn": "স্টেশন রোড"
+      },
+      "address": {
+        "en": "Railway Station Rd, Lalmonirhat",
+        "bn": "রেল স্টেশন রোড, লালমনিরহাট"
+      },
+      "signatureDishes": [
+        {
+          "en": "Curd, Chhena Sandesh & Kalojam",
+          "bn": "দই, ছানা ও কালোজাম"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 90,
+        "max": 240
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["lalmonirhat", "gopal mistanna bhandar", "গোপাল মিষ্টান্ন ভাণ্ডার"]
+    },
+    {
+      "id": "rest-lalmonirhat-5",
+      "districtSlug": "lalmonirhat",
+      "name": {
+        "en": "Dhaka Hotel & Railway Colony Dine",
+        "bn": "ঢাকা হোটেল অ্যান্ড রেস্তোরাঁ"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Gosala / Bazar",
+        "bn": "গোশালা রোড"
+      },
+      "address": {
+        "en": "Central Bazar Rd, Lalmonirhat Sadar",
+        "bn": "সদর বাজার, লালমনিরহাট"
+      },
+      "signatureDishes": [
+        {
+          "en": "Bengali Meal & Deshi Chicken",
+          "bn": "বাঙালি ভাত-মাছ ও দেশি মুরগি"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 160,
+        "max": 360
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "lalmonirhat",
+        "dhaka hotel & railway colony dine",
+        "ঢাকা হোটেল অ্যান্ড রেস্তোরাঁ"
+      ]
+    }
+  ],
+  "heritages": [
+    {
+      "slug": "lalmonirhat-heritage-1",
+      "districtSlug": "lalmonirhat",
+      "name": {
+        "en": "Tin Bigha Corridor & 1901 Teesta Rail Bridge",
+        "bn": "তিন বিঘা করিডোর ও ১৯০১ সালের তিস্তা সেতু"
+      },
+      "heritageType": "architectural",
+      "summary": {
+        "en": "South Asian boundary history alongside 1901 colonial railway iron bridge and Kakina estates.",
+        "bn": "ঐতিহাসিক তিন বিঘা করিডোর, ১৯০১ তিস্তা রেলসেতু ও কাকিনা জমিদার বাড়ি।"
+      },
+      "period": {
+        "en": "1901 CE – Present",
+        "bn": "১৯০১–বর্তমান"
+      },
+      "unescoFlag": false,
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "lalmonirhat",
+        "tin bigha corridor & 1901 teesta rail bridge",
+        "তিন বিঘা করিডোর ও ১৯০১ সালের তিস্তা সেতু"
+      ]
     }
   ]
 }

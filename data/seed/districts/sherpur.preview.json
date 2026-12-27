@@ -8,21 +8,13 @@
     "division": "mymensingh",
     "tier": "preview",
     "tagline": {
-      "en": "Garo Hills vistas at Gajni Obokash, Madhutila Eco-Park, and Tulshimala rice",
-      "bn": "গারো পাহাড়ের গজনী অবকাশ, মধুটিলা ইকোপার্ক ও তুলশীমালা চালের জেলা"
+      "en": "Garo Hills Madhutila Eco Park, Gajni Abakash valley, GI Tulshimala Rice & Chhanar Payesh",
+      "bn": "গারো পাহাড়ের মধুটিলা ইকোপার্ক, গজনী অবকাশ, জিআই তুলসীমালা চাল ও ছানার পায়েসের শেরপুর"
     },
     "knownFor": [
       {
-        "en": "Gajni Obokash hill viewpoint",
-        "bn": "গজনী অবকাশ কেন্দ্র"
-      },
-      {
-        "en": "Madhutila Eco-Park",
-        "bn": "মধুটিলা ইকোপার্ক"
-      },
-      {
-        "en": "Sherpur Tulshimala Rice (GI)",
-        "bn": "শেরপুরের তুলশীমালা চাল"
+        "en": "Madhutila Eco Park (Nalitabari), Gajni Abakash Hill Resort, GI Tulshimala Rice & Chhanar Payesh",
+        "bn": "মধুটিলা ইকোপার্ক, গজনী অবকাশ কেন্দ্র, জিআই তুলসীমালা চাল ও ঐতিহ্যবাহী ছানার পায়েস"
       }
     ],
     "distanceFromDhakaKm": 195,
@@ -33,8 +25,8 @@
     "heroMedia": {
       "url": "/images/photos/sherpur-hero.webp",
       "alt": {
-        "en": "Editorial vector vista representing Sherpur district in mymensingh division",
-        "bn": "ময়মনসিংহ বিভাগের শেরপুর জেলার দৃশ্যপট"
+        "en": "Scenic landmark and cultural heritage of Sherpur District",
+        "bn": "শেরপুর জেলার ঐতিহাসিক ও প্রাকৃতিক দৃশ্যপট"
       },
       "credit": "Skmalamgir (Wikimedia Commons)",
       "license": "cc-by-sa",
@@ -42,431 +34,1111 @@
       "height": 720,
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mai_Saheba_Mosque_-_2.jpg"
     },
-    "bestMonths": [10, 11, 12, 1, 2],
+    "bestMonths": [10, 11, 12, 1, 2, 3],
     "nearbyDistrictSlugs": ["jamalpur", "mymensingh"],
-    "updatedAt": "2026-12-15",
-    "searchAliases": ["sherpur", "শেরপুর", "gajni", "madhutila", "tulshimala"]
+    "updatedAt": "2026-12-27",
+    "searchAliases": ["sherpur", "শেরপুর", "gajni", "madhutila", "tulshimala"],
+    "introStory": {
+      "en": "Hugging the emerald green foothills of India's Meghalaya Garo Hills along the northern Mymensingh frontier, Sherpur pairs manicured hilltop walkways & lakes at Madhutila Eco Park and Gajni Abakash with aromatic GI Tulshimala rice fields, crisp hill-stream Panihata vistas, and rich Chhanar Payesh.",
+      "bn": "মেঘালয়ের গারো পাহাড়ের পাদদেশে সবুজে মোড়া শেরপুর—নালিতাবাড়ীর মধুটিলা ইকোপার্ক, ঝিনাইগাতীর গজনী অবকাশ কেন্দ্র, পানিহাটা পাহাড়ি লেক, বিশ্বখ্যাত জিআই তুলসীমালা সুগন্ধি চাল ও ছানার পায়েসের জেলা।"
+    },
+    "climateSummary": {
+      "en": "Cool golden hill breeze Oct–Mar over Madhutila watchtowers; monsoon Jul–Sep turns Garo border streams lush.",
+      "bn": "অক্টোবর–মার্চ গারো পাহাড়ের মধুটিলা-গজনী ভ্রমণের সেরা সময়; বর্ষায় পাহাড়ি ছড়া ও সবুজ বনের অপরূপ রূপ।"
+    },
+    "upazilas": [
+      {
+        "en": "Sherpur Sadar",
+        "bn": "Sherpur Sadar"
+      },
+      {
+        "en": "Nalitabari (Madhutila/Panihata)",
+        "bn": "Nalitabari (Madhutila/Panihata)"
+      },
+      {
+        "en": "Jhenaigati (Gajni Abakash)",
+        "bn": "Jhenaigati (Gajni Abakash)"
+      },
+      {
+        "en": "Sreebardi",
+        "bn": "Sreebardi"
+      },
+      {
+        "en": "Nakla",
+        "bn": "Nakla"
+      }
+    ],
+    "localTransportGuide": {
+      "en": "From Sherpur Terminal / Khowarpar Mor, CNGs & buses run 35 min north via Jhenaigati to Gajni Abakash (BDT 50), then link 30 min east along scenic Garo Foothill road straight across to Nalitabari Madhutila Eco Park & Panihata Lake.",
+      "bn": "খোয়ারপাড় মোড় থেকে ঝিনাইগাতী হয়ে গজনী অবকাশ ৩৫ মিনিট (৫০ টাকা) ও সেখান থেকে গারো পাহাড়ের পাদদেশ ধরে পূর্বে ৩০ মিনিটে মধুটিলা ইকোপার্ক ও পানিহাটা।"
+    },
+    "dailyBudgetBdt": {
+      "budget": {
+        "min": 910,
+        "max": 1300
+      },
+      "mid": {
+        "min": 2320,
+        "max": 3770
+      },
+      "luxury": {
+        "min": 4675,
+        "max": 8800
+      }
+    },
+    "emergencyContacts": {
+      "touristPolice": "01320-158999 / 999",
+      "districtHospital": "Sherpur 250 Bed District Hospital (0931-61401)",
+      "fireService": "16163 / 999"
+    },
+    "foreignVisitorInfo": {
+      "permitRequired": false,
+      "atmAndCashNote": {
+        "en": "ATMs operate in Sherpur Sadar; carry BDT cash for local rickshaws, boats, and village eateries.",
+        "bn": "শেরপুর সদরে এটিএম সুবিধা রয়েছে; স্থানীয় রিকশা, নৌকা ও বাজারের জন্য নগদ টাকা রাখুন।"
+      },
+      "networkCoverage": {
+        "en": "Reliable 4G mobile coverage across Sherpur Sadar and main tourist highways.",
+        "bn": "শেরপুর সদর ও প্রধান সড়কে ভালো ৪জি নেটওয়ার্ক পাওয়া যায়।"
+      },
+      "etiquetteAndSafety": {
+        "en": "Gajni & Madhutila sit along open northern plains — zero Hill Tracts permits required; carry ID when approaching Panihata border checkpoint.",
+        "bn": "গজনী ও মধুটিলায় কোনো বিশেষ পারমিট লাগে না; পানিহাটা সীমান্তে এনআইডি/পাসপোর্ট সঙ্গে রাখুন।"
+      },
+      "touristPoliceContact": "01320-158999 / 999"
+    },
+    "directoryTags": ["hill", "nature", "heritage", "food", "day-trip"]
   },
   "places": [
     {
-      "slug": "gajni-obokash-madhutila",
+      "slug": "madhutila-eco-park-nalitabari",
       "districtSlug": "sherpur",
       "name": {
-        "en": "Gajni Obokash & Madhutila Eco Park",
-        "bn": "গজনী অবকাশ কেন্দ্র ও মধুটিলা ইকোপার্ক"
+        "en": "Madhutila Eco Park & Shal Canopy",
+        "bn": "মধুটিলা ইকোপার্ক, নালিতাবাড়ী"
       },
       "category": "hill",
       "coordinates": {
-        "lat": 25.0205,
-        "lng": 90.0153
+        "lat": 25.1972,
+        "lng": 90.1388
+      },
+      "upazila": {
+        "en": "Nalitabari",
+        "bn": "Nalitabari"
+      },
+      "howToReachFromSadar": {
+        "en": "45 min northeast via Nalitabari–Kakrorkandi highway straight to Forest Gate (CNG BDT 70).",
+        "bn": "নালিতাবাড়ী হয়ে কাকরকান্দি সড়কে সিএনজিতে ৪৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 150,
+        "max": 240
       },
       "story": {
-        "en": "Forested Garo Hills borderland ridges in Jhenaigati and Nalitabari with lake boats, watchtowers, and wild elephant corridors.",
-        "bn": "ঝিনাইগাতী ও নালিতাবাড়ীর গারো পাহাড়ের পাদদেশে গজনী অবকাশ ও মধুটিলা ইকোপার্ক।"
+        "en": "380-acre Garo-hill reserve bursting with star bridges, lakeside paddle boats, shal forests, and a towering watchtower gazing directly onto Meghalaya ridges.",
+        "bn": "গারো পাহাড়ের ৩৮০ একর বনে স্টার ব্রিজ, লেক-বোট, মিনি চিড়িয়াখানা ও মেঘালয় পাহাড় দেখার ওয়াচটাওয়ার।"
+      },
+      "entryFeeBdt": {
+        "min": 30,
+        "max": 30
       },
       "openingHours": {
-        "en": "08:00–17:00",
-        "bn": "সকাল ৮:০০–বিকাল ৫:০০"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
-      "bestMonths": [10, 11, 12, 1, 2],
+      "bestMonths": [10, 11, 12, 1, 2, 3],
       "unescoFlag": false,
       "media": [
         {
-          "url": "/images/photos/sherpur-hero.webp",
+          "url": "/images/photos/gandhi-ashram-jamalpur.webp",
           "alt": {
-            "en": "Gajni Obokash & Madhutila Eco Park",
-            "bn": "গজনী অবকাশ কেন্দ্র ও মধুটিলা ইকোপার্ক"
+            "en": "Madhutila Eco Park & Shal Canopy",
+            "bn": "মধুটিলা ইকোপার্ক, নালিতাবাড়ী"
           },
-          "credit": "Skmalamgir (Wikimedia Commons)",
-          "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mai_Saheba_Mosque_-_2.jpg",
-          "width": 1280,
-          "height": 720
+          "credit": "Press Information Department (Wikimedia Commons)",
+          "license": "cc0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Syeda_Rizwana_Hasan_Inspecting_Garden_Madhutila_Range_Sherpur_2025-05-26_(PID-0001694).jpg",
+          "width": 1080,
+          "height": 752
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "sherpur",
-        "gajni obokash madhutila",
-        "gajni obokash & madhutila eco park",
-        "গজনী অবকাশ কেন্দ্র ও মধুটিলা ইকোপার্ক"
+        "madhutila eco park nalitabari",
+        "madhutila eco park & shal canopy",
+        "মধুটিলা ইকোপার্ক, নালিতাবাড়ী"
       ]
     },
     {
-      "slug": "ghaghra-laskar-bari-mosque",
+      "slug": "gajni-abakash-garo-hills",
       "districtSlug": "sherpur",
       "name": {
-        "en": "Ghaghra Laskar Mosque & Mai Shaheba Mosque",
-        "bn": "ঘাঘড়া লস্কর বাড়ি মসজিদ ও মাই সাহেবা মসজিদ"
+        "en": "Gajni Abakash Recreation Hill",
+        "bn": "গজনী অবকাশ কেন্দ্র, ঝিনাইগাতী"
       },
-      "category": "heritage",
+      "category": "hill",
       "coordinates": {
-        "lat": 25.0345,
-        "lng": 90.0293
+        "lat": 25.1922,
+        "lng": 90.0682
+      },
+      "upazila": {
+        "en": "Jhenaigati",
+        "bn": "Jhenaigati"
+      },
+      "howToReachFromSadar": {
+        "en": "35 min north along Jhenaigati highway into forested Garo hills.",
+        "bn": "শেরপুর থেকে ঝিনাইগাতী হয়ে উত্তরে মাত্র ৩৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 120,
+        "max": 200
       },
       "story": {
-        "en": "1808 Mughal-style single-domed mosque in Jhenaigati alongside the revered Mai Shaheba Mosque in Sherpur town.",
-        "bn": "ঝিনাইগাতীর ১৮০৮ সালের ঘাঘড়া লস্কর মসজিদ ও শেরপুর শহরের মাই সাহেবা জামে মসজিদ।"
+        "en": "90-acre undulating Garo hillside leisure valley anchored by Sight-Tower summits, cable rides, Padma Pukur lotus lake & suspension footbridge.",
+        "bn": "ঝুলন্ত সেতু, কেবল কার, পদ্মপুকুর লেক ও সাইট-টাওয়ার নিয়ে গারো পাহাড়ের জনপ্রিয় অবকাশ কেন্দ্র।"
+      },
+      "entryFeeBdt": {
+        "min": 30,
+        "max": 30
       },
       "openingHours": {
-        "en": "08:00–17:00",
-        "bn": "সকাল ৮:০০–বিকাল ৫:০০"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
-      "bestMonths": [10, 11, 12, 1, 2],
+      "bestMonths": [10, 11, 12, 1, 2, 3],
       "unescoFlag": false,
       "media": [
         {
           "url": "/images/photos/sherpur-hero.webp",
           "alt": {
-            "en": "Ghaghra Laskar Mosque & Mai Shaheba Mosque",
-            "bn": "ঘাঘড়া লস্কর বাড়ি মসজিদ ও মাই সাহেবা মসজিদ"
+            "en": "Gajni Abakash Recreation Hill",
+            "bn": "গজনী অবকাশ কেন্দ্র, ঝিনাইগাতী"
           },
-          "credit": "Skmalamgir (Wikimedia Commons)",
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mai_Saheba_Mosque_-_2.jpg",
-          "width": 1280,
-          "height": 720
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "sherpur",
-        "ghaghra laskar bari mosque",
-        "ghaghra laskar mosque & mai shaheba mosque",
-        "ঘাঘড়া লস্কর বাড়ি মসজিদ ও মাই সাহেবা মসজিদ"
+        "gajni abakash garo hills",
+        "gajni abakash recreation hill",
+        "গজনী অবকাশ কেন্দ্র, ঝিনাইগাতী"
+      ]
+    },
+    {
+      "slug": "panihata-taranidighee-ramchandrakura",
+      "districtSlug": "sherpur",
+      "name": {
+        "en": "Panihata Foothill Lake & Catholic Mission",
+        "bn": "পানিহাটা তারানি পাহাড় ও ভোগাই নদী"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 25.1612,
+        "lng": 90.2412
+      },
+      "upazila": {
+        "en": "Nalitabari (Ramchandrakura)",
+        "bn": "Nalitabari (Ramchandrakura)"
+      },
+      "howToReachFromSadar": {
+        "en": "25 min east from Madhutila along border foothill road overlooking Bhogai river.",
+        "bn": "মধুটিলা ইকোপার্ক থেকে পূর্বে গারো পাহাড়ের কোল ঘেঁষে ২৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 110
+      },
+      "story": {
+        "en": "Quiet emerald-hill viewpoint & tranquil lakeside mission along clear mountain waters spilling out of Bhogai valley.",
+        "bn": "ভোগাই নদীর তীরে পাহাড়ি ঝিল, সবুজ টিলা ও নিরিবিলি মিশনারি প্রাঙ্গণ।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/alutila-khagrachari.webp",
+          "alt": {
+            "en": "Panihata Foothill Lake & Catholic Mission",
+            "bn": "পানিহাটা তারানি পাহাড় ও ভোগাই নদী"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "sherpur",
+        "panihata taranidighee ramchandrakura",
+        "panihata foothill lake & catholic mission",
+        "পানিহাটা তারানি পাহাড় ও ভোগাই নদী"
+      ]
+    },
+    {
+      "slug": "baroduari-masjid-and-ghaghra-khanbari",
+      "districtSlug": "sherpur",
+      "name": {
+        "en": "1808 Ghaghra Khanbari Mosque & Mai Shaheba Shrine",
+        "bn": "ঘাঘড়া লস্কর খান বাড়ি মসজিদ (১৮০৮) ও মাইসাহেবা"
+      },
+      "category": "religious",
+      "coordinates": {
+        "lat": 25.0085,
+        "lng": 90.0252
+      },
+      "upazila": {
+        "en": "Sadar / Jhenaigati",
+        "bn": "Sadar / Jhenaigati"
+      },
+      "howToReachFromSadar": {
+        "en": "Mai Shaheba Mosque stands centrally in Sadar; 1808 Ghaghra Khanbari lies 15 min north in Ghaghra village.",
+        "bn": "মাইসাহেবা মসজিদ শহরের কেন্দ্রে এবং ১৮০৮ সালের ঘাঘড়া মসজিদ ঝিনাইগাতী সড়কে ১৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 45,
+        "max": 75
+      },
+      "story": {
+        "en": "Buxar-era 1808 single-domed carved stucco mosque built under Azimullah Khan alongside landmark Mai Shaheba Jame Mosque.",
+        "bn": "১৮০৮ সালে নির্মিত একগম্বুজবিশিষ্ট ঘাঘড়া খানবাড়ি মসজিদ ও শহরের মাইসাহেবা জামে মসজিদ।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/bajra-shahi-mosque.webp",
+          "alt": {
+            "en": "1808 Ghaghra Khanbari Mosque & Mai Shaheba Shrine",
+            "bn": "ঘাঘড়া লস্কর খান বাড়ি মসজিদ (১৮০৮) ও মাইসাহেবা"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "sherpur",
+        "baroduari masjid and ghaghra khanbari",
+        "1808 ghaghra khanbari mosque & mai shaheba shrine",
+        "ঘাঘড়া লস্কর খান বাড়ি মসজিদ (১৮০৮) ও মাইসাহেবা"
+      ]
+    },
+    {
+      "slug": "orchard-koraibari-and-maishahati",
+      "districtSlug": "sherpur",
+      "name": {
+        "en": "Koraibari & Mai-Saheba Garo Foothill Orchards",
+        "bn": "কড়াইবাড়ি ও নালিতাবাড়ীর নাকুগাঁও পাহাড়ি প্রকৃতি"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 25.1585,
+        "lng": 90.2052
+      },
+      "upazila": {
+        "en": "Nalitabari (Nakugaon)",
+        "bn": "Nalitabari (Nakugaon)"
+      },
+      "howToReachFromSadar": {
+        "en": "15 min north of Nalitabari Bazar along Nakugaon Land Port road.",
+        "bn": "নালিতাবাড়ী থেকে নাকুগাঁও স্থলবন্দর রোডে ১৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 45,
+        "max": 80
+      },
+      "story": {
+        "en": "Lush paddy terraces growing Bangladesh's celebrated fragrant Tulshimala rice right beneath misty Meghalaya ridges.",
+        "bn": "গারো পাহাড়ের পাদদেশে সুগন্ধি তুলসীমালা ধানের সবুজ ক্ষেত ও নাকুগাঁও বন্দর এলাকা।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/naogaon-katari-rice.webp",
+          "alt": {
+            "en": "Koraibari & Mai-Saheba Garo Foothill Orchards",
+            "bn": "কড়াইবাড়ি ও নালিতাবাড়ীর নাকুগাঁও পাহাড়ি প্রকৃতি"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "sherpur",
+        "orchard koraibari and maishahati",
+        "koraibari & mai-saheba garo foothill orchards",
+        "কড়াইবাড়ি ও নালিতাবাড়ীর নাকুগাঁও পাহাড়ি প্রকৃতি"
       ]
     }
   ],
   "foods": [
     {
-      "slug": "sherpur-chhana-payesh-tulshimala",
+      "slug": "sherpur-chhanar-payesh",
       "districtSlug": "sherpur",
       "name": {
-        "en": "GI Tulshimala Rice Payesh & Chhana Sweets",
-        "bn": "তুলশীমালা চালের পায়েস ও ছানার পায়েস"
+        "en": "Sherpur Original Chhanar Payesh (Since 1920s)",
+        "bn": "শেরপুরের শতবর্ষী খাঁটি ছানার পায়েস"
       },
       "description": {
-        "en": "GI-certified aromatic tiny-grain Tulshimala rice cooked into fragrant polao and rich Sherpur chhana payesh.",
-        "bn": "শেরপুরের জিআই স্বীকৃত সুগন্ধি তুলশীমালা চালের পোলাও ও বিখ্যাত ছানার পায়েস।"
+        "en": "Silky caramelized cottage-cheese ribbons cooked gently inside thick condensed cardamom kheer milk — Sherpur's beloved sweet heritage.",
+        "bn": "ঘন দুধ ও এলাচের ক্ষীরে ডোবানো নরম ছানার টুকরোর শতবর্ষী অমৃতসম 'ছানার পায়েস'!"
       },
       "priceRangeBdt": {
-        "min": 180,
+        "min": 380,
+        "max": 520
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Anuradha / Durga Charan Mistanna",
+            "bn": "অনুরাধা ও দুর্গাচরণ মিষ্টান্ন ভাণ্ডার"
+          },
+          "area": {
+            "en": "Raghu Nath Bazar",
+            "bn": "রঘুনাথ বাজার"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/cumilla-rasmalai.webp",
+        "alt": {
+          "en": "Sherpur Original Chhanar Payesh (Since 1920s)",
+          "bn": "শেরপুরের শতবর্ষী খাঁটি ছানার পায়েস"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "sherpur",
+        "sherpur chhanar payesh",
+        "sherpur original chhanar payesh (since 1920s)",
+        "শেরপুরের শতবর্ষী খাঁটি ছানার পায়েস"
+      ]
+    },
+    {
+      "slug": "sherpur-tulshimala-rice-gi",
+      "districtSlug": "sherpur",
+      "name": {
+        "en": "Sherpur GI Tulshimala Aromatic Polao & Duck",
+        "bn": "শেরপুরের জিআই তুলসীমালা চালের পোলাও ও হাঁস"
+      },
+      "description": {
+        "en": "Tiny pearl-shaped organic black-husk rice ('Jamai Aduri Chal') prized nationwide for intense fragrance — GI certified.",
+        "bn": "ব্রিটিশ-আমল থেকে 'জামাই আদরী চাল' খ্যাত জিআই স্বীকৃত সুগন্ধি তুলসীমালা চালের ভাত-পোলাও ও হাঁস ভুনা।"
+      },
+      "priceRangeBdt": {
+        "min": 200,
         "max": 450
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Sherpur Heritage Kitchen",
-            "bn": "শেরপুর ঐতিহ্যবাহী খাবার"
+            "en": "Hotel Sampad / Highway Kitchens",
+            "bn": "সম্পদ ও খোয়ারপাড় হোটেল"
           },
           "area": {
-            "en": "New Market & Raghunath Bazar",
-            "bn": "নিউ মার্কেট ও রঘুনাথ বাজার"
+            "en": "Khowarpar",
+            "bn": "খোয়ারপাড়"
           }
         }
       ],
       "media": {
         "url": "/images/photos/naogaon-katari-rice.webp",
         "alt": {
-          "en": "GI Tulshimala Rice Payesh & Chhana Sweets",
-          "bn": "তুলশীমালা চালের পায়েস ও ছানার পায়েস"
+          "en": "Sherpur GI Tulshimala Aromatic Polao & Duck",
+          "bn": "শেরপুরের জিআই তুলসীমালা চালের পোলাও ও হাঁস"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "sherpur",
-        "sherpur chhana payesh tulshimala",
-        "gi tulshimala rice payesh & chhana sweets",
-        "তুলশীমালা চালের পায়েস ও ছানার পায়েস"
+        "sherpur tulshimala rice gi",
+        "sherpur gi tulshimala aromatic polao & duck",
+        "শেরপুরের জিআই তুলসীমালা চালের পোলাও ও হাঁস"
       ]
     },
     {
-      "slug": "sherpur-signature-specialty",
+      "slug": "sherpur-chana-chomchom-monda",
       "districtSlug": "sherpur",
       "name": {
-        "en": "Muktagachha Monda & River Pabda",
-        "bn": "মুক্তাগাছার মণ্ডা ও ব্রহ্মপুত্রের পাবদা"
+        "en": "Raghunath Bazar Shahi Chhanar Chops & Monda",
+        "bn": "রঘুনাথ বাজারের ছানার চপ ও মিষ্টি"
       },
       "description": {
-        "en": "Melt-in-the-mouth traditional chhana monda sweets alongside fresh Old Brahmaputra pabda curry.",
-        "bn": "শতবর্ষী ঐতিহ্যবাহী ছানার মণ্ডা ও পুরাতন ব্রহ্মপুত্রের তাজা পাবদা মাছের ঝোল।"
+        "en": "Crispy syrup-dipped chhena sweets and hot evening parathas along town bazaar streets.",
+        "bn": "রঘুনাথ বাজারের বিখ্যাত ছানার চপ, কালোজাম ও মালাই দই।"
       },
       "priceRangeBdt": {
-        "min": 160,
-        "max": 420
+        "min": 90,
+        "max": 240
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Sherpur Central Bazaar & Heritage Hotels",
-            "bn": "শেরপুর কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+            "en": "Charu / Gouranga Mistanna",
+            "bn": "গৌরাঙ্গ মিষ্টান্ন ভাণ্ডার"
           },
           "area": {
-            "en": "Sherpur Sadar",
-            "bn": "শেরপুর সদর"
+            "en": "Raghunath Bazar",
+            "bn": "রঘুনাথ বাজার"
           }
         }
       ],
       "media": {
         "url": "/images/photos/mymensingh-monda-sweets.webp",
         "alt": {
-          "en": "Muktagachha Monda & River Pabda",
-          "bn": "মুক্তাগাছার মণ্ডা ও ব্রহ্মপুত্রের পাবদা"
+          "en": "Raghunath Bazar Shahi Chhanar Chops & Monda",
+          "bn": "রঘুনাথ বাজারের ছানার চপ ও মিষ্টি"
         },
-        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "credit": "Ferdous (Wikimedia Commons)",
         "license": "cc-by-sa",
-        "sourceUrl": "https://commons.wikimedia.org/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Traditional_pearl_mound_of_Muktagacha.jpg",
         "width": 960,
         "height": 720
       },
-      "updatedAt": "2026-12-26",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "sherpur",
-        "muktagachha monda & river pabda",
-        "মুক্তাগাছার মণ্ডা ও ব্রহ্মপুত্রের পাবদা"
+        "sherpur chana chomchom monda",
+        "raghunath bazar shahi chhanar chops & monda",
+        "রঘুনাথ বাজারের ছানার চপ ও মিষ্টি"
       ]
     }
   ],
   "products": [],
   "routes": [
     {
-      "id": "dhaka-sherpur-bus",
+      "id": "dhaka-sherpur-bus-1",
       "districtSlug": "sherpur",
       "origin": "dhaka",
       "summaryMode": "bus",
       "easiestBadge": true,
-      "totalDistanceKm": 195,
+      "totalDistanceKm": 185,
       "totalDurationMin": {
-        "min": 230,
+        "min": 270,
         "max": 311
       },
       "totalFareBdt": {
         "min": 450,
         "max": 650
       },
-      "tips": {
-        "en": "Sonar Bangla and Dreamland coaches run hourly from Mohakhali to Sherpur.",
-        "bn": "মহাখালী থেকে সোনার বাংলা ও ড্রিমল্যান্ড বাসে সাড়ে ৪ ঘণ্টায় শেরপুর যাওয়া যায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Direct Coach (Dreamland / Tuhin / Ananda)",
+            "bn": "সরাসরি কোচ (ড্রিমল্যান্ড / সোনার বাংলা / আনন্দ)"
+          },
+          "fareBdt": {
+            "min": 480,
+            "max": 480
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "05:30–23:30 every 25 min from Dhaka Mohakhali Terminal via Mymensingh–Nokla directly to Sherpur Khowarpar & Nalitabari",
+        "bn": "মহাখালী থেকে ময়মনসিংহ-নকলা হয়ে সরাসরি ড্রিমল্যান্ড ও সোনার বাংলা বাস শেরপুর ও নালিতাবাড়ীতে যায়"
       },
+      "localLastMile": {
+        "en": "Khowarpar Mor -> CNG 35 min to Gajni & 45 min to Madhutila Eco Park",
+        "bn": "খোয়ারপাড় থেকে গজনী ৩৫ মিনিট এবং মধুটিলা ৪৫ মিনিট"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "bus",
           "fromHub": {
-            "en": "Mohakhali Bus Terminal, Dhaka",
-            "bn": "মহাখালী বাস টার্মিনাল, ঢাকা"
+            "en": "Dhaka (Mohakhali)",
+            "bn": "ঢাকা (মহাখালী)"
           },
           "toHub": {
-            "en": "Sherpur Sadar",
-            "bn": "শেরপুর সদর"
+            "en": "Sherpur / Nalitabari",
+            "bn": "শেরপুর / নালিতাবাড়ী"
           },
-          "operators": [],
+          "operators": ["Dreamland Special", "Tuhin Paribahan", "Ananda Express", "Sonar Bangla"],
           "durationMin": {
-            "min": 230,
+            "min": 270,
             "max": 311
           },
           "fareBdt": {
             "min": 450,
             "max": 650
-          },
-          "note": {
-            "en": "Sonar Bangla and Dreamland coaches run hourly from Mohakhali to Sherpur.",
-            "bn": "মহাখালী থেকে সোনার বাংলা ও ড্রিমল্যান্ড বাসে সাড়ে ৪ ঘণ্টায় শেরপুর যাওয়া যায়।"
           }
         }
       ],
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["sherpur", "dhaka", "bus", "dhaka to sherpur"]
     },
     {
-      "id": "dhaka-sherpur-train-alt",
+      "id": "dhaka-sherpur-train-2",
       "districtSlug": "sherpur",
       "origin": "dhaka",
       "summaryMode": "train",
       "easiestBadge": false,
-      "totalDistanceKm": 195,
+      "totalDistanceKm": 205,
       "totalDurationMin": {
-        "min": 211,
-        "max": 281
+        "min": 280,
+        "max": 322
       },
       "totalFareBdt": {
-        "min": 273,
-        "max": 878
+        "min": 270,
+        "max": 650
       },
-      "tips": {
-        "en": "Intercity rail services connect Kamalapur/Airport stations toward the Sherpur corridor; verify seat availability on eticket.railway.gov.bd.",
-        "bn": "কমলাপুর ও বিমানবন্দর স্টেশন থেকে এই রুটে আন্তঃনগর ট্রেন চলাচল করে; ভ্রমণের আগে বাংলাদেশ রেলওয়ে ই-টিকিটে আসন যাচাই করুন।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Train to Jamalpur/Mymensingh + 50m Highway Shuttle",
+            "bn": "জামালপুর পর্যন্ত ট্রেন + ৫০ মিনিট বাস"
+          },
+          "fareBdt": {
+            "min": 310,
+            "max": 310
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Take Tista / Agnibina / Jamalpur Express to Jamalpur Town (3.5h) -> cross Brahmaputra bridge in 45 min CNG directly into Sherpur",
+        "bn": "জামালপুর স্টেশনে নেমে ব্রহ্মপুত্র সেতু পেরিয়ে সিএনজিতে মাত্র ৪৫–৫০ মিনিটে শেরপুর!"
       },
+      "localLastMile": {
+        "en": "Jamalpur–Sherpur CNGs leave constantly every 5 min (BDT 50)",
+        "bn": "জামালপুর–শেরপুর সিএনজি প্রতি ৫ মিনিটে ছাড়ে (৫০ টাকা)"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "train",
           "fromHub": {
-            "en": "Kamalapur Railway Station, Dhaka",
-            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+            "en": "Dhaka Kamalapur",
+            "bn": "ঢাকা কমলাপুর"
           },
           "toHub": {
-            "en": "Sherpur Railway Corridor",
-            "bn": "শেরপুর রেলওয়ে করিডোর"
+            "en": "Jamalpur Town",
+            "bn": "জামালপুর টাউন"
           },
-          "operators": [],
+          "operators": ["Tista Express", "Jamalpur Express"],
           "durationMin": {
-            "min": 211,
-            "max": 281
+            "min": 230,
+            "max": 265
           },
           "fareBdt": {
-            "min": 273,
-            "max": 878
+            "min": 225,
+            "max": 550
+          }
+        },
+        {
+          "mode": "bus",
+          "fromHub": {
+            "en": "Jamalpur",
+            "bn": "জামালপুর"
           },
-          "note": {
-            "en": "Comfortable rail option; take a local CNG from the nearest junction station if required.",
-            "bn": "আরামদায়ক রেল রুট; প্রয়োজনে নিকটবর্তী জংশন স্টেশন থেকে সিএনজিতে সদরে যাওয়া যায়।"
+          "toHub": {
+            "en": "Sherpur",
+            "bn": "শেরপুর"
+          },
+          "operators": ["Jamalpur–Sherpur Shuttle"],
+          "durationMin": {
+            "min": 50,
+            "max": 57
+          },
+          "fareBdt": {
+            "min": 50,
+            "max": 70
           }
         }
       ],
-      "lastVerified": "2026-12-26",
-      "updatedAt": "2026-12-26",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["sherpur", "dhaka", "train", "dhaka to sherpur"]
     }
   ],
   "stays": [
     {
-      "id": "stay-sherpur-primary",
+      "id": "stay-sherpur-1",
       "districtSlug": "sherpur",
       "name": {
-        "en": "Hotel Sampad / Gajni Forest Rest House",
-        "bn": "হোটেল সম্পদ, শেরপুর"
+        "en": "Madhutila & Gajni Forest Rest Houses",
+        "bn": "মধুটিলা ও গজনী ফরেস্ট রেস্ট হাউস"
       },
       "tier": "mid",
       "area": {
-        "en": "New Market, Sherpur",
-        "bn": "নিউ মার্কেট, শেরপুর"
+        "en": "Madhutila / Gajni",
+        "bn": "মধুটিলা / গজনী"
+      },
+      "address": {
+        "en": "Nalitabari / Jhenaigati Foothills, Sherpur",
+        "bn": "নালিতাবাড়ী / ঝিনাইগাতী"
+      },
+      "amenities": ["ac", "forest-view", "garden", "security"],
+      "contactNote": {
+        "en": "Pre-booking required via Sherpur Forest/DC office",
+        "bn": "জেলা প্রশাসন বা বন বিভাগের পূর্বানুমতিসহ বুকিং"
       },
       "priceBandBdt": {
-        "min": 1300,
-        "max": 3500
+        "min": 1800,
+        "max": 3800
       },
       "isSponsored": false,
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["sherpur", "hotel sampad / gajni forest rest house"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "sherpur",
+        "madhutila & gajni forest rest houses",
+        "মধুটিলা ও গজনী ফরেস্ট রেস্ট হাউস"
+      ]
+    },
+    {
+      "id": "stay-sherpur-2",
+      "districtSlug": "sherpur",
+      "name": {
+        "en": "Hotel Sampad Plaza & Kakoli International",
+        "bn": "হোটেল সম্পদ প্লাজা"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Khowarpar",
+        "bn": "খোয়ারপাড়"
+      },
+      "address": {
+        "en": "Khowarpar Crossing, Sherpur Sadar",
+        "bn": "খোয়ারপাড়, শেরপুর"
+      },
+      "amenities": ["ac", "wifi", "restaurant"],
+      "priceBandBdt": {
+        "min": 1500,
+        "max": 3200
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["sherpur", "hotel sampad plaza & kakoli international", "হোটেল সম্পদ প্লাজা"]
+    },
+    {
+      "id": "stay-sherpur-3",
+      "districtSlug": "sherpur",
+      "name": {
+        "en": "Hotel Sagar & Sadar Budget Inns",
+        "bn": "হোটেল সাগর আবাসিক"
+      },
+      "tier": "budget",
+      "area": {
+        "en": "New Market / Terminal",
+        "bn": "নিউ মার্কেট"
+      },
+      "address": {
+        "en": "New Market Rd, Sherpur Sadar",
+        "bn": "নিউ মার্কেট, শেরপুর"
+      },
+      "amenities": ["ac", "wifi"],
+      "priceBandBdt": {
+        "min": 850,
+        "max": 1900
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["sherpur", "hotel sagar & sadar budget inns", "হোটেল সাগর আবাসিক"]
     }
   ],
   "traditions": [
     {
-      "slug": "sherpur-living-tradition",
+      "slug": "sherpur-tradition-1",
       "districtSlug": "sherpur",
       "name": {
-        "en": "Garo Hills Tribal Heritage & Tulshimala Harvest",
-        "bn": "গারো পাহাড়ের সংস্কৃতি ও তুলশীমালা ধানের উৎসব"
+        "en": "GI Tulshimala Rice 'Jamai Aduri Chal'",
+        "bn": "জিআই তুলসীমালা চাল ('জামাই আদরী চাল')"
       },
       "description": {
-        "en": "Garo, Koch, and Mandi community harvest dances alongside GI Tulshimala rice cultivation.",
-        "bn": "গারো-কোচ সম্প্রদায়ের ঐতিহ্যবাহী উৎসব এবং তুলশীমালা ধান চাষের সংস্কৃতি।"
+        "en": "Fragrant small black-grained winter paddy cherished across Bengal for festive son-in-law dinners — officially recognized GI heritage.",
+        "bn": "গন্ধ ও স্বাদে অতুলনীয় ক্ষুদ্র দানা তুলসীমালা চাল, শেরপুরের জিআই পণ্য।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "sherpur",
-        "garo hills tribal heritage & tulshimala harvest",
-        "গারো পাহাড়ের সংস্কৃতি ও তুলশীমালা ধানের উৎসব"
+        "gi tulshimala rice 'jamai aduri chal'",
+        "জিআই তুলসীমালা চাল ('জামাই আদরী চাল')"
+      ]
+    },
+    {
+      "slug": "sherpur-tradition-2",
+      "districtSlug": "sherpur",
+      "name": {
+        "en": "Garo & Koch Foothill Communities",
+        "bn": "গারো, কোচ ও হাজং পাহাড়ি সংস্কৃতি"
+      },
+      "description": {
+        "en": "Hill communities living peacefully along Nalitabari–Jhenaigati slopes preserve handwoven textiles, rice-cake traditions, and forest stewardship.",
+        "bn": "নালিতাবাড়ী-ঝিনাইগাতী পাহাড়ের পাদদেশে বসবাসরত গারো ও কোচ সম্প্রদায়ের ঐতিহ্য।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "sherpur",
+        "garo & koch foothill communities",
+        "গারো, কোচ ও হাজং পাহাড়ি সংস্কৃতি"
       ]
     }
   ],
   "stories": [
     {
-      "slug": "sherpur-short-history",
+      "slug": "sherpur-story-1",
       "districtSlug": "sherpur",
       "title": {
-        "en": "Sher Ali Ghazi's Hills & GI Tulshimala Rice",
-        "bn": "শের আলী গাজীর ইতিহাস ও তুলশীমালা চালের শেরপুর"
+        "en": "Century of Silky Chhanar Payesh in Raghunath Bazar",
+        "bn": "রঘুনাথ বাজারের শতবর্ষী ছানার পায়েস ঐতিহ্য"
       },
       "summary": {
-        "en": "Garo foothills known for aromatic rice and ancient mosques.",
-        "bn": "গারো পাহাড়ের পাদদেশে সুগন্ধি তুলশীমালা চালের জনপদ।"
+        "en": "Why cooks simmer separated milk curds inside twice-reduced kheer rather than sugar syrup.",
+        "bn": "সাধারণ পায়েসের মতো চালে নয়—খাঁটি ছানা ও ঘন ক্ষীরেই তৈরি হয় আসল শেরপুরের ছানার পায়েস।"
       },
       "body": {
-        "en": "Named after Mughal-era ruler Sher Ali Ghazi, Sherpur lies against the Meghalaya Garo Hills and is famed nationwide for GI-certified Tulshimala aromatic rice and chhana payesh.",
-        "bn": "মুঘল আমলের শের আলী গাজীর নামে নামকরণ করা শেরপুর গারো পাহাড়ের প্রকৃতি ও জিআই তুলশীমালা চালের জন্য খ্যাত।"
+        "en": "Pioneered in the early 1920s along Raghunath Bazar, authentic Chhanar Payesh stays naturally thick, lightly sweet, and utterly unique across Bengal.",
+        "bn": "১৯২০-এর দশকে শুরু হওয়া এই অনন্য মিষ্টান্ন আজও শেরপুরের সবচেয়ে বড় পরিচয়।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "sherpur",
-        "sherpur history",
-        "sher ali ghazi's hills & gi tulshimala rice",
-        "শের আলী গাজীর ইতিহাস ও তুলশীমালা চালের শেরপুর"
+        "history",
+        "century of silky chhanar payesh in raghunath bazar",
+        "রঘুনাথ বাজারের শতবর্ষী ছানার পায়েস ঐতিহ্য"
+      ]
+    },
+    {
+      "slug": "sherpur-story-2",
+      "districtSlug": "sherpur",
+      "title": {
+        "en": "Twin Eco-Valleys Under Meghalaya Mist",
+        "bn": "মেঘালয় পাদদেশে গজনী ও মধুটিলার সবুজ উপত্যকা"
+      },
+      "summary": {
+        "en": "A scenic half-hour ridge road stitches Gajni Abakash cleanly straight to Madhutila.",
+        "bn": "আধঘণ্টার পাহাড়ি সীমান্ত সড়কে যুক্ত দুটি অপূর্ব ইকো-উদ্যান গজনী ও মধুটিলা।"
+      },
+      "body": {
+        "en": "Climbing either hilltop watchtower on crisp January mornings unveils rolling green Bangladeshi shal ridges melting cleanly into misty Indian Garo peaks.",
+        "bn": "জানুয়ারি–ফেব্রুয়ারির ভোরে ওয়াচটাওয়ার থেকে ভারতের গারো পাহাড়ের নীল মেঘ দেখা যায়।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "sherpur",
+        "history",
+        "twin eco-valleys under meghalaya mist",
+        "মেঘালয় পাদদেশে গজনী ও মধুটিলার সবুজ উপত্যকা"
       ]
     }
   ],
   "events": [
     {
-      "slug": "sherpur-annual-festival",
+      "slug": "sherpur-event-1",
       "districtSlug": "sherpur",
       "name": {
-        "en": "Sherpur Baishakhi & Winter Folk Fair",
-        "bn": "শেরপুর বৈশাখী ও শীতকালীন লোকমেলা"
+        "en": "Sherpur Tulshimala Nabanna & Gajni Winter Season",
+        "bn": "নবান্ন তুলসীমালা উৎসব ও গজনী-মধুটিলা শীত মৌসুম"
       },
       "description": {
-        "en": "Seasonal cultural fair in Sherpur featuring local artisans, pitha stalls, folk music, and riverside gatherings.",
-        "bn": "শেরপুর জেলার ঐতিহ্যবাহী হস্তশিল্প, পিঠা উৎসব ও লোকসংগীতের বার্ষিক মেলা।"
+        "en": "Winter harvest fairs celebrating newly milled Tulshimala rice, pitha bowls & hilltop picnics.",
+        "bn": "হেমন্ত-শীতে তুলসীমালা নবান্ন ও গজনী-মধুটিলা ভ্রমণ মৌসুম।"
       },
-      "months": [4, 11, 12],
-      "banglaCalendarNote": {
-        "en": "1st Boishakh & Agrahayan",
-        "bn": "১লা বৈশাখ ও অগ্রহায়ণ"
-      },
+      "months": [11, 12, 1],
       "location": {
-        "en": "Sherpur Sadar Town",
-        "bn": "শেরপুর সদর"
+        "en": "Madhutila, Gajni & Sadar",
+        "bn": "মধুটিলা, গজনী ও সদর"
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["sherpur", "festival", "mela", "sherpur"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "sherpur",
+        "festival",
+        "sherpur tulshimala nabanna & gajni winter season",
+        "নবান্ন তুলসীমালা উৎসব ও গজনী-মধুটিলা শীত মৌসুম"
+      ]
     }
   ],
   "itineraries": [
     {
-      "slug": "sherpur-weekend-itinerary",
+      "slug": "sherpur-itinerary-1",
       "districtSlug": "sherpur",
       "title": {
-        "en": "2-Day Sherpur Explorer Plan",
-        "bn": "শেরপুর ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+        "en": "Gajni Abakash, Madhutila Eco Park & Chhanar Payesh Day/Weekend",
+        "bn": "গজনী অবকাশ, মধুটিলা ইকোপার্ক ও ছানার পায়েস ভ্রমণ"
       },
-      "durationDays": 2,
+      "durationDays": 1,
       "summary": {
-        "en": "A balanced two-day route from Dhaka covering Gajni Obokash & Madhutila Eco Park, signature local dishes, and cultural landmarks.",
-        "bn": "ঢাকা থেকে যাতায়াতসহ গজনী অবকাশ কেন্দ্র ও মধুটিলা ইকোপার্ক, স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+        "en": "Day 1 Khowarpar -> Gajni Abakash -> scenic foothills to Madhutila Eco Park & Panihata; Day 2 Ghaghra Mosque & Chhanar Payesh.",
+        "bn": "১ম দিন গজনী, মধুটিলা ও পানিহাটা; ২য় দিন ঘাঘড়া মসজিদ ও রঘুনাথ বাজারে ছানার পায়েস।"
       },
       "days": [
         {
           "dayNumber": 1,
           "title": {
-            "en": "Arrival & Gajni Obokash & Madhutila Eco Park",
-            "bn": "আগমন ও গজনী অবকাশ কেন্দ্র ও মধুটিলা ইকোপার্ক"
+            "en": "Garo Hills Eco Loop & Chhanar Payesh",
+            "bn": "গজনী, মধুটিলা ও পানিহাটা"
           },
-          "placeSlugs": ["gajni-obokash-madhutila"],
+          "placeSlugs": [
+            "gajni-abakash-garo-hills",
+            "madhutila-eco-park-nalitabari",
+            "panihata-taranidighee-ramchandrakura",
+            "baroduari-masjid-and-ghaghra-khanbari"
+          ],
           "summary": {
-            "en": "Arrive from Dhaka, check into your local stay, explore Gajni Obokash & Madhutila Eco Park, and enjoy GI Tulshimala Rice Payesh & Chhana Sweets for dinner.",
-            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে গজনী অবকাশ কেন্দ্র ও মধুটিলা ইকোপার্ক ঘুরে দেখুন এবং রাতে তুলশীমালা চালের পায়েস ও ছানার পায়েস উপভোগ করুন।"
-          }
-        },
-        {
-          "dayNumber": 2,
-          "title": {
-            "en": "Ghaghra Laskar Mosque & Mai Shaheba Mosque & Return to Dhaka",
-            "bn": "ঘাঘড়া লস্কর বাড়ি মসজিদ ও মাই সাহেবা মসজিদ ও ঢাকায় ফেরা"
-          },
-          "placeSlugs": ["ghaghra-laskar-bari-mosque"],
-          "summary": {
-            "en": "Morning visit to Ghaghra Laskar Mosque & Mai Shaheba Mosque, pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
-            "bn": "সকালে ঘাঘড়া লস্কর বাড়ি মসজিদ ও মাই সাহেবা মসজিদ ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+            "en": "Garo Hills Eco Loop & Chhanar Payesh",
+            "bn": "গজনী, মধুটিলা ও পানিহাটা"
           }
         }
       ],
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["sherpur", "itinerary", "2 day plan", "sherpur"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "sherpur",
+        "itinerary",
+        "gajni abakash, madhutila eco park & chhanar payesh day/weekend",
+        "গজনী অবকাশ, মধুটিলা ইকোপার্ক ও ছানার পায়েস ভ্রমণ"
+      ]
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest-sherpur-1",
+      "districtSlug": "sherpur",
+      "name": {
+        "en": "Anuradha & Durga Charan Mistanna (Chhanar Payesh)",
+        "bn": "দুর্গাচরণ ও অনুরাধা মিষ্টান্ন (আসল ছানার পায়েস)"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "Raghu Nath Bazar",
+        "bn": "রঘুনাথ বাজার"
+      },
+      "address": {
+        "en": "Raghunath Bazar Main Rd, Sherpur Sadar",
+        "bn": "রঘুনাথ বাজার, শেরপুর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Authentic Chhanar Payesh & Chhana Chop",
+          "bn": "আসল ছানার পায়েস ও ছানার চপ"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 140,
+        "max": 380
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "sherpur",
+        "anuradha & durga charan mistanna (chhanar payesh)",
+        "দুর্গাচরণ ও অনুরাধা মিষ্টান্ন (আসল ছানার পায়েস)"
+      ]
+    },
+    {
+      "id": "rest-sherpur-2",
+      "districtSlug": "sherpur",
+      "name": {
+        "en": "Gouranga / Charu Mistanna Bhandar",
+        "bn": "গৌরাঙ্গ মিষ্টান্ন ভাণ্ডার"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "New Market / Sadar",
+        "bn": "নিউ মার্কেট"
+      },
+      "address": {
+        "en": "New Market Main Road, Sherpur",
+        "bn": "নিউ মার্কেট, শেরপুর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Chhanar Payesh, Curd & Sandesh",
+          "bn": "ছানার পায়েস, দই ও সন্দেশ"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 120,
+        "max": 320
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["sherpur", "gouranga / charu mistanna bhandar", "গৌরাঙ্গ মিষ্টান্ন ভাণ্ডার"]
+    },
+    {
+      "id": "rest-sherpur-3",
+      "districtSlug": "sherpur",
+      "name": {
+        "en": "Hotel Sampad & Aahar Kitchen",
+        "bn": "হোটেল সম্পদ ও আহার রেস্তোরাঁ"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Khowarpar Mor",
+        "bn": "খোয়ারপাড়"
+      },
+      "address": {
+        "en": "Khowarpar Central Crossing, Sherpur Sadar",
+        "bn": "খোয়ারপাড় মোড়, শেরপুর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Tulshimala Polao, Deshi Chicken & Pithali",
+          "bn": "তুলসীমালা পোলাও ও পিঠালি"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 200,
+        "max": 480
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["sherpur", "hotel sampad & aahar kitchen", "হোটেল সম্পদ ও আহার রেস্তোরাঁ"]
+    },
+    {
+      "id": "rest-sherpur-4",
+      "districtSlug": "sherpur",
+      "name": {
+        "en": "Hotel Kakoli / Urban Dine Sherpur",
+        "bn": "আরবান ডাইন ও কাকলী রেস্তোরাঁ"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Chakbazar / Station Rd",
+        "bn": "চকবাজার"
+      },
+      "address": {
+        "en": "Municipal Park–Khowarpar Rd, Sherpur",
+        "bn": "পৌর পার্ক রোড, শেরপুর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Kacchi, Grilled Platter & River Fish",
+          "bn": "কাচ্চি ও গ্রিল প্ল্যাটার"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 240,
+        "max": 550
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "sherpur",
+        "hotel kakoli / urban dine sherpur",
+        "আরবান ডাইন ও কাকলী রেস্তোরাঁ"
+      ]
+    },
+    {
+      "id": "rest-sherpur-5",
+      "districtSlug": "sherpur",
+      "name": {
+        "en": "Madhutila Eco Park Lake Canteen",
+        "bn": "মধুটিলা ইকোপার্ক লেক ক্যান্টিন"
+      },
+      "type": "local-bazaar",
+      "area": {
+        "en": "Madhutila, Nalitabari",
+        "bn": "মধুটিলা"
+      },
+      "address": {
+        "en": "Madhutila Eco Park Campus, Nalitabari, Sherpur",
+        "bn": "মধুটিলা, নালিতাবাড়ী"
+      },
+      "signatureDishes": [
+        {
+          "en": "Khichuri, Egg Curry & Garo Spiced Tea",
+          "bn": "ভুনা খিচুড়ি, ডিম ভুনা ও চা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 150,
+        "max": 340
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["sherpur", "madhutila eco park lake canteen", "মধুটিলা ইকোপার্ক লেক ক্যান্টিন"]
+    }
+  ],
+  "heritages": [
+    {
+      "slug": "sherpur-heritage-1",
+      "districtSlug": "sherpur",
+      "name": {
+        "en": "GI Tulshimala Rice, 1808 Ghaghra Mosque & Garo Foothills",
+        "bn": "জিআই তুলসীমালা চাল, ১৮০৮ ঘাঘড়া মসজিদ ও গারো পাহাড়"
+      },
+      "heritageType": "cultural",
+      "summary": {
+        "en": "Fragrant GI rice farming paired with 1808 Mughal brick artistry and Chhanar Payesh heritage.",
+        "bn": "জিআই তুলসীমালা চাল, ১৮০৮ সালের ঘাঘড়া মসজিদ ও শতবর্ষী ছানার পায়েস।"
+      },
+      "period": {
+        "en": "1808 CE – Present",
+        "bn": "১৮০৮–বর্তমান"
+      },
+      "unescoFlag": false,
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "sherpur",
+        "gi tulshimala rice, 1808 ghaghra mosque & garo foothills",
+        "জিআই তুলসীমালা চাল, ১৮০৮ ঘাঘড়া মসজিদ ও গারো পাহাড়"
+      ]
     }
   ]
 }

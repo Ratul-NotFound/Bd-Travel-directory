@@ -8,21 +8,13 @@
     "division": "rangpur",
     "tier": "preview",
     "tagline": {
-      "en": "Giant century-old Haripur mango tree, Balia Mosque, and crisp winter orchards",
-      "bn": "বালিয়া মসজিদ, শতবর্ষী আমগাছ ও শীতল উত্তরের সবুজ জেলা ঠাকুরগাঁও"
+      "en": "200-year giant Baliadangi Suryapuri mango tree, Jamalpur 1867 mosque, Haripur Rajbari & Tangon banks",
+      "bn": "বালিয়াডাঙ্গীর দুইশো বছরের বৃহৎ সূর্যপুরী আমগাছ, জামালপুর জমিদার মসজিদ ও হরিপুর রাজবাড়ির ঠাকুরগাঁও"
     },
     "knownFor": [
       {
-        "en": "Balia Mosque terracotta domes",
-        "bn": "বালিয়া মসজিদ"
-      },
-      {
-        "en": "Haripur Suryapuri mango tree",
-        "bn": "সূর্যপুরী আমগাছ"
-      },
-      {
-        "en": "Jamidar Bari & Tangon River",
-        "bn": "টাঙ্গন নদী"
+        "en": "Baliadangi Giant Suryapuri Mango Tree, Jamalpur Jamindar Bari Mosque, Haripur Rajbari & Suryapuri Mangoes",
+        "bn": "বালিয়াডাঙ্গীর বিশাল সূর্যপুরী আমগাছ, জামালপুর মসজিদ, হরিপুর রাজবাড়ি ও সূর্যপুরী আম"
       }
     ],
     "distanceFromDhakaKm": 405,
@@ -33,8 +25,8 @@
     "heroMedia": {
       "url": "/images/photos/thakurgaon-hero.webp",
       "alt": {
-        "en": "Editorial vector vista representing Thakurgaon district in rangpur division",
-        "bn": "রংপুর বিভাগের ঠাকুরগাঁও জেলার দৃশ্যপট"
+        "en": "Scenic landmark and cultural heritage of Thakurgaon District",
+        "bn": "ঠাকুরগাঁও জেলার ঐতিহাসিক ও প্রাকৃতিক দৃশ্যপট"
       },
       "credit": "Pritom deb (Wikimedia Commons)",
       "license": "cc-by-sa",
@@ -42,431 +34,1107 @@
       "height": 720,
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%AC%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6.jpg"
     },
-    "bestMonths": [10, 11, 12, 1, 2],
+    "bestMonths": [11, 12, 1, 2, 6, 7],
     "nearbyDistrictSlugs": ["panchagarh", "dinajpur"],
-    "updatedAt": "2026-12-15",
-    "searchAliases": ["thakurgaon", "ঠাকুরগাঁও", "balia mosque"]
+    "updatedAt": "2026-12-27",
+    "searchAliases": ["thakurgaon", "ঠাকুরগাঁও", "balia mosque"],
+    "introStory": {
+      "en": "Flanked by the crisp Tangon and Kulik rivers between Dinajpur and Panchagarh, Thakurgaon delights eco-travelers with Baliadangi's jaw-dropping two-bigha spread 200-year single Suryapuri mango tree, 1867 terracotta Jamalpur Zamindar Mosque, and historic colonial Haripur estate ruins.",
+      "bn": "টাঙ্গন নদীর তীরে দিনাজপুর-পঞ্চগড়ের মধ্যবর্তী জেলা ঠাকুরগাঁও—এখানে রয়েছে ২ বিঘা জায়গাজুড়ে ডালপালা ছড়ানো ২০০ বছরের প্রাচীন সূর্যপুরী আমগাছ, জামালপুর জমিদার মসজিদ ও হরিপুর রাজবাড়ি।"
+    },
+    "climateSummary": {
+      "en": "Cool fresh Dec–Feb mornings; May–Jul lights up Baliadangi markets with sweet GI Suryapuri mangoes.",
+      "bn": "ডিসেম্বর–ফেব্রুয়ারিতে হিমেল শীত; মে–জুলাইয়ে সুমিষ্ট সূর্যপুরী আমের ভরা মৌসুম।"
+    },
+    "upazilas": [
+      {
+        "en": "Thakurgaon Sadar",
+        "bn": "Thakurgaon Sadar"
+      },
+      {
+        "en": "Baliadangi",
+        "bn": "Baliadangi"
+      },
+      {
+        "en": "Haripur",
+        "bn": "Haripur"
+      },
+      {
+        "en": "Ranisankail",
+        "bn": "Ranisankail"
+      },
+      {
+        "en": "Pirganj",
+        "bn": "Pirganj"
+      }
+    ],
+    "localTransportGuide": {
+      "en": "From Chowrasta / Kalibari Stand, CNGs run 40 min northwest to Baliadangi -> 15 min east into Harinmari Suryapuri Mango Tree (BDT 80 total); Jamalpur Shahi Mosque lies 20 min north toward Ruhea Road; Haripur Rajbari lies 1 hr southwest via Ranisankail.",
+      "bn": "চৌরাস্তা থেকে বালিয়াডাঙ্গী হরিণমারী সূর্যপুরী আমগাছ ৪০–৫০ মিনিট (৮০ টাকা); জামালপুর জমিদার মসজিদ রুহিয়া সড়কে ২০ মিনিট ও হরিপুর রাজবাড়ি ১ ঘণ্টা।"
+    },
+    "dailyBudgetBdt": {
+      "budget": {
+        "min": 840,
+        "max": 1200
+      },
+      "mid": {
+        "min": 2080,
+        "max": 3380
+      },
+      "luxury": {
+        "min": 4080,
+        "max": 7680
+      }
+    },
+    "emergencyContacts": {
+      "touristPolice": "01320-164999 / 999",
+      "districtHospital": "Thakurgaon 250 Bed Modern Sadar Hospital (0561-52241)",
+      "fireService": "16163 / 999"
+    },
+    "foreignVisitorInfo": {
+      "permitRequired": false,
+      "atmAndCashNote": {
+        "en": "ATMs operate in Thakurgaon Sadar; carry BDT cash for local rickshaws, boats, and village eateries.",
+        "bn": "ঠাকুরগাঁও সদরে এটিএম সুবিধা রয়েছে; স্থানীয় রিকশা, নৌকা ও বাজারের জন্য নগদ টাকা রাখুন।"
+      },
+      "networkCoverage": {
+        "en": "Reliable 4G mobile coverage across Thakurgaon Sadar and main tourist highways.",
+        "bn": "ঠাকুরগাঁও সদর ও প্রধান সড়কে ভালো ৪জি নেটওয়ার্ক পাওয়া যায়।"
+      },
+      "etiquetteAndSafety": {
+        "en": "Easy midway break along Panchagarh Express railway or Dhaka–Tetulia highway; Harinmari charges just BDT 20 community upkeep fee.",
+        "bn": "ঢাকা–পঞ্চগড় রেল ও সড়কপথে সহজেই ভ্রমণযোগ্য; আমগাছ প্রাঙ্গণে মাত্র ২০ টাকা প্রবেশ ফি।"
+      },
+      "touristPoliceContact": "01320-164999 / 999"
+    },
+    "directoryTags": ["nature", "heritage", "food", "day-trip"]
   },
   "places": [
     {
-      "slug": "baliadangi-suryapuri-mango-tree",
+      "slug": "baliadangi-giant-suryapuri-mango-tree",
       "districtSlug": "thakurgaon",
       "name": {
-        "en": "200-Year Suryapuri Mango Tree & Ranisankail",
-        "bn": "হরিপুরের প্রাচীন সূর্যপুরী আমগাছ ও রাণীশংকৈল"
+        "en": "Baliadangi Giant 200-Yr Suryapuri Mango Tree",
+        "bn": "বালিয়াডাঙ্গীর বিশাল ২০০ বছরের সূর্যপুরী আমগাছ"
       },
       "category": "nature",
       "coordinates": {
-        "lat": 26.0337,
-        "lng": 88.4617
+        "lat": 26.0715,
+        "lng": 88.2485
+      },
+      "upazila": {
+        "en": "Baliadangi (Harinmari)",
+        "bn": "Baliadangi (Harinmari)"
+      },
+      "howToReachFromSadar": {
+        "en": "22 km northwest to Baliadangi Chowrasta -> 5 km east via Horinmari Nayapara.",
+        "bn": "বালিয়াডাঙ্গী চৌরাস্তা থেকে ৫ কিমি পূর্বে হরিণমারী নয়াপাড়া গ্রাম।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 110
       },
       "story": {
-        "en": "Sprawling centuries-old Suryapuri mango tree canopy covering two bighas in Baliadangi alongside ancient Raja Tanknath's palace.",
-        "bn": "বালিয়াডাঙ্গীর দুই বিঘা জমি জুড়ে বিস্তৃত শতবর্ষী সূর্যপুরী আমগাছ ও রাণীশংকৈলের রাজা টংকনাথের জমিদার বাড়ি।"
+        "en": "Botanical wonder spanning 2.5 bighas (~3,400 sq m) from a single gnarled trunk with 19 thick arching limbs that brush the earth like an orchard canopy unto itself.",
+        "bn": "একটি মাত্র গাছের ডালপালা ২.৫ বিঘা জায়গাজুড়ে ছাতার মতো ছড়িয়ে থাকা ২০০ বছরের বিরল সূর্যপুরী আমগাছ।"
+      },
+      "entryFeeBdt": {
+        "min": 20,
+        "max": 20
       },
       "openingHours": {
-        "en": "08:00–17:30",
-        "bn": "সকাল ৮:০০–বিকাল ৫:৩০"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
-      "bestMonths": [10, 11, 12, 1, 2],
+      "bestMonths": [11, 12, 1, 2, 6, 7],
       "unescoFlag": false,
       "media": [
         {
-          "url": "/images/photos/thakurgaon-hero.webp",
+          "url": "/images/photos/khirsapat-mango.webp",
           "alt": {
-            "en": "200-Year Suryapuri Mango Tree & Ranisankail",
-            "bn": "হরিপুরের প্রাচীন সূর্যপুরী আমগাছ ও রাণীশংকৈল"
+            "en": "Baliadangi Giant 200-Yr Suryapuri Mango Tree",
+            "bn": "বালিয়াডাঙ্গীর বিশাল ২০০ বছরের সূর্যপুরী আমগাছ"
           },
-          "credit": "Pritom deb (Wikimedia Commons)",
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%AC%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6.jpg",
-          "width": 1280,
-          "height": 720
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "thakurgaon",
-        "baliadangi suryapuri mango tree",
-        "200-year suryapuri mango tree & ranisankail",
-        "হরিপুরের প্রাচীন সূর্যপুরী আমগাছ ও রাণীশংকৈল"
+        "baliadangi giant suryapuri mango tree",
+        "baliadangi giant 200-yr suryapuri mango tree",
+        "বালিয়াডাঙ্গীর বিশাল ২০০ বছরের সূর্যপুরী আমগাছ"
       ]
     },
     {
-      "slug": "jamalpur-zamindar-mosque-pirganj",
+      "slug": "jamalpur-zamindar-shahi-mosque",
       "districtSlug": "thakurgaon",
       "name": {
-        "en": "Jamalpur Zamindar Bari Mosque & Tangon River",
-        "bn": "জামালপুর জমিদার বাড়ি মসজিদ ও টাঙ্গন নদী"
+        "en": "Jamalpur Zamindar Bari Mosque (1867 CE)",
+        "bn": "জামালপুর জমিদার বাড়ি জামে মসজিদ (১৮৬৭)"
+      },
+      "category": "religious",
+      "coordinates": {
+        "lat": 26.0502,
+        "lng": 88.3685
+      },
+      "upazila": {
+        "en": "Thakurgaon Sadar (Jamalpur)",
+        "bn": "Thakurgaon Sadar (Jamalpur)"
+      },
+      "howToReachFromSadar": {
+        "en": "14 km north along Ruhea Railway/Airport Road (25 min auto/CNG).",
+        "bn": "ঠাকুরগাঁও শহর থেকে রুহিয়া সড়কে ১৪ কিমি উত্তরে অটোতে ২৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 45,
+        "max": 75
+      },
+      "story": {
+        "en": "Exquisite three-domed late-19th-century brick mosque crowned by 28 ornamental minarets overlooking crumbling Jamalpur zamindar gateways.",
+        "bn": "১৮৬৭ সালে নির্মিত ২৮টি ছোট মিনার ও তিন গম্বুজবিশিষ্ট কারুকার্যময় ঐতিহাসিক মসজিদ।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 6, 7],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/bajra-shahi-mosque.webp",
+          "alt": {
+            "en": "Jamalpur Zamindar Bari Mosque (1867 CE)",
+            "bn": "জামালপুর জমিদার বাড়ি জামে মসজিদ (১৮৬৭)"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "thakurgaon",
+        "jamalpur zamindar shahi mosque",
+        "jamalpur zamindar bari mosque (1867 ce)",
+        "জামালপুর জমিদার বাড়ি জামে মসজিদ (১৮৬৭)"
+      ]
+    },
+    {
+      "slug": "haripur-rajbari-palace",
+      "districtSlug": "thakurgaon",
+      "name": {
+        "en": "Haripur Rajbari (1893 Estate Ruins)",
+        "bn": "হরিপুর রাজবাড়ি (১৮৯৩)"
       },
       "category": "heritage",
       "coordinates": {
-        "lat": 26.0477,
-        "lng": 88.4757
+        "lat": 25.8152,
+        "lng": 88.1485
+      },
+      "upazila": {
+        "en": "Haripur",
+        "bn": "Haripur"
+      },
+      "howToReachFromSadar": {
+        "en": "1 hr bus/CNG southwest via Ranisankail past peaceful Tangon plains.",
+        "bn": "রাণীশংকৈল হয়ে দক্ষিণ-পশ্চিমে ১ ঘণ্টায় হরিপুর রাজবাড়ি।"
+      },
+      "recommendedDurationMin": {
+        "min": 50,
+        "max": 85
       },
       "story": {
-        "en": "1867 three-domed ornate mosque with 24 minarets in Pirganj beside the serene Tangon River.",
-        "bn": "পীরগঞ্জের ২৪ মিনারযুক্ত ১৮৬৭ সালের জামালপুর মসজিদ ও শান্ত টাঙ্গন নদীর পাড়।"
+        "en": "Two-story Victorian masonry mansion completed in 1893 by Raghavendra & Jagendra Narayan Ray displaying ornate terracotta medallions near Nagor River.",
+        "bn": "১৮৯৩ সালে নির্মিত রাঘবেন্দ্র ও জগেন্দ্র নারায়ণ রায়ের ভিক্টোরিয়ান নকশার ঐতিহাসিক রাজবাড়ি।"
       },
       "openingHours": {
-        "en": "08:00–17:00",
-        "bn": "সকাল ৮:০০–বিকাল ৫:০০"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
-      "bestMonths": [10, 11, 12, 1, 2],
+      "bestMonths": [11, 12, 1, 2, 6, 7],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/haripur-zamindar-bari.webp",
+          "alt": {
+            "en": "Haripur Rajbari (1893 Estate Ruins)",
+            "bn": "হরিপুর রাজবাড়ি (১৮৯৩)"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "thakurgaon",
+        "haripur rajbari palace",
+        "haripur rajbari (1893 estate ruins)",
+        "হরিপুর রাজবাড়ি (১৮৯৩)"
+      ]
+    },
+    {
+      "slug": "rani-sagar-gorakshanath-and-sapla-beel",
+      "districtSlug": "thakurgaon",
+      "name": {
+        "en": "Rani Dighi, Gorakshanath Mandir & Sapla Beel",
+        "bn": "রাণীশংকৈল গোরক্ষনাথ মন্দির ও শাপলা বিল"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 25.9182,
+        "lng": 88.2485
+      },
+      "upazila": {
+        "en": "Ranisankail / Baliadangi",
+        "bn": "Ranisankail / Baliadangi"
+      },
+      "howToReachFromSadar": {
+        "en": "40 min southwest to Ranisankail Nehaon & Raja Tonkonath Malduar estate.",
+        "bn": "রাণীশংকৈল হয়ে নেহান গোরক্ষনাথ মন্দির ও মালদুয়ার রাজবাড়ি ৪০ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 110
+      },
+      "story": {
+        "en": "9th-century mystic Natha monastery shrine paired with winter pink-lily wetlands around Sapla Beel.",
+        "bn": "নবম শতকের গোরক্ষনাথ মন্দির-কূপ, রাজা টংকনাথ রাজবাড়ি এবং শাপলা বিল।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 6, 7],
       "unescoFlag": false,
       "media": [
         {
           "url": "/images/photos/thakurgaon-hero.webp",
           "alt": {
-            "en": "Jamalpur Zamindar Bari Mosque & Tangon River",
-            "bn": "জামালপুর জমিদার বাড়ি মসজিদ ও টাঙ্গন নদী"
+            "en": "Rani Dighi, Gorakshanath Mandir & Sapla Beel",
+            "bn": "রাণীশংকৈল গোরক্ষনাথ মন্দির ও শাপলা বিল"
           },
-          "credit": "Pritom deb (Wikimedia Commons)",
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%AC%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6.jpg",
-          "width": 1280,
-          "height": 720
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "thakurgaon",
-        "jamalpur zamindar mosque pirganj",
-        "jamalpur zamindar bari mosque & tangon river",
-        "জামালপুর জমিদার বাড়ি মসজিদ ও টাঙ্গন নদী"
+        "rani sagar gorakshanath and sapla beel",
+        "rani dighi, gorakshanath mandir & sapla beel",
+        "রাণীশংকৈল গোরক্ষনাথ মন্দির ও শাপলা বিল"
+      ]
+    },
+    {
+      "slug": "tangon-riverfront-and-fun-city",
+      "districtSlug": "thakurgaon",
+      "name": {
+        "en": "Tangon River Promenade & Eco-Fun City",
+        "bn": "টাঙ্গন নদীতীর ও ফান সিটি উদ্যান"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 26.0322,
+        "lng": 88.4552
+      },
+      "upazila": {
+        "en": "Thakurgaon Sadar",
+        "bn": "Thakurgaon Sadar"
+      },
+      "howToReachFromSadar": {
+        "en": "5 min rickshaw west from Chowrasta across Tangon River Bridge.",
+        "bn": "চৌরাস্তা থেকে পশ্চিমে টাঙ্গন ব্রিজ পাড়ে রিকশায় ৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 45,
+        "max": 80
+      },
+      "story": {
+        "en": "Clean town promenade overlooking gentle Tangon waters beside Pirganj Fun City botanical gardens.",
+        "bn": "শহরের কোল ঘেঁষে বয়ে চলা টাঙ্গন নদীর পাড় ও পীরগঞ্জের ফান সিটি উদ্যান।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 6, 7],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/thakurgaon-hero.webp",
+          "alt": {
+            "en": "Tangon River Promenade & Eco-Fun City",
+            "bn": "টাঙ্গন নদীতীর ও ফান সিটি উদ্যান"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "thakurgaon",
+        "tangon riverfront and fun city",
+        "tangon river promenade & eco-fun city",
+        "টাঙ্গন নদীতীর ও ফান সিটি উদ্যান"
       ]
     }
   ],
   "foods": [
     {
-      "slug": "thakurgaon-suryapuri-mango-kataribhog",
+      "slug": "baliadangi-suryapuri-mango",
       "districtSlug": "thakurgaon",
       "name": {
-        "en": "Suryapuri Mango & Barind Duck Bhuna",
-        "bn": "ঠাকুরগাঁওয়ের সূর্যপুরী আম ও হাঁস ভুনা"
+        "en": "Thakurgaon Famous Suryapuri & Amrapali Mango",
+        "bn": "ঠাকুরগাঁওয়ের বিখ্যাত সূর্যপুরী আম"
       },
       "description": {
-        "en": "Honey-sweet Suryapuri mangoes in summer and spicy country-style duck curry with puffed rice.",
-        "bn": "বালিয়াডাঙ্গীর বিখ্যাত মিষ্টি সূর্যপুরী আম ও শীতের হাঁসের মাংস ভুনা।"
+        "en": "Thin-skinned fragrant green-yellow mango prized across northern Bengal — harvested June–July straight from Harinmari orchards.",
+        "bn": "বালিয়াডাঙ্গীর পাতলা খোসার অত্যন্ত সুস্বাদু ও সুগন্ধি সূর্যপুরী আম (জুন–জুলাই)।"
       },
       "priceRangeBdt": {
-        "min": 150,
-        "max": 350
+        "min": 90,
+        "max": 220
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Thakurgaon Heritage Kitchen",
-            "bn": "ঠাকুরগাঁও ঐতিহ্যবাহী খাবার"
+            "en": "Baliadangi / Station Road Mango Markets",
+            "bn": "বালিয়াডাঙ্গী ও কালীবাজার আমের হাট"
           },
           "area": {
-            "en": "Baliadangi & Thakurgaon Chowrasta",
-            "bn": "বালিয়াডাঙ্গী ও চৌরাস্তা"
+            "en": "Baliadangi / Sadar",
+            "bn": "বালিয়াডাঙ্গী"
           }
         }
       ],
       "media": {
         "url": "/images/photos/khirsapat-mango.webp",
         "alt": {
-          "en": "Suryapuri Mango & Barind Duck Bhuna",
-          "bn": "ঠাকুরগাঁওয়ের সূর্যপুরী আম ও হাঁস ভুনা"
+          "en": "Thakurgaon Famous Suryapuri & Amrapali Mango",
+          "bn": "ঠাকুরগাঁওয়ের বিখ্যাত সূর্যপুরী আম"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "thakurgaon",
-        "thakurgaon suryapuri mango kataribhog",
-        "suryapuri mango & barind duck bhuna",
-        "ঠাকুরগাঁওয়ের সূর্যপুরী আম ও হাঁস ভুনা"
+        "baliadangi suryapuri mango",
+        "thakurgaon famous suryapuri & amrapali mango",
+        "ঠাকুরগাঁওয়ের বিখ্যাত সূর্যপুরী আম"
       ]
     },
     {
-      "slug": "thakurgaon-signature-specialty",
+      "slug": "thakurgaon-sidol-pitha-duck",
       "districtSlug": "thakurgaon",
       "name": {
-        "en": "Shidal Bhorta & Fragrant Polao",
-        "bn": "উত্তরাঞ্চলের সিঁদল ভর্তা ও ভাত"
+        "en": "Northern Sidol Bhorta, Pelka & Winter Duck",
+        "bn": "উত্তরাঞ্চলের ঐতিহ্যবাহী শিদল ভর্তা ও হাঁস ভুনা"
       },
       "description": {
-        "en": "Savory roasted shidal paste tempered with garlic, mustard oil, and green chilies over steaming rice.",
-        "bn": "সরিষার তেল, রসুন ও কাঁচামরিচে মাখানো ঐতিহ্যবাহী সিঁদল ভর্তা ও গরম ভাত।"
+        "en": "Savory slow-braised duck paired with fragrant Kataribhog rice and authentic tangy northern shidol.",
+        "bn": "শীতের সন্ধ্যায় ঝাল হাঁস ভুনা ও ঐতিহ্যবাহী শিদল ভর্তা-ভাত।"
       },
       "priceRangeBdt": {
-        "min": 80,
-        "max": 220
+        "min": 180,
+        "max": 400
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Thakurgaon Central Bazaar & Heritage Hotels",
-            "bn": "ঠাকুরগাঁও কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+            "en": "Chowrasta / Hotel Prime Dining",
+            "bn": "চৌরাস্তা বাঙালি হোটেল"
           },
           "area": {
-            "en": "Thakurgaon Sadar",
-            "bn": "ঠাকুরগাঁও সদর"
+            "en": "Chowrasta",
+            "bn": "চৌরাস্তা"
           }
         }
       ],
       "media": {
-        "url": "/images/photos/shutki-bhorta.webp",
+        "url": "/images/photos/barind-duck-curry.webp",
         "alt": {
-          "en": "Shidal Bhorta & Fragrant Polao",
-          "bn": "উত্তরাঞ্চলের সিঁদল ভর্তা ও ভাত"
+          "en": "Northern Sidol Bhorta, Pelka & Winter Duck",
+          "bn": "উত্তরাঞ্চলের ঐতিহ্যবাহী শিদল ভর্তা ও হাঁস ভুনা"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-26",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "thakurgaon",
-        "shidal bhorta & fragrant polao",
-        "উত্তরাঞ্চলের সিঁদল ভর্তা ও ভাত"
+        "thakurgaon sidol pitha duck",
+        "northern sidol bhorta, pelka & winter duck",
+        "উত্তরাঞ্চলের ঐতিহ্যবাহী শিদল ভর্তা ও হাঁস ভুনা"
+      ]
+    },
+    {
+      "slug": "thakurgaon-chhana-pera-curd",
+      "districtSlug": "thakurgaon",
+      "name": {
+        "en": "Thakurgaon Kachagolla, Doi & Khira",
+        "bn": "ঠাকুরগাঁওয়ের দুধের দই ও ছানা সন্দেশ"
+      },
+      "description": {
+        "en": "Fresh winter cow-milk curd and warm chhena sweets along Bangabandhu Road & Chowrasta.",
+        "bn": "বঙ্গবন্ধু রোড ও চৌরাস্তার খাঁটি দই এবং ছানার মিষ্টি।"
+      },
+      "priceRangeBdt": {
+        "min": 90,
+        "max": 240
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Shikder / Kalibari Sweets",
+            "bn": "কালীবাড়ি মিষ্টান্ন ভাণ্ডার"
+          },
+          "area": {
+            "en": "Kalibari",
+            "bn": "কালীবাড়ি"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/bogurar-doi-gi.webp",
+        "alt": {
+          "en": "Thakurgaon Kachagolla, Doi & Khira",
+          "bn": "ঠাকুরগাঁওয়ের দুধের দই ও ছানা সন্দেশ"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "thakurgaon",
+        "thakurgaon chhana pera curd",
+        "thakurgaon kachagolla, doi & khira",
+        "ঠাকুরগাঁওয়ের দুধের দই ও ছানা সন্দেশ"
       ]
     }
   ],
   "products": [],
   "routes": [
     {
-      "id": "dhaka-thakurgaon-train",
+      "id": "dhaka-thakurgaon-train-1",
       "districtSlug": "thakurgaon",
       "origin": "dhaka",
       "summaryMode": "train",
       "easiestBadge": true,
-      "totalDistanceKm": 405,
+      "totalDistanceKm": 465,
       "totalDurationMin": {
-        "min": 425,
-        "max": 575
+        "min": 520,
+        "max": 598
       },
       "totalFareBdt": {
-        "min": 520,
-        "max": 1550
+        "min": 565,
+        "max": 1800
       },
-      "tips": {
-        "en": "Panchagarh, Ekota, and Drutajan Express stop directly at Thakurgaon Road.",
-        "bn": "পঞ্চগড়, একতা ও দ্রুতযান এক্সপ্রেসে সরাসরি ঠাকুরগাঁও রোড স্টেশনে নামা যায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Shovon Chair (Panchagarh / Ekota / Drutojan Express)",
+            "bn": "শোভন চেয়ার"
+          },
+          "fareBdt": {
+            "min": 565,
+            "max": 565
+          }
+        },
+        {
+          "className": {
+            "en": "Snigdha (AC Chair)",
+            "bn": "স্নিগ্ধা (এসি)"
+          },
+          "fareBdt": {
+            "min": 1085,
+            "max": 1085
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Panchagarh, Ekota & Drutojan Express trains run directly from Dhaka Kamalapur to Thakurgaon Road & Pirganj daily",
+        "bn": "পঞ্চগড়, একতা ও দ্রুতযান এক্সপ্রেস সরাসরি ঠাকুরগাঁও রোড স্টেশনে থামে"
       },
+      "localLastMile": {
+        "en": "Thakurgaon Road Station sits 10 min east of Chowrasta via easy-bike",
+        "bn": "রেলস্টেশন থেকে অটোতে ১০ মিনিটে চৌরাস্তা"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "train",
           "fromHub": {
-            "en": "Kamalapur Railway Station, Dhaka",
-            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+            "en": "Dhaka Kamalapur",
+            "bn": "ঢাকা কমলাপুর"
           },
           "toHub": {
-            "en": "Thakurgaon Sadar",
-            "bn": "ঠাকুরগাঁও সদর"
+            "en": "Thakurgaon Road Station",
+            "bn": "ঠাকুরগাঁও রোড স্টেশন"
           },
-          "operators": [],
+          "operators": ["Panchagarh Express", "Ekota Express", "Drutojan Express"],
           "durationMin": {
-            "min": 425,
-            "max": 575
+            "min": 520,
+            "max": 598
           },
           "fareBdt": {
-            "min": 520,
-            "max": 1550
-          },
-          "note": {
-            "en": "Panchagarh, Ekota, and Drutajan Express stop directly at Thakurgaon Road.",
-            "bn": "পঞ্চগড়, একতা ও দ্রুতযান এক্সপ্রেসে সরাসরি ঠাকুরগাঁও রোড স্টেশনে নামা যায়।"
+            "min": 565,
+            "max": 1800
           }
         }
       ],
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["thakurgaon", "dhaka", "train", "dhaka to thakurgaon"]
     },
     {
-      "id": "dhaka-thakurgaon-bus-alt",
+      "id": "dhaka-thakurgaon-bus-2",
       "districtSlug": "thakurgaon",
       "origin": "dhaka",
       "summaryMode": "bus",
       "easiestBadge": false,
       "totalDistanceKm": 405,
       "totalDurationMin": {
-        "min": 486,
-        "max": 648
+        "min": 510,
+        "max": 587
       },
       "totalFareBdt": {
-        "min": 891,
-        "max": 1701
+        "min": 950,
+        "max": 1950
       },
-      "tips": {
-        "en": "Frequent AC and non-AC coaches depart Gabtoli, Mohakhali, or Sayedabad for Thakurgaon throughout the day.",
-        "bn": "ঢাকার গাবতলী, মহাখালী বা সায়েদাবাদ থেকে সারা দিন ঠাকুরগাঁও-গামী এসি ও নন-এসি বাস পাওয়া যায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Non-AC Coach (Hanif / Nabil / Bablu / Shyamoli)",
+            "bn": "নন-এসি কোচ"
+          },
+          "fareBdt": {
+            "min": 980,
+            "max": 980
+          }
+        },
+        {
+          "className": {
+            "en": "AC Business Sleeper (Nabil / Hanif / Heritage)",
+            "bn": "এসি স্লিপার"
+          },
+          "fareBdt": {
+            "min": 1850,
+            "max": 1850
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Every 30 min 07:00–23:30 from Gabtoli, Kalyanpur & Mohakhali via Dinajpur/Saidpur highway",
+        "bn": "গাবতলী ও কল্যাণপুর থেকে নাবিল, হানিফ ও হেরিটেজ বাস সরাসরি ঠাকুরগাঁও চৌরাস্তা"
       },
+      "localLastMile": {
+        "en": "Chowrasta Stop drops at hotel belt with Baliadangi & Jamalpur autos waiting",
+        "bn": "চৌরাস্তাতেই হোটেল ও বালিয়াডাঙ্গী-জামালপুরের গাড়ি পাওয়া যায়"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "bus",
           "fromHub": {
-            "en": "Gabtoli / Sayedabad / Mohakhali Terminal, Dhaka",
-            "bn": "গাবতলী / সায়েদাবাদ / মহাখালী টার্মিনাল, ঢাকা"
+            "en": "Dhaka (Kalyanpur/Gabtoli)",
+            "bn": "ঢাকা (কল্যাণপুর)"
           },
           "toHub": {
-            "en": "Thakurgaon Bus Stand",
-            "bn": "ঠাকুরগাঁও বাস স্ট্যান্ড"
+            "en": "Thakurgaon (Chowrasta)",
+            "bn": "ঠাকুরগাঁও (চৌরাস্তা)"
           },
-          "operators": [],
+          "operators": ["Nabil Paribahan", "Hanif Enterprise", "Shyamoli NR", "Bablu Enterprise"],
           "durationMin": {
-            "min": 486,
-            "max": 648
+            "min": 510,
+            "max": 587
           },
           "fareBdt": {
-            "min": 891,
-            "max": 1701
-          },
-          "note": {
-            "en": "Direct highway coach option with flexible departure times.",
-            "bn": "সরাসরি মহাসড়ক বাস রুট; সুবিধাজনক সময়ে ছাড়ে।"
+            "min": 950,
+            "max": 1950
           }
         }
       ],
-      "lastVerified": "2026-12-26",
-      "updatedAt": "2026-12-26",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["thakurgaon", "dhaka", "bus", "dhaka to thakurgaon"]
     }
   ],
   "stays": [
     {
-      "id": "stay-thakurgaon-primary",
+      "id": "stay-thakurgaon-1",
       "districtSlug": "thakurgaon",
       "name": {
-        "en": "Hotel Salam International / Parjatan Motel",
-        "bn": "হোটেল সালাম ইন্টারন্যাশনাল, ঠাকুরগাঁও"
+        "en": "Hotel Prime International",
+        "bn": "হোটেল প্রাইম ইন্টারন্যাশনাল"
       },
       "tier": "mid",
       "area": {
-        "en": "Bangabandhu Road, Thakurgaon",
-        "bn": "ঠাকুরগাঁও সদর"
+        "en": "Chowrasta",
+        "bn": "চৌরাস্তা"
       },
+      "address": {
+        "en": "Town Plaza, North Circular Road, Thakurgaon",
+        "bn": "চৌরাস্তা, ঠাকুরগাঁও"
+      },
+      "amenities": ["ac", "wifi", "restaurant", "parking"],
       "priceBandBdt": {
-        "min": 1400,
-        "max": 3800
+        "min": 1800,
+        "max": 4200
       },
       "isSponsored": false,
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["thakurgaon", "hotel salam international / parjatan motel"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["thakurgaon", "hotel prime international", "হোটেল প্রাইম ইন্টারন্যাশনাল"]
+    },
+    {
+      "id": "stay-thakurgaon-2",
+      "districtSlug": "thakurgaon",
+      "name": {
+        "en": "Hotel Salam International & Shahjalal",
+        "bn": "হোটেল সালাম ইন্টারন্যাশনাল"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Bus Terminal / Sadar",
+        "bn": "টার্মিনাল"
+      },
+      "address": {
+        "en": "Panchagarh Highway, Thakurgaon Sadar",
+        "bn": "পঞ্চগড় রোড, ঠাকুরগাঁও"
+      },
+      "amenities": ["ac", "wifi"],
+      "priceBandBdt": {
+        "min": 1400,
+        "max": 3000
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "thakurgaon",
+        "hotel salam international & shahjalal",
+        "হোটেল সালাম ইন্টারন্যাশনাল"
+      ]
+    },
+    {
+      "id": "stay-thakurgaon-3",
+      "districtSlug": "thakurgaon",
+      "name": {
+        "en": "ESDO Lokayan Guest House & Sadar Inns",
+        "bn": "লোকায়ন গেস্ট হাউস ও সদর আবাসিক"
+      },
+      "tier": "budget",
+      "area": {
+        "en": "Akcha / Kalibari",
+        "bn": "কালীবাড়ি"
+      },
+      "address": {
+        "en": "Kalibari Road, Thakurgaon",
+        "bn": "কালীবাড়ি রোড, ঠাকুরগাঁও"
+      },
+      "amenities": ["ac", "wifi"],
+      "priceBandBdt": {
+        "min": 900,
+        "max": 2000
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "thakurgaon",
+        "esdo lokayan guest house & sadar inns",
+        "লোকায়ন গেস্ট হাউস ও সদর আবাসিক"
+      ]
     }
   ],
   "traditions": [
     {
-      "slug": "thakurgaon-living-tradition",
+      "slug": "thakurgaon-tradition-1",
       "districtSlug": "thakurgaon",
       "name": {
-        "en": "Tebhaga Peasant Heritage & Dhamer Gaan",
-        "bn": "তেভাগা আন্দোলনের ইতিহাস ও ধামের গান"
+        "en": "Lokayan Living Life Museum & Bhawaiya Heritage",
+        "bn": "লোকায়ন জীবনবৈচিত্র্য জাদুঘর ও ভাওয়াইয়া ঐতিহ্য"
       },
       "description": {
-        "en": "Remembered for the historic 1946 Tebhaga sharecroppers' movement and traditional harvest folk drama.",
-        "bn": "১৯৪৬ সালের ঐতিহাসিক তেভাগা আন্দোলন এবং গ্রামের ধামের গানের ঐতিহ্য।"
+        "en": "Akcha's rural museum preserves northern Bengal rice tools, wedding palanquins, grass mats, and folk instruments.",
+        "bn": "আকচায় অবস্থিত উত্তরের গ্রামীণ ঐতিহ্য, ধান-কৃষি সরঞ্জাম ও লোকসংগীতের জাদুঘর।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "thakurgaon",
-        "tebhaga peasant heritage & dhamer gaan",
-        "তেভাগা আন্দোলনের ইতিহাস ও ধামের গান"
+        "lokayan living life museum & bhawaiya heritage",
+        "লোকায়ন জীবনবৈচিত্র্য জাদুঘর ও ভাওয়াইয়া ঐতিহ্য"
+      ]
+    },
+    {
+      "slug": "thakurgaon-tradition-2",
+      "districtSlug": "thakurgaon",
+      "name": {
+        "en": "Dhamergaan & Rural Haor Folk Theatre",
+        "bn": "উত্তরের ধামের গান ও গ্রামীণ মেলা"
+      },
+      "description": {
+        "en": "Unique winter satirical musical plays ('Dhamer Gaan') staged across Kali-Puja village courtyards every November.",
+        "bn": "শরৎ-শীতে ঠাকুরগাঁও-দিনাজপুরের গ্রামগঞ্জে অনুষ্ঠিত ঐতিহ্যবাহী 'ধামের গান' উৎসব।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "thakurgaon",
+        "dhamergaan & rural haor folk theatre",
+        "উত্তরের ধামের গান ও গ্রামীণ মেলা"
       ]
     }
   ],
   "stories": [
     {
-      "slug": "thakurgaon-short-history",
+      "slug": "thakurgaon-story-1",
       "districtSlug": "thakurgaon",
       "title": {
-        "en": "Tebhaga Heartland & Ancient Nekmard Fair",
-        "bn": "তেভাগা আন্দোলনের ভূমি ও নেকমরদ মেলা"
+        "en": "One Tree Spreading Across Two and a Half Bighas",
+        "bn": "একটি গাছ যেন নিজেই একটি বাগান: সূর্যপুরী আমগাছ"
       },
       "summary": {
-        "en": "Where sharecroppers shaped Bengal history and fairs last a week.",
-        "bn": "ঐতিহাসিক তেভাগা আন্দোলন ও শতবর্ষী নেকমরদ মেলার ইতিহাস।"
+        "en": "Its 19 thick low-dipping boughs shade nearly 3,500 square meters from one 200-year trunk.",
+        "bn": "একটি মূল কাণ্ড থেকে ১৯টি মোটা ডাল মাটি ছুঁয়ে তৈরি করেছে আড়াই বিঘার বিশাল ছায়া।"
       },
       "body": {
-        "en": "Ranisankail and Baliadangi played a central role in Bengal's 1946–47 Tebhaga peasant uprising, while Nekmard hosts one of northern Bangladesh's oldest winter fairs.",
-        "bn": "১৯৪৬ সালের তেভাগা আন্দোলনে ঠাকুরগাঁওয়ের কৃষকদের ভূমিকা এবং ঐতিহ্যবাহী নেকমরদ মেলা এ জেলার ইতিহাসে অম্লান।"
+        "en": "Every summer this living Harinmari matriarch still bears thousands of golden Suryapuri mangoes drawing botanists and families nationwide.",
+        "bn": "প্রতি গ্রীষ্মে আজও এই ২০০ বছরের প্রাচীন গাছে হাজার হাজার মিষ্টি সূর্যপুরী আম ধরে।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "thakurgaon",
-        "thakurgaon history",
-        "tebhaga heartland & ancient nekmard fair",
-        "তেভাগা আন্দোলনের ভূমি ও নেকমরদ মেলা"
+        "history",
+        "one tree spreading across two and a half bighas",
+        "একটি গাছ যেন নিজেই একটি বাগান: সূর্যপুরী আমগাছ"
+      ]
+    },
+    {
+      "slug": "thakurgaon-story-2",
+      "districtSlug": "thakurgaon",
+      "title": {
+        "en": "28 Ornamental Minarets Above Rural Jamalpur",
+        "bn": "জামালপুর জমিদার মসজিদের ২৮ মিনারের গল্প"
+      },
+      "summary": {
+        "en": "An 1867 jewel standing proudly along quiet Ruhea plains.",
+        "bn": "১৮৬৭ সালে জমিদার রোশন আলী খাঁ নির্মিত শৈল্পিক কারুকাজময় মসজিদ।"
+      },
+      "body": {
+        "en": "With three central domes bordered neatly by 28 smaller decorative finials, Jamalpur Shahi Mosque anchors Thakurgaon architectural heritage.",
+        "bn": "ছোট-বড় ২৮টি মিনার ও ফুলের নকশা মসজিদটিকে অনন্য সৌন্দর্য দিয়েছে।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "thakurgaon",
+        "history",
+        "28 ornamental minarets above rural jamalpur",
+        "জামালপুর জমিদার মসজিদের ২৮ মিনারের গল্প"
       ]
     }
   ],
   "events": [
     {
-      "slug": "thakurgaon-annual-festival",
+      "slug": "thakurgaon-event-1",
       "districtSlug": "thakurgaon",
       "name": {
-        "en": "Thakurgaon Baishakhi & Winter Folk Fair",
-        "bn": "ঠাকুরগাঁও বৈশাখী ও শীতকালীন লোকমেলা"
+        "en": "Harinmari Mango Harvest & Nekmorod Urs Fair",
+        "bn": "হরিণমারী আম মৌসুম ও নেকমরদ ওরস মেলা"
       },
       "description": {
-        "en": "Seasonal cultural fair in Thakurgaon featuring local artisans, pitha stalls, folk music, and riverside gatherings.",
-        "bn": "ঠাকুরগাঁও জেলার ঐতিহ্যবাহী হস্তশিল্প, পিঠা উৎসব ও লোকসংগীতের বার্ষিক মেলা।"
+        "en": "Summer Suryapuri mango carnival alongside ancient autumn/spring Nekmorod cultural fairs.",
+        "bn": "গ্রীষ্মে সূর্যপুরী আম উৎসব এবং রাণীশংকৈলের ঐতিহ্যবাহী নেকমরদ মেলা।"
       },
-      "months": [4, 11, 12],
-      "banglaCalendarNote": {
-        "en": "1st Boishakh & Agrahayan",
-        "bn": "১লা বৈশাখ ও অগ্রহায়ণ"
-      },
+      "months": [6, 7],
       "location": {
-        "en": "Thakurgaon Sadar Town",
-        "bn": "ঠাকুরগাঁও সদর"
+        "en": "Baliadangi & Ranisankail",
+        "bn": "বালিয়াডাঙ্গী ও রাণীশংকৈল"
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["thakurgaon", "festival", "mela", "thakurgaon"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "thakurgaon",
+        "festival",
+        "harinmari mango harvest & nekmorod urs fair",
+        "হরিণমারী আম মৌসুম ও নেকমরদ ওরস মেলা"
+      ]
     }
   ],
   "itineraries": [
     {
-      "slug": "thakurgaon-weekend-itinerary",
+      "slug": "thakurgaon-itinerary-1",
       "districtSlug": "thakurgaon",
       "title": {
-        "en": "2-Day Thakurgaon Explorer Plan",
-        "bn": "ঠাকুরগাঁও ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+        "en": "200-Yr Suryapuri Mango Tree, Jamalpur Mosque & Haripur Rajbari",
+        "bn": "সূর্যপুরী আমগাছ, জামালপুর মসজিদ ও হরিপুর রাজবাড়ি ভ্রমণ"
       },
-      "durationDays": 2,
+      "durationDays": 1,
       "summary": {
-        "en": "A balanced two-day route from Dhaka covering 200-Year Suryapuri Mango Tree & Ranisankail, signature local dishes, and cultural landmarks.",
-        "bn": "ঢাকা থেকে যাতায়াতসহ হরিপুরের প্রাচীন সূর্যপুরী আমগাছ ও রাণীশংকৈল, স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+        "en": "Full-day circuit covering Jamalpur 1867 Mosque -> Baliadangi Giant Mango Tree -> Haripur & Ranisankail.",
+        "bn": "সকালে জামালপুর মসজিদ ও বালিয়াডাঙ্গীর সূর্যপুরী আমগাছ -> বিকালে হরিপুর রাজবাড়ি ও রাণীশংকৈল।"
       },
       "days": [
         {
           "dayNumber": 1,
           "title": {
-            "en": "Arrival & 200-Year Suryapuri Mango Tree & Ranisankail",
-            "bn": "আগমন ও হরিপুরের প্রাচীন সূর্যপুরী আমগাছ ও রাণীশংকৈল"
+            "en": "Jamalpur Mosque to Giant Mango & Haripur",
+            "bn": "জামালপুর থেকে সূর্যপুরী আমগাছ ও হরিপুর"
           },
-          "placeSlugs": ["baliadangi-suryapuri-mango-tree"],
+          "placeSlugs": [
+            "jamalpur-zamindar-shahi-mosque",
+            "baliadangi-giant-suryapuri-mango-tree",
+            "haripur-rajbari-palace",
+            "tangon-riverfront-and-fun-city"
+          ],
           "summary": {
-            "en": "Arrive from Dhaka, check into your local stay, explore 200-Year Suryapuri Mango Tree & Ranisankail, and enjoy Suryapuri Mango & Barind Duck Bhuna for dinner.",
-            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে হরিপুরের প্রাচীন সূর্যপুরী আমগাছ ও রাণীশংকৈল ঘুরে দেখুন এবং রাতে ঠাকুরগাঁওয়ের সূর্যপুরী আম ও হাঁস ভুনা উপভোগ করুন।"
-          }
-        },
-        {
-          "dayNumber": 2,
-          "title": {
-            "en": "Jamalpur Zamindar Bari Mosque & Tangon River & Return to Dhaka",
-            "bn": "জামালপুর জমিদার বাড়ি মসজিদ ও টাঙ্গন নদী ও ঢাকায় ফেরা"
-          },
-          "placeSlugs": ["jamalpur-zamindar-mosque-pirganj"],
-          "summary": {
-            "en": "Morning visit to Jamalpur Zamindar Bari Mosque & Tangon River, pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
-            "bn": "সকালে জামালপুর জমিদার বাড়ি মসজিদ ও টাঙ্গন নদী ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+            "en": "Jamalpur Mosque to Giant Mango & Haripur",
+            "bn": "জামালপুর থেকে সূর্যপুরী আমগাছ ও হরিপুর"
           }
         }
       ],
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["thakurgaon", "itinerary", "2 day plan", "thakurgaon"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "thakurgaon",
+        "itinerary",
+        "200-yr suryapuri mango tree, jamalpur mosque & haripur rajbari",
+        "সূর্যপুরী আমগাছ, জামালপুর মসজিদ ও হরিপুর রাজবাড়ি ভ্রমণ"
+      ]
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest-thakurgaon-1",
+      "districtSlug": "thakurgaon",
+      "name": {
+        "en": "Hotel Prime International Dine",
+        "bn": "হোটেল প্রাইম ইন্টারন্যাশনাল রেস্তোরাঁ"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Chowrasta / Town Plaza",
+        "bn": "চৌরাস্তা"
+      },
+      "address": {
+        "en": "North Circular Road, Chowrasta, Thakurgaon",
+        "bn": "উত্তর সার্কুলার রোড, ঠাকুরগাঁও"
+      },
+      "signatureDishes": [
+        {
+          "en": "Katari Polao, Duck Curry & Bangla Thali",
+          "bn": "কাটারি পোলাও, হাঁস ভুনা ও বাংলা থালি"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 220,
+        "max": 520
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "thakurgaon",
+        "hotel prime international dine",
+        "হোটেল প্রাইম ইন্টারন্যাশনাল রেস্তোরাঁ"
+      ]
+    },
+    {
+      "id": "rest-thakurgaon-2",
+      "districtSlug": "thakurgaon",
+      "name": {
+        "en": "North Bengal Food & Karatoa Kitchen",
+        "bn": "করতোয়া ও নর্থ বেঙ্গল রেস্তোরাঁ"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Kalibari / College Mor",
+        "bn": "কালীবাড়ি"
+      },
+      "address": {
+        "en": "Bangabandhu Sarak, Thakurgaon Sadar",
+        "bn": "বঙ্গবন্ধু সড়ক, ঠাকুরগাঁও"
+      },
+      "signatureDishes": [
+        {
+          "en": "Kacchi, Deshi Murgi & Local Fish",
+          "bn": "কাচ্চি ও দেশি মুরগি"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 200,
+        "max": 460
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "thakurgaon",
+        "north bengal food & karatoa kitchen",
+        "করতোয়া ও নর্থ বেঙ্গল রেস্তোরাঁ"
+      ]
+    },
+    {
+      "id": "rest-thakurgaon-3",
+      "districtSlug": "thakurgaon",
+      "name": {
+        "en": "ESDO Lokayan & Eco Café",
+        "bn": "ইএসডিও ইকো ক্যাফে ও লোকায়ন"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Akcha / Gobindapur",
+        "bn": "আকচা"
+      },
+      "address": {
+        "en": "Ruhea–Akcha Road, Thakurgaon",
+        "bn": "আকচা রোড, ঠাকুরগাঁও"
+      },
+      "signatureDishes": [
+        {
+          "en": "Organic Pelka, Sidol & Village Platter",
+          "bn": "পেল্কা, শিদল ভর্তা ও গ্রামীণ খাবার"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 200,
+        "max": 450
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["thakurgaon", "esdo lokayan & eco café", "ইএসডিও ইকো ক্যাফে ও লোকায়ন"]
+    },
+    {
+      "id": "rest-thakurgaon-4",
+      "districtSlug": "thakurgaon",
+      "name": {
+        "en": "Kalibari / Adarsha Mistanna",
+        "bn": "কালীবাড়ি আদর্শ মিষ্টান্ন ভাণ্ডার"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "Kalibari Bazar",
+        "bn": "কালীবাড়ি"
+      },
+      "address": {
+        "en": "Kalibari Main Rd, Thakurgaon",
+        "bn": "কালীবাড়ি, ঠাকুরগাঁও"
+      },
+      "signatureDishes": [
+        {
+          "en": "Shahi Doi, Pera & Rosomalai",
+          "bn": "দই, পেড়া ও রসমালাই"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 90,
+        "max": 240
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["thakurgaon", "kalibari / adarsha mistanna", "কালীবাড়ি আদর্শ মিষ্টান্ন ভাণ্ডার"]
+    },
+    {
+      "id": "rest-thakurgaon-5",
+      "districtSlug": "thakurgaon",
+      "name": {
+        "en": "Baliadangi Mango Bazaar Hotel",
+        "bn": "বালিয়াডাঙ্গী বাজার হোটেল"
+      },
+      "type": "local-bazaar",
+      "area": {
+        "en": "Baliadangi",
+        "bn": "বালিয়াডাঙ্গী"
+      },
+      "address": {
+        "en": "Baliadangi Chowrasta, Thakurgaon",
+        "bn": "বালিয়াডাঙ্গী চৌরাস্তা"
+      },
+      "signatureDishes": [
+        {
+          "en": "Hot Bhuna Khichuri & Mango Shake (seasonal)",
+          "bn": "ভুনা খিচুড়ি ও আমের রস"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 140,
+        "max": 320
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["thakurgaon", "baliadangi mango bazaar hotel", "বালিয়াডাঙ্গী বাজার হোটেল"]
+    }
+  ],
+  "heritages": [
+    {
+      "slug": "thakurgaon-heritage-1",
+      "districtSlug": "thakurgaon",
+      "name": {
+        "en": "Jamalpur Mosque, Haripur Rajbari & 200-Yr Mango Tree",
+        "bn": "জামালপুর মসজিদ, হরিপুর রাজবাড়ি ও সূর্যপুরী আমগাছ"
+      },
+      "heritageType": "architectural",
+      "summary": {
+        "en": "19th-century brick mosques and estates paired with Bangladesh's grandest living heirloom mango tree.",
+        "bn": "১৮৬৭ সালের মসজিদ, হরিপুর রাজবাড়ি ও ২০০ বছরের সূর্যপুরী আমগাছ।"
+      },
+      "period": {
+        "en": "19th century CE",
+        "bn": "১৯শ শতক"
+      },
+      "unescoFlag": false,
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "thakurgaon",
+        "jamalpur mosque, haripur rajbari & 200-yr mango tree",
+        "জামালপুর মসজিদ, হরিপুর রাজবাড়ি ও সূর্যপুরী আমগাছ"
+      ]
     }
   ]
 }

@@ -8,21 +8,13 @@
     "division": "mymensingh",
     "tier": "preview",
     "tagline": {
-      "en": "Turquoise Bijoypur ceramic hills of Birisiri, Someshwari River, and Garo culture",
-      "bn": "বিরিশিরি বিজয়পুরের চীনামাটির পাহাড়, সোমেশ্বরী নদী ও গারো সংস্কৃতির জেলা"
+      "en": "Turquoise Birisiri white-clay lakes, Susang Someshwari River, Ranikhong church & GI Balish Misti",
+      "bn": "বিরিশিরির নীল জলের চীনামাটির পাহাড়, সোমেশ্বরী নদী, রানীখং গির্জা ও জিআই বালিশ মিষ্টির নেত্রকোণা"
     },
     "knownFor": [
       {
-        "en": "Birisiri Bijoypur white clay hills",
-        "bn": "বিরিশিরি বিজয়পুর চীনামাটির পাহাড়"
-      },
-      {
-        "en": "Someshwari River banks",
-        "bn": "সোমেশ্বরী নদী"
-      },
-      {
-        "en": "Susang Durgapur heritage",
-        "bn": "সুসং দুর্গাপুর"
+        "en": "Birisiri China-Clay Blue Lake (Bijoypur), Someshwari River, Ranikhong Mission & GI Balish Misti",
+        "bn": "বিরিশিরি-বিজয়পুর চীনামাটির পাহাড় ও নীলপানি, সোমেশ্বরী নদী, রানীখং গির্জা ও বালিশ মিষ্টি"
       }
     ],
     "distanceFromDhakaKm": 160,
@@ -33,8 +25,8 @@
     "heroMedia": {
       "url": "/images/photos/netrokona-hero.webp",
       "alt": {
-        "en": "Editorial vector vista representing Netrokona district in mymensingh division",
-        "bn": "ময়মনসিংহ বিভাগের নেত্রকোনা জেলার দৃশ্যপট"
+        "en": "Scenic landmark and cultural heritage of Netrokona District",
+        "bn": "নেত্রকোনা জেলার ঐতিহাসিক ও প্রাকৃতিক দৃশ্যপট"
       },
       "credit": "Shubha Sarker (Wikimedia Commons)",
       "license": "cc-by-sa",
@@ -42,431 +34,1135 @@
       "height": 720,
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beautiful_Durgapur.jpg"
     },
-    "bestMonths": [10, 11, 12, 1, 2],
+    "bestMonths": [10, 11, 12, 1, 2, 3],
     "nearbyDistrictSlugs": ["mymensingh", "sunamganj", "kishoreganj"],
-    "updatedAt": "2026-12-15",
-    "searchAliases": ["netrokona", "নেত্রকোনা", "birisiri", "durgapur", "someshwari"]
+    "updatedAt": "2026-12-27",
+    "searchAliases": ["netrokona", "নেত্রকোনা", "birisiri", "durgapur", "someshwari"],
+    "introStory": {
+      "en": "Bordering Meghalaya's Garo Hills with crystalline rivers on one flank and deep wetlands on the other, Netrokona astounds travelers with Birisiri's cobalt-blue china-clay pit lakes, white sandy Someshwari banks, Ranikhong hilltop Catholic church, Garo-Hajong crafts, and giant Netrokona Balish Misti.",
+      "bn": "গারো পাহাড় ও হাওরবেষ্টিত নেত্রকোণা—দুর্গাপুর-বিরিশিরির নীল পানির চীনামাটির পাহাড়, স্বচ্ছ সোমেশ্বরী নদী, রানীখং পাহাড়ি গির্জা, টংক আন্দোলনের স্মৃতি এবং কিংবদন্তি বিশাল 'বালিশ মিষ্টি'-র জন্মস্থান।"
+    },
+    "climateSummary": {
+      "en": "Oct–Mar transforms Someshwari currents & Bijoypur blue lagoons emerald-turquoise under clear Garo hill skies.",
+      "bn": "অক্টোবর–মার্চ সোমেশ্বরী নদী ও বিজয়পুর চীনামাটির হ্রদের পানি থাকে সবচেয়ে স্বচ্ছ ও নীল।"
+    },
+    "upazilas": [
+      {
+        "en": "Netrokona Sadar",
+        "bn": "Netrokona Sadar"
+      },
+      {
+        "en": "Durgapur (Birisiri/Bijoypur)",
+        "bn": "Durgapur (Birisiri/Bijoypur)"
+      },
+      {
+        "en": "Kalmakanda (Panchgaon/Lenggura)",
+        "bn": "Kalmakanda (Panchgaon/Lenggura)"
+      },
+      {
+        "en": "Mohanganj (Haor)",
+        "bn": "Mohanganj (Haor)"
+      },
+      {
+        "en": "Barhatta",
+        "bn": "Barhatta"
+      },
+      {
+        "en": "Kendua",
+        "bn": "Kendua"
+      },
+      {
+        "en": "Madan",
+        "bn": "Madan"
+      },
+      {
+        "en": "Purbadhala",
+        "bn": "Purbadhala"
+      }
+    ],
+    "localTransportGuide": {
+      "en": "From Shyamganj or Jaria Jhanjail Bus/Train Stop, hire CNG/bus 45 min north straight to Susang Durgapur. Cross Someshwari by bamboo/engine ferry or bridge -> hire a local easy-bike or motorbike guide for BDT 600–900 touring Bijoypur China Clay Lake, Ranikhong Mission & Garo Border.",
+      "bn": "শ্যামগঞ্জ বা জাড়িয়া থেকে দুর্গাপুর গিয়ে সোমেশ্বরী পার হয়ে অটো বা মোটরবাইকে (৬০০–৯০০ টাকা) বিজয়পুর চীনামাটির পাহাড়, নীল লেক ও রানীখং গির্জা ঘোরা যায়।"
+    },
+    "dailyBudgetBdt": {
+      "budget": {
+        "min": 1050,
+        "max": 1500
+      },
+      "mid": {
+        "min": 2720,
+        "max": 4420
+      },
+      "luxury": {
+        "min": 5525,
+        "max": 10400
+      }
+    },
+    "emergencyContacts": {
+      "touristPolice": "01320-158999 / 999",
+      "districtHospital": "Netrokona Adhunik Sadar Hospital (0951-61401)",
+      "fireService": "16163 / 999"
+    },
+    "foreignVisitorInfo": {
+      "permitRequired": false,
+      "atmAndCashNote": {
+        "en": "ATMs operate in Netrokona Sadar; carry BDT cash for local rickshaws, boats, and village eateries.",
+        "bn": "নেত্রকোনা সদরে এটিএম সুবিধা রয়েছে; স্থানীয় রিকশা, নৌকা ও বাজারের জন্য নগদ টাকা রাখুন।"
+      },
+      "networkCoverage": {
+        "en": "Reliable 4G mobile coverage across Netrokona Sadar and main tourist highways.",
+        "bn": "নেত্রকোনা সদর ও প্রধান সড়কে ভালো ৪জি নেটওয়ার্ক পাওয়া যায়।"
+      },
+      "etiquetteAndSafety": {
+        "en": "Zero Hill Tracts permits required; Birisiri Tribal Cultural Academy & YWCA/YMCA guest houses offer reliable hospitality right beside Someshwari.",
+        "bn": "বিরিশিরি ভ্রমণে বিশেষ কোনো পারমিট লাগে না; ওয়াইএমসিএ এবং ক্ষুদ্র নৃগোষ্ঠী কালচারাল একাডেমিতে থাকা নিরাপদ।"
+      },
+      "touristPoliceContact": "01320-158999 / 999"
+    },
+    "directoryTags": ["hill", "nature", "haor", "heritage", "food"]
   },
   "places": [
     {
-      "slug": "birisiri-china-clay-hills",
+      "slug": "birisiri-bijoypur-china-clay-lake",
       "districtSlug": "netrokona",
       "name": {
-        "en": "Birisiri China Clay Hills & Someshwari River",
-        "bn": "বিরিশিরি চিনামাটির পাহাড় ও সোমেশ্বরী নদী"
+        "en": "Bijoypur White China-Clay Hills & Turquoise Lake",
+        "bn": "বিজয়পুর চীনামাটির পাহাড় ও নীল পানির লেক"
       },
       "category": "hill",
       "coordinates": {
-        "lat": 24.871,
-        "lng": 90.7279
+        "lat": 25.1585,
+        "lng": 90.6192
+      },
+      "upazila": {
+        "en": "Durgapur (Birisiri)",
+        "bn": "Durgapur (Birisiri)"
+      },
+      "howToReachFromSadar": {
+        "en": "1 hr 15 min north via Jaria–Durgapur -> cross Someshwari -> 20 min bike/auto northwest into Bijoypur cliffs.",
+        "bn": "দুর্গাপুর থেকে সোমেশ্বরী পেরিয়ে অটো বা বাইকে ২০ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 120,
+        "max": 180
       },
       "story": {
-        "en": "Turquoise quarry lakes framed by pink-and-white kaolin clay hills and the crystal sandbars of the Someshwari River in Durgapur.",
-        "bn": "দুর্গাপুরের বিরিশিরিতে সাদা-গোলাপি চিনামাটির পাহাড়, নীল জলের লেক ও স্বচ্ছ সোমেশ্বরী নদী।"
+        "en": "Dazzling chalk-white & pink kaolin ceramic clay cliffs cradling striking emerald-cobalt rainwater craters right along the Garo border.",
+        "bn": "সাদা ও গোলাপি চীনামাটির টিলার মাঝে জমে থাকা অপূর্ব নীল-সবুজ পানির হ্রদ—বাংলাদেশের অন্যতম সেরা প্রাকৃতিক বিস্ময়।"
       },
       "openingHours": {
-        "en": "07:00–17:00",
-        "bn": "সকাল ৭:০০–বিকাল ৫:০০"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
-      "bestMonths": [10, 11, 12, 1, 2],
+      "bestMonths": [10, 11, 12, 1, 2, 3],
       "unescoFlag": false,
       "media": [
         {
           "url": "/images/photos/netrokona-hero.webp",
           "alt": {
-            "en": "Birisiri China Clay Hills & Someshwari River",
-            "bn": "বিরিশিরি চিনামাটির পাহাড় ও সোমেশ্বরী নদী"
+            "en": "Bijoypur White China-Clay Hills & Turquoise Lake",
+            "bn": "বিজয়পুর চীনামাটির পাহাড় ও নীল পানির লেক"
           },
-          "credit": "Shubha Sarker (Wikimedia Commons)",
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beautiful_Durgapur.jpg",
-          "width": 1280,
-          "height": 720
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "netrokona",
-        "birisiri china clay hills",
-        "birisiri china clay hills & someshwari river",
-        "বিরিশিরি চিনামাটির পাহাড় ও সোমেশ্বরী নদী"
+        "birisiri bijoypur china clay lake",
+        "bijoypur white china-clay hills & turquoise lake",
+        "বিজয়পুর চীনামাটির পাহাড় ও নীল পানির লেক"
       ]
     },
     {
-      "slug": "ranikhong-mission-susang-durgapur",
+      "slug": "someshwari-river-durgapur",
       "districtSlug": "netrokona",
       "name": {
-        "en": "Ranikhong Church & Susang Durgapur Rajbari",
-        "bn": "রানীখং মিশন ও সুসং দুর্গাপুর রাজবাড়ি"
+        "en": "Someshwari Crystal River & Komola Rani Dighi",
+        "bn": "সোমেশ্বরী নদী ও কমলা রানীর দীঘি"
       },
-      "category": "heritage",
+      "category": "nature",
       "coordinates": {
-        "lat": 24.885,
-        "lng": 90.7419
+        "lat": 25.1252,
+        "lng": 90.6652
+      },
+      "upazila": {
+        "en": "Durgapur (Susang)",
+        "bn": "Durgapur (Susang)"
+      },
+      "howToReachFromSadar": {
+        "en": "Flows directly beside Birisiri / Susang Durgapur Bazar separating town from Bijoypur hills.",
+        "bn": "দুর্গাপুর ও বিরিশিরির বুক চিরে বয়ে চলেছে পাহাড়ি স্বচ্ছ সোমেশ্বরী নদী।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 120
       },
       "story": {
-        "en": "1912 hillside church overlooking the Meghalaya border alongside the historic Susang Zamindar estate.",
-        "bn": "সোমেশ্বরী তীরের উঁচু টিলায় ১৯১২ সালের রানীখং গির্জা ও সুসং রাজবাড়ি।"
+        "en": "Meghalaya-born sand-and-pebble mountain stream glowing clear green in winter beside traditional boat ferries & ancient Susang folklore.",
+        "bn": "মেঘালয়ের গারো পাহাড় থেকে নেমে আসা স্বচ্ছ শীতল জলের সোমেশ্বরী নদী ও সাগরদীঘি লোকগাথা।"
       },
       "openingHours": {
-        "en": "08:00–17:00",
-        "bn": "সকাল ৮:০০–বিকাল ৫:০০"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
-      "bestMonths": [10, 11, 12, 1, 2],
+      "bestMonths": [10, 11, 12, 1, 2, 3],
       "unescoFlag": false,
       "media": [
         {
-          "url": "/images/photos/netrokona-hero.webp",
+          "url": "/images/photos/jaflong.webp",
           "alt": {
-            "en": "Ranikhong Church & Susang Durgapur Rajbari",
-            "bn": "রানীখং মিশন ও সুসং দুর্গাপুর রাজবাড়ি"
+            "en": "Someshwari Crystal River & Komola Rani Dighi",
+            "bn": "সোমেশ্বরী নদী ও কমলা রানীর দীঘি"
           },
-          "credit": "Shubha Sarker (Wikimedia Commons)",
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beautiful_Durgapur.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "netrokona",
+        "someshwari river durgapur",
+        "someshwari crystal river & komola rani dighi",
+        "সোমেশ্বরী নদী ও কমলা রানীর দীঘি"
+      ]
+    },
+    {
+      "slug": "ranikhong-mission-hilltop-church",
+      "districtSlug": "netrokona",
+      "name": {
+        "en": "Ranikhong Catholic Church & Garo Hilltop View",
+        "bn": "রানীখং সাধু যোসেফ গির্জা ও পাহাড়চূড়া"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 25.1542,
+        "lng": 90.6782
+      },
+      "upazila": {
+        "en": "Durgapur (Ranikhong)",
+        "bn": "Durgapur (Ranikhong)"
+      },
+      "howToReachFromSadar": {
+        "en": "15 min northeast of Bijoypur along Someshwari eastern embankment track by motorbike/auto.",
+        "bn": "বিজয়পুর থেকে পূর্বে সোমেশ্বরীর পাড় ঘেঁষে ১৫ মিনিটের বাইক পথ।"
+      },
+      "recommendedDurationMin": {
+        "min": 45,
+        "max": 75
+      },
+      "story": {
+        "en": "Founded atop a steep green riverside bluff in 1910–1912, offering quiet bird's-eye panoramas over meandering Someshwari loops and blue Meghalaya mountains.",
+        "bn": "১৯১০–১২ সালে সোমেশ্বরীর উঁচু টিলায় নির্মিত গির্জা; এখান থেকে নদী ও মেঘালয়ের পাহাড়ের অপরূপ দৃশ্য দেখা যায়।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/oxford-church-barishal.webp",
+          "alt": {
+            "en": "Ranikhong Catholic Church & Garo Hilltop View",
+            "bn": "রানীখং সাধু যোসেফ গির্জা ও পাহাড়চূড়া"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "netrokona",
+        "ranikhong mission hilltop church",
+        "ranikhong catholic church & garo hilltop view",
+        "রানীখং সাধু যোসেফ গির্জা ও পাহাড়চূড়া"
+      ]
+    },
+    {
+      "slug": "birisiri-tribal-cultural-academy-tanka",
+      "districtSlug": "netrokona",
+      "name": {
+        "en": "Birisiri Cultural Academy & Tanka Smriti Stambha",
+        "bn": "বিরিশিরি ক্ষুদ্র নৃগোষ্ঠী কালচারাল একাডেমি ও টংক স্মৃতিস্তম্ভ"
+      },
+      "category": "museum",
+      "coordinates": {
+        "lat": 25.1145,
+        "lng": 90.6585
+      },
+      "upazila": {
+        "en": "Durgapur (Birisiri)",
+        "bn": "Durgapur (Birisiri)"
+      },
+      "howToReachFromSadar": {
+        "en": "Walking distance inside Birisiri center; Tanka Memorial sits 5 min away at Kulagora crossing.",
+        "bn": "বিরিশিরি কালচারাল একাডেমি বাজারের পাশেই এবং টংক স্মৃতিসৌধ কুল্লাগোড়া মোড়ে।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 100
+      },
+      "story": {
+        "en": "Rich museum archiving Garo, Hajong, Koch & Dalu weaving traditions paired with Comrade Moni Singh's iconic 1940s Tanka peasant uprising monument.",
+        "bn": "গারো ও হাজং জনগোষ্ঠীর ঐতিহ্যবাহী সংগ্রহশালা এবং কমরেড মণি সিংহ ও রাসমণি হাজংয়ের ঐতিহাসিক টংক স্মৃতিসৌধ।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/chakma-pinon-hadi.webp",
+          "alt": {
+            "en": "Birisiri Cultural Academy & Tanka Smriti Stambha",
+            "bn": "বিরিশিরি ক্ষুদ্র নৃগোষ্ঠী কালচারাল একাডেমি ও টংক স্মৃতিস্তম্ভ"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "netrokona",
+        "birisiri tribal cultural academy tanka",
+        "birisiri cultural academy & tanka smriti stambha",
+        "বিরিশিরি ক্ষুদ্র নৃগোষ্ঠী কালচারাল একাডেমি ও টংক স্মৃতিস্তম্ভ"
+      ]
+    },
+    {
+      "slug": "dingapota-haor-mohanganj-and-kalmakanda",
+      "districtSlug": "netrokona",
+      "name": {
+        "en": "Dingapota Haor Sunset & Lengura Seven-Hill Gorge",
+        "bn": "ডিঙ্গাপোতা হাওর (মোহনগঞ্জ) ও লেঙ্গুরা চেংনি পাহাড়"
+      },
+      "category": "haor",
+      "coordinates": {
+        "lat": 24.8552,
+        "lng": 90.9612
+      },
+      "upazila": {
+        "en": "Mohanganj / Kalmakanda",
+        "bn": "Mohanganj / Kalmakanda"
+      },
+      "howToReachFromSadar": {
+        "en": "Mohanganj Express terminates directly at Dingapota Haor edge; Kalmakanda Lengura sits 30 min east of Durgapur.",
+        "bn": "মোহনগঞ্জ ট্রেনে নেমেই ডিঙ্গাপোতা হাওর; আর দুর্গাপুর থেকে পূর্বে ৩০ মিনিটে কলমাকান্দা লেঙ্গুরা পাহাড়।"
+      },
+      "recommendedDurationMin": {
+        "min": 150,
+        "max": 300
+      },
+      "story": {
+        "en": "Expansive wetland horizon at Mohanganj famed across Mymensingh Gitika ballads alongside Kalmakanda's dramatic border hill streams.",
+        "bn": "মৈমনসিংহ গীতিকার স্মৃতিবিজড়িত বিশাল ডিঙ্গাপোতা হাওর এবং কলমাকান্দার লেঙ্গুরা পাহাড়ি ঝরনা।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/tanguar-haor.webp",
+          "alt": {
+            "en": "Dingapota Haor Sunset & Lengura Seven-Hill Gorge",
+            "bn": "ডিঙ্গাপোতা হাওর (মোহনগঞ্জ) ও লেঙ্গুরা চেংনি পাহাড়"
+          },
+          "credit": "wall-e71 (Wikimedia Commons)",
+          "license": "cc-by",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boat_in_Tanguar_haor.jpg",
           "width": 1280,
           "height": 720
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "netrokona",
-        "ranikhong mission susang durgapur",
-        "ranikhong church & susang durgapur rajbari",
-        "রানীখং মিশন ও সুসং দুর্গাপুর রাজবাড়ি"
+        "dingapota haor mohanganj and kalmakanda",
+        "dingapota haor sunset & lengura seven-hill gorge",
+        "ডিঙ্গাপোতা হাওর (মোহনগঞ্জ) ও লেঙ্গুরা চেংনি পাহাড়"
       ]
     }
   ],
   "foods": [
     {
-      "slug": "netrokona-balish-misti",
+      "slug": "netrokona-balish-misti-gi",
       "districtSlug": "netrokona",
       "name": {
-        "en": "Netrokona Giant Balish Misti (Pillow Sweet)",
-        "bn": "নেত্রকোনার বিখ্যাত বালিশ মিষ্টি"
+        "en": "Gayanath's Iconic Netrokona Balish Misti (GI)",
+        "bn": "নেত্রকোণার গয়ানাথের ঐতিহ্যবাহী বালিশ মিষ্টি (GI)"
       },
       "description": {
-        "en": "Pillow-shaped giant chhana sweet coated in rich kheer, invented by Gaya Nath Ghosh a century ago.",
-        "bn": "গয়ানাথ ঘোষের উদ্ভাবিত ক্ষীরের প্রলেপযুক্ত নেত্রকোনার শতবর্ষী বিশাল বালিশ মিষ্টি।"
+        "en": "Massive pillow-shaped chhena sponges infused in thick kheer malai (up to 1 kg single sweets!) invented in 1920s by Gayanath Ghosh.",
+        "bn": "১৯২০-এর দশকে গয়ানাথ ঘোষ উদ্ভাবিত ঘন ক্ষীর-মালাইয়ে ভেজানো বিশাল আকৃতির ঐতিহ্যবাহী 'বালিশ মিষ্টি' (এখন জিআই স্বীকৃত)!"
       },
       "priceRangeBdt": {
-        "min": 100,
-        "max": 500
+        "min": 120,
+        "max": 600
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Netrokona Heritage Kitchen",
-            "bn": "নেত্রকোনা ঐতিহ্যবাহী খাবার"
+            "en": "Gayanath Mistanna Bhandar (Barhatta Rd)",
+            "bn": "গয়ানাথ মিষ্টান্ন ভাণ্ডার (বারহাট্টা রোড)"
           },
           "area": {
-            "en": "Barhatta Road, Netrokona",
-            "bn": "বড়বাজার ও বারহাট্টা রোড"
+            "en": "Barhatta Road, Sadar",
+            "bn": "বারহাট্টা রোড"
           }
         }
       ],
       "media": {
-        "url": "/images/photos/naogaon-pera-sondesh.webp",
+        "url": "/images/photos/cumilla-rasmalai.webp",
         "alt": {
-          "en": "Netrokona Giant Balish Misti (Pillow Sweet)",
-          "bn": "নেত্রকোনার বিখ্যাত বালিশ মিষ্টি"
+          "en": "Gayanath's Iconic Netrokona Balish Misti (GI)",
+          "bn": "নেত্রকোণার গয়ানাথের ঐতিহ্যবাহী বালিশ মিষ্টি (GI)"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "netrokona",
-        "netrokona balish misti",
-        "netrokona giant balish misti (pillow sweet)",
-        "নেত্রকোনার বিখ্যাত বালিশ মিষ্টি"
+        "netrokona balish misti gi",
+        "gayanath's iconic netrokona balish misti (gi)",
+        "নেত্রকোণার গয়ানাথের ঐতিহ্যবাহী বালিশ মিষ্টি (GI)"
       ]
     },
     {
-      "slug": "netrokona-signature-specialty",
+      "slug": "mohanganj-haor-boal-duck-rice",
       "districtSlug": "netrokona",
       "name": {
-        "en": "Muktagachha Monda & River Pabda",
-        "bn": "মুক্তাগাছার মণ্ডা ও ব্রহ্মপুত্রের পাবদা"
+        "en": "Dingapota Haor Fresh Boal, Pabda & Binni Duck",
+        "bn": "ডিঙ্গাপোতা হাওরের বোয়াল-পাবদা ও বিন্নি হাঁস"
       },
       "description": {
-        "en": "Melt-in-the-mouth traditional chhana monda sweets alongside fresh Old Brahmaputra pabda curry.",
-        "bn": "শতবর্ষী ঐতিহ্যবাহী ছানার মণ্ডা ও পুরাতন ব্রহ্মপুত্রের তাজা পাবদা মাছের ঝোল।"
+        "en": "Fresh winter wetland fish and aromatic sticky rice harvested across Mohanganj & Kalmakanda haor basins.",
+        "bn": "মোহনগঞ্জ হাওরের টাটকা আইড়-বোয়াল ও বিন্নি ভাত।"
       },
       "priceRangeBdt": {
-        "min": 160,
-        "max": 420
+        "min": 220,
+        "max": 480
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Netrokona Central Bazaar & Heritage Hotels",
-            "bn": "নেত্রকোনা কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+            "en": "Hotel Al-Fatah / Swarna Birisiri",
+            "bn": "বিরিশিরি ও নেত্রকোণা হোটেল"
           },
           "area": {
-            "en": "Netrokona Sadar",
-            "bn": "নেত্রকোনা সদর"
+            "en": "Durgapur / Sadar",
+            "bn": "দুর্গাপুর / সদর"
           }
         }
       ],
       "media": {
-        "url": "/images/photos/mymensingh-monda-sweets.webp",
+        "url": "/images/photos/bangladesh-hilsa-ilish.webp",
         "alt": {
-          "en": "Muktagachha Monda & River Pabda",
-          "bn": "মুক্তাগাছার মণ্ডা ও ব্রহ্মপুত্রের পাবদা"
+          "en": "Dingapota Haor Fresh Boal, Pabda & Binni Duck",
+          "bn": "ডিঙ্গাপোতা হাওরের বোয়াল-পাবদা ও বিন্নি হাঁস"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-26",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "netrokona",
-        "muktagachha monda & river pabda",
-        "মুক্তাগাছার মণ্ডা ও ব্রহ্মপুত্রের পাবদা"
+        "mohanganj haor boal duck rice",
+        "dingapota haor fresh boal, pabda & binni duck",
+        "ডিঙ্গাপোতা হাওরের বোয়াল-পাবদা ও বিন্নি হাঁস"
+      ]
+    },
+    {
+      "slug": "garo-hajong-bamboo-fish-pitha",
+      "districtSlug": "netrokona",
+      "name": {
+        "en": "Birisiri Garo-Style Bamboo Curry & Bini Rice",
+        "bn": "বিরিশিরির গারো ঐতিহ্যবাহী বাঁশকোড়ল ও পিঠা"
+      },
+      "description": {
+        "en": "Indigenous hill-herb spiced chicken and sticky mountain-rice pitha prepared around Susang Durgapur.",
+        "bn": "সুসং দুর্গাপুরের গারো পল্লীর ঐতিহ্যবাহী বাঁশকোড়ল ও পাহাড়ি খাবার।"
+      },
+      "priceRangeBdt": {
+        "min": 150,
+        "max": 350
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Birisiri Cultural Canteen / YWCA",
+            "bn": "বিরিশিরি ওয়াইএমসিএ ক্যান্টিন"
+          },
+          "area": {
+            "en": "Birisiri",
+            "bn": "বিরিশিরি"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/bamboo-shot-curry.webp",
+        "alt": {
+          "en": "Birisiri Garo-Style Bamboo Curry & Bini Rice",
+          "bn": "বিরিশিরির গারো ঐতিহ্যবাহী বাঁশকোড়ল ও পিঠা"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "netrokona",
+        "garo hajong bamboo fish pitha",
+        "birisiri garo-style bamboo curry & bini rice",
+        "বিরিশিরির গারো ঐতিহ্যবাহী বাঁশকোড়ল ও পিঠা"
       ]
     }
   ],
   "products": [],
   "routes": [
     {
-      "id": "dhaka-netrokona-train",
+      "id": "dhaka-netrokona-train-1",
       "districtSlug": "netrokona",
       "origin": "dhaka",
       "summaryMode": "train",
       "easiestBadge": true,
-      "totalDistanceKm": 160,
+      "totalDistanceKm": 168,
       "totalDurationMin": {
-        "min": 204,
+        "min": 240,
         "max": 276
       },
       "totalFareBdt": {
-        "min": 210,
-        "max": 650
+        "min": 215,
+        "max": 620
       },
-      "tips": {
-        "en": "Mohanganj & Haor Express reach Netrokona; buses from Mohakhali go straight to Birisiri.",
-        "bn": "মোহনগঞ্জ ও হাওর এক্সপ্রেসে নেত্রকোনা অথবা মহাখালী থেকে সরাসরি বিরিশিরি বাস চলে।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Shovon Chair (Mohonganj / Haor Express)",
+            "bn": "শোভন চেয়ার (মোহনগঞ্জ / হাওর এক্সপ্রেস)"
+          },
+          "fareBdt": {
+            "min": 215,
+            "max": 215
+          }
+        },
+        {
+          "className": {
+            "en": "Snigdha (AC Chair)",
+            "bn": "স্নিগ্ধা (এসি)"
+          },
+          "fareBdt": {
+            "min": 410,
+            "max": 410
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Mohonganj Express (13:15) & overnight Haor Express (22:15) run directly from Kamalapur to Netrokona (or Jaria branch rail link)",
+        "bn": "কমলাপুর থেকে মোহনগঞ্জ ও হাওর এক্সপ্রেস সরাসরি নেত্রকোণা; আর জাড়িয়া কমিউটারে দুর্গাপুরের কাছাকাছি যাওয়া যায়"
       },
+      "localLastMile": {
+        "en": "From Netrokona Station, stop at Barhatta Rd Gayanath for Balish Misti -> 1 hr bus north to Durgapur",
+        "bn": "নেত্রকোণা নেমে গয়ানাথের বালিশ মিষ্টি খেয়ে ১ ঘণ্টার বাসে বিরিশিরি"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "train",
           "fromHub": {
-            "en": "Kamalapur Railway Station, Dhaka",
-            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+            "en": "Dhaka Kamalapur",
+            "bn": "ঢাকা কমলাপুর"
           },
           "toHub": {
-            "en": "Netrokona Sadar",
-            "bn": "নেত্রকোনা সদর"
+            "en": "Netrokona / Shyamganj",
+            "bn": "নেত্রকোণা / শ্যামগঞ্জ"
           },
-          "operators": [],
+          "operators": ["Mohonganj Express", "Haor Express", "Balaka Commuter"],
           "durationMin": {
-            "min": 204,
+            "min": 240,
             "max": 276
           },
           "fareBdt": {
-            "min": 210,
-            "max": 650
-          },
-          "note": {
-            "en": "Mohanganj & Haor Express reach Netrokona; buses from Mohakhali go straight to Birisiri.",
-            "bn": "মোহনগঞ্জ ও হাওর এক্সপ্রেসে নেত্রকোনা অথবা মহাখালী থেকে সরাসরি বিরিশিরি বাস চলে।"
+            "min": 215,
+            "max": 620
           }
         }
       ],
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["netrokona", "dhaka", "train", "dhaka to netrokona"]
     },
     {
-      "id": "dhaka-netrokona-bus-alt",
+      "id": "dhaka-netrokona-bus-2",
       "districtSlug": "netrokona",
       "origin": "dhaka",
       "summaryMode": "bus",
       "easiestBadge": false,
-      "totalDistanceKm": 160,
+      "totalDistanceKm": 175,
       "totalDurationMin": {
-        "min": 192,
-        "max": 256
+        "min": 270,
+        "max": 311
       },
       "totalFareBdt": {
-        "min": 352,
-        "max": 672
+        "min": 450,
+        "max": 650
       },
-      "tips": {
-        "en": "Frequent AC and non-AC coaches depart Gabtoli, Mohakhali, or Sayedabad for Netrokona throughout the day.",
-        "bn": "ঢাকার গাবতলী, মহাখালী বা সায়েদাবাদ থেকে সারা দিন নেত্রকোনা-গামী এসি ও নন-এসি বাস পাওয়া যায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Direct Coach (Ma Moni / Jalshiri directly to Birisiri-Durgapur!)",
+            "bn": "সরাসরি বিরিশিরি-দুর্গাপুর বাস (মা-মণি / জলসিঁড়ি)"
+          },
+          "fareBdt": {
+            "min": 480,
+            "max": 480
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Direct buses depart 06:00–23:55 from Dhaka Mohakhali Terminal straight into Susang Durgapur/Birisiri (4.5 hrs) & Netrokona Town!",
+        "bn": "মহাখালী থেকে মা-মণি ও জলসিঁড়ি বাস সরাসরি সুসং দুর্গাপুর ও বিরিশিরিতে যায়!"
       },
+      "localLastMile": {
+        "en": "Ma Moni buses stop directly inside Susang Durgapur Bazar steps from Someshwari Ghat",
+        "bn": "বাস সরাসরি দুর্গাপুর বাজারে সোমেশ্বরী ঘাটের কাছেই নামে"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "bus",
           "fromHub": {
-            "en": "Gabtoli / Sayedabad / Mohakhali Terminal, Dhaka",
-            "bn": "গাবতলী / সায়েদাবাদ / মহাখালী টার্মিনাল, ঢাকা"
+            "en": "Dhaka (Mohakhali)",
+            "bn": "ঢাকা (মহাখালী)"
           },
           "toHub": {
-            "en": "Netrokona Bus Stand",
-            "bn": "নেত্রকোনা বাস স্ট্যান্ড"
+            "en": "Durgapur-Birisiri / Netrokona",
+            "bn": "দুর্গাপুর-বিরিশিরি / নেত্রকোণা"
           },
-          "operators": [],
+          "operators": ["Ma Moni Enterprise", "Jalshiri Express", "Netrokona Express"],
           "durationMin": {
-            "min": 192,
-            "max": 256
+            "min": 270,
+            "max": 311
           },
           "fareBdt": {
-            "min": 352,
-            "max": 672
-          },
-          "note": {
-            "en": "Direct highway coach option with flexible departure times.",
-            "bn": "সরাসরি মহাসড়ক বাস রুট; সুবিধাজনক সময়ে ছাড়ে।"
+            "min": 450,
+            "max": 650
           }
         }
       ],
-      "lastVerified": "2026-12-26",
-      "updatedAt": "2026-12-26",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["netrokona", "dhaka", "bus", "dhaka to netrokona"]
     }
   ],
   "stays": [
     {
-      "id": "stay-netrokona-primary",
+      "id": "stay-netrokona-1",
       "districtSlug": "netrokona",
       "name": {
-        "en": "YWCA Guest House Birisiri / Swarnakamal",
-        "bn": "ওয়াইডব্লিউসিএ গেস্ট হাউস, বিরিশিরি"
+        "en": "Birisiri YMCA & YWCA Guest Houses",
+        "bn": "বিরিশিরি ওয়াইএমসিএ / ওয়াইডব্লিউসিএ গেস্ট হাউস"
       },
       "tier": "mid",
       "area": {
-        "en": "Birisiri, Durgapur & Netrokona",
-        "bn": "বিরিশিরি ও নেত্রকোনা শহর"
+        "en": "Birisiri",
+        "bn": "বিরিশিরি"
       },
+      "address": {
+        "en": "Birisiri Hillock, Durgapur, Netrokona",
+        "bn": "বিরিশিরি, দুর্গাপুর"
+      },
+      "amenities": ["ac", "garden", "canteen", "security"],
       "priceBandBdt": {
-        "min": 1200,
-        "max": 3600
+        "min": 1500,
+        "max": 3500
       },
       "isSponsored": false,
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["netrokona", "ywca guest house birisiri / swarnakamal"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "netrokona",
+        "birisiri ymca & ywca guest houses",
+        "বিরিশিরি ওয়াইএমসিএ / ওয়াইডব্লিউসিএ গেস্ট হাউস"
+      ]
+    },
+    {
+      "id": "stay-netrokona-2",
+      "districtSlug": "netrokona",
+      "name": {
+        "en": "Tribal Cultural Academy Guest House",
+        "bn": "ক্ষুদ্র নৃগোষ্ঠী কালচারাল একাডেমি রেস্ট হাউস"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Birisiri",
+        "bn": "বিরিশিরি"
+      },
+      "address": {
+        "en": "Academy Complex, Birisiri, Durgapur",
+        "bn": "কালচারাল একাডেমি, বিরিশিরি"
+      },
+      "amenities": ["ac", "wifi", "museum-access"],
+      "priceBandBdt": {
+        "min": 1600,
+        "max": 3200
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "netrokona",
+        "tribal cultural academy guest house",
+        "ক্ষুদ্র নৃগোষ্ঠী কালচারাল একাডেমি রেস্ট হাউস"
+      ]
+    },
+    {
+      "id": "stay-netrokona-3",
+      "districtSlug": "netrokona",
+      "name": {
+        "en": "Hotel Swarna, Nirala & Pushpo (Durgapur / Sadar)",
+        "bn": "হোটেল স্বর্ণা ও পুষ্প আবাসিক"
+      },
+      "tier": "budget",
+      "area": {
+        "en": "Durgapur / Netrokona Sadar",
+        "bn": "দুর্গাপুর / সদর"
+      },
+      "address": {
+        "en": "Main Bazar Road, Durgapur / Sadar",
+        "bn": "দুর্গাপুর / নেত্রকোণা সদর"
+      },
+      "amenities": ["ac", "wifi"],
+      "priceBandBdt": {
+        "min": 850,
+        "max": 2000
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "netrokona",
+        "hotel swarna, nirala & pushpo (durgapur / sadar)",
+        "হোটেল স্বর্ণা ও পুষ্প আবাসিক"
+      ]
     }
   ],
   "traditions": [
     {
-      "slug": "netrokona-living-tradition",
+      "slug": "netrokona-tradition-1",
       "districtSlug": "netrokona",
       "name": {
-        "en": "Garo & Hajong Tribal Festivals (Wangala)",
-        "bn": "গারো ও হাজংদের ওয়ানগালা উৎসব"
+        "en": "Garo Matrilineal Society & Wangala Harvest Festival",
+        "bn": "গারো ও হাজং সংস্কৃতি এবং ওয়ানগালা উৎসব"
       },
       "description": {
-        "en": "Vibrant Garo Wangala harvest drum dances and Hajong heritage at the Birisiri Tribal Cultural Academy.",
-        "bn": "বিরিশিরি ক্ষুদ্র নৃগোষ্ঠী কালচারাল একাডেমিতে গারো ও হাজং সম্প্রদায়ের ওয়ানগালা উৎসব।"
+        "en": "Garo & Hajong hilltop communities celebrate November Wangala thanksgiving music wearing traditional Dakmanda weaves.",
+        "bn": "গারো সম্প্রদায়ের ঐতিহ্যবাহী নবান্ন-ধন্যবাদ উৎসব 'ওয়ানগালা' ও রঙিন দকমান্দা বুনন।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "netrokona",
-        "garo & hajong tribal festivals (wangala)",
-        "গারো ও হাজংদের ওয়ানগালা উৎসব"
+        "garo matrilineal society & wangala harvest festival",
+        "গারো ও হাজং সংস্কৃতি এবং ওয়ানগালা উৎসব"
+      ]
+    },
+    {
+      "slug": "netrokona-tradition-2",
+      "districtSlug": "netrokona",
+      "name": {
+        "en": "Giant Balish Misti Confectionery Legacy",
+        "bn": "শতবর্ষী বিশাল বালিশ মিষ্টির ঐতিহ্য"
+      },
+      "description": {
+        "en": "Sized purposefully like bolster pillows in four classic sizes up to BDT 300/piece, authentic Balish Misti has represented Netrokona since the 1920s.",
+        "bn": "বালিশের মতো দেখতে বিশেষ আকৃতির ছানার মিষ্টি; একশ বছর ধরে নেত্রকোণার অবিচ্ছেদ্য গৌরব।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "netrokona",
+        "giant balish misti confectionery legacy",
+        "শতবর্ষী বিশাল বালিশ মিষ্টির ঐতিহ্য"
       ]
     }
   ],
   "stories": [
     {
-      "slug": "netrokona-short-history",
+      "slug": "netrokona-story-1",
       "districtSlug": "netrokona",
       "title": {
-        "en": "Tanka Movement, Susang Rajas & Balish Misti",
-        "bn": "টংক আন্দোলন, সুসং রাজবাড়ি ও বালিশ মিষ্টি"
+        "en": "Why Birisiri's Quarried Pools Glow Cobalt Blue",
+        "bn": "সাদা চীনামাটির পাহাড়ে নীল পানির হ্রদ সৃষ্টির গল্প"
       },
       "summary": {
-        "en": "Garo-Hajong frontier of peasant history, turquoise clay lakes, and folk ballads.",
-        "bn": "টংক আন্দোলনের ইতিহাস ও চিনামাটির পাহাড়।"
+        "en": "Mineral-rich kaolin deposits excavated from 1957 flooded calmly into vivid turquoise basins.",
+        "bn": "১৯৫৭ সাল থেকে চীনামাটি উত্তোলনের ফলে সৃষ্ট গর্তগুলোতে খনিজের কারণে তৈরি হয়েছে নীল পানির লেক।"
       },
       "body": {
-        "en": "Home to the 1940s Tanka peasant movement led by Comrade Moni Singh and the Garo–Hajong hills of Susang Durgapur, Netrokona blends borderland ecology with the legacy of Balish Misti and Humayun Ahmed's Kendua.",
-        "bn": "কমরেড মণি সিংহের টংক আন্দোলন, সুসং দুর্গাপুরের চিনামাটির পাহাড় ও কেন্দুয়ার সাহিত্যিক ঐতিহ্য নেত্রকোনার গর্ব।"
+        "en": "Suspended white kaolin silicate particles scatter morning sky rays cleanly, painting Bijoypur's quarry pools bright sapphire-green.",
+        "bn": "পানিতে মিশে থাকা সাদা সিলিকেট-কাওলিন কণা সূর্যের আলোকে প্রতিফলিত করে লেকের পানিকে নীলচে-সবুজ দেখায়।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "netrokona",
-        "netrokona history",
-        "tanka movement, susang rajas & balish misti",
-        "টংক আন্দোলন, সুসং রাজবাড়ি ও বালিশ মিষ্টি"
+        "history",
+        "why birisiri's quarried pools glow cobalt blue",
+        "সাদা চীনামাটির পাহাড়ে নীল পানির হ্রদ সৃষ্টির গল্প"
+      ]
+    },
+    {
+      "slug": "netrokona-story-2",
+      "districtSlug": "netrokona",
+      "title": {
+        "en": "Gayanath Ghosh's 1920 Pillow-Sized Invention",
+        "bn": "১৯২০ সালে গয়ানাথ ঘোষের বালিশ মিষ্টি আবিষ্কার"
+      },
+      "summary": {
+        "en": "Turning ordinary chhena into a playful giant delicacy loved throughout northern haors.",
+        "bn": "ছোট সন্দেশ ছেড়ে বিশাল বালিশ আকারের মিষ্টি বানিয়ে চমকে দিয়েছিলেন গয়ানাথ ঘোষ।"
+      },
+      "body": {
+        "en": "Today third-generation sweetmakers along Barhatta Road shape fresh pillows daily packed inside rich milky khira syrup.",
+        "bn": "আজও বারহাট্টা রোডের গয়ানাথ মিষ্টান্ন ভাণ্ডারে ভিড় লেগে থাকে আসল বালিশ মিষ্টির জন্য।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "netrokona",
+        "history",
+        "gayanath ghosh's 1920 pillow-sized invention",
+        "১৯২০ সালে গয়ানাথ ঘোষের বালিশ মিষ্টি আবিষ্কার"
       ]
     }
   ],
   "events": [
     {
-      "slug": "netrokona-annual-festival",
+      "slug": "netrokona-event-1",
       "districtSlug": "netrokona",
       "name": {
-        "en": "Netrokona Baishakhi & Winter Folk Fair",
-        "bn": "নেত্রকোনা বৈশাখী ও শীতকালীন লোকমেলা"
+        "en": "Garo Wangala Harvest Festival & Someshwari Winter Season",
+        "bn": "গারো ওয়ানগালা উৎসব ও বিরিশিরি শীত মৌসুম"
       },
       "description": {
-        "en": "Seasonal cultural fair in Netrokona featuring local artisans, pitha stalls, folk music, and riverside gatherings.",
-        "bn": "নেত্রকোনা জেলার ঐতিহ্যবাহী হস্তশিল্প, পিঠা উৎসব ও লোকসংগীতের বার্ষিক মেলা।"
+        "en": "November–December thanksgiving Garo drum festival across Durgapur hills beside winter Dingapota visits.",
+        "bn": "নভেম্বর–ডিসেম্বরে গারোদের ঐতিহ্যবাহী ওয়ানগালা উৎসব ও শীতকালীন ভ্রমণ মৌসুম।"
       },
-      "months": [4, 11, 12],
-      "banglaCalendarNote": {
-        "en": "1st Boishakh & Agrahayan",
-        "bn": "১লা বৈশাখ ও অগ্রহায়ণ"
-      },
+      "months": [11, 12],
       "location": {
-        "en": "Netrokona Sadar Town",
-        "bn": "নেত্রকোনা সদর"
+        "en": "Birisiri & Ranikhong",
+        "bn": "বিরিশিরি ও রানীখং"
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["netrokona", "festival", "mela", "netrokona"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "netrokona",
+        "festival",
+        "garo wangala harvest festival & someshwari winter season",
+        "গারো ওয়ানগালা উৎসব ও বিরিশিরি শীত মৌসুম"
+      ]
     }
   ],
   "itineraries": [
     {
-      "slug": "netrokona-weekend-itinerary",
+      "slug": "netrokona-itinerary-1",
       "districtSlug": "netrokona",
       "title": {
-        "en": "2-Day Netrokona Explorer Plan",
-        "bn": "নেত্রকোনা ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+        "en": "Birisiri Blue Clay Lakes, Someshwari, Ranikhong & Balish Misti (2 Days)",
+        "bn": "বিরিশিরি নীল লেক, সোমেশ্বরী, রানীখং ও বালিশ মিষ্টি ২ দিনের ভ্রমণ"
       },
       "durationDays": 2,
       "summary": {
-        "en": "A balanced two-day route from Dhaka covering Birisiri China Clay Hills & Someshwari River, signature local dishes, and cultural landmarks.",
-        "bn": "ঢাকা থেকে যাতায়াতসহ বিরিশিরি চিনামাটির পাহাড় ও সোমেশ্বরী নদী, স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+        "en": "Day 1 Bus to Durgapur -> Someshwari crossing -> Bijoypur Blue Lakes -> Ranikhong Church; Day 2 Cultural Academy -> Netrokona Balish Misti -> Mohanganj Haor.",
+        "bn": "১ম দিন বিজয়পুর চীনামাটির নীল লেক ও রানীখং গির্জা; ২য় দিন কালচারাল একাডেমি ও নেত্রকোণায় বালিশ মিষ্টি।"
       },
       "days": [
         {
           "dayNumber": 1,
           "title": {
-            "en": "Arrival & Birisiri China Clay Hills & Someshwari River",
-            "bn": "আগমন ও বিরিশিরি চিনামাটির পাহাড় ও সোমেশ্বরী নদী"
+            "en": "Bijoypur Clay Hills & Ranikhong",
+            "bn": "বিজয়পুর নীল লেক ও রানীখং"
           },
-          "placeSlugs": ["birisiri-china-clay-hills"],
+          "placeSlugs": [
+            "someshwari-river-durgapur",
+            "birisiri-bijoypur-china-clay-lake",
+            "ranikhong-mission-hilltop-church"
+          ],
           "summary": {
-            "en": "Arrive from Dhaka, check into your local stay, explore Birisiri China Clay Hills & Someshwari River, and enjoy Netrokona Giant Balish Misti (Pillow Sweet) for dinner.",
-            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে বিরিশিরি চিনামাটির পাহাড় ও সোমেশ্বরী নদী ঘুরে দেখুন এবং রাতে নেত্রকোনার বিখ্যাত বালিশ মিষ্টি উপভোগ করুন।"
+            "en": "Bijoypur Clay Hills & Ranikhong",
+            "bn": "বিজয়পুর নীল লেক ও রানীখং"
           }
         },
         {
           "dayNumber": 2,
           "title": {
-            "en": "Ranikhong Church & Susang Durgapur Rajbari & Return to Dhaka",
-            "bn": "রানীখং মিশন ও সুসং দুর্গাপুর রাজবাড়ি ও ঢাকায় ফেরা"
+            "en": "Birisiri Museum & Dingapota Haor",
+            "bn": "বিরিশিরি একাডেমি ও ডিঙ্গাপোতা হাওর"
           },
-          "placeSlugs": ["ranikhong-mission-susang-durgapur"],
+          "placeSlugs": [
+            "birisiri-tribal-cultural-academy-tanka",
+            "dingapota-haor-mohanganj-and-kalmakanda"
+          ],
           "summary": {
-            "en": "Morning visit to Ranikhong Church & Susang Durgapur Rajbari, pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
-            "bn": "সকালে রানীখং মিশন ও সুসং দুর্গাপুর রাজবাড়ি ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+            "en": "Birisiri Museum & Dingapota Haor",
+            "bn": "বিরিশিরি একাডেমি ও ডিঙ্গাপোতা হাওর"
           }
         }
       ],
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["netrokona", "itinerary", "2 day plan", "netrokona"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "netrokona",
+        "itinerary",
+        "birisiri blue clay lakes, someshwari, ranikhong & balish misti (2 days)",
+        "বিরিশিরি নীল লেক, সোমেশ্বরী, রানীখং ও বালিশ মিষ্টি ২ দিনের ভ্রমণ"
+      ]
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest-netrokona-1",
+      "districtSlug": "netrokona",
+      "name": {
+        "en": "Gayanath Mistanna Bhandar (Original Balish Misti)",
+        "bn": "গয়ানাথ মিষ্টান্ন ভাণ্ডার (আসল বালিশ মিষ্টি)"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "Barhatta Road",
+        "bn": "বারহাট্টা রোড"
+      },
+      "address": {
+        "en": "Barhatta–Chawk Bazar Road, Netrokona Sadar",
+        "bn": "বারহাট্টা রোড, নেত্রকোণা সদর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Jumbo Balish Misti (BDT 20–300 piece) & Khira",
+          "bn": "আসল বালিশ মিষ্টি ও ক্ষীরসা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 100,
+        "max": 400
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "netrokona",
+        "gayanath mistanna bhandar (original balish misti)",
+        "গয়ানাথ মিষ্টান্ন ভাণ্ডার (আসল বালিশ মিষ্টি)"
+      ]
+    },
+    {
+      "id": "rest-netrokona-2",
+      "districtSlug": "netrokona",
+      "name": {
+        "en": "Hotel Nirala & Swarna Dining Durgapur",
+        "bn": "হোটেল স্বর্ণা ও নিরালা (দুর্গাপুর)"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Susang Durgapur Bazar",
+        "bn": "দুর্গাপুর বাজার"
+      },
+      "address": {
+        "en": "Kalibari Rd, Durgapur, Netrokona",
+        "bn": "দুর্গাপুর, নেত্রকোণা"
+      },
+      "signatureDishes": [
+        {
+          "en": "Someshwari Fish, Deshi Chicken & Khichuri",
+          "bn": "সোমেশ্বরীর মাছ ও খিচুড়ি"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 180,
+        "max": 420
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "netrokona",
+        "hotel nirala & swarna dining durgapur",
+        "হোটেল স্বর্ণা ও নিরালা (দুর্গাপুর)"
+      ]
+    },
+    {
+      "id": "rest-netrokona-3",
+      "districtSlug": "netrokona",
+      "name": {
+        "en": "Birisiri YMCA / Cultural Academy Kitchen",
+        "bn": "বিরিশিরি ওয়াইএমসিএ ক্যান্টিন"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Birisiri",
+        "bn": "বিরিশিরি"
+      },
+      "address": {
+        "en": "Birisiri–Calvary Hill, Durgapur, Netrokona",
+        "bn": "বিরিশিরি, দুর্গাপুর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Garo Thali, Duck Roast & Home Meals",
+          "bn": "গারো থালি ও হাঁস ভুনা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 220,
+        "max": 480
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "netrokona",
+        "birisiri ymca / cultural academy kitchen",
+        "বিরিশিরি ওয়াইএমসিএ ক্যান্টিন"
+      ]
+    },
+    {
+      "id": "rest-netrokona-4",
+      "districtSlug": "netrokona",
+      "name": {
+        "en": "Isamoti / Al-Fatah Restaurant Netrokona",
+        "bn": "ইছামতী ও আল-ফাতাহ রেস্তোরাঁ"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Muktijoddha Complex / Station Rd",
+        "bn": "স্টেশন রোড"
+      },
+      "address": {
+        "en": "Central Station Rd, Netrokona Sadar",
+        "bn": "স্টেশন রোড, নেত্রকোণা"
+      },
+      "signatureDishes": [
+        {
+          "en": "Haor Boal, Biryani & Bhorta Platter",
+          "bn": "হাওর বোয়াল ও বিরিয়ানি"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 200,
+        "max": 450
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "netrokona",
+        "isamoti / al-fatah restaurant netrokona",
+        "ইছামতী ও আল-ফাতাহ রেস্তোরাঁ"
+      ]
+    },
+    {
+      "id": "rest-netrokona-5",
+      "districtSlug": "netrokona",
+      "name": {
+        "en": "Bijoypur Clay Hill Tea & Snack Stalls",
+        "bn": "বিজয়পুর নীল লেক টি স্টল"
+      },
+      "type": "tea-cabin",
+      "area": {
+        "en": "Bijoypur Lake",
+        "bn": "বিজয়পুর"
+      },
+      "address": {
+        "en": "China Clay Hill Entrance, Bijoypur, Durgapur",
+        "bn": "বিজয়পুর পাহাড় গেট, দুর্গাপুর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Green Coconut, Fried Chana & Mountain Tea",
+          "bn": "ডাব, ছোলা ভাজা ও পাহাড়ি চা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 40,
+        "max": 140
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "netrokona",
+        "bijoypur clay hill tea & snack stalls",
+        "বিজয়পুর নীল লেক টি স্টল"
+      ]
+    }
+  ],
+  "heritages": [
+    {
+      "slug": "netrokona-heritage-1",
+      "districtSlug": "netrokona",
+      "name": {
+        "en": "Susang Durgapur China Clay Belt & Balish Misti GI Heritage",
+        "bn": "সুসং দুর্গাপুর, টংক স্মৃতিস্তম্ভ ও বালিশ মিষ্টি জিআই ঐতিহ্য"
+      },
+      "heritageType": "cultural",
+      "summary": {
+        "en": "Birisiri indigenous museum, 1912 Ranikhong Church, Tanka peasant monuments & GI Balish Misti.",
+        "bn": "বিরিশিরি উপজাতীয় ঐতিহ্য, ১৯১২ সালের রানীখং গির্জা, টংক আন্দোলন ও জিআই বালিশ মিষ্টি।"
+      },
+      "period": {
+        "en": "1910–1940s CE",
+        "bn": "১৯১০–১৯৪০"
+      },
+      "unescoFlag": false,
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "netrokona",
+        "susang durgapur china clay belt & balish misti gi heritage",
+        "সুসং দুর্গাপুর, টংক স্মৃতিস্তম্ভ ও বালিশ মিষ্টি জিআই ঐতিহ্য"
+      ]
     }
   ]
 }

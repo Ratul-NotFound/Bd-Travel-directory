@@ -8,21 +8,13 @@
     "division": "mymensingh",
     "tier": "preview",
     "tagline": {
-      "en": "Bangladesh's embroidered Nakshi Kantha capital along the Old Brahmaputra",
-      "bn": "পুরাতন ব্রহ্মপুত্র তীরে জিআই স্বীকৃত নকশিকাঁথার রাজধানী জামালপুর"
+      "en": "GI Nakshi Kantha embroidery capital, 1934 Melandaha Gandhi Ashram & Lauchapra Garo foothills",
+      "bn": "জিআই নকশী কাঁথার রাজধানী, ১৯৩৪ সালের মেলান্দহ গান্ধী আশ্রম ও লাউচাপড়া পাহাড়ের জামালপুর"
     },
     "knownFor": [
       {
-        "en": "GI-certified Nakshi Kantha quilts",
-        "bn": "জামালপুরের নকশিকাঁথা (জিআই)"
-      },
-      {
-        "en": "Lauchapra hill resort edge",
-        "bn": "লাউচাপড়া পাহাড়ি এলাকা"
-      },
-      {
-        "en": "Dayamoyee Temple & riverbanks",
-        "bn": "দয়াময়ী মন্দির"
+        "en": "GI Jamalpur Nakshi Kantha, Gandhi Ashram & Freedom Museum (Melandaha), Lauchapra Hill Park & Tista Express",
+        "bn": "জিআই জামালপুরের নকশী কাঁথা, মেলান্দহ গান্ধী আশ্রম, লাউচাপড়া পাহাড়িকা ও দয়াময়ী মন্দির"
       }
     ],
     "distanceFromDhakaKm": 178,
@@ -33,8 +25,8 @@
     "heroMedia": {
       "url": "/images/photos/jamalpur-hero.webp",
       "alt": {
-        "en": "Editorial vector vista representing Jamalpur district in mymensingh division",
-        "bn": "ময়মনসিংহ বিভাগের জামালপুর জেলার দৃশ্যপট"
+        "en": "Scenic landmark and cultural heritage of Jamalpur District",
+        "bn": "জামালপুর জেলার ঐতিহাসিক ও প্রাকৃতিক দৃশ্যপট"
       },
       "credit": "Anup Sadi (Wikimedia Commons)",
       "license": "cc-by-sa",
@@ -42,193 +34,515 @@
       "height": 720,
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jamalpur_Town_Junction_railway_station_(9)_(cropped).jpg"
     },
-    "bestMonths": [10, 11, 12, 1, 2],
+    "bestMonths": [11, 12, 1, 2, 3],
     "nearbyDistrictSlugs": ["sherpur", "mymensingh", "tangail"],
-    "updatedAt": "2026-12-15",
-    "searchAliases": ["jamalpur", "জামালপুর", "nakshi kantha", "নকশিকাঁথা"]
+    "updatedAt": "2026-12-27",
+    "searchAliases": ["jamalpur", "জামালপুর", "nakshi kantha", "নকশিকাঁথা"],
+    "introStory": {
+      "en": "World-renowned birthplace of commercial GI Nakshi Kantha hand-embroidery along Old Brahmaputra & Jamuna floodplains, Jamalpur protects Bangladesh's 1934 Gandhi Ashram & Freedom Struggle Museum in Melandaha alongside cool Lauchapra Garo foothills and lush Tarakandi river panoramas.",
+      "bn": "বাংলার ঐতিহ্যবাহী নকশী কাঁথার প্রধান কেন্দ্র জামালপুর—মেলান্দহে ১৯৩৪ সালে প্রতিষ্ঠিত গান্ধী আশ্রম ও মুক্তিসংগ্রাম জাদুঘর, বকশীগঞ্জের লাউচাপড়া পাহাড়িকা বিনোদন কেন্দ্র এবং ঐতিহাসিক দয়াময়ী মন্দিরে সমৃদ্ধ।"
+    },
+    "climateSummary": {
+      "en": "Nov–Feb crisp breeze over Lauchapra Garo Hills & open Nakshi Kantha winter courtyard workshops.",
+      "bn": "নভেম্বর–ফেব্রুয়ারিতে লাউচাপড়া পাহাড় ও গ্রামীণ কাঁথাশিল্প পরিদর্শনের দারুণ সময়।"
+    },
+    "upazilas": [
+      {
+        "en": "Jamalpur Sadar",
+        "bn": "Jamalpur Sadar"
+      },
+      {
+        "en": "Melandaha (Gandhi Ashram)",
+        "bn": "Melandaha (Gandhi Ashram)"
+      },
+      {
+        "en": "Bakshiganj (Lauchapra)",
+        "bn": "Bakshiganj (Lauchapra)"
+      },
+      {
+        "en": "Dewanganj",
+        "bn": "Dewanganj"
+      },
+      {
+        "en": "Islampur",
+        "bn": "Islampur"
+      },
+      {
+        "en": "Madarganj",
+        "bn": "Madarganj"
+      },
+      {
+        "en": "Sarishabari (Jamuna Fertilizer)",
+        "bn": "Sarishabari (Jamuna Fertilizer)"
+      }
+    ],
+    "localTransportGuide": {
+      "en": "From Gatepar / Station, CNGs run 25 min northwest via Melandaha to Kapashatia Gandhi Ashram (BDT 40) and 1.2 hr north via Bakshiganj to Lauchapra Garo Hills (BDT 120). Authentic GI Nakshi Kantha showrooms line Station Road & Tomaltala in Sadar Town.",
+      "bn": "জামালপুর স্টেশন থেকে মেলান্দহ গান্ধী আশ্রম সিএনজিতে ২৫ মিনিট (৪০ টাকা); বকশীগঞ্জ হয়ে লাউচাপড়া পাহাড় সোয়া ১ ঘণ্টা। আসল নকশী কাঁথার জন্য সদর তমালতলা ও স্টেশন রোড সেরা।"
+    },
+    "dailyBudgetBdt": {
+      "budget": {
+        "min": 840,
+        "max": 1200
+      },
+      "mid": {
+        "min": 2080,
+        "max": 3380
+      },
+      "luxury": {
+        "min": 4080,
+        "max": 7680
+      }
+    },
+    "emergencyContacts": {
+      "touristPolice": "01320-158999 / 999",
+      "districtHospital": "Sheikh Hasina Medical College Hospital Jamalpur (0981-62411)",
+      "fireService": "16163 / 999"
+    },
+    "foreignVisitorInfo": {
+      "permitRequired": false,
+      "atmAndCashNote": {
+        "en": "ATMs operate in Jamalpur Sadar; carry BDT cash for local rickshaws, boats, and village eateries.",
+        "bn": "জামালপুর সদরে এটিএম সুবিধা রয়েছে; স্থানীয় রিকশা, নৌকা ও বাজারের জন্য নগদ টাকা রাখুন।"
+      },
+      "networkCoverage": {
+        "en": "Reliable 4G mobile coverage across Jamalpur Sadar and main tourist highways.",
+        "bn": "জামালপুর সদর ও প্রধান সড়কে ভালো ৪জি নেটওয়ার্ক পাওয়া যায়।"
+      },
+      "etiquetteAndSafety": {
+        "en": "Combine easily via Tista Express rail (3.5 hrs from Dhaka); zero special permits needed anywhere in Jamalpur or Lauchapra.",
+        "bn": "কমলাপুর থেকে তিস্তা বা জামালপুর এক্সপ্রেস ট্রেনে মাত্র ৩.৫ ঘণ্টায় পৌঁছানো যায়; কোনো পারমিট লাগে না।"
+      },
+      "touristPoliceContact": "01320-158999 / 999"
+    },
+    "directoryTags": ["craft", "heritage", "nature", "day-trip", "food"]
   },
   "places": [
     {
-      "slug": "lauchapra-gandhi-ashram-jamuna",
+      "slug": "gandhi-ashram-kapashatia-melandaha",
       "districtSlug": "jamalpur",
       "name": {
-        "en": "Lauchapra Hill Picnic Spot & Gandhi Ashram",
-        "bn": "লাউচাপড়া পাহাড় ও গান্ধী আশ্রম"
+        "en": "Jamalpur Gandhi Ashram & Freedom Museum (1934)",
+        "bn": "জামালপুর গান্ধী আশ্রম ও মুক্তিসংগ্রাম জাদুঘর (১৯৩৪)"
       },
-      "category": "hill",
+      "category": "museum",
       "coordinates": {
-        "lat": 24.9375,
-        "lng": 89.9378
+        "lat": 24.9852,
+        "lng": 89.8452
+      },
+      "upazila": {
+        "en": "Melandaha (Kapashatia)",
+        "bn": "Melandaha (Kapashatia)"
+      },
+      "howToReachFromSadar": {
+        "en": "25 min CNG/auto northwest via Melandaha Bazar along Jhenai riverbank in Kapashatia.",
+        "bn": "মেলান্দহ বাজার পেরিয়ে ঝিনাই নদীর তীরে কাপাসহাটিয়া গ্রামে সিএনজিতে ২৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 110
       },
       "story": {
-        "en": "Garo Hills border viewpoint in Bakshiganj alongside the historic 1934 Gandhi Ashram in Melandaha.",
-        "bn": "বকশীগঞ্জের গারো পাহাড়ের পাদদেশে সবুজ লাউচাপড়া ও মেলান্দহের ঐতিহাসিক গান্ধী আশ্রম।"
+        "en": "Founded in 1934 by Nasir Uddin Sarkar on Gandhian village self-reliance ideals; its dual Freedom Struggle Museum exhibits 1947–1971 archives.",
+        "bn": "১৯৩৪ সালে নাসির উদ্দিন সরকার প্রতিষ্ঠিত ঐতিহাসিক গান্ধী আশ্রম ও সমৃদ্ধ মুক্তিসংগ্রাম জাদুঘর।"
       },
       "openingHours": {
-        "en": "08:00–17:00",
-        "bn": "সকাল ৮:০০–বিকাল ৫:০০"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
-      "bestMonths": [10, 11, 12, 1, 2],
+      "bestMonths": [11, 12, 1, 2, 3],
       "unescoFlag": false,
       "media": [
         {
-          "url": "/images/photos/jamalpur-hero.webp",
+          "url": "/images/photos/gandhi-ashram-noakhali.webp",
           "alt": {
-            "en": "Lauchapra Hill Picnic Spot & Gandhi Ashram",
-            "bn": "লাউচাপড়া পাহাড় ও গান্ধী আশ্রম"
+            "en": "Jamalpur Gandhi Ashram & Freedom Museum (1934)",
+            "bn": "জামালপুর গান্ধী আশ্রম ও মুক্তিসংগ্রাম জাদুঘর (১৯৩৪)"
           },
-          "credit": "Anup Sadi (Wikimedia Commons)",
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jamalpur_Town_Junction_railway_station_(9)_(cropped).jpg",
-          "width": 1280,
-          "height": 720
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "jamalpur",
-        "lauchapra gandhi ashram jamuna",
-        "lauchapra hill picnic spot & gandhi ashram",
-        "লাউচাপড়া পাহাড় ও গান্ধী আশ্রম"
+        "gandhi ashram kapashatia melandaha",
+        "jamalpur gandhi ashram & freedom museum (1934)",
+        "জামালপুর গান্ধী আশ্রম ও মুক্তিসংগ্রাম জাদুঘর (১৯৩৪)"
       ]
     },
     {
-      "slug": "dayamoyee-temple-jamuna-fertilizer",
+      "slug": "lauchapra-garo-hill-park",
       "districtSlug": "jamalpur",
       "name": {
-        "en": "Dayamoyee Temple & Jamuna Jetty",
-        "bn": "দয়াময়ী মন্দির ও যমুনা সার কারখানা"
+        "en": "Lauchapra Garo Foothills & Khonjonkura Tower",
+        "bn": "লাউচাপড়া পাহাড়িকা অবকাশ ও খঞ্জনকুড়া"
+      },
+      "category": "hill",
+      "coordinates": {
+        "lat": 25.1985,
+        "lng": 89.9482
+      },
+      "upazila": {
+        "en": "Bakshiganj (Dhanua Kamalpur)",
+        "bn": "Bakshiganj (Dhanua Kamalpur)"
+      },
+      "howToReachFromSadar": {
+        "en": "1.2 hr bus/CNG north via Sherpur/Sreebardi or Bakshiganj to Dhanua Kamalpur border hills.",
+        "bn": "বকশীগঞ্জ–ধানুয়া কামালপুর সীমান্তপথে সিএনজি/বাসে ১ ঘণ্টা ১৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 120,
+        "max": 210
+      },
+      "story": {
+        "en": "60-ft green ridge watchtower overlooking cool acacia-shal Garo border valleys and historic 1971 Sector-11 Kamalpur battlefield monument.",
+        "bn": "গারো পাহাড়ের পাদদেশে সবুজ শাল-গজারির বন, ৬০ ফুট উঁচু ওয়াচটাওয়ার এবং ১১নং সেক্টরের কামালপুর মুক্তিযুদ্ধ স্মৃতিসৌধ।"
+      },
+      "entryFeeBdt": {
+        "min": 30,
+        "max": 30
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/sherpur-hero.webp",
+          "alt": {
+            "en": "Lauchapra Garo Foothills & Khonjonkura Tower",
+            "bn": "লাউচাপড়া পাহাড়িকা অবকাশ ও খঞ্জনকুড়া"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "jamalpur",
+        "lauchapra garo hill park",
+        "lauchapra garo foothills & khonjonkura tower",
+        "লাউচাপড়া পাহাড়িকা অবকাশ ও খঞ্জনকুড়া"
+      ]
+    },
+    {
+      "slug": "nakshi-kantha-palli-sadar",
+      "districtSlug": "jamalpur",
+      "name": {
+        "en": "Nakshi Kantha Artisan Guilds (Tomaltala/Chandpur)",
+        "bn": "জামালপুর জিআই নকশী কাঁথা পল্লী ও শোরুম"
       },
       "category": "heritage",
       "coordinates": {
-        "lat": 24.9515,
-        "lng": 89.9518
+        "lat": 24.9192,
+        "lng": 89.9482
+      },
+      "upazila": {
+        "en": "Jamalpur Sadar",
+        "bn": "Jamalpur Sadar"
+      },
+      "howToReachFromSadar": {
+        "en": "5 min rickshaw from Station Road into Tomaltala & Nayapara women's hand-stitching cooperatives.",
+        "bn": "স্টেশন রোড থেকে তমালতলা ও নয়াপাড়ায় রিকশায় ৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 45,
+        "max": 80
       },
       "story": {
-        "en": "17th-century terracotta Dayamoyee Temple in Jamalpur town paired with Jamuna riverbank views in Sarishabari.",
-        "bn": "সতেরো শতকের দয়াময়ী মন্দির ও সরিষাবাড়ীর যমুনা পাড়।"
+        "en": "Cooperative guilds empowering tens of thousands of Jamalpur needlewomen crafting vibrant running-stitch GI Nakshi Kantha quilts, panjabis & wall tapestries.",
+        "bn": "হাজারো গ্রামীণ নারীর সূচিশিল্পে তৈরি বিশ্বখ্যাত জিআই নকশী কাঁথা, শাড়ি ও হস্তশিল্পের প্রাণকেন্দ্র।"
       },
       "openingHours": {
-        "en": "08:00–17:30",
-        "bn": "সকাল ৮:০০–বিকাল ৫:৩০"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
-      "bestMonths": [10, 11, 12, 1, 2],
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/jamalpur-nakshi-kantha.webp",
+          "alt": {
+            "en": "Nakshi Kantha Artisan Guilds (Tomaltala/Chandpur)",
+            "bn": "জামালপুর জিআই নকশী কাঁথা পল্লী ও শোরুম"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "jamalpur",
+        "nakshi kantha palli sadar",
+        "nakshi kantha artisan guilds (tomaltala/chandpur)",
+        "জামালপুর জিআই নকশী কাঁথা পল্লী ও শোরুম"
+      ]
+    },
+    {
+      "slug": "dayamoyee-temple-and-louis-village",
+      "districtSlug": "jamalpur",
+      "name": {
+        "en": "Dayamoyee 17th-c Temple & Louis Village Eco Park",
+        "bn": "দয়াময়ী মন্দির ও লুইস ভিলেজ পার্ক"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 24.9295,
+        "lng": 89.9448
+      },
+      "upazila": {
+        "en": "Jamalpur Sadar / Beltia",
+        "bn": "Jamalpur Sadar / Beltia"
+      },
+      "howToReachFromSadar": {
+        "en": "Dayamoyee Temple stands centrally in Zero Point; Louis Village Resort sits 10 min out at Beltia.",
+        "bn": "দয়াময়ী মন্দির জিরো পয়েন্টের পাশেই এবং লুইস ভিলেজ বেল্টিয়ায় ১০ মিনিটের পথ।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 110
+      },
+      "story": {
+        "en": "320-year-old Shahi-era Kali temple founded in 1698 beside tranquil Beltia lakes and family park lawns.",
+        "bn": "১৬৯৮ সালে প্রতিষ্ঠিত তিনশো বছরের দয়াময়ী মন্দির এবং বেল্টিয়ার মনোরম লুইস ভিলেজ রিসোর্ট-পার্ক।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
       "unescoFlag": false,
       "media": [
         {
           "url": "/images/photos/jamalpur-hero.webp",
           "alt": {
-            "en": "Dayamoyee Temple & Jamuna Jetty",
-            "bn": "দয়াময়ী মন্দির ও যমুনা সার কারখানা"
+            "en": "Dayamoyee 17th-c Temple & Louis Village Eco Park",
+            "bn": "দয়াময়ী মন্দির ও লুইস ভিলেজ পার্ক"
           },
-          "credit": "Anup Sadi (Wikimedia Commons)",
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jamalpur_Town_Junction_railway_station_(9)_(cropped).jpg",
-          "width": 1280,
-          "height": 720
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "jamalpur",
-        "dayamoyee temple jamuna fertilizer",
-        "dayamoyee temple & jamuna jetty",
-        "দয়াময়ী মন্দির ও যমুনা সার কারখানা"
+        "dayamoyee temple and louis village",
+        "dayamoyee 17th-c temple & louis village eco park",
+        "দয়াময়ী মন্দির ও লুইস ভিলেজ পার্ক"
+      ]
+    },
+    {
+      "slug": "old-brahmaputra-and-sarishabari-ghat",
+      "districtSlug": "jamalpur",
+      "name": {
+        "en": "Old Brahmaputra Promenade & Jamuna Tarakandi Bank",
+        "bn": "পুরাতন ব্রহ্মপুত্র পাড় ও যমুনা-তারাকান্দি"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 24.9408,
+        "lng": 89.9625
+      },
+      "upazila": {
+        "en": "Sadar / Sarishabari",
+        "bn": "Sadar / Sarishabari"
+      },
+      "howToReachFromSadar": {
+        "en": "Brahmaputra Ferry Ghat sits 8 min northeast of Sadar; Sarishabari/Tarakandi lies 40 min south.",
+        "bn": "ব্রহ্মপুত্র ঘাট শহরের উত্তরে ৮ মিনিট; তারাকান্দি দক্ষিণে ৪০ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 100
+      },
+      "story": {
+        "en": "Breezy riverbank pier where country boats drift cleanly past town beside the sprawling industrial landscape of Jamuna Fertilizer & Bahadurabad rail memories.",
+        "bn": "পুরাতন ব্রহ্মপুত্র নদের শীতল তীর এবং ঐতিহাসিক বাহাদুরাবাদ ঘাট স্মৃতি।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/jamalpur-hero.webp",
+          "alt": {
+            "en": "Old Brahmaputra Promenade & Jamuna Tarakandi Bank",
+            "bn": "পুরাতন ব্রহ্মপুত্র পাড় ও যমুনা-তারাকান্দি"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "jamalpur",
+        "old brahmaputra and sarishabari ghat",
+        "old brahmaputra promenade & jamuna tarakandi bank",
+        "পুরাতন ব্রহ্মপুত্র পাড় ও যমুনা-তারাকান্দি"
       ]
     }
   ],
   "foods": [
     {
-      "slug": "jamalpur-chhana-pitha-duck",
+      "slug": "jamalpur-milli-pitha-pithali",
       "districtSlug": "jamalpur",
       "name": {
-        "en": "Jamalpur Millee & Chhana Sweets",
-        "bn": "জামালপুরের ঐতিহ্যবাহী মিল্লী ও ছানার পায়েস"
+        "en": "Jamalpur Traditional Pithali (Manda/Beef Rice Stew)",
+        "bn": "জামালপুরের ঐতিহ্যবাহী 'পিঠালি' (মাংস-চালের মিল্লি)"
       },
       "description": {
-        "en": "Slow-simmered traditional rice-and-beef millee stew served with chhana payesh at village feasts.",
-        "bn": "জামালপুরের মেজবানি খ্যাতিসম্পন্ন মিল্লী (পিঠালি) ও খাঁটি ছানার পায়েস।"
+        "en": "Jamalpur's beloved signature feast dish: tender slow-cooked beef brisket simmered velvety thick with toasted rice-flour slurry and whole garlic.",
+        "bn": "ভোজ উৎসবের প্রাণ জামালপুরের নিজস্ব ঐতিহ্যবাহী পিঠালি—চালের গুঁড়া ও আস্ত রসুনে রান্না ঝোল-ঘন মাংসের বিশেষ পদ।"
       },
       "priceRangeBdt": {
-        "min": 160,
-        "max": 360
+        "min": 180,
+        "max": 350
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Jamalpur Heritage Kitchen",
-            "bn": "জামালপুর ঐতিহ্যবাহী খাবার"
+            "en": "Dayamoyee / Station Road Local Hotels",
+            "bn": "দয়াময়ী ও স্টেশন রোড হোটেল"
           },
           "area": {
-            "en": "Station Road & Dayamoyee More",
-            "bn": "স্টেশন রোড ও দয়াময়ী মোড়"
+            "en": "Sadar",
+            "bn": "সদর"
           }
         }
       ],
       "media": {
-        "url": "/images/photos/khulna-chui-jhal-beef.webp",
+        "url": "/images/photos/kacchi-biryani.webp",
         "alt": {
-          "en": "Jamalpur Millee & Chhana Sweets",
-          "bn": "জামালপুরের ঐতিহ্যবাহী মিল্লী ও ছানার পায়েস"
+          "en": "Jamalpur Traditional Pithali (Manda/Beef Rice Stew)",
+          "bn": "জামালপুরের ঐতিহ্যবাহী 'পিঠালি' (মাংস-চালের মিল্লি)"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "jamalpur",
-        "jamalpur chhana pitha duck",
-        "jamalpur millee & chhana sweets",
-        "জামালপুরের ঐতিহ্যবাহী মিল্লী ও ছানার পায়েস"
+        "jamalpur milli pitha pithali",
+        "jamalpur traditional pithali (manda/beef rice stew)",
+        "জামালপুরের ঐতিহ্যবাহী 'পিঠালি' (মাংস-চালের মিল্লি)"
       ]
     },
     {
-      "slug": "jamalpur-signature-specialty",
+      "slug": "jamalpur-kalo-bhuna-doi-chira",
       "districtSlug": "jamalpur",
       "name": {
-        "en": "Muktagachha Monda & River Pabda",
-        "bn": "মুক্তাগাছার মণ্ডা ও ব্রহ্মপুত্রের পাবদা"
+        "en": "Islampur Shahi Doi & Chhanar Sandesh",
+        "bn": "ইসলামপুর-জামালপুরের দই ও ছানার সন্দেশ"
       },
       "description": {
-        "en": "Melt-in-the-mouth traditional chhana monda sweets alongside fresh Old Brahmaputra pabda curry.",
-        "bn": "শতবর্ষী ঐতিহ্যবাহী ছানার মণ্ডা ও পুরাতন ব্রহ্মপুত্রের তাজা পাবদা মাছের ঝোল।"
+        "en": "Creamy earthen curd and fresh saffron-sandesh enjoyed warmly across Station Road & Dewanganj.",
+        "bn": "ইসলামপুর ও সদর বাজারের খাঁটি দুধের দই ও ছানা মিষ্টি।"
       },
       "priceRangeBdt": {
-        "min": 160,
+        "min": 90,
+        "max": 240
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Mouchak / Gopal Mistanna Jamalpur",
+            "bn": "মৌচাক মিষ্টান্ন"
+          },
+          "area": {
+            "en": "Tomaltala",
+            "bn": "তমালতলা"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/bogurar-doi-gi.webp",
+        "alt": {
+          "en": "Islampur Shahi Doi & Chhanar Sandesh",
+          "bn": "ইসলামপুর-জামালপুরের দই ও ছানার সন্দেশ"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "jamalpur",
+        "jamalpur kalo bhuna doi chira",
+        "islampur shahi doi & chhanar sandesh",
+        "ইসলামপুর-জামালপুরের দই ও ছানার সন্দেশ"
+      ]
+    },
+    {
+      "slug": "brahmaputra-pabda-boal-curry",
+      "districtSlug": "jamalpur",
+      "name": {
+        "en": "Old Brahmaputra Fresh Koi, Pabda & Tulshimala Rice",
+        "bn": "ব্রহ্মপুত্রের তাজা কই-পাবদা ও গরম ভাত"
+      },
+      "description": {
+        "en": "Wild-caught Brahmaputra fish curried light with mustard and local winter greens.",
+        "bn": "পুরাতন ব্রহ্মপুত্র নদের টাটকা কই-পাবদা ভুনা ও তুলসীমালা চালের ভাত।"
+      },
+      "priceRangeBdt": {
+        "min": 200,
         "max": 420
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Jamalpur Central Bazaar & Heritage Hotels",
-            "bn": "জামালপুর কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+            "en": "Louis Village / Rayhan Kitchen",
+            "bn": "রায়হান ও লুইস ভিলেজ রেস্তোরাঁ"
           },
           "area": {
-            "en": "Jamalpur Sadar",
-            "bn": "জামালপুর সদর"
+            "en": "Beltia / Sadar",
+            "bn": "বেল্টিয়া / সদর"
           }
         }
       ],
       "media": {
-        "url": "/images/photos/mymensingh-monda-sweets.webp",
+        "url": "/images/photos/bangladesh-hilsa-ilish.webp",
         "alt": {
-          "en": "Muktagachha Monda & River Pabda",
-          "bn": "মুক্তাগাছার মণ্ডা ও ব্রহ্মপুত্রের পাবদা"
+          "en": "Old Brahmaputra Fresh Koi, Pabda & Tulshimala Rice",
+          "bn": "ব্রহ্মপুত্রের তাজা কই-পাবদা ও গরম ভাত"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-26",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "jamalpur",
-        "muktagachha monda & river pabda",
-        "মুক্তাগাছার মণ্ডা ও ব্রহ্মপুত্রের পাবদা"
+        "brahmaputra pabda boal curry",
+        "old brahmaputra fresh koi, pabda & tulshimala rice",
+        "ব্রহ্মপুত্রের তাজা কই-পাবদা ও গরম ভাত"
       ]
     }
   ],
@@ -275,234 +589,598 @@
   ],
   "routes": [
     {
-      "id": "dhaka-jamalpur-train",
+      "id": "dhaka-jamalpur-train-1",
       "districtSlug": "jamalpur",
       "origin": "dhaka",
       "summaryMode": "train",
       "easiestBadge": true,
-      "totalDistanceKm": 178,
+      "totalDistanceKm": 174,
       "totalDurationMin": {
-        "min": 204,
-        "max": 276
+        "min": 230,
+        "max": 265
       },
       "totalFareBdt": {
-        "min": 210,
-        "max": 650
+        "min": 225,
+        "max": 720
       },
-      "tips": {
-        "en": "Teesta, Brahmaputra, and Jamalpur Express run directly from Dhaka.",
-        "bn": "তিস্তা, ব্রহ্মপুত্র ও জামালপুর এক্সপ্রেস ট্রেনে সরাসরি ৪ ঘণ্টায় যাওয়া যায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Shovon Chair (Tista / Agnibina / Jamalpur / Brahmaputra)",
+            "bn": "শোভন চেয়ার"
+          },
+          "fareBdt": {
+            "min": 225,
+            "max": 225
+          }
+        },
+        {
+          "className": {
+            "en": "Snigdha (AC Chair)",
+            "bn": "স্নিগ্ধা (এসি)"
+          },
+          "fareBdt": {
+            "min": 432,
+            "max": 432
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Tista (07:30), Agnibina (11:00), Jamalpur Express (10:00), Brahmaputra (18:15) & Jamuna (16:45) run directly from Kamalapur to Jamalpur & Dewanganj daily",
+        "bn": "তিস্তা, অগ্নিবীণা, জামালপুর, ব্রহ্মপুত্র ও যমুনা এক্সপ্রেস প্রতিদিন কমলাপুর থেকে সরাসরি জামালপুর-দেওয়ানগঞ্জ যায়"
       },
+      "localLastMile": {
+        "en": "Jamalpur Town Station exits straight onto Tomaltala Nakshi Kantha Hub",
+        "bn": "জামালপুর টাউন স্টেশন থেকেই নকশী কাঁথা শোরুম ও মেলান্দহ সিএনজি মেলে"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "train",
           "fromHub": {
-            "en": "Kamalapur Railway Station, Dhaka",
-            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+            "en": "Dhaka Kamalapur",
+            "bn": "ঢাকা কমলাপুর"
           },
           "toHub": {
-            "en": "Jamalpur Sadar",
-            "bn": "জামালপুর সদর"
+            "en": "Jamalpur Town / Melandaha",
+            "bn": "জামালপুর টাউন / মেলান্দহ"
           },
-          "operators": [],
+          "operators": [
+            "Tista Express",
+            "Agnibina Express",
+            "Jamalpur Express",
+            "Brahmaputra Express"
+          ],
           "durationMin": {
-            "min": 204,
-            "max": 276
+            "min": 230,
+            "max": 265
           },
           "fareBdt": {
-            "min": 210,
-            "max": 650
-          },
-          "note": {
-            "en": "Teesta, Brahmaputra, and Jamalpur Express run directly from Dhaka.",
-            "bn": "তিস্তা, ব্রহ্মপুত্র ও জামালপুর এক্সপ্রেস ট্রেনে সরাসরি ৪ ঘণ্টায় যাওয়া যায়।"
+            "min": 225,
+            "max": 720
           }
         }
       ],
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["jamalpur", "dhaka", "train", "dhaka to jamalpur"]
     },
     {
-      "id": "dhaka-jamalpur-bus-alt",
+      "id": "dhaka-jamalpur-bus-2",
       "districtSlug": "jamalpur",
       "origin": "dhaka",
       "summaryMode": "bus",
       "easiestBadge": false,
-      "totalDistanceKm": 178,
+      "totalDistanceKm": 168,
       "totalDurationMin": {
-        "min": 213,
-        "max": 284
+        "min": 255,
+        "max": 293
       },
       "totalFareBdt": {
-        "min": 392,
-        "max": 748
+        "min": 400,
+        "max": 650
       },
-      "tips": {
-        "en": "Frequent AC and non-AC coaches depart Gabtoli, Mohakhali, or Sayedabad for Jamalpur throughout the day.",
-        "bn": "ঢাকার গাবতলী, মহাখালী বা সায়েদাবাদ থেকে সারা দিন জামালপুর-গামী এসি ও নন-এসি বাস পাওয়া যায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Direct Coach (Rajib / City Link / Mahanagar)",
+            "bn": "সরাসরি কোচ (রাজীব / মহানগর)"
+          },
+          "fareBdt": {
+            "min": 420,
+            "max": 420
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "06:00–23:00 every 25 min from Dhaka Mohakhali Bus Terminal via Tangail–Dhanbari directly to Gatepar / Ferry Ghat",
+        "bn": "মহাখালী থেকে টাঙ্গাইল–মধুপুর হয়ে সরাসরি রাজীব ও মহানগর বাস"
       },
+      "localLastMile": {
+        "en": "Drop at Gatepar or Station Road cleanly beside Tomaltala",
+        "bn": "গেটপাড় ও স্টেশন রোডে নামলেই শহরের কেন্দ্র"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "bus",
           "fromHub": {
-            "en": "Gabtoli / Sayedabad / Mohakhali Terminal, Dhaka",
-            "bn": "গাবতলী / সায়েদাবাদ / মহাখালী টার্মিনাল, ঢাকা"
+            "en": "Dhaka (Mohakhali)",
+            "bn": "ঢাকা (মহাখালী)"
           },
           "toHub": {
-            "en": "Jamalpur Bus Stand",
-            "bn": "জামালপুর বাস স্ট্যান্ড"
+            "en": "Jamalpur (Gatepar/Terminal)",
+            "bn": "জামালপুর"
           },
-          "operators": [],
+          "operators": ["Rajib Paribahan", "City Link", "Mahanagar Express"],
           "durationMin": {
-            "min": 213,
-            "max": 284
+            "min": 255,
+            "max": 293
           },
           "fareBdt": {
-            "min": 392,
-            "max": 748
-          },
-          "note": {
-            "en": "Direct highway coach option with flexible departure times.",
-            "bn": "সরাসরি মহাসড়ক বাস রুট; সুবিধাজনক সময়ে ছাড়ে।"
+            "min": 400,
+            "max": 650
           }
         }
       ],
-      "lastVerified": "2026-12-26",
-      "updatedAt": "2026-12-26",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["jamalpur", "dhaka", "bus", "dhaka to jamalpur"]
     }
   ],
   "stays": [
     {
-      "id": "stay-jamalpur-primary",
+      "id": "stay-jamalpur-1",
       "districtSlug": "jamalpur",
       "name": {
-        "en": "Lauchapra Hill Resort / Hotel Rony International",
-        "bn": "লাউচাপড়া রিসোর্ট / হোটেল রনি, জামালপুর"
+        "en": "Louis Village Resort & Park Cottages",
+        "bn": "লুইস ভিলেজ রিসোর্ট"
       },
       "tier": "mid",
       "area": {
-        "en": "Bakshiganj & Station Road",
-        "bn": "বকশীগঞ্জ ও স্টেশন রোড"
+        "en": "Beltia",
+        "bn": "বেল্টিয়া"
       },
+      "address": {
+        "en": "Beltia–Tangail Rd, Jamalpur Sadar",
+        "bn": "বেল্টিয়া, জামালপুর"
+      },
+      "amenities": ["ac", "wifi", "garden", "park", "restaurant"],
       "priceBandBdt": {
-        "min": 1300,
-        "max": 4200
+        "min": 2500,
+        "max": 5800
       },
       "isSponsored": false,
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["jamalpur", "lauchapra hill resort / hotel rony international"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["jamalpur", "louis village resort & park cottages", "লুইস ভিলেজ রিসোর্ট"]
+    },
+    {
+      "id": "stay-jamalpur-2",
+      "districtSlug": "jamalpur",
+      "name": {
+        "en": "Hotel Al-Rayhan & Sajjad International",
+        "bn": "হোটেল রায়হান ও সাজ্জাদ ইন্টারন্যাশনাল"
+      },
+      "tier": "budget",
+      "area": {
+        "en": "Station Road",
+        "bn": "স্টেশন রোড"
+      },
+      "address": {
+        "en": "Station Road, Jamalpur Sadar",
+        "bn": "স্টেশন রোড, জামালপুর"
+      },
+      "amenities": ["ac", "wifi"],
+      "priceBandBdt": {
+        "min": 1000,
+        "max": 2400
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "jamalpur",
+        "hotel al-rayhan & sajjad international",
+        "হোটেল রায়হান ও সাজ্জাদ ইন্টারন্যাশনাল"
+      ]
+    },
+    {
+      "id": "stay-jamalpur-3",
+      "districtSlug": "jamalpur",
+      "name": {
+        "en": "Jamalpur District Council Dak Bungalow & Lauchapra Rest House",
+        "bn": "জেলা পরিষদ ডাকবাংলো ও লাউচাপড়া রেস্ট হাউস"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Sadar / Lauchapra",
+        "bn": "সদর / লাউচাপড়া"
+      },
+      "address": {
+        "en": "Station Rd / Lauchapra Hill, Jamalpur",
+        "bn": "লাউচাপড়া / সদর"
+      },
+      "amenities": ["ac", "garden", "security"],
+      "priceBandBdt": {
+        "min": 1600,
+        "max": 3200
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "jamalpur",
+        "jamalpur district council dak bungalow & lauchapra rest house",
+        "জেলা পরিষদ ডাকবাংলো ও লাউচাপড়া রেস্ট হাউস"
+      ]
     }
   ],
   "traditions": [
     {
-      "slug": "jamalpur-living-tradition",
+      "slug": "jamalpur-tradition-1",
       "districtSlug": "jamalpur",
       "name": {
-        "en": "GI Jamalpur Nakshi Kantha",
-        "bn": "জামালপুরের জিআই নকশীকাঁথা"
+        "en": "GI Jamalpur Nakshi Kantha Needlecraft",
+        "bn": "জামালপুরের জিআই নকশী কাঁথা সূচিশিল্প"
       },
       "description": {
-        "en": "Bangladesh's premier GI-recognized Nakshi Kantha embroidery hub crafted by tens of thousands of women artisans.",
-        "bn": "জামালপুরের হাজার হাজার নারী কারিগরের হাতে বোনা দেশবিখ্যাত জিআই নকশীকাঁথা।"
+        "en": "Over 50,000 village women across Jamalpur hand-embroider floral-legend kanthas recognized nationwide as official GI heritage.",
+        "bn": "৫০ হাজারেরও বেশি গ্রামীণ নারীর হাতে সূচিকর্মে বোনা নকশী কাঁথা বাংলাদেশের গর্বিত জিআই পণ্য।"
       },
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["jamalpur", "gi jamalpur nakshi kantha", "জামালপুরের জিআই নকশীকাঁথা"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "jamalpur",
+        "gi jamalpur nakshi kantha needlecraft",
+        "জামালপুরের জিআই নকশী কাঁথা সূচিশিল্প"
+      ]
+    },
+    {
+      "slug": "jamalpur-tradition-2",
+      "districtSlug": "jamalpur",
+      "name": {
+        "en": "Pithali Feast Tradition of Melandaha–Islampur",
+        "bn": "জামালপুরের ঐতিহ্যবাহী পিঠালি ভোজ"
+      },
+      "description": {
+        "en": "Traditional rural community hospitality centers around cauldrons of rice-thickened beef Pithali served on banana leaves.",
+        "bn": "মেজবান বা সামাজিক অনুষ্ঠানে কলাপাতায় চালের গুঁড়ার ঘন ঝোলের গরুর মাংস 'পিঠালি' খাওয়ার রীতি।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "jamalpur",
+        "pithali feast tradition of melandaha–islampur",
+        "জামালপুরের ঐতিহ্যবাহী পিঠালি ভোজ"
+      ]
     }
   ],
   "stories": [
     {
-      "slug": "jamalpur-short-history",
+      "slug": "jamalpur-story-1",
       "districtSlug": "jamalpur",
       "title": {
-        "en": "Capital of Nakshi Kantha & Old Brahmaputra Plains",
-        "bn": "নকশীকাঁথার রাজধানী জামালপুর"
+        "en": "1934: Mahatma Gandhi's Ideal in Kapashatia",
+        "bn": "কাপাসহাটিয়ার ১৯৩৪ সালের গান্ধী আশ্রম"
       },
       "summary": {
-        "en": "Where GI-certified hand embroidery sustains rural artistry.",
-        "bn": "জিআই স্বীকৃত নকশীকাঁথা ও মেলান্দহ গান্ধী আশ্রমের ইতিহাস।"
+        "en": "Khadi spinning and village empowerment stayed rooted beside Jhenai River for 90 years.",
+        "bn": "চরকায় সুতা কাটা ও স্বনির্ভর গ্রাম গড়ার লক্ষ্যে প্রতিষ্ঠিত আশ্রম।"
       },
       "body": {
-        "en": "Along the Old Brahmaputra, Jamalpur grew from a Mughal-era river outpost (Singhjani) into Bangladesh's foremost hub for GI-certified Nakshi Kantha needlecraft.",
-        "bn": "পুরাতন ব্রহ্মপুত্র তীরের জামালপুর আজ বাংলাদেশের নকশীকাঁথা শিল্পের প্রধান কেন্দ্র।"
+        "en": "Founded in 1934 by Nasir Uddin Sarkar, Kapashatia's Gandhi Ashram transformed after 1971 into a cherished Museum preserving rare historical photographs.",
+        "bn": "স্বদেশী আন্দোলন থেকে মুক্তিযুদ্ধ পর্যন্ত সংগ্রামের স্মৃতি এই জাদুঘরে সংরক্ষিত আছে।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "jamalpur",
-        "jamalpur history",
-        "capital of nakshi kantha & old brahmaputra plains",
-        "নকশীকাঁথার রাজধানী জামালপুর"
+        "history",
+        "1934: mahatma gandhi's ideal in kapashatia",
+        "কাপাসহাটিয়ার ১৯৩৪ সালের গান্ধী আশ্রম"
+      ]
+    },
+    {
+      "slug": "jamalpur-story-2",
+      "districtSlug": "jamalpur",
+      "title": {
+        "en": "How Jamalpur Women Turned Old Saris Into Global Art",
+        "bn": "পুরনো শাড়ি থেকে বিশ্ববাজারে নকশী কাঁথার জয়যাত্রা"
+      },
+      "summary": {
+        "en": "Traditional running-stitch memory blankets evolved into sustainable GI livelihoods.",
+        "bn": "গ্রামীণ মায়ের হাতের সূচিকর্ম এখন আন্তর্জাতিক ফ্যাশন ও অর্থনীতির অংশ।"
+      },
+      "body": {
+        "en": "From intricate geometric Lotus motifs along the Brahmaputra to Tomaltala export showrooms, Jamalpur remains Bangladesh's true Nakshi Kantha capital.",
+        "bn": "তমালতলা ও শহরের অলিগলিতে আজও শত শত কর্মশালায় বোনা হচ্ছে এই অমর শিল্প।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "jamalpur",
+        "history",
+        "how jamalpur women turned old saris into global art",
+        "পুরনো শাড়ি থেকে বিশ্ববাজারে নকশী কাঁথার জয়যাত্রা"
       ]
     }
   ],
   "events": [
     {
-      "slug": "jamalpur-annual-festival",
+      "slug": "jamalpur-event-1",
       "districtSlug": "jamalpur",
       "name": {
-        "en": "Jamalpur Baishakhi & Winter Folk Fair",
-        "bn": "জামালপুর বৈশাখী ও শীতকালীন লোকমেলা"
+        "en": "Kamalpur Liberation Day (Dec 4) & Kantha Craft Mela",
+        "bn": "কামালপুর মুক্ত দিবস ও নকশী কাঁথা মেলা"
       },
       "description": {
-        "en": "Seasonal cultural fair in Jamalpur featuring local artisans, pitha stalls, folk music, and riverside gatherings.",
-        "bn": "জামালপুর জেলার ঐতিহ্যবাহী হস্তশিল্প, পিঠা উৎসব ও লোকসংগীতের বার্ষিক মেলা।"
+        "en": "Dec 4 Sector-11 memorial ceremony at Kamalpur beside winter Nakshi Kantha exhibitions in Sadar.",
+        "bn": "৪ ডিসেম্বর কামালপুর মুক্তিযুদ্ধ দিবস ও শীতকালীন নকশী কাঁথা প্রদর্শনী।"
       },
-      "months": [4, 11, 12],
-      "banglaCalendarNote": {
-        "en": "1st Boishakh & Agrahayan",
-        "bn": "১লা বৈশাখ ও অগ্রহায়ণ"
-      },
+      "months": [12, 1],
       "location": {
-        "en": "Jamalpur Sadar Town",
-        "bn": "জামালপুর সদর"
+        "en": "Kamalpur & Tomaltala",
+        "bn": "কামালপুর ও তমালতলা"
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["jamalpur", "festival", "mela", "jamalpur"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "jamalpur",
+        "festival",
+        "kamalpur liberation day (dec 4) & kantha craft mela",
+        "কামালপুর মুক্ত দিবস ও নকশী কাঁথা মেলা"
+      ]
     }
   ],
   "itineraries": [
     {
-      "slug": "jamalpur-weekend-itinerary",
+      "slug": "jamalpur-itinerary-1",
       "districtSlug": "jamalpur",
       "title": {
-        "en": "2-Day Jamalpur Explorer Plan",
-        "bn": "জামালপুর ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+        "en": "Gandhi Ashram, Nakshi Kantha & Lauchapra Garo Hills (2 Days)",
+        "bn": "গান্ধী আশ্রম, নকশী কাঁথা ও লাউচাপড়া ২ দিনের ভ্রমণ"
       },
       "durationDays": 2,
       "summary": {
-        "en": "A balanced two-day route from Dhaka covering Lauchapra Hill Picnic Spot & Gandhi Ashram, signature local dishes, and cultural landmarks.",
-        "bn": "ঢাকা থেকে যাতায়াতসহ লাউচাপড়া পাহাড় ও গান্ধী আশ্রম, স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+        "en": "Day 1 Tista Express -> Tomaltala Nakshi Kantha & Dayamoyee -> Melandaha Gandhi Ashram -> Pithali dinner; Day 2 Lauchapra Garo Hills.",
+        "bn": "১ম দিন নকশী কাঁথা, গান্ধী আশ্রম ও পিঠালি ডিনার; ২য় দিন লাউচাপড়া গারো পাহাড়।"
       },
       "days": [
         {
           "dayNumber": 1,
           "title": {
-            "en": "Arrival & Lauchapra Hill Picnic Spot & Gandhi Ashram",
-            "bn": "আগমন ও লাউচাপড়া পাহাড় ও গান্ধী আশ্রম"
+            "en": "Nakshi Kantha Guilds & Gandhi Ashram",
+            "bn": "নকশী কাঁথা ও গান্ধী আশ্রম"
           },
-          "placeSlugs": ["lauchapra-gandhi-ashram-jamuna"],
+          "placeSlugs": [
+            "nakshi-kantha-palli-sadar",
+            "dayamoyee-temple-and-louis-village",
+            "gandhi-ashram-kapashatia-melandaha"
+          ],
           "summary": {
-            "en": "Arrive from Dhaka, check into your local stay, explore Lauchapra Hill Picnic Spot & Gandhi Ashram, and enjoy Jamalpur Millee & Chhana Sweets for dinner.",
-            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে লাউচাপড়া পাহাড় ও গান্ধী আশ্রম ঘুরে দেখুন এবং রাতে জামালপুরের ঐতিহ্যবাহী মিল্লী ও ছানার পায়েস উপভোগ করুন।"
+            "en": "Nakshi Kantha Guilds & Gandhi Ashram",
+            "bn": "নকশী কাঁথা ও গান্ধী আশ্রম"
           }
         },
         {
           "dayNumber": 2,
           "title": {
-            "en": "Dayamoyee Temple & Jamuna Jetty & Return to Dhaka",
-            "bn": "দয়াময়ী মন্দির ও যমুনা সার কারখানা ও ঢাকায় ফেরা"
+            "en": "Lauchapra Hills & Old Brahmaputra",
+            "bn": "লাউচাপড়া পাহাড় ও ব্রহ্মপুত্র"
           },
-          "placeSlugs": ["dayamoyee-temple-jamuna-fertilizer"],
+          "placeSlugs": ["lauchapra-garo-hill-park", "old-brahmaputra-and-sarishabari-ghat"],
           "summary": {
-            "en": "Morning visit to Dayamoyee Temple & Jamuna Jetty, pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
-            "bn": "সকালে দয়াময়ী মন্দির ও যমুনা সার কারখানা ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+            "en": "Lauchapra Hills & Old Brahmaputra",
+            "bn": "লাউচাপড়া পাহাড় ও ব্রহ্মপুত্র"
           }
         }
       ],
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["jamalpur", "itinerary", "2 day plan", "jamalpur"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "jamalpur",
+        "itinerary",
+        "gandhi ashram, nakshi kantha & lauchapra garo hills (2 days)",
+        "গান্ধী আশ্রম, নকশী কাঁথা ও লাউচাপড়া ২ দিনের ভ্রমণ"
+      ]
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest-jamalpur-1",
+      "districtSlug": "jamalpur",
+      "name": {
+        "en": "Louis Village Resort Restaurant",
+        "bn": "লুইস ভিলেজ রিসোর্ট রেস্তোরাঁ"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Beltia",
+        "bn": "বেল্টিয়া"
+      },
+      "address": {
+        "en": "Beltia–Tangail Rd, Jamalpur Sadar",
+        "bn": "বেল্টিয়া, জামালপুর সদর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Traditional Pithali Beef, Duck & Thai Combo",
+          "bn": "জামালপুরের ঐতিহ্যবাহী পিঠালি ও হাঁস ভুনা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 280,
+        "max": 650
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["jamalpur", "louis village resort restaurant", "লুইস ভিলেজ রিসোর্ট রেস্তোরাঁ"]
+    },
+    {
+      "id": "rest-jamalpur-2",
+      "districtSlug": "jamalpur",
+      "name": {
+        "en": "Hotel Rayhan & Al-Amin Dine",
+        "bn": "রায়হান ও আল-আমিন হোটেল"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Station Road / Tomaltala",
+        "bn": "স্টেশন রোড"
+      },
+      "address": {
+        "en": "Station Road, Near Rail Gate, Jamalpur",
+        "bn": "স্টেশন রোড, জামালপুর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Pithali Curry, Mutton & Fresh River Fish",
+          "bn": "গরুর পিঠালি, খাসির মাংস ও মাছ"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 180,
+        "max": 420
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["jamalpur", "hotel rayhan & al-amin dine", "রায়হান ও আল-আমিন হোটেল"]
+    },
+    {
+      "id": "rest-jamalpur-3",
+      "districtSlug": "jamalpur",
+      "name": {
+        "en": "Mouchak & Boro Bazar Mistanna",
+        "bn": "মৌচাক মিষ্টান্ন ভাণ্ডার"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "Tomaltala Mor",
+        "bn": "তমালতলা"
+      },
+      "address": {
+        "en": "Tomaltala Main Rd, Jamalpur Sadar",
+        "bn": "তমালতলা, জামালপুর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Monda, Rasmalai & Sweet Curd",
+          "bn": "মণ্ডা, রসমালাই ও দই"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 90,
+        "max": 250
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["jamalpur", "mouchak & boro bazar mistanna", "মৌচাক মিষ্টান্ন ভাণ্ডার"]
+    },
+    {
+      "id": "rest-jamalpur-4",
+      "districtSlug": "jamalpur",
+      "name": {
+        "en": "Kutum Bari & Chillax Jamalpur",
+        "bn": "কুটুমবাড়ি ও চিলাক্স রেস্তোরাঁ"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Sheikh Hasina Cultural City Rd",
+        "bn": "মেডিকেল / কলেজ রোড"
+      },
+      "address": {
+        "en": "Fauzdari–College Road, Jamalpur",
+        "bn": "ফৌজদারী মোড়, জামালপুর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Kacchi, Chicken Grill & Pasta",
+          "bn": "কাচ্চি ও গ্রিল চিকেন"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 240,
+        "max": 520
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["jamalpur", "kutum bari & chillax jamalpur", "কুটুমবাড়ি ও চিলাক্স রেস্তোরাঁ"]
+    },
+    {
+      "id": "rest-jamalpur-5",
+      "districtSlug": "jamalpur",
+      "name": {
+        "en": "Lauchapra Hill Eco Cafe",
+        "bn": "লাউচাপড়া পাহাড়িকা ক্যান্টিন"
+      },
+      "type": "local-bazaar",
+      "area": {
+        "en": "Lauchapra, Bakshiganj",
+        "bn": "লাউচাপড়া"
+      },
+      "address": {
+        "en": "Lauchapra Recreation Park, Bakshiganj",
+        "bn": "লাউচাপড়া, বকশীগঞ্জ"
+      },
+      "signatureDishes": [
+        {
+          "en": "Bhuna Khichuri, Egg & Mountain Tea",
+          "bn": "ভুনা খিচুড়ি, ডিম ভুনা ও চা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 150,
+        "max": 320
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["jamalpur", "lauchapra hill eco cafe", "লাউচাপড়া পাহাড়িকা ক্যান্টিন"]
+    }
+  ],
+  "heritages": [
+    {
+      "slug": "jamalpur-heritage-1",
+      "districtSlug": "jamalpur",
+      "name": {
+        "en": "GI Nakshi Kantha & 1934 Kapashatia Gandhi Ashram",
+        "bn": "জিআই নকশী কাঁথা ও গান্ধী আশ্রম"
+      },
+      "heritageType": "cultural",
+      "summary": {
+        "en": "National Nakshi Kantha artisan center paired with 1934 Gandhi Ashram & 1698 Dayamoyee Shrine.",
+        "bn": "নকশী কাঁথা সূচিশিল্প, ১৯৩৪ সালের গান্ধী আশ্রম ও ১৬৯৮ সালের দয়াময়ী মন্দির।"
+      },
+      "period": {
+        "en": "1698–1934 CE",
+        "bn": "১৬৯৮–১৯৩৪"
+      },
+      "unescoFlag": false,
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "jamalpur",
+        "gi nakshi kantha & 1934 kapashatia gandhi ashram",
+        "জিআই নকশী কাঁথা ও গান্ধী আশ্রম"
+      ]
     }
   ]
 }

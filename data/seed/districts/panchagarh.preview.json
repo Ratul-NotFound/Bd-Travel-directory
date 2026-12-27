@@ -8,21 +8,13 @@
     "division": "rangpur",
     "tier": "preview",
     "tagline": {
-      "en": "Northernmost tea plains offering clear autumn morning glimpses of Kanchenjunga",
-      "bn": "সর্বউত্তরের সমতলের চা বাগান ও তেঁতুলিয়া থেকে কাঞ্চনজঙ্ঘার দৃশ্যের জেলা"
+      "en": "Banglabandha Northern Tip, Tetulia Kanchenjunga Himalayan views, flatland tea estates & Rocks Museum",
+      "bn": "বাংলাবান্ধা জিরো পয়েন্ট, তেঁতুলিয়া থেকে কাঞ্চনজঙ্ঘা দর্শন, সমতলের চা বাগান ও রকস মিউজিয়ামের পঞ্চগড়"
     },
     "knownFor": [
       {
-        "en": "Tetulia & Kanchenjunga views",
-        "bn": "তেঁতুলিয়া ও কাঞ্চনজঙ্ঘা"
-      },
-      {
-        "en": "Plain-land organic tea gardens",
-        "bn": "সমতলের চা বাগান"
-      },
-      {
-        "en": "Rocks Museum & Banglabandha",
-        "bn": "রকস মিউজিয়াম ও বাংলাবান্ধা"
+        "en": "Tetulia Kanchenjunga Peaks View, Flatland Organic Tea Estates, Banglabandha Zero Point & Rocks Museum",
+        "bn": "তেঁতুলিয়া-কাঞ্চনজঙ্ঘা দৃশ্য, সমতলের অর্গানিক চা বাগান, বাংলাবান্ধা জিরো পয়েন্ট ও রকস মিউজিয়াম"
       }
     ],
     "distanceFromDhakaKm": 435,
@@ -33,8 +25,8 @@
     "heroMedia": {
       "url": "/images/photos/panchagarh-hero.webp",
       "alt": {
-        "en": "Editorial vector vista representing Panchagarh district in rangpur division",
-        "bn": "রংপুর বিভাগের পঞ্চগড় জেলার দৃশ্যপট"
+        "en": "Scenic landmark and cultural heritage of Panchagarh District",
+        "bn": "পঞ্চগড় জেলার ঐতিহাসিক ও প্রাকৃতিক দৃশ্যপট"
       },
       "credit": "Sajjad hossain photography (Wikimedia Commons)",
       "license": "cc-by-sa",
@@ -44,29 +36,111 @@
     },
     "bestMonths": [10, 11, 12, 1, 2],
     "nearbyDistrictSlugs": ["thakurgaon", "dinajpur", "nilphamari"],
-    "updatedAt": "2026-12-15",
-    "searchAliases": ["panchagarh", "পঞ্চগড়", "tetulia", "kanchenjunga", "banglabandha"]
+    "updatedAt": "2026-12-27",
+    "searchAliases": ["panchagarh", "পঞ্চগড়", "tetulia", "kanchenjunga", "banglabandha"],
+    "introStory": {
+      "en": "Bangladesh's northernmost Himalayan frontier along Mahananda & Korotoa channels, Panchagarh awes travelers Oct–Nov when snow-white Kanchenjunga peaks tower cleanly beyond Tetulia Dak Bungalow across sweeping flatland organic tea gardens, millennium-old Bhitargarh earthen walls, and the nation's sole Rocks Museum.",
+      "bn": "হিমালয়ের পাদদেশে দেশের সর্বউত্তরের জেলা পঞ্চগড়—অক্টোবর–নভেম্বরে তেঁতুলিয়া ডাকবাংলো থেকে খালি চোখে কাঞ্চনজঙ্ঘার তুষারশুভ্র চূড়া, সমতলের সবুজ চা-বাগান, বাংলাবান্ধা জিরো পয়েন্ট, ভিতরগড় দুর্গনগরী ও দেশের একমাত্র পাথর জাদুঘর।"
+    },
+    "climateSummary": {
+      "en": "Mid-Oct to Nov delivers crisp clear skies revealing snow-capped Kanchenjunga peaks; Dec–Feb cold chilly mist.",
+      "bn": "অক্টোবরের মাঝামাঝি থেকে নভেম্বর পরিষ্কার আকাশে কাঞ্চনজঙ্ঘা দেখার সেরা সময়; ডিসেম্বর–ফেব্রুয়ারিতে হিমেল শীত।"
+    },
+    "upazilas": [
+      {
+        "en": "Panchagarh Sadar",
+        "bn": "Panchagarh Sadar"
+      },
+      {
+        "en": "Tetulia (Kanchenjunga/Banglabandha)",
+        "bn": "Tetulia (Kanchenjunga/Banglabandha)"
+      },
+      {
+        "en": "Atwari (Mirzapur Mosque)",
+        "bn": "Atwari (Mirzapur Mosque)"
+      },
+      {
+        "en": "Boda",
+        "bn": "Boda"
+      },
+      {
+        "en": "Debiganj",
+        "bn": "Debiganj"
+      }
+    ],
+    "localTransportGuide": {
+      "en": "From Chowrasta / Tetulia Choumatha, catch highway bus 45 min north to Tetulia (BDT 70) -> rent battery easy-bike or auto (BDT 800–1,200 full day) linking Tetulia Dak Bungalow, Kazi & Kazi Tea Estate (prior permission), Anandadhara & Banglabandha Zero Point.",
+      "bn": "পঞ্চগড় চৌরাস্তা থেকে বাসে ৪৫ মিনিটে তেঁতুলিয়া (৭০ টাকা) -> সারাদিনের ইজিবাইক রিজার্ভে (৮০০–১,২০০ টাকা) ডাকবাংলো, চা বাগান ও বাংলাবান্ধা জিরো পয়েন্ট ঘোরা যায়।"
+    },
+    "dailyBudgetBdt": {
+      "budget": {
+        "min": 1050,
+        "max": 1500
+      },
+      "mid": {
+        "min": 2720,
+        "max": 4420
+      },
+      "luxury": {
+        "min": 5525,
+        "max": 10400
+      }
+    },
+    "emergencyContacts": {
+      "touristPolice": "01320-164999 / 999",
+      "districtHospital": "Panchagarh Adhunik Sadar Hospital (0568-61401)",
+      "fireService": "16163 / 999"
+    },
+    "foreignVisitorInfo": {
+      "permitRequired": false,
+      "atmAndCashNote": {
+        "en": "ATMs operate in Panchagarh Sadar; carry BDT cash for local rickshaws, boats, and village eateries.",
+        "bn": "পঞ্চগড় সদরে এটিএম সুবিধা রয়েছে; স্থানীয় রিকশা, নৌকা ও বাজারের জন্য নগদ টাকা রাখুন।"
+      },
+      "networkCoverage": {
+        "en": "Reliable 4G mobile coverage across Panchagarh Sadar and main tourist highways.",
+        "bn": "পঞ্চগড় সদর ও প্রধান সড়কে ভালো ৪জি নেটওয়ার্ক পাওয়া যায়।"
+      },
+      "etiquetteAndSafety": {
+        "en": "Banglabandha Land Port connects seamlessly to Siliguri & Darjeeling/Sikkim corridor for travelers with valid cross-border visas.",
+        "bn": "বাংলাবান্ধা স্থলবন্দর দিয়ে ভারতের শিলিগুড়ি-দার্জিলিং পথে আন্তর্জাতিক ভ্রমণ সুবিধা রয়েছে।"
+      },
+      "touristPoliceContact": "01320-164999 / 999"
+    },
+    "directoryTags": ["nature", "heritage", "day-trip", "food"]
   },
   "places": [
     {
-      "slug": "tetulia-banglabandha-kanchenjunga",
+      "slug": "tetulia-dak-bungalow-kanchenjunga",
       "districtSlug": "panchagarh",
       "name": {
-        "en": "Tetulia Dak Bungalow & Tea Gardens",
-        "bn": "তেঁতুলিয়া ডাকবাংলো ও সমতলের চা বাগান"
+        "en": "Tetulia Mahananda Bank & Kanchenjunga Viewpoint",
+        "bn": "তেঁতুলিয়া ডাকবাংলো ও কাঞ্চনজঙ্ঘা ভিউপয়েন্ট"
       },
       "category": "nature",
       "coordinates": {
-        "lat": 26.3411,
-        "lng": 88.5542
+        "lat": 26.4952,
+        "lng": 88.3485
+      },
+      "upazila": {
+        "en": "Tetulia",
+        "bn": "Tetulia"
+      },
+      "howToReachFromSadar": {
+        "en": "45 min north along Asian Highway straight into Tetulia Chowmatha -> 5 min auto to Dak Bungalow cliff.",
+        "bn": "পঞ্চগড় সদর থেকে এশিয়ান হাইওয়ে ধরে ৪৫ মিনিটে তেঁতুলিয়া ডাকবাংলো।"
+      },
+      "recommendedDurationMin": {
+        "min": 90,
+        "max": 180
       },
       "story": {
-        "en": "Northernmost tip of Bangladesh beside the Mahananda River, offering clear autumn views of Mount Kanchenjunga and flatland tea estates.",
-        "bn": "বাংলাদেশের সর্বউত্তরে মহানন্দা তীরে তেঁতুলিয়া ডাকবাংলো—যেখান থেকে শরতে কাঞ্চনজঙ্ঘা দেখা যায় ও সমতলের চা বাগান রয়েছে।"
+        "en": "Victorian-era hillside bungalow overlooking the crystal Mahananda border river where snow-clad Mt. Kanchenjunga (28,169 ft) rises clearly at crisp autumn dawns.",
+        "bn": "মহানন্দা নদীর পাড়ে ঐতিহাসিক ডাকবাংলো; শরৎ-হেমন্তের ভোরে এখান থেকে খালি চোখে পৃথিবীর ৩য় সর্বোচ্চ শৃঙ্গ কাঞ্চনজঙ্ঘা দেখা যায়।"
       },
       "openingHours": {
-        "en": "Open all day",
-        "bn": "সারা দিন খোলা"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
       "bestMonths": [10, 11, 12, 1, 2],
       "unescoFlag": false,
@@ -74,43 +148,111 @@
         {
           "url": "/images/photos/panchagarh-hero.webp",
           "alt": {
-            "en": "Tetulia Dak Bungalow & Tea Gardens",
-            "bn": "তেঁতুলিয়া ডাকবাংলো ও সমতলের চা বাগান"
+            "en": "Tetulia Mahananda Bank & Kanchenjunga Viewpoint",
+            "bn": "তেঁতুলিয়া ডাকবাংলো ও কাঞ্চনজঙ্ঘা ভিউপয়েন্ট"
           },
-          "credit": "Sajjad hossain photography (Wikimedia Commons)",
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kanchenjunga_view_from_Bangladesh.jpg",
-          "width": 1280,
-          "height": 720
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "panchagarh",
-        "tetulia banglabandha kanchenjunga",
-        "tetulia dak bungalow & tea gardens",
-        "তেঁতুলিয়া ডাকবাংলো ও সমতলের চা বাগান"
+        "tetulia dak bungalow kanchenjunga",
+        "tetulia mahananda bank & kanchenjunga viewpoint",
+        "তেঁতুলিয়া ডাকবাংলো ও কাঞ্চনজঙ্ঘা ভিউপয়েন্ট"
       ]
     },
     {
-      "slug": "bhitargarh-archaeological-citadel",
+      "slug": "tetulia-flatland-tea-gardens",
       "districtSlug": "panchagarh",
       "name": {
-        "en": "Bhitargarh Fort City & Rocks Museum",
-        "bn": "ভিতরগড় দুর্গনগরী ও রকস মিউজিয়াম"
+        "en": "Tetulia Flatland Tea Gardens & Anandadhara",
+        "bn": "তেঁতুলিয়া সমতলের চা বাগান ও আনন্দধারা"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 26.5125,
+        "lng": 88.3622
+      },
+      "upazila": {
+        "en": "Tetulia",
+        "bn": "Tetulia"
+      },
+      "howToReachFromSadar": {
+        "en": "10 min northeast of Tetulia Chowmatha around Salbahan & Shalbahan–Kazi Tea Estates.",
+        "bn": "তেঁতুলিয়া চৌমাথা থেকে শালবাহান সড়কে ১০ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 75,
+        "max": 140
+      },
+      "story": {
+        "en": "Lush emerald flat-land tea terraces stretching across sandy Himalayan foothills — home to Bangladesh's sole internationally certified organic gardens.",
+        "bn": "পাহাড় ছাড়াই সমতল ভূমিতে গড়ে ওঠা সবুজ চা বাগান ও দেশের প্রথম অর্গানিক টি এস্টেট।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/tetulia-tea-panchagarh.webp",
+          "alt": {
+            "en": "Tetulia Flatland Tea Gardens & Anandadhara",
+            "bn": "তেঁতুলিয়া সমতলের চা বাগান ও আনন্দধারা"
+          },
+          "credit": "Nisad.nhn (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tea_Garden_in_Panchagarh_.jpg",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "panchagarh",
+        "tetulia flatland tea gardens",
+        "tetulia flatland tea gardens & anandadhara",
+        "তেঁতুলিয়া সমতলের চা বাগান ও আনন্দধারা"
+      ]
+    },
+    {
+      "slug": "banglabandha-zero-point",
+      "districtSlug": "panchagarh",
+      "name": {
+        "en": "Banglabandha Zero Point & Quadrangle Land Port",
+        "bn": "বাংলাবান্ধা জিরো পয়েন্ট ও স্থলবন্দর"
       },
       "category": "heritage",
       "coordinates": {
-        "lat": 26.3551,
-        "lng": 88.5682
+        "lat": 26.6285,
+        "lng": 88.4048
+      },
+      "upazila": {
+        "en": "Tetulia (Banglabandha)",
+        "bn": "Tetulia (Banglabandha)"
+      },
+      "howToReachFromSadar": {
+        "en": "25 min north beyond Tetulia Bazar directly to northernmost border monument at Kilometer 0.",
+        "bn": "তেঁতুলিয়া বাজার পেরিয়ে ২৫ মিনিট উত্তরে দেশের সর্বউত্তরের জিরো পয়েন্ট।"
+      },
+      "recommendedDurationMin": {
+        "min": 45,
+        "max": 80
       },
       "story": {
-        "en": "South Asia's largest 6th–7th century earthen-walled citadel in Sadar alongside Bangladesh's only pebble and rock museum.",
-        "bn": "সদরের ৬ষ্ঠ-৭ম শতাব্দীর বিশাল ভিতরগড় দুর্গনগরী ও দেশের একমাত্র পাথরের জাদুঘর।"
+        "en": "Northernmost tip of Bangladesh framing the four-nation trade link toward India, Nepal, and Bhutan beside emerald tea slopes.",
+        "bn": "বাংলাদেশের মানচিত্রের শীর্ষবিন্দু এবং ভারত, নেপাল ও ভুটানের সাথে যুক্ত স্থলবন্দর।"
       },
       "openingHours": {
-        "en": "09:00–17:00",
-        "bn": "সকাল ৯:০০–বিকাল ৫:০০"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
       "bestMonths": [10, 11, 12, 1, 2],
       "unescoFlag": false,
@@ -118,355 +260,914 @@
         {
           "url": "/images/photos/panchagarh-hero.webp",
           "alt": {
-            "en": "Bhitargarh Fort City & Rocks Museum",
-            "bn": "ভিতরগড় দুর্গনগরী ও রকস মিউজিয়াম"
+            "en": "Banglabandha Zero Point & Quadrangle Land Port",
+            "bn": "বাংলাবান্ধা জিরো পয়েন্ট ও স্থলবন্দর"
           },
-          "credit": "Sajjad hossain photography (Wikimedia Commons)",
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kanchenjunga_view_from_Bangladesh.jpg",
-          "width": 1280,
-          "height": 720
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "panchagarh",
-        "bhitargarh archaeological citadel",
-        "bhitargarh fort city & rocks museum",
-        "ভিতরগড় দুর্গনগরী ও রকস মিউজিয়াম"
+        "banglabandha zero point",
+        "banglabandha zero point & quadrangle land port",
+        "বাংলাবান্ধা জিরো পয়েন্ট ও স্থলবন্দর"
+      ]
+    },
+    {
+      "slug": "bhitargarh-ancient-fort-city",
+      "districtSlug": "panchagarh",
+      "name": {
+        "en": "Bhitargarh 6th-c Fort City & Maharaja Dighi",
+        "bn": "ভিতরগড় প্রাচীন দুর্গনগরী ও মহারাজার দীঘি"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 26.4408,
+        "lng": 88.6222
+      },
+      "upazila": {
+        "en": "Panchagarh Sadar (Amarkhana)",
+        "bn": "Panchagarh Sadar (Amarkhana)"
+      },
+      "howToReachFromSadar": {
+        "en": "25 min northeast along Amarkhana road via Jagdal.",
+        "bn": "পঞ্চগড় সদর থেকে জগদল হয়ে অমরখানায় সিএনজিতে ২৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 75,
+        "max": 130
+      },
+      "story": {
+        "en": "25 sq-km early medieval concentric earth-and-brick walled capital associated with King Prithu & ancient Kamrup trade routes.",
+        "bn": "২৫ বর্গকিমি জুড়ে চারটি প্রতিরক্ষা প্রাচীরবেষ্টিত হাজার বছরের প্রাচীন দুর্গনগরী ও মহারাজার দীঘি।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/mahasthangarh.webp",
+          "alt": {
+            "en": "Bhitargarh 6th-c Fort City & Maharaja Dighi",
+            "bn": "ভিতরগড় প্রাচীন দুর্গনগরী ও মহারাজার দীঘি"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "panchagarh",
+        "bhitargarh ancient fort city",
+        "bhitargarh 6th-c fort city & maharaja dighi",
+        "ভিতরগড় প্রাচীন দুর্গনগরী ও মহারাজার দীঘি"
+      ]
+    },
+    {
+      "slug": "rocks-museum-and-mirzapur-mosque",
+      "districtSlug": "panchagarh",
+      "name": {
+        "en": "Bangladesh Rocks Museum & 1679 Mirzapur Shahi Mosque",
+        "bn": "পাথরের রকস মিউজিয়াম ও মির্জাপুর শাহী মসজিদ"
+      },
+      "category": "museum",
+      "coordinates": {
+        "lat": 26.3292,
+        "lng": 88.5562
+      },
+      "upazila": {
+        "en": "Sadar / Atwari",
+        "bn": "Sadar / Atwari"
+      },
+      "howToReachFromSadar": {
+        "en": "Rocks Museum sits inside Govt Women's College (5 min Sadar); 1679 Mirzapur Shahi Mosque lies 30 min southwest in Atwari.",
+        "bn": "রকস মিউজিয়াম সরকারি মহিলা কলেজ প্রাঙ্গণে; মির্জাপুর শাহী মসজিদ আটোয়ারীতে ৩০ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 75,
+        "max": 120
+      },
+      "story": {
+        "en": "Nation's sole geological & prehistoric stone repository paired with 1679 three-domed Mughal floral artistry at Atwari Mirzapur Mosque.",
+        "bn": "দেশের একমাত্র পাথর ও প্রত্নতাত্ত্বিক শিলা জাদুঘর (রকস মিউজিয়াম) এবং ১৬৭৯ সালের আটোয়ারী মির্জাপুর শাহী মসজিদ।"
+      },
+      "entryFeeBdt": {
+        "min": 20,
+        "max": 20
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [10, 11, 12, 1, 2],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/bajra-shahi-mosque.webp",
+          "alt": {
+            "en": "Bangladesh Rocks Museum & 1679 Mirzapur Shahi Mosque",
+            "bn": "পাথরের রকস মিউজিয়াম ও মির্জাপুর শাহী মসজিদ"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "panchagarh",
+        "rocks museum and mirzapur mosque",
+        "bangladesh rocks museum & 1679 mirzapur shahi mosque",
+        "পাথরের রকস মিউজিয়াম ও মির্জাপুর শাহী মসজিদ"
       ]
     }
   ],
   "foods": [
     {
-      "slug": "panchagarh-tea-shidol-pitha",
+      "slug": "tetulia-organic-tea-and-tulshi",
       "districtSlug": "panchagarh",
       "name": {
-        "en": "Tetulia Organic Tea & Crispy Rice Pitha",
-        "bn": "তেঁতুলিয়ার অর্গানিক চা ও ভাপা পিঠা"
+        "en": "Tetulia Organic Green/Orthodox Tea & Sidol Meal",
+        "bn": "তেঁতুলিয়ার অর্গানিক চা ও শিদল-ভর্তা"
       },
       "description": {
-        "en": "Freshly plucked flatland organic green and orthodox teas paired with winter rice-flour cakes.",
-        "bn": "তেঁতুলিয়ার সমতল চা বাগানের খাঁটি অর্গানিক চা ও শীতের গরম পিঠা।"
+        "en": "Crisp whole-leaf organic green tea and traditional northern sesame-rice snacks served hot under Kanchenjunga breeze.",
+        "bn": "সমতলের অর্গানিক চা এবং উত্তরাঞ্চলের ঐতিহ্যবাহী শিদল ভর্তা ও ভাত।"
       },
       "priceRangeBdt": {
         "min": 60,
-        "max": 220
+        "max": 250
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Panchagarh Heritage Kitchen",
-            "bn": "পঞ্চগড় ঐতিহ্যবাহী খাবার"
+            "en": "Tetulia Dak Bungalow & Tea Cafes",
+            "bn": "তেঁতুলিয়া ডাকবাংলো ও টি-হাব"
           },
           "area": {
-            "en": "Tetulia Chowrasta & Banglabandha",
-            "bn": "তেঁতুলিয়া চৌরাস্তা"
+            "en": "Tetulia",
+            "bn": "তেঁতুলিয়া"
           }
         }
       ],
       "media": {
         "url": "/images/photos/seven-layer-tea.webp",
         "alt": {
-          "en": "Tetulia Organic Tea & Crispy Rice Pitha",
-          "bn": "তেঁতুলিয়ার অর্গানিক চা ও ভাপা পিঠা"
+          "en": "Tetulia Organic Green/Orthodox Tea & Sidol Meal",
+          "bn": "তেঁতুলিয়ার অর্গানিক চা ও শিদল-ভর্তা"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "panchagarh",
-        "panchagarh tea shidol pitha",
-        "tetulia organic tea & crispy rice pitha",
-        "তেঁতুলিয়ার অর্গানিক চা ও ভাপা পিঠা"
+        "tetulia organic tea and tulshi",
+        "tetulia organic green/orthodox tea & sidol meal",
+        "তেঁতুলিয়ার অর্গানিক চা ও শিদল-ভর্তা"
       ]
     },
     {
-      "slug": "panchagarh-signature-specialty",
+      "slug": "panchagarh-bhuna-duck-potato-pitha",
       "districtSlug": "panchagarh",
       "name": {
-        "en": "Shidal Bhorta & Fragrant Polao",
-        "bn": "উত্তরাঞ্চলের সিঁদল ভর্তা ও ভাত"
+        "en": "Mahananda Duck Curry & Chitoi-Chhapa Pitha",
+        "bn": "মহানন্দা তীরের হাঁস ভুনা ও ভাপা-চিতই পিঠা"
       },
       "description": {
-        "en": "Savory roasted shidal paste tempered with garlic, mustard oil, and green chilies over steaming rice.",
-        "bn": "সরিষার তেল, রসুন ও কাঁচামরিচে মাখানো ঐতিহ্যবাহী সিঁদল ভর্তা ও গরম ভাত।"
+        "en": "Slow-roasted northern country duck with cold-night steaming winter rice-flour bhapa pitha.",
+        "bn": "তীব্র শীতের সন্ধ্যায় দেশি হাঁস ভুনা ও গরম ভাপা পিঠা।"
       },
       "priceRangeBdt": {
-        "min": 80,
-        "max": 220
+        "min": 180,
+        "max": 420
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Panchagarh Central Bazaar & Heritage Hotels",
-            "bn": "পঞ্চগড় কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+            "en": "Mouchak / Karatoa Hotels",
+            "bn": "মৌচাক ও করতোয়া হোটেল"
           },
           "area": {
-            "en": "Panchagarh Sadar",
-            "bn": "পঞ্চগড় সদর"
+            "en": "Tetulia / Sadar",
+            "bn": "সদর / তেঁতুলিয়া"
           }
         }
       ],
       "media": {
-        "url": "/images/photos/shutki-bhorta.webp",
+        "url": "/images/photos/barind-duck-curry.webp",
         "alt": {
-          "en": "Shidal Bhorta & Fragrant Polao",
-          "bn": "উত্তরাঞ্চলের সিঁদল ভর্তা ও ভাত"
+          "en": "Mahananda Duck Curry & Chitoi-Chhapa Pitha",
+          "bn": "মহানন্দা তীরের হাঁস ভুনা ও ভাপা-চিতই পিঠা"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-26",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "panchagarh",
-        "shidal bhorta & fragrant polao",
-        "উত্তরাঞ্চলের সিঁদল ভর্তা ও ভাত"
+        "panchagarh bhuna duck potato pitha",
+        "mahananda duck curry & chitoi-chhapa pitha",
+        "মহানন্দা তীরের হাঁস ভুনা ও ভাপা-চিতই পিঠা"
+      ]
+    },
+    {
+      "slug": "panchagarh-dohi-pera-chhena",
+      "districtSlug": "panchagarh",
+      "name": {
+        "en": "Panchagarh Shahi Doi & Khira Pera",
+        "bn": "পঞ্চগড়ের ঘন দই ও ক্ষীর-পেড়া"
+      },
+      "description": {
+        "en": "Rich winter cow-milk sweet curd and soft milk-sugar peras at Chowrasta sweet shops.",
+        "bn": "তেঁতুলিয়া রোড ও চৌরাস্তার খাঁটি দুধের দই ও পেড়া।"
+      },
+      "priceRangeBdt": {
+        "min": 90,
+        "max": 240
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Boro Bazar / Chowrasta Sweets",
+            "bn": "চৌরাস্তা মিষ্টান্ন ভাণ্ডার"
+          },
+          "area": {
+            "en": "Sadar",
+            "bn": "সদর"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/cumilla-rasmalai.webp",
+        "alt": {
+          "en": "Panchagarh Shahi Doi & Khira Pera",
+          "bn": "পঞ্চগড়ের ঘন দই ও ক্ষীর-পেড়া"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "panchagarh",
+        "panchagarh dohi pera chhena",
+        "panchagarh shahi doi & khira pera",
+        "পঞ্চগড়ের ঘন দই ও ক্ষীর-পেড়া"
       ]
     }
   ],
   "products": [],
   "routes": [
     {
-      "id": "dhaka-panchagarh-train",
+      "id": "dhaka-panchagarh-train-1",
       "districtSlug": "panchagarh",
       "origin": "dhaka",
       "summaryMode": "train",
       "easiestBadge": true,
-      "totalDistanceKm": 435,
+      "totalDistanceKm": 493,
       "totalDurationMin": {
-        "min": 459,
-        "max": 621
+        "min": 560,
+        "max": 644
       },
       "totalFareBdt": {
-        "min": 550,
-        "max": 1650
+        "min": 605,
+        "max": 1950
       },
-      "tips": {
-        "en": "Panchagarh, Ekota, and Drutajan Express reach Bir Muktijoddha Sirajul Islam Station directly.",
-        "bn": "পঞ্চগড়, একতা ও দ্রুতযান এক্সপ্রেসে সরাসরি পঞ্চগড় নামা যায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Shovon Chair (Panchagarh / Ekota / Drutojan Express)",
+            "bn": "শোভন চেয়ার"
+          },
+          "fareBdt": {
+            "min": 605,
+            "max": 605
+          }
+        },
+        {
+          "className": {
+            "en": "Snigdha (AC Chair)",
+            "bn": "স্নিগ্ধা (এসি চেয়ার)"
+          },
+          "fareBdt": {
+            "min": 1160,
+            "max": 1160
+          }
+        },
+        {
+          "className": {
+            "en": "AC Berth",
+            "bn": "এসি বার্থ"
+          },
+          "fareBdt": {
+            "min": 2100,
+            "max": 2100
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Panchagarh Express (23:30), Ekota (10:15) & Drutojan (20:45) terminate cleanly right inside Bir Muktijoddha Sirajul Islam Station (Panchagarh)",
+        "bn": "পঞ্চগড় এক্সপ্রেস, একতা ও দ্রুতযান কমলাপুর থেকে সরাসরি পঞ্চগড় স্টেশনে পৌঁছায়"
       },
+      "localLastMile": {
+        "en": "Easy-bikes outside Panchagarh Station take 5 min to Central Bus Stand for 45-min onward coach to Tetulia",
+        "bn": "স্টেশন থেকে চৌরাস্তা বাসস্ট্যান্ড হয়ে ৪৫ মিনিটে তেঁতুলিয়া"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "train",
           "fromHub": {
-            "en": "Kamalapur Railway Station, Dhaka",
-            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+            "en": "Dhaka Kamalapur",
+            "bn": "ঢাকা কমলাপুর"
           },
           "toHub": {
-            "en": "Panchagarh Sadar",
-            "bn": "পঞ্চগড় সদর"
+            "en": "Panchagarh Station",
+            "bn": "পঞ্চগড় স্টেশন"
           },
-          "operators": [],
+          "operators": ["Panchagarh Express", "Ekota Express", "Drutojan Express"],
           "durationMin": {
-            "min": 459,
-            "max": 621
+            "min": 560,
+            "max": 644
           },
           "fareBdt": {
-            "min": 550,
-            "max": 1650
-          },
-          "note": {
-            "en": "Panchagarh, Ekota, and Drutajan Express reach Bir Muktijoddha Sirajul Islam Station directly.",
-            "bn": "পঞ্চগড়, একতা ও দ্রুতযান এক্সপ্রেসে সরাসরি পঞ্চগড় নামা যায়।"
+            "min": 605,
+            "max": 1950
           }
         }
       ],
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["panchagarh", "dhaka", "train", "dhaka to panchagarh"]
     },
     {
-      "id": "dhaka-panchagarh-bus-alt",
+      "id": "dhaka-panchagarh-bus-2",
       "districtSlug": "panchagarh",
       "origin": "dhaka",
       "summaryMode": "bus",
       "easiestBadge": false,
-      "totalDistanceKm": 435,
+      "totalDistanceKm": 432,
       "totalDurationMin": {
-        "min": 522,
-        "max": 696
+        "min": 540,
+        "max": 621
       },
       "totalFareBdt": {
-        "min": 957,
-        "max": 1827
+        "min": 1000,
+        "max": 2100
       },
-      "tips": {
-        "en": "Frequent AC and non-AC coaches depart Gabtoli, Mohakhali, or Sayedabad for Panchagarh throughout the day.",
-        "bn": "ঢাকার গাবতলী, মহাখালী বা সায়েদাবাদ থেকে সারা দিন পঞ্চগড়-গামী এসি ও নন-এসি বাস পাওয়া যায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Non-AC Coach (Hanif / Nabil directly to Tetulia & Banglabandha!)",
+            "bn": "নন-এসি কোচ (সরাসরি তেঁতুলিয়া)"
+          },
+          "fareBdt": {
+            "min": 1050,
+            "max": 1050
+          }
+        },
+        {
+          "className": {
+            "en": "AC Coach / Sleeper (Nabil / Hanif / Heritage)",
+            "bn": "এসি কোচ / স্লিপার"
+          },
+          "fareBdt": {
+            "min": 1950,
+            "max": 1950
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Direct overnight coaches (20:00–22:30) from Gabtoli, Kalyanpur & Abdullahpur run all the way up into Tetulia & Banglabandha!",
+        "bn": "কল্যাণপুর-গাবতলী থেকে সরাসরি তেঁতুলিয়া ও বাংলাবান্ধা পর্যন্ত রাতের এসি/নন-এসি বাস চলে!"
       },
+      "localLastMile": {
+        "en": "Direct buses drop right at Tetulia Chowmatha just steps from Kanchenjunga viewpoints",
+        "bn": "বাস সরাসরি তেঁতুলিয়া চৌমাথায় নামিয়ে দেয়"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "bus",
           "fromHub": {
-            "en": "Gabtoli / Sayedabad / Mohakhali Terminal, Dhaka",
-            "bn": "গাবতলী / সায়েদাবাদ / মহাখালী টার্মিনাল, ঢাকা"
+            "en": "Dhaka (Kalyanpur/Gabtoli)",
+            "bn": "ঢাকা (কল্যাণপুর)"
           },
           "toHub": {
-            "en": "Panchagarh Bus Stand",
-            "bn": "পঞ্চগড় বাস স্ট্যান্ড"
+            "en": "Panchagarh / Tetulia / Banglabandha",
+            "bn": "পঞ্চগড় / তেঁতুলিয়া"
           },
-          "operators": [],
+          "operators": ["Hanif Enterprise", "Nabil Paribahan", "Shyamoli NR", "Barkat Travels"],
           "durationMin": {
-            "min": 522,
-            "max": 696
+            "min": 540,
+            "max": 621
           },
           "fareBdt": {
-            "min": 957,
-            "max": 1827
-          },
-          "note": {
-            "en": "Direct highway coach option with flexible departure times.",
-            "bn": "সরাসরি মহাসড়ক বাস রুট; সুবিধাজনক সময়ে ছাড়ে।"
+            "min": 1000,
+            "max": 2100
           }
         }
       ],
-      "lastVerified": "2026-12-26",
-      "updatedAt": "2026-12-26",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["panchagarh", "dhaka", "bus", "dhaka to panchagarh"]
     }
   ],
   "stays": [
     {
-      "id": "stay-panchagarh-primary",
+      "id": "stay-panchagarh-1",
       "districtSlug": "panchagarh",
       "name": {
-        "en": "Kazi & Kazi Tea Estate Cottage / Hotel Mouchak",
-        "bn": "কাজী অ্যান্ড কাজী টি এস্টেট / হোটেল মৌচাক"
+        "en": "Tetulia Historic Dak Bungalow & Zila Rest House",
+        "bn": "তেঁতুলিয়া ডাকবাংলো ও জেলা রেস্ট হাউস"
       },
-      "tier": "eco-resort",
+      "tier": "mid",
       "area": {
-        "en": "Tetulia & Panchagarh Town",
-        "bn": "তেঁতুলিয়া ও পঞ্চগড় শহর"
+        "en": "Tetulia Cliff",
+        "bn": "তেঁতুলিয়া"
+      },
+      "address": {
+        "en": "Mahananda Embankment, Tetulia, Panchagarh",
+        "bn": "তেঁতুলিয়া, পঞ্চগড়"
+      },
+      "amenities": ["ac", "mountain-view", "garden", "security"],
+      "contactNote": {
+        "en": "Book weeks ahead for Oct–Nov Kanchenjunga peak",
+        "bn": "অক্টোবর–নভেম্বর কাঞ্চনজঙ্ঘা মৌসুমে আগে বুকিং আবশ্যক"
       },
       "priceBandBdt": {
-        "min": 1400,
-        "max": 6500
+        "min": 1800,
+        "max": 4000
       },
       "isSponsored": false,
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["panchagarh", "kazi & kazi tea estate cottage / hotel mouchak"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "panchagarh",
+        "tetulia historic dak bungalow & zila rest house",
+        "তেঁতুলিয়া ডাকবাংলো ও জেলা রেস্ট হাউস"
+      ]
+    },
+    {
+      "id": "stay-panchagarh-2",
+      "districtSlug": "panchagarh",
+      "name": {
+        "en": "Kazi & Kazi Anandadhara / Tea Cottages",
+        "bn": "কাজী টি রিসোর্ট ও দোয়েল/মহারাজা কটেজ"
+      },
+      "tier": "luxury",
+      "area": {
+        "en": "Rawshanpur / Tetulia",
+        "bn": "রৌশনপুর / তেঁতুলিয়া"
+      },
+      "address": {
+        "en": "Tetulia Tea Corridor, Panchagarh",
+        "bn": "তেঁতুলিয়া, পঞ্চগড়"
+      },
+      "amenities": ["ac", "wifi", "organic-tea", "garden"],
+      "priceBandBdt": {
+        "min": 4500,
+        "max": 11000
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "panchagarh",
+        "kazi & kazi anandadhara / tea cottages",
+        "কাজী টি রিসোর্ট ও দোয়েল/মহারাজা কটেজ"
+      ]
+    },
+    {
+      "id": "stay-panchagarh-3",
+      "districtSlug": "panchagarh",
+      "name": {
+        "en": "Hotel Mouchak, Pritam & Border Inn",
+        "bn": "হোটেল মৌচাক ও প্রীতম আবাসিক"
+      },
+      "tier": "budget",
+      "area": {
+        "en": "Panchagarh Sadar / Tetulia",
+        "bn": "পঞ্চগড় সদর"
+      },
+      "address": {
+        "en": "Tetulia Road, Chowrasta, Panchagarh",
+        "bn": "চৌরাস্তা, পঞ্চগড়"
+      },
+      "amenities": ["ac", "wifi"],
+      "priceBandBdt": {
+        "min": 1000,
+        "max": 2500
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "panchagarh",
+        "hotel mouchak, pritam & border inn",
+        "হোটেল মৌচাক ও প্রীতম আবাসিক"
+      ]
     }
   ],
   "traditions": [
     {
-      "slug": "panchagarh-living-tradition",
+      "slug": "panchagarh-tradition-1",
       "districtSlug": "panchagarh",
       "name": {
-        "en": "Dhamail & Stone-Collection Craft",
-        "bn": "পঞ্চগড়ের ধামের গান ও পাথর শিল্প"
+        "en": "Zero-Elevation Organic Plain Tea Farming",
+        "bn": "বাংলাদেশের একমাত্র সমতলের চা চাষ ঐতিহ্য"
       },
       "description": {
-        "en": "River-pebble craftsmanship and vibrant folk satires performed during winter harvests.",
-        "bn": "মহানন্দা ও করতোয়া নদীর পাথর সংগ্রহ ও লোকজ ধামের গানের আসর।"
+        "en": "Launched in 2000 across sandy piedmont soil, Panchagarh smallholders supply growing shares of national green & orthodox tea.",
+        "bn": "২০০০ সালে সূচনা হওয়া সমতলের চা বাগান এখন দেশের চায়ের অন্যতম প্রধান যোগানদাতা।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "panchagarh",
-        "dhamail & stone-collection craft",
-        "পঞ্চগড়ের ধামের গান ও পাথর শিল্প"
+        "zero-elevation organic plain tea farming",
+        "বাংলাদেশের একমাত্র সমতলের চা চাষ ঐতিহ্য"
+      ]
+    },
+    {
+      "slug": "panchagarh-tradition-2",
+      "districtSlug": "panchagarh",
+      "name": {
+        "en": "Himalayan River Stone Mining & Preservation",
+        "bn": "পাহাড়ি নদীর পাথর কুড়ানো ও রকস সংগ্রহ"
+      },
+      "description": {
+        "en": "Seasonal Mahananda & Korotoa channels wash smooth quartzite & granite boulders south from Sikkim hills.",
+        "bn": "মহানন্দা-করতোয়ার তলদেশ থেকে উত্তোলিত ঐতিহাসিক নুড়ি পাথর।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "panchagarh",
+        "himalayan river stone mining & preservation",
+        "পাহাড়ি নদীর পাথর কুড়ানো ও রকস সংগ্রহ"
       ]
     }
   ],
   "stories": [
     {
-      "slug": "panchagarh-short-history",
+      "slug": "panchagarh-story-1",
       "districtSlug": "panchagarh",
       "title": {
-        "en": "Bhitargarh: Silk-Route Citadel in the Himalayan Foothills",
-        "bn": "হিমালয়ের পাদদেশে প্রাচীন দুর্গনগরী ভিতরগড়"
+        "en": "Chasing Kanchenjunga Dawn at Tetulia",
+        "bn": "শরৎ-হেমন্তের ভোরে তেঁতুলিয়ায় কাঞ্চনজঙ্ঘা দর্শন"
       },
       "summary": {
-        "en": "A 25 sq km 6th-century fortified city linking Bengal to Tibet and Nepal.",
-        "bn": "২৫ বর্গকিলোমিটার বিস্তৃত প্রাচীন ভিতরগড় দুর্গের ইতিহাস।"
+        "en": "Every October, golden dawn alights the white 8,586m massif directly beyond Mahananda waters.",
+        "bn": "অক্টোবরে পরিষ্কার ভোরে তেঁতুলিয়ার আকাশ থেকে দেখা যায় বিশ্বের ৩য় সর্বোচ্চ হিমালয় চূড়া।"
       },
       "body": {
-        "en": "Before the modern border, Bhitargarh was a thriving 6th-century trade citadel along the Karatoya river connecting Bengal's plains to Sikkim, Bhutan, and Tibet.",
-        "bn": "ষষ্ঠ শতাব্দীতে করতোয়া তীরের ভিতরগড় ছিল বাংলার সমভূমি ও হিমালয় অঞ্চলের বাণিজ্যের অন্যতম কেন্দ্র।"
+        "en": "Sitting just ~115 km air-line from Sikkim's icy peaks, clear post-monsoon Oct–Nov sunrises illuminate snow-crested Kanchenjunga effortlessly from Tetulia Dak Bungalow.",
+        "bn": "আকাশ মেঘমুক্ত থাকলে কোনো দূরবীন ছাড়াই তেঁতুলিয়া থেকে কাঞ্চনজঙ্ঘার সোনালী শিখর চোখে পড়ে।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "panchagarh",
-        "panchagarh history",
-        "bhitargarh: silk-route citadel in the himalayan foothills",
-        "হিমালয়ের পাদদেশে প্রাচীন দুর্গনগরী ভিতরগড়"
+        "history",
+        "chasing kanchenjunga dawn at tetulia",
+        "শরৎ-হেমন্তের ভোরে তেঁতুলিয়ায় কাঞ্চনজঙ্ঘা দর্শন"
+      ]
+    },
+    {
+      "slug": "panchagarh-story-2",
+      "districtSlug": "panchagarh",
+      "title": {
+        "en": "Before Sylhet Was Tea, Bhitargarh Had Walls",
+        "bn": "হাজার বছরের প্রাচীন ভিতরগড় দুর্গনগরী"
+      },
+      "summary": {
+        "en": "Earliest known walled city-state of Bengal's northern Silk-Road frontier.",
+        "bn": "প্রাচীন কামরূপ-তিব্বত বাণিজ্যপথের ২৫ বর্গকিমি দুর্গনগরী।"
+      },
+      "body": {
+        "en": "Encircling four concentric earthen ramparts around Maharaja Dighi, Bhitargarh protected historic river crossings between Tibet and Varendra.",
+        "bn": "চার স্তরের প্রতিরক্ষা দেওয়াল ও মহারাজার দীঘি প্রাচীন বাংলার সমৃদ্ধ জনপদের পরিচয় দেয়।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "panchagarh",
+        "history",
+        "before sylhet was tea, bhitargarh had walls",
+        "হাজার বছরের প্রাচীন ভিতরগড় দুর্গনগরী"
       ]
     }
   ],
   "events": [
     {
-      "slug": "panchagarh-annual-festival",
+      "slug": "panchagarh-event-1",
       "districtSlug": "panchagarh",
       "name": {
-        "en": "Panchagarh Baishakhi & Winter Folk Fair",
-        "bn": "পঞ্চগড় বৈশাখী ও শীতকালীন লোকমেলা"
+        "en": "Kanchenjunga Autumn Viewing Season (Oct–Nov)",
+        "bn": "শরৎ-হেমন্তের কাঞ্চনজঙ্ঘা দর্শন মৌসুম"
       },
       "description": {
-        "en": "Seasonal cultural fair in Panchagarh featuring local artisans, pitha stalls, folk music, and riverside gatherings.",
-        "bn": "পঞ্চগড় জেলার ঐতিহ্যবাহী হস্তশিল্প, পিঠা উৎসব ও লোকসংগীতের বার্ষিক মেলা।"
+        "en": "Peak autumn & early-winter photography and organic tea tours centered around Tetulia.",
+        "bn": "অক্টোবর–নভেম্বরে তেঁতুলিয়ায় কাঞ্চনজঙ্ঘা দর্শন ও চা-বাগান ভ্রমণ উৎসব।"
       },
-      "months": [4, 11, 12],
-      "banglaCalendarNote": {
-        "en": "1st Boishakh & Agrahayan",
-        "bn": "১লা বৈশাখ ও অগ্রহায়ণ"
-      },
+      "months": [10, 11],
       "location": {
-        "en": "Panchagarh Sadar Town",
-        "bn": "পঞ্চগড় সদর"
+        "en": "Tetulia & Banglabandha",
+        "bn": "তেঁতুলিয়া ও বাংলাবান্ধা"
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["panchagarh", "festival", "mela", "panchagarh"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "panchagarh",
+        "festival",
+        "kanchenjunga autumn viewing season (oct–nov)",
+        "শরৎ-হেমন্তের কাঞ্চনজঙ্ঘা দর্শন মৌসুম"
+      ]
     }
   ],
   "itineraries": [
     {
-      "slug": "panchagarh-weekend-itinerary",
+      "slug": "panchagarh-itinerary-1",
       "districtSlug": "panchagarh",
       "title": {
-        "en": "2-Day Panchagarh Explorer Plan",
-        "bn": "পঞ্চগড় ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+        "en": "Tetulia Kanchenjunga, Tea Estates, Banglabandha & Rocks Museum (2 Days)",
+        "bn": "তেঁতুলিয়া কাঞ্চনজঙ্ঘা, চা বাগান ও বাংলাবান্ধা ২ দিনের ভ্রমণ"
       },
       "durationDays": 2,
       "summary": {
-        "en": "A balanced two-day route from Dhaka covering Tetulia Dak Bungalow & Tea Gardens, signature local dishes, and cultural landmarks.",
-        "bn": "ঢাকা থেকে যাতায়াতসহ তেঁতুলিয়া ডাকবাংলো ও সমতলের চা বাগান, স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+        "en": "Day 1 Train arrival -> Rocks Museum, Mirzapur Mosque & Bhitargarh; Day 2 05:30 AM Tetulia Kanchenjunga, Tea Estates & Banglabandha Zero Point.",
+        "bn": "১ম দিন রকস মিউজিয়াম, মির্জাপুর ও ভিতরগড়; ২য় দিন ভোরে কাঞ্চনজঙ্ঘা, চা-বাগান ও বাংলাবান্ধা।"
       },
       "days": [
         {
           "dayNumber": 1,
           "title": {
-            "en": "Arrival & Tetulia Dak Bungalow & Tea Gardens",
-            "bn": "আগমন ও তেঁতুলিয়া ডাকবাংলো ও সমতলের চা বাগান"
+            "en": "Rocks Museum, Bhitargarh & Mirzapur Mosque",
+            "bn": "রকস মিউজিয়াম ও ভিতরগড়"
           },
-          "placeSlugs": ["tetulia-banglabandha-kanchenjunga"],
+          "placeSlugs": ["rocks-museum-and-mirzapur-mosque", "bhitargarh-ancient-fort-city"],
           "summary": {
-            "en": "Arrive from Dhaka, check into your local stay, explore Tetulia Dak Bungalow & Tea Gardens, and enjoy Tetulia Organic Tea & Crispy Rice Pitha for dinner.",
-            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে তেঁতুলিয়া ডাকবাংলো ও সমতলের চা বাগান ঘুরে দেখুন এবং রাতে তেঁতুলিয়ার অর্গানিক চা ও ভাপা পিঠা উপভোগ করুন।"
+            "en": "Rocks Museum, Bhitargarh & Mirzapur Mosque",
+            "bn": "রকস মিউজিয়াম ও ভিতরগড়"
           }
         },
         {
           "dayNumber": 2,
           "title": {
-            "en": "Bhitargarh Fort City & Rocks Museum & Return to Dhaka",
-            "bn": "ভিতরগড় দুর্গনগরী ও রকস মিউজিয়াম ও ঢাকায় ফেরা"
+            "en": "Tetulia Dawn Kanchenjunga & Banglabandha",
+            "bn": "তেঁতুলিয়া কাঞ্চনজঙ্ঘা ও বাংলাবান্ধা"
           },
-          "placeSlugs": ["bhitargarh-archaeological-citadel"],
+          "placeSlugs": [
+            "tetulia-dak-bungalow-kanchenjunga",
+            "tetulia-flatland-tea-gardens",
+            "banglabandha-zero-point"
+          ],
           "summary": {
-            "en": "Morning visit to Bhitargarh Fort City & Rocks Museum, pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
-            "bn": "সকালে ভিতরগড় দুর্গনগরী ও রকস মিউজিয়াম ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+            "en": "Tetulia Dawn Kanchenjunga & Banglabandha",
+            "bn": "তেঁতুলিয়া কাঞ্চনজঙ্ঘা ও বাংলাবান্ধা"
           }
         }
       ],
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["panchagarh", "itinerary", "2 day plan", "panchagarh"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "panchagarh",
+        "itinerary",
+        "tetulia kanchenjunga, tea estates, banglabandha & rocks museum (2 days)",
+        "তেঁতুলিয়া কাঞ্চনজঙ্ঘা, চা বাগান ও বাংলাবান্ধা ২ দিনের ভ্রমণ"
+      ]
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest-panchagarh-1",
+      "districtSlug": "panchagarh",
+      "name": {
+        "en": "Mouchak Hotel & Panchagarh Kitchen",
+        "bn": "মৌচাক হোটেল অ্যান্ড রেস্টুরেন্ট"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Tetulia Rd / Sadar",
+        "bn": "তেঁতুলিয়া রোড"
+      },
+      "address": {
+        "en": "Panchagarh–Tetulia Highway, Chowrasta, Panchagarh",
+        "bn": "পঞ্চগড় চৌরাস্তা"
+      },
+      "signatureDishes": [
+        {
+          "en": "Deshi Duck, Khichuri & River Fish",
+          "bn": "দেশি হাঁস, খিচুড়ি ও মাছ"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 200,
+        "max": 450
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "panchagarh",
+        "mouchak hotel & panchagarh kitchen",
+        "মৌচাক হোটেল অ্যান্ড রেস্টুরেন্ট"
+      ]
+    },
+    {
+      "id": "rest-panchagarh-2",
+      "districtSlug": "panchagarh",
+      "name": {
+        "en": "Karatoa & Kanchenjunga View Dine",
+        "bn": "করতোয়া ও কাঞ্চনজঙ্ঘা ভিউ রেস্টুরেন্ট"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Tetulia Chowmatha",
+        "bn": "তেঁতুলিয়া চৌমাথা"
+      },
+      "address": {
+        "en": "Main Chowmatha Bazar, Tetulia, Panchagarh",
+        "bn": "তেঁতুলিয়া চৌমাথা, পঞ্চগড়"
+      },
+      "signatureDishes": [
+        {
+          "en": "Breakfast Paratha, Duck & Organic Tea",
+          "bn": "পরোটা, হাঁস ও অর্গানিক চা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 160,
+        "max": 380
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "panchagarh",
+        "karatoa & kanchenjunga view dine",
+        "করতোয়া ও কাঞ্চনজঙ্ঘা ভিউ রেস্টুরেন্ট"
+      ]
+    },
+    {
+      "id": "rest-panchagarh-3",
+      "districtSlug": "panchagarh",
+      "name": {
+        "en": "Anandadhara / Kazi Tea Retreat Kitchen",
+        "bn": "আনন্দধারা রিসোর্ট ডাইনিং"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Kazi Tea Estate",
+        "bn": "কাজী টি এস্টেট"
+      },
+      "address": {
+        "en": "Rawshanpur, Tetulia, Panchagarh",
+        "bn": "রৌশনপুর, তেঁতুলিয়া"
+      },
+      "signatureDishes": [
+        {
+          "en": "Organic Garden Meals & First-Flush Tea",
+          "bn": "অর্গানিক বাগান খাবার ও সতেজ চা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 450,
+        "max": 1100
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "panchagarh",
+        "anandadhara / kazi tea retreat kitchen",
+        "আনন্দধারা রিসোর্ট ডাইনিং"
+      ]
+    },
+    {
+      "id": "rest-panchagarh-4",
+      "districtSlug": "panchagarh",
+      "name": {
+        "en": "Central Hotel & Hotel Rajdhani",
+        "bn": "হোটেল রাজধানী ও সেন্ট্রাল"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Station / Cinema Hall Rd",
+        "bn": "সদর"
+      },
+      "address": {
+        "en": "Station Rd, Panchagarh Sadar",
+        "bn": "স্টেশন রোড, পঞ্চগড়"
+      },
+      "signatureDishes": [
+        {
+          "en": "Mutton Biryani & Bengali Meal",
+          "bn": "মাটন বিরিয়ানি ও বাংলা খাবার"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 180,
+        "max": 420
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["panchagarh", "central hotel & hotel rajdhani", "হোটেল রাজধানী ও সেন্ট্রাল"]
+    },
+    {
+      "id": "rest-panchagarh-5",
+      "districtSlug": "panchagarh",
+      "name": {
+        "en": "Adarsha Mistanna Bhandar",
+        "bn": "আদর্শ মিষ্টান্ন ভাণ্ডার"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "Boro Bazar",
+        "bn": "বড় বাজার"
+      },
+      "address": {
+        "en": "Chowrasta–Bazar Lane, Panchagarh",
+        "bn": "চৌরাস্তা, পঞ্চগড়"
+      },
+      "signatureDishes": [
+        {
+          "en": "Malai Curd & Chhena Sandesh",
+          "bn": "মালাই দই ও ছানা সন্দেশ"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 90,
+        "max": 240
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["panchagarh", "adarsha mistanna bhandar", "আদর্শ মিষ্টান্ন ভাণ্ডার"]
+    }
+  ],
+  "heritages": [
+    {
+      "slug": "panchagarh-heritage-1",
+      "districtSlug": "panchagarh",
+      "name": {
+        "en": "Bhitargarh Fort City & Bangladesh Rocks Museum",
+        "bn": "ভিতরগড় প্রাচীন দুর্গনগরী ও রকস মিউজিয়াম"
+      },
+      "heritageType": "archaeological",
+      "summary": {
+        "en": "Millennium-old 25 sq-km fortified capital alongside 1679 Mirzapur Shahi Mosque & sole Rocks Museum.",
+        "bn": "প্রাচীন ভিতরগড় নগরী, ১৬৭৯ সালের মির্জাপুর মসজিদ ও রকস মিউজিয়াম।"
+      },
+      "period": {
+        "en": "6th–17th century CE",
+        "bn": "৬ষ্ঠ–১৭শ শতক"
+      },
+      "unescoFlag": false,
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "panchagarh",
+        "bhitargarh fort city & bangladesh rocks museum",
+        "ভিতরগড় প্রাচীন দুর্গনগরী ও রকস মিউজিয়াম"
+      ]
     }
   ]
 }

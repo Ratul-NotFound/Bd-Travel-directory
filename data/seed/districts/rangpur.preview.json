@@ -8,21 +8,13 @@
     "division": "rangpur",
     "tier": "preview",
     "tagline": {
-      "en": "Tajhat Palace, GI-certified Shataranji rugs, and sweet Haribhanga mangoes",
-      "bn": "তাজহাট জমিদার বাড়ি, জিআই স্বীকৃত শতরঞ্জি ও হাঁড়িভাঙা আমের জেলা"
+      "en": "Italian-marble Tajhat Palace, Begum Rokeya's Pairaband, GI Shataranji carpets & Carmichael lawns",
+      "bn": "মার্বেল সিঁড়ির তাজহাট জমিদার বাড়ি, বেগম রোকেয়ার পায়রাবন্দ, জিআই শতরঞ্জি ও কারমাইকেল কলেজের রংপুর"
     },
     "knownFor": [
       {
-        "en": "Tajhat Zamindar Palace",
-        "bn": "তাজহাট জমিদার বাড়ি"
-      },
-      {
-        "en": "GI-certified Rangpur Shataranji",
-        "bn": "রংপুরের শতরঞ্জি (জিআই)"
-      },
-      {
-        "en": "Haribhanga mango season",
-        "bn": "হাঁড়িভাঙা আম"
+        "en": "Tajhat Palace Museum, Begum Rokeya Memorial (Pairaband), Carmichael College & GI Shataranji",
+        "bn": "তাজহাট জমিদার বাড়ি জাদুঘর, বেগম রোকেয়া স্মৃতিকেন্দ্র (পায়রাবন্দ), কারমাইকেল ও জিআই শতরঞ্জি"
       }
     ],
     "distanceFromDhakaKm": 305,
@@ -33,8 +25,8 @@
     "heroMedia": {
       "url": "/images/photos/rangpur-hero.webp",
       "alt": {
-        "en": "Editorial vector vista representing Rangpur district in rangpur division",
-        "bn": "রংপুর বিভাগের রংপুর জেলার দৃশ্যপট"
+        "en": "Scenic landmark and cultural heritage of Rangpur District",
+        "bn": "রংপুর জেলার ঐতিহাসিক ও প্রাকৃতিক দৃশ্যপট"
       },
       "credit": "Cerium4B (Wikimedia Commons)",
       "license": "cc-by-sa",
@@ -42,92 +34,194 @@
       "height": 720,
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tajhat_Palace_Rangpur_city.jpg"
     },
-    "bestMonths": [6, 7, 11, 12, 1, 2],
+    "bestMonths": [11, 12, 1, 2, 6, 7],
     "nearbyDistrictSlugs": ["nilphamari", "lalmonirhat", "kurigram", "gaibandha", "dinajpur"],
-    "updatedAt": "2026-12-15",
-    "searchAliases": ["rangpur", "রংপুর", "tajhat", "shataranji", "haribhanga"]
+    "updatedAt": "2026-12-27",
+    "searchAliases": ["rangpur", "রংপুর", "tajhat", "shataranji", "haribhanga"],
+    "introStory": {
+      "en": "Northern divisional metropolis resting quietly beside Ghaghat River bends, Rangpur pairs marble staircases at Tajhat Palace Museum and Indo-Saracenic Carmichael College red spires with pioneer educator Begum Rokeya's birthplace in Pairaband and century-old GI Shataranji carpet looms in Nishbetganj.",
+      "bn": "উত্তরের বিভাগীয় প্রাণকেন্দ্র রংপুর—১৯শ শতকের তাজহাট রাজপ্রাসাদ, নারী জাগরণের অগ্রদূত বেগম রোকেয়ার পায়রাবন্দ, ঐতিহাসিক কারমাইকেল কলেজ এবং নিসবেতগঞ্জের বিশ্বখ্যাত জিআই শতরঞ্জি বুননের নগরী।"
+    },
+    "climateSummary": {
+      "en": "Sharp bracing dry winter Dec–Feb ideal for heritage tours and Haribhanga orchards May–Jul.",
+      "bn": "ডিসেম্বর–ফেব্রুয়ারিতে হিমেল শীত; জুন–জুলাইয়ে মিষ্টি হাঁড়িভাঙ্গা আমের ভরা মৌসুম।"
+    },
+    "upazilas": [
+      {
+        "en": "Rangpur Metro",
+        "bn": "Rangpur Metro"
+      },
+      {
+        "en": "Mithapukur (Pairaband/Haribhanga)",
+        "bn": "Mithapukur (Pairaband/Haribhanga)"
+      },
+      {
+        "en": "Gangachara (Vinnya Jagat)",
+        "bn": "Gangachara (Vinnya Jagat)"
+      },
+      {
+        "en": "Pirganj",
+        "bn": "Pirganj"
+      },
+      {
+        "en": "Kaunia",
+        "bn": "Kaunia"
+      },
+      {
+        "en": "Badarganj",
+        "bn": "Badarganj"
+      },
+      {
+        "en": "Taraganj",
+        "bn": "Taraganj"
+      },
+      {
+        "en": "Pirgachha",
+        "bn": "Pirgachha"
+      }
+    ],
+    "localTransportGuide": {
+      "en": "From Shapla Chattar / Modern Mor, auto-rickshaws reach Tajhat Palace in 10 min (BDT 25), Nishbetganj Shataranji Palli in 15 min, Carmichael College in 10 min, and Begum Rokeya Memorial (Pairaband) in 35 min south off Mithapukur road (BDT 50).",
+      "bn": "শাপলা চত্বর বা মডার্ন মোড় থেকে তাজহাট জাদুঘর ও কারমাইকেল কলেজ মাত্র ১০ মিনিট; নিসবেতগঞ্জ শতরঞ্জি পল্লী ১৫ মিনিট এবং পায়রাবন্দ বেগম রোকেয়া স্মৃতিকেন্দ্র ৩৫ মিনিট।"
+    },
+    "dailyBudgetBdt": {
+      "budget": {
+        "min": 980,
+        "max": 1400
+      },
+      "mid": {
+        "min": 2560,
+        "max": 4160
+      },
+      "luxury": {
+        "min": 6375,
+        "max": 12000
+      }
+    },
+    "emergencyContacts": {
+      "touristPolice": "01320-164999 / 999",
+      "districtHospital": "Rangpur Medical College Hospital (0521-62171)",
+      "fireService": "16163 / 999"
+    },
+    "foreignVisitorInfo": {
+      "permitRequired": false,
+      "atmAndCashNote": {
+        "en": "ATMs operate in Rangpur Sadar; carry BDT cash for local rickshaws, boats, and village eateries.",
+        "bn": "রংপুর সদরে এটিএম সুবিধা রয়েছে; স্থানীয় রিকশা, নৌকা ও বাজারের জন্য নগদ টাকা রাখুন।"
+      },
+      "networkCoverage": {
+        "en": "Reliable 4G mobile coverage across Rangpur Sadar and main tourist highways.",
+        "bn": "রংপুর সদর ও প্রধান সড়কে ভালো ৪জি নেটওয়ার্ক পাওয়া যায়।"
+      },
+      "etiquetteAndSafety": {
+        "en": "Tajhat Palace charges BDT 200 foreign entry; Saidpur Domestic Airport lies just 50 min west for smooth quick flights to Dhaka.",
+        "bn": "তাজহাট জাদুঘরে বিদেশিদের ২০০ টাকা ফি প্রযোজ্য; মাত্র ৫০ মিনিটেই সৈয়দপুর বিমানবন্দর থেকে ঢাকায় ফ্লাইট সুবিধা।"
+      },
+      "touristPoliceContact": "01320-164999 / 999"
+    },
+    "directoryTags": ["heritage", "craft", "nature", "food", "day-trip"]
   },
   "places": [
     {
-      "slug": "tajhat-palace",
+      "slug": "tajhat-palace-museum",
       "districtSlug": "rangpur",
       "name": {
-        "en": "Tajhat Zamindar Palace & Museum",
-        "bn": "তাজহাট জমিদার বাড়ী ও জাদুঘর"
+        "en": "Tajhat Royal Palace & Rangpur Museum",
+        "bn": "তাজহাট জমিদার বাড়ি ও রংপুর জাদুঘর"
       },
-      "category": "heritage",
+      "category": "museum",
       "coordinates": {
-        "lat": 25.7439,
-        "lng": 89.2752
+        "lat": 25.7088,
+        "lng": 89.2812
+      },
+      "upazila": {
+        "en": "Tajhat (Metro)",
+        "bn": "Tajhat (Metro)"
+      },
+      "howToReachFromSadar": {
+        "en": "10 min easy-bike southeast of Shapla Chattar or Modern Mor along Tajhat Rd (BDT 25).",
+        "bn": "শাপলা চত্বর থেকে দক্ষিণ-পূর্বে তাজহাট রোডে অটোতে ১০ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 90,
+        "max": 140
       },
       "story": {
-        "en": "Opulent early-20th-century white-and-terracotta Indo-Saracenic palace featuring a sweeping Italian marble staircase and regional museum.",
-        "bn": "বিংশ শতকের শুরুতে নির্মিত মার্বেল পাথরের সিঁড়ি ও গম্বুজবিশিষ্ট দৃষ্টিনন্দন তাজহাট রাজবাড়ী ও প্রত্নতাত্ত্বিক জাদুঘর।"
-      },
-      "openingHours": {
-        "en": "09:00–17:00 (closed Sunday)",
-        "bn": "সকাল ৯:০০–বিকাল ৫:০০ (রবিবার বন্ধ)"
+        "en": "Early 20th-century Corinthian-pillared Ahsan Manzil-twin palace erected by Maharaja Kumar Gopal Lal Roy housing terracotta & manuscript galleries up 31 Italian marble stairs.",
+        "bn": "মহারাজা গোপাল লাল রায়ের নির্মিত বিশাল সাদা প্রাসাদ, ইতালীয় মার্বেল সিঁড়ি ও প্রাচীন প্রত্নতাত্ত্বিক জাদুঘর।"
       },
       "entryFeeBdt": {
-        "min": 20,
+        "min": 30,
         "max": 200
       },
-      "bestMonths": [6, 7, 11, 12, 1, 2],
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 6, 7],
       "unescoFlag": false,
       "media": [
         {
-          "url": "/images/photos/rangpur-hero.webp",
+          "url": "/images/photos/tajhat-palace-rangpur.webp",
           "alt": {
-            "en": "Grand facade of Tajhat Palace in Rangpur",
-            "bn": "রংপুরের ঐতিহাসিক তাজহাট জমিদার বাড়ী"
+            "en": "Tajhat Royal Palace & Rangpur Museum",
+            "bn": "তাজহাট জমিদার বাড়ি ও রংপুর জাদুঘর"
           },
-          "credit": "Cerium4B (Wikimedia Commons)",
+          "credit": "Ferdous (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tajhat_Palace_Rangpur_city.jpg",
-          "width": 1280,
-          "height": 720
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tajer_Hat_zamindar_Bari.jpg",
+          "width": 1200,
+          "height": 582
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "rangpur",
-        "tajhat palace",
-        "tajhat zamindar palace & museum",
-        "তাজহাট জমিদার বাড়ী ও জাদুঘর"
+        "tajhat palace museum",
+        "tajhat royal palace & rangpur museum",
+        "তাজহাট জমিদার বাড়ি ও রংপুর জাদুঘর"
       ]
     },
     {
-      "slug": "begum-rokeya-memorial",
+      "slug": "begum-rokeya-memorial-pairaband",
       "districtSlug": "rangpur",
       "name": {
-        "en": "Carmichael College & Pairaband Rokeya Memorial",
-        "bn": "কারমাইকেল কলেজ ও বেগম রোকেয়া স্মৃতিকেন্দ্র"
+        "en": "Begum Rokeya Memorial Center (Pairaband)",
+        "bn": "বেগম রোকেয়া স্মৃতিকেন্দ্র (পায়রাবন্দ)"
       },
-      "category": "heritage",
+      "category": "museum",
       "coordinates": {
-        "lat": 25.7589,
-        "lng": 89.2902
+        "lat": 25.5782,
+        "lng": 89.3082
+      },
+      "upazila": {
+        "en": "Mithapukur (Pairaband)",
+        "bn": "Mithapukur (Pairaband)"
+      },
+      "howToReachFromSadar": {
+        "en": "30 min south down Bogura highway to Damdamapool/Jairerhat -> 15 min east to Pairaband.",
+        "bn": "বগুড়া হাইওয়ে ধরে দমদমা/পায়রাবন্দ মোড় হয়ে অটোতে ৩৫–৪০ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 100
       },
       "story": {
-        "en": "1916 heritage university campus framed by century-old kaiser palm avenues alongside the birthplace memorial of pioneer writer Begum Rokeya.",
-        "bn": "১৯১৬ সালে নির্মিত ঐতিহ্যবাহী কারমাইকেল কলেজ ও নারী জাগরণের অগ্রদূত বেগম রোকেয়ার জন্মস্থান পায়রাবন্দ স্মৃতিকেন্দ্র।"
+        "en": "Birthplace homestead and museum preserving South Asian pioneer feminist writer Begum Rokeya Sakhawat Hossain's family estate and library.",
+        "bn": "উপমহাদেশের নারী জাগরণের অগ্রদূত বেগম রোকেয়া সাখাওয়াত হোসেনের জন্মভিটা, জাদুঘর ও গ্রন্থাগার।"
       },
       "openingHours": {
-        "en": "09:00–17:00 daily",
-        "bn": "প্রতিদিন সকাল ৯:০০–বিকাল ৫:০০"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
-      "entryFeeBdt": {
-        "min": 0,
-        "max": 20
-      },
-      "bestMonths": [6, 7, 11, 12, 1, 2],
+      "bestMonths": [11, 12, 1, 2, 6, 7],
       "unescoFlag": false,
       "media": [
         {
           "url": "/images/photos/begum-rokeya-memorial.webp",
           "alt": {
-            "en": "Heritage architecture at Carmichael College in Rangpur",
-            "bn": "রংপুরের ঐতিহ্যবাহী কারমাইকেল কলেজ"
+            "en": "Begum Rokeya Memorial Center (Pairaband)",
+            "bn": "বেগম রোকেয়া স্মৃতিকেন্দ্র (পায়রাবন্দ)"
           },
           "credit": "Anwar Hossen (Wikimedia Commons)",
           "license": "cc-by-sa",
@@ -136,104 +230,328 @@
           "height": 720
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "rangpur",
-        "begum rokeya memorial",
-        "carmichael college & pairaband rokeya memorial",
-        "কারমাইকেল কলেজ ও বেগম রোকেয়া স্মৃতিকেন্দ্র"
+        "begum rokeya memorial pairaband",
+        "begum rokeya memorial center (pairaband)",
+        "বেগম রোকেয়া স্মৃতিকেন্দ্র (পায়রাবন্দ)"
+      ]
+    },
+    {
+      "slug": "carmichael-college-lalbagh",
+      "districtSlug": "rangpur",
+      "name": {
+        "en": "Carmichael College (1916 Indo-Saracenic Campus)",
+        "bn": "ঐতিহাসিক কারমাইকেল কলেজ প্রাঙ্গণ (১৯১৬)"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 25.7165,
+        "lng": 89.2618
+      },
+      "upazila": {
+        "en": "Lalbagh (Metro)",
+        "bn": "Lalbagh (Metro)"
+      },
+      "howToReachFromSadar": {
+        "en": "10 min easy-bike south from Shapla Chattar along Station–Lalbagh road.",
+        "bn": "শাপলা চত্বর থেকে লালবাগ রোডে ১০ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 90
+      },
+      "story": {
+        "en": "900-acre century-old college famed across Bengal for majestic red-brick Mughal domes, towering Kaisarban banyan avenues, and open green quads.",
+        "bn": "১৯১৬ সালে নির্মিত লাল ইটের মোগল গম্বুজশোভিত সুউচ্চ মূল ভবন ও ৯০০ একরের সবুজ ক্যাম্পাস।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 6, 7],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/rangpur-hero.webp",
+          "alt": {
+            "en": "Carmichael College (1916 Indo-Saracenic Campus)",
+            "bn": "ঐতিহাসিক কারমাইকেল কলেজ প্রাঙ্গণ (১৯১৬)"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "rangpur",
+        "carmichael college lalbagh",
+        "carmichael college (1916 indo-saracenic campus)",
+        "ঐতিহাসিক কারমাইকেল কলেজ প্রাঙ্গণ (১৯১৬)"
+      ]
+    },
+    {
+      "slug": "nishbetganj-shataranji-palli",
+      "districtSlug": "rangpur",
+      "name": {
+        "en": "Nishbetganj GI Shataranji Loom Village",
+        "bn": "নিসবেতগঞ্জ জিআই শতরঞ্জি পল্লী"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 25.7362,
+        "lng": 89.2082
+      },
+      "upazila": {
+        "en": "Nishbetganj (Ghaghat Bank)",
+        "bn": "Nishbetganj (Ghaghat Bank)"
+      },
+      "howToReachFromSadar": {
+        "en": "15 min west via Medical Mor -> Nishbetganj village beside Ghaghat River.",
+        "bn": "মেডিকেল মোড় হয়ে পশ্চিমে ঘাঘট পাড়ের নিসবেতগঞ্জে অটোতে ১৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 110
+      },
+      "story": {
+        "en": "Living GI heritage weaving center crafting bright zero-electricity cotton Shataranji dhurries and wall hangings exported to 40+ countries.",
+        "bn": "বিদ্যুৎ ছাড়া সম্পূর্ণ হস্তচালিত বাঁশ-সুতার শতরঞ্জি কার্পেট তৈরির জিআই পল্লী; ৪০টিরও বেশি দেশে রপ্তানি হয়।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 6, 7],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/rangpur-shataranji.webp",
+          "alt": {
+            "en": "Nishbetganj GI Shataranji Loom Village",
+            "bn": "নিসবেতগঞ্জ জিআই শতরঞ্জি পল্লী"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "rangpur",
+        "nishbetganj shataranji palli",
+        "nishbetganj gi shataranji loom village",
+        "নিসবেতগঞ্জ জিআই শতরঞ্জি পল্লী"
+      ]
+    },
+    {
+      "slug": "vinnya-jagat-and-chikli-beel",
+      "districtSlug": "rangpur",
+      "name": {
+        "en": "Vinnya Jagat Park & Chikli Vata Lake",
+        "bn": "ভিন্নজগৎ বিনোদন পার্ক ও চিকলি বিল"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 25.8185,
+        "lng": 89.1482
+      },
+      "upazila": {
+        "en": "Gangachara (Khansama / Sadar)",
+        "bn": "Gangachara (Khansama / Sadar)"
+      },
+      "howToReachFromSadar": {
+        "en": "Chikli Vata Lake lies centrally near Hanif Mazar; Vinnya Jagat sits 40 min northwest off Paglapir–Jaldhaka road.",
+        "bn": "চিকলি বিল শহরের ভেতরেই; ভিন্নজগৎ পাগলাপীর হয়ে ৪০ মিনিটের পথ।"
+      },
+      "recommendedDurationMin": {
+        "min": 90,
+        "max": 180
+      },
+      "story": {
+        "en": "Chikli lakefront urban boardwalk paired with Northern Bengal's sprawling planetarium, boat park, and resort Vinnya Jagat at Gangachara.",
+        "bn": "শহরের চিকলি লেক উদ্যান এবং গঙ্গাচড়ার বিশাল ভিন্নজগৎ প্ল্যানেটেরিয়াম ও বিনোদন কেন্দ্র।"
+      },
+      "entryFeeBdt": {
+        "min": 100,
+        "max": 100
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 6, 7],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/rangpur-hero.webp",
+          "alt": {
+            "en": "Vinnya Jagat Park & Chikli Vata Lake",
+            "bn": "ভিন্নজগৎ বিনোদন পার্ক ও চিকলি বিল"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "rangpur",
+        "vinnya jagat and chikli beel",
+        "vinnya jagat park & chikli vata lake",
+        "ভিন্নজগৎ বিনোদন পার্ক ও চিকলি বিল"
       ]
     }
   ],
   "foods": [
     {
-      "slug": "rangpur-shidol-pitha-haribhanga",
+      "slug": "rangpur-haribhanga-mango-gi",
       "districtSlug": "rangpur",
       "name": {
-        "en": "Haribhanga Mango & Northern Bhapa Pitha",
-        "bn": "রংপুরের হাড়িভাঙ্গা আম ও গরম ভাপা পিঠা"
+        "en": "Rangpur GI Haribhanga Mango (Mithapukur)",
+        "bn": "রংপুরের জিআই হাঁড়িভাঙ্গা আম (মিঠাপুকুর)"
       },
       "description": {
-        "en": "Fibreless honey-sweet Haribhanga mangoes in June–July and winter steamed rice cakes stuffed with date jaggery.",
-        "bn": "আঁশবিহীন মিষ্টি হাড়িভাঙ্গা আম এবং শীতকালে খেজুর গুড় ও নারকেলের ভাপা পিঠা।"
+        "en": "Plump, completely fiberless, butter-smooth green-gold northern mango grown around Podagonj & Mithapukur Jun–Jul — GI certified.",
+        "bn": "মিঠাপুকুর-পদাগঞ্জের সম্পূর্ণ আঁশবিহীন সুমিষ্ট জিআই স্বীকৃত হাঁড়িভাঙ্গা আম (জুন–জুলাই)।"
       },
       "priceRangeBdt": {
-        "min": 60,
-        "max": 220
+        "min": 100,
+        "max": 250
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Jahaj Company More & Mithapukur",
-            "bn": "জাহাজ কোম্পানি মোড় ও মিঠাপুকুর"
+            "en": "Podagonj & City Bazar Mango Stalls",
+            "bn": "পদাগঞ্জ আমের হাট ও সিটি বাজার"
           },
           "area": {
-            "en": "Sadar & Mithapukur, Rangpur",
-            "bn": "রংপুর সদর ও মিঠাপুকুর"
+            "en": "Mithapukur / Sadar",
+            "bn": "মিঠাপুকুর"
           }
         }
       ],
       "media": {
         "url": "/images/photos/khirsapat-mango.webp",
         "alt": {
-          "en": "Sweet golden Haribhanga mangoes of Rangpur",
-          "bn": "রংপুরের বিখ্যাত হাড়িভাঙ্গা আম"
+          "en": "Rangpur GI Haribhanga Mango (Mithapukur)",
+          "bn": "রংপুরের জিআই হাঁড়িভাঙ্গা আম (মিঠাপুকুর)"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "rangpur",
-        "rangpur shidol pitha haribhanga",
-        "haribhanga mango & northern bhapa pitha",
-        "রংপুরের হাড়িভাঙ্গা আম ও গরম ভাপা পিঠা"
+        "rangpur haribhanga mango gi",
+        "rangpur gi haribhanga mango (mithapukur)",
+        "রংপুরের জিআই হাঁড়িভাঙ্গা আম (মিঠাপুকুর)"
       ]
     },
     {
-      "slug": "rangpur-signature-specialty",
+      "slug": "rangpur-shidol-bhorta-pelka",
       "districtSlug": "rangpur",
       "name": {
-        "en": "Shidal Bhorta & Fragrant Polao",
-        "bn": "উত্তরাঞ্চলের সিঁদল ভর্তা ও ভাত"
+        "en": "North Bengal Pelka Soup & Shidol Bhorta",
+        "bn": "রংপুরের ঐতিহ্যবাহী শিদল ভর্তা ও পেল্কা"
       },
       "description": {
-        "en": "Savory roasted shidal paste tempered with garlic, mustard oil, and green chilies over steaming rice.",
-        "bn": "সরিষার তেল, রসুন ও কাঁচামরিচে মাখানো ঐতিহ্যবাহী সিঁদল ভর্তা ও গরম ভাত।"
+        "en": "Indigenous savory fermented river-fish & taro stem cake grilled with mustard garlic (Shidol) paired with healthy slow-simmered leafy Pelka.",
+        "bn": "পুটি মাছ ও মানকচুর ডাটা দিয়ে রোদে শুকানো 'শিদল' ভর্তা এবং শাকপাতার সুস্বাদু পেল্কা।"
       },
       "priceRangeBdt": {
-        "min": 80,
-        "max": 220
+        "min": 120,
+        "max": 280
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Rangpur Central Bazaar & Heritage Hotels",
-            "bn": "রংপুর কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+            "en": "Cicily / Local Pairaband Kitchens",
+            "bn": "স্থানীয় গ্রামীণ রেস্তোরাঁ"
           },
           "area": {
-            "en": "Rangpur Sadar",
-            "bn": "রংপুর সদর"
+            "en": "Shapla / Modern Mor",
+            "bn": "শাপলা চত্বর"
           }
         }
       ],
       "media": {
         "url": "/images/photos/shutki-bhorta.webp",
         "alt": {
-          "en": "Shidal Bhorta & Fragrant Polao",
-          "bn": "উত্তরাঞ্চলের সিঁদল ভর্তা ও ভাত"
+          "en": "North Bengal Pelka Soup & Shidol Bhorta",
+          "bn": "রংপুরের ঐতিহ্যবাহী শিদল ভর্তা ও পেল্কা"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["rangpur", "shidal bhorta & fragrant polao", "উত্তরাঞ্চলের সিঁদল ভর্তা ও ভাত"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "rangpur",
+        "rangpur shidol bhorta pelka",
+        "north bengal pelka soup & shidol bhorta",
+        "রংপুরের ঐতিহ্যবাহী শিদল ভর্তা ও পেল্কা"
+      ]
+    },
+    {
+      "slug": "rangpur-kacchi-sandesh-doi",
+      "districtSlug": "rangpur",
+      "name": {
+        "en": "Cicily Biryani & Pairaband Shahi Doi",
+        "bn": "সিসিলি রেস্তোরাঁর খাবার ও মিষ্টি দই"
+      },
+      "description": {
+        "en": "Spiced local duck & mutton platters served cleanly around Pairaband & Jahaj Company Mor.",
+        "bn": "শাপলা চত্বর ও জাহাজ কোম্পানি মোড়ের জনপ্রিয় মাটন ও দই-মিষ্টি।"
+      },
+      "priceRangeBdt": {
+        "min": 220,
+        "max": 520
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Cicily Restaurant / Moubon",
+            "bn": "সিসিলি ও মৌবন মিষ্টান্ন"
+          },
+          "area": {
+            "en": "Station Rd / Ship Mor",
+            "bn": "স্টেশন রোড"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/kacchi-biryani.webp",
+        "alt": {
+          "en": "Cicily Biryani & Pairaband Shahi Doi",
+          "bn": "সিসিলি রেস্তোরাঁর খাবার ও মিষ্টি দই"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "rangpur",
+        "rangpur kacchi sandesh doi",
+        "cicily biryani & pairaband shahi doi",
+        "সিসিলি রেস্তোরাঁর খাবার ও মিষ্টি দই"
+      ]
     }
   ],
   "products": [
@@ -279,238 +597,691 @@
   ],
   "routes": [
     {
-      "id": "dhaka-rangpur-train",
-      "districtSlug": "rangpur",
-      "origin": "dhaka",
-      "summaryMode": "train",
-      "easiestBadge": true,
-      "totalDistanceKm": 305,
-      "totalDurationMin": {
-        "min": 408,
-        "max": 552
-      },
-      "totalFareBdt": {
-        "min": 455,
-        "max": 1500
-      },
-      "tips": {
-        "en": "Also 55-minute flights to Saidpur Airport (45 min drive to Rangpur).",
-        "bn": "ঢাকা থেকে সৈয়দপুর বিমানবন্দর হয়ে ৪৫ মিনিটে রংপুর আসা যায়।"
-      },
-      "legs": [
-        {
-          "mode": "train",
-          "fromHub": {
-            "en": "Kamalapur Railway Station, Dhaka",
-            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
-          },
-          "toHub": {
-            "en": "Rangpur Sites",
-            "bn": "রংপুর দর্শনীয় স্থান"
-          },
-          "operators": [],
-          "durationMin": {
-            "min": 408,
-            "max": 552
-          },
-          "fareBdt": {
-            "min": 455,
-            "max": 1500
-          },
-          "note": {
-            "en": "Board Rangpur Express or Kurigram Express from Dhaka Kamalapur directly to Rangpur Station.",
-            "bn": "কমলাপুর থেকে রংপুর এক্সপ্রেস বা কুড়িগ্রাম এক্সপ্রেস ট্রেনে সরাসরি রংপুর স্টেশনে নামুন।"
-          }
-        }
-      ],
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["rangpur", "dhaka", "train", "dhaka to rangpur"]
-    },
-    {
-      "id": "dhaka-rangpur-bus-alt",
+      "id": "dhaka-rangpur-bus-1",
       "districtSlug": "rangpur",
       "origin": "dhaka",
       "summaryMode": "bus",
-      "easiestBadge": false,
-      "totalDistanceKm": 305,
+      "easiestBadge": true,
+      "totalDistanceKm": 304,
       "totalDurationMin": {
-        "min": 366,
-        "max": 488
+        "min": 390,
+        "max": 448
       },
       "totalFareBdt": {
-        "min": 671,
-        "max": 1281
+        "min": 750,
+        "max": 1650
       },
-      "tips": {
-        "en": "Frequent AC and non-AC coaches depart Gabtoli, Mohakhali, or Sayedabad for Rangpur throughout the day.",
-        "bn": "ঢাকার গাবতলী, মহাখালী বা সায়েদাবাদ থেকে সারা দিন রংপুর-গামী এসি ও নন-এসি বাস পাওয়া যায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Non-AC Coach (Hanif / SR / Nabil / Agomoni)",
+            "bn": "নন-এসি কোচ (নাবিল / আগমনী)"
+          },
+          "fareBdt": {
+            "min": 800,
+            "max": 800
+          }
+        },
+        {
+          "className": {
+            "en": "AC Business Sleeper (Nabil / SR / Green Line)",
+            "bn": "এসি কোচ / স্লিপার"
+          },
+          "fareBdt": {
+            "min": 1550,
+            "max": 1550
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Every 15 min 06:00–23:55 from Gabtoli, Kalyanpur & Mohakhali via Jamuna Bridge–Bogura straight to Kamarpara / Modern Mor",
+        "bn": "কল্যাণপুর-গাবতলী থেকে প্রতি ১৫ মিনিটে নাবিল, এসআর, আগমনী ও হানিফ বাস"
       },
+      "localLastMile": {
+        "en": "Modern Mor sits 10 min from Tajhat; Kamarpara Hub sits centrally next to Shapla Chattar",
+        "bn": "মডার্ন মোড় থেকে তাজহাট মাত্র ১০ মিনিট"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "bus",
           "fromHub": {
-            "en": "Gabtoli / Sayedabad / Mohakhali Terminal, Dhaka",
-            "bn": "গাবতলী / সায়েদাবাদ / মহাখালী টার্মিনাল, ঢাকা"
+            "en": "Dhaka (Kalyanpur/Gabtoli)",
+            "bn": "ঢাকা (কল্যাণপুর)"
           },
           "toHub": {
-            "en": "Rangpur Bus Stand",
-            "bn": "রংপুর বাস স্ট্যান্ড"
+            "en": "Rangpur (Kamarpara/Modern Mor)",
+            "bn": "রংপুর"
           },
-          "operators": [],
+          "operators": [
+            "Nabil Paribahan",
+            "Agomoni Express",
+            "SR Travels",
+            "Hanif Enterprise",
+            "Shyamoli"
+          ],
           "durationMin": {
-            "min": 366,
-            "max": 488
+            "min": 390,
+            "max": 448
           },
           "fareBdt": {
-            "min": 671,
-            "max": 1281
-          },
-          "note": {
-            "en": "Direct highway coach option with flexible departure times.",
-            "bn": "সরাসরি মহাসড়ক বাস রুট; সুবিধাজনক সময়ে ছাড়ে।"
+            "min": 750,
+            "max": 1650
           }
         }
       ],
-      "lastVerified": "2026-12-26",
-      "updatedAt": "2026-12-26",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["rangpur", "dhaka", "bus", "dhaka to rangpur"]
+    },
+    {
+      "id": "dhaka-rangpur-train-2",
+      "districtSlug": "rangpur",
+      "origin": "dhaka",
+      "summaryMode": "train",
+      "easiestBadge": false,
+      "totalDistanceKm": 390,
+      "totalDurationMin": {
+        "min": 480,
+        "max": 552
+      },
+      "totalFareBdt": {
+        "min": 505,
+        "max": 1500
+      },
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Shovon Chair (Rangpur Express / Kurigram Express)",
+            "bn": "শোভন চেয়ার"
+          },
+          "fareBdt": {
+            "min": 505,
+            "max": 505
+          }
+        },
+        {
+          "className": {
+            "en": "Snigdha (AC Chair)",
+            "bn": "স্নিগ্ধা (এসি)"
+          },
+          "fareBdt": {
+            "min": 972,
+            "max": 972
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Rangpur Express (09:10) & Kurigram Express (20:00) serve Rangpur Station daily via Kaunia Junction",
+        "bn": "কমলাপুর থেকে রংপুর এক্সপ্রেস ও কুড়িগ্রাম এক্সপ্রেস সরাসরি রংপুর স্টেশনে যায়"
+      },
+      "localLastMile": {
+        "en": "Rangpur Station sits 10 min rickshaw from Shapla Chattar & Carmichael",
+        "bn": "স্টেশন থেকে শাপলা চত্বর রিকশায় ১০ মিনিট"
+      },
+      "bookingLinks": [],
+      "legs": [
+        {
+          "mode": "train",
+          "fromHub": {
+            "en": "Dhaka Kamalapur",
+            "bn": "ঢাকা কমলাপুর"
+          },
+          "toHub": {
+            "en": "Rangpur Railway Station",
+            "bn": "রংপুর রেলস্টেশন"
+          },
+          "operators": ["Rangpur Express", "Kurigram Express"],
+          "durationMin": {
+            "min": 480,
+            "max": 552
+          },
+          "fareBdt": {
+            "min": 505,
+            "max": 1500
+          }
+        }
+      ],
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["rangpur", "dhaka", "train", "dhaka to rangpur"]
+    },
+    {
+      "id": "dhaka-rangpur-air-3",
+      "districtSlug": "rangpur",
+      "origin": "dhaka",
+      "summaryMode": "air",
+      "easiestBadge": false,
+      "totalDistanceKm": 280,
+      "totalDurationMin": {
+        "min": 95,
+        "max": 109
+      },
+      "totalFareBdt": {
+        "min": 4000,
+        "max": 6800
+      },
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Flight DAC -> Saidpur (SPD) + 45m Airport Shuttle",
+            "bn": "সৈয়দপুর ফ্লাইট (SPD) + শাটল"
+          },
+          "fareBdt": {
+            "min": 4500,
+            "max": 4500
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "8+ daily flights DAC -> Saidpur (45m) with direct airline AC coach transfers directly into Rangpur City (45m)",
+        "bn": "সৈয়দপুর বিমানবন্দর (SPD) থেকে এয়ারলাইন শাটল বাসে ৪৫ মিনিটেই রংপুর শহর!"
+      },
+      "localLastMile": {
+        "en": "Included airline coaches drop directly at Jahaj Company / Medical Mor",
+        "bn": "শাটল বাস সরাসরি শহরের মূল মোড়ে নামে"
+      },
+      "bookingLinks": [],
+      "legs": [
+        {
+          "mode": "air",
+          "fromHub": {
+            "en": "Dhaka Airport (DAC)",
+            "bn": "ঢাকা বিমানবন্দর"
+          },
+          "toHub": {
+            "en": "Saidpur Airport (SPD)",
+            "bn": "সৈয়দপুর বিমানবন্দর"
+          },
+          "operators": ["Biman Bangladesh", "US-Bangla Airlines", "Novoair"],
+          "durationMin": {
+            "min": 50,
+            "max": 57
+          },
+          "fareBdt": {
+            "min": 3800,
+            "max": 6500
+          }
+        },
+        {
+          "mode": "bus",
+          "fromHub": {
+            "en": "Saidpur Airport",
+            "bn": "সৈয়দপুর বিমানবন্দর"
+          },
+          "toHub": {
+            "en": "Rangpur City",
+            "bn": "রংপুর শহর"
+          },
+          "operators": ["Airline Shuttle Coach"],
+          "durationMin": {
+            "min": 45,
+            "max": 52
+          },
+          "fareBdt": {
+            "min": 150,
+            "max": 250
+          }
+        }
+      ],
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["rangpur", "dhaka", "air", "dhaka to rangpur"]
     }
   ],
   "stays": [
     {
-      "id": "stay-rangpur-parjatan",
+      "id": "stay-rangpur-1",
+      "districtSlug": "rangpur",
       "name": {
-        "en": "Parjatan Motel / Grand Palace Rangpur",
-        "bn": "পর্যটন মোটেল / গ্র্যান্ড প্যালেস রংপুর"
+        "en": "Grand Palace Hotel & Resorts",
+        "bn": "গ্র্যান্ড প্যালেস হোটেল অ্যান্ড রিসোর্টস"
+      },
+      "tier": "luxury",
+      "area": {
+        "en": "Jahaj Company Mor",
+        "bn": "জাহাজ কোম্পানি মোড়"
+      },
+      "address": {
+        "en": "GL Roy Road, Jahaj Company Mor, Rangpur",
+        "bn": "জিএল রায় রোড, রংপুর"
+      },
+      "amenities": ["ac", "wifi", "pool", "gym", "restaurant"],
+      "priceBandBdt": {
+        "min": 5500,
+        "max": 14000
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "rangpur",
+        "grand palace hotel & resorts",
+        "গ্র্যান্ড প্যালেস হোটেল অ্যান্ড রিসোর্টস"
+      ]
+    },
+    {
+      "id": "stay-rangpur-2",
+      "districtSlug": "rangpur",
+      "name": {
+        "en": "Parjatan Motel Rangpur",
+        "bn": "পর্যটন মোটেল রংপুর"
       },
       "tier": "mid",
       "area": {
-        "en": "Jahaj Company & Station Road, Rangpur",
-        "bn": "জাহাজ কোম্পানি মোড় ও স্টেশন রোড"
+        "en": "Cantt / RK Road",
+        "bn": "আরকে রোড"
       },
+      "address": {
+        "en": "BPC Motel, Jail–Medical Crossing, Rangpur",
+        "bn": "পর্যটন মোটেল, রংপুর"
+      },
+      "amenities": ["ac", "wifi", "parking", "garden"],
       "priceBandBdt": {
-        "min": 2000,
-        "max": 6500
+        "min": 2200,
+        "max": 4800
       },
-      "districtSlug": "rangpur",
       "isSponsored": false,
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["rangpur", "parjatan motel / grand palace rangpur"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["rangpur", "parjatan motel rangpur", "পর্যটন মোটেল রংপুর"]
+    },
+    {
+      "id": "stay-rangpur-3",
+      "districtSlug": "rangpur",
+      "name": {
+        "en": "Hotel Tilottoma & North View Budget",
+        "bn": "হোটেল তিলোত্তমা ও নর্থ ভিউ"
+      },
+      "tier": "budget",
+      "area": {
+        "en": "Shapla / Station Rd",
+        "bn": "শাপলা চত্বর"
+      },
+      "address": {
+        "en": "Station Road, Shapla Chattar, Rangpur",
+        "bn": "শাপলা চত্বর, রংপুর"
+      },
+      "amenities": ["ac", "wifi"],
+      "priceBandBdt": {
+        "min": 1100,
+        "max": 2600
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "rangpur",
+        "hotel tilottoma & north view budget",
+        "হোটেল তিলোত্তমা ও নর্থ ভিউ"
+      ]
     }
   ],
   "traditions": [
     {
-      "slug": "rangpur-living-tradition",
+      "slug": "rangpur-tradition-1",
       "districtSlug": "rangpur",
       "name": {
-        "en": "Bhawaiya Folk Music & GI Shataranji Carpets",
-        "bn": "ভাওয়াইয়া লোকসংগীত ও জিআই শতরঞ্জি বুনন"
+        "en": "Nishbetganj GI Shataranji Handloom Craft",
+        "bn": "নিসবেতগঞ্জের জিআই শতরঞ্জি শিল্প"
       },
       "description": {
-        "en": "Nishbetganj artisans hand-weave geometric GI-certified cotton Shataranji carpets while Bhawaiya dotara songs echo across the Teesta plains.",
-        "bn": "নিসবেতগঞ্জের কারিগররা জিআই স্বীকৃত শতরঞ্জি বুনন করেন এবং তিস্তা তীরে ভাওয়াইয়া গান আজও জীবন্ত।"
+        "en": "Over 700 years old floor rugs hand-knotted without mechanical power using bamboo reeds and dyed cotton yarn.",
+        "bn": "৭০০ বছরের প্রাচীন বাঁশ-সুতার হস্তচালিত শতরঞ্জি কার্পেট শিল্প; ২০২১ সালে জিআই স্বীকৃত।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "rangpur",
-        "bhawaiya folk music & gi shataranji carpets",
-        "ভাওয়াইয়া লোকসংগীত ও জিআই শতরঞ্জি বুনন"
+        "nishbetganj gi shataranji handloom craft",
+        "নিসবেতগঞ্জের জিআই শতরঞ্জি শিল্প"
+      ]
+    },
+    {
+      "slug": "rangpur-tradition-2",
+      "districtSlug": "rangpur",
+      "name": {
+        "en": "Bhawaiya Folk Melody of Teesta-Dharla",
+        "bn": "ভাওয়াইয়া লোকগানের উত্তরবঙ্গ"
+      },
+      "description": {
+        "en": "Soulful long-drawn ballads of oxcart drivers ('garial') and dotara strums echoing across Rangpur-Kurigram plains.",
+        "bn": "'ও কি গাড়িয়াল ভাই'—গরুর গাড়ির গাড়িয়াল ও দোতারার সুরে গাঁথা উত্তরের প্রাণস্পন্দন ভাওয়াইয়া।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "rangpur",
+        "bhawaiya folk melody of teesta-dharla",
+        "ভাওয়াইয়া লোকগানের উত্তরবঙ্গ"
       ]
     }
   ],
   "stories": [
     {
-      "slug": "rangpur-short-history",
+      "slug": "rangpur-story-1",
       "districtSlug": "rangpur",
       "title": {
-        "en": "Bhawaiya Heartland & Rokeya's Legacy",
-        "bn": "ভাওয়াইয়া ও বেগম রোকেয়ার রংপুরের ইতিহাস"
+        "en": "Begum Rokeya's Quiet Rebellion from Pairaband",
+        "bn": "পায়রাবন্দের অন্দরমহল থেকে নারীমুক্তির আলো: বেগম রোকেয়া"
       },
       "summary": {
-        "en": "From Tajhat's royal patronage and Nisbetganj looms to Begum Rokeya's pioneering girls' education.",
-        "bn": "তাজহাট রাজবাড়ী ও নিসবেতগঞ্জের শতরঞ্জি থেকে বেগম রোকেয়ার নারী জাগরণের ইতিহাস।"
+        "en": "Reading books by candlelight while brothers slept launched South Asian women's education.",
+        "bn": "মোমবাতির আলোয় লুকিয়ে পড়াশোনা থেকে উপমহাদেশে নারী শিক্ষার বিপ্লব।"
       },
       "body": {
-        "en": "Center of northern Bengal since 1769, Rangpur nurtured the soulful Bhawaiya folk tradition, centuries-old Shataranji carpet weaving, and social reformer Begum Rokeya Sakhawat Hossain's transformative educational legacy.",
-        "bn": "১৭৬৯ সাল থেকে উত্তরবঙ্গের প্রধান কেন্দ্র রংপুর ভাওয়াইয়া লোকসংগীত, শতরঞ্জি বুননশিল্প ও মহীয়সী বেগম রোকেয়ার সমাজ সংস্কারের স্মৃতি বহন করে।"
+        "en": "Born in Pairaband Zamindar Bari in 1880, Begum Rokeya wrote 'Sultana's Dream' and opened Sakhawat Memorial School — commemorated daily at Pairaband.",
+        "bn": "১৮৮০ সালে পায়রাবন্দে জন্ম নেওয়া বেগম রোকেয়ার 'সুলতানার স্বপ্ন' আজও বিশ্বসাহিত্যের অমূল্য সম্পদ।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "rangpur",
-        "rangpur history",
-        "bhawaiya heartland & rokeya's legacy",
-        "ভাওয়াইয়া ও বেগম রোকেয়ার রংপুরের ইতিহাস"
+        "history",
+        "begum rokeya's quiet rebellion from pairaband",
+        "পায়রাবন্দের অন্দরমহল থেকে নারীমুক্তির আলো: বেগম রোকেয়া"
+      ]
+    },
+    {
+      "slug": "rangpur-story-2",
+      "districtSlug": "rangpur",
+      "title": {
+        "en": "Tajhat's 31 Italian Marble Stairs",
+        "bn": "তাজহাটের ৩১টি ইতালীয় মার্বেল সিঁড়ি ও কারুকাজ"
+      },
+      "summary": {
+        "en": "Completed in 1917 after 10 years, the white palace mirrors Dhaka's Ahsan Manzil across northern plains.",
+        "bn": "১০ বছর ধরে নির্মিত তাজহাট প্রাসাদ উত্তরাঞ্চলের সবচেয়ে দৃষ্টিনন্দন জমিদার স্থাপত্য।"
+      },
+      "body": {
+        "en": "Home since 1995 to Rangpur Museum holding Sanskrit manuscripts and Mughal swords, Tajhat welcomes families along spacious pond lawns.",
+        "bn": "১৯৯৫ সাল থেকে প্রাসাদটি রংপুর জাদুঘর হিসেবে ব্যবহৃত হচ্ছে।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "rangpur",
+        "history",
+        "tajhat's 31 italian marble stairs",
+        "তাজহাটের ৩১টি ইতালীয় মার্বেল সিঁড়ি ও কারুকাজ"
       ]
     }
   ],
   "events": [
     {
-      "slug": "rangpur-annual-festival",
+      "slug": "rangpur-event-1",
       "districtSlug": "rangpur",
       "name": {
-        "en": "Rangpur Baishakhi & Winter Folk Fair",
-        "bn": "রংপুর বৈশাখী ও শীতকালীন লোকমেলা"
+        "en": "Rokeya Day (Dec 9) & Haribhanga Mango Mela",
+        "bn": "বেগম রোকেয়া দিবস (৯ ডিসেম্বর) ও হাঁড়িভাঙ্গা আমমেলা"
       },
       "description": {
-        "en": "Seasonal cultural fair in Rangpur featuring local artisans, pitha stalls, folk music, and riverside gatherings.",
-        "bn": "রংপুর জেলার ঐতিহ্যবাহী হস্তশিল্প, পিঠা উৎসব ও লোকসংগীতের বার্ষিক মেলা।"
+        "en": "Pairaband three-day national Rokeya fair in December alongside June GI mango markets.",
+        "bn": "৯ ডিসেম্বর পায়রাবন্দে ৩ দিনের রোকেয়া মেলা এবং জুনে মিঠাপুকুর-পদাগঞ্জে আমমেলা।"
       },
-      "months": [4, 11, 12],
-      "banglaCalendarNote": {
-        "en": "1st Boishakh & Agrahayan",
-        "bn": "১লা বৈশাখ ও অগ্রহায়ণ"
-      },
+      "months": [6, 12],
       "location": {
-        "en": "Rangpur Sadar Town",
-        "bn": "রংপুর সদর"
+        "en": "Pairaband & Mithapukur",
+        "bn": "পায়রাবন্দ ও মিঠাপুকুর"
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["rangpur", "festival", "mela", "rangpur"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "rangpur",
+        "festival",
+        "rokeya day (dec 9) & haribhanga mango mela",
+        "বেগম রোকেয়া দিবস (৯ ডিসেম্বর) ও হাঁড়িভাঙ্গা আমমেলা"
+      ]
     }
   ],
   "itineraries": [
     {
-      "slug": "rangpur-weekend-itinerary",
+      "slug": "rangpur-itinerary-1",
       "districtSlug": "rangpur",
       "title": {
-        "en": "2-Day Rangpur Explorer Plan",
-        "bn": "রংপুর ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+        "en": "Tajhat Marble Palace, Pairaband & Shataranji 2-Day Loop",
+        "bn": "তাজহাট প্রাসাদ, পায়রাবন্দ ও শতরঞ্জি পল্লী ভ্রমণ"
       },
       "durationDays": 2,
       "summary": {
-        "en": "A balanced two-day route from Dhaka covering Tajhat Zamindar Palace & Museum, signature local dishes, and cultural landmarks.",
-        "bn": "ঢাকা থেকে যাতায়াতসহ তাজহাট জমিদার বাড়ী ও জাদুঘর, স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+        "en": "Day 1 Tajhat Palace, Carmichael College & Chikli Lake; Day 2 Pairaband Begum Rokeya Memorial & Nishbetganj Shataranji.",
+        "bn": "১ম দিন তাজহাট, কারমাইকেল ও চিকলি; ২য় দিন পায়রাবন্দ ও শতরঞ্জি পল্লী।"
       },
       "days": [
         {
           "dayNumber": 1,
           "title": {
-            "en": "Arrival & Tajhat Zamindar Palace & Museum",
-            "bn": "আগমন ও তাজহাট জমিদার বাড়ী ও জাদুঘর"
+            "en": "Tajhat Museum, Carmichael & Chikli Dusk",
+            "bn": "তাজহাট, কারমাইকেল ও চিকলি"
           },
-          "placeSlugs": ["tajhat-palace"],
+          "placeSlugs": [
+            "tajhat-palace-museum",
+            "carmichael-college-lalbagh",
+            "vinnya-jagat-and-chikli-beel"
+          ],
           "summary": {
-            "en": "Arrive from Dhaka, check into your local stay, explore Tajhat Zamindar Palace & Museum, and enjoy Haribhanga Mango & Northern Bhapa Pitha for dinner.",
-            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে তাজহাট জমিদার বাড়ী ও জাদুঘর ঘুরে দেখুন এবং রাতে রংপুরের হাড়িভাঙ্গা আম ও গরম ভাপা পিঠা উপভোগ করুন।"
+            "en": "Tajhat Museum, Carmichael & Chikli Dusk",
+            "bn": "তাজহাট, কারমাইকেল ও চিকলি"
           }
         },
         {
           "dayNumber": 2,
           "title": {
-            "en": "Carmichael College & Pairaband Rokeya Memorial & Return to Dhaka",
-            "bn": "কারমাইকেল কলেজ ও বেগম রোকেয়া স্মৃতিকেন্দ্র ও ঢাকায় ফেরা"
+            "en": "Pairaband Heritage & Shataranji Weavers",
+            "bn": "পায়রাবন্দ ও নিসবেতগঞ্জ"
           },
-          "placeSlugs": ["begum-rokeya-memorial"],
+          "placeSlugs": ["begum-rokeya-memorial-pairaband", "nishbetganj-shataranji-palli"],
           "summary": {
-            "en": "Morning visit to Carmichael College & Pairaband Rokeya Memorial, pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
-            "bn": "সকালে কারমাইকেল কলেজ ও বেগম রোকেয়া স্মৃতিকেন্দ্র ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+            "en": "Pairaband Heritage & Shataranji Weavers",
+            "bn": "পায়রাবন্দ ও নিসবেতগঞ্জ"
           }
         }
       ],
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["rangpur", "itinerary", "2 day plan", "rangpur"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "rangpur",
+        "itinerary",
+        "tajhat marble palace, pairaband & shataranji 2-day loop",
+        "তাজহাট প্রাসাদ, পায়রাবন্দ ও শতরঞ্জি পল্লী ভ্রমণ"
+      ]
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest-rangpur-1",
+      "districtSlug": "rangpur",
+      "name": {
+        "en": "Cicily Thai & Bangla Restaurant",
+        "bn": "সিসিলি রেস্তোরাঁ রংপুর"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Station Road / Shapla",
+        "bn": "স্টেশন রোড"
+      },
+      "address": {
+        "en": "Station Road, Near Jahaj Company Mor, Rangpur",
+        "bn": "স্টেশন রোড, জাহাজ কোম্পানি মোড়"
+      },
+      "signatureDishes": [
+        {
+          "en": "Bengali Thali, Kacchi & Chinese/Thai",
+          "bn": "বাংলা থালি ও কাচ্চি"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 260,
+        "max": 600
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["rangpur", "cicily thai & bangla restaurant", "সিসিলি রেস্তোরাঁ রংপুর"]
+    },
+    {
+      "id": "rest-rangpur-2",
+      "districtSlug": "rangpur",
+      "name": {
+        "en": "Grand Palace Sky Dine",
+        "bn": "গ্র্যান্ড প্যালেস রেস্তোরাঁ"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "GL Roy Road",
+        "bn": "জিএল রায় রোড"
+      },
+      "address": {
+        "en": "Jahaj Company Mor, GL Roy Road, Rangpur",
+        "bn": "জাহাজ কোম্পানি মোড়, রংপুর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Buffet Dinner, Kababs & River Fish",
+          "bn": "বুফে ডিনার ও কাবাব"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 650,
+        "max": 1600
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["rangpur", "grand palace sky dine", "গ্র্যান্ড প্যালেস রেস্তোরাঁ"]
+    },
+    {
+      "id": "rest-rangpur-3",
+      "districtSlug": "rangpur",
+      "name": {
+        "en": "Panshi / Bhujon Bilash Rangpur",
+        "bn": "ভোজন বিলাস ও পানশী রংপুর"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Station Rd / Payra",
+        "bn": "পায়রা চত্বর"
+      },
+      "address": {
+        "en": "Payra Chattar–Central Road, Rangpur",
+        "bn": "পায়রা চত্বর, রংপুর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Duck Bhuna, Deshi Chicken & 12 Bhortas",
+          "bn": "হাঁস ভুনা ও বাহারি ভর্তা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 200,
+        "max": 480
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["rangpur", "panshi / bhujon bilash rangpur", "ভোজন বিলাস ও পানশী রংপুর"]
+    },
+    {
+      "id": "rest-rangpur-4",
+      "districtSlug": "rangpur",
+      "name": {
+        "en": "Moubon Sweets & Bakery (Since 1970s)",
+        "bn": "মৌবন সুইটস অ্যান্ড বেকারি"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "Jahaj Company Mor",
+        "bn": "জাহাজ কোম্পানি মোড়"
+      },
+      "address": {
+        "en": "Central Road, Jahaj Company Mor, Rangpur",
+        "bn": "সেন্ট্রাল রোড, রংপুর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Shahi Doi, Rasmalai & Chhena Sweets",
+          "bn": "শাহী দই ও রসমালাই"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 100,
+        "max": 300
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["rangpur", "moubon sweets & bakery (since 1970s)", "মৌবন সুইটস অ্যান্ড বেকারি"]
+    },
+    {
+      "id": "rest-rangpur-5",
+      "districtSlug": "rangpur",
+      "name": {
+        "en": "Chikli Lakefront Food Court",
+        "bn": "চিকলি বিল ফুড কোর্ট"
+      },
+      "type": "street-food",
+      "area": {
+        "en": "Chikli Vata",
+        "bn": "চিকলি বিল"
+      },
+      "address": {
+        "en": "Hanif Mazar Rd, Chikli Lake, Rangpur",
+        "bn": "চিকলি বিল, রংপুর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Chotpoti, Grill Snacks & Milk Tea",
+          "bn": "চটপটি, গ্রিল ও চা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 80,
+        "max": 250
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["rangpur", "chikli lakefront food court", "চিকলি বিল ফুড কোর্ট"]
+    }
+  ],
+  "heritages": [
+    {
+      "slug": "rangpur-heritage-1",
+      "districtSlug": "rangpur",
+      "name": {
+        "en": "Tajhat Palace, Pairaband Estate & GI Shataranji",
+        "bn": "তাজহাট প্রাসাদ, পায়রাবন্দ ও জিআই শতরঞ্জি"
+      },
+      "heritageType": "architectural",
+      "summary": {
+        "en": "20th-century marble palace museum, Begum Rokeya's estate & GI cotton carpet village.",
+        "bn": "তাজহাট জাদুঘর, বেগম রোকেয়া স্মৃতিকেন্দ্র ও নিসবেতগঞ্জ শতরঞ্জি ঐতিহ্য।"
+      },
+      "period": {
+        "en": "1880–1917 CE",
+        "bn": "১৮৮০–১৯১৭"
+      },
+      "unescoFlag": false,
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "rangpur",
+        "tajhat palace, pairaband estate & gi shataranji",
+        "তাজহাট প্রাসাদ, পায়রাবন্দ ও জিআই শতরঞ্জি"
+      ]
     }
   ]
 }

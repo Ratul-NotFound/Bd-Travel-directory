@@ -8,21 +8,13 @@
     "division": "mymensingh",
     "tier": "preview",
     "tagline": {
-      "en": "Shashi Lodge palaces, Zainul Abedin Art Gallery, and Old Brahmaputra breezes",
-      "bn": "শশী লজ, জয়নুল আবেদিন সংগ্রহশালা ও পুরাতন ব্রহ্মপুত্রের সাংস্কৃতিক শহর"
+      "en": "Royal Shashi Lodge palace, Zainul Abedin Sangrahashala, Alexander Castle & GI Muktagachha Monda",
+      "bn": "শশী লজ প্রাসাদ, শিল্পাচার্য জয়নুল আবেদিন সংগ্রহশালা, আলেকজান্ডার ক্যাসেল ও মুক্তাগাছার মণ্ডার ময়মনসিংহ"
     },
     "knownFor": [
       {
-        "en": "Shashi Lodge & Muktagachha palace",
-        "bn": "শশী লজ ও মুক্তাগাছা রাজবাড়ি"
-      },
-      {
-        "en": "Zainul Abedin Sangrahashala",
-        "bn": "জয়নুল আবেদিন সংগ্রহশালা"
-      },
-      {
-        "en": "Muktagachha Monda (GI)",
-        "bn": "মুক্তাগাছার মণ্ডা"
+        "en": "Shashi Lodge, Zainul Abedin Art Museum, Alexander Castle, BAU Botanical Garden & GI Muktagachha Monda",
+        "bn": "শশী লজ, জয়নুল আবেদিন সংগ্রহশালা, আলেকজান্ডার ক্যাসেল, বাকৃবি উদ্যান ও মুক্তাগাছার মণ্ডা"
       }
     ],
     "distanceFromDhakaKm": 120,
@@ -33,8 +25,8 @@
     "heroMedia": {
       "url": "/images/photos/mymensingh-hero.webp",
       "alt": {
-        "en": "Editorial vector vista representing Mymensingh district in mymensingh division",
-        "bn": "ময়মনসিংহ বিভাগের ময়মনসিংহ জেলার দৃশ্যপট"
+        "en": "Scenic landmark and cultural heritage of Mymensingh District",
+        "bn": "ময়মনসিংহ জেলার ঐতিহাসিক ও প্রাকৃতিক দৃশ্যপট"
       },
       "credit": "Najmul Huda (Wikimedia Commons)",
       "license": "cc-by-sa",
@@ -42,87 +34,198 @@
       "height": 720,
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shashi_Lodge_best_view.jpg"
     },
-    "bestMonths": [10, 11, 12, 1, 2, 3],
+    "bestMonths": [11, 12, 1, 2, 3],
     "nearbyDistrictSlugs": ["sherpur", "netrokona", "jamalpur", "tangail", "gazipur"],
-    "updatedAt": "2026-12-15",
-    "searchAliases": ["mymensingh", "ময়মনসিংহ", "shashi lodge", "muktagachha", "monda"]
+    "updatedAt": "2026-12-27",
+    "searchAliases": ["mymensingh", "ময়মনসিংহ", "shashi lodge", "muktagachha", "monda"],
+    "introStory": {
+      "en": "Cultural education hub graced by the Old Brahmaputra River just three hours north of Dhaka, Mymensingh unites the grand Greek-statue fountain courtyard of Shashi Lodge, pioneer artist Zainul Abedin's riverbank art museum, 1879 Iron Palace Alexander Castle, and 200-year-old GI Gopal Pal Monda sweets in Muktagachha.",
+      "bn": "পুরাতন ব্রহ্মপুত্রের তীরে শিক্ষা ও সংস্কৃতির নগরী ময়মনসিংহ—এখানে আছে মহারাজা শশীকান্তের শশী লজ, জয়নুল আবেদিন সংগ্রহশালা, ১৮৭৯ সালের আলেকজান্ডার ক্যাসেল (লোহার কুঠি) এবং মুক্তাগাছার গোপাল পালের ২০০ বছরের জিআই মণ্ডা।"
+    },
+    "climateSummary": {
+      "en": "Nov–Mar shines crisp along Brahmaputra promenade and BAU Botanical alleys.",
+      "bn": "নভেম্বর–মার্চ ব্রহ্মপুত্রের পাড় ও কৃষি বিশ্ববিদ্যালয় উদ্যান ভ্রমণের সেরা সময়।"
+    },
+    "upazilas": [
+      {
+        "en": "Mymensingh City (Sadar)",
+        "bn": "Mymensingh City (Sadar)"
+      },
+      {
+        "en": "Muktagachha",
+        "bn": "Muktagachha"
+      },
+      {
+        "en": "Trishal (Nazrul University)",
+        "bn": "Trishal (Nazrul University)"
+      },
+      {
+        "en": "Bhaluka",
+        "bn": "Bhaluka"
+      },
+      {
+        "en": "Gouripur",
+        "bn": "Gouripur"
+      },
+      {
+        "en": "Phulpur",
+        "bn": "Phulpur"
+      },
+      {
+        "en": "Ishwarganj",
+        "bn": "Ishwarganj"
+      },
+      {
+        "en": "Gafargaon",
+        "bn": "Gafargaon"
+      }
+    ],
+    "localTransportGuide": {
+      "en": "Inside city limits, battery autos reach Shashi Lodge, Alexander Castle & Zainul Abedin Museum for BDT 15–30 along Brahmaputra Circular Road; BAU Botanical Garden sits 15 min south (BDT 25); Muktagachha Rajbari & Gopal Pal Monda sit 25 min west (CNG BDT 35).",
+      "bn": "শহরের অটোতে শশী লজ, আলেকজান্ডার ক্যাসেল ও জয়নুল সংগ্রহশালা ১৫–৩০ টাকা; কৃষি বিশ্ববিদ্যালয় ১৫ মিনিট এবং মুক্তাগাছা রাজবাড়ি ও আসল মণ্ডার দোকান পশ্চিমে ২৫ মিনিট।"
+    },
+    "dailyBudgetBdt": {
+      "budget": {
+        "min": 980,
+        "max": 1400
+      },
+      "mid": {
+        "min": 2560,
+        "max": 4160
+      },
+      "luxury": {
+        "min": 5780,
+        "max": 10880
+      }
+    },
+    "emergencyContacts": {
+      "touristPolice": "01320-158999 / 999",
+      "districtHospital": "Mymensingh Medical College Hospital (091-66063)",
+      "fireService": "16163 / 999"
+    },
+    "foreignVisitorInfo": {
+      "permitRequired": false,
+      "atmAndCashNote": {
+        "en": "ATMs operate in Mymensingh Sadar; carry BDT cash for local rickshaws, boats, and village eateries.",
+        "bn": "ময়মনসিংহ সদরে এটিএম সুবিধা রয়েছে; স্থানীয় রিকশা, নৌকা ও বাজারের জন্য নগদ টাকা রাখুন।"
+      },
+      "networkCoverage": {
+        "en": "Reliable 4G mobile coverage across Mymensingh Sadar and main tourist highways.",
+        "bn": "ময়মনসিংহ সদর ও প্রধান সড়কে ভালো ৪জি নেটওয়ার্ক পাওয়া যায়।"
+      },
+      "etiquetteAndSafety": {
+        "en": "Shashi Lodge Museum charges BDT 200 foreign entry; frequent comfortable intercity trains run from Dhaka Kamalapur cleanly in 2.5–3 hours.",
+        "bn": "শশী লজ জাদুঘরে বিদেশিদের ২০০ টাকা ফি; কমলাপুর থেকে ২.৫–৩ ঘণ্টায় নিয়মিত আন্তঃনগর ট্রেন চলে।"
+      },
+      "touristPoliceContact": "01320-158999 / 999"
+    },
+    "directoryTags": ["heritage", "nature", "food", "day-trip"]
   },
   "places": [
     {
-      "slug": "shashi-lodge",
+      "slug": "shashi-lodge-palace-museum",
       "districtSlug": "mymensingh",
       "name": {
-        "en": "Shashi Lodge (Alexandria Castle)",
-        "bn": "শশীলজ"
+        "en": "Shashi Lodge Palace & Venus Fountain",
+        "bn": "শশী লজ প্রাসাদ ও জাদুঘর"
       },
-      "category": "heritage",
+      "category": "museum",
       "coordinates": {
-        "lat": 24.7471,
-        "lng": 90.4203
+        "lat": 24.7568,
+        "lng": 90.4028
+      },
+      "upazila": {
+        "en": "Mymensingh Sadar",
+        "bn": "Mymensingh Sadar"
+      },
+      "howToReachFromSadar": {
+        "en": "5 min rickshaw north of Ganginar Par / Rail Station along Kachari Road.",
+        "bn": "গাঙ্গিনার পাড় বা রেলস্টেশন থেকে কাছারি রোডে রিকশায় ৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 110
       },
       "story": {
-        "en": "1911 neo-classical palace of Maharaja Shashikanta Acharya Chowdhury featuring an ornate marble Venus fountain and arched veranda.",
-        "bn": "১৯১১ সালে মহারাজা শশীকান্ত আচার্য চৌধুরী কর্তৃক নির্মিত দৃষ্টিনন্দন প্রাসাদ, যার প্রাঙ্গণে রয়েছে মার্বেলের ফোয়ারা ও জলঘর।"
-      },
-      "openingHours": {
-        "en": "09:00–17:00 (closed Sunday)",
-        "bn": "সকাল ৯:০০–বিকাল ৫:০০ (রবিবার বন্ধ)"
+        "en": "Rebuilt in 1905–1911 by Maharaja Shashikanta Acharya Chowdhury with marble Venus fountain statues, wooden ballroom floors, and historic water-tunnel pavilion.",
+        "bn": "১৯০৫–১১ সালে মহারাজা শশীকান্ত নির্মিত প্রাসাদ, ভেনাস ফোয়ারা মূর্তি, জলটুঙ্গি ও জাদুঘর।"
       },
       "entryFeeBdt": {
-        "min": 20,
+        "min": 30,
         "max": 200
       },
-      "bestMonths": [10, 11, 12, 1, 2, 3],
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
       "unescoFlag": false,
       "media": [
         {
-          "url": "/images/photos/mymensingh-hero.webp",
+          "url": "/images/photos/tajhat-palace-rangpur.webp",
           "alt": {
-            "en": "Historic Shashi Lodge palace and fountain courtyard in Mymensingh",
-            "bn": "ময়মনসিংহের ঐতিহাসিক শশীলজ প্রাসাদ"
+            "en": "Shashi Lodge Palace & Venus Fountain",
+            "bn": "শশী লজ প্রাসাদ ও জাদুঘর"
           },
-          "credit": "Najmul Huda (Wikimedia Commons)",
+          "credit": "Ferdous (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shashi_Lodge_best_view.jpg",
-          "width": 1280,
-          "height": 720
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tajer_Hat_zamindar_Bari.jpg",
+          "width": 1200,
+          "height": 582
         }
       ],
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["mymensingh", "shashi lodge", "shashi lodge (alexandria castle)", "শশীলজ"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "mymensingh",
+        "shashi lodge palace museum",
+        "shashi lodge palace & venus fountain",
+        "শশী লজ প্রাসাদ ও জাদুঘর"
+      ]
     },
     {
-      "slug": "zainul-abedin-museum",
+      "slug": "zainul-abedin-sangrahashala",
       "districtSlug": "mymensingh",
       "name": {
-        "en": "Zainul Abedin Sangrahashala & Brahmaputra Bank",
-        "bn": "শিল্পাচার্য জয়নুল আবেদিন সংগ্রহশালা ও ব্রহ্মপুত্র পাড়"
+        "en": "Shilpacharya Zainul Abedin Sangrahashala",
+        "bn": "শিল্পাচার্য জয়নুল আবেদিন সংগ্রহশালা"
       },
-      "category": "heritage",
+      "category": "museum",
       "coordinates": {
-        "lat": 24.7621,
-        "lng": 90.4353
+        "lat": 24.7652,
+        "lng": 90.3982
+      },
+      "upazila": {
+        "en": "Mymensingh Sadar (Shaheba Quarter)",
+        "bn": "Mymensingh Sadar (Shaheba Quarter)"
+      },
+      "howToReachFromSadar": {
+        "en": "5 min rickshaw northwest of Circuit House Park on Old Brahmaputra riverbank.",
+        "bn": "সার্কিট হাউস পার্ক সংলগ্ন পুরাতন ব্রহ্মপুত্রের তীরে অবস্থিত।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 100
       },
       "story": {
-        "en": "Riverside art gallery preserving original works by Shilpacharya Zainul Abedin beside shady promenades along the Old Brahmaputra.",
-        "bn": "পুরাতন ব্রহ্মপুত্র নদের তীরে শিল্পাচার্য জয়নুল আবেদিনের মূল চিত্রকর্ম ও ভ্রমণ উপযোগী নদীতীর।"
-      },
-      "openingHours": {
-        "en": "10:00–17:00 (closed Thursday)",
-        "bn": "সকাল ১০:০০–বিকাল ৫:০০ (বৃহস্পতিবার বন্ধ)"
+        "en": "Riverside gallery showcasing master artist Zainul Abedin's iconic Bengal Famine brush sketches, Gouache scrolls, and rural riverine watercolors beside Circus Boating park.",
+        "bn": "ব্রহ্মপুত্র নদের তীরে শিল্পাচার্য জয়নুল আবেদিনের দুর্ভিক্ষ চিত্রমালা ও দুষ্প্রাপ্য শিল্পকর্মের জাতীয় সংগ্রহশালা।"
       },
       "entryFeeBdt": {
         "min": 20,
         "max": 100
       },
-      "bestMonths": [10, 11, 12, 1, 2, 3],
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
       "unescoFlag": false,
       "media": [
         {
           "url": "/images/photos/zainul-abedin-museum.webp",
           "alt": {
-            "en": "Zainul Abedin Art Museum beside the Brahmaputra in Mymensingh",
-            "bn": "ব্রহ্মপুত্রের তীরে জয়নুল আবেদিন সংগ্রহশালা"
+            "en": "Shilpacharya Zainul Abedin Sangrahashala",
+            "bn": "শিল্পাচার্য জয়নুল আবেদিন সংগ্রহশালা"
           },
           "credit": "Hermitage17 (Wikimedia Commons)",
           "license": "cc0",
@@ -131,48 +234,220 @@
           "height": 720
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "mymensingh",
-        "zainul abedin museum",
-        "zainul abedin sangrahashala & brahmaputra bank",
-        "শিল্পাচার্য জয়নুল আবেদিন সংগ্রহশালা ও ব্রহ্মপুত্র পাড়"
+        "zainul abedin sangrahashala",
+        "shilpacharya zainul abedin sangrahashala",
+        "শিল্পাচার্য জয়নুল আবেদিন সংগ্রহশালা"
+      ]
+    },
+    {
+      "slug": "alexander-castle-lohar-kuthi",
+      "districtSlug": "mymensingh",
+      "name": {
+        "en": "Alexander Castle (Lohar Kuthi, 1879)",
+        "bn": "আলেকজান্ডার ক্যাসেল (লোহার কুঠি)"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 24.7565,
+        "lng": 90.4052
+      },
+      "upazila": {
+        "en": "Mymensingh Sadar",
+        "bn": "Mymensingh Sadar"
+      },
+      "howToReachFromSadar": {
+        "en": "3 min walk across Court Road directly beside Shashi Lodge & Town Hall.",
+        "bn": "শশী লজ ও টাউন হল থেকে মাত্র ৩ মিনিট হাঁটাপথে কোর্ট রোডে অবস্থিত।"
+      },
+      "recommendedDurationMin": {
+        "min": 35,
+        "max": 60
+      },
+      "story": {
+        "en": "1879 cast-iron-and-masonry imperial guest pavilion erected by Maharaja Suryakanta Acharya — hosting Rabindranath Tagore & Mahatma Gandhi inside its shady lawns.",
+        "bn": "১৮৭৯ সালে মহারাজা সূর্যকান্ত নির্মিত ঐতিহাসিক 'লোহার কুঠি'; যেখানে রবীন্দ্রনাথ ঠাকুর ও মহাত্মা গান্ধী অবস্থান করেছিলেন।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/mymensingh-hero.webp",
+          "alt": {
+            "en": "Alexander Castle (Lohar Kuthi, 1879)",
+            "bn": "আলেকজান্ডার ক্যাসেল (লোহার কুঠি)"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "mymensingh",
+        "alexander castle lohar kuthi",
+        "alexander castle (lohar kuthi, 1879)",
+        "আলেকজান্ডার ক্যাসেল (লোহার কুঠি)"
+      ]
+    },
+    {
+      "slug": "muktagachha-rajbari-monda-bazar",
+      "districtSlug": "mymensingh",
+      "name": {
+        "en": "Muktagachha Zamindar Bari & Gopal Pal Estate",
+        "bn": "মুক্তাগাছা জমিদার বাড়ি ও গোপাল পালের মণ্ডা"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 24.7602,
+        "lng": 90.2582
+      },
+      "upazila": {
+        "en": "Muktagachha",
+        "bn": "Muktagachha"
+      },
+      "howToReachFromSadar": {
+        "en": "16 km west along Tangail highway (25 min CNG/bus, BDT 35).",
+        "bn": "টাঙ্গাইল রোডে ১৬ কিমি পশ্চিমে সিএনজিতে ২৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 110
+      },
+      "story": {
+        "en": "Weathered classical palace arches, Ranga Kali temples, and Jora Mandir of Mymensingh's premier cultural patron landlords beside Gopal Pal's 1824 sweet shop.",
+        "bn": "আচার্য চৌধুরী জমিদারদের ঐতিহাসিক প্রাসাদ ও জোড়া মন্দির এবং সংলগ্ন ১৮২৪ সালের গোপাল পালের আসল মণ্ডার দোকান।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/haripur-zamindar-bari.webp",
+          "alt": {
+            "en": "Muktagachha Zamindar Bari & Gopal Pal Estate",
+            "bn": "মুক্তাগাছা জমিদার বাড়ি ও গোপাল পালের মণ্ডা"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "mymensingh",
+        "muktagachha rajbari monda bazar",
+        "muktagachha zamindar bari & gopal pal estate",
+        "মুক্তাগাছা জমিদার বাড়ি ও গোপাল পালের মণ্ডা"
+      ]
+    },
+    {
+      "slug": "bau-botanical-garden-and-nazrul-trishal",
+      "districtSlug": "mymensingh",
+      "name": {
+        "en": "BAU Botanical Garden & Trishal Nazrul Estate",
+        "bn": "বাকৃবি বোটানিক্যাল গার্ডেন ও ত্রিশাল নজরুল স্মৃতি"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 24.7235,
+        "lng": 90.4408
+      },
+      "upazila": {
+        "en": "BAU / Trishal",
+        "bn": "BAU / Trishal"
+      },
+      "howToReachFromSadar": {
+        "en": "15 min auto south along Bangladesh Agricultural University Brahmaputra bank; Trishal Bot-tola sits 30 min south on Dhaka Hwy.",
+        "bn": "বাংলাদেশ কৃষি বিশ্ববিদ্যালয় ব্রহ্মপুত্র পাড়ে অটোতে ১৫ মিনিট; ত্রিশাল নজরুল বটতলা দক্ষিণে ৩০ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 90,
+        "max": 160
+      },
+      "story": {
+        "en": "24-acre lush riverside arboretum of 600+ rare flora species inside BAU campus paired with Kazi Nazrul Islam's Darirampur childhood schoolhouse in Trishal.",
+        "bn": "বাংলাদেশ কৃষি বিশ্ববিদ্যালয়ের ব্রহ্মপুত্র তীরের বিশাল বোটানিক্যাল উদ্যান এবং ত্রিশালে নজরুলের শৈশবের দরিরামপুর বটতলা।"
+      },
+      "entryFeeBdt": {
+        "min": 30,
+        "max": 30
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/bhawal-national-park.webp",
+          "alt": {
+            "en": "BAU Botanical Garden & Trishal Nazrul Estate",
+            "bn": "বাকৃবি বোটানিক্যাল গার্ডেন ও ত্রিশাল নজরুল স্মৃতি"
+          },
+          "credit": "Ibrahim Husain Meraj (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:An_outside_look_of_forest_of_Bhawal_gor_in_Gazipur.JPG",
+          "width": 1200,
+          "height": 900
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "mymensingh",
+        "bau botanical garden and nazrul trishal",
+        "bau botanical garden & trishal nazrul estate",
+        "বাকৃবি বোটানিক্যাল গার্ডেন ও ত্রিশাল নজরুল স্মৃতি"
       ]
     }
   ],
   "foods": [
     {
-      "slug": "muktagachhar-monda",
+      "slug": "muktagachha-monda-gi",
       "districtSlug": "mymensingh",
       "name": {
-        "en": "Muktagachhar Original Monda",
-        "bn": "মুক্তাগাছার আসল মণ্ডা"
+        "en": "Muktagachha GI Gopal Pal's Monda (Est. 1824)",
+        "bn": "মুক্তাগাছার গোপাল পালের জিআই মণ্ডা (১৮২৪)"
       },
       "description": {
-        "en": "Disc-shaped pure milk-and-sugar sweetmelt crafted with the same secret family recipe in Muktagachha since 1824.",
-        "bn": "১৮২৪ সাল থেকে গোপাল পালের পরিবারের হাতে তৈরি মুক্তাগাছার শতাব্দীপ্রাচীন খাঁটি দুধের মণ্ডা।"
+        "en": "Velvety flat silver-white chhena discs slow-cooked delicately since 1824 by Ramgopal Pal's descendants beside Rajbari Gate — GI certified.",
+        "bn": "১৮২৪ সাল থেকে গোপাল পালের বংশধরদের হাতে তৈরি খাঁটি দুধ-ছানার ভৌগোলিক নির্দেশক (GI) মণ্ডা।"
       },
       "priceRangeBdt": {
-        "min": 40,
-        "max": 250
+        "min": 650,
+        "max": 780
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Gopal Paler Monda (Est. 1824)",
-            "bn": "গোপাল পালের আদি মণ্ডার দোকান (১৮২৪)"
+            "en": "Gopal Pal's Original Monda (Muktagachha)",
+            "bn": "গোপাল পালের আসল মণ্ডার দোকান"
           },
           "area": {
-            "en": "Muktagachha Bazar, Mymensingh",
-            "bn": "মুক্তাগাছা বাজার, ময়মনসিংহ"
+            "en": "Muktagachha",
+            "bn": "মুক্তাগাছা"
           }
         }
       ],
       "media": {
         "url": "/images/photos/mymensingh-monda-sweets.webp",
         "alt": {
-          "en": "Traditional white milk Monda sweets of Muktagachha",
-          "bn": "মুক্তাগাছার ঐতিহ্যবাহী মণ্ডা"
+          "en": "Muktagachha GI Gopal Pal's Monda (Est. 1824)",
+          "bn": "মুক্তাগাছার গোপাল পালের জিআই মণ্ডা (১৮২৪)"
         },
         "credit": "Ferdous (Wikimedia Commons)",
         "license": "cc-by-sa",
@@ -180,296 +455,705 @@
         "width": 960,
         "height": 720
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "mymensingh",
-        "muktagachhar monda",
-        "muktagachhar original monda",
-        "মুক্তাগাছার আসল মণ্ডা"
+        "muktagachha monda gi",
+        "muktagachha gi gopal pal's monda (est. 1824)",
+        "মুক্তাগাছার গোপাল পালের জিআই মণ্ডা (১৮২৪)"
       ]
     },
     {
-      "slug": "mymensingh-signature-specialty",
+      "slug": "mymensingh-kalai-ruti-paya",
       "districtSlug": "mymensingh",
       "name": {
-        "en": "Muktagachha Monda & River Pabda",
-        "bn": "মুক্তাগাছার মণ্ডা ও ব্রহ্মপুত্রের পাবদা"
+        "en": "Brahmaputra River Fish, Sarinda Roast & Tehari",
+        "bn": "সারিন্দা রেস্তোরাঁর রোস্ট, বিরিয়ানি ও ব্রহ্মপুত্রের মাছ"
       },
       "description": {
-        "en": "Melt-in-the-mouth traditional chhana monda sweets alongside fresh Old Brahmaputra pabda curry.",
-        "bn": "শতবর্ষী ঐতিহ্যবাহী ছানার মণ্ডা ও পুরাতন ব্রহ্মপুত্রের তাজা পাবদা মাছের ঝোল।"
+        "en": "Slow-spiced mutton tehari, chital fish curries, and golden country chicken platters along Ganginar Par & Charkawna.",
+        "bn": "গাঙ্গিনার পাড়ের ঐতিহ্যবাহী তেহারি, দেশি মুরগির রোস্ট এবং পুরাতন ব্রহ্মপুত্রের মাছ।"
       },
       "priceRangeBdt": {
-        "min": 160,
-        "max": 420
+        "min": 220,
+        "max": 480
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Mymensingh Central Bazaar & Heritage Hotels",
-            "bn": "ময়মনসিংহ কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+            "en": "Hotel Sarinda / Avanti",
+            "bn": "হোটেল সারিন্দা ও অবন্তী"
           },
           "area": {
-            "en": "Mymensingh Sadar",
-            "bn": "ময়মনসিংহ সদর"
+            "en": "Ganginar Par",
+            "bn": "গাঙ্গিনার পাড়"
           }
         }
       ],
       "media": {
-        "url": "/images/photos/mymensingh-monda-sweets.webp",
+        "url": "/images/photos/kacchi-biryani.webp",
         "alt": {
-          "en": "Muktagachha Monda & River Pabda",
-          "bn": "মুক্তাগাছার মণ্ডা ও ব্রহ্মপুত্রের পাবদা"
+          "en": "Brahmaputra River Fish, Sarinda Roast & Tehari",
+          "bn": "সারিন্দা রেস্তোরাঁর রোস্ট, বিরিয়ানি ও ব্রহ্মপুত্রের মাছ"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-26",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "mymensingh",
-        "muktagachha monda & river pabda",
-        "মুক্তাগাছার মণ্ডা ও ব্রহ্মপুত্রের পাবদা"
+        "mymensingh kalai ruti paya",
+        "brahmaputra river fish, sarinda roast & tehari",
+        "সারিন্দা রেস্তোরাঁর রোস্ট, বিরিয়ানি ও ব্রহ্মপুত্রের মাছ"
+      ]
+    },
+    {
+      "slug": "mymensingh-chhana-malai-tea",
+      "districtSlug": "mymensingh",
+      "name": {
+        "en": "Krishna Cabin Malai Tea & Kheer Toast",
+        "bn": "কৃষ্ণা কেবিনের মালাই চা ও ক্ষীর টোস্ট"
+      },
+      "description": {
+        "en": "Century-old Station Road tea cabin ritual pairing crisp toasted bread slabs with thick caramelized malai cream & tea.",
+        "bn": "স্টেশন রোডের শতবর্ষী কৃষ্ণা কেবিনের ঘন মালাই টোস্ট ও দুধ চা।"
+      },
+      "priceRangeBdt": {
+        "min": 50,
+        "max": 140
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Krishna Cabin (Station Rd)",
+            "bn": "কৃষ্ণা কেবিন"
+          },
+          "area": {
+            "en": "Station Road",
+            "bn": "স্টেশন রোড"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/bakarkhani.webp",
+        "alt": {
+          "en": "Krishna Cabin Malai Tea & Kheer Toast",
+          "bn": "কৃষ্ণা কেবিনের মালাই চা ও ক্ষীর টোস্ট"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "mymensingh",
+        "mymensingh chhana malai tea",
+        "krishna cabin malai tea & kheer toast",
+        "কৃষ্ণা কেবিনের মালাই চা ও ক্ষীর টোস্ট"
       ]
     }
   ],
   "products": [],
   "routes": [
     {
-      "id": "dhaka-mymensingh-train",
+      "id": "dhaka-mymensingh-train-1",
       "districtSlug": "mymensingh",
       "origin": "dhaka",
       "summaryMode": "train",
       "easiestBadge": true,
       "totalDistanceKm": 120,
       "totalDurationMin": {
-        "min": 166,
-        "max": 224
+        "min": 165,
+        "max": 190
       },
       "totalFareBdt": {
-        "min": 130,
-        "max": 450
+        "min": 160,
+        "max": 520
       },
-      "tips": {
-        "en": "Easy day trip from Dhaka; Ena AC coaches also depart Mohakhali every 20 minutes.",
-        "bn": "ঢাকা থেকে এক দিনের সহজ ভ্রমণ; মহাখালী থেকে প্রতি ২০ মিনিটে এনা বাসও ছাড়ে।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Shovon Chair (Tista / Brahmaputra / Agnibina / Jamuna / Haor)",
+            "bn": "শোভন চেয়ার"
+          },
+          "fareBdt": {
+            "min": 165,
+            "max": 165
+          }
+        },
+        {
+          "className": {
+            "en": "Snigdha (AC Chair)",
+            "bn": "স্নিগ্ধা (এসি)"
+          },
+          "fareBdt": {
+            "min": 315,
+            "max": 315
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Over 7 daily intercity expresses (Tista 07:30, Agnibina 11:00, Jamalpur, Mohanganj, Brahmaputra, Jamuna, Haor) from Kamalapur",
+        "bn": "কমলাপুর থেকে প্রতিদিন ৭টির বেশি আন্তঃনগর ট্রেন (তিস্তা, অগ্নিবীণা, ব্রহ্মপুত্র, মোহনগঞ্জ, হাওর) চলে"
       },
+      "localLastMile": {
+        "en": "Mymensingh Junction drops steps from Krishna Cabin & 5 min rickshaw to Shashi Lodge",
+        "bn": "স্টেশন থেকে বেরোলেই কৃষ্ণা কেবিন ও শশী লজ"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "train",
           "fromHub": {
-            "en": "Kamalapur / Airport Station, Dhaka",
-            "bn": "কমলাপুর / বিমানবন্দর স্টেশন, ঢাকা"
+            "en": "Dhaka Kamalapur",
+            "bn": "ঢাকা কমলাপুর"
           },
           "toHub": {
-            "en": "Mymensingh Sites",
-            "bn": "ময়মনসিংহ দর্শনীয় স্থান"
+            "en": "Mymensingh Junction",
+            "bn": "ময়মনসিংহ জংশন"
           },
-          "operators": [],
+          "operators": ["Tista Express", "Brahmaputra Express", "Agnibina Express", "Haor Express"],
           "durationMin": {
-            "min": 166,
-            "max": 224
+            "min": 165,
+            "max": 190
           },
           "fareBdt": {
-            "min": 130,
-            "max": 450
-          },
-          "note": {
-            "en": "Ride Tista, Agnibina, Brahmaputra, or Haor Express from Dhaka directly to Mymensingh Junction.",
-            "bn": "কমলাপুর বা বিমানবন্দর স্টেশন থেকে তিস্তা, অগ্নিবীণা বা ব্রহ্মপুত্র এক্সপ্রেসে সোয়া ৩ ঘণ্টায় ময়মনসিংহ নামুন।"
+            "min": 160,
+            "max": 520
           }
         }
       ],
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["mymensingh", "dhaka", "train", "dhaka to mymensingh"]
     },
     {
-      "id": "dhaka-mymensingh-bus-alt",
+      "id": "dhaka-mymensingh-bus-2",
       "districtSlug": "mymensingh",
       "origin": "dhaka",
       "summaryMode": "bus",
       "easiestBadge": false,
-      "totalDistanceKm": 120,
+      "totalDistanceKm": 118,
       "totalDurationMin": {
-        "min": 144,
-        "max": 192
+        "min": 195,
+        "max": 224
       },
       "totalFareBdt": {
-        "min": 264,
-        "max": 504
+        "min": 320,
+        "max": 450
       },
-      "tips": {
-        "en": "Frequent AC and non-AC coaches depart Gabtoli, Mohakhali, or Sayedabad for Mymensingh throughout the day.",
-        "bn": "ঢাকার গাবতলী, মহাখালী বা সায়েদাবাদ থেকে সারা দিন ময়মনসিংহ-গামী এসি ও নন-এসি বাস পাওয়া যায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Direct Coach (Ena / Soukhin / Alam Asia)",
+            "bn": "সরাসরি কোচ (এনা / সৌখিন / আলম এশিয়া)"
+          },
+          "fareBdt": {
+            "min": 320,
+            "max": 320
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Every 10 min 05:30–23:30 from Mohakhali & Uttara Bus Stands directly to Maskanda Terminal",
+        "bn": "মহাখালী ও উত্তরা থেকে প্রতি ১০ মিনিটে এনা, সৌখিন ও আলম এশিয়া"
       },
+      "localLastMile": {
+        "en": "Maskanda Terminal links via city auto (BDT 25) to Ganginar Par & Shashi Lodge",
+        "bn": "মাসকান্দা থেকে অটোতে ১৫ মিনিটে গাঙ্গিনার পাড় ও শশী লজ"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "bus",
           "fromHub": {
-            "en": "Gabtoli / Sayedabad / Mohakhali Terminal, Dhaka",
-            "bn": "গাবতলী / সায়েদাবাদ / মহাখালী টার্মিনাল, ঢাকা"
+            "en": "Dhaka (Mohakhali/Uttara)",
+            "bn": "ঢাকা (মহাখালী)"
           },
           "toHub": {
-            "en": "Mymensingh Bus Stand",
-            "bn": "ময়মনসিংহ বাস স্ট্যান্ড"
+            "en": "Mymensingh (Maskanda)",
+            "bn": "ময়মনসিংহ (মাসকান্দা)"
           },
-          "operators": [],
+          "operators": ["Ena Transport", "Soukhin Express", "Alam Asia"],
           "durationMin": {
-            "min": 144,
-            "max": 192
+            "min": 195,
+            "max": 224
           },
           "fareBdt": {
-            "min": 264,
-            "max": 504
-          },
-          "note": {
-            "en": "Direct highway coach option with flexible departure times.",
-            "bn": "সরাসরি মহাসড়ক বাস রুট; সুবিধাজনক সময়ে ছাড়ে।"
+            "min": 320,
+            "max": 450
           }
         }
       ],
-      "lastVerified": "2026-12-26",
-      "updatedAt": "2026-12-26",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["mymensingh", "dhaka", "bus", "dhaka to mymensingh"]
     }
   ],
   "stays": [
     {
-      "id": "stay-mymensingh-amir",
+      "id": "stay-mymensingh-1",
+      "districtSlug": "mymensingh",
       "name": {
-        "en": "Hotel Amir International / Silver Castle",
-        "bn": "হোটেল আমীর ইন্টারন্যাশনাল / সিলভার ক্যাসেল"
+        "en": "Hotel Silver Castle & Silverswan Grand",
+        "bn": "হোটেল সিলভার ক্যাসেল"
+      },
+      "tier": "luxury",
+      "area": {
+        "en": "Charpara / Bypass",
+        "bn": "চরপাড়া"
+      },
+      "address": {
+        "en": "Charpara–Maskanda Road, Mymensingh",
+        "bn": "চরপাড়া, ময়মনসিংহ"
+      },
+      "amenities": ["ac", "wifi", "restaurant", "gym", "parking"],
+      "priceBandBdt": {
+        "min": 4500,
+        "max": 9500
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "mymensingh",
+        "hotel silver castle & silverswan grand",
+        "হোটেল সিলভার ক্যাসেল"
+      ]
+    },
+    {
+      "id": "stay-mymensingh-2",
+      "districtSlug": "mymensingh",
+      "name": {
+        "en": "Hotel Amir International & Mustafiz",
+        "bn": "হোটেল আমির ইন্টারন্যাশনাল"
       },
       "tier": "mid",
       "area": {
-        "en": "Station Road & Ganginarpar, Mymensingh",
-        "bn": "স্টেশন রোড ও গাঙ্গিনাপাড়"
+        "en": "Station Rd / Palika Market",
+        "bn": "স্টেশন রোড"
       },
+      "address": {
+        "en": "46/A Station Road, Mymensingh Sadar",
+        "bn": "স্টেশন রোড, ময়মনসিংহ"
+      },
+      "amenities": ["ac", "wifi", "restaurant"],
       "priceBandBdt": {
-        "min": 1800,
-        "max": 5500
+        "min": 2000,
+        "max": 4500
       },
-      "districtSlug": "mymensingh",
       "isSponsored": false,
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["mymensingh", "hotel amir international / silver castle"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "mymensingh",
+        "hotel amir international & mustafiz",
+        "হোটেল আমির ইন্টারন্যাশনাল"
+      ]
+    },
+    {
+      "id": "stay-mymensingh-3",
+      "districtSlug": "mymensingh",
+      "name": {
+        "en": "Hotel Asad & Ganginar Par Budget Inns",
+        "bn": "হোটেল আসাদ আবাসিক"
+      },
+      "tier": "budget",
+      "area": {
+        "en": "Ganginar Par",
+        "bn": "গাঙ্গিনার পাড়"
+      },
+      "address": {
+        "en": "Station Road, Mymensingh Sadar",
+        "bn": "স্টেশন রোড, ময়মনসিংহ"
+      },
+      "amenities": ["ac", "wifi"],
+      "priceBandBdt": {
+        "min": 950,
+        "max": 2200
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["mymensingh", "hotel asad & ganginar par budget inns", "হোটেল আসাদ আবাসিক"]
     }
   ],
   "traditions": [
     {
-      "slug": "mymensingh-living-tradition",
+      "slug": "mymensingh-tradition-1",
       "districtSlug": "mymensingh",
       "name": {
-        "en": "Maimansingha Gitika Folk Ballads",
-        "bn": "মৈমনসিংহ গীতিকা লোকপালা ঐতিহ্য"
+        "en": "Mymensingh Gitika (East Bengal Folk Ballads)",
+        "bn": "বিশ্বনন্দিত 'মৈমনসিংহ গীতিকা' পালাগান"
       },
       "description": {
-        "en": "Collected by Chandra Kumar De and Dinesh Chandra Sen in the 1920s, ballads like Mahua and Malua remain jewels of Bengali folk literature.",
-        "bn": "মহুয়া, মলুয়া ও দেওয়ানা মদিনার মতো কালজয়ী লোকগাথা নিয়ে রচিত মৈমনসিংহ গীতিকা বিশ্বসাহিত্যে বাংলার অনন্য সম্পদ।"
+        "en": "Immortal oral love ballads (Mahua, Malua, Dewan Madina) collected by Dinesh Chandra Sen & Chandra Kumar De across Brahmaputra villages.",
+        "bn": "মহুয়া, মলুয়া ও দেওয়ানা মদিনার মতো কালজয়ী পল্লীকথা যা বিশ্বসাহিত্যে বাংলাদেশের মর্যাদা বাড়িয়েছে।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "mymensingh",
-        "maimansingha gitika folk ballads",
-        "মৈমনসিংহ গীতিকা লোকপালা ঐতিহ্য"
+        "mymensingh gitika (east bengal folk ballads)",
+        "বিশ্বনন্দিত 'মৈমনসিংহ গীতিকা' পালাগান"
+      ]
+    },
+    {
+      "slug": "mymensingh-tradition-2",
+      "districtSlug": "mymensingh",
+      "name": {
+        "en": "200-Year Gopal Pal Monda Craftsmanship (GI)",
+        "bn": "গোপাল পালের ২০০ বছরের জিআই মণ্ডা ঐতিহ্য"
+      },
+      "description": {
+        "en": "Only direct descendants of Gopal Pal produce the authentic soft GI monda along original Muktagachha lane without modern franchises.",
+        "bn": "প্রায় দুইশো বছর ধরে কেবল মুক্তাগাছার আদি দোকানেই বংশপরম্পরায় আসল মণ্ডা তৈরি হচ্ছে।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "mymensingh",
+        "200-year gopal pal monda craftsmanship (gi)",
+        "গোপাল পালের ২০০ বছরের জিআই মণ্ডা ঐতিহ্য"
       ]
     }
   ],
   "stories": [
     {
-      "slug": "mymensingh-short-history",
+      "slug": "mymensingh-story-1",
       "districtSlug": "mymensingh",
       "title": {
-        "en": "Nasirabad, Shashi Lodge & Maimansingha Gitika",
-        "bn": "নাসিরাবাদ, শশীলজ ও মৈমনসিংহ গীতিকার ইতিহাস"
+        "en": "The Brahmaputra Museum Dedicated to Zainul Abedin",
+        "bn": "ব্রহ্মপুত্র পাড়ে শিল্পাচার্য জয়নুল আবেদিন সংগ্রহশালা"
       },
       "summary": {
-        "en": "How the Old Brahmaputra town became a hub of zamindar architecture, ballads, and agricultural science.",
-        "bn": "পুরাতন ব্রহ্মপুত্র তীরে জমিদারি স্থাপত্য ও মৈমনসিংহ গীতিকার জন্মভূমি হয়ে ওঠার ইতিহাস।"
+        "en": "Mymensingh's quiet riverbanks inspired Bangladesh's founding modernist painter.",
+        "bn": "শৈশবে ব্রহ্মপুত্রের নৌকা ও মানুষের জীবন থেকেই আঁকার প্রেরণা পেয়েছিলেন জয়নুল।"
       },
       "body": {
-        "en": "Founded on the banks of the Old Brahmaputra, Mymensingh grew around historic zamindar estates of Muktagachha and Gouripur, inspiring Zainul Abedin's iconic sketches and Bangladesh Agricultural University's botanical gardens.",
-        "bn": "পুরাতন ব্রহ্মপুত্র নদের তীরে গড়ে ওঠা ময়মনসিংহ মুক্তাগাছা ও গৌরীপুরের জমিদারি স্থাপত্য, মৈমনসিংহ গীতিকা এবং জয়নুল আবেদিনের শিল্পকর্মের জন্য স্মরণীয়।"
+        "en": "Housed inside British-era Shaheba Quarter right on the Old Brahmaputra bank, the museum guards his original brushworks and sketching desk.",
+        "bn": "১৯৭৫ সালে শিল্পাচার্যের নিজের উদ্যোগে প্রতিষ্ঠিত এই সংগ্রহশালায় রয়েছে তাঁর অসংখ্য মূল চিত্রকর্ম।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "mymensingh",
-        "mymensingh history",
-        "nasirabad, shashi lodge & maimansingha gitika",
-        "নাসিরাবাদ, শশীলজ ও মৈমনসিংহ গীতিকার ইতিহাস"
+        "history",
+        "the brahmaputra museum dedicated to zainul abedin",
+        "ব্রহ্মপুত্র পাড়ে শিল্পাচার্য জয়নুল আবেদিন সংগ্রহশালা"
+      ]
+    },
+    {
+      "slug": "mymensingh-story-2",
+      "districtSlug": "mymensingh",
+      "title": {
+        "en": "How Maharaja Surya Kanta Tested Cast Iron in 1879",
+        "bn": "১৮৭৯ সালে মহারাজার 'লোহার কুঠি' বা আলেকজান্ডার ক্যাসেল"
+      },
+      "summary": {
+        "en": "Built rapidly in steel and cast iron to welcome Governor Alexander Reed — hosting Tagore later.",
+        "bn": "লর্ড আলেকজান্ডার রিডের সম্মানে নির্মিত প্রাসাদে পরবর্তীতে অতিথি হয়েছিলেন কবিগুরু রবীন্দ্রনাথ।"
+      },
+      "body": {
+        "en": "Still shaded inside Mymensingh Public Library complex gardens, Alexander Castle's red iron columns preserve Victorian engineering elegance.",
+        "bn": "১৯২৬ সালে ময়মনসিংহ সফরে এসে রবীন্দ্রনাথ এই আলেকজান্ডার ক্যাসেলে বসে অসংখ্য গান রচনা করেছিলেন।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "mymensingh",
+        "history",
+        "how maharaja surya kanta tested cast iron in 1879",
+        "১৮৭৯ সালে মহারাজার 'লোহার কুঠি' বা আলেকজান্ডার ক্যাসেল"
       ]
     }
   ],
   "events": [
     {
-      "slug": "mymensingh-annual-festival",
+      "slug": "mymensingh-event-1",
       "districtSlug": "mymensingh",
       "name": {
-        "en": "Mymensingh Baishakhi & Winter Folk Fair",
-        "bn": "ময়মনসিংহ বৈশাখী ও শীতকালীন লোকমেলা"
+        "en": "BAU Nabanna Festival & Trishal Nazrul Joyanti",
+        "bn": "ত্রিশাল নজরুল জন্মজয়ন্তী ও নবান্ন উৎসব"
       },
       "description": {
-        "en": "Seasonal cultural fair in Mymensingh featuring local artisans, pitha stalls, folk music, and riverside gatherings.",
-        "bn": "ময়মনসিংহ জেলার ঐতিহ্যবাহী হস্তশিল্প, পিঠা উৎসব ও লোকসংগীতের বার্ষিক মেলা।"
+        "en": "May 11 Jyeshtha national Nazrul celebration at Trishal & winter Gitika folk concerts.",
+        "bn": "১১ জ্যৈষ্ঠ ত্রিশালে জাতীয় নজরুল উৎসব ও শীতে মৈমনসিংহ গীতিকা আসর।"
       },
-      "months": [4, 11, 12],
-      "banglaCalendarNote": {
-        "en": "1st Boishakh & Agrahayan",
-        "bn": "১লা বৈশাখ ও অগ্রহায়ণ"
-      },
+      "months": [5, 11],
       "location": {
-        "en": "Mymensingh Sadar Town",
-        "bn": "ময়মনসিংহ সদর"
+        "en": "Trishal & Shashi Lodge",
+        "bn": "ত্রিশাল ও শশী লজ"
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["mymensingh", "festival", "mela", "mymensingh"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "mymensingh",
+        "festival",
+        "bau nabanna festival & trishal nazrul joyanti",
+        "ত্রিশাল নজরুল জন্মজয়ন্তী ও নবান্ন উৎসব"
+      ]
     }
   ],
   "itineraries": [
     {
-      "slug": "mymensingh-weekend-itinerary",
+      "slug": "mymensingh-itinerary-1",
       "districtSlug": "mymensingh",
       "title": {
-        "en": "2-Day Mymensingh Explorer Plan",
-        "bn": "ময়মনসিংহ ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+        "en": "Shashi Lodge, Zainul Museum, BAU & Muktagachha Monda Day Trip",
+        "bn": "শশী লজ, জয়নুল সংগ্রহশালা, বাকৃবি ও মুক্তাগাছার মণ্ডা ভ্রমণ"
       },
-      "durationDays": 2,
+      "durationDays": 1,
       "summary": {
-        "en": "A balanced two-day route from Dhaka covering Shashi Lodge (Alexandria Castle), signature local dishes, and cultural landmarks.",
-        "bn": "ঢাকা থেকে যাতায়াতসহ শশীলজ, স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+        "en": "Morning train to Mymensingh -> Shashi Lodge & Alexander Castle -> Zainul Museum -> BAU Garden -> afternoon Muktagachha Rajbari & Monda.",
+        "bn": "সকালে ট্রেনে শশী লজ ও আলেকজান্ডার ক্যাসেল -> জয়নুল সংগ্রহশালা ও বাকৃবি -> বিকালে মুক্তাগাছায় মণ্ডা স্বাদ।"
       },
       "days": [
         {
           "dayNumber": 1,
           "title": {
-            "en": "Arrival & Shashi Lodge (Alexandria Castle)",
-            "bn": "আগমন ও শশীলজ"
+            "en": "Brahmaputra Palaces to Muktagachha Monda",
+            "bn": "শশী লজ, জয়নুল ও মুক্তাগাছা"
           },
-          "placeSlugs": ["shashi-lodge"],
+          "placeSlugs": [
+            "shashi-lodge-palace-museum",
+            "alexander-castle-lohar-kuthi",
+            "zainul-abedin-sangrahashala",
+            "bau-botanical-garden-and-nazrul-trishal",
+            "muktagachha-rajbari-monda-bazar"
+          ],
           "summary": {
-            "en": "Arrive from Dhaka, check into your local stay, explore Shashi Lodge (Alexandria Castle), and enjoy Muktagachhar Original Monda for dinner.",
-            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে শশীলজ ঘুরে দেখুন এবং রাতে মুক্তাগাছার আসল মণ্ডা উপভোগ করুন।"
-          }
-        },
-        {
-          "dayNumber": 2,
-          "title": {
-            "en": "Zainul Abedin Sangrahashala & Brahmaputra Bank & Return to Dhaka",
-            "bn": "শিল্পাচার্য জয়নুল আবেদিন সংগ্রহশালা ও ব্রহ্মপুত্র পাড় ও ঢাকায় ফেরা"
-          },
-          "placeSlugs": ["zainul-abedin-museum"],
-          "summary": {
-            "en": "Morning visit to Zainul Abedin Sangrahashala & Brahmaputra Bank, pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
-            "bn": "সকালে শিল্পাচার্য জয়নুল আবেদিন সংগ্রহশালা ও ব্রহ্মপুত্র পাড় ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+            "en": "Brahmaputra Palaces to Muktagachha Monda",
+            "bn": "শশী লজ, জয়নুল ও মুক্তাগাছা"
           }
         }
       ],
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["mymensingh", "itinerary", "2 day plan", "mymensingh"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "mymensingh",
+        "itinerary",
+        "shashi lodge, zainul museum, bau & muktagachha monda day trip",
+        "শশী লজ, জয়নুল সংগ্রহশালা, বাকৃবি ও মুক্তাগাছার মণ্ডা ভ্রমণ"
+      ]
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest-mymensingh-1",
+      "districtSlug": "mymensingh",
+      "name": {
+        "en": "Gopal Pal's Original Monda Shop (Est. 1824)",
+        "bn": "রামগোপাল পালের আদি মণ্ডার দোকান (১৮২৪)"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "Muktagachha",
+        "bn": "মুক্তাগাছা"
+      },
+      "address": {
+        "en": "Ramgopal Pal Lane, Muktagachha, Mymensingh",
+        "bn": "মুক্তাগাছা বাজার, ময়মনসিংহ"
+      },
+      "signatureDishes": [
+        {
+          "en": "Authentic GI Muktagachha Monda (No Branch)",
+          "bn": "আসল জিআই মুক্তাগাছার মণ্ডা (অন্য শাখা নেই)"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 150,
+        "max": 420
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "mymensingh",
+        "gopal pal's original monda shop (est. 1824)",
+        "রামগোপাল পালের আদি মণ্ডার দোকান (১৮২৪)"
+      ]
+    },
+    {
+      "id": "rest-mymensingh-2",
+      "districtSlug": "mymensingh",
+      "name": {
+        "en": "Hotel Sarinda & Avanti Restaurant",
+        "bn": "হোটেল সারিন্দা অ্যান্ড রেস্টুরেন্ট"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Ganginar Par / Chhota Bazar",
+        "bn": "গাঙ্গিনার পাড়"
+      },
+      "address": {
+        "en": "Swadeshi Bazar–Ganginar Par, Mymensingh",
+        "bn": "গাঙ্গিনার পাড়, ময়মনসিংহ"
+      },
+      "signatureDishes": [
+        {
+          "en": "Mutton Biryani, Bhorta Platter & River Fish",
+          "bn": "মাটন বিরিয়ানি ও বাহারি ভর্তা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 220,
+        "max": 520
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "mymensingh",
+        "hotel sarinda & avanti restaurant",
+        "হোটেল সারিন্দা অ্যান্ড রেস্টুরেন্ট"
+      ]
+    },
+    {
+      "id": "rest-mymensingh-3",
+      "districtSlug": "mymensingh",
+      "name": {
+        "en": "Krishna Cabin Heritage Tea Room",
+        "bn": "ঐতিহ্যবাহী কৃষ্ণা কেবিন"
+      },
+      "type": "tea-cabin",
+      "area": {
+        "en": "Station Road",
+        "bn": "স্টেশন রোড"
+      },
+      "address": {
+        "en": "Opposite Mymensingh Rail Station Gate",
+        "bn": "রেলস্টেশনের বিপরীতে, ময়মনসিংহ"
+      },
+      "signatureDishes": [
+        {
+          "en": "Malai Bread Toast, Pudding & Milk Tea",
+          "bn": "মালাই টোস্ট, পুডিং ও চা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 60,
+        "max": 180
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["mymensingh", "krishna cabin heritage tea room", "ঐতিহ্যবাহী কৃষ্ণা কেবিন"]
+    },
+    {
+      "id": "rest-mymensingh-4",
+      "districtSlug": "mymensingh",
+      "name": {
+        "en": "Silver Swan / Chefs Dine Mymensingh",
+        "bn": "সিলভার সোয়ান ও রোমাস ডাইন"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Charpara / CK Ghosh Rd",
+        "bn": "চরপাড়া"
+      },
+      "address": {
+        "en": "Charpara Medical Crossing, Mymensingh",
+        "bn": "চরপাড়া মোড়, ময়মনসিংহ"
+      },
+      "signatureDishes": [
+        {
+          "en": "Kacchi, Thai Platter & Grilled Fish",
+          "bn": "কাচ্চি ও গ্রিল ফিশ"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 320,
+        "max": 750
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "mymensingh",
+        "silver swan / chefs dine mymensingh",
+        "সিলভার সোয়ান ও রোমাস ডাইন"
+      ]
+    },
+    {
+      "id": "rest-mymensingh-5",
+      "districtSlug": "mymensingh",
+      "name": {
+        "en": "Mymensingh Mistanna & Mawa Ghar",
+        "bn": "গাঙ্গিনার পাড় মিষ্টান্ন ভাণ্ডার"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "Boro Bazar",
+        "bn": "বড় বাজার"
+      },
+      "address": {
+        "en": "Ganginar Par Main Lane, Mymensingh",
+        "bn": "গাঙ্গিনার পাড়, ময়মনসিংহ"
+      },
+      "signatureDishes": [
+        {
+          "en": "Rasmalai, Chhenar Sandesh & Curd",
+          "bn": "রসমালাই ও ছানা সন্দেশ"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 100,
+        "max": 280
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "mymensingh",
+        "mymensingh mistanna & mawa ghar",
+        "গাঙ্গিনার পাড় মিষ্টান্ন ভাণ্ডার"
+      ]
+    }
+  ],
+  "heritages": [
+    {
+      "slug": "mymensingh-heritage-1",
+      "districtSlug": "mymensingh",
+      "name": {
+        "en": "Shashi Lodge, Alexander Castle & Muktagachha Estate",
+        "bn": "শশী লজ, আলেকজান্ডার ক্যাসেল ও মুক্তাগাছা রাজবাড়ি"
+      },
+      "heritageType": "architectural",
+      "summary": {
+        "en": "Landmark 19th–20th century aristocratic palaces paired with Zainul Abedin gallery & GI Monda.",
+        "bn": "১৯শ–২০শ শতকের জমিদার স্থাপত্য, জয়নুল সংগ্রহশালা ও মৈমনসিংহ গীতিকা।"
+      },
+      "period": {
+        "en": "1824–1911 CE",
+        "bn": "১৮২৪–১৯১১"
+      },
+      "unescoFlag": false,
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "mymensingh",
+        "shashi lodge, alexander castle & muktagachha estate",
+        "শশী লজ, আলেকজান্ডার ক্যাসেল ও মুক্তাগাছা রাজবাড়ি"
+      ]
     }
   ]
 }

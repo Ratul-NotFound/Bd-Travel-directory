@@ -8,21 +8,13 @@
     "division": "rangpur",
     "tier": "preview",
     "tagline": {
-      "en": "Nilsagar wetland, Saidpur railway town heritage, and Teesta irrigation plains",
-      "bn": "নীলসাগর, সৈয়দপুর রেলশহর ও তিস্তা অববাহিকার উত্তরের জেলা"
+      "en": "Saidpur mosaic Chini Mosque, Teesta Barrage, Nil Sagar migratory lake & 1870 Rail Workshop",
+      "bn": "সৈয়দপুরের চিনি-টিকরি মসজিদ, তিস্তা ব্যারেজ, নীলসাগর দীঘি ও ১৮৭০ সালের রেলওয়ে কারখানার নীলফামারী"
     },
     "knownFor": [
       {
-        "en": "Nilsagar migratory bird lake",
-        "bn": "নীলসাগর"
-      },
-      {
-        "en": "Saidpur Railway Workshop heritage",
-        "bn": "সৈয়দপুর রেলওয়ে কারখানা"
-      },
-      {
-        "en": "Chini Mosque (Saidpur)",
-        "bn": "চিনি মসজিদ"
+        "en": "Chini Mosque (Saidpur), Nil Sagar Bird Sanctuary, Teesta Barrage (Dalia), Rail Workshop & Saidpur Airport",
+        "bn": "সৈয়দপুর চিনি মসজিদ, নীলসাগর দীঘি, তিস্তা ব্যারেজ (ডালিয়া), রেল কারখানা ও সৈয়দপুর বিমানবন্দর"
       }
     ],
     "distanceFromDhakaKm": 355,
@@ -33,8 +25,8 @@
     "heroMedia": {
       "url": "/images/photos/nilphamari-hero.webp",
       "alt": {
-        "en": "Editorial vector vista representing Nilphamari district in rangpur division",
-        "bn": "রংপুর বিভাগের নীলফামারী জেলার দৃশ্যপট"
+        "en": "Scenic landmark and cultural heritage of Nilphamari District",
+        "bn": "নীলফামারী জেলার ঐতিহাসিক ও প্রাকৃতিক দৃশ্যপট"
       },
       "credit": "Sunny Mahfuj (Wikimedia Commons)",
       "license": "cc-by-sa",
@@ -42,431 +34,1177 @@
       "height": 720,
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%9A%E0%A6%BF%E0%A6%A8%E0%A6%BF_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6.jpg"
     },
-    "bestMonths": [11, 12, 1, 2],
+    "bestMonths": [11, 12, 1, 2, 3],
     "nearbyDistrictSlugs": ["panchagarh", "dinajpur", "rangpur", "lalmonirhat"],
-    "updatedAt": "2026-12-15",
-    "searchAliases": ["nilphamari", "নীলফামারী", "saidpur", "nilsagar", "chini mosque"]
+    "updatedAt": "2026-12-27",
+    "searchAliases": ["nilphamari", "নীলফামারী", "saidpur", "nilsagar", "chini mosque"],
+    "introStory": {
+      "en": "Gateway aviation hub of Northern Bangladesh via bustling Saidpur Airport, Nilphamari unites the shimmering Chini-tikri broken-porcelain facade of 1863 Saidpur Chini Mosque with Bangladesh's largest Teesta irrigation barrage at Dalia, migratory winter bird sanctuary Nil Sagar, and South Asia's historic 1870 Railway Carriage Workshop.",
+      "bn": "উত্তরবঙ্গের আকাশপথের প্রবেশদ্বার সৈয়দপুর বিমানবন্দরখ্যাত নীলফামারী—চীনা মাটির টুকরায় মোড়ানো ১৮৬৩ সালের চিনি মসজিদ, ডালিয়ার বিশাল তিস্তা ব্যারেজ, অতিথি পাখির নীলসাগর ও ১৮৭০ সালের রেলওয়ে কারখানার জেলা।"
+    },
+    "climateSummary": {
+      "en": "Nov–Feb brings clear skies & thousands of migratory Siberian ducks over Nil Sagar Dighi.",
+      "bn": "নভেম্বর–ফেব্রুয়ারিতে নীলসাগরে হাজার হাজার অতিথি পাখি ও মনোরম শীত থাকে।"
+    },
+    "upazilas": [
+      {
+        "en": "Nilphamari Sadar",
+        "bn": "Nilphamari Sadar"
+      },
+      {
+        "en": "Saidpur",
+        "bn": "Saidpur"
+      },
+      {
+        "en": "Dimla (Teesta Barrage Dalia)",
+        "bn": "Dimla (Teesta Barrage Dalia)"
+      },
+      {
+        "en": "Jaldhaka",
+        "bn": "Jaldhaka"
+      },
+      {
+        "en": "Domar (Chilahati)",
+        "bn": "Domar (Chilahati)"
+      },
+      {
+        "en": "Kishoreganj",
+        "bn": "Kishoreganj"
+      }
+    ],
+    "localTransportGuide": {
+      "en": "Saidpur Airport (SPD) welcomes flights in 50 min from Dhaka; Chini Mosque & 1870 Rail Workshop lie 10 min by rickshaw inside Saidpur Town. From Nilphamari Sadar Chowrasta, CNGs run 25 min northwest to Nil Sagar Lake (BDT 35) and 1 hr northeast to Dalia Teesta Barrage.",
+      "bn": "সৈয়দপুর বিমানবন্দর/স্টেশন থেকে চিনি মসজিদ ও রেল কারখানা মাত্র ১০ মিনিট। নীলফামারী সদর থেকে নীলসাগর দীঘি ২৫ মিনিট এবং ডালিয়া তিস্তা ব্যারেজ ১ ঘণ্টার পথ।"
+    },
+    "dailyBudgetBdt": {
+      "budget": {
+        "min": 980,
+        "max": 1400
+      },
+      "mid": {
+        "min": 2800,
+        "max": 4550
+      },
+      "luxury": {
+        "min": 6375,
+        "max": 12000
+      }
+    },
+    "emergencyContacts": {
+      "touristPolice": "01320-164999 / 999",
+      "districtHospital": "Nilphamari 250 Bed Modern Hospital (0551-61401)",
+      "fireService": "16163 / 999"
+    },
+    "foreignVisitorInfo": {
+      "permitRequired": false,
+      "atmAndCashNote": {
+        "en": "ATMs operate in Nilphamari Sadar; carry BDT cash for local rickshaws, boats, and village eateries.",
+        "bn": "নীলফামারী সদরে এটিএম সুবিধা রয়েছে; স্থানীয় রিকশা, নৌকা ও বাজারের জন্য নগদ টাকা রাখুন।"
+      },
+      "networkCoverage": {
+        "en": "Reliable 4G mobile coverage across Nilphamari Sadar and main tourist highways.",
+        "bn": "নীলফামারী সদর ও প্রধান সড়কে ভালো ৪জি নেটওয়ার্ক পাওয়া যায়।"
+      },
+      "etiquetteAndSafety": {
+        "en": "Eque Heritage Resort near Saidpur Airport serves clean business hospitality across northern Bangladesh; Chilahati border links Mitali Express rail toward Siliguri.",
+        "bn": "সৈয়দপুর বিমানবন্দরের কাছেই আধুনিক রিসোর্ট সুবিধা; চিলাহাটি রেলস্টেশন ভারতের শিলিগুড়ির সাথে যুক্ত।"
+      },
+      "touristPoliceContact": "01320-164999 / 999"
+    },
+    "directoryTags": ["heritage", "nature", "day-trip", "food"]
   },
   "places": [
     {
-      "slug": "nilsagar-bird-sanctuary",
+      "slug": "chini-mosque-saidpur",
       "districtSlug": "nilphamari",
       "name": {
-        "en": "Nilsagar Dighi & Bird Sanctuary",
-        "bn": "নীলসাগর দিঘি ও পাখির অভয়ারণ্য"
+        "en": "Saidpur Chini Mosque (Glass-Mosaic Shrine, 1863)",
+        "bn": "সৈয়দপুর চিনি মসজিদ (১৮৬৩)"
       },
-      "category": "nature",
+      "category": "religious",
       "coordinates": {
-        "lat": 25.9318,
-        "lng": 88.856
+        "lat": 25.7892,
+        "lng": 88.8942
+      },
+      "upazila": {
+        "en": "Saidpur (Islambag)",
+        "bn": "Saidpur (Islambag)"
+      },
+      "howToReachFromSadar": {
+        "en": "25 min south to Saidpur -> 10 min rickshaw north of Railway Station into Islambag lane.",
+        "bn": "সৈয়দপুর রেলস্টেশন বা বিমানবন্দর থেকে ইসলামবাগ মহল্লায় রিকশায় ১০ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 45,
+        "max": 75
       },
       "story": {
-        "en": "Ancient 53-acre Birat Raja reservoir teeming with migratory ducks and tree-lined walkways in winter.",
-        "bn": "শীতকালে হাজারো অতিথি পাখিতে মুখরিত ৫৩ একর বিস্তৃত প্রাচীন নীলসাগর দিঘি।"
+        "en": "Started in 1863 and painstakingly adorned using 25 tons of broken colored porcelain china plates (Chini-tikri) and marble mosaics across 32 minarets.",
+        "bn": "১৮৬৩ সালে শুরু হওয়া ও পরবর্তীতে রঙিন চীনামাটির ভাঙা অংশ (চিনি-টিকরি) দিয়ে ৩২টি মিনারখচিত অনন্য কারুকাজময় মসজিদ।"
       },
       "openingHours": {
-        "en": "07:00–17:30",
-        "bn": "সকাল ৭:০০–বিকাল ৫:৩০"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
-      "bestMonths": [11, 12, 1, 2],
+      "bestMonths": [11, 12, 1, 2, 3],
       "unescoFlag": false,
       "media": [
         {
-          "url": "/images/photos/nilphamari-hero.webp",
+          "url": "/images/photos/chini-mosque-saidpur.webp",
           "alt": {
-            "en": "Nilsagar Dighi & Bird Sanctuary",
-            "bn": "নীলসাগর দিঘি ও পাখির অভয়ারণ্য"
+            "en": "Saidpur Chini Mosque (Glass-Mosaic Shrine, 1863)",
+            "bn": "সৈয়দপুর চিনি মসজিদ (১৮৬৩)"
           },
-          "credit": "Sunny Mahfuj (Wikimedia Commons)",
-          "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%9A%E0%A6%BF%E0%A6%A8%E0%A6%BF_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6.jpg",
-          "width": 1280,
-          "height": 720
+          "credit": "No machine-readable author provided. Auyon assumed (based on copyright clai (Wikimedia Commons)",
+          "license": "cc-by",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cheenee_Mosque_Parbatipur.jpg",
+          "width": 640,
+          "height": 480
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "nilphamari",
-        "nilsagar bird sanctuary",
-        "nilsagar dighi & bird sanctuary",
-        "নীলসাগর দিঘি ও পাখির অভয়ারণ্য"
+        "chini mosque saidpur",
+        "saidpur chini mosque (glass-mosaic shrine, 1863)",
+        "সৈয়দপুর চিনি মসজিদ (১৮৬৩)"
       ]
     },
     {
-      "slug": "saidpur-railway-factory-chini-mosque",
+      "slug": "nil-sagar-bird-lake",
       "districtSlug": "nilphamari",
       "name": {
-        "en": "Chini Mosque (Saidpur) & Railway Workshop",
-        "bn": "চিনি মসজিদ ও সৈয়দপুর রেলওয়ে কারখানা"
+        "en": "Nil Sagar Historic Lake & Bird Sanctuary",
+        "bn": "নীলসাগর দীঘি ও পাখি অভয়ারণ্য"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 25.9252,
+        "lng": 88.8185
+      },
+      "upazila": {
+        "en": "Nilphamari Sadar (Goragram)",
+        "bn": "Nilphamari Sadar (Goragram)"
+      },
+      "howToReachFromSadar": {
+        "en": "14 km northwest along Goragram–Dhobadanga road (25 min CNG/auto, BDT 35).",
+        "bn": "সদর থেকে গোড়গ্রাম হয়ে ১৪ কিমি উত্তর-পশ্চিমে অটো/সিএনজিতে ২৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 75,
+        "max": 130
+      },
+      "story": {
+        "en": "54-acre ancient 'Birat Dighi' attributed to Mahabharata-era King Birat, hosting tens of thousands of winter migratory waterfowl amid serene tree walks.",
+        "bn": "৫৪ একরের ঐতিহাসিক 'বিরাট দীঘি' খ্যাত নীলসাগর; শীতকালে হাজারো পরিযায়ী পাখির কলকাকলিতে মুখর থাকে।"
+      },
+      "entryFeeBdt": {
+        "min": 20,
+        "max": 20
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/ramsagar-national-park.webp",
+          "alt": {
+            "en": "Nil Sagar Historic Lake & Bird Sanctuary",
+            "bn": "নীলসাগর দীঘি ও পাখি অভয়ারণ্য"
+          },
+          "credit": "Panchalsonasan (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ramsagar_Lake_Godhra.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "nilphamari",
+        "nil sagar bird lake",
+        "nil sagar historic lake & bird sanctuary",
+        "নীলসাগর দীঘি ও পাখি অভয়ারণ্য"
+      ]
+    },
+    {
+      "slug": "teesta-barrage-dalia",
+      "districtSlug": "nilphamari",
+      "name": {
+        "en": "Teesta Irrigation Barrage (Dalia Point)",
+        "bn": "তিস্তা ব্যারেজ ও সেচ প্রকল্প (ডালিয়া)"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 26.1782,
+        "lng": 89.0485
+      },
+      "upazila": {
+        "en": "Dimla (Dalia)",
+        "bn": "Dimla (Dalia)"
+      },
+      "howToReachFromSadar": {
+        "en": "1 hr bus/CNG northeast via Domar/Jaldhaka to Dalia point bordering Hatibandha.",
+        "bn": "জলঢাকা বা ডোমার হয়ে ১ ঘণ্টায় ডালিয়া তিস্তা ব্যারেজ।"
+      },
+      "recommendedDurationMin": {
+        "min": 90,
+        "max": 150
+      },
+      "story": {
+        "en": "Bangladesh's grandest 615-meter 44-gate barrage channeling emerald Teesta currents directly from Sikkim across bright sandbanks.",
+        "bn": "৬১৫ মিটার দীর্ঘ ৪৪টি গেটবিশিষ্ট দেশের বৃহত্তম সেচ ব্যারেজ; শীত ও বর্ষায় অপরূপ নদী দৃশ্যপট।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/teesta-barrage-lalmonirhat.webp",
+          "alt": {
+            "en": "Teesta Irrigation Barrage (Dalia Point)",
+            "bn": "তিস্তা ব্যারেজ ও সেচ প্রকল্প (ডালিয়া)"
+          },
+          "credit": "Nasif05 (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kangchenjunga_From_Teesta_Barrage.jpg",
+          "width": 1200,
+          "height": 900
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "nilphamari",
+        "teesta barrage dalia",
+        "teesta irrigation barrage (dalia point)",
+        "তিস্তা ব্যারেজ ও সেচ প্রকল্প (ডালিয়া)"
+      ]
+    },
+    {
+      "slug": "saidpur-railway-workshop-1870",
+      "districtSlug": "nilphamari",
+      "name": {
+        "en": "Saidpur 1870 Railway Workshop & Miniature Park",
+        "bn": "সৈয়দপুর ১৮৭০ সালের রেলওয়ে কারখানা"
       },
       "category": "heritage",
       "coordinates": {
-        "lat": 25.9458,
-        "lng": 88.87
+        "lat": 25.7812,
+        "lng": 88.8982
+      },
+      "upazila": {
+        "en": "Saidpur",
+        "bn": "Saidpur"
+      },
+      "howToReachFromSadar": {
+        "en": "Walking distance directly beside Saidpur Station along British colonial officer avenues.",
+        "bn": "সৈয়দপুর রেলস্টেশনের পাশেই ১১০ একরের ঐতিহাসিক প্রাঙ্গণ।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 100
       },
       "story": {
-        "en": "1863 mosque encrusted in dazzling porcelain shards alongside Bangladesh's oldest 1870 railway workshop.",
-        "bn": "১৮৬৩ সালে নির্মিত চিনামাটির টুকরায় সজ্জিত চিনি মসজিদ ও ১৮৭০ সালের সৈয়দপুর রেলওয়ে কারখানা।"
+        "en": "110-acre Bengal colonial broad-and-meter gauge heavy locomotive works founded in 1870 — still refurbishing passenger coaches beside vintage steam heritage.",
+        "bn": "১৮৭০ সালে আসাম-বেঙ্গল রেলওয়ে প্রতিষ্ঠিত দেশের বৃহত্তম ও প্রাচীনতম রেলওয়ে ক্যারেজ মেরামত কারখানা।"
       },
       "openingHours": {
-        "en": "08:00–17:00",
-        "bn": "সকাল ৮:০০–বিকাল ৫:০০"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
-      "bestMonths": [11, 12, 1, 2],
+      "bestMonths": [11, 12, 1, 2, 3],
       "unescoFlag": false,
       "media": [
         {
           "url": "/images/photos/nilphamari-hero.webp",
           "alt": {
-            "en": "Chini Mosque (Saidpur) & Railway Workshop",
-            "bn": "চিনি মসজিদ ও সৈয়দপুর রেলওয়ে কারখানা"
+            "en": "Saidpur 1870 Railway Workshop & Miniature Park",
+            "bn": "সৈয়দপুর ১৮৭০ সালের রেলওয়ে কারখানা"
           },
-          "credit": "Sunny Mahfuj (Wikimedia Commons)",
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%9A%E0%A6%BF%E0%A6%A8%E0%A6%BF_%E0%A6%AE%E0%A6%B8%E0%A6%9C%E0%A6%BF%E0%A6%A6.jpg",
-          "width": 1280,
-          "height": 720
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "nilphamari",
-        "saidpur railway factory chini mosque",
-        "chini mosque (saidpur) & railway workshop",
-        "চিনি মসজিদ ও সৈয়দপুর রেলওয়ে কারখানা"
+        "saidpur railway workshop 1870",
+        "saidpur 1870 railway workshop & miniature park",
+        "সৈয়দপুর ১৮৭০ সালের রেলওয়ে কারখানা"
+      ]
+    },
+    {
+      "slug": "uttara-epz-and-dharmapal-garh",
+      "districtSlug": "nilphamari",
+      "name": {
+        "en": "Dharmapal Garh Ruins & Harishchandra Path",
+        "bn": "ধর্মপালের গড় ও হরিশ্চন্দ্রের পাঠ"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 26.0085,
+        "lng": 88.9482
+      },
+      "upazila": {
+        "en": "Jaldhaka",
+        "bn": "Jaldhaka"
+      },
+      "howToReachFromSadar": {
+        "en": "35 min northeast via Jaldhaka–Gopalganj road.",
+        "bn": "জলঢাকা রোড হয়ে সিএনজিতে ৩৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 45,
+        "max": 75
+      },
+      "story": {
+        "en": "Early Pala-dynasty mud-walled fortified citadel & 9th-century Harishchandra mound ruins hidden amidst bamboo groves near Jaldhaka.",
+        "bn": "পাল যুগের রাজা ধর্মপালের প্রাচীন দুর্গনগরীর ধ্বংসাবশেষ ও হরিশ্চন্দ্রের পাঠ।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/paharpur-somapura.webp",
+          "alt": {
+            "en": "Dharmapal Garh Ruins & Harishchandra Path",
+            "bn": "ধর্মপালের গড় ও হরিশ্চন্দ্রের পাঠ"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "nilphamari",
+        "uttara epz and dharmapal garh",
+        "dharmapal garh ruins & harishchandra path",
+        "ধর্মপালের গড় ও হরিশ্চন্দ্রের পাঠ"
       ]
     }
   ],
   "foods": [
     {
-      "slug": "saidpur-bihari-kabab-khichuri",
+      "slug": "saidpur-bihari-kabab-sheermal",
       "districtSlug": "nilphamari",
       "name": {
-        "en": "Saidpur Charcoal Kabab & Nilphamari Pelka",
-        "bn": "সৈয়দপুরের কাবাব ও নীলফামারীর পেলকা"
+        "en": "Saidpur Chawk Bazar Seekh Kabab & Sheermal",
+        "bn": "সৈয়দপুরের ঐতিহ্যবাহী শিক কাবাব ও শিরমাল-নান"
       },
       "description": {
-        "en": "Smoky Saidpur beef boti-kabab with flaky paratha alongside traditional herbal greens pelka.",
-        "bn": "সৈয়দপুরের বিখ্যাত কয়লার আগুনের কাবাব-পরোটা ও উত্তরাঞ্চলের ঐতিহ্যবাহী পেলকা।"
+        "en": "Decades-old railway-town coal-charred beef seekh kababs, nihari, and crisp saffron flatbreads served every evening around Saidpur Station.",
+        "bn": "রেলওয়ে শহর সৈয়দপুরের বিখ্যাত কয়লায় পোড়া শিক কাবাব, নেহারি ও গরম নান-শিরমাল।"
       },
       "priceRangeBdt": {
-        "min": 140,
-        "max": 350
+        "min": 150,
+        "max": 380
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Nilphamari Heritage Kitchen",
-            "bn": "নীলফামারী ঐতিহ্যবাহী খাবার"
+            "en": "Golaghat / Station Market Stalls",
+            "bn": "সৈয়দপুর গোলাহাট ও স্টেশন বাজার"
           },
           "area": {
-            "en": "Saidpur Railway Bazar & Chowrangi",
-            "bn": "সৈয়দপুর বাজার ও চৌরঙ্গী"
+            "en": "Saidpur Town",
+            "bn": "সৈয়দপুর"
           }
         }
       ],
       "media": {
         "url": "/images/photos/kacchi-biryani.webp",
         "alt": {
-          "en": "Saidpur Charcoal Kabab & Nilphamari Pelka",
-          "bn": "সৈয়দপুরের কাবাব ও নীলফামারীর পেলকা"
+          "en": "Saidpur Chawk Bazar Seekh Kabab & Sheermal",
+          "bn": "সৈয়দপুরের ঐতিহ্যবাহী শিক কাবাব ও শিরমাল-নান"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "nilphamari",
-        "saidpur bihari kabab khichuri",
-        "saidpur charcoal kabab & nilphamari pelka",
-        "সৈয়দপুরের কাবাব ও নীলফামারীর পেলকা"
+        "saidpur bihari kabab sheermal",
+        "saidpur chawk bazar seekh kabab & sheermal",
+        "সৈয়দপুরের ঐতিহ্যবাহী শিক কাবাব ও শিরমাল-নান"
       ]
     },
     {
-      "slug": "nilphamari-signature-specialty",
+      "slug": "dalia-teesta-bairali-fish",
       "districtSlug": "nilphamari",
       "name": {
-        "en": "Shidal Bhorta & Fragrant Polao",
-        "bn": "উত্তরাঞ্চলের সিঁদল ভর্তা ও ভাত"
+        "en": "Teesta Fresh Bairali Fish Fry & Rice",
+        "bn": "তিস্তা ব্যারেজের টাটকা বৈরালী মাছ ভাজা"
       },
       "description": {
-        "en": "Savory roasted shidal paste tempered with garlic, mustard oil, and green chilies over steaming rice.",
-        "bn": "সরিষার তেল, রসুন ও কাঁচামরিচে মাখানো ঐতিহ্যবাহী সিঁদল ভর্তা ও গরম ভাত।"
+        "en": "Tiny silver mountain-fed Bairali & Boroli fish found only in clear swift Himalayan Teesta streams.",
+        "bn": "তিস্তার স্বচ্ছ স্রোতে পাওয়া দুর্লভ ও সুস্বাদু রূপালি 'বৈরালী' মাছ ভাজা।"
       },
       "priceRangeBdt": {
-        "min": 80,
-        "max": 220
+        "min": 220,
+        "max": 480
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Nilphamari Central Bazaar & Heritage Hotels",
-            "bn": "নীলফামারী কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+            "en": "Dalia Barrage & Dimla Kitchens",
+            "bn": "ডালিয়া তিস্তা ঘাট হোটেল"
           },
           "area": {
-            "en": "Nilphamari Sadar",
-            "bn": "নীলফামারী সদর"
+            "en": "Dalia",
+            "bn": "ডালিয়া"
           }
         }
       ],
       "media": {
-        "url": "/images/photos/shutki-bhorta.webp",
+        "url": "/images/photos/bangladesh-hilsa-ilish.webp",
         "alt": {
-          "en": "Shidal Bhorta & Fragrant Polao",
-          "bn": "উত্তরাঞ্চলের সিঁদল ভর্তা ও ভাত"
+          "en": "Teesta Fresh Bairali Fish Fry & Rice",
+          "bn": "তিস্তা ব্যারেজের টাটকা বৈরালী মাছ ভাজা"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-26",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "nilphamari",
-        "shidal bhorta & fragrant polao",
-        "উত্তরাঞ্চলের সিঁদল ভর্তা ও ভাত"
+        "dalia teesta bairali fish",
+        "teesta fresh bairali fish fry & rice",
+        "তিস্তা ব্যারেজের টাটকা বৈরালী মাছ ভাজা"
+      ]
+    },
+    {
+      "slug": "nilphamari-doi-chhena-pitha",
+      "districtSlug": "nilphamari",
+      "name": {
+        "en": "Saidpur Peda, Malai & Northern Sidol Meal",
+        "bn": "সৈয়দপুরের মালাই পেড়া ও নীলফামারীর শিদল-ভর্তা"
+      },
+      "description": {
+        "en": "Sweet roasted milk pera & rasmalai along Saidpur Martyr Square alongside village taro-stem sidol.",
+        "bn": "সৈয়দপুরের মালাই-পেড়া এবং নীলফামারীর খাঁটি শিদল ভর্তা।"
+      },
+      "priceRangeBdt": {
+        "min": 100,
+        "max": 280
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Shahjalal / Mouchak Sweets",
+            "bn": "মৌচাক সুইটস"
+          },
+          "area": {
+            "en": "Saidpur / Sadar",
+            "bn": "সৈয়দপুর / সদর"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/cumilla-rasmalai.webp",
+        "alt": {
+          "en": "Saidpur Peda, Malai & Northern Sidol Meal",
+          "bn": "সৈয়দপুরের মালাই পেড়া ও নীলফামারীর শিদল-ভর্তা"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "nilphamari",
+        "nilphamari doi chhena pitha",
+        "saidpur peda, malai & northern sidol meal",
+        "সৈয়দপুরের মালাই পেড়া ও নীলফামারীর শিদল-ভর্তা"
       ]
     }
   ],
   "products": [],
   "routes": [
     {
-      "id": "dhaka-nilphamari-air",
+      "id": "dhaka-nilphamari-air-1",
       "districtSlug": "nilphamari",
       "origin": "dhaka",
       "summaryMode": "air",
       "easiestBadge": true,
-      "totalDistanceKm": 355,
+      "totalDistanceKm": 295,
       "totalDurationMin": {
-        "min": 51,
-        "max": 69
+        "min": 50,
+        "max": 57
       },
       "totalFareBdt": {
         "min": 3800,
         "max": 6500
       },
-      "tips": {
-        "en": "55-minute flights land directly at Saidpur Airport; Nilsagar & Chilahati trains also serve the district.",
-        "bn": "ঢাকা থেকে ৫৫ মিনিটে বিমানে সৈয়দপুর অথবা নীলসাগর এক্সপ্রেস ট্রেনে যাওয়া যায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Economy Flight (DAC -> Saidpur SPD)",
+            "bn": "ইকোনমি ফ্লাইট (SPD)"
+          },
+          "fareBdt": {
+            "min": 4200,
+            "max": 4200
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "8+ daily flights from Dhaka Shahjalal (DAC) straight into Saidpur Airport (SPD) — Northern Bangladesh's aviation hub!",
+        "bn": "ঢাকা থেকে প্রতিদিন ৮টির বেশি সরাসরি ফ্লাইট সৈয়দপুর বিমানবন্দরে (SPD) নামে!"
       },
+      "localLastMile": {
+        "en": "Chini Mosque & Eque Resort lie 10 min from terminal; Nilphamari Sadar is 25 min north",
+        "bn": "বিমানবন্দর থেকে চিনি মসজিদ ১০ মিনিট ও নীলফামারী সদর ২৫ মিনিট"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "air",
           "fromHub": {
-            "en": "Hazrat Shahjalal Airport, Dhaka",
-            "bn": "হযরত শাহজালাল বিমানবন্দর, ঢাকা"
+            "en": "Dhaka Airport (DAC)",
+            "bn": "ঢাকা বিমানবন্দর (DAC)"
           },
           "toHub": {
-            "en": "Nilphamari Sadar",
-            "bn": "নীলফামারী সদর"
+            "en": "Saidpur Airport (SPD)",
+            "bn": "সৈয়দপুর বিমানবন্দর (SPD)"
           },
-          "operators": [],
+          "operators": ["Biman Bangladesh", "US-Bangla Airlines", "Novoair", "Air Astra"],
           "durationMin": {
-            "min": 51,
-            "max": 69
+            "min": 50,
+            "max": 57
           },
           "fareBdt": {
             "min": 3800,
             "max": 6500
-          },
-          "note": {
-            "en": "55-minute flights land directly at Saidpur Airport; Nilsagar & Chilahati trains also serve the district.",
-            "bn": "ঢাকা থেকে ৫৫ মিনিটে বিমানে সৈয়দপুর অথবা নীলসাগর এক্সপ্রেস ট্রেনে যাওয়া যায়।"
           }
         }
       ],
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["nilphamari", "dhaka", "air", "dhaka to nilphamari"]
     },
     {
-      "id": "dhaka-nilphamari-bus-alt",
+      "id": "dhaka-nilphamari-train-2",
+      "districtSlug": "nilphamari",
+      "origin": "dhaka",
+      "summaryMode": "train",
+      "easiestBadge": false,
+      "totalDistanceKm": 410,
+      "totalDurationMin": {
+        "min": 495,
+        "max": 569
+      },
+      "totalFareBdt": {
+        "min": 525,
+        "max": 1650
+      },
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Shovon Chair (Nilsagar / Chilahati Express)",
+            "bn": "শোভন চেয়ার (নীলসাগর / চিলাহাটি)"
+          },
+          "fareBdt": {
+            "min": 525,
+            "max": 525
+          }
+        },
+        {
+          "className": {
+            "en": "Snigdha (AC Chair)",
+            "bn": "স্নিগ্ধা (এসি)"
+          },
+          "fareBdt": {
+            "min": 1007,
+            "max": 1007
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Nilsagar Express (06:45) & Chilahati Express (17:00) serve Saidpur, Nilphamari & Domar directly daily",
+        "bn": "নীলসাগর ও চিলাহাটি এক্সপ্রেস প্রতিদিন সৈয়দপুর ও নীলফামারী স্টেশনে সরাসরি থামে"
+      },
+      "localLastMile": {
+        "en": "Saidpur & Nilphamari Stations land cleanly in central towns",
+        "bn": "স্টেশন শহরের প্রাণকেন্দ্রে অবস্থিত"
+      },
+      "bookingLinks": [],
+      "legs": [
+        {
+          "mode": "train",
+          "fromHub": {
+            "en": "Dhaka Kamalapur",
+            "bn": "ঢাকা কমলাপুর"
+          },
+          "toHub": {
+            "en": "Saidpur / Nilphamari",
+            "bn": "সৈয়দপুর / নীলফামারী"
+          },
+          "operators": ["Nilsagar Express", "Chilahati Express"],
+          "durationMin": {
+            "min": 495,
+            "max": 569
+          },
+          "fareBdt": {
+            "min": 525,
+            "max": 1650
+          }
+        }
+      ],
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["nilphamari", "dhaka", "train", "dhaka to nilphamari"]
+    },
+    {
+      "id": "dhaka-nilphamari-bus-3",
       "districtSlug": "nilphamari",
       "origin": "dhaka",
       "summaryMode": "bus",
       "easiestBadge": false,
       "totalDistanceKm": 355,
       "totalDurationMin": {
-        "min": 426,
-        "max": 568
+        "min": 450,
+        "max": 518
       },
       "totalFareBdt": {
-        "min": 781,
-        "max": 1491
+        "min": 850,
+        "max": 1850
       },
-      "tips": {
-        "en": "Frequent AC and non-AC coaches depart Gabtoli, Mohakhali, or Sayedabad for Nilphamari throughout the day.",
-        "bn": "ঢাকার গাবতলী, মহাখালী বা সায়েদাবাদ থেকে সারা দিন নীলফামারী-গামী এসি ও নন-এসি বাস পাওয়া যায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Non-AC Coach (Nabil / Hanif / SR)",
+            "bn": "নন-এসি কোচ"
+          },
+          "fareBdt": {
+            "min": 900,
+            "max": 900
+          }
+        },
+        {
+          "className": {
+            "en": "AC Coach / Sleeper",
+            "bn": "এসি স্লিপার"
+          },
+          "fareBdt": {
+            "min": 1750,
+            "max": 1750
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Hourly overnight/morning coaches from Gabtoli & Kalyanpur directly to Saidpur & Nilphamari",
+        "bn": "গাবতলী-কল্যাণপুর থেকে নাবিল, এসআর ও হানিফ বাস সরাসরি সৈয়দপুর-নীলফামারী"
       },
+      "localLastMile": {
+        "en": "Saidpur Bus Terminal connects onward cleanly to Sadar & Dalia",
+        "bn": "সৈয়দপুর থেকে সহজেই সদর ও ডালিয়া যাওয়া যায়"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "bus",
           "fromHub": {
-            "en": "Gabtoli / Sayedabad / Mohakhali Terminal, Dhaka",
-            "bn": "গাবতলী / সায়েদাবাদ / মহাখালী টার্মিনাল, ঢাকা"
+            "en": "Dhaka (Kalyanpur/Gabtoli)",
+            "bn": "ঢাকা (কল্যাণপুর)"
           },
           "toHub": {
-            "en": "Nilphamari Bus Stand",
-            "bn": "নীলফামারী বাস স্ট্যান্ড"
+            "en": "Saidpur / Nilphamari",
+            "bn": "সৈয়দপুর / নীলফামারী"
           },
-          "operators": [],
+          "operators": ["Nabil Paribahan", "Hanif Enterprise", "SR Travels", "Shyamoli"],
           "durationMin": {
-            "min": 426,
-            "max": 568
+            "min": 450,
+            "max": 518
           },
           "fareBdt": {
-            "min": 781,
-            "max": 1491
-          },
-          "note": {
-            "en": "Direct highway coach option with flexible departure times.",
-            "bn": "সরাসরি মহাসড়ক বাস রুট; সুবিধাজনক সময়ে ছাড়ে।"
+            "min": 850,
+            "max": 1850
           }
         }
       ],
-      "lastVerified": "2026-12-26",
-      "updatedAt": "2026-12-26",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["nilphamari", "dhaka", "bus", "dhaka to nilphamari"]
     }
   ],
   "stays": [
     {
-      "id": "stay-nilphamari-primary",
+      "id": "stay-nilphamari-1",
       "districtSlug": "nilphamari",
       "name": {
-        "en": "Equilibrium Hotel / Saidpur Plaza",
-        "bn": "ইকুইলিব্রিয়াম হোটেল, সৈয়দপুর"
+        "en": "Eque Heritage Hotel & Resort",
+        "bn": "ইকু হেরিটেজ হোটেল অ্যান্ড রিসোর্ট"
+      },
+      "tier": "luxury",
+      "area": {
+        "en": "Saidpur Airport Bypass",
+        "bn": "সৈয়দপুর বিমানবন্দর"
+      },
+      "address": {
+        "en": "Airport Road, Saidpur, Nilphamari",
+        "bn": "এয়ারপোর্ট রোড, সৈয়দপুর"
+      },
+      "amenities": ["ac", "wifi", "pool", "gym", "airport-shuttle"],
+      "priceBandBdt": {
+        "min": 5500,
+        "max": 14000
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "nilphamari",
+        "eque heritage hotel & resort",
+        "ইকু হেরিটেজ হোটেল অ্যান্ড রিসোর্ট"
+      ]
+    },
+    {
+      "id": "stay-nilphamari-2",
+      "districtSlug": "nilphamari",
+      "name": {
+        "en": "Dream Plus Hotel & Resort / Hotel Air-Star",
+        "bn": "ড্রিম প্লাস রিসোর্ট ও হোটেল এয়ার-স্টার"
       },
       "tier": "mid",
       "area": {
-        "en": "Saidpur Town & Nilphamari",
-        "bn": "সৈয়দপুর ও নীলফামারী"
+        "en": "Saidpur",
+        "bn": "সৈয়দপুর"
       },
+      "address": {
+        "en": "Rangpur–Dhaka Highway, Saidpur",
+        "bn": "সৈয়দপুর হাইওয়ে, নীলফামারী"
+      },
+      "amenities": ["ac", "wifi", "restaurant", "parking"],
       "priceBandBdt": {
-        "min": 1600,
+        "min": 2200,
         "max": 5200
       },
       "isSponsored": false,
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["nilphamari", "equilibrium hotel / saidpur plaza"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "nilphamari",
+        "dream plus hotel & resort / hotel air-star",
+        "ড্রিম প্লাস রিসোর্ট ও হোটেল এয়ার-স্টার"
+      ]
+    },
+    {
+      "id": "stay-nilphamari-3",
+      "districtSlug": "nilphamari",
+      "name": {
+        "en": "Hotel Premier & Nilphamari Obokash Budget",
+        "bn": "হোটেল প্রিমিয়ার ও অবকাশ"
+      },
+      "tier": "budget",
+      "area": {
+        "en": "Nilphamari Sadar / Saidpur",
+        "bn": "নীলফামারী সদর"
+      },
+      "address": {
+        "en": "Chowrasta / Station Rd, Nilphamari",
+        "bn": "চৌরাস্তা রোড, নীলফামারী"
+      },
+      "amenities": ["ac", "wifi"],
+      "priceBandBdt": {
+        "min": 1000,
+        "max": 2400
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "nilphamari",
+        "hotel premier & nilphamari obokash budget",
+        "হোটেল প্রিমিয়ার ও অবকাশ"
+      ]
     }
   ],
   "traditions": [
     {
-      "slug": "nilphamari-living-tradition",
+      "slug": "nilphamari-tradition-1",
       "districtSlug": "nilphamari",
       "name": {
-        "en": "Uttara EPZ Crafts & Saidpur Railway Heritage",
-        "bn": "সৈয়দপুরের রেলওয়ে ঐতিহ্য ও দারুশিল্প"
+        "en": "Chini-Tikri Porcelain Mosque Mosaic Craft",
+        "bn": "চিনি-টিকরি চীনামাটির মসজিদ শিল্প"
       },
       "description": {
-        "en": "150-year-old railway township heritage and bamboo-cane artisan cooperatives.",
-        "bn": "দেড়শ বছরের পুরনো সৈয়দপুর রেলশহর ও বাঁশ-বেতের হস্তশিল্প।"
+        "en": "Artisan hand-inlay arranging thousands of broken ceramic chips into glistening floral medallions along Chini Mosque walls.",
+        "bn": "রঙিন চীনামাটির ভাঙা টুকরো সাজিয়ে তৈরি ফুল-পাতার সূক্ষ্ম দেওয়াল অলংকরণ।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "nilphamari",
-        "uttara epz crafts & saidpur railway heritage",
-        "সৈয়দপুরের রেলওয়ে ঐতিহ্য ও দারুশিল্প"
+        "chini-tikri porcelain mosque mosaic craft",
+        "চিনি-টিকরি চীনামাটির মসজিদ শিল্প"
+      ]
+    },
+    {
+      "slug": "nilphamari-tradition-2",
+      "districtSlug": "nilphamari",
+      "name": {
+        "en": "1870 Saidpur Rail Heritage & Bamboo Crafts",
+        "bn": "সৈয়দপুর রেলওয়ে ঐতিহ্য ও কুটিরশিল্প"
+      },
+      "description": {
+        "en": "Multi-ethnic railway colony life blending 19th-century locomotive craftsmanship with lively evening kabab alleys.",
+        "bn": "১৮৭০ সাল থেকে রেলওয়ে কারখানা কেন্দ্রিক বহুসাংস্কৃতিক জীবন ও কাবাব ঐতিহ্য।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "nilphamari",
+        "1870 saidpur rail heritage & bamboo crafts",
+        "সৈয়দপুর রেলওয়ে ঐতিহ্য ও কুটিরশিল্প"
       ]
     }
   ],
   "stories": [
     {
-      "slug": "nilphamari-short-history",
+      "slug": "nilphamari-story-1",
       "districtSlug": "nilphamari",
       "title": {
-        "en": "From Birat Raja's Nilsagar to the 1870 Railway Hub",
-        "bn": "বিরাট রাজার নীলসাগর থেকে ১৮৭০ সালের সৈয়দপুর"
+        "en": "Twenty-Five Tons of Porcelain on One Mosque",
+        "bn": "২৫ টন চীনামাটির টুকরায় গড়া সৈয়দপুরের চিনি মসজিদ"
       },
       "summary": {
-        "en": "How Saidpur became northern Bengal's rail and aviation gateway.",
-        "bn": "উত্তরবঙ্গের ঐতিহাসিক রেল ও বিমানবন্দর শহরের গল্প।"
+        "en": "Locals donated heirloom ceramic plates to coat every dome and minaret in glittering mosaics.",
+        "bn": "স্থানীয় মানুষের দান করা চীনামাটির প্লেট-পেয়ালা ভেঙে মসজিদের পুরো গা জুড়ে তৈরি হয় চিনি-টিকরি নকশা।"
       },
       "body": {
-        "en": "Combining the ancient legend of Nilsagar reservoir with the 1870 Assam Bengal Railway workshop at Saidpur, Nilphamari remains northern Bangladesh's primary air and rail gateway.",
-        "bn": "প্রাচীন নীলসাগর দিঘি ও ১৮৭০ সালের সৈয়দপুর রেলওয়ে কারখানাকে কেন্দ্র করে গড়ে উঠেছে নীলফামারীর সমৃদ্ধ ইতিহাস।"
+        "en": "Beginning as humble bamboo prayer huts in 1863, brick walls added in 1920–1965 sparkled as artisans pressed colorful porcelain fragments directly into wet lime mortar.",
+        "bn": "১৯২০ থেকে ১৯৬৫ সালের ধাপে ধাপে রঙিন কাঁচ ও চীনামাটির কারুকাজে সজ্জিত হয় ৩২ মিনারের এই মসজিদ।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "nilphamari",
-        "nilphamari history",
-        "from birat raja's nilsagar to the 1870 railway hub",
-        "বিরাট রাজার নীলসাগর থেকে ১৮৭০ সালের সৈয়দপুর"
+        "history",
+        "twenty-five tons of porcelain on one mosque",
+        "২৫ টন চীনামাটির টুকরায় গড়া সৈয়দপুরের চিনি মসজিদ"
+      ]
+    },
+    {
+      "slug": "nilphamari-story-2",
+      "districtSlug": "nilphamari",
+      "title": {
+        "en": "Why Flights Land at Saidpur for 8 Districts",
+        "bn": "উত্তরবঙ্গের একমাত্র সচল বিমানবন্দর সৈয়দপুর"
+      },
+      "summary": {
+        "en": "A 1979 runway turned Nilphamari into the fast aerial gateway for Rangpur, Dinajpur & Tetulia.",
+        "bn": "ঢাকা থেকে মাত্র ৫০ মিনিটে উত্তরবঙ্গের ৮ জেলায় পৌঁছানোর প্রধান আকাশপথ।"
+      },
+      "body": {
+        "en": "Linking Saidpur directly with Dhaka eight times daily allows travelers to tour Chini Mosque, Kantajew, and Tajhat cleanly inside one crisp weekend.",
+        "bn": "সকালে বিমানে নেমে দিনাজপুর, রংপুর ও নীলফামারী ঘোরা এখন সহজতর।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "nilphamari",
+        "history",
+        "why flights land at saidpur for 8 districts",
+        "উত্তরবঙ্গের একমাত্র সচল বিমানবন্দর সৈয়দপুর"
       ]
     }
   ],
   "events": [
     {
-      "slug": "nilphamari-annual-festival",
+      "slug": "nilphamari-event-1",
       "districtSlug": "nilphamari",
       "name": {
-        "en": "Nilphamari Baishakhi & Winter Folk Fair",
-        "bn": "নীলফামারী বৈশাখী ও শীতকালীন লোকমেলা"
+        "en": "Nil Sagar Winter Bird Festival & Eid Melas",
+        "bn": "নীলসাগর অতিথি পাখি উৎসব"
       },
       "description": {
-        "en": "Seasonal cultural fair in Nilphamari featuring local artisans, pitha stalls, folk music, and riverside gatherings.",
-        "bn": "নীলফামারী জেলার ঐতিহ্যবাহী হস্তশিল্প, পিঠা উৎসব ও লোকসংগীতের বার্ষিক মেলা।"
+        "en": "Winter waterfowl conservation fairs along Nil Sagar banks beside Teesta sandbar picnics.",
+        "bn": "ডিসেম্বর–জানুয়ারিতে নীলসাগরে পাখি দর্শন ও তিস্তা পাড়ের শীতকালীন উৎসব।"
       },
-      "months": [4, 11, 12],
-      "banglaCalendarNote": {
-        "en": "1st Boishakh & Agrahayan",
-        "bn": "১লা বৈশাখ ও অগ্রহায়ণ"
-      },
+      "months": [12, 1],
       "location": {
-        "en": "Nilphamari Sadar Town",
-        "bn": "নীলফামারী সদর"
+        "en": "Nil Sagar & Dalia",
+        "bn": "নীলসাগর ও ডালিয়া"
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["nilphamari", "festival", "mela", "nilphamari"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "nilphamari",
+        "festival",
+        "nil sagar winter bird festival & eid melas",
+        "নীলসাগর অতিথি পাখি উৎসব"
+      ]
     }
   ],
   "itineraries": [
     {
-      "slug": "nilphamari-weekend-itinerary",
+      "slug": "nilphamari-itinerary-1",
       "districtSlug": "nilphamari",
       "title": {
-        "en": "2-Day Nilphamari Explorer Plan",
-        "bn": "নীলফামারী ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+        "en": "Saidpur Chini Mosque, Nil Sagar & Teesta Barrage Loop",
+        "bn": "সৈয়দপুর চিনি মসজিদ, নীলসাগর ও তিস্তা ব্যারেজ ভ্রমণ"
       },
-      "durationDays": 2,
+      "durationDays": 1,
       "summary": {
-        "en": "A balanced two-day route from Dhaka covering Nilsagar Dighi & Bird Sanctuary, signature local dishes, and cultural landmarks.",
-        "bn": "ঢাকা থেকে যাতায়াতসহ নীলসাগর দিঘি ও পাখির অভয়ারণ্য, স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+        "en": "Fly or train into Saidpur -> Chini Mosque & 1870 Rail Workshop -> Nil Sagar birds -> Dalia Teesta Barrage sunset.",
+        "bn": "সৈয়দপুরে চিনি মসজিদ ও রেল কারখানা দেখে নীলসাগর দীঘি এবং বিকেলে ডালিয়া তিস্তা ব্যারেজ।"
       },
       "days": [
         {
           "dayNumber": 1,
           "title": {
-            "en": "Arrival & Nilsagar Dighi & Bird Sanctuary",
-            "bn": "আগমন ও নীলসাগর দিঘি ও পাখির অভয়ারণ্য"
+            "en": "Chini Mosque to Nil Sagar & Teesta",
+            "bn": "চিনি মসজিদ থেকে নীলসাগর ও তিস্তা"
           },
-          "placeSlugs": ["nilsagar-bird-sanctuary"],
+          "placeSlugs": [
+            "chini-mosque-saidpur",
+            "saidpur-railway-workshop-1870",
+            "nil-sagar-bird-lake",
+            "teesta-barrage-dalia"
+          ],
           "summary": {
-            "en": "Arrive from Dhaka, check into your local stay, explore Nilsagar Dighi & Bird Sanctuary, and enjoy Saidpur Charcoal Kabab & Nilphamari Pelka for dinner.",
-            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে নীলসাগর দিঘি ও পাখির অভয়ারণ্য ঘুরে দেখুন এবং রাতে সৈয়দপুরের কাবাব ও নীলফামারীর পেলকা উপভোগ করুন।"
-          }
-        },
-        {
-          "dayNumber": 2,
-          "title": {
-            "en": "Chini Mosque (Saidpur) & Railway Workshop & Return to Dhaka",
-            "bn": "চিনি মসজিদ ও সৈয়দপুর রেলওয়ে কারখানা ও ঢাকায় ফেরা"
-          },
-          "placeSlugs": ["saidpur-railway-factory-chini-mosque"],
-          "summary": {
-            "en": "Morning visit to Chini Mosque (Saidpur) & Railway Workshop, pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
-            "bn": "সকালে চিনি মসজিদ ও সৈয়দপুর রেলওয়ে কারখানা ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+            "en": "Chini Mosque to Nil Sagar & Teesta",
+            "bn": "চিনি মসজিদ থেকে নীলসাগর ও তিস্তা"
           }
         }
       ],
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["nilphamari", "itinerary", "2 day plan", "nilphamari"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "nilphamari",
+        "itinerary",
+        "saidpur chini mosque, nil sagar & teesta barrage loop",
+        "সৈয়দপুর চিনি মসজিদ, নীলসাগর ও তিস্তা ব্যারেজ ভ্রমণ"
+      ]
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest-nilphamari-1",
+      "districtSlug": "nilphamari",
+      "name": {
+        "en": "Eque Heritage Resort Dining",
+        "bn": "ইকু হেরিটেজ রিসোর্ট রেস্তোরাঁ"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Airport Road, Saidpur",
+        "bn": "বিমানবন্দর রোড, সৈয়দপুর"
+      },
+      "address": {
+        "en": "Saidpur Airport Bypass, Nilphamari",
+        "bn": "বিমানবন্দর বাইপাস, সৈয়দপুর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Teesta Fish, Seekh Kabab & Multi-Cuisine",
+          "bn": "তিস্তার মাছ, শিক কাবাব ও বুফে"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 550,
+        "max": 1400
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["nilphamari", "eque heritage resort dining", "ইকু হেরিটেজ রিসোর্ট রেস্তোরাঁ"]
+    },
+    {
+      "id": "rest-nilphamari-2",
+      "districtSlug": "nilphamari",
+      "name": {
+        "en": "Saidpur Railway Club & Kebab Corner",
+        "bn": "সৈয়দপুর স্টেশন কাবাব ও নেহারি ঘর"
+      },
+      "type": "street-food",
+      "area": {
+        "en": "Station Market",
+        "bn": "স্টেশন বাজার"
+      },
+      "address": {
+        "en": "Bangabandhu Rd, Near Rail Gate, Saidpur",
+        "bn": "স্টেশন রোড, সৈয়দপুর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Coal Beef Seekh, Boti Kabab & Paratha",
+          "bn": "বিফ শিক কাবাব, নেহারি ও পরোটা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 160,
+        "max": 400
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "nilphamari",
+        "saidpur railway club & kebab corner",
+        "সৈয়দপুর স্টেশন কাবাব ও নেহারি ঘর"
+      ]
+    },
+    {
+      "id": "rest-nilphamari-3",
+      "districtSlug": "nilphamari",
+      "name": {
+        "en": "Hotel Al-Haramain / Obokash Dine",
+        "bn": "হোটেল অবকাশ ও আল-হারামাইন (সদর)"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Chowrasta Mor",
+        "bn": "চৌরাস্তা মোড়"
+      },
+      "address": {
+        "en": "Kalibari–Chowrasta Rd, Nilphamari Sadar",
+        "bn": "চৌরাস্তা মোড়, নীলফামারী"
+      },
+      "signatureDishes": [
+        {
+          "en": "Katari Rice, Duck & River Fish",
+          "bn": "কাটারি ভাত, হাঁস ও মাছ"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 200,
+        "max": 450
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "nilphamari",
+        "hotel al-haramain / obokash dine",
+        "হোটেল অবকাশ ও আল-হারামাইন (সদর)"
+      ]
+    },
+    {
+      "id": "rest-nilphamari-4",
+      "districtSlug": "nilphamari",
+      "name": {
+        "en": "Teesta Barrage Ghat Hotel",
+        "bn": "তিস্তা ব্যারেজ ডালিয়া ভাত-মাছ ঘর"
+      },
+      "type": "local-bazaar",
+      "area": {
+        "en": "Dalia Barrage",
+        "bn": "ডালিয়া"
+      },
+      "address": {
+        "en": "West Abutment Gate, Teesta Barrage, Dimla",
+        "bn": "ডালিয়া ব্যারেজ ঘাট, ডিমলা"
+      },
+      "signatureDishes": [
+        {
+          "en": "Fresh Bairali Fry, Boal & Bhorta",
+          "bn": "বৈরালী মাছ ভাজা ও বোয়াল"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 200,
+        "max": 450
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["nilphamari", "teesta barrage ghat hotel", "তিস্তা ব্যারেজ ডালিয়া ভাত-মাছ ঘর"]
+    },
+    {
+      "id": "rest-nilphamari-5",
+      "districtSlug": "nilphamari",
+      "name": {
+        "en": "Mouchak & Desh Sweets",
+        "bn": "মৌচাক মিষ্টান্ন ভাণ্ডার"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "Shohid Minar Rd / Saidpur",
+        "bn": "শহীদ মিনার রোড"
+      },
+      "address": {
+        "en": "Main Road, Saidpur & Sadar",
+        "bn": "মেইন রোড, সৈয়দপুর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Milk Pera, Rasmalai & Curd",
+          "bn": "দুধের পেড়া, রসমালাই ও দই"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 90,
+        "max": 260
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["nilphamari", "mouchak & desh sweets", "মৌচাক মিষ্টান্ন ভাণ্ডার"]
+    }
+  ],
+  "heritages": [
+    {
+      "slug": "nilphamari-heritage-1",
+      "districtSlug": "nilphamari",
+      "name": {
+        "en": "Chini Mosque & 1870 Railway Colony",
+        "bn": "চিনি মসজিদ ও ১৮৭০ রেলওয়ে কারখানা"
+      },
+      "heritageType": "architectural",
+      "summary": {
+        "en": "Iconic chini-tikri porcelain mosque architecture beside South Asia's historic 1870 railway workshops.",
+        "bn": "চীনামাটির চিনি মসজিদ ও দেড়শো বছরের সৈয়দপুর রেলওয়ে কারখানা।"
+      },
+      "period": {
+        "en": "1863–1965 CE",
+        "bn": "১৮৬৩–১৯৬৫"
+      },
+      "unescoFlag": false,
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "nilphamari",
+        "chini mosque & 1870 railway colony",
+        "চিনি মসজিদ ও ১৮৭০ রেলওয়ে কারখানা"
+      ]
     }
   ]
 }

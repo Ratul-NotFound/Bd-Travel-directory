@@ -8,21 +8,13 @@
     "division": "rangpur",
     "tier": "preview",
     "tagline": {
-      "en": "Chilmari historical port on the wide Brahmaputra and Bhawaiya folk melodies",
-      "bn": "চিলমারী বন্দর, ব্রহ্মপুত্রের বিস্তীর্ণ চর ও ভাওয়াইয়া গানের জেলা"
+      "en": "Bhawaiya Chilmari River Port, Dharla Bridge sandbars, 3-domed Chandamari & 16 rivers",
+      "bn": "ভাওয়াইয়ার চিলমারী নদীবন্দর, ধরলা সেতু, চান্দামারী শাহী মসজিদ ও ১৬ নদীর কুড়িগ্রাম"
     },
     "knownFor": [
       {
-        "en": "Chilmari river port",
-        "bn": "চিলমারী বন্দর"
-      },
-      {
-        "en": "Dharla Bridge sunset",
-        "bn": "ধরলা সেতু"
-      },
-      {
-        "en": "Ulipur & Chandamari Mosque",
-        "bn": "চাঁদামারী মসজিদ"
+        "en": "Chilmari Brahmaputra Port ('O Ki Garial Bhai'), Dharla Bridge, Bhitarbandh Rajbari & Kurigram Express",
+        "bn": "চিলমারী বন্দর, ধরলা সেতু, ভিতরবন্দ জমিদার বাড়ি, উল্লিপুর-চান্দামারী মসজিদ ও কুড়িগ্রাম এক্সপ্রেস"
       }
     ],
     "distanceFromDhakaKm": 325,
@@ -33,8 +25,8 @@
     "heroMedia": {
       "url": "/images/photos/kurigram-hero.webp",
       "alt": {
-        "en": "Editorial vector vista representing Kurigram district in rangpur division",
-        "bn": "রংপুর বিভাগের কুড়িগ্রাম জেলার দৃশ্যপট"
+        "en": "Scenic landmark and cultural heritage of Kurigram District",
+        "bn": "কুড়িগ্রাম জেলার ঐতিহাসিক ও প্রাকৃতিক দৃশ্যপট"
       },
       "credit": "Antor Habib (Wikimedia Commons)",
       "license": "cc-by-sa",
@@ -42,427 +34,1122 @@
       "height": 720,
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chandamari_mosqu1.jpg"
     },
-    "bestMonths": [11, 12, 1, 2],
+    "bestMonths": [11, 12, 1, 2, 3],
     "nearbyDistrictSlugs": ["lalmonirhat", "rangpur", "gaibandha"],
-    "updatedAt": "2026-12-15",
-    "searchAliases": ["kurigram", "কুড়িগ্রাম", "chilmari", "bhawaiya"]
+    "updatedAt": "2026-12-27",
+    "searchAliases": ["kurigram", "কুড়িগ্রাম", "chilmari", "bhawaiya"],
+    "introStory": {
+      "en": "Braided by 16 rivers — foremost the sweeping Brahmaputra, Dharla, Teesta, and Dudhkumar — northern Kurigram guards the soul of soulful Bhawaiya folk songs at Chilmari Port alongside Mughal 17th-century Chandamari Mosque, Bhitarbandh wood heritage, and sprawling golden sandbar horizons.",
+      "bn": "ষোলো নদীর দেশ কুড়িগ্রাম—ব্রহ্মপুত্র-ধরলা-তিস্তার মিলনে ভাওয়াইয়া গানের স্মৃতিবাহী চিলমারী নদীবন্দর, ধরলা সেতু, ভিতরবন্দ রাজবাড়ি, মুঘল চান্দামারী ও কাজী মসজিদ নিয়ে এক শান্ত নদীর ভূমি।"
+    },
+    "climateSummary": {
+      "en": "Nov–Feb brings clear snowy sandbar walks & calm Brahmaputra ferries; Jun–Sep surges like an inland sea.",
+      "bn": "নভেম্বর–ফেব্রুয়ারিতে ধরলা-ব্রহ্মপুত্রের চরে শীতের সূর্যাস্ত ও বোট ভ্রমণ সবচেয়ে সুন্দর।"
+    },
+    "upazilas": [
+      {
+        "en": "Kurigram Sadar",
+        "bn": "Kurigram Sadar"
+      },
+      {
+        "en": "Chilmari (Ramna Port)",
+        "bn": "Chilmari (Ramna Port)"
+      },
+      {
+        "en": "Ulipur (Chandamari/Munshibari)",
+        "bn": "Ulipur (Chandamari/Munshibari)"
+      },
+      {
+        "en": "Nageshwari (Bhitarbandh)",
+        "bn": "Nageshwari (Bhitarbandh)"
+      },
+      {
+        "en": "Bhurungamari",
+        "bn": "Bhurungamari"
+      },
+      {
+        "en": "Phulbari",
+        "bn": "Phulbari"
+      },
+      {
+        "en": "Rajarhat",
+        "bn": "Rajarhat"
+      },
+      {
+        "en": "Rowmari",
+        "bn": "Rowmari"
+      },
+      {
+        "en": "Char Rajibpur",
+        "bn": "Char Rajibpur"
+      }
+    ],
+    "localTransportGuide": {
+      "en": "From Ghoshpara / Shapla Chattar, CNGs reach Dharla Bridge in 10 min (BDT 20), Bhitarbandh Estate in 25 min north, Ulipur Chandamari Mosque in 30 min south, and historic Chilmari Port in 50 min via Ramna Station / highway.",
+      "bn": "শাপলা চত্বর থেকে ধরলা ব্রিজ মাত্র ১০ মিনিট, ভিতরবন্দ রাজবাড়ি ২৫ মিনিট, উলিপুর চান্দামারী ৩০ মিনিট ও চিলমারী বন্দর ৫০ মিনিটের পথ।"
+    },
+    "dailyBudgetBdt": {
+      "budget": {
+        "min": 840,
+        "max": 1200
+      },
+      "mid": {
+        "min": 2080,
+        "max": 3380
+      },
+      "luxury": {
+        "min": 4080,
+        "max": 7680
+      }
+    },
+    "emergencyContacts": {
+      "touristPolice": "01320-164999 / 999",
+      "districtHospital": "Kurigram 250 Bed General Hospital (0581-61401)",
+      "fireService": "16163 / 999"
+    },
+    "foreignVisitorInfo": {
+      "permitRequired": false,
+      "atmAndCashNote": {
+        "en": "ATMs operate in Kurigram Sadar; carry BDT cash for local rickshaws, boats, and village eateries.",
+        "bn": "কুড়িগ্রাম সদরে এটিএম সুবিধা রয়েছে; স্থানীয় রিকশা, নৌকা ও বাজারের জন্য নগদ টাকা রাখুন।"
+      },
+      "networkCoverage": {
+        "en": "Reliable 4G mobile coverage across Kurigram Sadar and main tourist highways.",
+        "bn": "কুড়িগ্রাম সদর ও প্রধান সড়কে ভালো ৪জি নেটওয়ার্ক পাওয়া যায়।"
+      },
+      "etiquetteAndSafety": {
+        "en": "Overnight direct Kurigram Express leaves Kamalapur cleanly; carry NID/Passport when riding ferries across to Rowmari or Sonahat Land Port.",
+        "bn": "কুড়িগ্রাম এক্সপ্রেস সরাসরি ঢাকায় যায়; রৌমারী বা সোনাহাট স্থলবন্দর নৌপথে এনআইডি/পাসপোর্ট সঙ্গে রাখুন।"
+      },
+      "touristPoliceContact": "01320-164999 / 999"
+    },
+    "directoryTags": ["nature", "heritage", "river-cruise", "food"]
   },
   "places": [
     {
-      "slug": "chilmari-river-port-shahi-mosque",
+      "slug": "chilmari-brahmaputra-river-port",
       "districtSlug": "kurigram",
       "name": {
-        "en": "Chilmari Brahmaputra Port & Shahi Mosque",
-        "bn": "চিলমারী বন্দর ও চান্দামারী মসজিদ"
+        "en": "Chilmari Historic Port (Brahmaputra Char Sands)",
+        "bn": "ঐতিহাসিক চিলমারী নদীবন্দর (ব্রহ্মপুত্র তীর)"
       },
       "category": "nature",
       "coordinates": {
-        "lat": 25.8072,
-        "lng": 89.6295
+        "lat": 25.5522,
+        "lng": 89.6712
+      },
+      "upazila": {
+        "en": "Chilmari (Ramna Ghat)",
+        "bn": "Chilmari (Ramna Ghat)"
+      },
+      "howToReachFromSadar": {
+        "en": "50 min bus/CNG south via Ulipur -> exit at Ramna Terminal onto sweeping Brahmaputra ferry dunes.",
+        "bn": "উলিপুর হয়ে বাসে বা ট্রেনে ৫০ মিনিটে চিলমারী রমনা ঘাট।"
+      },
+      "recommendedDurationMin": {
+        "min": 90,
+        "max": 150
       },
       "story": {
-        "en": "Historic Brahmaputra river port immortalized in Bhawaiya folk songs, paired with the 16th-century Chandamari Mosque.",
-        "bn": "ভাওয়াইয়া গানের 'ও কি গাড়িয়াল ভাই' খ্যাত চিলমারী বন্দর ও প্রাচীন চান্দামারী মসজিদ।"
+        "en": "Immortalized by singer Abbasuddin Ahmed's 'Phande Poriya Baga Kande Re' & Bhawaiya songs — dramatic sandy harbor crossing to Rowmari river islands.",
+        "bn": "'হাঁকাও গাড়ি তুই চিলমারীর বন্দরে রে'—আব্বাসউদ্দীনের অমর ভাওয়াইয়া গানের স্মৃতিবাহী ব্রহ্মপুত্রের বন্দর ও চর এলাকা।"
       },
       "openingHours": {
-        "en": "Open all day",
-        "bn": "সারা দিন খোলা"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
-      "bestMonths": [11, 12, 1, 2],
+      "bestMonths": [11, 12, 1, 2, 3],
       "unescoFlag": false,
       "media": [
         {
-          "url": "/images/photos/kurigram-hero.webp",
+          "url": "/images/photos/boro-station-chandpur.webp",
           "alt": {
-            "en": "Chilmari Brahmaputra Port & Shahi Mosque",
-            "bn": "চিলমারী বন্দর ও চান্দামারী মসজিদ"
+            "en": "Chilmari Historic Port (Brahmaputra Char Sands)",
+            "bn": "ঐতিহাসিক চিলমারী নদীবন্দর (ব্রহ্মপুত্র তীর)"
           },
-          "credit": "Antor Habib (Wikimedia Commons)",
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chandamari_mosqu1.jpg",
-          "width": 1280,
-          "height": 720
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "kurigram",
-        "chilmari river port shahi mosque",
-        "chilmari brahmaputra port & shahi mosque",
-        "চিলমারী বন্দর ও চান্দামারী মসজিদ"
+        "chilmari brahmaputra river port",
+        "chilmari historic port (brahmaputra char sands)",
+        "ঐতিহাসিক চিলমারী নদীবন্দর (ব্রহ্মপুত্র তীর)"
       ]
     },
     {
-      "slug": "dharla-bridge-pangeswari",
+      "slug": "dharla-bridge-promenade",
       "districtSlug": "kurigram",
       "name": {
-        "en": "Dharla Riverfront & Pangeswari Temple",
-        "bn": "ধরলা সেতু পাড় ও পাঙ্গেশ্বরী মন্দির"
+        "en": "Dharla Bridge & Golden Sandbar Promenade",
+        "bn": "ধরলা সেতু ও নদীতীর"
       },
-      "category": "heritage",
+      "category": "nature",
       "coordinates": {
-        "lat": 25.8212,
-        "lng": 89.6435
+        "lat": 25.8152,
+        "lng": 89.6622
+      },
+      "upazila": {
+        "en": "Kurigram Sadar",
+        "bn": "Kurigram Sadar"
+      },
+      "howToReachFromSadar": {
+        "en": "10 min easy-bike east off Ghoshpara Bus Stand.",
+        "bn": "ঘোষপাড়া থেকে পূর্বে ইজিবাইকে ১০ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 45,
+        "max": 85
       },
       "story": {
-        "en": "Breezy sunset views over the Dharla River and the historic brick ruins of Pangeswari in Rajarhat.",
-        "bn": "ধরলা নদীর মনোরম পাড় এবং রাজারহাটের ঐতিহাসিক পাঙ্গেশ্বরী মন্দির।"
+        "en": "648-meter concrete span across the sweeping Dharla River bustling every afternoon with boatmen, sandbars, and breezy evening tea stalls.",
+        "bn": "ধরলা নদীর ওপর দীর্ঘ সেতু ও দুই পাড়ের সাদা বালুর চরে বিকেলের ভ্রমণকেন্দ্র।"
       },
       "openingHours": {
-        "en": "08:00–17:30",
-        "bn": "সকাল ৮:০০–বিকাল ৫:৩০"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
-      "bestMonths": [11, 12, 1, 2],
+      "bestMonths": [11, 12, 1, 2, 3],
       "unescoFlag": false,
       "media": [
         {
           "url": "/images/photos/kurigram-hero.webp",
           "alt": {
-            "en": "Dharla Riverfront & Pangeswari Temple",
-            "bn": "ধরলা সেতু পাড় ও পাঙ্গেশ্বরী মন্দির"
+            "en": "Dharla Bridge & Golden Sandbar Promenade",
+            "bn": "ধরলা সেতু ও নদীতীর"
           },
-          "credit": "Antor Habib (Wikimedia Commons)",
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
           "license": "cc-by-sa",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chandamari_mosqu1.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "kurigram",
+        "dharla bridge promenade",
+        "dharla bridge & golden sandbar promenade",
+        "ধরলা সেতু ও নদীতীর"
+      ]
+    },
+    {
+      "slug": "chandamari-shahi-mosque-ulipur",
+      "districtSlug": "kurigram",
+      "name": {
+        "en": "Chandamari & Kazi Mosques + Ulipur Munshibari",
+        "bn": "চান্দামারী ও কাজী মসজিদ এবং উলিপুর মুন্সিবাড়ি"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 25.6912,
+        "lng": 89.5852
+      },
+      "upazila": {
+        "en": "Rajarhat / Ulipur",
+        "bn": "Rajarhat / Ulipur"
+      },
+      "howToReachFromSadar": {
+        "en": "25 min southwest via Rajarhat Rd to Mandalpara Chandamari; 30 min south to Ulipur Munshibari.",
+        "bn": "রাজারহাট সড়কে ২৫ মিনিটে চান্দামারী মন্ডলপাড়া ও ৩০ মিনিটে উলিপুর মুন্সিবাড়ি।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 100
+      },
+      "story": {
+        "en": "Rare Mughal-Sultanate fusion 3-domed brick mosque standing intact beside colonial red-brick Munshibari zamindar manor in Ulipur.",
+        "bn": "মোঘল-সুলতানি মিশ্র স্থাপত্যে নির্মিত তিন গম্বুজ চান্দামারী ও কাজীর মসজিদ এবং উলিপুরের মুন্সিবাড়ি প্রাসাদ।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/bajra-shahi-mosque.webp",
+          "alt": {
+            "en": "Chandamari & Kazi Mosques + Ulipur Munshibari",
+            "bn": "চান্দামারী ও কাজী মসজিদ এবং উলিপুর মুন্সিবাড়ি"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "kurigram",
+        "chandamari shahi mosque ulipur",
+        "chandamari & kazi mosques + ulipur munshibari",
+        "চান্দামারী ও কাজী মসজিদ এবং উলিপুর মুন্সিবাড়ি"
+      ]
+    },
+    {
+      "slug": "bhitarbandh-zamindar-bari",
+      "districtSlug": "kurigram",
+      "name": {
+        "en": "Bhitarbandh Wooden Zamindar Estate",
+        "bn": "ভিতরবন্দ জমিদার বাড়ি"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 25.9152,
+        "lng": 89.6602
+      },
+      "upazila": {
+        "en": "Nageshwari",
+        "bn": "Nageshwari"
+      },
+      "howToReachFromSadar": {
+        "en": "25 min north via Jatrapur–Nageshwari road.",
+        "bn": "নাগেশ্বরী সড়কে উত্তরে ২৫ মিনিটে ভিতরবন্দ গ্রাম।"
+      },
+      "recommendedDurationMin": {
+        "min": 45,
+        "max": 75
+      },
+      "story": {
+        "en": "Distinctive traditional Assam-Burmese teakwood palace hall raised over masonry arches amidst shady rural orchards.",
+        "bn": "কাঠ ও ইটের তৈরি ঐতিহ্যবাহী ভিতরবন্দ জমিদার বাড়ির কারুকাজময় ভবন।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/haripur-zamindar-bari.webp",
+          "alt": {
+            "en": "Bhitarbandh Wooden Zamindar Estate",
+            "bn": "ভিতরবন্দ জমিদার বাড়ি"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "kurigram",
+        "bhitarbandh zamindar bari",
+        "bhitarbandh wooden zamindar estate",
+        "ভিতরবন্দ জমিদার বাড়ি"
+      ]
+    },
+    {
+      "slug": "shashi-teesta-or-chakir-pashar-beel",
+      "districtSlug": "kurigram",
+      "name": {
+        "en": "Chakir Pashar Wetland & Panga Rani Lakshmibai Palace",
+        "bn": "চাকিরপাশার বিল ও পাঙ্গা রাণী লক্ষ্মীপ্রিয়া প্রাসাদ"
+      },
+      "category": "haor",
+      "coordinates": {
+        "lat": 25.7922,
+        "lng": 89.5412
+      },
+      "upazila": {
+        "en": "Rajarhat",
+        "bn": "Rajarhat"
+      },
+      "howToReachFromSadar": {
+        "en": "20 min west via Rajarhat Bazar overlooking seasonal lotus wetlands.",
+        "bn": "রাজারহাট বাজার সংলগ্ন পশ্চিমে ২০ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 100
+      },
+      "story": {
+        "en": "Wide wetland lotus sanctuary flanking historic 19th-century Kot-Bhawan palace ruins of Queen Lakshmibai.",
+        "bn": "রাজারহাটের শাপলা-পদ্ম ঘেরা চাকিরপাশার বিল ও প্রাচীন পাঙ্গা রাণী লক্ষ্মীপ্রিয়া জমিদার বাড়ি।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 3],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/tanguar-haor.webp",
+          "alt": {
+            "en": "Chakir Pashar Wetland & Panga Rani Lakshmibai Palace",
+            "bn": "চাকিরপাশার বিল ও পাঙ্গা রাণী লক্ষ্মীপ্রিয়া প্রাসাদ"
+          },
+          "credit": "wall-e71 (Wikimedia Commons)",
+          "license": "cc-by",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boat_in_Tanguar_haor.jpg",
           "width": 1280,
           "height": 720
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "kurigram",
-        "dharla bridge pangeswari",
-        "dharla riverfront & pangeswari temple",
-        "ধরলা সেতু পাড় ও পাঙ্গেশ্বরী মন্দির"
+        "shashi teesta or chakir pashar beel",
+        "chakir pashar wetland & panga rani lakshmibai palace",
+        "চাকিরপাশার বিল ও পাঙ্গা রাণী লক্ষ্মীপ্রিয়া প্রাসাদ"
       ]
     }
   ],
   "foods": [
     {
-      "slug": "kurigram-kheer-sweets-bhapa",
+      "slug": "kurigram-kheer-chamcham-pitha",
       "districtSlug": "kurigram",
       "name": {
-        "en": "Chilmari River Fish & Northern Kheer Sweets",
-        "bn": "চিলমারীর নদীর মাছ ও ক্ষীরমোহন"
+        "en": "Kurigram Shahi Kheer-Chamcham & Ulipur Curd",
+        "bn": "কুড়িগ্রামের ক্ষীর-চমচম ও উলিপুরের দই"
       },
       "description": {
-        "en": "Fresh Brahmaputra boal-pangas fish curry and traditional sweetened milk kheer across Kurigram.",
-        "bn": "ব্রহ্মপুত্রের তাজা মাছ ও কুড়িগ্রামের ঐতিহ্যবাহী ক্ষীরমোহন মিষ্টি।"
+        "en": "Silky caramelized kheer milk sweets crafted along Shapla Chattar & Ulipur main lane.",
+        "bn": "শাপলা চত্বরের সুস্বাদু ক্ষীর-চমচম এবং উলিপুরের ঘন দই।"
       },
       "priceRangeBdt": {
-        "min": 150,
-        "max": 380
+        "min": 100,
+        "max": 280
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Kurigram Heritage Kitchen",
-            "bn": "কুড়িগ্রাম ঐতিহ্যবাহী খাবার"
+            "en": "Shapla Chattar Sweet Shops",
+            "bn": "শাপলা চত্বর মিষ্টান্ন ভাণ্ডার"
           },
           "area": {
-            "en": "Ghoshpara & Chilmari Ghat",
-            "bn": "ঘোষপাড়া ও চিলমারী"
+            "en": "Shapla Chattar",
+            "bn": "শাপলা চত্বর"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/cumilla-rasmalai.webp",
+        "alt": {
+          "en": "Kurigram Shahi Kheer-Chamcham & Ulipur Curd",
+          "bn": "কুড়িগ্রামের ক্ষীর-চমচম ও উলিপুরের দই"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "kurigram",
+        "kurigram kheer chamcham pitha",
+        "kurigram shahi kheer-chamcham & ulipur curd",
+        "কুড়িগ্রামের ক্ষীর-চমচম ও উলিপুরের দই"
+      ]
+    },
+    {
+      "slug": "dharla-brahmaputra-fish-bharta",
+      "districtSlug": "kurigram",
+      "name": {
+        "en": "Chilmari Brahmaputra Baghair/Aair & Sidol",
+        "bn": "চিলমারী-ব্রহ্মপুত্রের আইড়-বৈরালী ও শিদল ভর্তা"
+      },
+      "description": {
+        "en": "Fresh river catches and sun-dried tangy sidol cooked crisp along Ghoshpara & Ramna ghat.",
+        "bn": "ব্রহ্মপুত্রের তাজা আইড়, বোয়াল-বৈরালী এবং ঐতিহ্যবাহী শিদল ভর্তা।"
+      },
+      "priceRangeBdt": {
+        "min": 200,
+        "max": 450
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Shapla / Nibedika Kitchens",
+            "bn": "ঘোষপাড়া ও শাপলা হোটেল"
+          },
+          "area": {
+            "en": "Ghoshpara",
+            "bn": "ঘোষপাড়া"
           }
         }
       ],
       "media": {
         "url": "/images/photos/bangladesh-hilsa-ilish.webp",
         "alt": {
-          "en": "Chilmari River Fish & Northern Kheer Sweets",
-          "bn": "চিলমারীর নদীর মাছ ও ক্ষীরমোহন"
+          "en": "Chilmari Brahmaputra Baghair/Aair & Sidol",
+          "bn": "চিলমারী-ব্রহ্মপুত্রের আইড়-বৈরালী ও শিদল ভর্তা"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "kurigram",
-        "kurigram kheer sweets bhapa",
-        "chilmari river fish & northern kheer sweets",
-        "চিলমারীর নদীর মাছ ও ক্ষীরমোহন"
+        "dharla brahmaputra fish bharta",
+        "chilmari brahmaputra baghair/aair & sidol",
+        "চিলমারী-ব্রহ্মপুত্রের আইড়-বৈরালী ও শিদল ভর্তা"
       ]
     },
     {
-      "slug": "kurigram-signature-specialty",
+      "slug": "kurigram-duck-chira-gur",
       "districtSlug": "kurigram",
       "name": {
-        "en": "Shidal Bhorta & Fragrant Polao",
-        "bn": "উত্তরাঞ্চলের সিঁদল ভর্তা ও ভাত"
+        "en": "Char Duck Curry & Winter Chitoi Pitha",
+        "bn": "ব্রহ্মপুত্র চরের হাঁস ভুনা ও গুড়ের পিঠা"
       },
       "description": {
-        "en": "Savory roasted shidal paste tempered with garlic, mustard oil, and green chilies over steaming rice.",
-        "bn": "সরিষার তেল, রসুন ও কাঁচামরিচে মাখানো ঐতিহ্যবাহী সিঁদল ভর্তা ও গরম ভাত।"
+        "en": "Spiced local duck plates served steaming hot during crisp northern winters.",
+        "bn": "শীতকালে ব্রহ্মপুত্রের চরের হাঁসের মাংস ও খেজুর গুড়ের পিঠা।"
       },
       "priceRangeBdt": {
-        "min": 80,
-        "max": 220
+        "min": 180,
+        "max": 380
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Kurigram Central Bazaar & Heritage Hotels",
-            "bn": "কুড়িগ্রাম কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+            "en": "Ramna Ghat / Town Hotels",
+            "bn": "রমনা ঘাট ও শহর হোটেল"
           },
           "area": {
-            "en": "Kurigram Sadar",
-            "bn": "কুড়িগ্রাম সদর"
+            "en": "Chilmari / Sadar",
+            "bn": "চিলমারী / সদর"
           }
         }
       ],
       "media": {
-        "url": "/images/photos/shutki-bhorta.webp",
+        "url": "/images/photos/barind-duck-curry.webp",
         "alt": {
-          "en": "Shidal Bhorta & Fragrant Polao",
-          "bn": "উত্তরাঞ্চলের সিঁদল ভর্তা ও ভাত"
+          "en": "Char Duck Curry & Winter Chitoi Pitha",
+          "bn": "ব্রহ্মপুত্র চরের হাঁস ভুনা ও গুড়ের পিঠা"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["kurigram", "shidal bhorta & fragrant polao", "উত্তরাঞ্চলের সিঁদল ভর্তা ও ভাত"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "kurigram",
+        "kurigram duck chira gur",
+        "char duck curry & winter chitoi pitha",
+        "ব্রহ্মপুত্র চরের হাঁস ভুনা ও গুড়ের পিঠা"
+      ]
     }
   ],
   "products": [],
   "routes": [
     {
-      "id": "dhaka-kurigram-train",
+      "id": "dhaka-kurigram-train-1",
       "districtSlug": "kurigram",
       "origin": "dhaka",
       "summaryMode": "train",
       "easiestBadge": true,
-      "totalDistanceKm": 325,
+      "totalDistanceKm": 432,
       "totalDurationMin": {
-        "min": 383,
-        "max": 518
+        "min": 530,
+        "max": 610
       },
       "totalFareBdt": {
-        "min": 480,
-        "max": 1450
+        "min": 510,
+        "max": 1700
       },
-      "tips": {
-        "en": "Kurigram Express runs directly from Dhaka to Kurigram.",
-        "bn": "কুড়িগ্রাম এক্সপ্রেস ট্রেনে ঢাকা থেকে সরাসরি কুড়িগ্রাম যাওয়া যায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Shovon Chair (Kurigram Express)",
+            "bn": "শোভন চেয়ার (কুড়িগ্রাম এক্সপ্রেস)"
+          },
+          "fareBdt": {
+            "min": 510,
+            "max": 510
+          }
+        },
+        {
+          "className": {
+            "en": "Snigdha (AC Chair)",
+            "bn": "স্নিগ্ধা (এসি চেয়ার)"
+          },
+          "fareBdt": {
+            "min": 975,
+            "max": 975
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Kurigram Express (Train 797) departs Kamalapur daily ~20:00 (off Tuesday) directly to Kurigram Station ~05:10 AM!",
+        "bn": "কমলাপুর থেকে প্রতিদিন রাত ৮:০০ টায় (মঙ্গলবার বাদে) সরাসরি কুড়িগ্রাম এক্সপ্রেস ভোর ৫:১০-এ পৌঁছায়!"
       },
+      "localLastMile": {
+        "en": "Station exits near Rajarhat/Sadar auto hubs; Bhawaiya/Chilmari Shuttle runs south",
+        "bn": "কুড়িগ্রাম ও রাজারহাট স্টেশন থেকে সব স্থানে অটো মেলে"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "train",
           "fromHub": {
-            "en": "Kamalapur Railway Station, Dhaka",
-            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+            "en": "Dhaka Kamalapur",
+            "bn": "ঢাকা কমলাপুর"
           },
           "toHub": {
-            "en": "Kurigram Sadar",
-            "bn": "কুড়িগ্রাম সদর"
+            "en": "Kurigram Station",
+            "bn": "কুড়িগ্রাম স্টেশন"
           },
-          "operators": [],
+          "operators": ["Kurigram Express (Bangladesh Railway)"],
           "durationMin": {
-            "min": 383,
-            "max": 518
+            "min": 530,
+            "max": 610
           },
           "fareBdt": {
-            "min": 480,
-            "max": 1450
-          },
-          "note": {
-            "en": "Kurigram Express runs directly from Dhaka to Kurigram.",
-            "bn": "কুড়িগ্রাম এক্সপ্রেস ট্রেনে ঢাকা থেকে সরাসরি কুড়িগ্রাম যাওয়া যায়।"
+            "min": 510,
+            "max": 1700
           }
         }
       ],
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["kurigram", "dhaka", "train", "dhaka to kurigram"]
     },
     {
-      "id": "dhaka-kurigram-bus-alt",
+      "id": "dhaka-kurigram-bus-2",
       "districtSlug": "kurigram",
       "origin": "dhaka",
       "summaryMode": "bus",
       "easiestBadge": false,
-      "totalDistanceKm": 325,
+      "totalDistanceKm": 356,
       "totalDurationMin": {
-        "min": 390,
-        "max": 520
+        "min": 460,
+        "max": 529
       },
       "totalFareBdt": {
-        "min": 715,
-        "max": 1365
+        "min": 850,
+        "max": 1600
       },
-      "tips": {
-        "en": "Frequent AC and non-AC coaches depart Gabtoli, Mohakhali, or Sayedabad for Kurigram throughout the day.",
-        "bn": "ঢাকার গাবতলী, মহাখালী বা সায়েদাবাদ থেকে সারা দিন কুড়িগ্রাম-গামী এসি ও নন-এসি বাস পাওয়া যায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Non-AC Coach (Hanif / Shyamoli / Nabil)",
+            "bn": "নন-এসি কোচ"
+          },
+          "fareBdt": {
+            "min": 880,
+            "max": 880
+          }
+        },
+        {
+          "className": {
+            "en": "AC Coach (Nabil / Hanif / SR)",
+            "bn": "এসি কোচ"
+          },
+          "fareBdt": {
+            "min": 1500,
+            "max": 1500
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Evening & morning coaches from Gabtoli & Kalyanpur via Rangpur–Kaunia Teesta Bridge directly to Ghoshpara Terminal",
+        "bn": "গাবতলী ও কল্যাণপুর থেকে রংপুর-কাউনিয়া হয়ে সরাসরি কুড়িগ্রাম ঘোষপাড়া"
       },
+      "localLastMile": {
+        "en": "Ghoshpara Stand sits steps from Shapla Chattar hotels & 10 min from Dharla Bridge",
+        "bn": "ঘোষপাড়া থেকেই ধরলা ও চিলমারীর অটো-বাস পাওয়া যায়"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "bus",
           "fromHub": {
-            "en": "Gabtoli / Sayedabad / Mohakhali Terminal, Dhaka",
-            "bn": "গাবতলী / সায়েদাবাদ / মহাখালী টার্মিনাল, ঢাকা"
+            "en": "Dhaka (Kalyanpur/Gabtoli)",
+            "bn": "ঢাকা (কল্যাণপুর)"
           },
           "toHub": {
-            "en": "Kurigram Bus Stand",
-            "bn": "কুড়িগ্রাম বাস স্ট্যান্ড"
+            "en": "Kurigram (Ghoshpara)",
+            "bn": "কুড়িগ্রাম (ঘোষপাড়া)"
           },
-          "operators": [],
+          "operators": ["Nabil Paribahan", "Hanif Enterprise", "Shyamoli NR", "SR Travels"],
           "durationMin": {
-            "min": 390,
-            "max": 520
+            "min": 460,
+            "max": 529
           },
           "fareBdt": {
-            "min": 715,
-            "max": 1365
-          },
-          "note": {
-            "en": "Direct highway coach option with flexible departure times.",
-            "bn": "সরাসরি মহাসড়ক বাস রুট; সুবিধাজনক সময়ে ছাড়ে।"
+            "min": 850,
+            "max": 1600
           }
         }
       ],
-      "lastVerified": "2026-12-26",
-      "updatedAt": "2026-12-26",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["kurigram", "dhaka", "bus", "dhaka to kurigram"]
     }
   ],
   "stays": [
     {
-      "id": "stay-kurigram-primary",
+      "id": "stay-kurigram-1",
       "districtSlug": "kurigram",
       "name": {
-        "en": "Hotel Aranya / Kurigram Circuit House Area",
-        "bn": "হোটেল অরণ্য, কুড়িগ্রাম"
+        "en": "Hotel Mehedi & Hotel Aranya Residential",
+        "bn": "হোটেল মেহেদী ও অরণ্য আবাসিক"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Ghoshpara / Shapla Chattar",
+        "bn": "ঘোষপাড়া"
+      },
+      "address": {
+        "en": "College–Ghoshpara Road, Kurigram",
+        "bn": "ঘোষপাড়া, কুড়িগ্রাম"
+      },
+      "amenities": ["ac", "wifi", "restaurant"],
+      "priceBandBdt": {
+        "min": 1400,
+        "max": 3000
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "kurigram",
+        "hotel mehedi & hotel aranya residential",
+        "হোটেল মেহেদী ও অরণ্য আবাসিক"
+      ]
+    },
+    {
+      "id": "stay-kurigram-2",
+      "districtSlug": "kurigram",
+      "name": {
+        "en": "Hotel Nibedika Residential",
+        "bn": "হোটেল নিবেদিকা আবাসিক"
       },
       "tier": "budget",
       "area": {
-        "en": "College More, Kurigram",
-        "bn": "কলেজ মোড়, কুড়িগ্রাম"
+        "en": "Shapla Chattar",
+        "bn": "শাপলা চত্বর"
       },
+      "address": {
+        "en": "Main Bazar Road, Kurigram Sadar",
+        "bn": "শাপলা চত্বর, কুড়িগ্রাম"
+      },
+      "amenities": ["ac", "wifi"],
       "priceBandBdt": {
-        "min": 1000,
-        "max": 2800
+        "min": 850,
+        "max": 1900
       },
       "isSponsored": false,
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["kurigram", "hotel aranya / kurigram circuit house area"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["kurigram", "hotel nibedika residential", "হোটেল নিবেদিকা আবাসিক"]
+    },
+    {
+      "id": "stay-kurigram-3",
+      "districtSlug": "kurigram",
+      "name": {
+        "en": "Kurigram Circuit House & RDRS Guest House",
+        "bn": "কুড়িগ্রাম সার্কিট হাউস ও আরডিআরএস"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "College Road / Collectorate",
+        "bn": "কলেজ রোড"
+      },
+      "address": {
+        "en": "Hospital–College Road, Kurigram",
+        "bn": "কলেজ রোড, কুড়িগ্রাম"
+      },
+      "amenities": ["ac", "garden", "security"],
+      "priceBandBdt": {
+        "min": 1600,
+        "max": 3400
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "kurigram",
+        "kurigram circuit house & rdrs guest house",
+        "কুড়িগ্রাম সার্কিট হাউস ও আরডিআরএস"
+      ]
     }
   ],
   "traditions": [
     {
-      "slug": "kurigram-living-tradition",
+      "slug": "kurigram-tradition-1",
       "districtSlug": "kurigram",
       "name": {
-        "en": "Bhawaiya Bull-Cart Ballads (Chilmari)",
-        "bn": "চিলমারীর ভাওয়াইয়া গান"
+        "en": "Birthplace & Soul of Bhawaiya Chilmari Songs",
+        "bn": "চিলমারী বন্দর ও ভাওয়াইয়া সংগীতের প্রাণভূমি"
       },
       "description": {
-        "en": "Abbasuddin Ahmed's soulful Bhawaiya melodies of bullock-cart drivers echoing across Chilmari.",
-        "bn": "আব্বাসউদ্দীন আহমদের গাওয়া 'ও কি গাড়িয়াল ভাই' ও চিলমারীর ভাওয়াইয়া সংগীত।"
+        "en": "Chilmari river landings inspired the greatest canon of northern Bengali longing ballads ('O Ki Garial Bhai').",
+        "bn": "ব্রহ্মপুত্রের বন্দর ও গরুর গাড়ির গাড়িয়ালদের জীবন থেকেই সৃষ্টি হয়েছে অমর ভাওয়াইয়া।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "kurigram",
-        "bhawaiya bull-cart ballads (chilmari)",
-        "চিলমারীর ভাওয়াইয়া গান"
+        "birthplace & soul of bhawaiya chilmari songs",
+        "চিলমারী বন্দর ও ভাওয়াইয়া সংগীতের প্রাণভূমি"
+      ]
+    },
+    {
+      "slug": "kurigram-tradition-2",
+      "districtSlug": "kurigram",
+      "name": {
+        "en": "Sixteen-River Char Farming & Handloom",
+        "bn": "১৬ নদীর চরাঞ্চলের জীবন ও কুড়িগ্রামের কৃষি"
+      },
+      "description": {
+        "en": "Golden jute, black gram, and winter mustard blanket vast seasonal sand islands between Chilmari & Nageshwari.",
+        "bn": "ষোলো নদীর চরে পাট, মাসকলাই ও সরিষা ফুলের অপরূপ দিগন্ত।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "kurigram",
+        "sixteen-river char farming & handloom",
+        "১৬ নদীর চরাঞ্চলের জীবন ও কুড়িগ্রামের কৃষি"
       ]
     }
   ],
   "stories": [
     {
-      "slug": "kurigram-short-history",
+      "slug": "kurigram-story-1",
       "districtSlug": "kurigram",
       "title": {
-        "en": "Chilmari Bandar & Bhawaiya Heritage",
-        "bn": "চিলমারী বন্দর ও ভাওয়াইয়া গানের ইতিহাস"
+        "en": "Why Chilmari Echoes Across Every Bengali Radio",
+        "bn": "আব্বাসউদ্দীনের কণ্ঠে অমর হয়ে থাকা চিলমারী বন্দর"
       },
       "summary": {
-        "en": "Borderland of 16 rivers including the Brahmaputra, Teesta, and Dharla.",
-        "bn": "ষোলো নদীর দেশ কুড়িগ্রাম ও চিলমারী বন্দরের গল্প।"
+        "en": "'Hakaow gari tui Chilmarir bandare re' made this northern river quay eternal.",
+        "bn": "গাড়িয়াল ভাইয়ের গরুর গাড়ি আর চিলমারী বন্দরের স্মৃতি বাংলার লোকসঙ্গীতে চিরন্তন।"
       },
       "body": {
-        "en": "Crossed by sixteen rivers, Kurigram's Chilmari was once a bustling Assam–Bengal steamer port whose boatmen and cart-drivers birthed the Bhawaiya musical tradition.",
-        "bn": "ব্রহ্মপুত্র, ধরলা ও তিস্তাসহ ১৬টি নদীর জেলা কুড়িগ্রামের চিলমারী বন্দর ভাওয়াইয়া গানের সূতিকাগার।"
+        "en": "Before concrete highways bridged northern rivers, long convoys of bullock carts carried jute bales straight down sandy tracks into Chilmari steamship ghat.",
+        "bn": "আগের দিনে গরুর গাড়িতে পাট-ধান বোঝাই হয়ে নামত চিলমারী ঘাটে; সেই থেকেই ভাওয়াইয়া গানের উৎপত্তি।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "kurigram",
-        "kurigram history",
-        "chilmari bandar & bhawaiya heritage",
-        "চিলমারী বন্দর ও ভাওয়াইয়া গানের ইতিহাস"
+        "history",
+        "why chilmari echoes across every bengali radio",
+        "আব্বাসউদ্দীনের কণ্ঠে অমর হয়ে থাকা চিলমারী বন্দর"
+      ]
+    },
+    {
+      "slug": "kurigram-story-2",
+      "districtSlug": "kurigram",
+      "title": {
+        "en": "Wood-Crafted Palace Hall of Bhitarbandh",
+        "bn": "ভিতরবন্দের কাঠের তৈরি জমিদার প্রাসাদ"
+      },
+      "summary": {
+        "en": "Unlike stone estates in Dhaka, Bhitarbandh showcases classic timber architecture on masonry plinths.",
+        "bn": "ইটের বদলে বার্মাটিক কাঠের শৈল্পিক ব্যবহার ভিতরবন্দকে স্বতন্ত্র রূপ দিয়েছে।"
+      },
+      "body": {
+        "en": "Featuring carved wooden balconies shaded beneath old mango & rain trees in Nageshwari, Bhitarbandh offers an intimate glimpse of rural 19th-c gentry.",
+        "bn": "নাগেশ্বরীর শান্ত গ্রামীণ পরিবেশে আজও টিকে আছে ঐতিহাসিক কাঠের এই দালান।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "kurigram",
+        "history",
+        "wood-crafted palace hall of bhitarbandh",
+        "ভিতরবন্দের কাঠের তৈরি জমিদার প্রাসাদ"
       ]
     }
   ],
   "events": [
     {
-      "slug": "kurigram-annual-festival",
+      "slug": "kurigram-event-1",
       "districtSlug": "kurigram",
       "name": {
-        "en": "Kurigram Baishakhi & Winter Folk Fair",
-        "bn": "কুড়িগ্রাম বৈশাখী ও শীতকালীন লোকমেলা"
+        "en": "Kurigram Bhawaiya Mela & Chilmari Ashta-mi Snan",
+        "bn": "কুড়িগ্রাম ভাওয়াইয়া উৎসব ও চিলমারী অষ্টমী স্নান"
       },
       "description": {
-        "en": "Seasonal cultural fair in Kurigram featuring local artisans, pitha stalls, folk music, and riverside gatherings.",
-        "bn": "কুড়িগ্রাম জেলার ঐতিহ্যবাহী হস্তশিল্প, পিঠা উৎসব ও লোকসংগীতের বার্ষিক মেলা।"
+        "en": "Massive spring Chaitra sacred Brahmaputra river-bath at Chilmari beside winter Bhawaiya concerts.",
+        "bn": "চৈত্র মাসে চিলমারী ব্রহ্মপুত্রে ঐতিহ্যবাহী অষ্টমী স্নান ও মেলা।"
       },
-      "months": [4, 11, 12],
-      "banglaCalendarNote": {
-        "en": "1st Boishakh & Agrahayan",
-        "bn": "১লা বৈশাখ ও অগ্রহায়ণ"
-      },
+      "months": [3, 4],
       "location": {
-        "en": "Kurigram Sadar Town",
-        "bn": "কুড়িগ্রাম সদর"
+        "en": "Chilmari Ghat & Sadar",
+        "bn": "চিলমারী ঘাট ও সদর"
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["kurigram", "festival", "mela", "kurigram"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "kurigram",
+        "festival",
+        "kurigram bhawaiya mela & chilmari ashta-mi snan",
+        "কুড়িগ্রাম ভাওয়াইয়া উৎসব ও চিলমারী অষ্টমী স্নান"
+      ]
     }
   ],
   "itineraries": [
     {
-      "slug": "kurigram-weekend-itinerary",
+      "slug": "kurigram-itinerary-1",
       "districtSlug": "kurigram",
       "title": {
-        "en": "2-Day Kurigram Explorer Plan",
-        "bn": "কুড়িগ্রাম ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+        "en": "Chilmari Port, Chandamari Mosque, Dharla Bridge & Bhitarbandh (2 Days)",
+        "bn": "চিলমারী বন্দর, চান্দামারী মসজিদ ও ধরলা সেতু ২ দিনের ভ্রমণ"
       },
       "durationDays": 2,
       "summary": {
-        "en": "A balanced two-day route from Dhaka covering Chilmari Brahmaputra Port & Shahi Mosque, signature local dishes, and cultural landmarks.",
-        "bn": "ঢাকা থেকে যাতায়াতসহ চিলমারী বন্দর ও চান্দামারী মসজিদ, স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+        "en": "Arrive morning Kurigram Express -> Day 1 Chilmari Port & Ulipur Chandamari; Day 2 Bhitarbandh Estate & Dharla sunset.",
+        "bn": "১ম দিন চিলমারী ও চান্দামারী মসজিদ; ২য় দিন ভিতরবন্দ ও ধরলা ব্রিজ।"
       },
       "days": [
         {
           "dayNumber": 1,
           "title": {
-            "en": "Arrival & Chilmari Brahmaputra Port & Shahi Mosque",
-            "bn": "আগমন ও চিলমারী বন্দর ও চান্দামারী মসজিদ"
+            "en": "Ulipur, Chandamari & Chilmari Bhawaiya Port",
+            "bn": "উলিপুর, চান্দামারী ও চিলমারী বন্দর"
           },
-          "placeSlugs": ["chilmari-river-port-shahi-mosque"],
+          "placeSlugs": ["chandamari-shahi-mosque-ulipur", "chilmari-brahmaputra-river-port"],
           "summary": {
-            "en": "Arrive from Dhaka, check into your local stay, explore Chilmari Brahmaputra Port & Shahi Mosque, and enjoy Chilmari River Fish & Northern Kheer Sweets for dinner.",
-            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে চিলমারী বন্দর ও চান্দামারী মসজিদ ঘুরে দেখুন এবং রাতে চিলমারীর নদীর মাছ ও ক্ষীরমোহন উপভোগ করুন।"
+            "en": "Ulipur, Chandamari & Chilmari Bhawaiya Port",
+            "bn": "উলিপুর, চান্দামারী ও চিলমারী বন্দর"
           }
         },
         {
           "dayNumber": 2,
           "title": {
-            "en": "Dharla Riverfront & Pangeswari Temple & Return to Dhaka",
-            "bn": "ধরলা সেতু পাড় ও পাঙ্গেশ্বরী মন্দির ও ঢাকায় ফেরা"
+            "en": "Bhitarbandh Estate & Dharla Sandbars",
+            "bn": "ভিতরবন্দ ও ধরলা ব্রিজ"
           },
-          "placeSlugs": ["dharla-bridge-pangeswari"],
+          "placeSlugs": [
+            "bhitarbandh-zamindar-bari",
+            "dharla-bridge-promenade",
+            "shashi-teesta-or-chakir-pashar-beel"
+          ],
           "summary": {
-            "en": "Morning visit to Dharla Riverfront & Pangeswari Temple, pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
-            "bn": "সকালে ধরলা সেতু পাড় ও পাঙ্গেশ্বরী মন্দির ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+            "en": "Bhitarbandh Estate & Dharla Sandbars",
+            "bn": "ভিতরবন্দ ও ধরলা ব্রিজ"
           }
         }
       ],
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["kurigram", "itinerary", "2 day plan", "kurigram"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "kurigram",
+        "itinerary",
+        "chilmari port, chandamari mosque, dharla bridge & bhitarbandh (2 days)",
+        "চিলমারী বন্দর, চান্দামারী মসজিদ ও ধরলা সেতু ২ দিনের ভ্রমণ"
+      ]
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest-kurigram-1",
+      "districtSlug": "kurigram",
+      "name": {
+        "en": "Hotel Nibedika / Shapla Dining",
+        "bn": "নিবেদিকা ও শাপলা রেস্তোরাঁ"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Shapla Chattar / Ghoshpara",
+        "bn": "শাপলা চত্বর"
+      },
+      "address": {
+        "en": "RK Road, Near Shapla Chattar, Kurigram",
+        "bn": "শাপলা চত্বর, কুড়িগ্রাম"
+      },
+      "signatureDishes": [
+        {
+          "en": "Brahmaputra Fish Curry & Deshi Chicken",
+          "bn": "ব্রহ্মপুত্রের মাছ ও দেশি মুরগি"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 180,
+        "max": 420
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["kurigram", "hotel nibedika / shapla dining", "নিবেদিকা ও শাপলা রেস্তোরাঁ"]
+    },
+    {
+      "id": "rest-kurigram-2",
+      "districtSlug": "kurigram",
+      "name": {
+        "en": "Panshi / Al-Hera Kurigram",
+        "bn": "পানশী ও আল-হেরা রেস্তোরাঁ"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Ghoshpara",
+        "bn": "ঘোষপাড়া"
+      },
+      "address": {
+        "en": "College–Ghoshpara Main Rd, Kurigram",
+        "bn": "ঘোষপাড়া, কুড়িগ্রাম"
+      },
+      "signatureDishes": [
+        {
+          "en": "Duck Bhuna, Biryani & Bhorta Platter",
+          "bn": "হাঁস ভুনা, বিরিয়ানি ও ভর্তা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 200,
+        "max": 460
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["kurigram", "panshi / al-hera kurigram", "পানশী ও আল-হেরা রেস্তোরাঁ"]
+    },
+    {
+      "id": "rest-kurigram-3",
+      "districtSlug": "kurigram",
+      "name": {
+        "en": "Dharla Riverview Cafe & Snacks",
+        "bn": "ধরলা রিভারভিউ ক্যাফে"
+      },
+      "type": "street-food",
+      "area": {
+        "en": "Dharla Bridge",
+        "bn": "ধরলা ব্রিজ"
+      },
+      "address": {
+        "en": "West Approach, Dharla Bridge, Kurigram",
+        "bn": "ধরলা ব্রিজ পাড়, কুড়িগ্রাম"
+      },
+      "signatureDishes": [
+        {
+          "en": "River Fish Fries, Fuchka & Hot Tea",
+          "bn": "নদীর মাছ ভাজা, ফুচকা ও চা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 60,
+        "max": 200
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["kurigram", "dharla riverview cafe & snacks", "ধরলা রিভারভিউ ক্যাফে"]
+    },
+    {
+      "id": "rest-kurigram-4",
+      "districtSlug": "kurigram",
+      "name": {
+        "en": "Ulipur Adarsha Mistanna Bhandar",
+        "bn": "উলিপুর আদর্শ মিষ্টান্ন ভাণ্ডার"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "Ulipur Bazar",
+        "bn": "উলিপুর"
+      },
+      "address": {
+        "en": "Station–Bazar Rd, Ulipur, Kurigram",
+        "bn": "উলিপুর বাজার, কুড়িগ্রাম"
+      },
+      "signatureDishes": [
+        {
+          "en": "Shahi Kheer Chamcham & Doi",
+          "bn": "ক্ষীর চমচম ও দই"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 90,
+        "max": 240
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["kurigram", "ulipur adarsha mistanna bhandar", "উলিপুর আদর্শ মিষ্টান্ন ভাণ্ডার"]
+    },
+    {
+      "id": "rest-kurigram-5",
+      "districtSlug": "kurigram",
+      "name": {
+        "en": "Chilmari Ramna Ghat Fish Kitchen",
+        "bn": "চিলমারী রমনা ঘাট হোটেল"
+      },
+      "type": "local-bazaar",
+      "area": {
+        "en": "Ramna Port",
+        "bn": "রমনা ঘাট"
+      },
+      "address": {
+        "en": "Chilmari Port Market, Kurigram",
+        "bn": "চিলমারী বন্দর, কুড়িগ্রাম"
+      },
+      "signatureDishes": [
+        {
+          "en": "Fresh Char Boal, Aair & Bhat",
+          "bn": "টাটকা বোয়াল-আইড় ভাত"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 160,
+        "max": 350
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["kurigram", "chilmari ramna ghat fish kitchen", "চিলমারী রমনা ঘাট হোটেল"]
+    }
+  ],
+  "heritages": [
+    {
+      "slug": "kurigram-heritage-1",
+      "districtSlug": "kurigram",
+      "name": {
+        "en": "Chandamari Mosque, Bhitarbandh & Chilmari Port Heritage",
+        "bn": "চান্দামারী মসজিদ, ভিতরবন্দ ও চিলমারী ঐতিহ্য"
+      },
+      "heritageType": "architectural",
+      "summary": {
+        "en": "Mughal-Sultanate brick sanctuary, wooden Nageshwari estate & historic Brahmaputra port lore.",
+        "bn": "মোঘল-সুলতানি চান্দামারী মসজিদ, কাঠের ভিতরবন্দ বাড়ি ও চিলমারী বন্দর।"
+      },
+      "period": {
+        "en": "17th–19th century CE",
+        "bn": "১৭শ–১৯শ শতক"
+      },
+      "unescoFlag": false,
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "kurigram",
+        "chandamari mosque, bhitarbandh & chilmari port heritage",
+        "চান্দামারী মসজিদ, ভিতরবন্দ ও চিলমারী ঐতিহ্য"
+      ]
     }
   ]
 }

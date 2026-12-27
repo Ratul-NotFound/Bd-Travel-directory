@@ -8,21 +8,13 @@
     "division": "rangpur",
     "tier": "preview",
     "tagline": {
-      "en": "Intricate terracotta Kantajew Temple, Ramsagar lake, and GI Kataribhog rice",
-      "bn": "পোড়ামাটির কান্তজিউ মন্দির, রামসাগর দিঘি ও জিআই স্বীকৃত কাটারিভোগ চালের জেলা"
+      "en": "1752 terracotta marvel Kantajew Temple, Ramsagar man-made lake, Nayabad Mosque & GI Kataribhog Rice",
+      "bn": "১৭৫২ সালের টেরাকোটা বিস্ময় কান্তজিউ মন্দির, রামসাগর দীঘি, নয়বাদ মসজিদ ও জিআই কাটারিভোগ চালের দিনাজপুর"
     },
     "knownFor": [
       {
-        "en": "Kantajew Terracotta Temple",
-        "bn": "কান্তজিউ মন্দির"
-      },
-      {
-        "en": "Ramsagar National Park",
-        "bn": "রামসাগর দিঘি"
-      },
-      {
-        "en": "Dinajpur Kataribhog Rice (GI)",
-        "bn": "দিনাজপুরের কাটারিভোগ চাল (জিআই)"
+        "en": "Kantajew Temple (1752 Terracotta), Ramsagar National Park, Nayabad Mosque, Dinajpur Rajbari & Bedana Litchi/Kataribhog",
+        "bn": "কান্তজিউ মন্দির, রামসাগর জাতীয় উদ্যান, নয়বাদ মসজিদ, দিনাজপুর রাজবাড়ি ও লিচু-কাটারিভোগ"
       }
     ],
     "distanceFromDhakaKm": 336,
@@ -33,8 +25,8 @@
     "heroMedia": {
       "url": "/images/photos/dinajpur-hero.webp",
       "alt": {
-        "en": "Editorial vector vista representing Dinajpur district in rangpur division",
-        "bn": "রংপুর বিভাগের দিনাজপুর জেলার দৃশ্যপট"
+        "en": "Scenic landmark and cultural heritage of Dinajpur District",
+        "bn": "দিনাজপুর জেলার ঐতিহাসিক ও প্রাকৃতিক দৃশ্যপট"
       },
       "credit": "Jubair1985 (Wikimedia Commons)",
       "license": "cc-by-sa",
@@ -42,44 +34,134 @@
       "height": 720,
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kantajew_Temple_Dinajpur_Galery.jpg"
     },
-    "bestMonths": [10, 11, 12, 1, 2],
+    "bestMonths": [11, 12, 1, 2, 5, 6],
     "nearbyDistrictSlugs": ["thakurgaon", "panchagarh", "nilphamari", "rangpur", "joypurhat"],
-    "updatedAt": "2026-12-15",
-    "searchAliases": ["dinajpur", "দিনাজপুর", "kantajew", "ramsagar", "kataribhog"]
+    "updatedAt": "2026-12-27",
+    "searchAliases": ["dinajpur", "দিনাজপুর", "kantajew", "ramsagar", "kataribhog"],
+    "introStory": {
+      "en": "Ancient kingdom heartland along Punarbhaba and Dhepa rivers, Dinajpur showcases Bangladesh's finest temple relief art across 15,000+ handmade terracotta tiles at 1752 Kantajew Temple, plus Nayabad's craftsman mosque, mammoth Ramsagar National Park lake, GI Kataribhog rice, and Bedana litchi.",
+      "bn": "পুনর্ভবা ও ঢেপা নদীর তীরে দিনাজপুর—১৫ হাজারেরও বেশি পোড়ামাটির ফলকে সাজানো ১৭৫২ সালের কান্তজিউ মন্দির, নয়বাদ মসজিদ, দেশের বৃহত্তম মানবসৃষ্ট দীঘি রামসাগর, দিনাজপুর রাজবাড়ি ও জিআই কাটারিভোগ-লিচুর ভূমি।"
+    },
+    "climateSummary": {
+      "en": "Crisp sunlit winter Nov–Feb great for temples & Ramsagar; May–Jun fills Masimpur & Madhabpur gardens with Bedana & China-3 litchis.",
+      "bn": "নভেম্বর–ফেব্রুয়ারি কান্তজিউ-রামসাগর ভ্রমণের সেরা সময়; মে–জুনে বেদানা ও চায়না-৩ লিচুর ভরা মৌসুম।"
+    },
+    "upazilas": [
+      {
+        "en": "Dinajpur Sadar (Ramsagar/Rajbari)",
+        "bn": "Dinajpur Sadar (Ramsagar/Rajbari)"
+      },
+      {
+        "en": "Kaharole (Kantajew/Nayabad)",
+        "bn": "Kaharole (Kantajew/Nayabad)"
+      },
+      {
+        "en": "Birganj (Singra Forest)",
+        "bn": "Birganj (Singra Forest)"
+      },
+      {
+        "en": "Nawabganj (Shopnopuri)",
+        "bn": "Nawabganj (Shopnopuri)"
+      },
+      {
+        "en": "Parbatipur",
+        "bn": "Parbatipur"
+      },
+      {
+        "en": "Setabganj (Bochaganj)",
+        "bn": "Setabganj (Bochaganj)"
+      },
+      {
+        "en": "Phulbari",
+        "bn": "Phulbari"
+      },
+      {
+        "en": "Birampur",
+        "bn": "Birampur"
+      }
+    ],
+    "localTransportGuide": {
+      "en": "From Terminal / Lillimore, CNGs & easy-bikes take 15 min to Ramsagar National Park (BDT 25), 10 min north to Rajbari, and 35 min north up Panchagarh highway to Birganj–Kaharole Link Road -> 15 min west across Dhepa River straight to Kantajew Temple & Nayabad Mosque.",
+      "bn": "শহর থেকে রামসাগর অটোতে ১৫ মিনিট ও রাজবাড়ি ১০ মিনিট। পঞ্চগড় মহাসড়কের কাহারোল-দশমাইল মোড় হয়ে ৩৫–৪৫ মিনিটে কান্তজিউ মন্দির ও নয়বাদ মসজিদ।"
+    },
+    "dailyBudgetBdt": {
+      "budget": {
+        "min": 980,
+        "max": 1400
+      },
+      "mid": {
+        "min": 2400,
+        "max": 3900
+      },
+      "luxury": {
+        "min": 5100,
+        "max": 9600
+      }
+    },
+    "emergencyContacts": {
+      "touristPolice": "01320-164999 / 999",
+      "districtHospital": "M Abdur Rahim Medical College Hospital (0531-65115)",
+      "fireService": "16163 / 999"
+    },
+    "foreignVisitorInfo": {
+      "permitRequired": false,
+      "atmAndCashNote": {
+        "en": "ATMs operate in Dinajpur Sadar; carry BDT cash for local rickshaws, boats, and village eateries.",
+        "bn": "দিনাজপুর সদরে এটিএম সুবিধা রয়েছে; স্থানীয় রিকশা, নৌকা ও বাজারের জন্য নগদ টাকা রাখুন।"
+      },
+      "networkCoverage": {
+        "en": "Reliable 4G mobile coverage across Dinajpur Sadar and main tourist highways.",
+        "bn": "দিনাজপুর সদর ও প্রধান সড়কে ভালো ৪জি নেটওয়ার্ক পাওয়া যায়।"
+      },
+      "etiquetteAndSafety": {
+        "en": "Both Saidpur Airport (55 min) & Parbatipur/Dinajpur direct rail connect smoothly; Kantajew Temple & Nayabad welcome visitors openly without fees.",
+        "bn": "সৈয়দপুর বিমানবন্দর থেকে মাত্র ৫৫ মিনিট ও সরাসরি দ্রুতযান-একতা-পঞ্চগড় ট্রেনে দিনাজপুর আসা যায়।"
+      },
+      "touristPoliceContact": "01320-164999 / 999"
+    },
+    "directoryTags": ["heritage", "nature", "food", "day-trip"]
   },
   "places": [
     {
-      "slug": "kantajew-temple",
+      "slug": "kantajew-terracotta-temple",
       "districtSlug": "dinajpur",
       "name": {
-        "en": "Kantajew Terracotta Temple",
-        "bn": "কান্তজিউ টেরাকোটা মন্দির"
+        "en": "Kantajew Temple (Kantaji Navaratna, 1752)",
+        "bn": "কান্তজিউ মন্দির (১৭৫২ খ্রি.)"
       },
       "category": "heritage",
       "coordinates": {
-        "lat": 25.6217,
-        "lng": 88.6355
+        "lat": 25.7924,
+        "lng": 88.6611
+      },
+      "upazila": {
+        "en": "Kaharole",
+        "bn": "Kaharole"
+      },
+      "howToReachFromSadar": {
+        "en": "22 km north up Panchagarh road -> turn west at Kantanagar bridge across Dhepa River (40 min bus/CNG).",
+        "bn": "দিনাজপুর থেকে দশমাইল হয়ে পঞ্চগড় সড়কে ২২ কিমি উত্তরে ঢেপা নদী পার হয়ে কান্তনগর (৪০ মিনিট)।"
+      },
+      "recommendedDurationMin": {
+        "min": 90,
+        "max": 150
       },
       "story": {
-        "en": "Completed in 1752 by Maharaja Prannath, every square inch of this navaratna Hindu temple is clad in exquisite handcrafted terracotta panels depicting epics and Mughal courts.",
-        "bn": "১৭৫২ সালে নির্মিত নবরত্ন এই মন্দিরের প্রতিটি ইঞ্চি পোড়ামাটির অপূর্ব টেরাকোটা ফলকে সজ্জিত, যেখানে রামায়ণ, মহাভারত ও মোগল আমলের দৃশ্য খোদাই করা।"
+        "en": "Peak triumph of late-medieval Bengali terracotta brickwork built 1704–1752 by Maharaja Pran Nath & Ramnath — sheathed wall-to-wall in intricate Ramayana, Mahabharata & Mughal court scenes.",
+        "bn": "১৭০৪–১৭৫২ সালে মহারাজা প্রাণনাথ ও রামনাথ নির্মিত বাংলার সর্বশ্রেষ্ঠ টেরাকোটা স্থাপত্য; দেয়ালে ১৫ হাজারেরও বেশি রামায়ণ-মহাভারত ও সামাজিক পোড়ামাটির ফলক।"
       },
       "openingHours": {
-        "en": "06:00–18:00 daily",
-        "bn": "প্রতিদিন সকাল ৬:০০–সন্ধ্যা ৬:০০"
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
       },
-      "entryFeeBdt": {
-        "min": 0,
-        "max": 50
-      },
-      "bestMonths": [10, 11, 12, 1, 2],
+      "bestMonths": [11, 12, 1, 2, 5, 6],
       "unescoFlag": false,
       "media": [
         {
           "url": "/images/photos/kantajew-temple.webp",
           "alt": {
-            "en": "Ornate terracotta facade of Kantajew Temple in Dinajpur",
-            "bn": "দিনাজপুরের কান্তজিউ মন্দিরের টেরাকোটা কারুকাজ"
+            "en": "Kantajew Temple (Kantaji Navaratna, 1752)",
+            "bn": "কান্তজিউ মন্দির (১৭৫২ খ্রি.)"
           },
           "credit": "Jubair1985 (Wikimedia Commons)",
           "license": "cc-by-sa",
@@ -88,12 +170,68 @@
           "height": 720
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "dinajpur",
-        "kantajew temple",
         "kantajew terracotta temple",
-        "কান্তজিউ টেরাকোটা মন্দির"
+        "kantajew temple (kantaji navaratna, 1752)",
+        "কান্তজিউ মন্দির (১৭৫২ খ্রি.)"
+      ]
+    },
+    {
+      "slug": "nayabad-mosque-1793",
+      "districtSlug": "dinajpur",
+      "name": {
+        "en": "Nayabad Shahi Mosque (1793 CE)",
+        "bn": "নয়বাদ শাহী মসজিদ (১৭৯৩)"
+      },
+      "category": "religious",
+      "coordinates": {
+        "lat": 25.7752,
+        "lng": 88.6695
+      },
+      "upazila": {
+        "en": "Kaharole",
+        "bn": "Kaharole"
+      },
+      "howToReachFromSadar": {
+        "en": "10 min auto south from Kantajew Temple beside peaceful Dhepa bend.",
+        "bn": "কান্তজিউ মন্দির থেকে অটোতে মাত্র ১০ মিনিট দক্ষিণে ঢেপা নদীর পাড়ে।"
+      },
+      "recommendedDurationMin": {
+        "min": 40,
+        "max": 65
+      },
+      "story": {
+        "en": "Three-domed Mughal mosque built in 1793 by Muslim master artisans brought originally from Delhi/Gaur to finish Kantajew Temple — preserving 104 fine terracotta relief panels.",
+        "bn": "কান্তজিউ মন্দিরের কারিগরদেরই নিজ হাতে ১৭৯৩ সালে নির্মিত ১০৪টি টেরাকোটা ফলকখচিত তিন গম্বুজ মসজিদ।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 5, 6],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/nayabad-mosque-dinajpur.webp",
+          "alt": {
+            "en": "Nayabad Shahi Mosque (1793 CE)",
+            "bn": "নয়বাদ শাহী মসজিদ (১৭৯৩)"
+          },
+          "credit": "Nasir Khan Saikat (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Noyabaad_Mosque_(5).jpg",
+          "width": 1200,
+          "height": 900
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "dinajpur",
+        "nayabad mosque 1793",
+        "nayabad shahi mosque (1793 ce)",
+        "নয়বাদ শাহী মসজিদ (১৭৯৩)"
       ]
     },
     {
@@ -101,33 +239,45 @@
       "districtSlug": "dinajpur",
       "name": {
         "en": "Ramsagar Dighi & National Park",
-        "bn": "রামসাগর দিঘি ও জাতীয় উদ্যান"
+        "bn": "রামসাগর জাতীয় উদ্যান ও দীঘি"
       },
       "category": "nature",
       "coordinates": {
-        "lat": 25.6367,
-        "lng": 88.6505
+        "lat": 25.5554,
+        "lng": 88.6224
+      },
+      "upazila": {
+        "en": "Dinajpur Sadar (Tajpur)",
+        "bn": "Dinajpur Sadar (Tajpur)"
+      },
+      "howToReachFromSadar": {
+        "en": "8 km south from Station/Malda Patti via Chiri Bandor/Tajpur (15 min easy-bike, BDT 25).",
+        "bn": "দিনাজপুর শহর থেকে ৮ কিমি দক্ষিণে তাজপুর গ্রামে ইজিবাইকে ১৫ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 90,
+        "max": 150
       },
       "story": {
-        "en": "The largest man-made reservoir in Bangladesh, excavated in the 1750s by Raja Ram Nath, ringed by leafy red-soil walking paths.",
-        "bn": "অষ্টাদশ শতকে রাজা রামনাথ কর্তৃক খননকৃত বাংলাদেশের বৃহত্তম মানবসৃষ্ট দিঘি ও সবুজ বৃক্ষশোভিত জাতীয় উদ্যান।"
-      },
-      "openingHours": {
-        "en": "07:00–17:30 daily",
-        "bn": "প্রতিদিন সকাল ৭:০০–বিকাল ৫:৩০"
+        "en": "Bangladesh's largest man-made tank (1 km long) excavated in 1750s by Maharaja Ram Nath amid lush green sal-mahogany avenues and deer park.",
+        "bn": "১৭৫০-এর দশকে মহারাজা রামনাথ খননকৃত দেশের বৃহত্তম মানবসৃষ্ট দীঘি ও সবুজ জাতীয় উদ্যান।"
       },
       "entryFeeBdt": {
-        "min": 20,
-        "max": 50
+        "min": 30,
+        "max": 30
       },
-      "bestMonths": [10, 11, 12, 1, 2],
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 5, 6],
       "unescoFlag": false,
       "media": [
         {
           "url": "/images/photos/ramsagar-national-park.webp",
           "alt": {
-            "en": "Serene waters of Ramsagar Lake in Dinajpur",
-            "bn": "দিনাজপুরের রামসাগর দিঘির শান্ত জলরাশি"
+            "en": "Ramsagar Dighi & National Park",
+            "bn": "রামসাগর জাতীয় উদ্যান ও দীঘি"
           },
           "credit": "Panchalsonasan (Wikimedia Commons)",
           "license": "cc-by-sa",
@@ -136,104 +286,268 @@
           "height": 720
         }
       ],
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "dinajpur",
         "ramsagar national park",
         "ramsagar dighi & national park",
-        "রামসাগর দিঘি ও জাতীয় উদ্যান"
+        "রামসাগর জাতীয় উদ্যান ও দীঘি"
+      ]
+    },
+    {
+      "slug": "dinajpur-rajbari-ruins",
+      "districtSlug": "dinajpur",
+      "name": {
+        "en": "Dinajpur Rajbari & Sita Coat Vihara",
+        "bn": "দিনাজপুর রাজবাড়ি ও সীতাকোট বিহার"
+      },
+      "category": "heritage",
+      "coordinates": {
+        "lat": 25.6352,
+        "lng": 88.6632
+      },
+      "upazila": {
+        "en": "Sadar / Nawabganj",
+        "bn": "Sadar / Nawabganj"
+      },
+      "howToReachFromSadar": {
+        "en": "Rajbari lies 10 min north inside Rajbati quarter; Sita Coat 6th-c Buddhist vihara lies in Nawabganj southeast.",
+        "bn": "রাজবাড়ি শহরের উত্তর-পূর্বে রাজবাটি এলাকায় মাত্র ১০ মিনিট।"
+      },
+      "recommendedDurationMin": {
+        "min": 60,
+        "max": 110
+      },
+      "story": {
+        "en": "Sprawling palace courtyard, Aina Mahal ruins, Kaliya Jiu shrine, and lotus Ramdanga moat of the grand Dinajpur Maharajas.",
+        "bn": "দিনাজপুর মহারাজাদের বিশাল আয়না মহল, কালিয়া জীউ মন্দির ও পদ্মপুকুর সমৃদ্ধ প্রাচীন রাজবাড়ি।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 5, 6],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/dinajpur-hero.webp",
+          "alt": {
+            "en": "Dinajpur Rajbari & Sita Coat Vihara",
+            "bn": "দিনাজপুর রাজবাড়ি ও সীতাকোট বিহার"
+          },
+          "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "dinajpur",
+        "dinajpur rajbari ruins",
+        "dinajpur rajbari & sita coat vihara",
+        "দিনাজপুর রাজবাড়ি ও সীতাকোট বিহার"
+      ]
+    },
+    {
+      "slug": "swapnopuri-or-singra-shalban",
+      "districtSlug": "dinajpur",
+      "name": {
+        "en": "Singra National Park Shal Forest & Shopnopuri",
+        "bn": "সিংড়া জাতীয় উদ্যান শালবন ও স্বপ্নপুরী"
+      },
+      "category": "nature",
+      "coordinates": {
+        "lat": 25.8885,
+        "lng": 88.5562
+      },
+      "upazila": {
+        "en": "Birganj / Nawabganj",
+        "bn": "Birganj / Nawabganj"
+      },
+      "howToReachFromSadar": {
+        "en": "Singra Forest sits 15 min north past Kantajew/Birganj along Nortoi stream; Shopnopuri resort lies in Nawabganj east.",
+        "bn": "সিংড়া শালবন বীরগঞ্জের ভোগনগর ও স্বপ্নপুরী নবাবগঞ্জে অবস্থিত।"
+      },
+      "recommendedDurationMin": {
+        "min": 120,
+        "max": 210
+      },
+      "story": {
+        "en": "Protected pristine Shal woodland flanking tranquil Nortoi stream near Birganj alongside Northern Bengal's famed family sculpture park Shopnopuri.",
+        "bn": "নর্ত নদী তীরের প্রাকৃতিক শালবন সিংড়া উদ্যান এবং নবাবগঞ্জের বিশাল বিনোদন পার্ক স্বপ্নপুরী।"
+      },
+      "openingHours": {
+        "en": "08:00–17:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–বিকাল ৫:৩০"
+      },
+      "bestMonths": [11, 12, 1, 2, 5, 6],
+      "unescoFlag": false,
+      "media": [
+        {
+          "url": "/images/photos/bhawal-national-park.webp",
+          "alt": {
+            "en": "Singra National Park Shal Forest & Shopnopuri",
+            "bn": "সিংড়া জাতীয় উদ্যান শালবন ও স্বপ্নপুরী"
+          },
+          "credit": "Ibrahim Husain Meraj (Wikimedia Commons)",
+          "license": "cc-by-sa",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:An_outside_look_of_forest_of_Bhawal_gor_in_Gazipur.JPG",
+          "width": 1200,
+          "height": 900
+        }
+      ],
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "dinajpur",
+        "swapnopuri or singra shalban",
+        "singra national park shal forest & shopnopuri",
+        "সিংড়া জাতীয় উদ্যান শালবন ও স্বপ্নপুরী"
       ]
     }
   ],
   "foods": [
     {
-      "slug": "dinajpur-kataribhog-polao-papad",
+      "slug": "dinajpur-kataribhog-rice-gi",
       "districtSlug": "dinajpur",
       "name": {
-        "en": "Kataribhog Polao & Dinajpur Lichu",
-        "bn": "কাটারিভোগ চালের পোলাও ও দিনাজপুরের লিচু"
+        "en": "Dinajpur GI Kataribhog Aromatic Rice Polao",
+        "bn": "দিনাজপুরের জিআই কাটারিভোগ চালের পোলাও ও পাপড়"
       },
       "description": {
-        "en": "Fragrant GI-certified Kataribhog aromatic rice cooked with ghee, alongside sweet Bombai and Madraji lychees in May–June.",
-        "bn": "দিনাজপুরের জিআই স্বীকৃত সুগন্ধি কাটারিভোগ চালের পোলাও এবং গ্রীষ্মকালীন রসালো লিচু।"
+        "en": "Delicate curved-tip heirloom aromatic rice gifted traditionally to Mughal Emperors — served fragrant beside beef roast & crispy Dal Papad.",
+        "bn": "সম্রাটদের প্রিয় সরু সুগন্ধি জিআই কাটারিভোগ চালের পোলাও এবং খাস্তা পাপড়।"
       },
       "priceRangeBdt": {
         "min": 180,
-        "max": 360
+        "max": 450
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Rustom / Munshipara Eateries",
-            "bn": "রুস্তম হোটেল ও মুন্সিপাড়া খাবারের দোকান"
+            "en": "Mrigaya / Rustam Hotel & Bahadurbazar",
+            "bn": "মৃগয়া ও রুস্তম হোটেল"
           },
           "area": {
-            "en": "Munshipara & Station Road, Dinajpur",
-            "bn": "মুন্সিপাড়া ও স্টেশন রোড, দিনাজপুর"
+            "en": "Bahadur Bazar / Lillimore",
+            "bn": "বাহাদুর বাজার"
           }
         }
       ],
       "media": {
         "url": "/images/photos/dinajpur-kataribhog-rice.webp",
         "alt": {
-          "en": "Aromatic Dinajpur Kataribhog rice",
-          "bn": "দিনাজপুরের সুগন্ধি কাটারিভোগ চাল"
+          "en": "Dinajpur GI Kataribhog Aromatic Rice Polao",
+          "bn": "দিনাজপুরের জিআই কাটারিভোগ চালের পোলাও ও পাপড়"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "dinajpur",
-        "dinajpur kataribhog polao papad",
-        "kataribhog polao & dinajpur lichu",
-        "কাটারিভোগ চালের পোলাও ও দিনাজপুরের লিচু"
+        "dinajpur kataribhog rice gi",
+        "dinajpur gi kataribhog aromatic rice polao",
+        "দিনাজপুরের জিআই কাটারিভোগ চালের পোলাও ও পাপড়"
       ]
     },
     {
-      "slug": "dinajpur-signature-specialty",
+      "slug": "dinajpur-bedana-china3-litchi",
       "districtSlug": "dinajpur",
       "name": {
-        "en": "Shidal Bhorta & Fragrant Polao",
-        "bn": "উত্তরাঞ্চলের সিঁদল ভর্তা ও ভাত"
+        "en": "Dinajpur GI Bedana, Bombai & China-3 Litchi",
+        "bn": "দিনাজপুরের বিখ্যাত বেদানা ও চায়না-৩ লিচু"
       },
       "description": {
-        "en": "Savory roasted shidal paste tempered with garlic, mustard oil, and green chilies over steaming rice.",
-        "bn": "সরিষার তেল, রসুন ও কাঁচামরিচে মাখানো ঐতিহ্যবাহী সিঁদল ভর্তা ও গরম ভাত।"
+        "en": "Juicy seed-tiny honey-sweet orchard litchis harvested May–June around Masimpur & Birol gardens.",
+        "bn": "মাসিমপুর ও বিরল বাগানের রসালো ছোট-বিচি বেদানা, মাদ্রাজি ও চায়না-৩ লিচু।"
       },
       "priceRangeBdt": {
-        "min": 80,
+        "min": 250,
+        "max": 600
+      },
+      "whereToTry": [
+        {
+          "name": {
+            "en": "Kalitala Litchi Market",
+            "bn": "কালীতলা লিচু বাজার"
+          },
+          "area": {
+            "en": "Dinajpur Town",
+            "bn": "সদর"
+          }
+        }
+      ],
+      "media": {
+        "url": "/images/photos/dinajpur-hero.webp",
+        "alt": {
+          "en": "Dinajpur GI Bedana, Bombai & China-3 Litchi",
+          "bn": "দিনাজপুরের বিখ্যাত বেদানা ও চায়না-৩ লিচু"
+        },
+        "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
+        "license": "cc-by-sa",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "width": 1200,
+        "height": 800
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "dinajpur",
+        "dinajpur bedana china3 litchi",
+        "dinajpur gi bedana, bombai & china-3 litchi",
+        "দিনাজপুরের বিখ্যাত বেদানা ও চায়না-৩ লিচু"
+      ]
+    },
+    {
+      "slug": "dinajpur-palki-chhana-kacha-curd",
+      "districtSlug": "dinajpur",
+      "name": {
+        "en": "Chiriaakhana / Maldapatti Papad & Rasmalai",
+        "bn": "দিনাজপুরের ঐতিহ্যবাহী পাপড় ও মালাই মিষ্টি"
+      },
+      "description": {
+        "en": "Savory sun-dried mashkalai papads fried crisp alongside soft Bahadurbazar chhena sweets.",
+        "bn": "মাষকলাই ডালের মচমচে পাপড় ও বাহাদুর বাজারের ছানার মিষ্টি।"
+      },
+      "priceRangeBdt": {
+        "min": 60,
         "max": 220
       },
       "whereToTry": [
         {
           "name": {
-            "en": "Dinajpur Central Bazaar & Heritage Hotels",
-            "bn": "দিনাজপুর কেন্দ্রীয় বাজার ও ঐতিহ্যবাহী হোটেল"
+            "en": "Sultani / Bahadurbazar Papad Stalls",
+            "bn": "বাহাদুর বাজার পাপড় ও মিষ্টি"
           },
           "area": {
-            "en": "Dinajpur Sadar",
-            "bn": "দিনাজপুর সদর"
+            "en": "Bahadur Bazar",
+            "bn": "বাহাদুর বাজার"
           }
         }
       ],
       "media": {
-        "url": "/images/photos/shutki-bhorta.webp",
+        "url": "/images/photos/cumilla-rasmalai.webp",
         "alt": {
-          "en": "Shidal Bhorta & Fragrant Polao",
-          "bn": "উত্তরাঞ্চলের সিঁদল ভর্তা ও ভাত"
+          "en": "Chiriaakhana / Maldapatti Papad & Rasmalai",
+          "bn": "দিনাজপুরের ঐতিহ্যবাহী পাপড় ও মালাই মিষ্টি"
         },
         "credit": "Wikimedia Commons Contributor (Wikimedia Commons)",
         "license": "cc-by-sa",
         "sourceUrl": "https://commons.wikimedia.org/",
-        "width": 960,
-        "height": 720
+        "width": 1200,
+        "height": 800
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["dinajpur", "shidal bhorta & fragrant polao", "উত্তরাঞ্চলের সিঁদল ভর্তা ও ভাত"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "dinajpur",
+        "dinajpur palki chhana kacha curd",
+        "chiriaakhana / maldapatti papad & rasmalai",
+        "দিনাজপুরের ঐতিহ্যবাহী পাপড় ও মালাই মিষ্টি"
+      ]
     }
   ],
   "products": [
@@ -279,238 +593,681 @@
   ],
   "routes": [
     {
-      "id": "dhaka-dinajpur-train",
+      "id": "dhaka-dinajpur-train-1",
       "districtSlug": "dinajpur",
       "origin": "dhaka",
       "summaryMode": "train",
       "easiestBadge": true,
-      "totalDistanceKm": 336,
+      "totalDistanceKm": 418,
       "totalDurationMin": {
-        "min": 408,
+        "min": 480,
         "max": 552
       },
       "totalFareBdt": {
-        "min": 455,
-        "max": 1550
+        "min": 525,
+        "max": 1650
       },
-      "tips": {
-        "en": "Kantajew's annual Rash Mela draws crowds in November.",
-        "bn": "নভেম্বরে কান্তজিউ মন্দিরে ঐতিহ্যবাহী রাসমেলা বসে।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Shovon Chair (Panchagarh / Ekota / Drutojan)",
+            "bn": "শোভন চেয়ার"
+          },
+          "fareBdt": {
+            "min": 525,
+            "max": 525
+          }
+        },
+        {
+          "className": {
+            "en": "Snigdha (AC Chair)",
+            "bn": "স্নিগ্ধা (এসি)"
+          },
+          "fareBdt": {
+            "min": 1007,
+            "max": 1007
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Ekota (10:15), Drutojan (20:45) & flagship Panchagarh Express (23:30) depart daily from Kamalapur directly into Dinajpur Station",
+        "bn": "একতা, দ্রুতযান ও পঞ্চগড় এক্সপ্রেস কমলাপুর থেকে সরাসরি দিনাজপুর যায়"
       },
+      "localLastMile": {
+        "en": "Dinajpur Railway Station lands directly beside Maldapatti & Bahadur Bazar",
+        "bn": "রেলস্টেশন থেকেই মালদাপট্টি ও শহর হাঁটাপথে"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "train",
           "fromHub": {
-            "en": "Kamalapur Railway Station, Dhaka",
-            "bn": "কমলাপুর রেলওয়ে স্টেশন, ঢাকা"
+            "en": "Dhaka Kamalapur",
+            "bn": "ঢাকা কমলাপুর"
           },
           "toHub": {
-            "en": "Dinajpur Sites",
-            "bn": "দিনাজপুর দর্শনীয় স্থান"
+            "en": "Dinajpur Station",
+            "bn": "দিনাজপুর স্টেশন"
           },
-          "operators": [],
+          "operators": ["Panchagarh Express", "Ekota Express", "Drutojan Express"],
           "durationMin": {
-            "min": 408,
+            "min": 480,
             "max": 552
           },
           "fareBdt": {
-            "min": 455,
-            "max": 1550
-          },
-          "note": {
-            "en": "Take Ekota, Drutojan, or Panchagarh Express across Jamuna Bridge directly to Dinajpur Station.",
-            "bn": "কমলাপুর থেকে একতা, দ্রুতযান বা পঞ্চগড় এক্সপ্রেস ট্রেনে সরাসরি দিনাজপুর স্টেশনে নামুন।"
+            "min": 525,
+            "max": 1650
           }
         }
       ],
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["dinajpur", "dhaka", "train", "dhaka to dinajpur"]
     },
     {
-      "id": "dhaka-dinajpur-bus-alt",
+      "id": "dhaka-dinajpur-bus-2",
       "districtSlug": "dinajpur",
       "origin": "dhaka",
       "summaryMode": "bus",
       "easiestBadge": false,
-      "totalDistanceKm": 336,
+      "totalDistanceKm": 345,
       "totalDurationMin": {
-        "min": 403,
-        "max": 538
+        "min": 450,
+        "max": 518
       },
       "totalFareBdt": {
-        "min": 739,
-        "max": 1411
+        "min": 850,
+        "max": 1850
       },
-      "tips": {
-        "en": "Frequent AC and non-AC coaches depart Gabtoli, Mohakhali, or Sayedabad for Dinajpur throughout the day.",
-        "bn": "ঢাকার গাবতলী, মহাখালী বা সায়েদাবাদ থেকে সারা দিন দিনাজপুর-গামী এসি ও নন-এসি বাস পাওয়া যায়।"
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Non-AC Coach (Nabil / Hanif / Shyamoli)",
+            "bn": "নন-এসি কোচ"
+          },
+          "fareBdt": {
+            "min": 900,
+            "max": 900
+          }
+        },
+        {
+          "className": {
+            "en": "AC Business Sleeper (Nabil / Hanif / Heritage)",
+            "bn": "এসি স্লিপার"
+          },
+          "fareBdt": {
+            "min": 1700,
+            "max": 1700
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Every 30 min daytime & overnight (21:00–23:30) from Gabtoli & Kalyanpur directly to Kalitala / Terminal",
+        "bn": "গাবতলী ও কল্যাণপুর থেকে নাবিল, হানিফ ও হেরিটেজ এসি বাস"
       },
+      "localLastMile": {
+        "en": "Kalitala Bus Stop drops inside central Dinajpur; Dashmile Stand connects directly to Kantajew Temple",
+        "bn": "দশমাইল বা কালীতলা মোড়ে নামা সুবিধাজনক"
+      },
+      "bookingLinks": [],
       "legs": [
         {
           "mode": "bus",
           "fromHub": {
-            "en": "Gabtoli / Sayedabad / Mohakhali Terminal, Dhaka",
-            "bn": "গাবতলী / সায়েদাবাদ / মহাখালী টার্মিনাল, ঢাকা"
+            "en": "Dhaka (Kalyanpur/Gabtoli)",
+            "bn": "ঢাকা (কল্যাণপুর)"
           },
           "toHub": {
-            "en": "Dinajpur Bus Stand",
-            "bn": "দিনাজপুর বাস স্ট্যান্ড"
+            "en": "Dinajpur (Kalitala/Terminal)",
+            "bn": "দিনাজপুর (কালীতলা)"
           },
-          "operators": [],
+          "operators": ["Nabil Paribahan", "Hanif Enterprise", "Shyamoli NR", "Heritage Travels"],
           "durationMin": {
-            "min": 403,
-            "max": 538
+            "min": 450,
+            "max": 518
           },
           "fareBdt": {
-            "min": 739,
-            "max": 1411
-          },
-          "note": {
-            "en": "Direct highway coach option with flexible departure times.",
-            "bn": "সরাসরি মহাসড়ক বাস রুট; সুবিধাজনক সময়ে ছাড়ে।"
+            "min": 850,
+            "max": 1850
           }
         }
       ],
-      "lastVerified": "2026-12-26",
-      "updatedAt": "2026-12-26",
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
       "searchAliases": ["dinajpur", "dhaka", "bus", "dhaka to dinajpur"]
+    },
+    {
+      "id": "dhaka-dinajpur-air-3",
+      "districtSlug": "dinajpur",
+      "origin": "dhaka",
+      "summaryMode": "air",
+      "easiestBadge": false,
+      "totalDistanceKm": 295,
+      "totalDurationMin": {
+        "min": 110,
+        "max": 126
+      },
+      "totalFareBdt": {
+        "min": 4000,
+        "max": 6800
+      },
+      "fareClasses": [
+        {
+          "className": {
+            "en": "Flight DAC -> Saidpur (SPD) + 55m Car/Coach",
+            "bn": "সৈয়দপুর বিমান + ১ ঘণ্টা সড়ক"
+          },
+          "fareBdt": {
+            "min": 4500,
+            "max": 4500
+          }
+        }
+      ],
+      "departureWindow": {
+        "en": "Fly Dhaka -> Saidpur Airport (50m) then quick airline coach/microbus 55 min west along Ranirbandar road to Dinajpur Town",
+        "bn": "সৈয়দপুর বিমানবন্দর থেকে রাণীরবন্দর হয়ে মাত্র ৫৫ মিনিটে দিনাজপুর শহর"
+      },
+      "localLastMile": {
+        "en": "Dashmile Junction lies midway between Saidpur Airport & Kantajew Temple",
+        "bn": "দশমাইল মোড় বিমানবন্দর ও কান্তজিউর ঠিক মাঝখানে"
+      },
+      "bookingLinks": [],
+      "legs": [
+        {
+          "mode": "air",
+          "fromHub": {
+            "en": "Dhaka Airport (DAC)",
+            "bn": "ঢাকা বিমানবন্দর"
+          },
+          "toHub": {
+            "en": "Saidpur Airport (SPD)",
+            "bn": "সৈয়দপুর বিমানবন্দর"
+          },
+          "operators": ["Biman Bangladesh", "US-Bangla Airlines", "Novoair"],
+          "durationMin": {
+            "min": 50,
+            "max": 57
+          },
+          "fareBdt": {
+            "min": 3800,
+            "max": 6500
+          }
+        },
+        {
+          "mode": "bus",
+          "fromHub": {
+            "en": "Saidpur Airport",
+            "bn": "সৈয়দপুর"
+          },
+          "toHub": {
+            "en": "Dinajpur Town",
+            "bn": "দিনাজপুর"
+          },
+          "operators": ["Airport Link Coach"],
+          "durationMin": {
+            "min": 55,
+            "max": 63
+          },
+          "fareBdt": {
+            "min": 150,
+            "max": 250
+          }
+        }
+      ],
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["dinajpur", "dhaka", "air", "dhaka to dinajpur"]
     }
   ],
   "stays": [
     {
-      "id": "stay-dinajpur-parjatan",
+      "id": "stay-dinajpur-1",
+      "districtSlug": "dinajpur",
       "name": {
-        "en": "Parjatan Motel / Hotel Mrigoya",
-        "bn": "পর্যটন মোটেল / হোটেল মৃগয়া"
+        "en": "Parjatan Motel Dinajpur",
+        "bn": "পর্যটন মোটেল দিনাজপুর"
       },
       "tier": "mid",
       "area": {
-        "en": "Sadar, Dinajpur",
-        "bn": "দিনাজপুর সদর"
+        "en": "Sheikhupura / Anand Sagar",
+        "bn": "মেডিকেল রোড"
       },
+      "address": {
+        "en": "Suihari–Medical Rd, Dinajpur Sadar",
+        "bn": "সুইহারী রোড, দিনাজপুর"
+      },
+      "amenities": ["ac", "wifi", "garden", "parking", "restaurant"],
       "priceBandBdt": {
-        "min": 1500,
-        "max": 4000
+        "min": 2200,
+        "max": 4500
       },
-      "districtSlug": "dinajpur",
       "isSponsored": false,
-      "lastVerified": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "searchAliases": ["dinajpur", "parjatan motel / hotel mrigoya"]
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["dinajpur", "parjatan motel dinajpur", "পর্যটন মোটেল দিনাজপুর"]
+    },
+    {
+      "id": "stay-dinajpur-2",
+      "districtSlug": "dinajpur",
+      "name": {
+        "en": "Hotel Diamond & Mrigaya International",
+        "bn": "হোটেল ডায়মন্ড ও মৃগয়া"
+      },
+      "tier": "mid",
+      "area": {
+        "en": "Maldapatti / Lillimore",
+        "bn": "মালদাপট্টি"
+      },
+      "address": {
+        "en": "Ganeshtala / Maldapatti, Dinajpur",
+        "bn": "মালদাপট্টি, দিনাজপুর"
+      },
+      "amenities": ["ac", "wifi", "restaurant"],
+      "priceBandBdt": {
+        "min": 1800,
+        "max": 4200
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["dinajpur", "hotel diamond & mrigaya international", "হোটেল ডায়মন্ড ও মৃগয়া"]
+    },
+    {
+      "id": "stay-dinajpur-3",
+      "districtSlug": "dinajpur",
+      "name": {
+        "en": "Hotel Al-Rashid & Kanchan Residential",
+        "bn": "হোটেল আল-রশিদ আবাসিক"
+      },
+      "tier": "budget",
+      "area": {
+        "en": "Station Road",
+        "bn": "স্টেশন রোড"
+      },
+      "address": {
+        "en": "Station Road, Bahadur Bazar, Dinajpur",
+        "bn": "স্টেশন রোড, দিনাজপুর"
+      },
+      "amenities": ["ac", "wifi"],
+      "priceBandBdt": {
+        "min": 950,
+        "max": 2100
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["dinajpur", "hotel al-rashid & kanchan residential", "হোটেল আল-রশিদ আবাসিক"]
     }
   ],
   "traditions": [
     {
-      "slug": "dinajpur-living-tradition",
+      "slug": "dinajpur-tradition-1",
       "districtSlug": "dinajpur",
       "name": {
-        "en": "Kantajew Rash Mela & Harvest Folk Songs",
-        "bn": "কান্তজিউ রাসমেলা ও ভাওয়াইয়া সংগীত"
+        "en": "Kantajew Navaratna Terracotta Craftsmanship",
+        "bn": "কান্তজিউর ১৫ হাজার টেরাকোটা শিল্প"
       },
       "description": {
-        "en": "Every Kartik full moon, Dinajpur hosts a month-long folk fair beside Kantajew Temple alongside traditional northern Bhawaiya melodies.",
-        "bn": "কার্তিক পূর্ণিমায় কান্তজিউ মন্দির প্রাঙ্গণে মাসব্যাপী ঐতিহ্যবাহী রাসমেলা ও উত্তরাঞ্চলের ভাওয়াইয়া গান অনুষ্ঠিত হয়।"
+        "en": "Eighteenth-century terracotta artisans depicted folk dancers, Mughal hunts, and epic tales in fired clay slabs fitted without visible mortar.",
+        "bn": "রামায়ণ, মহাভারত ও মুঘল দরবারের দৃশ্যপটে ১৫ সহস্রাধিক পোড়ামাটির ফলক সংযোজনের বিরল শিল্পকর্ম।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "dinajpur",
-        "kantajew rash mela & harvest folk songs",
-        "কান্তজিউ রাসমেলা ও ভাওয়াইয়া সংগীত"
+        "kantajew navaratna terracotta craftsmanship",
+        "কান্তজিউর ১৫ হাজার টেরাকোটা শিল্প"
+      ]
+    },
+    {
+      "slug": "dinajpur-tradition-2",
+      "districtSlug": "dinajpur",
+      "name": {
+        "en": "Santal Bamboo & Drum Festivals of Birganj",
+        "bn": "দিনাজপুরের সাঁওতাল সংস্কৃতি ও বাহা উৎসব"
+      },
+      "description": {
+        "en": "Indigenous Santal villages across northern Dinajpur honor spring harvests with colorful Saharai & Baha dances.",
+        "bn": "উত্তরের সাঁওতাল সম্প্রদায়ের বর্ণিল সহরাই ও বাহা উৎসব।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "dinajpur",
+        "santal bamboo & drum festivals of birganj",
+        "দিনাজপুরের সাঁওতাল সংস্কৃতি ও বাহা উৎসব"
       ]
     }
   ],
   "stories": [
     {
-      "slug": "dinajpur-short-history",
+      "slug": "dinajpur-story-1",
       "districtSlug": "dinajpur",
       "title": {
-        "en": "The Terracotta Kingdom of Kantanagar",
-        "bn": "কান্তনগর ও দিনাজপুর রাজবাড়ির ইতিহাস"
+        "en": "How Kantajew's Nine Spires Fell in 1897",
+        "bn": "১৮৯৭ সালের ভূমিকম্পে নয়টি চূড়া হারানো কান্তজিউ মন্দির"
       },
       "summary": {
-        "en": "How the Dinajpur Raj family built Bengal's crowning 18th-century terracotta monument.",
-        "bn": "অষ্টাদশ শতকে দিনাজপুরের মহারাজা প্রাণনাথ ও রামনাথের হাতে গড়ে ওঠা টেরাকোটা স্থাপত্যের ইতিহাস।"
+        "en": "Nine soaring shikharas once crowned Kantajew before Assam's Great Earthquake reshaped the skyline.",
+        "bn": "১৮৯৭ সালের ভূমিকম্পে নবরত্ন মন্দিরের ওপরের ৯টি চূড়া ভেঙে যায়, তবু এর গা-জুড়ে পোড়ামাটির কাজ অক্ষত।"
       },
       "body": {
-        "en": "Under Maharaja Prannath and his adopted son Ramnath in the early 1700s, Dinajpur flourished as an artistic hub producing Kantajew Temple, the colossal Ramsagar tank, and enduring agricultural wealth.",
-        "bn": "১৭০০-এর দশকে মহারাজা প্রাণনাথ ও রামনাথের শাসনামলে কান্তজিউ মন্দির ও রামসাগর দিঘি নির্মিত হয়, যা দিনাজপুরকে উত্তরবঙ্গের সমৃদ্ধ সাংস্কৃতিক কেন্দ্রে পরিণত করে।"
+        "en": "Built cleanly between 1704 and 1752 with nine towering turrets, the 1897 quake collapsed the upper spires yet spared every delicate terracotta narrative tile underneath.",
+        "bn": "তৃতীয় তলার গম্বুজগুলো ধসে পড়লেও নিচের সব অলংকৃত পোড়ামাটির ফলক আজও অটুট রয়েছে।"
       },
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2026-12-27",
       "searchAliases": [
         "dinajpur",
-        "dinajpur history",
-        "the terracotta kingdom of kantanagar",
-        "কান্তনগর ও দিনাজপুর রাজবাড়ির ইতিহাস"
+        "history",
+        "how kantajew's nine spires fell in 1897",
+        "১৮৯৭ সালের ভূমিকম্পে নয়টি চূড়া হারানো কান্তজিউ মন্দির"
+      ]
+    },
+    {
+      "slug": "dinajpur-story-2",
+      "districtSlug": "dinajpur",
+      "title": {
+        "en": "Two-Mile Dighi Excavated Against Famine",
+        "bn": "দুর্ভিক্ষে প্রজাদের খাদ্য দিতে খননকৃত রামসাগর দীঘি"
+      },
+      "summary": {
+        "en": "Maharaja Ram Nath hired hungry villagers to dig water storage in 1750s — leaving a green park.",
+        "bn": "অন্নসংস্থানের পাশাপাশি সারা বছর পানীয় জলের নিশ্চয়তায় মহারাজা রামনাথ রামসাগর খনন করেন।"
+      },
+      "body": {
+        "en": "Over 1,000 meters long surrounded by ancient brick stairs and now a protected National Park for spotted deer, Ramsagar blends charity and beauty.",
+        "bn": "এক কিলোমিটারের বেশি দীর্ঘ রামসাগর বর্তমানে হরিণ ও শাল-মেহগনির জাতীয় উদ্যান।"
+      },
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "dinajpur",
+        "history",
+        "two-mile dighi excavated against famine",
+        "দুর্ভিক্ষে প্রজাদের খাদ্য দিতে খননকৃত রামসাগর দীঘি"
       ]
     }
   ],
   "events": [
     {
-      "slug": "dinajpur-annual-festival",
+      "slug": "dinajpur-event-1",
       "districtSlug": "dinajpur",
       "name": {
-        "en": "Kantajew Rash Mela",
-        "bn": "কান্তজীউ রাস মেলা"
+        "en": "Kantajew Rash Mela (November Month-Long Fair)",
+        "bn": "কান্তজিউর ঐতিহাসিক মাসব্যাপী রাসমেলা"
       },
       "description": {
-        "en": "Month-long historic winter fair around the terracotta Kantajew Temple with folk theatre and crafts.",
-        "bn": "কান্তজীউ মন্দির প্রাঙ্গণে মাসব্যাপী ঐতিহাসিক রাস মেলা, যাত্রাপালা ও লোকশিল্প।"
+        "en": "Century-old month-long folk circus, pottery & theater gathering around Kantanagar every Kartik–Agrahayan.",
+        "bn": "কার্তিক–অগ্রহায়ণে কান্তনগরে শতবর্ষী মাসব্যাপী রাসমেলা ও যাত্রাপালা।"
       },
       "months": [11, 12],
-      "banglaCalendarNote": {
-        "en": "Kartik–Agrahayan",
-        "bn": "কার্তিক-অগ্রহায়ণ"
-      },
       "location": {
         "en": "Kantanagar, Kaharole",
         "bn": "কান্তনগর, কাহারোল"
       },
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["dinajpur", "festival", "mela", "dinajpur"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "dinajpur",
+        "festival",
+        "kantajew rash mela (november month-long fair)",
+        "কান্তজিউর ঐতিহাসিক মাসব্যাপী রাসমেলা"
+      ]
     }
   ],
   "itineraries": [
     {
-      "slug": "dinajpur-weekend-itinerary",
+      "slug": "dinajpur-itinerary-1",
       "districtSlug": "dinajpur",
       "title": {
-        "en": "2-Day Dinajpur Explorer Plan",
-        "bn": "দিনাজপুর ভ্রমণের ২ দিনের পূর্ণাঙ্গ পরিকল্পনা"
+        "en": "Kantajew Terracotta, Nayabad Mosque & Ramsagar 2-Day Loop",
+        "bn": "কান্তজিউ মন্দির, নয়বাদ মসজিদ ও রামসাগর ২ দিনের ভ্রমণ"
       },
       "durationDays": 2,
       "summary": {
-        "en": "A balanced two-day route from Dhaka covering Kantajew Terracotta Temple, signature local dishes, and cultural landmarks.",
-        "bn": "ঢাকা থেকে যাতায়াতসহ কান্তজিউ টেরাকোটা মন্দির, স্থানীয় ঐতিহ্যবাহী খাবার ও দর্শনীয় স্থান ঘোরার ২ দিনের পরিকল্পনা।"
+        "en": "Day 1 Kantajew Temple & Nayabad Mosque; Day 2 Ramsagar National Park, Rajbari & Kataribhog feast.",
+        "bn": "১ম দিন কান্তজিউ মন্দির ও নয়বাদ মসজিদ; ২য় দিন রামসাগর, রাজবাড়ি ও কাটারিভোগ।"
       },
       "days": [
         {
           "dayNumber": 1,
           "title": {
-            "en": "Arrival & Kantajew Terracotta Temple",
-            "bn": "আগমন ও কান্তজিউ টেরাকোটা মন্দির"
+            "en": "Kantanagar Terracotta Wonders",
+            "bn": "কান্তজিউ ও নয়বাদ মসজিদ"
           },
-          "placeSlugs": ["kantajew-temple"],
+          "placeSlugs": [
+            "kantajew-terracotta-temple",
+            "nayabad-mosque-1793",
+            "swapnopuri-or-singra-shalban"
+          ],
           "summary": {
-            "en": "Arrive from Dhaka, check into your local stay, explore Kantajew Terracotta Temple, and enjoy Kataribhog Polao & Dinajpur Lichu for dinner.",
-            "bn": "ঢাকা থেকে পৌঁছে হোটেলে বিশ্রাম নিয়ে কান্তজিউ টেরাকোটা মন্দির ঘুরে দেখুন এবং রাতে কাটারিভোগ চালের পোলাও ও দিনাজপুরের লিচু উপভোগ করুন।"
+            "en": "Kantanagar Terracotta Wonders",
+            "bn": "কান্তজিউ ও নয়বাদ মসজিদ"
           }
         },
         {
           "dayNumber": 2,
           "title": {
-            "en": "Ramsagar Dighi & National Park & Return to Dhaka",
-            "bn": "রামসাগর দিঘি ও জাতীয় উদ্যান ও ঢাকায় ফেরা"
+            "en": "Ramsagar Park & Maharaja Rajbari",
+            "bn": "রামসাগর ও দিনাজপুর রাজবাড়ি"
           },
-          "placeSlugs": ["ramsagar-national-park"],
+          "placeSlugs": ["ramsagar-national-park", "dinajpur-rajbari-ruins"],
           "summary": {
-            "en": "Morning visit to Ramsagar Dighi & National Park, pick up regional specialties or sweets, and take an afternoon bus/train back to Dhaka.",
-            "bn": "সকালে রামসাগর দিঘি ও জাতীয় উদ্যান ভ্রমণ শেষে ঐতিহ্যবাহী মিষ্টান্ন বা পণ্য সংগ্রহ করে বিকালে ঢাকায় ফিরুন।"
+            "en": "Ramsagar Park & Maharaja Rajbari",
+            "bn": "রামসাগর ও দিনাজপুর রাজবাড়ি"
           }
         }
       ],
-      "updatedAt": "2026-12-26",
-      "searchAliases": ["dinajpur", "itinerary", "2 day plan", "dinajpur"]
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "dinajpur",
+        "itinerary",
+        "kantajew terracotta, nayabad mosque & ramsagar 2-day loop",
+        "কান্তজিউ মন্দির, নয়বাদ মসজিদ ও রামসাগর ২ দিনের ভ্রমণ"
+      ]
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest-dinajpur-1",
+      "districtSlug": "dinajpur",
+      "name": {
+        "en": "Hotel Rustam & Mrigaya Restaurant",
+        "bn": "হোটেল রুস্তম ও মৃগয়া রেস্তোরাঁ"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Hospital Mor / Station Rd",
+        "bn": "হাসপাতাল মোড়"
+      },
+      "address": {
+        "en": "Hospital–Station Main Road, Dinajpur Sadar",
+        "bn": "হাসপাতাল রোড, দিনাজপুর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Kataribhog Polao, Deshi Chicken & River Fish",
+          "bn": "কাটারিভোগ পোলাও ও দেশি মুরগি"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 220,
+        "max": 520
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "dinajpur",
+        "hotel rustam & mrigaya restaurant",
+        "হোটেল রুস্তম ও মৃগয়া রেস্তোরাঁ"
+      ]
+    },
+    {
+      "id": "rest-dinajpur-2",
+      "districtSlug": "dinajpur",
+      "name": {
+        "en": "Food Village / Grand Park Dine",
+        "bn": "ফুড ভিলেজ দিনাজপুর"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Lillimore",
+        "bn": "লিলির মোড়"
+      },
+      "address": {
+        "en": "Ganeshtala, Lillimore, Dinajpur",
+        "bn": "গণেশতলা, লিলির মোড়"
+      },
+      "signatureDishes": [
+        {
+          "en": "Kacchi, Mutton Bhuna & Thai Set",
+          "bn": "কাচ্চি ও মাটন ভুনা"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 280,
+        "max": 650
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["dinajpur", "food village / grand park dine", "ফুড ভিলেজ দিনাজপুর"]
+    },
+    {
+      "id": "rest-dinajpur-3",
+      "districtSlug": "dinajpur",
+      "name": {
+        "en": "Bangla / Paharika Parjatan Kitchen",
+        "bn": "পর্যটন মোটেল রেস্তোরাঁ"
+      },
+      "type": "restaurant",
+      "area": {
+        "en": "Pulhat / Medical Rd",
+        "bn": "মেডিকেল রোড"
+      },
+      "address": {
+        "en": "BPC Parjatan Motel Campus, Dinajpur",
+        "bn": "পর্যটন মোটেল, দিনাজপুর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Katari Rice Meal & Fish Curry",
+          "bn": "কাটারি চালের ভাত-মাছ"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 240,
+        "max": 520
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["dinajpur", "bangla / paharika parjatan kitchen", "পর্যটন মোটেল রেস্তোরাঁ"]
+    },
+    {
+      "id": "rest-dinajpur-4",
+      "districtSlug": "dinajpur",
+      "name": {
+        "en": "Sultani / Radha Madhab Sweets",
+        "bn": "রাধা মাধব ও সুলতানী মিষ্টান্ন"
+      },
+      "type": "sweet-shop",
+      "area": {
+        "en": "Bahadur Bazar",
+        "bn": "বাহাদুর বাজার"
+      },
+      "address": {
+        "en": "Bahadur Bazar Main Lane, Dinajpur",
+        "bn": "বাহাদুর বাজার, দিনাজপুর"
+      },
+      "signatureDishes": [
+        {
+          "en": "Malai Doi, Pera & Papad",
+          "bn": "মালাই দই ও পাপড়"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 90,
+        "max": 260
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["dinajpur", "sultani / radha madhab sweets", "রাধা মাধব ও সুলতানী মিষ্টান্ন"]
+    },
+    {
+      "id": "rest-dinajpur-5",
+      "districtSlug": "dinajpur",
+      "name": {
+        "en": "Kantanagar Ghat Riverside Eatery",
+        "bn": "কান্তনগর ঘাট রেস্তোরাঁ"
+      },
+      "type": "local-bazaar",
+      "area": {
+        "en": "Kantanagar",
+        "bn": "কান্তনগর"
+      },
+      "address": {
+        "en": "Kantajew Temple Approach, Kaharole",
+        "bn": "কান্তজিউ মন্দির গেট, কাহারোল"
+      },
+      "signatureDishes": [
+        {
+          "en": "Duck Curry, Katari Bhat & Egg",
+          "bn": "হাঁস ভুনা ও ভর্তা-ভাত"
+        }
+      ],
+      "pricePerPersonBdt": {
+        "min": 180,
+        "max": 380
+      },
+      "openingHours": {
+        "en": "08:00–22:30 daily",
+        "bn": "প্রতিদিন সকাল ৮:০০–রাত ১০:৩০"
+      },
+      "isSponsored": false,
+      "lastVerified": "2026-12-27",
+      "updatedAt": "2026-12-27",
+      "searchAliases": ["dinajpur", "kantanagar ghat riverside eatery", "কান্তনগর ঘাট রেস্তোরাঁ"]
+    }
+  ],
+  "heritages": [
+    {
+      "slug": "dinajpur-heritage-1",
+      "districtSlug": "dinajpur",
+      "name": {
+        "en": "Kantajew Temple & Nayabad Craftsmen Mosque",
+        "bn": "কান্তজিউ মন্দির ও নয়বাদ মসজিদ"
+      },
+      "heritageType": "architectural",
+      "summary": {
+        "en": "1752 terracotta Hindu temple paired with the 1793 mosque erected by its very craftsmen.",
+        "bn": "১৭৫২ সালের কান্তজিউ মন্দির ও এর কারিগরদেরই তৈরি ১৭৯৩ সালের নয়বাদ মসজিদ।"
+      },
+      "period": {
+        "en": "1704–1793 CE",
+        "bn": "১৭০৪–১৭৯৩ খ্রি."
+      },
+      "unescoFlag": false,
+      "updatedAt": "2026-12-27",
+      "searchAliases": [
+        "dinajpur",
+        "kantajew temple & nayabad craftsmen mosque",
+        "কান্তজিউ মন্দির ও নয়বাদ মসজিদ"
+      ]
     }
   ]
 }
