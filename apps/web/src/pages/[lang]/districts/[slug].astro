@@ -122,16 +122,21 @@ const jsonLd = buildDistrictJsonLd(bundle, lang, canonicalUrl);
   ogImage={district.heroMedia?.url}
 >
   <JsonLd data={jsonLd} />
-  {
-    district.tier === "flagship" || bundle.places.length > 0 ? (
-      <DistrictFlagshipView bundle={bundle} nearbyDistricts={nearbyDistricts} lang={lang} />
-    ) : (
-      <DistrictPreviewView
-        bundle={bundle}
-        nearbyFlagships={nearbyFlagships}
-        nearbyDistricts={remainingNearby}
-        lang={lang}
-      />
-    )
-  }
+  <div data-live-district-root data-district-slug={district.slug} data-lang={lang}>
+    {
+      district.tier === "flagship" || bundle.places.length > 0 ? (
+        <DistrictFlagshipView bundle={bundle} nearbyDistricts={nearbyDistricts} lang={lang} />
+      ) : (
+        <DistrictPreviewView
+          bundle={bundle}
+          nearbyFlagships={nearbyFlagships}
+          nearbyDistricts={remainingNearby}
+          lang={lang}
+        />
+      )
+    }
+  </div>
+  <script>
+    import "../../../scripts/live-placements.ts";
+  </script>
 </BaseLayout>

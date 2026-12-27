@@ -1,0 +1,15 @@
+---
+export interface Props {
+  slotKey?: string;
+}
+
+const { slotKey = "district" } = Astro.props;
+---
+
+<aside
+  data-ad-slot
+  data-ad-slot-key={slotKey}
+  aria-label="Sponsored advertisement"
+  class="hidden w-full overflow-hidden rounded-lg border border-border-subtle bg-surface-muted"
+>
+</aside>

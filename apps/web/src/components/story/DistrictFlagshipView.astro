@@ -6,6 +6,9 @@ import { localizedPath, pickText, toBanglaDigits } from "../../lib/i18n.js";
 import { filterActivePromotions } from "../../lib/promotions.js";
 import { formatFareRange, formatMonthsLabel } from "../../lib/routes.js";
 import PromoSlot from "../promo/PromoSlot.astro";
+import LiveAdSlot from "../promo/LiveAdSlot.astro";
+import LiveDistrictNotice from "../promo/LiveDistrictNotice.astro";
+import LivePromoSlot from "../promo/LivePromoSlot.astro";
 import LocalTransportCard from "../directory/LocalTransportCard.astro";
 import RestaurantsSection from "../directory/RestaurantsSection.astro";
 import ForeignEssentialsBox from "../route/ForeignEssentialsBox.astro";
@@ -343,6 +346,9 @@ const searchAliasText = Array.from(
   </nav>
 
   <div class="mx-auto flex w-full max-w-6xl flex-col gap-14 px-4 sm:gap-16 sm:px-6">
+    <LiveDistrictNotice />
+    <LivePromoSlot slot="hero-banner" districtSlug={district.slug} lang={lang} />
+
     <!-- 2. Live Weather / Season Slot -->
     <section
       aria-label={isBangla ? "মৌসুম ও আবহাওয়া" : "Season and live weather"}
@@ -610,6 +616,8 @@ const searchAliasText = Array.from(
             ))}
           </div>
 
+          <LivePromoSlot slot="food-slot" districtSlug={district.slug} lang={lang} />
+
           <RestaurantsSection
             restaurants={restaurants}
             districtName={districtName}
@@ -618,6 +626,9 @@ const searchAliasText = Array.from(
         </section>
       )
     }
+    {bundle.foods.length === 0 && (
+      <LivePromoSlot slot="food-slot" districtSlug={district.slug} lang={lang} />
+    )}
 
     <!-- 7. Culture -->
     {
@@ -701,6 +712,10 @@ const searchAliasText = Array.from(
           )}
 
           {bundle.products.length > 0 && (
+            <LivePromoSlot slot="shop-slot" districtSlug={district.slug} lang={lang} />
+          )}
+
+          {bundle.products.length > 0 && (
             <div class="grid gap-6 md:grid-cols-2">
               {bundle.products.map((product) => (
                 <div class="reveal flex">
@@ -743,6 +758,9 @@ const searchAliasText = Array.from(
         </section>
       )
     }
+    {bundle.products.length === 0 && (
+      <LivePromoSlot slot="shop-slot" districtSlug={district.slug} lang={lang} />
+    )}
 
     <!-- 9. Stay + PromoSlot -->
     {
@@ -753,6 +771,13 @@ const searchAliasText = Array.from(
             <h2 id="stay-heading" class="m-0 font-bold text-ink">{copy.stayHeading}</h2>
           </div>
 
+          <LivePromoSlot
+            slot="stay-slot"
+            districtSlug={district.slug}
+            lang={lang}
+            showApplyCta
+          />
+
           <PromoSlot
             promotions={promotions}
             placement="stay-slot"
@@ -760,6 +785,8 @@ const searchAliasText = Array.from(
             districtSlug={district.slug}
             now={renderNow}
           />
+
+          <div data-affiliate-slot class="hidden flex-col gap-3"></div>
 
           {bundle.stays.length > 0 && (
             <div class="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
@@ -814,6 +841,17 @@ const searchAliasText = Array.from(
         </section>
       )
     }
+    {bundle.stays.length === 0 && activeStayPromos.length === 0 && (
+      <>
+        <LivePromoSlot
+          slot="stay-slot"
+          districtSlug={district.slug}
+          lang={lang}
+          showApplyCta
+        />
+        <div data-affiliate-slot class="hidden flex-col gap-3"></div>
+      </>
+    )}
 
     <!-- 10. How to Get There -->
     <RouteSection
@@ -887,6 +925,8 @@ const searchAliasText = Array.from(
         </section>
       )
     }
+
+    <LiveAdSlot slotKey="district" />
 
     <!-- 12. Nearby -->
     {

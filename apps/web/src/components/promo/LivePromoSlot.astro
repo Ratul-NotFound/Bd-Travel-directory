@@ -1,0 +1,35 @@
+---
+import type { BoostSlot, SupportedLocale } from "@64places/config";
+
+export interface Props {
+  slot: BoostSlot;
+  districtSlug: string;
+  lang: SupportedLocale;
+  showApplyCta?: boolean;
+}
+
+const { slot, districtSlug, lang, showApplyCta = false } = Astro.props;
+const isBangla = lang === "bn";
+const applyHref = `/${lang}/partner/apply?district=${encodeURIComponent(districtSlug)}`;
+const applyLabel = isBangla
+  ? "এখানে আপনার হোটেল/রেস্তোরাঁ/দোকান আছে? শীর্ষে তালিকাভুক্ত করুন →"
+  : "Own a local hotel/restaurant/shop here? List on top →";
+---
+
+{
+  showApplyCta ? (
+    <div class="flex flex-col gap-2">
+      <div data-live-slot={slot} class="hidden flex-col gap-3" />
+      <p class="m-0 text-xs text-ink-secondary">
+        <a
+          href={applyHref}
+          class="inline-flex items-center font-medium text-river underline-offset-2 hover:underline"
+        >
+          {applyLabel}
+        </a>
+      </p>
+    </div>
+  ) : (
+    <div data-live-slot={slot} class="hidden flex-col gap-3" />
+  )
+}

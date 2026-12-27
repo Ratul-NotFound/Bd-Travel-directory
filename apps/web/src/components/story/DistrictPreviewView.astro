@@ -5,6 +5,9 @@ import { DIVISION_META } from "../../data/bangladesh-map-paths.js";
 import { localizedPath, pickText, toBanglaDigits } from "../../lib/i18n.js";
 import { formatFareRange, formatMonthsLabel } from "../../lib/routes.js";
 import ForeignEssentialsBox from "../route/ForeignEssentialsBox.astro";
+import LiveAdSlot from "../promo/LiveAdSlot.astro";
+import LiveDistrictNotice from "../promo/LiveDistrictNotice.astro";
+import LivePromoSlot from "../promo/LivePromoSlot.astro";
 import Badge from "../ui/Badge.astro";
 import Button from "../ui/Button.astro";
 import Card from "../ui/Card.astro";
@@ -187,6 +190,9 @@ const copy = isBangla
   </header>
 
   <div class="mx-auto flex w-full max-w-5xl flex-col gap-12 px-4 sm:px-6">
+    <LiveDistrictNotice />
+    <LivePromoSlot slot="hero-banner" districtSlug={district.slug} lang={lang} />
+
     <!-- 3 Signature Highlights -->
     <section aria-labelledby="preview-highlights-heading" class="flex flex-col gap-5">
       <div class="flex flex-col gap-2">
@@ -215,6 +221,9 @@ const copy = isBangla
         <ForeignEssentialsBox info={district.foreignVisitorInfo} lang={lang} />
       )
     }
+
+    <LivePromoSlot slot="food-slot" districtSlug={district.slug} lang={lang} />
+    <LivePromoSlot slot="shop-slot" districtSlug={district.slug} lang={lang} />
 
     <!-- Sample Food / Product Teaser -->
     {
@@ -280,6 +289,10 @@ const copy = isBangla
         </section>
       )
     }
+
+    <LivePromoSlot slot="stay-slot" districtSlug={district.slug} lang={lang} showApplyCta />
+    <div data-affiliate-slot class="hidden flex-col gap-3"></div>
+    <LiveAdSlot slotKey="district" />
 
     <!-- Suggest a Tip / Notify Me CTA -->
     <section
