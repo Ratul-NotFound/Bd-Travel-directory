@@ -71,3 +71,19 @@ Live coordination board owned by **Pod 1 (Program Manager / Orchestrator)** per 
 - [x] GitHub Actions CI workflow & `<= 150 KB` gzipped JS bundle budget check passing
 - [x] Editorial SOPs (`docs/content/*`) & Pod Task Board (`docs/plans/board.md`) published
 - [x] Phase 0 final hardening pass completed (schema hardening, accordion a11y, DisclosureBadge/styleguide fixes, SOP & CI sync)
+
+---
+
+## 5. Phase 2 — 64-Zilla Intelligent Directory Expansion (`Z-01..Z-64`)
+
+| Sprint      | Scope                               | Deliverable                                                                                                                           | Status | Commit / Evidence |
+| ----------- | ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- | ------ | ----------------- |
+| **Phase A** | Schema v2 + Auditor                 | Expanded District/Place/Food/Restaurant/Stay/Transport/Story/Heritage/Event contracts, Sanity parity, 0-100 `audit:completeness` gate | `DONE` | `51f41a6`         |
+| **Phase B** | Intelligence & UI v2                | `apps/web/src/lib/intelligence.ts`, `/[lang]/discover`, `/[lang]/plan`, directory index API, CSP hashes, UI v2 cards & filters        | `DONE` | `0c15c01`         |
+| **D1**      | Dhaka Division (`Z-01..Z-13`)       | 13/13 full zilla dossiers, places, foods, restaurants, stays, Dhaka routes, EN+BN copy (`100/100`)                                    | `DONE` | `80449af`         |
+| **D2**      | Chattogram Division (`Z-14..Z-24`)  | 11/11 full zilla dossiers (`100/100`)                                                                                                 | `DONE` | `3422fee`         |
+| **D3**      | Sylhet Division (`Z-25..Z-28`)      | 4/4 full zilla dossiers (`100/100`)                                                                                                   | `DONE` | `5f73f76`         |
+| **D4**      | Rajshahi Division (`Z-29..Z-36`)    | 8/8 full zilla dossiers (`100/100`)                                                                                                   | `DONE` | `1da8b82`         |
+| **D5 & D6** | Khulna & Barishal (`Z-37..Z-52`)    | 16/16 full zilla dossiers (`100/100`)                                                                                                 | `DONE` | `1b117df`         |
+| **D7 & D8** | Rangpur & Mymensingh (`Z-53..Z-64`) | 12/12 full zilla dossiers; **64/64 districts at 100/100 completeness**                                                                | `DONE` | `e30478d`         |
+| **Phase D** | CI & Release Gate                   | CI completeness gate (`--min-score=95`), weekly freshness check, license register sync, 10-gate verification                          | `DONE` | Current commit    |

@@ -37,6 +37,9 @@ jobs:
       - name: Validate seed data
         run: pnpm validate:seed
 
+      - name: Audit 64-zilla directory completeness & freshness
+        run: pnpm audit:completeness -- --min-score=95
+
       - name: Check stale routes (> 90 days)
         run: |
           pnpm exec tsx scripts/check-stale-routes.ts --max-days 90 > stale-routes-report.md

@@ -48,6 +48,9 @@ jobs:
       - name: Validate seed data
         run: pnpm validate:seed
 
+      - name: Audit 64-zilla directory completeness
+        run: pnpm audit:completeness -- --min-score=95
+
       - name: Build all workspaces and web app
         run: pnpm build
 
