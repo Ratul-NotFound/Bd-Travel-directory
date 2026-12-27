@@ -1111,6 +1111,19 @@ const copy = isBangla
     syncPricingPreview();
     syncPaymentUI();
 
+    const isSafeSslUrl = (rawUrl: string): boolean => {
+      try {
+        const parsed = new URL(rawUrl.trim());
+        const host = parsed.hostname.toLowerCase();
+        return (
+          parsed.protocol === "https:" &&
+          (host === "sslcommerz.com" || host.endsWith(".sslcommerz.com"))
+        );
+      } catch {
+        return false;
+      }
+    };
+
     const showError = (message: string) => {
       if (!feedbackBox || !feedbackTitle || !feedbackBody || !successBox) return;
       feedbackBox.hidden = false;
@@ -1240,6 +1253,10 @@ const copy = isBangla
 
         if (res.ok && data?.ok) {
           if (data.paymentRedirectUrl) {
+            if (!isSafeSslUrl(data.paymentRedirectUrl)) {
+              showError(root.dataset.errGeneric ?? "Untrusted payment gateway redirect URL.");
+              return;
+            }
             window.location.assign(data.paymentRedirectUrl);
             return;
           }

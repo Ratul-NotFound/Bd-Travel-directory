@@ -78,6 +78,22 @@ function resolveSslcommerzConfig(
 }
 
 /**
+ * Validates that a gateway checkout redirect URL uses HTTPS and belongs strictly to `sslcommerz.com`.
+ */
+export function isSafeSslcommerzRedirectUrl(rawUrl: string): boolean {
+  try {
+    const parsed = new URL(rawUrl.trim());
+    const hostname = parsed.hostname.toLowerCase();
+    return (
+      parsed.protocol === "https:" &&
+      (hostname === "sslcommerz.com" || hostname.endsWith(".sslcommerz.com"))
+    );
+  } catch {
+    return false;
+  }
+}
+
+/**
  * Returns true when both `SSLCOMMERZ_STORE_ID` and `SSLCOMMERZ_STORE_PASSWORD` are configured.
  */
 export function isSslcommerzConfigured(config?: SslcommerzConfig): boolean {
@@ -158,12 +174,16 @@ export async function initiateSslcommerzSession(
     const gatewayPageUrl =
       typeof json.GatewayPageURL === "string" ? json.GatewayPageURL.trim() : "";
 
-    if (!res.ok || status !== "SUCCESS" || !gatewayPageUrl.startsWith("https://")) {
+    if (!res.ok || status !== "SUCCESS" || !gatewayPageUrl) {
       const reason =
         typeof json.failedreason === "string" && json.failedreason.trim()
           ? json.failedreason.trim()
           : `Gateway session initialization failed (HTTP ${res.status})`;
       return { ok: false, error: reason, raw: json };
+    }
+
+    if (!isSafeSslcommerzRedirectUrl(gatewayPageUrl)) {
+      return { ok: false, error: "Gateway returned an untrusted redirect URL", raw: json };
     }
 
     const sessionKey =

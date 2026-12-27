@@ -1,4 +1,7 @@
 import { Buffer } from "node:buffer";
+import process from "node:process";
+
+const DEFAULT_FALLBACK_SITE_ORIGIN = "https://64places.bd";
 
 export const TRACKING_CODE_RE = /^64P-\d{4}-[A-Z0-9]{4,}$/;
 
@@ -80,17 +83,42 @@ export async function readBoundedTextBody(
   return { ok: true, text };
 }
 
+function parseAllowedOrigin(rawOrigin: string | undefined): string | null {
+  const trimmed = rawOrigin?.trim();
+  if (!trimmed) {
+    return null;
+  }
+  try {
+    const parsed = new URL(trimmed);
+    const host = parsed.hostname.toLowerCase();
+    const isLocalDev = host === "127.0.0.1" || host === "localhost" || host === "[::1]";
+    if (parsed.protocol === "https:" || (parsed.protocol === "http:" && isLocalDev)) {
+      return parsed.origin;
+    }
+    return null;
+  } catch {
+    return null;
+  }
+}
+
 /**
- * Resolves the canonical site origin for gateway callback URLs, honoring reverse-proxy headers.
+ * Resolves the canonical site origin for gateway callback URLs without trusting spoofable forwarding headers.
  */
 export function resolveRequestOrigin(request: Request, explicitOrigin?: string): string {
-  if (explicitOrigin?.trim()) {
-    return explicitOrigin.trim().replace(/\/+$/, "");
+  const fromExplicit = parseAllowedOrigin(explicitOrigin);
+  if (fromExplicit) {
+    return fromExplicit;
   }
-  const url = new URL(request.url);
-  const proto =
-    request.headers.get("x-forwarded-proto")?.split(",")[0]?.trim() ||
-    url.protocol.replace(":", "");
-  const host = request.headers.get("x-forwarded-host")?.split(",")[0]?.trim() || url.host;
-  return `${proto}://${host}`;
+
+  const fromEnv = parseAllowedOrigin(process.env.SITE_ORIGIN || process.env.PUBLIC_SITE_URL);
+  if (fromEnv) {
+    return fromEnv;
+  }
+
+  const fromRequest = parseAllowedOrigin(request.url);
+  if (fromRequest) {
+    return fromRequest;
+  }
+
+  return DEFAULT_FALLBACK_SITE_ORIGIN;
 }

@@ -8,8 +8,10 @@ import {
 } from "@64places/db";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { resetRateLimitStore } from "../../../../lib/rate-limit.js";
+import { resolveRequestOrigin } from "../../../../lib/partner-api.js";
 import {
   initiateSslcommerzSession,
+  isSafeSslcommerzRedirectUrl,
   validateSslcommerzTransaction,
 } from "../../../../lib/sslcommerz.js";
 import { handleSslcommerzWebhookPost } from "../webhooks/sslcommerz.js";
@@ -148,6 +150,70 @@ describe("lib/sslcommerz", () => {
       usdFetch as unknown as typeof fetch,
     );
     expect(invalidCurrency.valid).toBe(false);
+  });
+
+  it("rejects non-SSLCommerz GatewayPageURL domains via isSafeSslcommerzRedirectUrl", async () => {
+    expect(isSafeSslcommerzRedirectUrl("https://sandbox.sslcommerz.com/EasyCheckOut/abc")).toBe(
+      true,
+    );
+    expect(isSafeSslcommerzRedirectUrl("https://sslcommerz.com/pay")).toBe(true);
+    expect(isSafeSslcommerzRedirectUrl("https://evil.example/pay")).toBe(false);
+    expect(isSafeSslcommerzRedirectUrl("https://notsslcommerz.com/pay")).toBe(false);
+    expect(isSafeSslcommerzRedirectUrl("http://sandbox.sslcommerz.com/pay")).toBe(false);
+
+    const untrustedFetch = vi.fn(async () => {
+      return new Response(
+        JSON.stringify({
+          status: "SUCCESS",
+          GatewayPageURL: "https://evil.example/pay",
+          sessionkey: "SESSION_EVIL",
+        }),
+        { status: 200, headers: { "Content-Type": "application/json" } },
+      );
+    });
+
+    const result = await initiateSslcommerzSession(
+      {
+        tranId: "64P-2026-EVIL1",
+        amountBdt: 4500,
+        productName: "Tier A Flagship Stay Boost (30 Days)",
+        customerName: "Farhan Ahmed",
+        customerPhone: "+8801711000111",
+        successUrl: "https://64places.bd/en/partner/status?code=64P-2026-EVIL1",
+        failUrl: "https://64places.bd/en/partner/apply?payment=failed",
+        cancelUrl: "https://64places.bd/en/partner/apply?payment=cancelled",
+        ipnUrl: "https://64places.bd/api/v1/webhooks/sslcommerz",
+      },
+      {
+        storeId: "store123",
+        storePassword: "secret",
+        sandbox: true,
+        fetchImpl: untrustedFetch as unknown as typeof fetch,
+      },
+    );
+
+    expect(result.ok).toBe(false);
+  });
+});
+
+describe("lib/partner-api resolveRequestOrigin", () => {
+  it("ignores spoofed x-forwarded-host and x-forwarded-proto headers", () => {
+    const req = new Request("https://64places.bd/api/v1/partner/apply", {
+      method: "POST",
+      headers: {
+        "x-forwarded-host": "evil.example",
+        "x-forwarded-proto": "http",
+      },
+    });
+    expect(resolveRequestOrigin(req)).toBe("https://64places.bd");
+
+    const localReq = new Request("http://127.0.0.1:4321/api/v1/partner/apply", {
+      method: "POST",
+      headers: {
+        "x-forwarded-host": "evil.example",
+      },
+    });
+    expect(resolveRequestOrigin(localReq)).toBe("http://127.0.0.1:4321");
   });
 });
 
@@ -602,6 +668,72 @@ describe("POST /api/v1/webhooks/sslcommerz", () => {
         currency: "BDT",
       },
     });
+  });
+
+  it("syncs sandbox mode from monetization.payments.sslcommerzSandbox when validating IPN", async () => {
+    const fakeDb = {} as DbLike;
+    const requestedUrls: string[] = [];
+    const fetchSpy = vi.fn(async (input: string | URL | Request) => {
+      const url = typeof input === "string" ? input : input instanceof URL ? input.href : input.url;
+      requestedUrls.push(url);
+      return new Response(
+        JSON.stringify({
+          status: "VALID",
+          tran_id: "64P-2026-SBX100",
+          amount: "4500",
+          currency: "BDT",
+        }),
+        { status: 200, headers: { "Content-Type": "application/json" } },
+      );
+    });
+
+    const verifySpy = vi.fn(async () => ({
+      ok: true as const,
+      campaignId: SAMPLE_CAMPAIGN_UUID,
+      trackingCode: "64P-2026-SBX100",
+      status: "pending_review",
+    }));
+
+    const res = await handleSslcommerzWebhookPost(
+      new Request("https://64places.bd/api/v1/webhooks/sslcommerz", {
+        method: "POST",
+        headers: { "Content-Type": "application/x-www-form-urlencoded" },
+        body: new URLSearchParams({
+          val_id: "VAL-SBX-100",
+          tran_id: "64P-2026-SBX100",
+          amount: "4500",
+          currency: "BDT",
+          status: "VALID",
+        }).toString(),
+      }),
+      {
+        getDb: () => fakeDb,
+        getPublicMonetizationSettings: async () => ({
+          ...DEFAULT_MONETIZATION_PUBLIC_CONFIG,
+          payments: {
+            ...DEFAULT_MONETIZATION_PUBLIC_CONFIG.payments,
+            sslcommerzEnabled: true,
+            sslcommerzSandbox: true,
+          },
+          seasonalSpotlight: {
+            ...DEFAULT_MONETIZATION_PUBLIC_CONFIG.seasonalSpotlight,
+            featuredDistrictSlugs: [],
+          },
+        }),
+        sslcommerzConfig: {
+          storeId: "test-store",
+          storePassword: "test-password",
+        },
+        fetchImpl: fetchSpy as unknown as typeof fetch,
+        verifyGatewayPayment: verifySpy,
+      },
+    );
+
+    expect(res.status).toBe(200);
+    expect(requestedUrls[0]).toContain(
+      "https://sandbox.sslcommerz.com/validator/api/validationserverAPI.php",
+    );
+    expect(verifySpy).toHaveBeenCalledTimes(1);
   });
 });
 

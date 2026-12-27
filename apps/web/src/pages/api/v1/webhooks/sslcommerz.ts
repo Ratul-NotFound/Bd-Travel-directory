@@ -1,10 +1,11 @@
 import {
   getDb,
+  getPublicMonetizationSettings,
   verifyGatewayPayment,
   type DbLike,
   type VerifyGatewayPaymentResult,
 } from "@64places/db";
-import { SslcommerzIpnPayloadSchema } from "@64places/schema";
+import { SslcommerzIpnPayloadSchema, type MonetizationSettings } from "@64places/schema";
 import type { APIRoute } from "astro";
 import { TimeoutError, withTimeout } from "../../../../lib/db-timeout.js";
 import { partnerJsonResponse, readBoundedTextBody } from "../../../../lib/partner-api.js";
@@ -21,6 +22,7 @@ const WEBHOOK_DB_TIMEOUT_MS = 5000;
 
 export interface SslcommerzWebhookRouteDeps {
   getDb?: () => DbLike | null;
+  getPublicMonetizationSettings?: (db: DbLike) => Promise<MonetizationSettings>;
   validateTransaction?: (
     valId: string,
     config?: SslcommerzConfig,
@@ -131,8 +133,53 @@ export async function handleSslcommerzWebhookPost(
     );
   }
 
+  const resolveDb = deps.getDb ?? getDb;
+  let db: DbLike | null = null;
+  try {
+    db = resolveDb();
+  } catch {
+    db = null;
+  }
+
+  if (!db) {
+    return partnerJsonResponse(
+      { ok: false, code: "DB_UNAVAILABLE", message: "Database is not configured yet." },
+      503,
+    );
+  }
+
+  const timeoutMs = deps.timeoutMs ?? WEBHOOK_DB_TIMEOUT_MS;
+  const fetchMonetization = deps.getPublicMonetizationSettings ?? getPublicMonetizationSettings;
+  let monetization: MonetizationSettings | null = null;
+  if (
+    deps.getPublicMonetizationSettings ||
+    typeof (db as { select?: unknown }).select === "function"
+  ) {
+    try {
+      monetization = await withTimeout(fetchMonetization(db), timeoutMs);
+    } catch (err) {
+      if (err instanceof TimeoutError) {
+        return partnerJsonResponse(
+          { ok: false, code: "DB_TIMEOUT", message: "Unable to load gateway settings." },
+          503,
+        );
+      }
+      return partnerJsonResponse(
+        { ok: false, code: "SERVER_ERROR", message: "Unable to load gateway settings." },
+        503,
+      );
+    }
+  }
+
   const validateTx = deps.validateTransaction ?? validateSslcommerzTransaction;
-  const validation = await validateTx(ipn.val_id, deps.sslcommerzConfig, deps.fetchImpl);
+  const validation = await validateTx(
+    ipn.val_id,
+    {
+      ...deps.sslcommerzConfig,
+      sandbox: deps.sslcommerzConfig?.sandbox ?? monetization?.payments.sslcommerzSandbox,
+    },
+    deps.fetchImpl,
+  );
   if (!validation.valid || validation.amountBdt === null || validation.tranId === null) {
     return partnerJsonResponse(
       {
@@ -169,23 +216,7 @@ export async function handleSslcommerzWebhookPost(
     );
   }
 
-  const resolveDb = deps.getDb ?? getDb;
-  let db: DbLike | null = null;
-  try {
-    db = resolveDb();
-  } catch {
-    db = null;
-  }
-
-  if (!db) {
-    return partnerJsonResponse(
-      { ok: false, code: "DB_UNAVAILABLE", message: "Database is not configured yet." },
-      503,
-    );
-  }
-
   const verifyPayment = deps.verifyGatewayPayment ?? verifyGatewayPayment;
-  const timeoutMs = deps.timeoutMs ?? WEBHOOK_DB_TIMEOUT_MS;
 
   let verifyResult: VerifyGatewayPaymentResult;
   try {
