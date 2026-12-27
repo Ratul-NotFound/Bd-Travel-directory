@@ -69,6 +69,43 @@ export const districtSchema = defineType({
         }),
       ],
     }),
+    defineField({
+      name: "upazilas",
+      title: "Upazilas",
+      type: "array",
+      of: [defineArrayMember({ type: "localizedText" })],
+    }),
+    defineField({
+      name: "localTransportGuide",
+      title: "Intra-Zilla Local Transport Guide",
+      type: "localizedText",
+    }),
+    defineField({
+      name: "dailyBudgetBdt",
+      title: "Estimated Daily Budget (BDT)",
+      type: "object",
+      fields: [
+        defineField({ name: "budget", title: "Budget", type: "numericRange" }),
+        defineField({ name: "mid", title: "Mid-Range", type: "numericRange" }),
+        defineField({ name: "luxury", title: "Luxury", type: "numericRange" }),
+      ],
+    }),
+    defineField({
+      name: "emergencyContacts",
+      title: "Emergency Contacts",
+      type: "object",
+      fields: [
+        defineField({ name: "touristPolice", title: "Tourist Police", type: "string" }),
+        defineField({ name: "districtHospital", title: "District Hospital", type: "string" }),
+        defineField({ name: "fireService", title: "Fire Service", type: "string" }),
+      ],
+    }),
+    defineField({
+      name: "directoryTags",
+      title: "Directory Tags",
+      type: "array",
+      of: [defineArrayMember({ type: "string" })],
+    }),
     updatedAtField(true),
     searchAliasesField(),
   ],

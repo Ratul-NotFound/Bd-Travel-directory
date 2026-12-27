@@ -34,6 +34,31 @@ export const ForeignVisitorInfoSchema = z
     }
   });
 
+export const DirectoryTagSchema = z.enum([
+  "nature",
+  "heritage",
+  "beach",
+  "hill",
+  "haor",
+  "island",
+  "food",
+  "craft",
+  "day-trip",
+  "river-cruise",
+]);
+
+export const DailyBudgetSchema = z.object({
+  budget: NumericRangeSchema,
+  mid: NumericRangeSchema,
+  luxury: NumericRangeSchema,
+});
+
+export const EmergencyContactsSchema = z.object({
+  touristPolice: NonEmptyStringSchema,
+  districtHospital: NonEmptyStringSchema.optional(),
+  fireService: NonEmptyStringSchema.optional(),
+});
+
 export const DistrictSchema = z.object({
   slug: SlugSchema,
   name: LocalizedTextSchema,
@@ -49,6 +74,11 @@ export const DistrictSchema = z.object({
   climateSummary: LocalizedTextSchema.optional(),
   foreignVisitorInfo: ForeignVisitorInfoSchema.optional(),
   nearbyDistrictSlugs: z.array(SlugSchema).optional(),
+  upazilas: z.array(LocalizedTextSchema).optional(),
+  localTransportGuide: LocalizedTextSchema.optional(),
+  dailyBudgetBdt: DailyBudgetSchema.optional(),
+  emergencyContacts: EmergencyContactsSchema.optional(),
+  directoryTags: z.array(DirectoryTagSchema).optional(),
   updatedAt: IsoDateSchema,
   searchAliases: SearchAliasesSchema,
 });
@@ -72,6 +102,11 @@ export const RouteLegSchema = z.object({
   note: LocalizedTextSchema.optional(),
 });
 
+export const FareClassSchema = z.object({
+  className: LocalizedTextSchema,
+  fareBdt: NumericRangeSchema,
+});
+
 export const RouteSchema = z.object({
   id: NonEmptyStringSchema,
   districtSlug: SlugSchema,
@@ -81,6 +116,9 @@ export const RouteSchema = z.object({
   totalDistanceKm: z.number().finite().nonnegative(),
   totalDurationMin: NumericRangeSchema,
   totalFareBdt: NumericRangeSchema,
+  fareClasses: z.array(FareClassSchema).optional(),
+  departureWindow: LocalizedTextSchema.optional(),
+  localLastMile: LocalizedTextSchema.optional(),
   seasonalMonths: z.array(MonthSchema).optional(),
   tips: LocalizedTextSchema.optional(),
   bookingLinks: z.array(BookingLinkSchema).default([]),
@@ -107,13 +145,19 @@ export const PlaceSchema = z.object({
   name: LocalizedTextSchema,
   category: PlaceCategorySchema,
   coordinates: CoordinatesSchema,
+  upazila: LocalizedTextSchema.optional(),
+  address: LocalizedTextSchema.optional(),
+  howToReachFromSadar: LocalizedTextSchema.optional(),
+  recommendedDurationMin: NumericRangeSchema.optional(),
   story: LocalizedTextSchema,
   entryFeeBdt: NumericRangeSchema.optional(),
+  foreignEntryFeeBdt: NumericRangeSchema.optional(),
   openingHours: LocalizedTextSchema.optional(),
   bestMonths: z.array(MonthSchema).default([]),
   unescoFlag: z.boolean().default(false),
   safetyNote: LocalizedTextSchema.optional(),
   foreignVisitorInfo: ForeignVisitorInfoSchema.optional(),
+  tags: z.array(NonEmptyStringSchema).optional(),
   media: z.array(MediaAssetSchema).default([]),
   updatedAt: IsoDateSchema,
   searchAliases: SearchAliasesSchema,
@@ -221,6 +265,31 @@ export const EventSchema = z.object({
   searchAliases: SearchAliasesSchema,
 });
 
+export const RestaurantTypeSchema = z.enum([
+  "restaurant",
+  "sweet-shop",
+  "street-food",
+  "tea-cabin",
+  "local-bazaar",
+]);
+
+export const RestaurantSchema = z.object({
+  id: NonEmptyStringSchema,
+  districtSlug: SlugSchema,
+  name: LocalizedTextSchema,
+  type: RestaurantTypeSchema,
+  area: LocalizedTextSchema,
+  address: LocalizedTextSchema.optional(),
+  coordinates: CoordinatesSchema.optional(),
+  signatureDishes: z.array(LocalizedTextSchema).min(1),
+  pricePerPersonBdt: NumericRangeSchema,
+  openingHours: LocalizedTextSchema.optional(),
+  isSponsored: z.boolean().default(false),
+  lastVerified: IsoDateSchema,
+  updatedAt: IsoDateSchema.optional(),
+  searchAliases: SearchAliasesSchema,
+});
+
 export const StayTierSchema = z.enum(["budget", "mid", "luxury", "eco-resort"]);
 
 export const StaySchema = z.object({
@@ -229,6 +298,11 @@ export const StaySchema = z.object({
   name: LocalizedTextSchema,
   tier: StayTierSchema,
   area: LocalizedTextSchema,
+  address: LocalizedTextSchema.optional(),
+  coordinates: CoordinatesSchema.optional(),
+  amenities: z.array(NonEmptyStringSchema).optional(),
+  contactNote: LocalizedTextSchema.optional(),
+  distanceToCenterKm: z.number().finite().nonnegative().optional(),
   priceBandBdt: NumericRangeSchema,
   bookingUrl: HttpUrlSchema.optional(),
   isSponsored: z.boolean().default(false),
@@ -290,6 +364,7 @@ export const DistrictBundleSchema = z.object({
   products: z.array(ProductSchema).default([]),
   routes: z.array(RouteSchema).default([]),
   stays: z.array(StaySchema).default([]),
+  restaurants: z.array(RestaurantSchema).optional(),
   traditions: z.array(TraditionSchema).optional(),
   stories: z.array(StorySchema).optional(),
   heritages: z.array(HeritageSchema).optional(),
@@ -299,6 +374,10 @@ export const DistrictBundleSchema = z.object({
 });
 
 export type ForeignVisitorInfo = z.infer<typeof ForeignVisitorInfoSchema>;
+export type DirectoryTag = z.infer<typeof DirectoryTagSchema>;
+export type DailyBudget = z.infer<typeof DailyBudgetSchema>;
+export type EmergencyContacts = z.infer<typeof EmergencyContactsSchema>;
+export type FareClass = z.infer<typeof FareClassSchema>;
 export type District = z.infer<typeof DistrictSchema>;
 export type TransportMode = z.infer<typeof TransportModeSchema>;
 export type RouteSummaryMode = z.infer<typeof RouteSummaryModeSchema>;
@@ -309,6 +388,8 @@ export type PlaceCategory = z.infer<typeof PlaceCategorySchema>;
 export type Place = z.infer<typeof PlaceSchema>;
 export type Eatery = z.infer<typeof EaterySchema>;
 export type Food = z.infer<typeof FoodSchema>;
+export type RestaurantType = z.infer<typeof RestaurantTypeSchema>;
+export type Restaurant = z.infer<typeof RestaurantSchema>;
 export type Product = z.infer<typeof ProductSchema>;
 export type Tradition = z.infer<typeof TraditionSchema>;
 export type Story = z.infer<typeof StorySchema>;

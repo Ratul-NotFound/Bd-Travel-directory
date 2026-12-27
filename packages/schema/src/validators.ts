@@ -67,6 +67,7 @@ export function validatePublishableDistrict(
     { label: "product", items: data.products },
     { label: "route", items: data.routes },
     { label: "stay", items: data.stays },
+    { label: "restaurant", items: data.restaurants ?? [] },
     { label: "tradition", items: data.traditions ?? [] },
     { label: "story", items: data.stories ?? [] },
     { label: "heritage", items: data.heritages ?? [] },

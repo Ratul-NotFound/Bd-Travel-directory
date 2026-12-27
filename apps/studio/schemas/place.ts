@@ -29,6 +29,18 @@ export const placeSchema = defineType({
       type: "coordinates",
       validation: (rule) => rule.required(),
     }),
+    defineField({ name: "upazila", title: "Upazila", type: "localizedText" }),
+    defineField({ name: "address", title: "Address", type: "localizedText" }),
+    defineField({
+      name: "howToReachFromSadar",
+      title: "How to Reach From Sadar",
+      type: "localizedText",
+    }),
+    defineField({
+      name: "recommendedDurationMin",
+      title: "Recommended Duration (min)",
+      type: "numericRange",
+    }),
     defineField({
       name: "story",
       title: "Story",
@@ -36,6 +48,11 @@ export const placeSchema = defineType({
       validation: (rule) => rule.required(),
     }),
     defineField({ name: "entryFeeBdt", title: "Entry Fee (BDT)", type: "numericRange" }),
+    defineField({
+      name: "foreignEntryFeeBdt",
+      title: "Foreign Visitor Entry Fee (BDT)",
+      type: "numericRange",
+    }),
     defineField({ name: "openingHours", title: "Opening Hours", type: "localizedText" }),
     monthArrayField("bestMonths", "Best Months"),
     defineField({ name: "unescoFlag", title: "UNESCO Site", type: "boolean", initialValue: false }),

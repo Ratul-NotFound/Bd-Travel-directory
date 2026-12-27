@@ -8,6 +8,7 @@ import { partnerSchema } from "./partner.js";
 import { placeSchema } from "./place.js";
 import { productSchema } from "./product.js";
 import { promotionSchema } from "./promotion.js";
+import { restaurantSchema } from "./restaurant.js";
 import { routeSchema } from "./route.js";
 import { staySchema } from "./stay.js";
 import { storySchema } from "./story.js";
@@ -24,6 +25,7 @@ export const schemaTypes = [
   productSchema,
   routeSchema,
   staySchema,
+  restaurantSchema,
   heritageSchema,
   itinerarySchema,
   traditionSchema,

@@ -32,6 +32,15 @@ export const staySchema = defineType({
       type: "localizedText",
       validation: (rule) => rule.required(),
     }),
+    defineField({ name: "address", title: "Address", type: "localizedText" }),
+    defineField({ name: "coordinates", title: "Coordinates", type: "coordinates" }),
+    defineField({ name: "contactNote", title: "Contact Note", type: "localizedText" }),
+    defineField({
+      name: "distanceToCenterKm",
+      title: "Distance to Center (km)",
+      type: "number",
+      validation: (rule) => rule.min(0),
+    }),
     defineField({
       name: "priceBandBdt",
       title: "Price Band (BDT)",

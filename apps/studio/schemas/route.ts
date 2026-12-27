@@ -46,6 +46,22 @@ export const routeSchema = defineType({
       type: "numericRange",
       validation: (rule) => rule.required(),
     }),
+    defineField({
+      name: "fareClasses",
+      title: "Class-Wise Fares",
+      type: "array",
+      of: [
+        defineArrayMember({
+          type: "object",
+          fields: [
+            defineField({ name: "className", title: "Class Name", type: "localizedText" }),
+            defineField({ name: "fareBdt", title: "Fare (BDT)", type: "numericRange" }),
+          ],
+        }),
+      ],
+    }),
+    defineField({ name: "departureWindow", title: "Departure Window", type: "localizedText" }),
+    defineField({ name: "localLastMile", title: "Local Last Mile", type: "localizedText" }),
     monthArrayField("seasonalMonths", "Seasonal Months"),
     defineField({ name: "tips", title: "Tips", type: "localizedText" }),
     defineField({

@@ -13,6 +13,7 @@ import {
   PlaceSchema,
   ProductSchema,
   PromotionSchema,
+  RestaurantSchema,
   RouteSchema,
   StaySchema,
   isRouteStale,
@@ -633,5 +634,84 @@ describe("@64places/schema validators", () => {
     expect(
       result.errors.some((err) => err.includes("promo-wrong-district") && err.includes("sylhet")),
     ).toBe(true);
+  });
+
+  it("validates v2 directory schemas: RestaurantSchema, FareClasses, localTransportGuide, and dailyBudgetBdt", () => {
+    const validRestaurant = {
+      id: "rest-sylhet-panshi",
+      districtSlug: "sylhet",
+      name: { en: "Panshi Restaurant", bn: "পানসী রেস্টুরেন্ট" },
+      type: "restaurant" as const,
+      area: { en: "Zindabazar, Sylhet", bn: "জিন্দাবাজার, সিলেট" },
+      address: { en: "Jallarpar Road, Zindabazar", bn: "জল্লারপাড় রোড, জিন্দাবাজার" },
+      coordinates: { lat: 24.8949, lng: 91.8687 },
+      signatureDishes: [
+        { en: "Satkora Beef Bhuna", bn: "সাতকরা গরুর ভুনা" },
+        { en: "Haor Fish & Bhorta Platter", bn: "হাওরের মাছ ও ভর্তা" },
+      ],
+      pricePerPersonBdt: { min: 220, max: 480 },
+      openingHours: { en: "08:00–23:30 daily", bn: "প্রতিদিন সকাল ৮:০০–রাত ১১:৩০" },
+      isSponsored: false,
+      lastVerified: "2026-12-27",
+      updatedAt: "2026-12-27",
+      searchAliases: ["panshi", "zindabazar", "পানসী"],
+    };
+
+    expect(RestaurantSchema.parse(validRestaurant).id).toBe("rest-sylhet-panshi");
+    expect(() =>
+      RestaurantSchema.parse({
+        ...validRestaurant,
+        pricePerPersonBdt: { min: 500, max: 100 },
+      }),
+    ).toThrow();
+
+    const fullV2Bundle = makeValidFlagshipBundle({
+      district: {
+        ...makeValidFlagshipBundle().district,
+        upazilas: [{ en: "Sylhet Sadar", bn: "সিলেট সদর" }],
+        localTransportGuide: {
+          en: "CNG auto-rickshaws from Amberkhana to Ratargul cost BDT 350–500 one way.",
+          bn: "আম্বরখানা থেকে রাতারগুল সিএনজিতে একমুখী ভাড়া ৩৫০–৫০০ টাকা।",
+        },
+        dailyBudgetBdt: {
+          budget: { min: 1400, max: 2200 },
+          mid: { min: 3200, max: 5500 },
+          luxury: { min: 9000, max: 22000 },
+        },
+        emergencyContacts: {
+          touristPolice: "+8801320160000",
+          districtHospital: "+880821713667",
+          fireService: "16163",
+        },
+        directoryTags: ["nature", "haor", "food", "craft"],
+      },
+      routes: [
+        makeValidRoute({
+          fareClasses: [
+            { className: { en: "Shovon Chair", bn: "শোভন চেয়ার" }, fareBdt: { min: 320, max: 375 } },
+            { className: { en: "Snigdha (AC)", bn: "স্নিগ্ধা (এসি)" }, fareBdt: { min: 610, max: 730 } },
+          ],
+          departureWindow: { en: "06:30, 11:15, 15:20, 21:50", bn: "সকাল ৬:৩০, ১১:১৫, বিকাল ৩:২০, রাত ৯:৫০" },
+          localLastMile: {
+            en: "Take shared CNG from Sylhet Railway Station to Bandarbazar (BDT 20–30).",
+            bn: "সিলেট রেলস্টেশন থেকে বন্দরবাজার সিএনজি ভাড়া ২০–৩০ টাকা।",
+          },
+        }) as DistrictBundle["routes"][number],
+      ],
+      restaurants: [validRestaurant],
+    });
+
+    const parsed = parseDistrictBundle(fullV2Bundle);
+    expect(parsed.restaurants).toHaveLength(1);
+    expect(parsed.routes[0]?.fareClasses).toHaveLength(2);
+    expect(validatePublishableDistrict(parsed, new Date("2026-12-27T00:00:00Z")).valid).toBe(true);
+
+    const badRestaurantSlug = parseDistrictBundle({
+      ...fullV2Bundle,
+      restaurants: [{ ...validRestaurant, districtSlug: "dhaka" }],
+    });
+    expect(
+      validatePublishableDistrict(badRestaurantSlug, new Date("2026-12-27T00:00:00Z")).valid,
+    ).toBe(false);
   });
 });
