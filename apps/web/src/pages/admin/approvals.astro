@@ -1,0 +1,689 @@
+---
+import {
+  getDb,
+  hasAdminRole,
+  isDbConfigured,
+  listPendingApprovals,
+  type DbLike,
+  type PendingApprovalItem,
+} from "@64places/db";
+import { SafeHttpsUrlSchema } from "@64places/schema";
+import AdminLayout from "../../components/admin/AdminLayout.astro";
+import Badge from "../../components/ui/Badge.astro";
+import Card from "../../components/ui/Card.astro";
+import { getContentSource } from "../../lib/content/index.js";
+import { withTimeout } from "../../lib/db-timeout.js";
+
+export const prerender = false;
+
+Astro.response.headers.set("X-Robots-Tag", "noindex, nofollow, noarchive");
+Astro.response.headers.set("Cache-Control", "no-store");
+
+const adminUser = Astro.locals.adminUser ?? null;
+const canApprove = adminUser ? hasAdminRole(adminUser.role, ["super_admin", "finance"]) : false;
+
+const dbConfigured = isDbConfigured();
+let db: DbLike | null = null;
+try {
+  db = getDb();
+} catch {
+  db = null;
+}
+
+let dbNotice: { title: string; body: string } | null = null;
+let pendingItems: PendingApprovalItem[] = [];
+
+if (!dbConfigured || !db) {
+  dbNotice = {
+    title: "Database connection is not configured",
+    body: "Set DATABASE_URL to your Neon PostgreSQL instance and run pnpm db:migrate + pnpm db:seed to review incoming bKash/Nagad approvals.",
+  };
+} else {
+  try {
+    pendingItems = await withTimeout(listPendingApprovals(db), 4000);
+  } catch {
+    dbNotice = {
+      title: "Unable to load payment approval queue",
+      body: "The Neon PostgreSQL query timed out or returned an error. Please refresh to retry.",
+    };
+  }
+}
+
+const districtNameBySlug = new Map<string, string>();
+try {
+  const districts = await getContentSource().listDistricts();
+  for (const district of districts) {
+    districtNameBySlug.set(district.slug, district.name.en);
+  }
+} catch {
+  // Fallback to slug formatting when local content index is unavailable.
+}
+
+function formatDistrictName(slug: string): string {
+  const found = districtNameBySlug.get(slug);
+  if (found) {
+    return found;
+  }
+  return slug
+    .split("-")
+    .map((part) => (part ? part[0]!.toUpperCase() + part.slice(1) : ""))
+    .join(" ");
+}
+
+function formatProvider(provider: string): string {
+  switch (provider) {
+    case "manual_bkash":
+      return "bKash";
+    case "manual_nagad":
+      return "Nagad";
+    case "sslcommerz":
+      return "SSLCommerz";
+    case "stripe":
+      return "Stripe";
+    case "complimentary":
+      return "Complimentary";
+    default:
+      return provider;
+  }
+}
+
+function formatSlotLabel(slot: string): string {
+  switch (slot) {
+    case "stay-slot":
+      return "Stay Boost";
+    case "food-slot":
+      return "Food Boost";
+    case "shop-slot":
+      return "Shop Boost";
+    case "hero-banner":
+      return "Hero Banner";
+    default:
+      return slot;
+  }
+}
+
+function formatBdt(amount: number): string {
+  return `৳${new Intl.NumberFormat("en-US").format(amount)}`;
+}
+
+function formatDateDhaka(date: Date): string {
+  return date.toLocaleString("en-US", {
+    timeZone: "Asia/Dhaka",
+    month: "short",
+    day: "numeric",
+    year: "numeric",
+    hour: "2-digit",
+    minute: "2-digit",
+  });
+}
+
+function safeHref(url: string | null): string | null {
+  if (!url) {
+    return null;
+  }
+  const parsed = SafeHttpsUrlSchema.safeParse(url);
+  return parsed.success ? parsed.data : null;
+}
+---
+
+<AdminLayout title="Payment Approvals" activeSection="approvals">
+  <div class="space-y-6">
+    <!-- Header -->
+    <div
+      class="flex flex-col gap-3 border-b border-border-subtle pb-5 sm:flex-row sm:items-end sm:justify-between"
+    >
+      <div>
+        <p class="text-xs font-bold uppercase tracking-wider text-river">
+          1-Click TrxID Verification
+        </p>
+        <h1 class="mt-1 font-display text-2xl font-bold tracking-tight text-ink sm:text-3xl">
+          Payment &amp; Boost Approvals
+        </h1>
+        <p class="mt-1 text-sm text-ink-secondary">
+          Verify bKash / Nagad Transaction IDs and publish partner placements atomically with live
+          slot-capacity protection.
+        </p>
+      </div>
+      <div class="flex flex-wrap items-center gap-2.5">
+        <span
+          data-pending-count-pill
+          class="inline-flex items-center gap-1.5 rounded-full border border-border-subtle bg-brass-soft px-3 py-1.5 text-xs font-bold text-brass"
+        >
+          <span data-pending-count>{pendingItems.length}</span>
+          <span>pending</span>
+        </span>
+        <a
+          href="/admin/campaigns"
+          class="inline-flex min-h-[44px] items-center rounded-md border border-border-strong bg-card px-4 py-2 text-sm font-semibold text-ink no-underline hover:bg-surface-muted"
+        >
+          All Campaigns →
+        </a>
+      </div>
+    </div>
+
+    {
+      !canApprove && (
+        <div
+          role="status"
+          class="rounded-lg border border-brass bg-brass-soft p-4 text-sm text-ink"
+        >
+          <p class="font-semibold text-brass">Read-only queue for Moderator role</p>
+          <p class="mt-1 text-xs leading-relaxed text-ink-secondary">
+            Only <strong>Super Admin</strong> and <strong>Finance</strong> operators can verify
+            payments, approve boosts, or reject TrxID submissions.
+          </p>
+        </div>
+      )
+    }
+
+    {
+      dbNotice && (
+        <div
+          role="status"
+          class="rounded-lg border border-brass bg-brass-soft p-4 text-sm text-ink"
+        >
+          <p class="font-semibold text-brass">{dbNotice.title}</p>
+          <p class="mt-1 text-xs leading-relaxed text-ink-secondary">{dbNotice.body}</p>
+        </div>
+      )
+    }
+
+    <!-- Live action feedback banner -->
+    <div
+      data-approval-feedback
+      hidden
+      role="status"
+      aria-live="polite"
+      class="rounded-lg border px-4 py-3 text-sm font-medium"
+    >
+    </div>
+
+    <!-- Empty Queue State -->
+    <div
+      data-empty-queue
+      hidden={pendingItems.length > 0}
+      class="rounded-lg border border-border-subtle bg-card p-8 text-center shadow-card"
+    >
+      <p class="font-display text-lg font-bold text-ink">Approval queue is clear</p>
+      <p class="mt-1 text-sm text-ink-secondary">
+        All pending bKash/Nagad boost applications have been reviewed.
+      </p>
+      <a
+        href="/admin/campaigns"
+        class="mt-4 inline-flex min-h-[44px] items-center rounded-md bg-river px-4 py-2 text-sm font-semibold text-on-accent no-underline hover:bg-river-hover"
+      >
+        Manage Live Campaigns
+      </a>
+    </div>
+
+    <!-- Pending Approvals Queue -->
+    <div data-approvals-list class="space-y-5">
+      {
+        pendingItems.map((item) => {
+          const mapsHref = safeHref(item.partner.mapsUrl);
+          const websiteHref = safeHref(item.partner.websiteUrl);
+          const imageHref = safeHref(item.partner.imageUrl);
+          const isSlotFull = !item.slotUsage.available;
+          return (
+            <Card padding="md" class="border-border-subtle" data-approval-card={item.campaign.id}>
+              <div class="flex flex-col gap-5" data-card-root={item.campaign.id}>
+                <!-- Top Payment + Slot Occupancy Strip -->
+                <div class="flex flex-col gap-3 border-b border-border-subtle pb-4 lg:flex-row lg:items-center lg:justify-between">
+                  <div class="flex flex-wrap items-center gap-2">
+                    <Badge variant="river" size="md">
+                      {formatDistrictName(item.campaign.districtSlug)}
+                    </Badge>
+                    <Badge variant="neutral" size="md">
+                      {formatSlotLabel(item.campaign.slot)} · {item.package.durationDays}d
+                    </Badge>
+                    <Badge variant={isSlotFull ? "terracotta" : "paddy"} size="md">
+                      Slot {item.slotUsage.usedSlots}/{item.slotUsage.maxSlots}{" "}
+                      {isSlotFull ? "Full" : "Open"}
+                    </Badge>
+                  </div>
+                  <div class="flex flex-wrap items-center gap-3 text-xs text-ink-muted">
+                    <span class="font-mono font-semibold text-ink">
+                      {item.campaign.trackingCode}
+                    </span>
+                    <span>Submitted {formatDateDhaka(item.campaign.createdAt)}</span>
+                  </div>
+                </div>
+
+                <!-- Payment Telemetry Grid -->
+                <div class="grid gap-3 rounded-md border border-border-subtle bg-surface-muted p-4 sm:grid-cols-2 lg:grid-cols-4">
+                  <div>
+                    <p class="text-[11px] font-bold uppercase tracking-wider text-ink-muted">
+                      Payment Method
+                    </p>
+                    <p class="mt-1 text-sm font-bold text-ink">
+                      {item.payment ? formatProvider(item.payment.provider) : "Pending"}
+                    </p>
+                  </div>
+                  <div>
+                    <p class="text-[11px] font-bold uppercase tracking-wider text-ink-muted">
+                      Exact BDT Amount
+                    </p>
+                    <p class="mt-1 font-display text-lg font-bold text-river">
+                      {formatBdt(item.payment?.amountBdt ?? item.package.priceBdt)}
+                    </p>
+                  </div>
+                  <div>
+                    <p class="text-[11px] font-bold uppercase tracking-wider text-ink-muted">
+                      Transaction ID (TrxID)
+                    </p>
+                    <p class="mt-1 font-mono text-sm font-bold text-ink">
+                      {item.payment?.trxId ?? "—"}
+                    </p>
+                  </div>
+                  <div>
+                    <p class="text-[11px] font-bold uppercase tracking-wider text-ink-muted">
+                      Sender Number
+                    </p>
+                    <p class="mt-1 font-mono text-sm font-semibold text-ink">
+                      {item.payment?.senderNumber ?? "—"}
+                    </p>
+                  </div>
+                </div>
+
+                {isSlotFull && (
+                  <div
+                    role="alert"
+                    class="rounded-md border border-terracotta bg-terracotta-soft px-4 py-3 text-xs font-medium text-terracotta"
+                  >
+                    <strong>Slot capacity reached ({item.slotUsage.usedSlots}/{item.slotUsage.maxSlots}):</strong>{" "}
+                    Approving this boost now will return 409 SLOT_FULL until an active campaign in{" "}
+                    {formatDistrictName(item.campaign.districtSlug)} ({formatSlotLabel(item.campaign.slot)}) expires or is paused.
+                  </div>
+                )}
+
+                <!-- Bilingual Partner Card Preview -->
+                <div class="grid gap-4 lg:grid-cols-12">
+                  <div class="space-y-3 rounded-md border border-border-subtle bg-app p-4 lg:col-span-7">
+                    <div class="flex items-center justify-between gap-2">
+                      <span class="text-xs font-bold uppercase tracking-wider text-ink-muted">
+                        Bilingual Listing Preview
+                      </span>
+                      <Badge variant="brass">Featured Partner</Badge>
+                    </div>
+                    <div class="grid gap-4 sm:grid-cols-2">
+                      <div>
+                        <p class="text-[11px] font-bold uppercase tracking-wide text-river">
+                          English
+                        </p>
+                        <p class="mt-1 font-display text-base font-bold text-ink">
+                          {item.partner.nameEn}
+                        </p>
+                        <p class="mt-1 text-xs text-ink-secondary">{item.partner.taglineEn}</p>
+                        <p class="mt-2 text-xs text-ink-muted">{item.partner.addressEn}</p>
+                      </div>
+                      <div>
+                        <p class="text-[11px] font-bold uppercase tracking-wide text-river">
+                          বাংলা (Bangla)
+                        </p>
+                        <p class="mt-1 font-bangla text-base font-bold text-ink">
+                          {item.partner.nameBn}
+                        </p>
+                        <p class="mt-1 font-bangla text-xs text-ink-secondary">
+                          {item.partner.taglineBn}
+                        </p>
+                        <p class="mt-2 font-bangla text-xs text-ink-muted">
+                          {item.partner.addressBn}
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="space-y-2 rounded-md border border-border-subtle bg-app p-4 text-xs lg:col-span-5">
+                    <p class="font-bold uppercase tracking-wider text-ink-muted">
+                      Merchant &amp; Contact Details
+                    </p>
+                    <p class="text-ink">
+                      <span class="font-semibold">Category:</span> {item.partner.category} ·{" "}
+                      <span class="font-semibold">Price:</span> {item.partner.priceRangeBdt}
+                    </p>
+                    <p class="text-ink">
+                      <span class="font-semibold">Public Phone:</span> {item.partner.phone}
+                    </p>
+                    {item.partner.whatsapp && (
+                      <p class="text-ink">
+                        <span class="font-semibold">WhatsApp:</span> {item.partner.whatsapp}
+                      </p>
+                    )}
+                    <p class="text-ink">
+                      <span class="font-semibold">Owner:</span> {item.partner.ownerName} (
+                      {item.partner.ownerPhone}
+                      {item.partner.ownerEmail ? ` · ${item.partner.ownerEmail}` : ""})
+                    </p>
+                    <div class="flex flex-wrap gap-2 pt-1">
+                      {websiteHref && (
+                        <a
+                          href={websiteHref}
+                          target="_blank"
+                          rel="noopener noreferrer nofollow"
+                          class="rounded border border-border-strong bg-card px-2.5 py-1 font-semibold text-river no-underline hover:bg-surface-muted"
+                        >
+                          Website ↗
+                        </a>
+                      )}
+                      {mapsHref && (
+                        <a
+                          href={mapsHref}
+                          target="_blank"
+                          rel="noopener noreferrer nofollow"
+                          class="rounded border border-border-strong bg-card px-2.5 py-1 font-semibold text-river no-underline hover:bg-surface-muted"
+                        >
+                          Google Maps ↗
+                        </a>
+                      )}
+                      {imageHref && (
+                        <a
+                          href={imageHref}
+                          target="_blank"
+                          rel="noopener noreferrer nofollow"
+                          class="rounded border border-border-strong bg-card px-2.5 py-1 font-semibold text-river no-underline hover:bg-surface-muted"
+                        >
+                          Photo ↗
+                        </a>
+                      )}
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Action Bar -->
+                {canApprove && (
+                  <div class="space-y-3 border-t border-border-subtle pt-4">
+                    <div class="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+                      <label class="flex flex-1 items-center gap-2 text-xs text-ink-secondary">
+                        <span class="sr-only">Optional verification note</span>
+                        <input
+                          type="text"
+                          maxlength="300"
+                          data-notes-input={item.campaign.id}
+                          placeholder="Optional verification note (e.g. Verified in bKash app)..."
+                          class="min-h-[44px] w-full rounded-md border border-border-strong bg-app px-3 py-2 text-sm text-ink placeholder:text-ink-muted focus:border-river focus:outline-none"
+                        />
+                      </label>
+                      <div class="flex flex-wrap items-center gap-2.5">
+                        <button
+                          type="button"
+                          data-approve-btn
+                          data-campaign-id={item.campaign.id}
+                          data-tracking-code={item.campaign.trackingCode}
+                          class="inline-flex min-h-[44px] items-center justify-center rounded-md bg-river px-5 py-2 text-sm font-semibold text-on-accent transition-colors hover:bg-river-hover disabled:cursor-not-allowed disabled:opacity-55"
+                        >
+                          Approve &amp; Publish
+                        </button>
+                        <button
+                          type="button"
+                          data-reject-open-btn
+                          data-campaign-id={item.campaign.id}
+                          aria-expanded="false"
+                          class="inline-flex min-h-[44px] items-center justify-center rounded-md border border-terracotta bg-terracotta-soft px-4 py-2 text-sm font-semibold text-terracotta transition-colors hover:bg-card"
+                        >
+                          Reject
+                        </button>
+                      </div>
+                    </div>
+
+                    <!-- Inline Rejection Reason Panel -->
+                    <form
+                      data-reject-form={item.campaign.id}
+                      hidden
+                      class="rounded-md border border-terracotta bg-terracotta-soft p-4 space-y-3"
+                    >
+                      <div class="flex items-center justify-between gap-2">
+                        <label
+                          for={`reject-reason-${item.campaign.id}`}
+                          class="text-xs font-bold uppercase tracking-wider text-terracotta"
+                        >
+                          Rejection Reason (required, shown on status tracker)
+                        </label>
+                      </div>
+                      <textarea
+                        id={`reject-reason-${item.campaign.id}`}
+                        name="reason"
+                        rows="2"
+                        required
+                        maxlength="500"
+                        placeholder="e.g., TrxID not found in bKash statement, or incorrect BDT amount sent."
+                        class="w-full rounded-md border border-border-strong bg-card px-3 py-2 text-sm text-ink placeholder:text-ink-muted focus:border-terracotta focus:outline-none"
+                      />
+                      <div class="flex flex-wrap items-center justify-end gap-2">
+                        <button
+                          type="button"
+                          data-reject-cancel-btn
+                          data-campaign-id={item.campaign.id}
+                          class="min-h-[44px] rounded-md border border-border-strong bg-card px-4 py-2 text-xs font-semibold text-ink hover:bg-surface-muted"
+                        >
+                          Cancel
+                        </button>
+                        <button
+                          type="submit"
+                          data-reject-confirm-btn
+                          data-campaign-id={item.campaign.id}
+                          class="min-h-[44px] rounded-md bg-terracotta px-4 py-2 text-xs font-semibold text-on-accent hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-55"
+                        >
+                          Confirm Reject
+                        </button>
+                      </div>
+                    </form>
+                  </div>
+                )}
+              </div>
+            </Card>
+          );
+        })
+      }
+    </div>
+  </div>
+
+  <script>
+    const csrfToken =
+      document.querySelector('meta[name="csrf-token"]')?.getAttribute("content") ?? "";
+    const feedbackBox = document.querySelector<HTMLElement>("[data-approval-feedback]");
+    const countSpan = document.querySelector<HTMLElement>("[data-pending-count]");
+    const emptyQueueBox = document.querySelector<HTMLElement>("[data-empty-queue]");
+
+    function showFeedback(message: string, tone: "success" | "error"): void {
+      if (!feedbackBox) {
+        return;
+      }
+      feedbackBox.textContent = message;
+      feedbackBox.hidden = false;
+      feedbackBox.classList.remove(
+        "border-paddy",
+        "bg-paddy-soft",
+        "text-paddy",
+        "border-terracotta",
+        "bg-terracotta-soft",
+        "text-terracotta",
+      );
+      if (tone === "success") {
+        feedbackBox.classList.add("border-paddy", "bg-paddy-soft", "text-paddy");
+      } else {
+        feedbackBox.classList.add("border-terracotta", "bg-terracotta-soft", "text-terracotta");
+      }
+      feedbackBox.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    }
+
+    function removeCardAndUpdateCount(campaignId: string): void {
+      const cardRoot = document.querySelector<HTMLElement>(`[data-card-root="${campaignId}"]`);
+      const cardArticle = cardRoot?.closest("article");
+      if (cardArticle) {
+        cardArticle.remove();
+      } else if (cardRoot) {
+        cardRoot.remove();
+      }
+
+      const remaining = document.querySelectorAll("[data-card-root]").length;
+      if (countSpan) {
+        countSpan.textContent = String(remaining);
+      }
+      if (emptyQueueBox) {
+        emptyQueueBox.hidden = remaining > 0;
+      }
+    }
+
+    function setCardBusy(campaignId: string, busy: boolean): void {
+      const cardRoot = document.querySelector<HTMLElement>(`[data-card-root="${campaignId}"]`);
+      if (!cardRoot) {
+        return;
+      }
+      cardRoot.querySelectorAll<HTMLButtonElement>("button").forEach((btn) => {
+        btn.disabled = busy;
+      });
+    }
+
+    document.querySelectorAll<HTMLButtonElement>("[data-approve-btn]").forEach((btn) => {
+      btn.addEventListener("click", async () => {
+        const campaignId = btn.dataset.campaignId;
+        const trackingCode = btn.dataset.trackingCode ?? campaignId ?? "";
+        if (!campaignId || btn.disabled) {
+          return;
+        }
+        const notesInput = document.querySelector<HTMLInputElement>(
+          `[data-notes-input="${campaignId}"]`,
+        );
+        const notes = notesInput?.value.trim() || undefined;
+
+        setCardBusy(campaignId, true);
+        const originalText = btn.textContent ?? "Approve & Publish";
+        btn.textContent = "Publishing...";
+
+        try {
+          const response = await fetch(`/api/v1/admin/approvals/${campaignId}`, {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json",
+              "x-csrf-token": csrfToken,
+            },
+            body: JSON.stringify({ action: "approve", notes }),
+          });
+
+          const payload = (await response.json().catch(() => ({}))) as {
+            ok?: boolean;
+            code?: string;
+            message?: string;
+          };
+
+          if (response.ok && payload.ok) {
+            removeCardAndUpdateCount(campaignId);
+            showFeedback(
+              `Approved and published ${trackingCode}. Partner boost is now live.`,
+              "success",
+            );
+            return;
+          }
+
+          showFeedback(
+            payload.message || `Failed to approve ${trackingCode} (status ${response.status}).`,
+            "error",
+          );
+        } catch {
+          showFeedback("Network error while approving payment. Please try again.", "error");
+        } finally {
+          setCardBusy(campaignId, false);
+          btn.textContent = originalText;
+        }
+      });
+    });
+
+    document.querySelectorAll<HTMLButtonElement>("[data-reject-open-btn]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const campaignId = btn.dataset.campaignId;
+        if (!campaignId) {
+          return;
+        }
+        const form = document.querySelector<HTMLFormElement>(`[data-reject-form="${campaignId}"]`);
+        if (!form) {
+          return;
+        }
+        const willOpen = form.hidden;
+        form.hidden = !willOpen;
+        btn.setAttribute("aria-expanded", willOpen ? "true" : "false");
+        if (willOpen) {
+          form.querySelector<HTMLTextAreaElement>("textarea")?.focus();
+        }
+      });
+    });
+
+    document.querySelectorAll<HTMLButtonElement>("[data-reject-cancel-btn]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const campaignId = btn.dataset.campaignId;
+        if (!campaignId) {
+          return;
+        }
+        const form = document.querySelector<HTMLFormElement>(`[data-reject-form="${campaignId}"]`);
+        const openBtn = document.querySelector<HTMLButtonElement>(
+          `[data-reject-open-btn][data-campaign-id="${campaignId}"]`,
+        );
+        if (form) {
+          form.hidden = true;
+        }
+        openBtn?.setAttribute("aria-expanded", "false");
+      });
+    });
+
+    document.querySelectorAll<HTMLFormElement>("[data-reject-form]").forEach((form) => {
+      form.addEventListener("submit", async (event) => {
+        event.preventDefault();
+        const campaignId = form.dataset.rejectForm;
+        if (!campaignId) {
+          return;
+        }
+        const textarea = form.querySelector<HTMLTextAreaElement>("textarea[name='reason']");
+        const reason = textarea?.value.trim() ?? "";
+        if (!reason) {
+          showFeedback("Please provide a rejection reason before confirming.", "error");
+          textarea?.focus();
+          return;
+        }
+
+        const confirmBtn = form.querySelector<HTMLButtonElement>("[data-reject-confirm-btn]");
+        const originalText = confirmBtn?.textContent ?? "Confirm Reject";
+        if (confirmBtn) {
+          confirmBtn.textContent = "Rejecting...";
+        }
+        setCardBusy(campaignId, true);
+
+        try {
+          const response = await fetch(`/api/v1/admin/approvals/${campaignId}`, {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json",
+              "x-csrf-token": csrfToken,
+            },
+            body: JSON.stringify({ action: "reject", reason }),
+          });
+
+          const payload = (await response.json().catch(() => ({}))) as {
+            ok?: boolean;
+            trackingCode?: string;
+            message?: string;
+          };
+
+          if (response.ok && payload.ok) {
+            removeCardAndUpdateCount(campaignId);
+            showFeedback(
+              `Rejected ${payload.trackingCode ?? campaignId} and marked payment failed.`,
+              "success",
+            );
+            return;
+          }
+
+          showFeedback(
+            payload.message || `Failed to reject campaign (status ${response.status}).`,
+            "error",
+          );
+        } catch {
+          showFeedback("Network error while rejecting campaign. Please try again.", "error");
+        } finally {
+          setCardBusy(campaignId, false);
+          if (confirmBtn) {
+            confirmBtn.textContent = originalText;
+          }
+        }
+      });
+    });
+  </script>
+</AdminLayout>

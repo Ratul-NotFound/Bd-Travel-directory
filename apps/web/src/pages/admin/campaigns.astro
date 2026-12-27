@@ -1,0 +1,1114 @@
+---
+import {
+  BOOST_SLOTS,
+  OFFICIAL_DISTRICT_SLUGS,
+  PARTNER_CATEGORIES,
+} from "@64places/config";
+import {
+  getDb,
+  hasAdminRole,
+  isDbConfigured,
+  listCampaigns,
+  type AdminCampaignListItem,
+  type DbLike,
+} from "@64places/db";
+import AdminLayout from "../../components/admin/AdminLayout.astro";
+import Badge from "../../components/ui/Badge.astro";
+import { getContentSource } from "../../lib/content/index.js";
+import { withTimeout } from "../../lib/db-timeout.js";
+
+export const prerender = false;
+
+Astro.response.headers.set("X-Robots-Tag", "noindex, nofollow, noarchive");
+Astro.response.headers.set("Cache-Control", "no-store");
+
+const adminUser = Astro.locals.adminUser ?? null;
+const canManage = adminUser ? hasAdminRole(adminUser.role, ["super_admin", "moderator"]) : false;
+
+const districtParam = Astro.url.searchParams.get("district")?.trim() ?? "";
+const statusParam = Astro.url.searchParams.get("status")?.trim() ?? "all";
+const searchParam = Astro.url.searchParams.get("search")?.trim() ?? "";
+
+const districtNameBySlug = new Map<string, string>();
+try {
+  const districts = await getContentSource().listDistricts();
+  for (const district of districts) {
+    districtNameBySlug.set(district.slug, district.name.en);
+  }
+} catch {
+  // Fallback to slug formatting when local content index is unavailable.
+}
+
+function formatDistrictName(slug: string): string {
+  const found = districtNameBySlug.get(slug);
+  if (found) {
+    return found;
+  }
+  return slug
+    .split("-")
+    .map((part) => (part ? part[0]!.toUpperCase() + part.slice(1) : ""))
+    .join(" ");
+}
+
+const allDistrictOptions = [...OFFICIAL_DISTRICT_SLUGS]
+  .map((slug) => ({ slug, label: formatDistrictName(slug) }))
+  .sort((a, b) => a.label.localeCompare(b.label));
+
+const dbConfigured = isDbConfigured();
+let db: DbLike | null = null;
+try {
+  db = getDb();
+} catch {
+  db = null;
+}
+
+let dbNotice: { title: string; body: string } | null = null;
+let campaigns: AdminCampaignListItem[] = [];
+
+if (!dbConfigured || !db) {
+  dbNotice = {
+    title: "Database connection is not configured",
+    body: "Set DATABASE_URL to your Neon PostgreSQL instance and run pnpm db:migrate + pnpm db:seed to manage campaigns across all 64 districts.",
+  };
+} else {
+  try {
+    campaigns = await withTimeout(
+      listCampaigns(db, {
+        districtSlug: districtParam || undefined,
+        status: statusParam !== "all" ? statusParam : undefined,
+        search: searchParam || undefined,
+      }),
+      4000,
+    );
+  } catch {
+    dbNotice = {
+      title: "Unable to load campaigns",
+      body: "The Neon PostgreSQL query timed out or returned an error. Please refresh to retry.",
+    };
+  }
+}
+
+const statusChoices = [
+  { value: "all", label: "All" },
+  { value: "active", label: "Active" },
+  { value: "pending_review", label: "Pending Review" },
+  { value: "paused", label: "Paused" },
+  { value: "expired", label: "Expired" },
+  { value: "rejected", label: "Rejected" },
+] as const;
+
+function statusVariant(
+  status: string,
+): "river" | "paddy" | "terracotta" | "brass" | "neutral" {
+  switch (status) {
+    case "active":
+      return "paddy";
+    case "pending_review":
+    case "pending_payment":
+      return "brass";
+    case "paused":
+      return "river";
+    case "rejected":
+      return "terracotta";
+    default:
+      return "neutral";
+  }
+}
+
+function formatSlotLabel(slot: string): string {
+  switch (slot) {
+    case "stay-slot":
+      return "Stay";
+    case "food-slot":
+      return "Food";
+    case "shop-slot":
+      return "Shop";
+    case "hero-banner":
+      return "Hero";
+    default:
+      return slot;
+  }
+}
+
+function formatDateShort(date: Date | null): string {
+  if (!date) {
+    return "—";
+  }
+  return date.toLocaleDateString("en-US", {
+    timeZone: "Asia/Dhaka",
+    month: "short",
+    day: "numeric",
+    year: "numeric",
+  });
+}
+
+function formatNumber(val: number): string {
+  return new Intl.NumberFormat("en-US").format(val);
+}
+
+function buildFilterUrl(nextStatus: string): string {
+  const params = new URLSearchParams();
+  if (districtParam) {
+    params.set("district", districtParam);
+  }
+  if (nextStatus && nextStatus !== "all") {
+    params.set("status", nextStatus);
+  }
+  if (searchParam) {
+    params.set("search", searchParam);
+  }
+  const qs = params.toString();
+  return qs ? `/admin/campaigns?${qs}` : "/admin/campaigns";
+}
+---
+
+<AdminLayout title="Campaigns" activeSection="campaigns">
+  <div class="space-y-6">
+    <!-- Header -->
+    <div
+      class="flex flex-col gap-3 border-b border-border-subtle pb-5 sm:flex-row sm:items-end sm:justify-between"
+    >
+      <div>
+        <p class="text-xs font-bold uppercase tracking-wider text-river">
+          64-Zilla Boost Inventory
+        </p>
+        <h1 class="mt-1 font-display text-2xl font-bold tracking-tight text-ink sm:text-3xl">
+          Campaigns &amp; Placements
+        </h1>
+        <p class="mt-1 text-sm text-ink-secondary">
+          Monitor 30-day impressions/clicks/CTR, pause or extend boosts, and launch manual or
+          seasonal brand campaigns across all 64 districts.
+        </p>
+      </div>
+      <div class="flex flex-wrap items-center gap-2.5">
+        <a
+          href="/admin/approvals"
+          class="inline-flex min-h-[44px] items-center rounded-md border border-border-strong bg-card px-4 py-2 text-sm font-semibold text-ink no-underline hover:bg-surface-muted"
+        >
+          Approval Queue
+        </a>
+        {
+          canManage && (
+            <button
+              type="button"
+              data-drawer-toggle
+              aria-expanded="false"
+              aria-controls="manual-campaign-drawer"
+              class="inline-flex min-h-[44px] items-center rounded-md bg-river px-4 py-2 text-sm font-semibold text-on-accent transition-colors hover:bg-river-hover"
+            >
+              + Create Manual / Seasonal Boost
+            </button>
+          )
+        }
+      </div>
+    </div>
+
+    {
+      !canManage && (
+        <div role="status" class="rounded-lg border border-brass bg-brass-soft p-4 text-sm text-ink">
+          <p class="font-semibold text-brass">Read-only view for Finance role</p>
+          <p class="mt-1 text-xs leading-relaxed text-ink-secondary">
+            Finance operators can inspect all 64-district campaigns and performance metrics.
+            Pausing, extending, or creating manual campaigns requires <strong>Super Admin</strong>{" "}
+            or <strong>Moderator</strong> role.
+          </p>
+        </div>
+      )
+    }
+
+    {
+      dbNotice && (
+        <div role="status" class="rounded-lg border border-brass bg-brass-soft p-4 text-sm text-ink">
+          <p class="font-semibold text-brass">{dbNotice.title}</p>
+          <p class="mt-1 text-xs leading-relaxed text-ink-secondary">{dbNotice.body}</p>
+        </div>
+      )
+    }
+
+    <!-- Action feedback banner -->
+    <div
+      data-campaign-feedback
+      hidden
+      role="status"
+      aria-live="polite"
+      class="rounded-lg border px-4 py-3 text-sm font-medium"
+    >
+    </div>
+
+    <!-- Collapsible Manual / Seasonal Brand Boost Drawer -->
+    {
+      canManage && (
+        <section
+          id="manual-campaign-drawer"
+          data-manual-drawer
+          hidden
+          aria-labelledby="manual-drawer-heading"
+          class="rounded-lg border border-river bg-card p-5 shadow-card sm:p-6"
+        >
+          <div class="flex flex-col gap-2 border-b border-border-subtle pb-4 sm:flex-row sm:items-center sm:justify-between">
+            <div>
+              <h2 id="manual-drawer-heading" class="font-display text-xl font-bold text-ink">
+                Create Manual / Seasonal Brand Boost
+              </h2>
+              <p class="text-xs text-ink-secondary">
+                Creates a verified partner, complimentary 0 BDT payment record, and live active
+                placement (enforces district slot cap and strict https:// URLs).
+              </p>
+            </div>
+            <button
+              type="button"
+              data-drawer-close
+              class="min-h-[44px] self-start rounded-md border border-border-strong bg-app px-3.5 py-2 text-xs font-semibold text-ink hover:bg-surface-muted sm:self-auto"
+            >
+              Close
+            </button>
+          </div>
+
+          <form id="manual-campaign-form" class="mt-5 space-y-5">
+            <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+              <div>
+                <label for="manual-district" class="block text-xs font-bold text-ink">
+                  District (64 Zillas) *
+                </label>
+                <select
+                  id="manual-district"
+                  name="districtSlug"
+                  required
+                  class="mt-1.5 min-h-[44px] w-full rounded-md border border-border-strong bg-app px-3 py-2 text-sm text-ink focus:border-river focus:outline-none"
+                >
+                  {allDistrictOptions.map((d) => (
+                    <option value={d.slug}>{d.label}</option>
+                  ))}
+                </select>
+              </div>
+
+              <div>
+                <label for="manual-slot" class="block text-xs font-bold text-ink">
+                  Placement Slot *
+                </label>
+                <select
+                  id="manual-slot"
+                  name="slot"
+                  required
+                  class="mt-1.5 min-h-[44px] w-full rounded-md border border-border-strong bg-app px-3 py-2 text-sm text-ink focus:border-river focus:outline-none"
+                >
+                  {BOOST_SLOTS.map((slot) => (
+                    <option value={slot}>{slot}</option>
+                  ))}
+                </select>
+              </div>
+
+              <div>
+                <label for="manual-duration" class="block text-xs font-bold text-ink">
+                  Duration (Days) *
+                </label>
+                <input
+                  id="manual-duration"
+                  name="durationDays"
+                  type="number"
+                  min="1"
+                  max="365"
+                  value="30"
+                  required
+                  class="mt-1.5 min-h-[44px] w-full rounded-md border border-border-strong bg-app px-3 py-2 text-sm text-ink focus:border-river focus:outline-none"
+                />
+              </div>
+
+              <div>
+                <label for="manual-priority" class="block text-xs font-bold text-ink">
+                  Priority Weight (1–1000)
+                </label>
+                <input
+                  id="manual-priority"
+                  name="priorityWeight"
+                  type="number"
+                  min="1"
+                  max="1000"
+                  value="150"
+                  class="mt-1.5 min-h-[44px] w-full rounded-md border border-border-strong bg-app px-3 py-2 text-sm text-ink focus:border-river focus:outline-none"
+                />
+              </div>
+            </div>
+
+            <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              <div>
+                <label for="manual-category" class="block text-xs font-bold text-ink">
+                  Partner Category *
+                </label>
+                <select
+                  id="manual-category"
+                  name="category"
+                  required
+                  class="mt-1.5 min-h-[44px] w-full rounded-md border border-border-strong bg-app px-3 py-2 text-sm text-ink focus:border-river focus:outline-none"
+                >
+                  {PARTNER_CATEGORIES.map((cat) => (
+                    <option value={cat}>{cat}</option>
+                  ))}
+                </select>
+              </div>
+
+              <div>
+                <label for="manual-name-en" class="block text-xs font-bold text-ink">
+                  Business Name (English) *
+                </label>
+                <input
+                  id="manual-name-en"
+                  name="nameEn"
+                  type="text"
+                  maxlength="160"
+                  required
+                  placeholder="e.g., Padma Heritage Resort"
+                  class="mt-1.5 min-h-[44px] w-full rounded-md border border-border-strong bg-app px-3 py-2 text-sm text-ink focus:border-river focus:outline-none"
+                />
+              </div>
+
+              <div>
+                <label for="manual-name-bn" class="block text-xs font-bold text-ink">
+                  Business Name (Bangla)
+                </label>
+                <input
+                  id="manual-name-bn"
+                  name="nameBn"
+                  type="text"
+                  maxlength="160"
+                  placeholder="যেমন: পদ্মা হেরিটেজ রিসোর্ট"
+                  class="mt-1.5 min-h-[44px] w-full rounded-md border border-border-strong bg-app px-3 py-2 text-sm text-ink focus:border-river focus:outline-none"
+                />
+              </div>
+            </div>
+
+            <div class="grid gap-4 sm:grid-cols-2">
+              <div>
+                <label for="manual-tagline-en" class="block text-xs font-bold text-ink">
+                  Tagline (English) *
+                </label>
+                <input
+                  id="manual-tagline-en"
+                  name="taglineEn"
+                  type="text"
+                  maxlength="240"
+                  required
+                  placeholder="Riverside eco suites & local dining"
+                  class="mt-1.5 min-h-[44px] w-full rounded-md border border-border-strong bg-app px-3 py-2 text-sm text-ink focus:border-river focus:outline-none"
+                />
+              </div>
+
+              <div>
+                <label for="manual-tagline-bn" class="block text-xs font-bold text-ink">
+                  Tagline (Bangla)
+                </label>
+                <input
+                  id="manual-tagline-bn"
+                  name="taglineBn"
+                  type="text"
+                  maxlength="240"
+                  placeholder="নদীর তীরে ইকো রিসোর্ট"
+                  class="mt-1.5 min-h-[44px] w-full rounded-md border border-border-strong bg-app px-3 py-2 text-sm text-ink focus:border-river focus:outline-none"
+                />
+              </div>
+
+              <div>
+                <label for="manual-address-en" class="block text-xs font-bold text-ink">
+                  Address (English) *
+                </label>
+                <input
+                  id="manual-address-en"
+                  name="addressEn"
+                  type="text"
+                  maxlength="280"
+                  required
+                  placeholder="Station Road, District Sadar"
+                  class="mt-1.5 min-h-[44px] w-full rounded-md border border-border-strong bg-app px-3 py-2 text-sm text-ink focus:border-river focus:outline-none"
+                />
+              </div>
+
+              <div>
+                <label for="manual-address-bn" class="block text-xs font-bold text-ink">
+                  Address (Bangla)
+                </label>
+                <input
+                  id="manual-address-bn"
+                  name="addressBn"
+                  type="text"
+                  maxlength="280"
+                  placeholder="স্টেশন রোড, জেলা সদর"
+                  class="mt-1.5 min-h-[44px] w-full rounded-md border border-border-strong bg-app px-3 py-2 text-sm text-ink focus:border-river focus:outline-none"
+                />
+              </div>
+            </div>
+
+            <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              <div>
+                <label for="manual-price-range" class="block text-xs font-bold text-ink">
+                  Price Range (BDT) *
+                </label>
+                <input
+                  id="manual-price-range"
+                  name="priceRangeBdt"
+                  type="text"
+                  maxlength="80"
+                  required
+                  placeholder="৳3,500 - ৳7,000"
+                  class="mt-1.5 min-h-[44px] w-full rounded-md border border-border-strong bg-app px-3 py-2 text-sm text-ink focus:border-river focus:outline-none"
+                />
+              </div>
+
+              <div>
+                <label for="manual-phone" class="block text-xs font-bold text-ink">
+                  Public Phone *
+                </label>
+                <input
+                  id="manual-phone"
+                  name="phone"
+                  type="text"
+                  minlength="7"
+                  maxlength="24"
+                  required
+                  placeholder="+8801711000000"
+                  class="mt-1.5 min-h-[44px] w-full rounded-md border border-border-strong bg-app px-3 py-2 text-sm text-ink focus:border-river focus:outline-none"
+                />
+              </div>
+
+              <div>
+                <label for="manual-whatsapp" class="block text-xs font-bold text-ink">
+                  WhatsApp (Optional)
+                </label>
+                <input
+                  id="manual-whatsapp"
+                  name="whatsapp"
+                  type="text"
+                  maxlength="24"
+                  placeholder="+8801711000000"
+                  class="mt-1.5 min-h-[44px] w-full rounded-md border border-border-strong bg-app px-3 py-2 text-sm text-ink focus:border-river focus:outline-none"
+                />
+              </div>
+
+              <div>
+                <label for="manual-owner-name" class="block text-xs font-bold text-ink">
+                  Owner / Contact Name *
+                </label>
+                <input
+                  id="manual-owner-name"
+                  name="ownerName"
+                  type="text"
+                  maxlength="120"
+                  required
+                  placeholder="Karim Uddin"
+                  class="mt-1.5 min-h-[44px] w-full rounded-md border border-border-strong bg-app px-3 py-2 text-sm text-ink focus:border-river focus:outline-none"
+                />
+              </div>
+
+              <div>
+                <label for="manual-owner-phone" class="block text-xs font-bold text-ink">
+                  Owner Phone *
+                </label>
+                <input
+                  id="manual-owner-phone"
+                  name="ownerPhone"
+                  type="text"
+                  minlength="7"
+                  maxlength="24"
+                  required
+                  placeholder="+8801711000000"
+                  class="mt-1.5 min-h-[44px] w-full rounded-md border border-border-strong bg-app px-3 py-2 text-sm text-ink focus:border-river focus:outline-none"
+                />
+              </div>
+
+              <div>
+                <label for="manual-owner-email" class="block text-xs font-bold text-ink">
+                  Owner Email (Optional)
+                </label>
+                <input
+                  id="manual-owner-email"
+                  name="ownerEmail"
+                  type="email"
+                  maxlength="160"
+                  placeholder="owner@example.com"
+                  class="mt-1.5 min-h-[44px] w-full rounded-md border border-border-strong bg-app px-3 py-2 text-sm text-ink focus:border-river focus:outline-none"
+                />
+              </div>
+            </div>
+
+            <div class="grid gap-4 sm:grid-cols-3">
+              <div>
+                <label for="manual-website" class="block text-xs font-bold text-ink">
+                  Website URL (https://)
+                </label>
+                <input
+                  id="manual-website"
+                  name="websiteUrl"
+                  type="url"
+                  placeholder="https://example.com"
+                  class="mt-1.5 min-h-[44px] w-full rounded-md border border-border-strong bg-app px-3 py-2 text-sm text-ink focus:border-river focus:outline-none"
+                />
+              </div>
+
+              <div>
+                <label for="manual-maps" class="block text-xs font-bold text-ink">
+                  Google Maps URL (https://)
+                </label>
+                <input
+                  id="manual-maps"
+                  name="mapsUrl"
+                  type="url"
+                  placeholder="https://maps.google.com/?q=..."
+                  class="mt-1.5 min-h-[44px] w-full rounded-md border border-border-strong bg-app px-3 py-2 text-sm text-ink focus:border-river focus:outline-none"
+                />
+              </div>
+
+              <div>
+                <label for="manual-image" class="block text-xs font-bold text-ink">
+                  Image URL (https://)
+                </label>
+                <input
+                  id="manual-image"
+                  name="imageUrl"
+                  type="url"
+                  placeholder="https://cdn.example.com/photo.jpg"
+                  class="mt-1.5 min-h-[44px] w-full rounded-md border border-border-strong bg-app px-3 py-2 text-sm text-ink focus:border-river focus:outline-none"
+                />
+              </div>
+            </div>
+
+            <div>
+              <label for="manual-notes" class="block text-xs font-bold text-ink">
+                Campaign / Seasonal Notes
+              </label>
+              <input
+                id="manual-notes"
+                name="notes"
+                type="text"
+                maxlength="500"
+                placeholder="e.g., Winter tourism partnership spotlight"
+                class="mt-1.5 min-h-[44px] w-full rounded-md border border-border-strong bg-app px-3 py-2 text-sm text-ink focus:border-river focus:outline-none"
+              />
+            </div>
+
+            <div class="flex flex-wrap items-center justify-end gap-3 border-t border-border-subtle pt-4">
+              <button
+                type="submit"
+                data-manual-submit
+                class="min-h-[44px] rounded-md bg-river px-5 py-2 text-sm font-semibold text-on-accent transition-colors hover:bg-river-hover disabled:cursor-not-allowed disabled:opacity-55"
+              >
+                Publish Complimentary Boost
+              </button>
+            </div>
+          </form>
+        </section>
+      )
+    }
+
+    <!-- Filter & Search Bar -->
+    <section
+      aria-label="Campaign filters"
+      class="rounded-lg border border-border-subtle bg-card p-4 shadow-card sm:p-5 space-y-4"
+    >
+      <form method="get" action="/admin/campaigns" class="grid gap-3 md:grid-cols-12">
+        <div class="md:col-span-4">
+          <label for="filter-district" class="block text-xs font-bold uppercase tracking-wide text-ink-muted">
+            District
+          </label>
+          <select
+            id="filter-district"
+            name="district"
+            class="mt-1 min-h-[44px] w-full rounded-md border border-border-strong bg-app px-3 py-2 text-sm text-ink focus:border-river focus:outline-none"
+          >
+            <option value="">All 64 Districts</option>
+            {allDistrictOptions.map((d) => (
+              <option value={d.slug} selected={districtParam === d.slug}>
+                {d.label}
+              </option>
+            ))}
+          </select>
+        </div>
+
+        <div class="md:col-span-4">
+          <label for="filter-search" class="block text-xs font-bold uppercase tracking-wide text-ink-muted">
+            Search Partner / Code / TrxID
+          </label>
+          <input
+            id="filter-search"
+            name="search"
+            type="search"
+            value={searchParam}
+            placeholder="Search partner, 64P-..., TrxID..."
+            class="mt-1 min-h-[44px] w-full rounded-md border border-border-strong bg-app px-3 py-2 text-sm text-ink placeholder:text-ink-muted focus:border-river focus:outline-none"
+          />
+        </div>
+
+        <input type="hidden" name="status" value={statusParam} />
+
+        <div class="md:col-span-2">
+          <label for="campaign-sort" class="block text-xs font-bold uppercase tracking-wide text-ink-muted">
+            Sort Table
+          </label>
+          <select
+            id="campaign-sort"
+            data-campaign-sort
+            class="mt-1 min-h-[44px] w-full rounded-md border border-border-strong bg-app px-3 py-2 text-sm text-ink focus:border-river focus:outline-none"
+          >
+            <option value="newest">Newest First</option>
+            <option value="impressions">Most Impressions (30d)</option>
+            <option value="clicks">Most Clicks (30d)</option>
+            <option value="ends_soon">Ending Soon</option>
+          </select>
+        </div>
+
+        <div class="flex items-end gap-2 md:col-span-2">
+          <button
+            type="submit"
+            class="min-h-[44px] flex-1 rounded-md bg-river px-4 py-2 text-sm font-semibold text-on-accent hover:bg-river-hover"
+          >
+            Apply
+          </button>
+          <a
+            href="/admin/campaigns"
+            class="inline-flex min-h-[44px] items-center rounded-md border border-border-strong bg-app px-3 py-2 text-xs font-semibold text-ink no-underline hover:bg-surface-muted"
+          >
+            Reset
+          </a>
+        </div>
+      </form>
+
+      <!-- Status Chips -->
+      <div class="flex flex-wrap items-center gap-2 border-t border-border-subtle pt-3">
+        <span class="text-xs font-bold uppercase tracking-wide text-ink-muted mr-1">Status:</span>
+        {statusChoices.map((choice) => {
+          const isSelected = statusParam === choice.value;
+          return (
+            <a
+              href={buildFilterUrl(choice.value)}
+              class:list={[
+                "inline-flex min-h-[36px] items-center rounded-full border px-3 py-1 text-xs font-semibold no-underline transition-colors",
+                isSelected
+                  ? "border-river bg-river text-on-accent"
+                  : "border-border-subtle bg-app text-ink-secondary hover:bg-surface-muted hover:text-ink",
+              ]}
+            >
+              {choice.label}
+            </a>
+          );
+        })}
+      </div>
+    </section>
+
+    <!-- Campaigns Table -->
+    <section
+      aria-label="Campaigns inventory"
+      class="overflow-hidden rounded-lg border border-border-subtle bg-card shadow-card"
+    >
+      <div class="flex items-center justify-between border-b border-border-subtle px-5 py-3.5">
+        <p class="text-sm font-semibold text-ink">
+          Showing <span data-campaign-count>{campaigns.length}</span>{" "}
+          {campaigns.length === 1 ? "campaign" : "campaigns"}
+        </p>
+      </div>
+
+      <div class="overflow-x-auto">
+        <table class="w-full border-collapse text-left text-sm">
+          <thead>
+            <tr class="border-b border-border-subtle bg-surface-muted text-xs font-bold uppercase tracking-wider text-ink-muted">
+              <th scope="col" class="px-4 py-3">Partner &amp; Code</th>
+              <th scope="col" class="px-3 py-3">District &amp; Slot</th>
+              <th scope="col" class="px-3 py-3">Status &amp; Window</th>
+              <th scope="col" class="px-3 py-3 text-right">30d Reach</th>
+              <th scope="col" class="px-3 py-3 text-right">Weight</th>
+              {canManage && <th scope="col" class="px-4 py-3 text-right">Actions</th>}
+            </tr>
+          </thead>
+          <tbody data-campaigns-tbody class="divide-y divide-border-subtle">
+            {
+              campaigns.length === 0 ? (
+                <tr>
+                  <td
+                    colspan={canManage ? 6 : 5}
+                    class="px-4 py-10 text-center text-sm text-ink-muted"
+                  >
+                    No campaigns match the current district, status, or search filter.
+                  </td>
+                </tr>
+              ) : (
+                campaigns.map((item) => {
+                  const isPendingState =
+                    item.status === "pending_review" ||
+                    item.status === "pending_payment" ||
+                    item.status === "rejected";
+                  return (
+                    <tr
+                      data-campaign-row={item.id}
+                      data-status={item.status}
+                      data-created-ms={item.createdAt.getTime()}
+                      data-impressions={item.impressions30d}
+                      data-clicks={item.clicks30d}
+                      data-ends-ms={item.endsAt ? item.endsAt.getTime() : Number.MAX_SAFE_INTEGER}
+                      class="hover:bg-surface-muted"
+                    >
+                      <td class="px-4 py-3.5 align-top">
+                        <div class="font-semibold text-ink">{item.partner.nameEn}</div>
+                        <div class="mt-0.5 font-mono text-xs text-ink-muted">
+                          {item.trackingCode}
+                          {item.payment?.trxId ? ` · TrxID: ${item.payment.trxId}` : ""}
+                        </div>
+                        <div class="mt-0.5 text-xs text-ink-secondary">
+                          {item.partner.ownerName} · {item.partner.phone}
+                        </div>
+                      </td>
+
+                      <td class="px-3 py-3.5 align-top">
+                        <div class="font-semibold text-ink">
+                          {formatDistrictName(item.districtSlug)}
+                        </div>
+                        <div class="mt-1 flex flex-wrap gap-1.5">
+                          <Badge variant="neutral">{formatSlotLabel(item.slot)}</Badge>
+                          <Badge variant="neutral">{item.package.durationDays}d</Badge>
+                        </div>
+                      </td>
+
+                      <td class="px-3 py-3.5 align-top">
+                        <span data-row-status-badge>
+                          <Badge variant={statusVariant(item.status)}>{item.status}</Badge>
+                        </span>
+                        <div class="mt-1.5 text-xs text-ink-secondary">
+                          <span>{formatDateShort(item.startsAt)}</span>
+                          {" → "}
+                          <span data-row-ends-at={item.id}>{formatDateShort(item.endsAt)}</span>
+                        </div>
+                      </td>
+
+                      <td class="px-3 py-3.5 text-right align-top text-xs">
+                        <div class="font-semibold text-ink">
+                          {formatNumber(item.impressions30d)} impr
+                        </div>
+                        <div class="mt-0.5 text-ink-secondary">
+                          {formatNumber(item.clicks30d)} clicks · {item.ctrPct.toFixed(2)}% CTR
+                        </div>
+                      </td>
+
+                      <td class="px-3 py-3.5 text-right align-top font-mono text-xs font-semibold text-ink">
+                        {item.priorityWeight}
+                      </td>
+
+                      {canManage && (
+                        <td class="px-4 py-3.5 text-right align-top">
+                          {isPendingState ? (
+                            <a
+                              href="/admin/approvals"
+                              class="inline-flex min-h-[36px] items-center rounded border border-border-strong bg-app px-2.5 py-1 text-xs font-semibold text-river no-underline hover:bg-surface-muted"
+                            >
+                              Review Queue →
+                            </a>
+                          ) : (
+                            <div class="flex flex-wrap justify-end gap-1.5">
+                              <button
+                                type="button"
+                                data-campaign-toggle-btn
+                                data-campaign-id={item.id}
+                                data-current-status={item.status}
+                                class="min-h-[36px] rounded border border-border-strong bg-app px-2.5 py-1 text-xs font-semibold text-ink hover:bg-surface-muted disabled:cursor-not-allowed disabled:opacity-55"
+                              >
+                                {item.status === "active" ? "Pause" : "Resume"}
+                              </button>
+                              <button
+                                type="button"
+                                data-campaign-extend-btn
+                                data-campaign-id={item.id}
+                                class="min-h-[36px] rounded border border-border-strong bg-app px-2.5 py-1 text-xs font-semibold text-river hover:bg-surface-muted disabled:cursor-not-allowed disabled:opacity-55"
+                              >
+                                +30d
+                              </button>
+                            </div>
+                          )}
+                        </td>
+                      )}
+                    </tr>
+                  );
+                })
+              )
+            }
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    const csrfToken =
+      document.querySelector('meta[name="csrf-token"]')?.getAttribute("content") ?? "";
+    const feedbackBox = document.querySelector<HTMLElement>("[data-campaign-feedback]");
+
+    function showFeedback(message: string, tone: "success" | "error"): void {
+      if (!feedbackBox) {
+        return;
+      }
+      feedbackBox.textContent = message;
+      feedbackBox.hidden = false;
+      feedbackBox.classList.remove(
+        "border-paddy",
+        "bg-paddy-soft",
+        "text-paddy",
+        "border-terracotta",
+        "bg-terracotta-soft",
+        "text-terracotta",
+      );
+      if (tone === "success") {
+        feedbackBox.classList.add("border-paddy", "bg-paddy-soft", "text-paddy");
+      } else {
+        feedbackBox.classList.add("border-terracotta", "bg-terracotta-soft", "text-terracotta");
+      }
+      feedbackBox.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    }
+
+    // Collapsible Manual Boost Drawer
+    const drawerToggle = document.querySelector<HTMLButtonElement>("[data-drawer-toggle]");
+    const drawerClose = document.querySelector<HTMLButtonElement>("[data-drawer-close]");
+    const drawer = document.querySelector<HTMLElement>("[data-manual-drawer]");
+
+    function setDrawerOpen(open: boolean): void {
+      if (!drawer || !drawerToggle) {
+        return;
+      }
+      drawer.hidden = !open;
+      drawerToggle.setAttribute("aria-expanded", open ? "true" : "false");
+    }
+
+    drawerToggle?.addEventListener("click", () => {
+      if (!drawer) {
+        return;
+      }
+      setDrawerOpen(drawer.hidden);
+    });
+
+    drawerClose?.addEventListener("click", () => {
+      setDrawerOpen(false);
+    });
+
+    // Manual Campaign Form Submit
+    const manualForm = document.querySelector<HTMLFormElement>("#manual-campaign-form");
+    const manualSubmitBtn = document.querySelector<HTMLButtonElement>("[data-manual-submit]");
+
+    manualForm?.addEventListener("submit", async (event) => {
+      event.preventDefault();
+      if (!manualSubmitBtn || manualSubmitBtn.disabled) {
+        return;
+      }
+
+      const formData = new FormData(manualForm);
+      const str = (key: string) => {
+        const val = formData.get(key);
+        return typeof val === "string" ? val.trim() : "";
+      };
+
+      const payload = {
+        districtSlug: str("districtSlug"),
+        slot: str("slot"),
+        durationDays: Number(str("durationDays") || 30),
+        priorityWeight: Number(str("priorityWeight") || 100),
+        notes: str("notes") || undefined,
+        partner: {
+          category: str("category"),
+          nameEn: str("nameEn") || undefined,
+          nameBn: str("nameBn") || undefined,
+          taglineEn: str("taglineEn") || undefined,
+          taglineBn: str("taglineBn") || undefined,
+          addressEn: str("addressEn") || undefined,
+          addressBn: str("addressBn") || undefined,
+          priceRangeBdt: str("priceRangeBdt"),
+          phone: str("phone"),
+          whatsapp: str("whatsapp") || undefined,
+          mapsUrl: str("mapsUrl") || undefined,
+          websiteUrl: str("websiteUrl") || undefined,
+          imageUrl: str("imageUrl") || undefined,
+          ownerName: str("ownerName"),
+          ownerPhone: str("ownerPhone"),
+          ownerEmail: str("ownerEmail") || undefined,
+        },
+      };
+
+      manualSubmitBtn.disabled = true;
+      const originalText = manualSubmitBtn.textContent ?? "Publish Complimentary Boost";
+      manualSubmitBtn.textContent = "Publishing...";
+
+      try {
+        const response = await fetch("/api/v1/admin/campaigns", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            "x-csrf-token": csrfToken,
+          },
+          body: JSON.stringify(payload),
+        });
+
+        const result = (await response.json().catch(() => ({}))) as {
+          ok?: boolean;
+          trackingCode?: string;
+          message?: string;
+        };
+
+        if (response.ok && result.ok) {
+          showFeedback(
+            `Published manual campaign ${result.trackingCode ?? ""}. Reloading table...`,
+            "success",
+          );
+          window.setTimeout(() => {
+            window.location.reload();
+          }, 700);
+          return;
+        }
+
+        showFeedback(
+          result.message || `Unable to create manual campaign (status ${response.status}).`,
+          "error",
+        );
+      } catch {
+        showFeedback("Network error while creating manual campaign. Please try again.", "error");
+      } finally {
+        manualSubmitBtn.disabled = false;
+        manualSubmitBtn.textContent = originalText;
+      }
+    });
+
+    // Sortable Campaign Table
+    const sortSelect = document.querySelector<HTMLSelectElement>("[data-campaign-sort]");
+    const tbody = document.querySelector<HTMLTableSectionElement>("[data-campaigns-tbody]");
+
+    sortSelect?.addEventListener("change", () => {
+      if (!tbody) {
+        return;
+      }
+      const rows = Array.from(tbody.querySelectorAll<HTMLTableRowElement>("[data-campaign-row]"));
+      if (rows.length <= 1) {
+        return;
+      }
+      const mode = sortSelect.value;
+      rows.sort((a, b) => {
+        if (mode === "impressions") {
+          return Number(b.dataset.impressions ?? 0) - Number(a.dataset.impressions ?? 0);
+        }
+        if (mode === "clicks") {
+          return Number(b.dataset.clicks ?? 0) - Number(a.dataset.clicks ?? 0);
+        }
+        if (mode === "ends_soon") {
+          return Number(a.dataset.endsMs ?? 0) - Number(b.dataset.endsMs ?? 0);
+        }
+        return Number(b.dataset.createdMs ?? 0) - Number(a.dataset.createdMs ?? 0);
+      });
+      for (const row of rows) {
+        tbody.appendChild(row);
+      }
+    });
+
+    // Row Pause / Resume & +30d Extend Actions
+    function formatIsoDateShort(iso: string | null | undefined): string {
+      if (!iso) {
+        return "—";
+      }
+      const parsed = new Date(iso);
+      if (Number.isNaN(parsed.getTime())) {
+        return "—";
+      }
+      return parsed.toLocaleDateString("en-US", {
+        timeZone: "Asia/Dhaka",
+        month: "short",
+        day: "numeric",
+        year: "numeric",
+      });
+    }
+
+    async function patchCampaignRow(
+      campaignId: string,
+      patchBody: { status?: "active" | "paused" | "expired"; extendDays?: number },
+    ): Promise<void> {
+      const row = document.querySelector<HTMLTableRowElement>(`[data-campaign-row="${campaignId}"]`);
+      if (!row) {
+        return;
+      }
+      const buttons = row.querySelectorAll<HTMLButtonElement>("button");
+      buttons.forEach((b) => {
+        b.disabled = true;
+      });
+
+      try {
+        const response = await fetch(`/api/v1/admin/campaigns/${campaignId}`, {
+          method: "PATCH",
+          headers: {
+            "Content-Type": "application/json",
+            "x-csrf-token": csrfToken,
+          },
+          body: JSON.stringify(patchBody),
+        });
+
+        const payload = (await response.json().catch(() => ({}))) as {
+          ok?: boolean;
+          message?: string;
+          campaign?: { status: string; endsAt: string | null; trackingCode: string };
+        };
+
+        if (!response.ok || !payload.ok || !payload.campaign) {
+          showFeedback(
+            payload.message || `Campaign update failed (status ${response.status}).`,
+            "error",
+          );
+          return;
+        }
+
+        const updated = payload.campaign;
+        row.dataset.status = updated.status;
+        if (updated.endsAt) {
+          const ms = Date.parse(updated.endsAt);
+          if (Number.isFinite(ms)) {
+            row.dataset.endsMs = String(ms);
+          }
+        }
+
+        const statusBadge = row.querySelector<HTMLElement>("[data-row-status-badge] span");
+        if (statusBadge) {
+          statusBadge.textContent = updated.status;
+        }
+
+        const endsCell = row.querySelector<HTMLElement>(`[data-row-ends-at="${campaignId}"]`);
+        if (endsCell) {
+          endsCell.textContent = formatIsoDateShort(updated.endsAt);
+        }
+
+        const toggleBtn = row.querySelector<HTMLButtonElement>("[data-campaign-toggle-btn]");
+        if (toggleBtn) {
+          toggleBtn.dataset.currentStatus = updated.status;
+          toggleBtn.textContent = updated.status === "active" ? "Pause" : "Resume";
+        }
+
+        showFeedback(
+          `Updated ${updated.trackingCode} (${updated.status}, ends ${formatIsoDateShort(updated.endsAt)}).`,
+          "success",
+        );
+      } catch {
+        showFeedback("Network error while updating campaign. Please try again.", "error");
+      } finally {
+        buttons.forEach((b) => {
+          b.disabled = false;
+        });
+      }
+    }
+
+    document.querySelectorAll<HTMLButtonElement>("[data-campaign-toggle-btn]").forEach((btn) => {
+      btn.addEventListener("click", async () => {
+        const campaignId = btn.dataset.campaignId;
+        const currentStatus = btn.dataset.currentStatus;
+        if (!campaignId) {
+          return;
+        }
+        const nextStatus = currentStatus === "active" ? "paused" : "active";
+        await patchCampaignRow(campaignId, { status: nextStatus });
+      });
+    });
+
+    document.querySelectorAll<HTMLButtonElement>("[data-campaign-extend-btn]").forEach((btn) => {
+      btn.addEventListener("click", async () => {
+        const campaignId = btn.dataset.campaignId;
+        if (!campaignId) {
+          return;
+        }
+        await patchCampaignRow(campaignId, { extendDays: 30 });
+      });
+    });
+  </script>
+</AdminLayout>
