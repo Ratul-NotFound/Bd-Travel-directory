@@ -1,0 +1,967 @@
+---
+import { DEFAULT_MONETIZATION_PUBLIC_CONFIG, OFFICIAL_DISTRICT_SLUGS } from "@64places/config";
+import type { MonetizationSettings } from "@64places/schema";
+import {
+  buildSeedPricingPackages,
+  getDb,
+  getPublicMonetizationSettings,
+  hasAdminRole,
+  isDbConfigured,
+  listPricingPackages,
+  type DbLike,
+  type PricingPackageRow,
+} from "@64places/db";
+import AdminLayout from "../../components/admin/AdminLayout.astro";
+import Badge from "../../components/ui/Badge.astro";
+import Card from "../../components/ui/Card.astro";
+import { getContentSource } from "../../lib/content/index.js";
+import { withTimeout } from "../../lib/db-timeout.js";
+
+export const prerender = false;
+
+Astro.response.headers.set("X-Robots-Tag", "noindex, nofollow, noarchive");
+Astro.response.headers.set("Cache-Control", "no-store");
+
+const adminUser = Astro.locals.adminUser ?? null;
+const canManage = adminUser ? hasAdminRole(adminUser.role, ["super_admin", "finance"]) : false;
+
+const dbConfigured = isDbConfigured();
+let db: DbLike | null = null;
+try {
+  db = getDb();
+} catch {
+  db = null;
+}
+
+let dbNotice: { title: string; body: string } | null = null;
+let settings: MonetizationSettings = {
+  adsense: {
+    ...DEFAULT_MONETIZATION_PUBLIC_CONFIG.adsense,
+    slotIds: { ...DEFAULT_MONETIZATION_PUBLIC_CONFIG.adsense.slotIds },
+  },
+  affiliates: { ...DEFAULT_MONETIZATION_PUBLIC_CONFIG.affiliates },
+  payments: { ...DEFAULT_MONETIZATION_PUBLIC_CONFIG.payments },
+  seasonalSpotlight: {
+    month: DEFAULT_MONETIZATION_PUBLIC_CONFIG.seasonalSpotlight.month,
+    featuredDistrictSlugs: [],
+    autoRotate: DEFAULT_MONETIZATION_PUBLIC_CONFIG.seasonalSpotlight.autoRotate,
+  },
+};
+
+let packages: PricingPackageRow[] = buildSeedPricingPackages().map((pkg, idx) => ({
+  id: `00000000-0000-4000-9000-${String(idx + 1).padStart(12, "0")}`,
+  slug: pkg.slug,
+  nameEn: pkg.nameEn,
+  nameBn: pkg.nameBn,
+  districtTier: pkg.districtTier,
+  slot: pkg.slot,
+  durationDays: pkg.durationDays,
+  priceBdt: pkg.priceBdt,
+  maxSlotsPerDistrict: pkg.maxSlotsPerDistrict,
+  featuresJson: pkg.featuresJson,
+  isActive: pkg.isActive,
+  updatedAt: new Date(),
+}));
+
+if (!dbConfigured || !db) {
+  dbNotice = {
+    title: "Database connection is not configured",
+    body: "Set DATABASE_URL to your Neon PostgreSQL instance and run pnpm db:migrate + pnpm db:seed to edit live monetization and pricing tiers.",
+  };
+} else {
+  try {
+    const [loadedSettings, loadedPackages] = await withTimeout(
+      Promise.all([getPublicMonetizationSettings(db), listPricingPackages(db)]),
+      4000,
+    );
+    settings = loadedSettings;
+    packages = loadedPackages;
+  } catch {
+    dbNotice = {
+      title: "Unable to load monetization configuration",
+      body: "The Neon PostgreSQL query timed out or returned an error. Showing fallback defaults until connectivity recovers.",
+    };
+  }
+}
+
+const districtNameBySlug = new Map<string, string>();
+try {
+  const districts = await getContentSource().listDistricts();
+  for (const district of districts) {
+    districtNameBySlug.set(district.slug, district.name.en);
+  }
+} catch {
+  // Fallback to slug formatting when local content index is unavailable.
+}
+
+function formatDistrictName(slug: string): string {
+  const found = districtNameBySlug.get(slug);
+  if (found) {
+    return found;
+  }
+  return slug
+    .split("-")
+    .map((part) => (part ? part[0]!.toUpperCase() + part.slice(1) : ""))
+    .join(" ");
+}
+
+const allDistrictOptions = [...OFFICIAL_DISTRICT_SLUGS]
+  .map((slug) => ({ slug, label: formatDistrictName(slug) }))
+  .sort((a, b) => a.label.localeCompare(b.label));
+
+const featuredSet = new Set<string>(settings.seasonalSpotlight.featuredDistrictSlugs);
+
+const tierLabels: Record<string, string> = {
+  tier_a: "Tier A · Flagship",
+  tier_b: "Tier B · Regional Hub",
+  tier_c: "Tier C · Emerging",
+};
+
+const slotLabels: Record<string, string> = {
+  "stay-slot": "Stay Boost",
+  "food-slot": "Food Boost",
+  "shop-slot": "Shop Boost",
+  "hero-banner": "Hero Banner",
+};
+
+const monthNames = [
+  "January",
+  "February",
+  "March",
+  "April",
+  "May",
+  "June",
+  "July",
+  "August",
+  "September",
+  "October",
+  "November",
+  "December",
+];
+
+const slotDistrictInline = settings.adsense.slotIds["district-inline"] ?? "";
+const slotDistrictFooter = settings.adsense.slotIds["district-footer"] ?? "";
+const slotDirectoryBanner = settings.adsense.slotIds["directory-banner"] ?? "";
+const extraSlotIdsJson = JSON.stringify(settings.adsense.slotIds);
+---
+
+<AdminLayout title="Monetization & Pricing" activeSection="monetization">
+  <div class="space-y-6">
+    <!-- Header -->
+    <div
+      class="flex flex-col gap-3 border-b border-border-subtle pb-5 sm:flex-row sm:items-end sm:justify-between"
+    >
+      <div>
+        <p class="text-xs font-bold uppercase tracking-wider text-river">
+          Live Revenue &amp; Rate Controls
+        </p>
+        <h1 class="mt-1 font-display text-2xl font-bold tracking-tight text-ink sm:text-3xl">
+          Monetization, Affiliates &amp; Pricing
+        </h1>
+        <p class="mt-1 text-sm text-ink-secondary">
+          Configure Google AdSense publisher tags, OTA affiliate IDs, bKash/Nagad/SSLCommerz
+          checkout details, and Tier A/B/C boost rates synced directly with Neon PostgreSQL.
+        </p>
+      </div>
+      <div class="flex flex-wrap items-center gap-2.5">
+        <Badge variant={settings.adsense.enabled ? "paddy" : "neutral"} size="md">
+          AdSense: {settings.adsense.enabled ? "Live" : "Off"}
+        </Badge>
+        <Badge variant={settings.affiliates.enabled ? "river" : "neutral"} size="md">
+          Affiliates: {settings.affiliates.enabled ? "Live" : "Off"}
+        </Badge>
+      </div>
+    </div>
+
+    {
+      !canManage && (
+        <div role="status" class="rounded-lg border border-brass bg-brass-soft p-4 text-sm text-ink">
+          <p class="font-semibold text-brass">Read-only view for Moderator role</p>
+          <p class="mt-1 text-xs leading-relaxed text-ink-secondary">
+            Only <strong>Super Admin</strong> and <strong>Finance</strong> operators can modify
+            AdSense publisher IDs, affiliate tracking codes, payment numbers, or package pricing.
+          </p>
+        </div>
+      )
+    }
+
+    {
+      dbNotice && (
+        <div role="status" class="rounded-lg border border-brass bg-brass-soft p-4 text-sm text-ink">
+          <p class="font-semibold text-brass">{dbNotice.title}</p>
+          <p class="mt-1 text-xs leading-relaxed text-ink-secondary">{dbNotice.body}</p>
+        </div>
+      )
+    }
+
+    <!-- Live action feedback banner -->
+    <div
+      data-monetization-feedback
+      hidden
+      role="status"
+      aria-live="polite"
+      class="rounded-lg border px-4 py-3 text-sm font-medium"
+    >
+    </div>
+
+    <!-- Settings Form (AdSense, Affiliates, Payments, Seasonal Spotlight) -->
+    <form
+      data-monetization-form
+      data-extra-slot-ids={extraSlotIdsJson}
+      class="space-y-6"
+    >
+      <div class="grid gap-6 lg:grid-cols-2">
+        <!-- Google AdSense -->
+        <Card padding="md">
+          <div class="flex items-start justify-between gap-3 border-b border-border-subtle pb-3">
+            <div>
+              <h2 class="font-display text-lg font-bold text-ink">Google AdSense</h2>
+              <p class="text-xs text-ink-secondary">
+                Strict publisher ID format enforced (<code>ca-pub-XXXXXXXXXXXXXXXX</code>).
+              </p>
+            </div>
+            <label class="inline-flex min-h-[44px] cursor-pointer items-center gap-2 text-sm font-semibold text-ink">
+              <input
+                type="checkbox"
+                name="adsenseEnabled"
+                checked={settings.adsense.enabled}
+                disabled={!canManage}
+                class="h-4 w-4 rounded border-border-strong accent-river"
+              />
+              <span>Enabled</span>
+            </label>
+          </div>
+
+          <div class="space-y-4 pt-2">
+            <div>
+              <label for="adsense-publisher-id" class="block text-xs font-bold uppercase tracking-wide text-ink-muted">
+                Publisher ID
+              </label>
+              <input
+                id="adsense-publisher-id"
+                name="adsensePublisherId"
+                type="text"
+                value={settings.adsense.publisherId}
+                placeholder="ca-pub-1234567890123456"
+                disabled={!canManage}
+                class="mt-1.5 min-h-[44px] w-full rounded-md border border-border-strong bg-app px-3 py-2 font-mono text-sm text-ink placeholder:text-ink-muted disabled:opacity-60"
+              />
+              <p class="mt-1 text-xs text-ink-muted">
+                Required when AdSense is enabled. Must match <code>ca-pub-</code> + 16 digits.
+              </p>
+            </div>
+
+            <div>
+              <label for="adsense-density" class="block text-xs font-bold uppercase tracking-wide text-ink-muted">
+                Ad Density
+              </label>
+              <select
+                id="adsense-density"
+                name="adsenseDensity"
+                disabled={!canManage}
+                class="mt-1.5 min-h-[44px] w-full rounded-md border border-border-strong bg-app px-3 py-2 text-sm text-ink disabled:opacity-60"
+              >
+                <option value="minimal" selected={settings.adsense.density === "minimal"}>
+                  Minimal (1 unit / page)
+                </option>
+                <option value="balanced" selected={settings.adsense.density === "balanced"}>
+                  Balanced (2 units / page)
+                </option>
+                <option value="high" selected={settings.adsense.density === "high"}>
+                  High (3+ units / long guide)
+                </option>
+              </select>
+            </div>
+
+            <div class="grid gap-3 sm:grid-cols-3">
+              <div>
+                <label for="slot-district-inline" class="block text-xs font-semibold text-ink-secondary">
+                  Inline Slot ID
+                </label>
+                <input
+                  id="slot-district-inline"
+                  name="slotDistrictInline"
+                  type="text"
+                  value={slotDistrictInline}
+                  placeholder="1234567890"
+                  disabled={!canManage}
+                  class="mt-1 min-h-[44px] w-full rounded-md border border-border-strong bg-app px-2.5 py-1.5 font-mono text-xs text-ink disabled:opacity-60"
+                />
+              </div>
+              <div>
+                <label for="slot-district-footer" class="block text-xs font-semibold text-ink-secondary">
+                  Footer Slot ID
+                </label>
+                <input
+                  id="slot-district-footer"
+                  name="slotDistrictFooter"
+                  type="text"
+                  value={slotDistrictFooter}
+                  placeholder="2345678901"
+                  disabled={!canManage}
+                  class="mt-1 min-h-[44px] w-full rounded-md border border-border-strong bg-app px-2.5 py-1.5 font-mono text-xs text-ink disabled:opacity-60"
+                />
+              </div>
+              <div>
+                <label for="slot-directory-banner" class="block text-xs font-semibold text-ink-secondary">
+                  Directory Slot ID
+                </label>
+                <input
+                  id="slot-directory-banner"
+                  name="slotDirectoryBanner"
+                  type="text"
+                  value={slotDirectoryBanner}
+                  placeholder="3456789012"
+                  disabled={!canManage}
+                  class="mt-1 min-h-[44px] w-full rounded-md border border-border-strong bg-app px-2.5 py-1.5 font-mono text-xs text-ink disabled:opacity-60"
+                />
+              </div>
+            </div>
+          </div>
+        </Card>
+
+        <!-- Affiliate Partner IDs -->
+        <Card padding="md">
+          <div class="flex items-start justify-between gap-3 border-b border-border-subtle pb-3">
+            <div>
+              <h2 class="font-display text-lg font-bold text-ink">Travel &amp; OTA Affiliates</h2>
+              <p class="text-xs text-ink-secondary">
+                Injected into hotel, bus, and tour outbound booking links.
+              </p>
+            </div>
+            <label class="inline-flex min-h-[44px] cursor-pointer items-center gap-2 text-sm font-semibold text-ink">
+              <input
+                type="checkbox"
+                name="affiliatesEnabled"
+                checked={settings.affiliates.enabled}
+                disabled={!canManage}
+                class="h-4 w-4 rounded border-border-strong accent-river"
+              />
+              <span>Enabled</span>
+            </label>
+          </div>
+
+          <div class="grid gap-3 pt-2 sm:grid-cols-2">
+            <div>
+              <label for="booking-aid" class="block text-xs font-bold uppercase tracking-wide text-ink-muted">
+                Booking.com AID
+              </label>
+              <input
+                id="booking-aid"
+                name="bookingAid"
+                type="text"
+                value={settings.affiliates.bookingAid}
+                placeholder="e.g. 1987654"
+                disabled={!canManage}
+                class="mt-1 min-h-[44px] w-full rounded-md border border-border-strong bg-app px-3 py-2 font-mono text-sm text-ink disabled:opacity-60"
+              />
+            </div>
+            <div>
+              <label for="agoda-cid" class="block text-xs font-bold uppercase tracking-wide text-ink-muted">
+                Agoda CID
+              </label>
+              <input
+                id="agoda-cid"
+                name="agodaCid"
+                type="text"
+                value={settings.affiliates.agodaCid}
+                placeholder="e.g. 1928374"
+                disabled={!canManage}
+                class="mt-1 min-h-[44px] w-full rounded-md border border-border-strong bg-app px-3 py-2 font-mono text-sm text-ink disabled:opacity-60"
+              />
+            </div>
+            <div>
+              <label for="gozayaan-ref" class="block text-xs font-bold uppercase tracking-wide text-ink-muted">
+                GoZayaan Ref
+              </label>
+              <input
+                id="gozayaan-ref"
+                name="gozayaanRef"
+                type="text"
+                value={settings.affiliates.gozayaanRef}
+                placeholder="e.g. 64places-gz"
+                disabled={!canManage}
+                class="mt-1 min-h-[44px] w-full rounded-md border border-border-strong bg-app px-3 py-2 font-mono text-sm text-ink disabled:opacity-60"
+              />
+            </div>
+            <div>
+              <label for="sharetrip-ref" class="block text-xs font-bold uppercase tracking-wide text-ink-muted">
+                ShareTrip Ref
+              </label>
+              <input
+                id="sharetrip-ref"
+                name="sharetripRef"
+                type="text"
+                value={settings.affiliates.sharetripRef}
+                placeholder="e.g. 64places-st"
+                disabled={!canManage}
+                class="mt-1 min-h-[44px] w-full rounded-md border border-border-strong bg-app px-3 py-2 font-mono text-sm text-ink disabled:opacity-60"
+              />
+            </div>
+            <div class="sm:col-span-2">
+              <label for="shohoz-ref" class="block text-xs font-bold uppercase tracking-wide text-ink-muted">
+                Shohoz Ref
+              </label>
+              <input
+                id="shohoz-ref"
+                name="shohozRef"
+                type="text"
+                value={settings.affiliates.shohozRef}
+                placeholder="e.g. 64places-sh"
+                disabled={!canManage}
+                class="mt-1 min-h-[44px] w-full rounded-md border border-border-strong bg-app px-3 py-2 font-mono text-sm text-ink disabled:opacity-60"
+              />
+            </div>
+          </div>
+        </Card>
+
+        <!-- bKash / Nagad / SSLCommerz Checkout Settings -->
+        <Card padding="md">
+          <div class="border-b border-border-subtle pb-3">
+            <h2 class="font-display text-lg font-bold text-ink">bKash, Nagad &amp; SSLCommerz</h2>
+            <p class="text-xs text-ink-secondary">
+              Displayed on the public partner onboarding checkout instructions.
+            </p>
+          </div>
+
+          <div class="space-y-4 pt-2">
+            <div class="grid gap-3 sm:grid-cols-2">
+              <div>
+                <label for="bkash-number" class="block text-xs font-bold uppercase tracking-wide text-ink-muted">
+                  bKash Account Number
+                </label>
+                <input
+                  id="bkash-number"
+                  name="bkashNumber"
+                  type="text"
+                  value={settings.payments.bkashNumber}
+                  placeholder="017XXXXXXXX"
+                  disabled={!canManage}
+                  class="mt-1 min-h-[44px] w-full rounded-md border border-border-strong bg-app px-3 py-2 font-mono text-sm text-ink disabled:opacity-60"
+                />
+              </div>
+              <div>
+                <label for="bkash-type" class="block text-xs font-bold uppercase tracking-wide text-ink-muted">
+                  bKash Wallet Type
+                </label>
+                <select
+                  id="bkash-type"
+                  name="bkashType"
+                  disabled={!canManage}
+                  class="mt-1 min-h-[44px] w-full rounded-md border border-border-strong bg-app px-3 py-2 text-sm text-ink disabled:opacity-60"
+                >
+                  <option value="personal" selected={settings.payments.bkashType === "personal"}>
+                    Personal (Send Money)
+                  </option>
+                  <option value="merchant" selected={settings.payments.bkashType === "merchant"}>
+                    Merchant (Payment)
+                  </option>
+                  <option value="agent" selected={settings.payments.bkashType === "agent"}>
+                    Agent (Cash Out)
+                  </option>
+                </select>
+              </div>
+            </div>
+
+            <div class="grid gap-3 sm:grid-cols-2">
+              <div>
+                <label for="nagad-number" class="block text-xs font-bold uppercase tracking-wide text-ink-muted">
+                  Nagad Account Number
+                </label>
+                <input
+                  id="nagad-number"
+                  name="nagadNumber"
+                  type="text"
+                  value={settings.payments.nagadNumber}
+                  placeholder="018XXXXXXXX"
+                  disabled={!canManage}
+                  class="mt-1 min-h-[44px] w-full rounded-md border border-border-strong bg-app px-3 py-2 font-mono text-sm text-ink disabled:opacity-60"
+                />
+              </div>
+              <div>
+                <label for="nagad-type" class="block text-xs font-bold uppercase tracking-wide text-ink-muted">
+                  Nagad Wallet Type
+                </label>
+                <select
+                  id="nagad-type"
+                  name="nagadType"
+                  disabled={!canManage}
+                  class="mt-1 min-h-[44px] w-full rounded-md border border-border-strong bg-app px-3 py-2 text-sm text-ink disabled:opacity-60"
+                >
+                  <option value="personal" selected={settings.payments.nagadType === "personal"}>
+                    Personal (Send Money)
+                  </option>
+                  <option value="merchant" selected={settings.payments.nagadType === "merchant"}>
+                    Merchant (Payment)
+                  </option>
+                  <option value="agent" selected={settings.payments.nagadType === "agent"}>
+                    Agent (Cash Out)
+                  </option>
+                </select>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-6 border-t border-border-subtle pt-3">
+              <label class="inline-flex min-h-[44px] cursor-pointer items-center gap-2 text-sm font-semibold text-ink">
+                <input
+                  type="checkbox"
+                  name="sslcommerzEnabled"
+                  checked={settings.payments.sslcommerzEnabled}
+                  disabled={!canManage}
+                  class="h-4 w-4 rounded border-border-strong accent-river"
+                />
+                <span>Enable SSLCommerz Gateway</span>
+              </label>
+              <label class="inline-flex min-h-[44px] cursor-pointer items-center gap-2 text-sm font-semibold text-ink">
+                <input
+                  type="checkbox"
+                  name="sslcommerzSandbox"
+                  checked={settings.payments.sslcommerzSandbox}
+                  disabled={!canManage}
+                  class="h-4 w-4 rounded border-border-strong accent-river"
+                />
+                <span>SSLCommerz Sandbox Mode</span>
+              </label>
+            </div>
+          </div>
+        </Card>
+
+        <!-- Seasonal Spotlight -->
+        <Card padding="md">
+          <div class="flex items-start justify-between gap-3 border-b border-border-subtle pb-3">
+            <div>
+              <h2 class="font-display text-lg font-bold text-ink">Seasonal District Spotlight</h2>
+              <p class="text-xs text-ink-secondary">
+                Highlight featured travel districts for the active Bangladesh season.
+              </p>
+            </div>
+            <label class="inline-flex min-h-[44px] cursor-pointer items-center gap-2 text-sm font-semibold text-ink">
+              <input
+                type="checkbox"
+                name="seasonalAutoRotate"
+                checked={settings.seasonalSpotlight.autoRotate}
+                disabled={!canManage}
+                class="h-4 w-4 rounded border-border-strong accent-river"
+              />
+              <span>Auto-Rotate</span>
+            </label>
+          </div>
+
+          <div class="space-y-4 pt-2">
+            <div>
+              <label for="seasonal-month" class="block text-xs font-bold uppercase tracking-wide text-ink-muted">
+                Active Spotlight Month
+              </label>
+              <select
+                id="seasonal-month"
+                name="seasonalMonth"
+                disabled={!canManage}
+                class="mt-1 min-h-[44px] w-full rounded-md border border-border-strong bg-app px-3 py-2 text-sm text-ink disabled:opacity-60"
+              >
+                {
+                  monthNames.map((label, idx) => {
+                    const monthNum = idx + 1;
+                    return (
+                      <option
+                        value={monthNum}
+                        selected={settings.seasonalSpotlight.month === monthNum}
+                      >
+                        {monthNum} — {label}
+                      </option>
+                    );
+                  })
+                }
+              </select>
+            </div>
+
+            <div>
+              <p class="block text-xs font-bold uppercase tracking-wide text-ink-muted">
+                Featured Districts ({featuredSet.size} selected)
+              </p>
+              <div class="mt-1.5 grid max-h-48 grid-cols-2 gap-1.5 overflow-y-auto rounded-md border border-border-subtle bg-app p-2.5 sm:grid-cols-3">
+                {
+                  allDistrictOptions.map((district) => (
+                    <label class="flex cursor-pointer items-center gap-2 rounded px-1.5 py-1 text-xs text-ink hover:bg-surface-muted">
+                      <input
+                        type="checkbox"
+                        name="featuredDistrictSlugs"
+                        value={district.slug}
+                        checked={featuredSet.has(district.slug)}
+                        disabled={!canManage}
+                        class="h-3.5 w-3.5 rounded border-border-strong accent-river"
+                      />
+                      <span class="truncate">{district.label}</span>
+                    </label>
+                  ))
+                }
+              </div>
+            </div>
+          </div>
+        </Card>
+      </div>
+
+      {
+        canManage && (
+          <div class="flex flex-wrap items-center justify-end gap-3">
+            <button
+              type="submit"
+              data-save-settings-btn
+              class="inline-flex min-h-[44px] items-center justify-center rounded-md bg-river px-5 py-2.5 text-sm font-semibold text-on-accent transition-colors hover:bg-river-hover disabled:opacity-60"
+            >
+              Save Monetization Settings
+            </button>
+          </div>
+        )
+      }
+    </form>
+
+    <!-- Pricing Packages Table -->
+    <section
+      aria-labelledby="pricing-packages-heading"
+      class="rounded-lg border border-border-subtle bg-card shadow-card"
+    >
+      <div
+        class="flex flex-col gap-3 border-b border-border-subtle px-5 py-4 sm:flex-row sm:items-center sm:justify-between"
+      >
+        <div>
+          <h2 id="pricing-packages-heading" class="font-display text-xl font-bold text-ink">
+            Tier A / B / C Boost Package Pricing (BDT)
+          </h2>
+          <p class="text-xs text-ink-secondary">
+            Live BDT rates (minimum ৳100), per-district slot caps (1–5), and active availability
+            across all 64 districts.
+          </p>
+        </div>
+        {
+          canManage && (
+            <button
+              type="button"
+              data-save-pricing-btn
+              class="inline-flex min-h-[44px] items-center justify-center rounded-md bg-river px-4 py-2 text-sm font-semibold text-on-accent transition-colors hover:bg-river-hover disabled:opacity-60"
+            >
+              Save Pricing Changes
+            </button>
+          )
+        }
+      </div>
+
+      <div class="overflow-x-auto">
+        <table class="w-full border-collapse text-left text-sm">
+          <thead>
+            <tr class="border-b border-border-subtle bg-surface-muted text-xs font-bold uppercase tracking-wider text-ink-muted">
+              <th scope="col" class="px-4 py-3">Tier &amp; Package</th>
+              <th scope="col" class="px-3 py-3">Slot</th>
+              <th scope="col" class="px-3 py-3">Duration</th>
+              <th scope="col" class="px-3 py-3">Price (BDT)</th>
+              <th scope="col" class="px-3 py-3">Max Slots</th>
+              <th scope="col" class="px-4 py-3 text-right">Active</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-border-subtle" data-pricing-tbody>
+            {
+              packages.map((pkg) => (
+                <tr data-package-row={pkg.slug} class="hover:bg-surface-muted">
+                  <td class="px-4 py-3">
+                    <div class="font-semibold text-ink">
+                      {tierLabels[pkg.districtTier] ?? pkg.districtTier}
+                    </div>
+                    <div class="font-mono text-xs text-ink-muted">{pkg.slug}</div>
+                  </td>
+                  <td class="px-3 py-3 text-xs font-semibold text-ink-secondary">
+                    {slotLabels[pkg.slot] ?? pkg.slot}
+                  </td>
+                  <td class="px-3 py-3 text-xs text-ink-secondary">{pkg.durationDays} days</td>
+                  <td class="px-3 py-3">
+                    <label class="sr-only" for={`price-${pkg.slug}`}>
+                      Price BDT for {pkg.slug}
+                    </label>
+                    <input
+                      id={`price-${pkg.slug}`}
+                      type="number"
+                      min="100"
+                      max="10000000"
+                      step="50"
+                      value={pkg.priceBdt}
+                      data-pkg-price
+                      disabled={!canManage}
+                      class="min-h-[44px] w-28 rounded-md border border-border-strong bg-app px-2.5 py-1.5 font-mono text-sm font-semibold text-ink disabled:opacity-60"
+                    />
+                  </td>
+                  <td class="px-3 py-3">
+                    <label class="sr-only" for={`slots-${pkg.slug}`}>
+                      Max slots per district for {pkg.slug}
+                    </label>
+                    <input
+                      id={`slots-${pkg.slug}`}
+                      type="number"
+                      min="1"
+                      max="5"
+                      step="1"
+                      value={pkg.maxSlotsPerDistrict}
+                      data-pkg-slots
+                      disabled={!canManage}
+                      class="min-h-[44px] w-20 rounded-md border border-border-strong bg-app px-2.5 py-1.5 font-mono text-sm text-ink disabled:opacity-60"
+                    />
+                  </td>
+                  <td class="px-4 py-3 text-right">
+                    <label class="inline-flex min-h-[44px] cursor-pointer items-center justify-end gap-2 text-xs font-semibold text-ink">
+                      <input
+                        type="checkbox"
+                        checked={pkg.isActive}
+                        data-pkg-active
+                        disabled={!canManage}
+                        class="h-4 w-4 rounded border-border-strong accent-river"
+                      />
+                      <span>{pkg.isActive ? "Active" : "Paused"}</span>
+                    </label>
+                  </td>
+                </tr>
+              ))
+            }
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    const csrfToken =
+      document.querySelector('meta[name="csrf-token"]')?.getAttribute("content") ?? "";
+    const feedbackBox = document.querySelector<HTMLElement>("[data-monetization-feedback]");
+    const settingsForm = document.querySelector<HTMLFormElement>("[data-monetization-form]");
+    const saveSettingsBtn = document.querySelector<HTMLButtonElement>("[data-save-settings-btn]");
+    const savePricingBtn = document.querySelector<HTMLButtonElement>("[data-save-pricing-btn]");
+
+    const ADSENSE_ID_RE = /^ca-pub-\d{16}$/;
+
+    function showFeedback(message: string, tone: "success" | "error"): void {
+      if (!feedbackBox) {
+        return;
+      }
+      feedbackBox.textContent = message;
+      feedbackBox.hidden = false;
+      feedbackBox.classList.remove(
+        "border-paddy",
+        "bg-paddy-soft",
+        "text-paddy",
+        "border-terracotta",
+        "bg-terracotta-soft",
+        "text-terracotta",
+      );
+      if (tone === "success") {
+        feedbackBox.classList.add("border-paddy", "bg-paddy-soft", "text-paddy");
+      } else {
+        feedbackBox.classList.add("border-terracotta", "bg-terracotta-soft", "text-terracotta");
+      }
+      feedbackBox.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    }
+
+    settingsForm?.addEventListener("submit", async (event) => {
+      event.preventDefault();
+      if (!saveSettingsBtn || saveSettingsBtn.disabled) {
+        return;
+      }
+
+      const formData = new FormData(settingsForm);
+      const str = (key: string) => String(formData.get(key) ?? "").trim();
+      const checked = (key: string) =>
+        Boolean(settingsForm.querySelector<HTMLInputElement>(`[name="${key}"]`)?.checked);
+
+      const adsenseEnabled = checked("adsenseEnabled");
+      const publisherId = str("adsensePublisherId");
+      if (adsenseEnabled && !ADSENSE_ID_RE.test(publisherId)) {
+        showFeedback(
+          "AdSense Publisher ID must match ca-pub-XXXXXXXXXXXXXXXX (16 digits) when AdSense is enabled.",
+          "error",
+        );
+        return;
+      }
+
+      let existingSlotIds: Record<string, string> = {};
+      try {
+        const rawExtra = settingsForm.dataset.extraSlotIds;
+        if (rawExtra) {
+          existingSlotIds = JSON.parse(rawExtra) as Record<string, string>;
+        }
+      } catch {
+        existingSlotIds = {};
+      }
+
+      const nextSlotIds: Record<string, string> = { ...existingSlotIds };
+      const assignSlot = (key: string, value: string) => {
+        if (value) {
+          nextSlotIds[key] = value;
+        } else {
+          delete nextSlotIds[key];
+        }
+      };
+      assignSlot("district-inline", str("slotDistrictInline"));
+      assignSlot("district-footer", str("slotDistrictFooter"));
+      assignSlot("directory-banner", str("slotDirectoryBanner"));
+
+      const featuredDistrictSlugs = formData
+        .getAll("featuredDistrictSlugs")
+        .map((v) => String(v).trim())
+        .filter(Boolean);
+
+      const payload = {
+        settings: {
+          adsense: {
+            enabled: adsenseEnabled,
+            publisherId,
+            density: str("adsenseDensity") || "balanced",
+            slotIds: nextSlotIds,
+          },
+          affiliates: {
+            enabled: checked("affiliatesEnabled"),
+            bookingAid: str("bookingAid"),
+            agodaCid: str("agodaCid"),
+            gozayaanRef: str("gozayaanRef"),
+            sharetripRef: str("sharetripRef"),
+            shohozRef: str("shohozRef"),
+          },
+          payments: {
+            bkashNumber: str("bkashNumber"),
+            bkashType: str("bkashType") || "personal",
+            nagadNumber: str("nagadNumber"),
+            nagadType: str("nagadType") || "personal",
+            sslcommerzEnabled: checked("sslcommerzEnabled"),
+            sslcommerzSandbox: checked("sslcommerzSandbox"),
+          },
+          seasonalSpotlight: {
+            month: Number(str("seasonalMonth") || 1),
+            featuredDistrictSlugs,
+            autoRotate: checked("seasonalAutoRotate"),
+          },
+        },
+      };
+
+      saveSettingsBtn.disabled = true;
+      const originalText = saveSettingsBtn.textContent ?? "Save Monetization Settings";
+      saveSettingsBtn.textContent = "Saving...";
+
+      try {
+        const response = await fetch("/api/v1/admin/monetization", {
+          method: "PUT",
+          headers: {
+            "Content-Type": "application/json",
+            "x-csrf-token": csrfToken,
+          },
+          body: JSON.stringify(payload),
+        });
+
+        const result = (await response.json().catch(() => ({}))) as {
+          ok?: boolean;
+          message?: string;
+        };
+
+        if (response.ok && result.ok) {
+          showFeedback(
+            "Saved live monetization settings to Neon PostgreSQL and recorded audit log.",
+            "success",
+          );
+          return;
+        }
+
+        showFeedback(
+          result.message || `Failed to save settings (status ${response.status}).`,
+          "error",
+        );
+      } catch {
+        showFeedback("Network error while saving monetization settings.", "error");
+      } finally {
+        saveSettingsBtn.disabled = false;
+        saveSettingsBtn.textContent = originalText;
+      }
+    });
+
+    savePricingBtn?.addEventListener("click", async () => {
+      if (savePricingBtn.disabled) {
+        return;
+      }
+
+      const rows = Array.from(
+        document.querySelectorAll<HTMLTableRowElement>("[data-package-row]"),
+      );
+      const packageUpdates: Array<{
+        idOrSlug: string;
+        priceBdt: number;
+        maxSlotsPerDistrict: number;
+        isActive: boolean;
+      }> = [];
+
+      for (const row of rows) {
+        const slug = row.dataset.packageRow;
+        if (!slug) {
+          continue;
+        }
+        const priceInput = row.querySelector<HTMLInputElement>("[data-pkg-price]");
+        const slotsInput = row.querySelector<HTMLInputElement>("[data-pkg-slots]");
+        const activeInput = row.querySelector<HTMLInputElement>("[data-pkg-active]");
+        const priceBdt = Number(priceInput?.value ?? 0);
+        const maxSlotsPerDistrict = Number(slotsInput?.value ?? 2);
+        const isActive = Boolean(activeInput?.checked);
+
+        if (!Number.isInteger(priceBdt) || priceBdt < 100) {
+          showFeedback(`Invalid price for ${slug}: must be an integer >= 100 BDT.`, "error");
+          priceInput?.focus();
+          return;
+        }
+        if (
+          !Number.isInteger(maxSlotsPerDistrict) ||
+          maxSlotsPerDistrict < 1 ||
+          maxSlotsPerDistrict > 5
+        ) {
+          showFeedback(`Invalid max slots for ${slug}: must be an integer between 1 and 5.`, "error");
+          slotsInput?.focus();
+          return;
+        }
+
+        packageUpdates.push({ idOrSlug: slug, priceBdt, maxSlotsPerDistrict, isActive });
+      }
+
+      if (packageUpdates.length === 0) {
+        showFeedback("No pricing rows available to update.", "error");
+        return;
+      }
+
+      savePricingBtn.disabled = true;
+      const originalText = savePricingBtn.textContent ?? "Save Pricing Changes";
+      savePricingBtn.textContent = "Saving...";
+
+      try {
+        const response = await fetch("/api/v1/admin/monetization", {
+          method: "PUT",
+          headers: {
+            "Content-Type": "application/json",
+            "x-csrf-token": csrfToken,
+          },
+          body: JSON.stringify({ packageUpdates }),
+        });
+
+        const result = (await response.json().catch(() => ({}))) as {
+          ok?: boolean;
+          message?: string;
+        };
+
+        if (response.ok && result.ok) {
+          showFeedback(
+            `Updated ${packageUpdates.length} pricing package(s) in Neon PostgreSQL and wrote audit log.`,
+            "success",
+          );
+          return;
+        }
+
+        showFeedback(
+          result.message || `Failed to save pricing packages (status ${response.status}).`,
+          "error",
+        );
+      } catch {
+        showFeedback("Network error while saving pricing packages.", "error");
+      } finally {
+        savePricingBtn.disabled = false;
+        savePricingBtn.textContent = originalText;
+      }
+    });
+  </script>
+</AdminLayout>

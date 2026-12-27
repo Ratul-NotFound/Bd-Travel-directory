@@ -73,16 +73,41 @@ export { getPartnerStatusByTrackingCode, type PartnerTrackingStatus } from "./re
 export { recordPlacementEvent } from "./repos/analytics.js";
 
 export {
+  InvalidMonetizationSettingsError,
+  InvalidPricingUpdateError,
+  MAX_PACKAGE_PRICE_BDT,
+  MAX_SLOTS_PER_DISTRICT,
+  MIN_PACKAGE_PRICE_BDT,
+  MIN_SLOTS_PER_DISTRICT,
+  PricingPackageNotFoundError,
   buildPackageSlug,
   buildSeedPricingPackages,
   getFullMonetizationSettings,
   getPublicMonetizationSettings,
   listPricingPackages,
   stripMonetizationSecrets,
+  updateMonetizationSettings,
+  updatePricingPackages,
+  type PricingPackageUpdateInput,
   type SeedPricingPackage,
+  type UpdateMonetizationSettingsParams,
+  type UpdatePricingPackagesParams,
 } from "./repos/settings.js";
 
-export { listActiveDistrictOverrides } from "./repos/overrides.js";
+export {
+  InvalidOverrideInputError,
+  OverrideNotFoundError,
+  createDistrictLiveOverride,
+  deleteDistrictLiveOverride,
+  listActiveDistrictOverrides,
+  listAllDistrictOverrides,
+  listOpenUserReports,
+  updateDistrictLiveOverride,
+  type CreateDistrictLiveOverrideParams,
+  type DeleteDistrictLiveOverrideParams,
+  type DistrictOverrideFilters,
+  type UpdateDistrictLiveOverrideParams,
+} from "./repos/overrides.js";
 
 export {
   ADMIN_LOCKOUT_DURATION_MS,

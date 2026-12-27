@@ -11,9 +11,10 @@ import {
   type MonetizationPublicConfig,
 } from "@64places/config";
 import { MonetizationSettingsSchema, type MonetizationSettings } from "@64places/schema";
-import { asc } from "drizzle-orm";
+import { asc, eq } from "drizzle-orm";
 import type { DbLike } from "../client.js";
 import { monetizationSettings, pricingPackages, type PricingPackageRow } from "../schema.js";
+import { writeAuditLog } from "./admin-ops.js";
 
 export interface SeedPricingPackage {
   slug: string;
@@ -263,4 +264,289 @@ export async function listPricingPackages(db: DbLike): Promise<PricingPackageRow
     isActive: pkg.isActive,
     updatedAt: now,
   }));
+}
+
+export const MIN_PACKAGE_PRICE_BDT = 100;
+export const MAX_PACKAGE_PRICE_BDT = 10_000_000;
+export const MIN_SLOTS_PER_DISTRICT = 1;
+export const MAX_SLOTS_PER_DISTRICT = 5;
+
+export class InvalidMonetizationSettingsError extends Error {
+  readonly code = "INVALID_INPUT" as const;
+  readonly issues: Array<{ path: string; message: string }>;
+
+  constructor(message: string, issues: Array<{ path: string; message: string }> = []) {
+    super(message);
+    this.name = "InvalidMonetizationSettingsError";
+    this.issues = issues;
+  }
+}
+
+export class InvalidPricingUpdateError extends Error {
+  readonly code = "INVALID_INPUT" as const;
+
+  constructor(message: string) {
+    super(message);
+    this.name = "InvalidPricingUpdateError";
+  }
+}
+
+export class PricingPackageNotFoundError extends Error {
+  readonly code = "PACKAGE_NOT_FOUND" as const;
+
+  constructor(idOrSlug: string) {
+    super(`Pricing package ${idOrSlug} not found`);
+    this.name = "PricingPackageNotFoundError";
+  }
+}
+
+export interface UpdateMonetizationSettingsParams {
+  settings: MonetizationSettings;
+  adminUserId: string;
+  ipHash?: string;
+  now?: Date;
+}
+
+export interface PricingPackageUpdateInput {
+  idOrSlug: string;
+  priceBdt: number;
+  maxSlotsPerDistrict?: number;
+  isActive?: boolean;
+}
+
+export interface UpdatePricingPackagesParams {
+  updates: PricingPackageUpdateInput[];
+  adminUserId: string;
+  ipHash?: string;
+  now?: Date;
+}
+
+/**
+ * Validates public-safe monetization config with `MonetizationSettingsSchema`,
+ * atomically upserts keys (`adsense`, `affiliates`, `payments`, `seasonal_spotlight`),
+ * and writes an immutable `audit_logs` record.
+ */
+export async function updateMonetizationSettings(
+  db: DbLike,
+  params: UpdateMonetizationSettingsParams,
+): Promise<MonetizationSettings> {
+  const parsed = MonetizationSettingsSchema.safeParse(params.settings);
+  if (!parsed.success) {
+    const issues = parsed.error.issues.map((issue) => ({
+      path: issue.path.join("."),
+      message: issue.message,
+    }));
+    throw new InvalidMonetizationSettingsError(
+      issues[0]?.message ?? "Invalid monetization settings payload.",
+      issues,
+    );
+  }
+
+  const clean = parsed.data;
+  const now = params.now ?? new Date();
+
+  const entries: Array<{ key: string; valueJson: Record<string, unknown> }> = [
+    { key: "adsense", valueJson: { ...clean.adsense } },
+    { key: "affiliates", valueJson: { ...clean.affiliates } },
+    { key: "payments", valueJson: { ...clean.payments } },
+    { key: "seasonal_spotlight", valueJson: { ...clean.seasonalSpotlight } },
+  ];
+
+  await db.transaction(async (tx) => {
+    for (const entry of entries) {
+      await tx
+        .insert(monetizationSettings)
+        .values({
+          key: entry.key,
+          valueJson: entry.valueJson,
+          updatedBy: params.adminUserId,
+          updatedAt: now,
+        })
+        .onConflictDoUpdate({
+          target: monetizationSettings.key,
+          set: {
+            valueJson: entry.valueJson,
+            updatedBy: params.adminUserId,
+            updatedAt: now,
+          },
+        });
+    }
+
+    await writeAuditLog(tx, {
+      adminUserId: params.adminUserId,
+      action: "monetization.update",
+      targetType: "monetization_settings",
+      targetId: "global",
+      diffJson: {
+        adsenseEnabled: clean.adsense.enabled,
+        adsenseDensity: clean.adsense.density,
+        adsensePublisherIdSet: Boolean(clean.adsense.publisherId),
+        affiliatesEnabled: clean.affiliates.enabled,
+        bkashType: clean.payments.bkashType,
+        nagadType: clean.payments.nagadType,
+        sslcommerzEnabled: clean.payments.sslcommerzEnabled,
+        sslcommerzSandbox: clean.payments.sslcommerzSandbox,
+        seasonalMonth: clean.seasonalSpotlight.month,
+        featuredDistrictsCount: clean.seasonalSpotlight.featuredDistrictSlugs.length,
+      },
+      ipHash: params.ipHash,
+    });
+  });
+
+  return clean;
+}
+
+/**
+ * Validates and updates BDT rates, slot capacities, and active states in `pricing_packages`,
+ * writing an immutable `audit_logs` entry.
+ */
+export async function updatePricingPackages(
+  db: DbLike,
+  params: UpdatePricingPackagesParams,
+): Promise<PricingPackageRow[]> {
+  if (!Array.isArray(params.updates) || params.updates.length === 0) {
+    throw new InvalidPricingUpdateError("At least one pricing package update is required.");
+  }
+
+  const normalizedUpdates = params.updates.map((item) => {
+    const idOrSlug = typeof item.idOrSlug === "string" ? item.idOrSlug.trim() : "";
+    if (!idOrSlug) {
+      throw new InvalidPricingUpdateError("Package idOrSlug must be non-empty.");
+    }
+    if (
+      typeof item.priceBdt !== "number" ||
+      !Number.isInteger(item.priceBdt) ||
+      item.priceBdt < MIN_PACKAGE_PRICE_BDT ||
+      item.priceBdt > MAX_PACKAGE_PRICE_BDT
+    ) {
+      throw new InvalidPricingUpdateError(
+        `priceBdt for ${idOrSlug} must be an integer >= ${MIN_PACKAGE_PRICE_BDT}.`,
+      );
+    }
+    if (
+      item.maxSlotsPerDistrict !== undefined &&
+      (typeof item.maxSlotsPerDistrict !== "number" ||
+        !Number.isInteger(item.maxSlotsPerDistrict) ||
+        item.maxSlotsPerDistrict < MIN_SLOTS_PER_DISTRICT ||
+        item.maxSlotsPerDistrict > MAX_SLOTS_PER_DISTRICT)
+    ) {
+      throw new InvalidPricingUpdateError(
+        `maxSlotsPerDistrict for ${idOrSlug} must be an integer between ${MIN_SLOTS_PER_DISTRICT} and ${MAX_SLOTS_PER_DISTRICT}.`,
+      );
+    }
+    if (item.isActive !== undefined && typeof item.isActive !== "boolean") {
+      throw new InvalidPricingUpdateError(`isActive for ${idOrSlug} must be a boolean.`);
+    }
+    return {
+      idOrSlug,
+      priceBdt: item.priceBdt,
+      maxSlotsPerDistrict: item.maxSlotsPerDistrict,
+      isActive: item.isActive,
+    };
+  });
+
+  const now = params.now ?? new Date();
+
+  return db.transaction(async (tx) => {
+    const existingRows = await tx.select().from(pricingPackages);
+    const byId = new Map<string, PricingPackageRow>();
+    const bySlug = new Map<string, PricingPackageRow>();
+    for (const row of existingRows) {
+      byId.set(row.id, row);
+      bySlug.set(row.slug, row);
+    }
+
+    const seedBySlug = new Map<string, SeedPricingPackage>();
+    for (const seedPkg of buildSeedPricingPackages()) {
+      seedBySlug.set(seedPkg.slug, seedPkg);
+    }
+
+    const updatedRows: PricingPackageRow[] = [];
+    const changes: Array<Record<string, unknown>> = [];
+
+    for (const update of normalizedUpdates) {
+      const existing = byId.get(update.idOrSlug) ?? bySlug.get(update.idOrSlug);
+      if (existing) {
+        const nextMaxSlots = update.maxSlotsPerDistrict ?? existing.maxSlotsPerDistrict;
+        const nextActive = update.isActive ?? existing.isActive;
+
+        await tx
+          .update(pricingPackages)
+          .set({
+            priceBdt: update.priceBdt,
+            maxSlotsPerDistrict: nextMaxSlots,
+            isActive: nextActive,
+            updatedAt: now,
+          })
+          .where(eq(pricingPackages.id, existing.id));
+
+        const nextRow: PricingPackageRow = {
+          ...existing,
+          priceBdt: update.priceBdt,
+          maxSlotsPerDistrict: nextMaxSlots,
+          isActive: nextActive,
+          updatedAt: now,
+        };
+        byId.set(nextRow.id, nextRow);
+        bySlug.set(nextRow.slug, nextRow);
+        updatedRows.push(nextRow);
+        changes.push({
+          slug: existing.slug,
+          previousPriceBdt: existing.priceBdt,
+          nextPriceBdt: update.priceBdt,
+          previousMaxSlots: existing.maxSlotsPerDistrict,
+          nextMaxSlots,
+          previousActive: existing.isActive,
+          nextActive,
+        });
+        continue;
+      }
+
+      const seedPkg = seedBySlug.get(update.idOrSlug);
+      if (existingRows.length === 0 && seedPkg) {
+        const nextMaxSlots = update.maxSlotsPerDistrict ?? seedPkg.maxSlotsPerDistrict;
+        const nextActive = update.isActive ?? seedPkg.isActive;
+        const inserted = await tx
+          .insert(pricingPackages)
+          .values({
+            ...seedPkg,
+            priceBdt: update.priceBdt,
+            maxSlotsPerDistrict: nextMaxSlots,
+            isActive: nextActive,
+            updatedAt: now,
+          })
+          .returning();
+        const insertedRow = inserted[0];
+        if (insertedRow) {
+          updatedRows.push(insertedRow);
+        }
+        changes.push({
+          slug: seedPkg.slug,
+          previousPriceBdt: seedPkg.priceBdt,
+          nextPriceBdt: update.priceBdt,
+          previousMaxSlots: seedPkg.maxSlotsPerDistrict,
+          nextMaxSlots,
+          previousActive: seedPkg.isActive,
+          nextActive,
+        });
+        continue;
+      }
+
+      throw new PricingPackageNotFoundError(update.idOrSlug);
+    }
+
+    await writeAuditLog(tx, {
+      adminUserId: params.adminUserId,
+      action: "pricing.update",
+      targetType: "pricing_package",
+      targetId: changes.length === 1 ? String(changes[0]?.slug ?? "single") : "bulk",
+      diffJson: {
+        count: changes.length,
+        changes,
+      },
+      ipHash: params.ipHash,
+    });
+
+    return updatedRows;
+  });
 }

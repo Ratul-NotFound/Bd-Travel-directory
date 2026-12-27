@@ -1,0 +1,1008 @@
+---
+import { OFFICIAL_DISTRICT_SLUGS } from "@64places/config";
+import {
+  getDb,
+  hasAdminRole,
+  isDbConfigured,
+  listAllDistrictOverrides,
+  listOpenUserReports,
+  type AutonomousProposalRow,
+  type DbLike,
+  type DistrictLiveOverrideRow,
+} from "@64places/db";
+import AdminLayout from "../../components/admin/AdminLayout.astro";
+import Badge from "../../components/ui/Badge.astro";
+import Card from "../../components/ui/Card.astro";
+import { getContentSource } from "../../lib/content/index.js";
+import { withTimeout } from "../../lib/db-timeout.js";
+
+export const prerender = false;
+
+Astro.response.headers.set("X-Robots-Tag", "noindex, nofollow, noarchive");
+Astro.response.headers.set("Cache-Control", "no-store");
+
+const adminUser = Astro.locals.adminUser ?? null;
+const canManage = adminUser ? hasAdminRole(adminUser.role, ["super_admin", "moderator"]) : false;
+
+const districtFilter = Astro.url.searchParams.get("district")?.trim() ?? "";
+
+const districtNameBySlug = new Map<string, string>();
+try {
+  const districts = await getContentSource().listDistricts();
+  for (const district of districts) {
+    districtNameBySlug.set(district.slug, district.name.en);
+  }
+} catch {
+  // Fallback to slug formatting when local content index is unavailable.
+}
+
+function formatDistrictName(slug: string): string {
+  const found = districtNameBySlug.get(slug);
+  if (found) {
+    return found;
+  }
+  return slug
+    .split("-")
+    .map((part) => (part ? part[0]!.toUpperCase() + part.slice(1) : ""))
+    .join(" ");
+}
+
+const allDistrictOptions = [...OFFICIAL_DISTRICT_SLUGS]
+  .map((slug) => ({ slug, label: formatDistrictName(slug) }))
+  .sort((a, b) => a.label.localeCompare(b.label));
+
+const dbConfigured = isDbConfigured();
+let db: DbLike | null = null;
+try {
+  db = getDb();
+} catch {
+  db = null;
+}
+
+let dbNotice: { title: string; body: string } | null = null;
+let overrides: DistrictLiveOverrideRow[] = [];
+let userReports: AutonomousProposalRow[] = [];
+
+if (!dbConfigured || !db) {
+  dbNotice = {
+    title: "Database connection is not configured",
+    body: "Set DATABASE_URL to your Neon PostgreSQL instance and run pnpm db:migrate + pnpm db:seed to manage live 64-district overrides and visitor reports.",
+  };
+} else {
+  try {
+    const [loadedOverrides, loadedReports] = await withTimeout(
+      Promise.all([
+        listAllDistrictOverrides(db, {
+          districtSlug: districtFilter || undefined,
+        }),
+        listOpenUserReports(db),
+      ]),
+      4000,
+    );
+    overrides = loadedOverrides;
+    userReports = loadedReports;
+  } catch {
+    dbNotice = {
+      title: "Unable to load 64-district overrides",
+      body: "The Neon PostgreSQL query timed out or returned an error. Please refresh to retry.",
+    };
+  }
+}
+
+const overrideTypes = [
+  { value: "advisory", label: "Travel Advisory" },
+  { value: "fare_update", label: "Fare / Transport Update" },
+  { value: "seasonal_notice", label: "Seasonal Notice" },
+  { value: "permit_alert", label: "Permit / Entry Alert" },
+] as const;
+
+const severities = [
+  { value: "info", label: "Info" },
+  { value: "warning", label: "Warning" },
+  { value: "critical", label: "Critical" },
+] as const;
+
+function severityVariant(severity: string): "river" | "brass" | "terracotta" | "neutral" {
+  switch (severity) {
+    case "critical":
+    case "high":
+      return "terracotta";
+    case "warning":
+    case "medium":
+      return "brass";
+    case "info":
+    case "low":
+      return "river";
+    default:
+      return "neutral";
+  }
+}
+
+function formatDateDhaka(date: Date | null): string {
+  if (!date) {
+    return "No expiry";
+  }
+  return date.toLocaleString("en-US", {
+    timeZone: "Asia/Dhaka",
+    month: "short",
+    day: "numeric",
+    year: "numeric",
+    hour: "2-digit",
+    minute: "2-digit",
+  });
+}
+
+const districtLabelsJson = JSON.stringify(
+  Object.fromEntries(allDistrictOptions.map((d) => [d.slug, d.label])),
+);
+---
+
+<AdminLayout title="64 Districts & Overrides" activeSection="districts">
+  <div class="space-y-6">
+    <!-- Header -->
+    <div
+      class="flex flex-col gap-3 border-b border-border-subtle pb-5 sm:flex-row sm:items-end sm:justify-between"
+    >
+      <div>
+        <p class="text-xs font-bold uppercase tracking-wider text-river">
+          64-Zilla Live Editorial Control
+        </p>
+        <h1 class="mt-1 font-display text-2xl font-bold tracking-tight text-ink sm:text-3xl">
+          District Live Overrides &amp; Visitor Reports
+        </h1>
+        <p class="mt-1 text-sm text-ink-secondary">
+          Publish instant bilingual advisories, transport fare alerts, and permit notices to any
+          of the 64 districts without waiting for a static rebuild.
+        </p>
+      </div>
+      <div class="flex flex-wrap items-center gap-2.5">
+        <Badge variant="river" size="md">
+          <span data-override-count>{overrides.length}</span> overrides
+        </Badge>
+        <Badge variant={userReports.length > 0 ? "terracotta" : "neutral"} size="md">
+          {userReports.length} open user reports
+        </Badge>
+      </div>
+    </div>
+
+    {
+      !canManage && (
+        <div role="status" class="rounded-lg border border-brass bg-brass-soft p-4 text-sm text-ink">
+          <p class="font-semibold text-brass">Read-only view for Finance role</p>
+          <p class="mt-1 text-xs leading-relaxed text-ink-secondary">
+            Finance operators can inspect live district overrides and visitor reports. Publishing,
+            toggling, or deleting overrides requires <strong>Super Admin</strong> or{" "}
+            <strong>Moderator</strong> role.
+          </p>
+        </div>
+      )
+    }
+
+    {
+      dbNotice && (
+        <div role="status" class="rounded-lg border border-brass bg-brass-soft p-4 text-sm text-ink">
+          <p class="font-semibold text-brass">{dbNotice.title}</p>
+          <p class="mt-1 text-xs leading-relaxed text-ink-secondary">{dbNotice.body}</p>
+        </div>
+      )
+    }
+
+    <!-- Live action feedback banner -->
+    <div
+      data-override-feedback
+      hidden
+      role="status"
+      aria-live="polite"
+      class="rounded-lg border px-4 py-3 text-sm font-medium"
+    >
+    </div>
+
+    <!-- Publish Live Override Form -->
+    {
+      canManage && (
+        <Card padding="md">
+          <div class="border-b border-border-subtle pb-3">
+            <h2 class="font-display text-xl font-bold text-ink">Publish Live District Override</h2>
+            <p class="text-xs text-ink-secondary">
+              Immediately appears via <code>/api/v1/placements/:district</code> on matching public district
+              pages.
+            </p>
+          </div>
+
+          <form
+            data-create-override-form
+            data-district-labels={districtLabelsJson}
+            class="space-y-4 pt-3"
+          >
+            <div class="grid gap-4 sm:grid-cols-3">
+              <div>
+                <label
+                  for="override-district"
+                  class="block text-xs font-bold uppercase tracking-wide text-ink-muted"
+                >
+                  District (64 Zillas)
+                </label>
+                <select
+                  id="override-district"
+                  name="districtSlug"
+                  required
+                  class="mt-1 min-h-[44px] w-full rounded-md border border-border-strong bg-app px-3 py-2 text-sm text-ink"
+                >
+                  {allDistrictOptions.map((district) => (
+                    <option
+                      value={district.slug}
+                      selected={districtFilter === district.slug}
+                    >
+                      {district.label} ({district.slug})
+                    </option>
+                  ))}
+                </select>
+              </div>
+
+              <div>
+                <label
+                  for="override-type"
+                  class="block text-xs font-bold uppercase tracking-wide text-ink-muted"
+                >
+                  Notice Type
+                </label>
+                <select
+                  id="override-type"
+                  name="overrideType"
+                  required
+                  class="mt-1 min-h-[44px] w-full rounded-md border border-border-strong bg-app px-3 py-2 text-sm text-ink"
+                >
+                  {overrideTypes.map((item) => (
+                    <option value={item.value}>{item.label}</option>
+                  ))}
+                </select>
+              </div>
+
+              <div>
+                <label
+                  for="override-severity"
+                  class="block text-xs font-bold uppercase tracking-wide text-ink-muted"
+                >
+                  Severity
+                </label>
+                <select
+                  id="override-severity"
+                  name="severity"
+                  required
+                  class="mt-1 min-h-[44px] w-full rounded-md border border-border-strong bg-app px-3 py-2 text-sm text-ink"
+                >
+                  {severities.map((item) => (
+                    <option value={item.value}>{item.label}</option>
+                  ))}
+                </select>
+              </div>
+            </div>
+
+            <div class="grid gap-4 sm:grid-cols-2">
+              <div>
+                <label
+                  for="override-title-en"
+                  class="block text-xs font-bold uppercase tracking-wide text-ink-muted"
+                >
+                  Title (English)
+                </label>
+                <input
+                  id="override-title-en"
+                  name="titleEn"
+                  type="text"
+                  required
+                  maxlength="160"
+                  placeholder="e.g. Marine Drive CNG Fare Update"
+                  class="mt-1 min-h-[44px] w-full rounded-md border border-border-strong bg-app px-3 py-2 text-sm text-ink"
+                />
+              </div>
+
+              <div>
+                <label
+                  for="override-title-bn"
+                  class="block text-xs font-bold uppercase tracking-wide text-ink-muted"
+                >
+                  Title (Bangla)
+                </label>
+                <input
+                  id="override-title-bn"
+                  name="titleBn"
+                  type="text"
+                  required
+                  maxlength="160"
+                  placeholder="যেমন: মেরিন ড্রাইভ সিএনজি ভাড়া হালনাগাদ"
+                  class="mt-1 min-h-[44px] w-full rounded-md border border-border-strong bg-app px-3 py-2 font-bangla text-sm text-ink"
+                />
+              </div>
+            </div>
+
+            <div class="grid gap-4 sm:grid-cols-2">
+              <div>
+                <label
+                  for="override-body-en"
+                  class="block text-xs font-bold uppercase tracking-wide text-ink-muted"
+                >
+                  Details (English)
+                </label>
+                <textarea
+                  id="override-body-en"
+                  name="bodyEn"
+                  rows="3"
+                  required
+                  maxlength="1000"
+                  placeholder="Concise verified guidance for travelers..."
+                  class="mt-1 w-full rounded-md border border-border-strong bg-app px-3 py-2 text-sm text-ink"
+                />
+              </div>
+
+              <div>
+                <label
+                  for="override-body-bn"
+                  class="block text-xs font-bold uppercase tracking-wide text-ink-muted"
+                >
+                  Details (Bangla)
+                </label>
+                <textarea
+                  id="override-body-bn"
+                  name="bodyBn"
+                  rows="3"
+                  required
+                  maxlength="1000"
+                  placeholder="ভ্রমণকারীদের জন্য যাচাইকৃত নির্দেশনা..."
+                  class="mt-1 w-full rounded-md border border-border-strong bg-app px-3 py-2 font-bangla text-sm text-ink"
+                />
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-4 border-t border-border-subtle pt-3 sm:flex-row sm:items-end sm:justify-between">
+              <div class="flex flex-wrap items-center gap-5">
+                <div>
+                  <label
+                    for="override-expires-at"
+                    class="block text-xs font-bold uppercase tracking-wide text-ink-muted"
+                  >
+                    Optional Expiry (Local Time)
+                  </label>
+                  <input
+                    id="override-expires-at"
+                    name="expiresAtLocal"
+                    type="datetime-local"
+                    class="mt-1 min-h-[44px] rounded-md border border-border-strong bg-app px-3 py-2 text-sm text-ink"
+                  />
+                </div>
+                <label class="inline-flex min-h-[44px] cursor-pointer items-center gap-2 pt-4 text-sm font-semibold text-ink">
+                  <input
+                    type="checkbox"
+                    name="active"
+                    checked
+                    class="h-4 w-4 rounded border-border-strong accent-river"
+                  />
+                  <span>Publish Active Immediately</span>
+                </label>
+              </div>
+
+              <button
+                type="submit"
+                data-create-override-btn
+                class="inline-flex min-h-[44px] items-center justify-center rounded-md bg-river px-5 py-2.5 text-sm font-semibold text-on-accent transition-colors hover:bg-river-hover disabled:opacity-60"
+              >
+                Publish Live Override
+              </button>
+            </div>
+          </form>
+        </Card>
+      )
+    }
+
+    <!-- Active Overrides Table -->
+    <section
+      aria-labelledby="overrides-table-heading"
+      class="rounded-lg border border-border-subtle bg-card shadow-card"
+    >
+      <div
+        class="flex flex-col gap-3 border-b border-border-subtle px-5 py-4 sm:flex-row sm:items-center sm:justify-between"
+      >
+        <div>
+          <h2 id="overrides-table-heading" class="font-display text-xl font-bold text-ink">
+            Active &amp; Scheduled Live Overrides
+          </h2>
+          <p class="text-xs text-ink-secondary">
+            Toggle visibility or remove expired district notices in real time.
+          </p>
+        </div>
+
+        <form method="get" action="/admin/districts" class="flex items-center gap-2">
+          <label for="filter-district" class="sr-only">Filter by district</label>
+          <select
+            id="filter-district"
+            name="district"
+            class="min-h-[44px] rounded-md border border-border-strong bg-app px-3 py-2 text-xs font-semibold text-ink"
+          >
+            <option value="">All 64 Districts</option>
+            {
+              allDistrictOptions.map((district) => (
+                <option value={district.slug} selected={districtFilter === district.slug}>
+                  {district.label}
+                </option>
+              ))
+            }
+          </select>
+          <button
+            type="submit"
+            class="min-h-[44px] rounded-md border border-border-strong bg-app px-3 py-2 text-xs font-semibold text-ink hover:bg-surface-muted"
+          >
+            Filter
+          </button>
+        </form>
+      </div>
+
+      <div class="overflow-x-auto">
+        <table class="w-full border-collapse text-left text-sm">
+          <thead>
+            <tr class="border-b border-border-subtle bg-surface-muted text-xs font-bold uppercase tracking-wider text-ink-muted">
+              <th scope="col" class="px-4 py-3">District</th>
+              <th scope="col" class="px-3 py-3">Type / Severity</th>
+              <th scope="col" class="px-3 py-3">Bilingual Notice</th>
+              <th scope="col" class="px-3 py-3">Status &amp; Expiry</th>
+              <th scope="col" class="px-4 py-3 text-right">Actions</th>
+            </tr>
+          </thead>
+          <tbody
+            class="divide-y divide-border-subtle"
+            data-overrides-tbody
+            data-can-manage={canManage ? "true" : "false"}
+          >
+            {
+              overrides.length === 0 ? (
+                <tr data-empty-overrides-row>
+                  <td colspan="5" class="px-4 py-8 text-center text-sm text-ink-muted">
+                    No live overrides published for the selected filter.
+                  </td>
+                </tr>
+              ) : (
+                overrides.map((item) => (
+                  <tr
+                    data-override-row={item.id}
+                    data-active={item.active ? "true" : "false"}
+                    class="hover:bg-surface-muted"
+                  >
+                    <td class="px-4 py-3 align-top">
+                      <div class="font-semibold text-ink">
+                        {formatDistrictName(item.districtSlug)}
+                      </div>
+                      <div class="font-mono text-xs text-ink-muted">{item.districtSlug}</div>
+                    </td>
+                    <td class="px-3 py-3 align-top">
+                      <div class="flex flex-col items-start gap-1">
+                        <Badge variant={severityVariant(item.severity)}>{item.severity}</Badge>
+                        <span class="font-mono text-xs text-ink-secondary">
+                          {item.overrideType}
+                        </span>
+                      </div>
+                    </td>
+                    <td class="max-w-md px-3 py-3 align-top">
+                      <div class="font-semibold text-ink">{item.titleEn}</div>
+                      <div class="font-bangla text-xs text-ink-secondary">{item.titleBn}</div>
+                      <p class="mt-1 line-clamp-2 text-xs text-ink-muted">{item.bodyEn}</p>
+                    </td>
+                    <td class="px-3 py-3 align-top">
+                      <div class="flex flex-col items-start gap-1">
+                        <span
+                          data-override-status-badge
+                          class:list={[
+                            "inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold",
+                            item.active
+                              ? "border-paddy bg-paddy-soft text-paddy"
+                              : "border-border-subtle bg-surface-muted text-ink-secondary",
+                          ]}
+                        >
+                          {item.active ? "Active" : "Paused"}
+                        </span>
+                        <span class="text-xs text-ink-muted">
+                          {formatDateDhaka(item.expiresAt)}
+                        </span>
+                      </div>
+                    </td>
+                    <td class="px-4 py-3 text-right align-top">
+                      {canManage ? (
+                        <div class="inline-flex flex-wrap items-center justify-end gap-2">
+                          <button
+                            type="button"
+                            data-override-toggle-btn
+                            data-override-id={item.id}
+                            data-current-active={item.active ? "true" : "false"}
+                            class="min-h-[44px] rounded-md border border-border-strong bg-app px-3 py-1.5 text-xs font-semibold text-ink hover:bg-surface-muted disabled:opacity-60"
+                          >
+                            {item.active ? "Pause" : "Activate"}
+                          </button>
+                          <button
+                            type="button"
+                            data-override-delete-btn
+                            data-override-id={item.id}
+                            class="min-h-[44px] rounded-md border border-terracotta bg-terracotta-soft px-3 py-1.5 text-xs font-semibold text-terracotta hover:bg-card disabled:opacity-60"
+                          >
+                            Delete
+                          </button>
+                        </div>
+                      ) : (
+                        <span class="text-xs text-ink-muted">Read-only</span>
+                      )}
+                    </td>
+                  </tr>
+                ))
+              )
+            }
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Visitor Submitted Reports Queue (autonomousProposals where source = "user_report") -->
+    <section
+      aria-labelledby="user-reports-heading"
+      class="rounded-lg border border-border-subtle bg-card shadow-card"
+    >
+      <div
+        class="flex flex-col gap-3 border-b border-border-subtle px-5 py-4 sm:flex-row sm:items-center sm:justify-between"
+      >
+        <div>
+          <h2 id="user-reports-heading" class="font-display text-xl font-bold text-ink">
+            Visitor Submitted Reports Queue
+          </h2>
+          <p class="text-xs text-ink-secondary">
+            Open tickets from <code>/api/report</code> (<code>source = user_report</code>) awaiting editorial triage.
+          </p>
+        </div>
+        <a
+          href="/admin/autonomy"
+          class="inline-flex min-h-[44px] items-center rounded-md border border-border-strong bg-app px-4 py-2 text-xs font-semibold text-ink no-underline hover:bg-surface-muted"
+        >
+          Resolve in Autonomy Queue →
+        </a>
+      </div>
+
+      <div class="overflow-x-auto">
+        <table class="w-full border-collapse text-left text-sm">
+          <thead>
+            <tr class="border-b border-border-subtle bg-surface-muted text-xs font-bold uppercase tracking-wider text-ink-muted">
+              <th scope="col" class="px-4 py-3">District</th>
+              <th scope="col" class="px-3 py-3">Severity</th>
+              <th scope="col" class="px-3 py-3">Report Summary</th>
+              <th scope="col" class="px-3 py-3">Submitted</th>
+              <th scope="col" class="px-4 py-3 text-right">Resolution</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-border-subtle">
+            {
+              userReports.length === 0 ? (
+                <tr>
+                  <td colspan="5" class="px-4 py-8 text-center text-sm text-ink-muted">
+                    No open visitor reports in the queue.
+                  </td>
+                </tr>
+              ) : (
+                userReports.map((report) => (
+                  <tr class="hover:bg-surface-muted">
+                    <td class="px-4 py-3 align-top">
+                      <div class="font-semibold text-ink">
+                        {report.districtSlug ? formatDistrictName(report.districtSlug) : "General"}
+                      </div>
+                      {report.entityRef && (
+                        <div class="font-mono text-xs text-ink-muted">{report.entityRef}</div>
+                      )}
+                    </td>
+                    <td class="px-3 py-3 align-top">
+                      <Badge variant={severityVariant(report.severity)}>{report.severity}</Badge>
+                    </td>
+                    <td class="max-w-lg px-3 py-3 align-top">
+                      <div class="font-semibold text-ink">{report.title}</div>
+                      <p class="mt-0.5 text-xs text-ink-secondary">{report.summary}</p>
+                    </td>
+                    <td class="whitespace-nowrap px-3 py-3 align-top text-xs text-ink-muted">
+                      {formatDateDhaka(report.createdAt)}
+                    </td>
+                    <td class="px-4 py-3 text-right align-top">
+                      <a
+                        href="/admin/autonomy"
+                        class="inline-flex min-h-[44px] items-center rounded-md border border-border-strong bg-app px-3 py-1.5 text-xs font-semibold text-river no-underline hover:bg-surface-muted"
+                      >
+                        Resolve →
+                      </a>
+                    </td>
+                  </tr>
+                ))
+              )
+            }
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    const csrfToken =
+      document.querySelector('meta[name="csrf-token"]')?.getAttribute("content") ?? "";
+    const feedbackBox = document.querySelector<HTMLElement>("[data-override-feedback]");
+    const createForm = document.querySelector<HTMLFormElement>("[data-create-override-form]");
+    const createBtn = document.querySelector<HTMLButtonElement>("[data-create-override-btn]");
+    const overridesTbody = document.querySelector<HTMLTableSectionElement>("[data-overrides-tbody]");
+    const overrideCountSpan = document.querySelector<HTMLElement>("[data-override-count]");
+
+    let districtLabels: Record<string, string> = {};
+    try {
+      const rawLabels = createForm?.dataset.districtLabels;
+      if (rawLabels) {
+        districtLabels = JSON.parse(rawLabels) as Record<string, string>;
+      }
+    } catch {
+      districtLabels = {};
+    }
+
+    function showFeedback(message: string, tone: "success" | "error"): void {
+      if (!feedbackBox) {
+        return;
+      }
+      feedbackBox.textContent = message;
+      feedbackBox.hidden = false;
+      feedbackBox.classList.remove(
+        "border-paddy",
+        "bg-paddy-soft",
+        "text-paddy",
+        "border-terracotta",
+        "bg-terracotta-soft",
+        "text-terracotta",
+      );
+      if (tone === "success") {
+        feedbackBox.classList.add("border-paddy", "bg-paddy-soft", "text-paddy");
+      } else {
+        feedbackBox.classList.add("border-terracotta", "bg-terracotta-soft", "text-terracotta");
+      }
+      feedbackBox.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    }
+
+    function updateOverrideCount(): void {
+      if (!overrideCountSpan || !overridesTbody) {
+        return;
+      }
+      const rows = overridesTbody.querySelectorAll("[data-override-row]");
+      overrideCountSpan.textContent = String(rows.length);
+    }
+
+    function formatIsoDhaka(iso: string | null): string {
+      if (!iso) {
+        return "No expiry";
+      }
+      const d = new Date(iso);
+      if (Number.isNaN(d.getTime())) {
+        return "No expiry";
+      }
+      return d.toLocaleString("en-US", {
+        timeZone: "Asia/Dhaka",
+        month: "short",
+        day: "numeric",
+        year: "numeric",
+        hour: "2-digit",
+        minute: "2-digit",
+      });
+    }
+
+    function buildOverrideRowElement(item: {
+      id: string;
+      districtSlug: string;
+      overrideType: string;
+      severity: string;
+      titleEn: string;
+      titleBn: string;
+      bodyEn: string;
+      active: boolean;
+      expiresAt: string | null;
+    }): HTMLTableRowElement {
+      const tr = document.createElement("tr");
+      tr.dataset.overrideRow = item.id;
+      tr.dataset.active = item.active ? "true" : "false";
+      tr.className = "hover:bg-surface-muted";
+
+      const tdDistrict = document.createElement("td");
+      tdDistrict.className = "px-4 py-3 align-top";
+      const distName = document.createElement("div");
+      distName.className = "font-semibold text-ink";
+      distName.textContent = districtLabels[item.districtSlug] ?? item.districtSlug;
+      const distSlug = document.createElement("div");
+      distSlug.className = "font-mono text-xs text-ink-muted";
+      distSlug.textContent = item.districtSlug;
+      tdDistrict.append(distName, distSlug);
+
+      const tdType = document.createElement("td");
+      tdType.className = "px-3 py-3 align-top";
+      const typeWrap = document.createElement("div");
+      typeWrap.className = "flex flex-col items-start gap-1";
+      const sevBadge = document.createElement("span");
+      const sevTone =
+        item.severity === "critical"
+          ? "bg-terracotta-soft text-terracotta border-terracotta"
+          : item.severity === "warning"
+            ? "bg-brass-soft text-brass border-brass"
+            : "bg-river-soft text-river border-river";
+      sevBadge.className = `inline-flex items-center rounded-full border px-2.5 py-1 text-xs font-semibold leading-none whitespace-nowrap ${sevTone}`;
+      sevBadge.textContent = item.severity;
+      const typeText = document.createElement("span");
+      typeText.className = "font-mono text-xs text-ink-secondary";
+      typeText.textContent = item.overrideType;
+      typeWrap.append(sevBadge, typeText);
+      tdType.append(typeWrap);
+
+      const tdNotice = document.createElement("td");
+      tdNotice.className = "max-w-md px-3 py-3 align-top";
+      const tEn = document.createElement("div");
+      tEn.className = "font-semibold text-ink";
+      tEn.textContent = item.titleEn;
+      const tBn = document.createElement("div");
+      tBn.className = "font-bangla text-xs text-ink-secondary";
+      tBn.textContent = item.titleBn;
+      const bEn = document.createElement("p");
+      bEn.className = "mt-1 line-clamp-2 text-xs text-ink-muted";
+      bEn.textContent = item.bodyEn;
+      tdNotice.append(tEn, tBn, bEn);
+
+      const tdStatus = document.createElement("td");
+      tdStatus.className = "px-3 py-3 align-top";
+      const statusWrap = document.createElement("div");
+      statusWrap.className = "flex flex-col items-start gap-1";
+      const statusBadge = document.createElement("span");
+      statusBadge.dataset.overrideStatusBadge = "";
+      statusBadge.className = item.active
+        ? "inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold border-paddy bg-paddy-soft text-paddy"
+        : "inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold border-border-subtle bg-surface-muted text-ink-secondary";
+      statusBadge.textContent = item.active ? "Active" : "Paused";
+      const expSpan = document.createElement("span");
+      expSpan.className = "text-xs text-ink-muted";
+      expSpan.textContent = formatIsoDhaka(item.expiresAt);
+      statusWrap.append(statusBadge, expSpan);
+      tdStatus.append(statusWrap);
+
+      const tdActions = document.createElement("td");
+      tdActions.className = "px-4 py-3 text-right align-top";
+      const btnWrap = document.createElement("div");
+      btnWrap.className = "inline-flex flex-wrap items-center justify-end gap-2";
+
+      const toggleBtn = document.createElement("button");
+      toggleBtn.type = "button";
+      toggleBtn.dataset.overrideToggleBtn = "";
+      toggleBtn.dataset.overrideId = item.id;
+      toggleBtn.dataset.currentActive = item.active ? "true" : "false";
+      toggleBtn.className =
+        "min-h-[44px] rounded-md border border-border-strong bg-app px-3 py-1.5 text-xs font-semibold text-ink hover:bg-surface-muted disabled:opacity-60";
+      toggleBtn.textContent = item.active ? "Pause" : "Activate";
+
+      const deleteBtn = document.createElement("button");
+      deleteBtn.type = "button";
+      deleteBtn.dataset.overrideDeleteBtn = "";
+      deleteBtn.dataset.overrideId = item.id;
+      deleteBtn.className =
+        "min-h-[44px] rounded-md border border-terracotta bg-terracotta-soft px-3 py-1.5 text-xs font-semibold text-terracotta hover:bg-card disabled:opacity-60";
+      deleteBtn.textContent = "Delete";
+
+      btnWrap.append(toggleBtn, deleteBtn);
+      tdActions.append(btnWrap);
+
+      tr.append(tdDistrict, tdType, tdNotice, tdStatus, tdActions);
+      return tr;
+    }
+
+    createForm?.addEventListener("submit", async (event) => {
+      event.preventDefault();
+      if (!createBtn || createBtn.disabled) {
+        return;
+      }
+
+      const formData = new FormData(createForm);
+      const str = (key: string) => String(formData.get(key) ?? "").trim();
+      const rawLocalExpiry = str("expiresAtLocal");
+      let expiresAt: string | null = null;
+      if (rawLocalExpiry) {
+        const parsed = new Date(rawLocalExpiry);
+        if (Number.isNaN(parsed.getTime())) {
+          showFeedback("Invalid expiry date/time value.", "error");
+          return;
+        }
+        expiresAt = parsed.toISOString();
+      }
+
+      const activeCheckbox = createForm.querySelector<HTMLInputElement>('input[name="active"]');
+      const payload = {
+        districtSlug: str("districtSlug"),
+        overrideType: str("overrideType"),
+        severity: str("severity"),
+        titleEn: str("titleEn"),
+        titleBn: str("titleBn"),
+        bodyEn: str("bodyEn"),
+        bodyBn: str("bodyBn"),
+        active: activeCheckbox ? activeCheckbox.checked : true,
+        expiresAt,
+      };
+
+      createBtn.disabled = true;
+      const originalText = createBtn.textContent ?? "Publish Live Override";
+      createBtn.textContent = "Publishing...";
+
+      try {
+        const response = await fetch("/api/v1/admin/overrides", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            "x-csrf-token": csrfToken,
+          },
+          body: JSON.stringify(payload),
+        });
+
+        const result = (await response.json().catch(() => ({}))) as {
+          ok?: boolean;
+          message?: string;
+          override?: {
+            id: string;
+            districtSlug: string;
+            overrideType: string;
+            severity: string;
+            titleEn: string;
+            titleBn: string;
+            bodyEn: string;
+            active: boolean;
+            expiresAt: string | null;
+          };
+        };
+
+        if (response.ok && result.ok && result.override) {
+          if (overridesTbody) {
+            overridesTbody.querySelector("[data-empty-overrides-row]")?.remove();
+            overridesTbody.prepend(buildOverrideRowElement(result.override));
+            updateOverrideCount();
+          }
+          createForm.reset();
+          if (activeCheckbox) {
+            activeCheckbox.checked = true;
+          }
+          showFeedback(
+            `Published live ${result.override.overrideType} override for ${result.override.districtSlug}.`,
+            "success",
+          );
+          return;
+        }
+
+        showFeedback(
+          result.message || `Failed to publish override (status ${response.status}).`,
+          "error",
+        );
+      } catch {
+        showFeedback("Network error while publishing override.", "error");
+      } finally {
+        createBtn.disabled = false;
+        createBtn.textContent = originalText;
+      }
+    });
+
+    overridesTbody?.addEventListener("click", async (event) => {
+      const target = event.target as HTMLElement | null;
+      if (!target) {
+        return;
+      }
+
+      const toggleBtn = target.closest<HTMLButtonElement>("[data-override-toggle-btn]");
+      if (toggleBtn && !toggleBtn.disabled) {
+        const overrideId = toggleBtn.dataset.overrideId;
+        if (!overrideId) {
+          return;
+        }
+        const currentActive = toggleBtn.dataset.currentActive === "true";
+        const nextActive = !currentActive;
+
+        toggleBtn.disabled = true;
+        try {
+          const response = await fetch(`/api/v1/admin/overrides/${overrideId}`, {
+            method: "PATCH",
+            headers: {
+              "Content-Type": "application/json",
+              "x-csrf-token": csrfToken,
+            },
+            body: JSON.stringify({ active: nextActive }),
+          });
+          const result = (await response.json().catch(() => ({}))) as {
+            ok?: boolean;
+            message?: string;
+            override?: { active: boolean; districtSlug: string };
+          };
+
+          if (response.ok && result.ok && result.override) {
+            const row = toggleBtn.closest<HTMLTableRowElement>("[data-override-row]");
+            const isNowActive = result.override.active;
+            toggleBtn.dataset.currentActive = isNowActive ? "true" : "false";
+            toggleBtn.textContent = isNowActive ? "Pause" : "Activate";
+            if (row) {
+              row.dataset.active = isNowActive ? "true" : "false";
+              const badge = row.querySelector<HTMLElement>("[data-override-status-badge]");
+              if (badge) {
+                badge.textContent = isNowActive ? "Active" : "Paused";
+                badge.classList.remove(
+                  "border-paddy",
+                  "bg-paddy-soft",
+                  "text-paddy",
+                  "border-border-subtle",
+                  "bg-surface-muted",
+                  "text-ink-secondary",
+                );
+                if (isNowActive) {
+                  badge.classList.add("border-paddy", "bg-paddy-soft", "text-paddy");
+                } else {
+                  badge.classList.add(
+                    "border-border-subtle",
+                    "bg-surface-muted",
+                    "text-ink-secondary",
+                  );
+                }
+              }
+            }
+            showFeedback(
+              `Updated ${result.override.districtSlug} override (${isNowActive ? "Active" : "Paused"}).`,
+              "success",
+            );
+          } else {
+            showFeedback(
+              result.message || `Failed to update override (status ${response.status}).`,
+              "error",
+            );
+          }
+        } catch {
+          showFeedback("Network error while updating override.", "error");
+        } finally {
+          toggleBtn.disabled = false;
+        }
+        return;
+      }
+
+      const deleteBtn = target.closest<HTMLButtonElement>("[data-override-delete-btn]");
+      if (deleteBtn && !deleteBtn.disabled) {
+        const overrideId = deleteBtn.dataset.overrideId;
+        if (!overrideId) {
+          return;
+        }
+        deleteBtn.disabled = true;
+        try {
+          const response = await fetch(`/api/v1/admin/overrides/${overrideId}`, {
+            method: "DELETE",
+            headers: {
+              "x-csrf-token": csrfToken,
+            },
+          });
+          const result = (await response.json().catch(() => ({}))) as {
+            ok?: boolean;
+            message?: string;
+          };
+
+          if (response.ok && result.ok) {
+            deleteBtn.closest("tr")?.remove();
+            updateOverrideCount();
+            if (overridesTbody.querySelectorAll("[data-override-row]").length === 0) {
+              const emptyRow = document.createElement("tr");
+              emptyRow.dataset.emptyOverridesRow = "";
+              const td = document.createElement("td");
+              td.colSpan = 5;
+              td.className = "px-4 py-8 text-center text-sm text-ink-muted";
+              td.textContent = "No live overrides published for the selected filter.";
+              emptyRow.append(td);
+              overridesTbody.append(emptyRow);
+            }
+            showFeedback("Deleted district override and logged audit entry.", "success");
+          } else {
+            showFeedback(
+              result.message || `Failed to delete override (status ${response.status}).`,
+              "error",
+            );
+            deleteBtn.disabled = false;
+          }
+        } catch {
+          showFeedback("Network error while deleting override.", "error");
+          deleteBtn.disabled = false;
+        }
+      }
+    });
+  </script>
+</AdminLayout>
