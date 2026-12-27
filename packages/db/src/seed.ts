@@ -81,7 +81,7 @@ export async function seedDatabase(
   let adminSeeded = false;
   const email = options.adminEmail?.trim().toLowerCase();
   const password = options.adminPassword;
-  if ((options.seedAdmin || (email && password)) && email && password) {
+  if (options.seedAdmin === true && email && password) {
     const passwordHash = hashPassword(password);
     const name = options.adminName?.trim() || "64 Places Owner";
     await db
@@ -127,8 +127,8 @@ async function runCli(): Promise<void> {
 
   const args = new Set(process.argv.slice(2));
   const seedAdmin = args.has("--admin") || args.has("--seed-admin");
-  const adminEmail = process.env.INITIAL_ADMIN_EMAIL?.trim();
-  const adminPassword = process.env.INITIAL_ADMIN_PASSWORD;
+  const adminEmail = seedAdmin ? process.env.INITIAL_ADMIN_EMAIL?.trim() : undefined;
+  const adminPassword = seedAdmin ? process.env.INITIAL_ADMIN_PASSWORD : undefined;
 
   if (seedAdmin && (!adminEmail || !adminPassword)) {
     console.error("INITIAL_ADMIN_EMAIL and INITIAL_ADMIN_PASSWORD are required with --admin.");
@@ -137,11 +137,10 @@ async function runCli(): Promise<void> {
   }
 
   try {
-    const summary = await seedDatabase(db, {
-      seedAdmin,
-      adminEmail,
-      adminPassword,
-    });
+    const summary = await seedDatabase(
+      db,
+      seedAdmin ? { seedAdmin: true, adminEmail, adminPassword } : {},
+    );
     console.log(
       `Seeded ${summary.packagesCount} pricing packages, ${summary.settingsKeysCount} monetization settings, admin=${summary.adminSeeded}.`,
     );

@@ -411,6 +411,13 @@ export async function verifyGatewayPayment(
       };
     }
 
+    if (payment.status !== "pending") {
+      return {
+        ok: false,
+        reason: `Payment status is ${payment.status}, expected pending`,
+      };
+    }
+
     await tx
       .update(payments)
       .set({

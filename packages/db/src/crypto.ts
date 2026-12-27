@@ -5,6 +5,7 @@ const SCRYPT_R = 8;
 const SCRYPT_P = 1;
 const KEY_LENGTH = 64;
 const SALT_BYTES = 16;
+const HEX_RE = /^[0-9a-fA-F]+$/;
 
 /**
  * Hashes a plaintext password using salted Node `crypto.scryptSync`.
@@ -48,14 +49,21 @@ export function verifyPassword(plain: string, stored: string): boolean {
     p <= 0 ||
     !salt ||
     !expectedHex ||
-    expectedHex.length % 2 !== 0
+    !HEX_RE.test(salt) ||
+    !HEX_RE.test(expectedHex) ||
+    salt.length !== SALT_BYTES * 2 ||
+    expectedHex.length !== KEY_LENGTH * 2
   ) {
     return false;
   }
 
   try {
+    const saltBuf = Buffer.from(salt, "hex");
     const expectedBuf = Buffer.from(expectedHex, "hex");
-    const derivedBuf = scryptSync(plain, salt, expectedBuf.length, { N: n, r, p });
+    if (saltBuf.length !== SALT_BYTES || expectedBuf.length !== KEY_LENGTH) {
+      return false;
+    }
+    const derivedBuf = scryptSync(plain, salt, KEY_LENGTH, { N: n, r, p });
     if (derivedBuf.length !== expectedBuf.length) {
       return false;
     }

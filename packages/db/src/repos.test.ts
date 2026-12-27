@@ -396,6 +396,21 @@ describe("@64places/db client & crypto", () => {
     expect(verifyPassword("StrongPass#2026", "malformed-hash")).toBe(false);
     expect(verifyPassword("", hashA)).toBe(false);
   });
+
+  it("rejects non-hex and truncated scrypt hashes and salts without zero-byte bypass", () => {
+    const validSalt = "00112233445566778899aabbccddeeff";
+    const validHash = "ab".repeat(64);
+
+    expect(verifyPassword("anything", `scrypt$16384$8$1$${validSalt}$zzzz`)).toBe(false);
+    expect(verifyPassword("anything", `scrypt:16384:8:1:${validSalt}:zzzz`)).toBe(false);
+    expect(
+      verifyPassword("anything", `scrypt$16384$8$1$zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz$${validHash}`),
+    ).toBe(false);
+    expect(verifyPassword("anything", `scrypt$16384$8$1$${validSalt}$${"aa".repeat(16)}`)).toBe(
+      false,
+    );
+    expect(verifyPassword("anything", `scrypt$16384$8$1$00112233$${validHash}`)).toBe(false);
+  });
 });
 
 describe("@64places/db slot availability & partner application", () => {
@@ -903,5 +918,65 @@ describe("@64places/db placements, gateway verification, analytics, and settings
     expect(db.store.boost_campaigns[0]?.status).toBe("active");
     expect(db.store.boost_campaigns[0]?.startsAt).toEqual(now);
     expect(db.store.boost_campaigns[0]?.endsAt).toEqual(new Date("2027-01-26T12:00:00Z"));
+  });
+
+  it("rejects failed and refunded gateway payments without mutating status", async () => {
+    for (const badStatus of ["failed", "refunded"] as const) {
+      const db = createMockDb({
+        initial: {
+          partners: [{ id: "partner-bad", verified: true }],
+          pricing_packages: [{ id: "pkg-bad", durationDays: 30 }],
+          boost_campaigns: [
+            {
+              id: "camp-bad",
+              trackingCode: "64P-2026-BAD111",
+              partnerId: "partner-bad",
+              packageId: "pkg-bad",
+              districtSlug: "dhaka",
+              slot: "stay-slot",
+              status: "pending_payment",
+            },
+          ],
+          payments: [
+            {
+              id: "pay-bad",
+              campaignId: "camp-bad",
+              provider: "sslcommerz",
+              amountBdt: 4500,
+              currency: "BDT",
+              gatewayTranId: "SSLCZ-BAD-1",
+              status: badStatus,
+            },
+          ],
+        },
+      });
+
+      const res = await verifyGatewayPayment(
+        db,
+        {
+          gatewayTranId: "SSLCZ-BAD-1",
+          gatewayValId: "VAL-BAD-1",
+          paidAmountBdt: 4500,
+          rawPayload: { status: "VALID" },
+        },
+        now,
+      );
+
+      expect(res.ok).toBe(false);
+      expect(db.store.payments[0]?.status).toBe(badStatus);
+      expect(db.store.boost_campaigns[0]?.status).toBe("pending_payment");
+    }
+  });
+
+  it("does not seed or overwrite admin user unless seedAdmin is explicitly true", async () => {
+    const db = createMockDb();
+    const summary = await seedDatabase(db, {
+      seedAdmin: false,
+      adminEmail: "owner@64places.com",
+      adminPassword: "AdminPassword!2026",
+    });
+
+    expect(summary.adminSeeded).toBe(false);
+    expect(db.store.admin_users).toHaveLength(0);
   });
 });
