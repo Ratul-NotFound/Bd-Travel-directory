@@ -1,0 +1,901 @@
+---
+import {
+  getDb,
+  hasAdminRole,
+  isDbConfigured,
+  listAuditLogs,
+  listCronRuns,
+  listProposals,
+  type AutonomousProposalRow,
+  type CronRunRow,
+  type DbLike,
+  type ProposalStatus,
+  type RecentAuditLogEntry,
+} from "@64places/db";
+import {
+  DistrictLiveOverrideInputSchema,
+  type DistrictLiveOverrideInput,
+} from "@64places/schema";
+import AdminLayout from "../../components/admin/AdminLayout.astro";
+import Badge from "../../components/ui/Badge.astro";
+import Card from "../../components/ui/Card.astro";
+import { getContentSource } from "../../lib/content/index.js";
+import { withTimeout } from "../../lib/db-timeout.js";
+
+export const prerender = false;
+
+Astro.response.headers.set("X-Robots-Tag", "noindex, nofollow, noarchive");
+Astro.response.headers.set("Cache-Control", "no-store");
+
+const adminUser = Astro.locals.adminUser ?? null;
+const canManageProposals = adminUser
+  ? hasAdminRole(adminUser.role, ["super_admin", "moderator"])
+  : false;
+const canTriggerCron = adminUser ? hasAdminRole(adminUser.role, ["super_admin"]) : false;
+
+const rawStatusParam = Astro.url.searchParams.get("status")?.trim() ?? "open";
+const statusFilter: ProposalStatus | "all" =
+  rawStatusParam === "all" ||
+  rawStatusParam === "open" ||
+  rawStatusParam === "approved" ||
+  rawStatusParam === "dismissed"
+    ? rawStatusParam
+    : "open";
+
+const districtNameBySlug = new Map<string, string>();
+try {
+  const districts = await getContentSource().listDistricts();
+  for (const district of districts) {
+    districtNameBySlug.set(district.slug, district.name.en);
+  }
+} catch {
+  // Fallback to slug formatting when local content index is unavailable.
+}
+
+function formatDistrictName(slug: string | null): string {
+  if (!slug) {
+    return "Platform-wide";
+  }
+  const found = districtNameBySlug.get(slug);
+  if (found) {
+    return found;
+  }
+  return slug
+    .split("-")
+    .map((part) => (part ? part[0]!.toUpperCase() + part.slice(1) : ""))
+    .join(" ");
+}
+
+const dbConfigured = isDbConfigured();
+let db: DbLike | null = null;
+try {
+  db = getDb();
+} catch {
+  db = null;
+}
+
+let dbNotice: { title: string; body: string } | null = null;
+let proposals: AutonomousProposalRow[] = [];
+let cronRuns: CronRunRow[] = [];
+let auditLogs: RecentAuditLogEntry[] = [];
+
+if (!dbConfigured || !db) {
+  dbNotice = {
+    title: "Database connection is not configured",
+    body: "Set DATABASE_URL to your Neon PostgreSQL instance and run pnpm db:migrate + pnpm db:seed to inspect autonomous proposals, cron runs, and audit logs.",
+  };
+} else {
+  try {
+    const [loadedProposals, loadedRuns, loadedLogs] = await withTimeout(
+      Promise.all([listProposals(db, statusFilter, 100), listCronRuns(db, 25), listAuditLogs(db, 50)]),
+      4000,
+    );
+    proposals = loadedProposals;
+    cronRuns = loadedRuns;
+    auditLogs = loadedLogs;
+  } catch {
+    dbNotice = {
+      title: "Unable to load autonomy queue and telemetry",
+      body: "The Neon PostgreSQL query timed out or returned an error. Please refresh to retry.",
+    };
+  }
+}
+
+function sourceVariant(source: string): "river" | "paddy" | "terracotta" | "brass" | "neutral" {
+  switch (source) {
+    case "user_report":
+      return "terracotta";
+    case "link_checker":
+      return "brass";
+    case "freshness_cron":
+      return "river";
+    case "ai_drafter":
+      return "paddy";
+    default:
+      return "neutral";
+  }
+}
+
+function severityVariant(severity: string): "river" | "brass" | "terracotta" | "neutral" {
+  switch (severity) {
+    case "high":
+    case "critical":
+      return "terracotta";
+    case "medium":
+    case "warning":
+      return "brass";
+    case "low":
+    case "info":
+      return "river";
+    default:
+      return "neutral";
+  }
+}
+
+function statusVariant(status: string): "paddy" | "brass" | "neutral" {
+  switch (status) {
+    case "approved":
+      return "paddy";
+    case "open":
+      return "brass";
+    default:
+      return "neutral";
+  }
+}
+
+function cronStatusVariant(status: string): "paddy" | "brass" | "terracotta" | "neutral" {
+  switch (status) {
+    case "success":
+      return "paddy";
+    case "partial":
+      return "brass";
+    case "failed":
+      return "terracotta";
+    default:
+      return "neutral";
+  }
+}
+
+function formatDateDhaka(date: Date | null): string {
+  if (!date) {
+    return "—";
+  }
+  return date.toLocaleString("en-US", {
+    timeZone: "Asia/Dhaka",
+    month: "short",
+    day: "numeric",
+    year: "numeric",
+    hour: "2-digit",
+    minute: "2-digit",
+  });
+}
+
+function parseOverridePreview(payload: Record<string, unknown>): DistrictLiveOverrideInput | null {
+  const parsed = DistrictLiveOverrideInputSchema.safeParse(payload);
+  return parsed.success ? parsed.data : null;
+}
+
+function extractMetadataEntries(
+  payload: Record<string, unknown>,
+): Array<{ key: string; value: string }> {
+  return Object.entries(payload)
+    .slice(0, 6)
+    .map(([key, value]) => ({
+      key,
+      value:
+        typeof value === "string" || typeof value === "number" || typeof value === "boolean"
+          ? String(value)
+          : value === null
+            ? "null"
+            : JSON.stringify(value),
+    }));
+}
+
+function summarizeRecord(record: Record<string, unknown>): string {
+  const entries = Object.entries(record);
+  if (entries.length === 0) {
+    return "—";
+  }
+  return entries
+    .slice(0, 4)
+    .map(([key, value]) => {
+      const serialized =
+        typeof value === "string" || typeof value === "number" || typeof value === "boolean"
+          ? String(value)
+          : JSON.stringify(value);
+      return `${key}: ${serialized}`;
+    })
+    .join(" · ");
+}
+
+const statusTabs: Array<{ value: ProposalStatus | "all"; label: string }> = [
+  { value: "open", label: "Open Queue" },
+  { value: "approved", label: "Approved" },
+  { value: "dismissed", label: "Dismissed" },
+  { value: "all", label: "All Proposals" },
+];
+
+const openProposalCount = proposals.filter((p) => p.status === "open").length;
+---
+
+<AdminLayout title="Autonomy & Audit" activeSection="autonomy">
+  <div class="space-y-6">
+    <!-- Header -->
+    <div
+      class="flex flex-col gap-3 border-b border-border-subtle pb-5 sm:flex-row sm:items-end sm:justify-between"
+    >
+      <div>
+        <p class="text-xs font-bold uppercase tracking-wider text-river">
+          Guarded Autonomous Engine
+        </p>
+        <h1 class="mt-1 font-display text-2xl font-bold tracking-tight text-ink sm:text-3xl">
+          Autonomy Queue, Workers &amp; Audit Log
+        </h1>
+        <p class="mt-1 text-sm text-ink-secondary">
+          Review system-generated freshness alerts, broken partner links, visitor reports, and
+          optional AI drafts before anything touches live 64-district pages.
+        </p>
+      </div>
+      <div class="flex flex-wrap items-center gap-2.5">
+        <Badge variant={openProposalCount > 0 ? "terracotta" : "neutral"} size="md">
+          <span data-open-proposal-count>{openProposalCount}</span> open in view
+        </Badge>
+        <Badge variant="river" size="md">{cronRuns.length} recent cron runs</Badge>
+        <Badge variant="neutral" size="md">{auditLogs.length} audit entries</Badge>
+      </div>
+    </div>
+
+    {
+      !canManageProposals && (
+        <div role="status" class="rounded-lg border border-brass bg-brass-soft p-4 text-sm text-ink">
+          <p class="font-semibold text-brass">Read-only view for Finance role</p>
+          <p class="mt-1 text-xs leading-relaxed text-ink-secondary">
+            Finance operators can inspect autonomous proposals, cron runs, and audit logs.
+            Applying or dismissing proposals requires <strong>Super Admin</strong> or{" "}
+            <strong>Moderator</strong> role.
+          </p>
+        </div>
+      )
+    }
+
+    {
+      dbNotice && (
+        <div role="status" class="rounded-lg border border-brass bg-brass-soft p-4 text-sm text-ink">
+          <p class="font-semibold text-brass">{dbNotice.title}</p>
+          <p class="mt-1 text-xs leading-relaxed text-ink-secondary">{dbNotice.body}</p>
+        </div>
+      )
+    }
+
+    <!-- Live action feedback banner -->
+    <div
+      data-autonomy-feedback
+      hidden
+      role="status"
+      aria-live="polite"
+      class="rounded-lg border px-4 py-3 text-sm font-medium"
+    >
+    </div>
+
+    <!-- Manual Worker Triggers (super_admin only) -->
+    <Card padding="md">
+      <div
+        class="flex flex-col gap-3 border-b border-border-subtle pb-3 sm:flex-row sm:items-center sm:justify-between"
+      >
+        <div>
+          <h2 class="font-display text-xl font-bold text-ink">Manual Worker Triggers</h2>
+          <p class="text-xs text-ink-secondary">
+            Execute guarded maintenance workers on demand with{" "}
+            <code>trigger_source = &quot;admin_manual&quot;</code> (Super Admin only).
+          </p>
+        </div>
+        <Badge variant={canTriggerCron ? "paddy" : "neutral"}>
+          {canTriggerCron ? "Super Admin Unlocked" : "Super Admin Required"}
+        </Badge>
+      </div>
+
+      {
+        canTriggerCron ? (
+          <div class="space-y-3 pt-4">
+            <div class="flex flex-wrap gap-3">
+              <button
+                type="button"
+                data-cron-trigger="lifecycle"
+                class="min-h-[44px] rounded-md bg-river px-4 py-2 text-sm font-semibold text-on-accent transition-colors hover:bg-river-hover disabled:opacity-60"
+              >
+                Run Lifecycle
+              </button>
+              <button
+                type="button"
+                data-cron-trigger="freshness"
+                class="min-h-[44px] rounded-md border border-border-strong bg-app px-4 py-2 text-sm font-semibold text-ink transition-colors hover:bg-surface-muted disabled:opacity-60"
+              >
+                Run Freshness
+              </button>
+              <button
+                type="button"
+                data-cron-trigger="ai-refresh"
+                class="min-h-[44px] rounded-md border border-border-strong bg-app px-4 py-2 text-sm font-semibold text-ink transition-colors hover:bg-surface-muted disabled:opacity-60"
+              >
+                Run AI Refresh
+              </button>
+            </div>
+            <div
+              data-cron-feedback
+              hidden
+              role="status"
+              aria-live="polite"
+              class="rounded-md border border-border-subtle bg-surface-muted px-3 py-2 font-mono text-xs text-ink"
+            >
+            </div>
+          </div>
+        ) : (
+          <p class="pt-3 text-xs text-ink-muted">
+            Manual cron worker execution is restricted to the <strong>super_admin</strong> role.
+          </p>
+        )
+      }
+    </Card>
+
+    <!-- Guarded Autonomy Queue -->
+    <section
+      aria-labelledby="proposals-queue-heading"
+      class="rounded-lg border border-border-subtle bg-card shadow-card"
+    >
+      <div
+        class="flex flex-col gap-3 border-b border-border-subtle px-5 py-4 sm:flex-row sm:items-center sm:justify-between"
+      >
+        <div>
+          <h2 id="proposals-queue-heading" class="font-display text-xl font-bold text-ink">
+            Guarded Autonomy Queue
+          </h2>
+          <p class="text-xs text-ink-secondary">
+            Every recommendation requires explicit human confirmation before creating a live
+            district override.
+          </p>
+        </div>
+
+        <nav aria-label="Proposal status filter" class="flex flex-wrap gap-1.5">
+          {
+            statusTabs.map((tab) => {
+              const active = statusFilter === tab.value;
+              return (
+                <a
+                  href={`/admin/autonomy?status=${tab.value}`}
+                  aria-current={active ? "page" : undefined}
+                  class:list={[
+                    "inline-flex min-h-[44px] items-center rounded-md border px-3 py-1.5 text-xs font-semibold no-underline transition-colors",
+                    active
+                      ? "border-river bg-river text-on-accent"
+                      : "border-border-subtle bg-app text-ink-secondary hover:bg-surface-muted hover:text-ink",
+                  ]}
+                >
+                  {tab.label}
+                </a>
+              );
+            })
+          }
+        </nav>
+      </div>
+
+      <div class="divide-y divide-border-subtle" data-proposals-list>
+        {
+          proposals.length === 0 ? (
+            <div class="px-5 py-10 text-center text-sm text-ink-muted">
+              No autonomous proposals matching <strong>{statusFilter}</strong>.
+            </div>
+          ) : (
+            proposals.map((proposal) => {
+              const overridePreview = parseOverridePreview(proposal.proposedPayloadJson ?? {});
+              const metaEntries = overridePreview
+                ? []
+                : extractMetadataEntries(proposal.proposedPayloadJson ?? {});
+              const isOpen = proposal.status === "open";
+
+              return (
+                <article
+                  data-proposal-card={proposal.id}
+                  data-proposal-status={proposal.status}
+                  class="space-y-3 px-5 py-4"
+                >
+                  <div class="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
+                    <div class="space-y-1.5">
+                      <div class="flex flex-wrap items-center gap-2">
+                        <Badge variant={sourceVariant(proposal.source)}>{proposal.source}</Badge>
+                        <Badge variant={severityVariant(proposal.severity)}>
+                          {proposal.severity}
+                        </Badge>
+                        <Badge variant={statusVariant(proposal.status)}>
+                          <span data-proposal-status-text>{proposal.status}</span>
+                        </Badge>
+                        <span class="text-xs font-semibold text-ink">
+                          {formatDistrictName(proposal.districtSlug)}
+                        </span>
+                        {proposal.entityRef && (
+                          <span class="font-mono text-xs text-ink-muted">
+                            {proposal.entityRef}
+                          </span>
+                        )}
+                      </div>
+
+                      <h3 class="font-display text-lg font-bold text-ink">{proposal.title}</h3>
+                      <p class="text-sm leading-relaxed text-ink-secondary">{proposal.summary}</p>
+                      <p class="text-xs text-ink-muted">
+                        Created {formatDateDhaka(proposal.createdAt)}
+                        {proposal.reviewedAt
+                          ? ` · Reviewed ${formatDateDhaka(proposal.reviewedAt)}`
+                          : ""}
+                      </p>
+                    </div>
+
+                    {isOpen && canManageProposals && (
+                      <div class="flex shrink-0 flex-wrap items-center gap-2" data-proposal-actions>
+                        <button
+                          type="button"
+                          data-proposal-action="apply"
+                          data-proposal-id={proposal.id}
+                          class="min-h-[44px] rounded-md bg-river px-4 py-2 text-xs font-semibold text-on-accent transition-colors hover:bg-river-hover disabled:opacity-60"
+                        >
+                          {overridePreview ? "Apply Override" : "Mark Resolved"}
+                        </button>
+                        <button
+                          type="button"
+                          data-proposal-action="dismiss"
+                          data-proposal-id={proposal.id}
+                          class="min-h-[44px] rounded-md border border-border-strong bg-app px-4 py-2 text-xs font-semibold text-ink-secondary transition-colors hover:bg-surface-muted hover:text-ink disabled:opacity-60"
+                        >
+                          Dismiss
+                        </button>
+                      </div>
+                    )}
+                  </div>
+
+                  {overridePreview && (
+                    <div class="rounded-md border border-paddy bg-paddy-soft p-3.5 text-xs">
+                      <div class="mb-2 flex flex-wrap items-center justify-between gap-2">
+                        <span class="font-bold uppercase tracking-wider text-paddy">
+                          Proposed Live District Override Preview
+                        </span>
+                        <span class="font-mono text-ink-secondary">
+                          {overridePreview.districtSlug} · {overridePreview.overrideType} ·{" "}
+                          {overridePreview.severity}
+                        </span>
+                      </div>
+                      <div class="grid gap-3 sm:grid-cols-2">
+                        <div>
+                          <div class="font-semibold text-ink">{overridePreview.titleEn}</div>
+                          <p class="mt-1 text-ink-secondary">{overridePreview.bodyEn}</p>
+                        </div>
+                        <div>
+                          <div class="font-bangla font-semibold text-ink">
+                            {overridePreview.titleBn}
+                          </div>
+                          <p class="font-bangla mt-1 text-ink-secondary">
+                            {overridePreview.bodyBn}
+                          </p>
+                        </div>
+                      </div>
+                      {overridePreview.expiresAt && (
+                        <p class="mt-2 font-mono text-[11px] text-ink-muted">
+                          Expires: {overridePreview.expiresAt}
+                        </p>
+                      )}
+                    </div>
+                  )}
+
+                  {!overridePreview && metaEntries.length > 0 && (
+                    <dl class="grid gap-2 rounded-md border border-border-subtle bg-surface-muted p-3 text-xs sm:grid-cols-3">
+                      {metaEntries.map((entry) => (
+                        <div>
+                          <dt class="font-mono text-[11px] font-semibold uppercase text-ink-muted">
+                            {entry.key}
+                          </dt>
+                          <dd class="mt-0.5 break-all font-mono text-ink-secondary">
+                            {entry.value}
+                          </dd>
+                        </div>
+                      ))}
+                    </dl>
+                  )}
+                </article>
+              );
+            })
+          )
+        }
+      </div>
+    </section>
+
+    <!-- Recent cron_runs Table -->
+    <section
+      aria-labelledby="cron-runs-heading"
+      class="rounded-lg border border-border-subtle bg-card shadow-card"
+    >
+      <div class="border-b border-border-subtle px-5 py-4">
+        <h2 id="cron-runs-heading" class="font-display text-xl font-bold text-ink">
+          Recent Cron Executions (<code>cron_runs</code>)
+        </h2>
+        <p class="text-xs text-ink-secondary">
+          Structured telemetry across scheduled Vercel crons, GitHub Actions fallbacks, and manual
+          admin triggers.
+        </p>
+      </div>
+
+      <div class="overflow-x-auto">
+        <table class="w-full border-collapse text-left text-sm">
+          <thead>
+            <tr
+              class="border-b border-border-subtle bg-surface-muted text-xs font-bold uppercase tracking-wider text-ink-muted"
+            >
+              <th scope="col" class="px-4 py-3">Job</th>
+              <th scope="col" class="px-3 py-3">Trigger</th>
+              <th scope="col" class="px-3 py-3">Status</th>
+              <th scope="col" class="px-3 py-3">Metrics / Error</th>
+              <th scope="col" class="px-4 py-3">Started (BDT)</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-border-subtle" data-cron-runs-tbody>
+            {
+              cronRuns.length === 0 ? (
+                <tr data-empty-cron-row>
+                  <td colspan="5" class="px-4 py-8 text-center text-sm text-ink-muted">
+                    No cron runs recorded yet.
+                  </td>
+                </tr>
+              ) : (
+                cronRuns.map((run) => (
+                  <tr class="hover:bg-surface-muted">
+                    <td class="px-4 py-3 align-top font-mono text-xs font-semibold text-ink">
+                      {run.jobName}
+                    </td>
+                    <td class="px-3 py-3 align-top font-mono text-xs text-ink-secondary">
+                      {run.triggerSource}
+                    </td>
+                    <td class="px-3 py-3 align-top">
+                      <Badge variant={cronStatusVariant(run.status)}>{run.status}</Badge>
+                    </td>
+                    <td class="max-w-md px-3 py-3 align-top font-mono text-xs text-ink-secondary">
+                      <div>{summarizeRecord(run.metricsJson ?? {})}</div>
+                      {run.errorMessage && (
+                        <div class="mt-1 text-terracotta">{run.errorMessage}</div>
+                      )}
+                    </td>
+                    <td class="whitespace-nowrap px-4 py-3 align-top text-xs text-ink-muted">
+                      {formatDateDhaka(run.startedAt)}
+                    </td>
+                  </tr>
+                ))
+              )
+            }
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Immutable audit_logs Viewer -->
+    <section
+      aria-labelledby="audit-logs-heading"
+      class="rounded-lg border border-border-subtle bg-card shadow-card"
+    >
+      <div class="border-b border-border-subtle px-5 py-4">
+        <h2 id="audit-logs-heading" class="font-display text-xl font-bold text-ink">
+          Immutable Audit Log (<code>audit_logs</code>)
+        </h2>
+        <p class="text-xs text-ink-secondary">
+          Append-only record of payment approvals, campaign mutations, live district overrides,
+          proposal resolutions, and manual worker triggers.
+        </p>
+      </div>
+
+      <div class="overflow-x-auto">
+        <table class="w-full border-collapse text-left text-sm">
+          <thead>
+            <tr
+              class="border-b border-border-subtle bg-surface-muted text-xs font-bold uppercase tracking-wider text-ink-muted"
+            >
+              <th scope="col" class="px-4 py-3">Timestamp (BDT)</th>
+              <th scope="col" class="px-3 py-3">Actor</th>
+              <th scope="col" class="px-3 py-3">Action</th>
+              <th scope="col" class="px-3 py-3">Target</th>
+              <th scope="col" class="px-4 py-3">Details</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-border-subtle">
+            {
+              auditLogs.length === 0 ? (
+                <tr>
+                  <td colspan="5" class="px-4 py-8 text-center text-sm text-ink-muted">
+                    No audit log entries recorded yet.
+                  </td>
+                </tr>
+              ) : (
+                auditLogs.map((entry) => (
+                  <tr class="hover:bg-surface-muted">
+                    <td class="whitespace-nowrap px-4 py-3 align-top text-xs text-ink-muted">
+                      {formatDateDhaka(entry.createdAt)}
+                    </td>
+                    <td class="px-3 py-3 align-top">
+                      <div class="text-xs font-semibold text-ink">
+                        {entry.adminName ?? "System"}
+                      </div>
+                      {entry.adminEmail && (
+                        <div class="text-[11px] text-ink-muted">{entry.adminEmail}</div>
+                      )}
+                    </td>
+                    <td class="px-3 py-3 align-top">
+                      <Badge variant="river">{entry.action}</Badge>
+                    </td>
+                    <td class="px-3 py-3 align-top font-mono text-xs text-ink-secondary">
+                      <div>{entry.targetType}</div>
+                      <div class="text-[11px] text-ink-muted">{entry.targetId}</div>
+                    </td>
+                    <td class="max-w-md px-4 py-3 align-top font-mono text-xs text-ink-secondary">
+                      <div>{summarizeRecord(entry.diffJson ?? {})}</div>
+                      <div class="mt-0.5 text-[11px] text-ink-muted">ip: {entry.ipHash}</div>
+                    </td>
+                  </tr>
+                ))
+              )
+            }
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    const csrfToken =
+      document.querySelector('meta[name="csrf-token"]')?.getAttribute("content") ?? "";
+    const feedbackBox = document.querySelector<HTMLElement>("[data-autonomy-feedback]");
+    const openCountEl = document.querySelector<HTMLElement>("[data-open-proposal-count]");
+    const proposalsList = document.querySelector<HTMLElement>("[data-proposals-list]");
+    const cronFeedbackEl = document.querySelector<HTMLElement>("[data-cron-feedback]");
+    const cronRunsTbody = document.querySelector<HTMLTableSectionElement>("[data-cron-runs-tbody]");
+
+    function showFeedback(message: string, tone: "success" | "error"): void {
+      if (!feedbackBox) {
+        return;
+      }
+      feedbackBox.textContent = message;
+      feedbackBox.hidden = false;
+      feedbackBox.classList.remove(
+        "border-paddy",
+        "bg-paddy-soft",
+        "text-paddy",
+        "border-terracotta",
+        "bg-terracotta-soft",
+        "text-terracotta",
+      );
+      if (tone === "success") {
+        feedbackBox.classList.add("border-paddy", "bg-paddy-soft", "text-paddy");
+      } else {
+        feedbackBox.classList.add("border-terracotta", "bg-terracotta-soft", "text-terracotta");
+      }
+      feedbackBox.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    }
+
+    function updateOpenCount(): void {
+      if (!openCountEl || !proposalsList) {
+        return;
+      }
+      const remainingOpen = proposalsList.querySelectorAll('[data-proposal-status="open"]').length;
+      openCountEl.textContent = String(remainingOpen);
+    }
+
+    function markCardResolved(card: HTMLElement, nextStatus: "approved" | "dismissed"): void {
+      card.dataset.proposalStatus = nextStatus;
+      const statusText = card.querySelector<HTMLElement>("[data-proposal-status-text]");
+      if (statusText) {
+        statusText.textContent = nextStatus;
+      }
+      const actionsWrap = card.querySelector<HTMLElement>("[data-proposal-actions]");
+      if (actionsWrap) {
+        actionsWrap.remove();
+      }
+      updateOpenCount();
+    }
+
+    proposalsList?.addEventListener("click", async (event) => {
+      const target = event.target as HTMLElement | null;
+      const actionBtn = target?.closest<HTMLButtonElement>("[data-proposal-action]");
+      if (!actionBtn || actionBtn.disabled) {
+        return;
+      }
+
+      const proposalId = actionBtn.dataset.proposalId;
+      const action = actionBtn.dataset.proposalAction;
+      if (!proposalId || (action !== "apply" && action !== "dismiss")) {
+        return;
+      }
+
+      const card = actionBtn.closest<HTMLElement>("[data-proposal-card]");
+      const siblingButtons = card
+        ? Array.from(card.querySelectorAll<HTMLButtonElement>("[data-proposal-action]"))
+        : [actionBtn];
+      const originalLabel = actionBtn.textContent ?? "";
+
+      siblingButtons.forEach((btn) => {
+        btn.disabled = true;
+      });
+      actionBtn.textContent = action === "apply" ? "Applying..." : "Dismissing...";
+
+      try {
+        const response = await fetch(`/api/v1/admin/proposals/${proposalId}`, {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            "x-csrf-token": csrfToken,
+          },
+          body: JSON.stringify({ action }),
+        });
+
+        const result = (await response.json().catch(() => ({}))) as {
+          ok?: boolean;
+          code?: string;
+          message?: string;
+          currentStatus?: string;
+          proposal?: { status: string };
+          createdOverride?: { districtSlug: string } | null;
+        };
+
+        if (response.ok && result.ok && result.proposal) {
+          const nextStatus = result.proposal.status === "dismissed" ? "dismissed" : "approved";
+          if (card) {
+            markCardResolved(card, nextStatus);
+          }
+          if (action === "apply" && result.createdOverride) {
+            showFeedback(
+              `Proposal approved and live district override published for ${result.createdOverride.districtSlug}.`,
+              "success",
+            );
+          } else if (action === "apply") {
+            showFeedback("Proposal marked approved and logged to audit_logs.", "success");
+          } else {
+            showFeedback("Proposal dismissed and logged to audit_logs.", "success");
+          }
+          return;
+        }
+
+        if (response.status === 409 && result.code === "ALREADY_RESOLVED") {
+          const resolvedStatus =
+            result.currentStatus === "dismissed" ? "dismissed" : "approved";
+          if (card) {
+            markCardResolved(card, resolvedStatus);
+          }
+          showFeedback(
+            result.message || "This proposal was already resolved by another operator.",
+            "error",
+          );
+          return;
+        }
+
+        siblingButtons.forEach((btn) => {
+          btn.disabled = false;
+        });
+        actionBtn.textContent = originalLabel;
+        showFeedback(
+          result.message || `Unable to ${action} proposal (status ${response.status}).`,
+          "error",
+        );
+      } catch {
+        siblingButtons.forEach((btn) => {
+          btn.disabled = false;
+        });
+        actionBtn.textContent = originalLabel;
+        showFeedback(`Network error while trying to ${action} proposal.`, "error");
+      }
+    });
+
+    const cronButtons = Array.from(
+      document.querySelectorAll<HTMLButtonElement>("[data-cron-trigger]"),
+    );
+
+    function appendCronRunRow(job: string, status: string, result: Record<string, unknown>): void {
+      if (!cronRunsTbody) {
+        return;
+      }
+      cronRunsTbody.querySelector("[data-empty-cron-row]")?.remove();
+
+      const tr = document.createElement("tr");
+      tr.className = "hover:bg-surface-muted";
+
+      const tdJob = document.createElement("td");
+      tdJob.className = "px-4 py-3 align-top font-mono text-xs font-semibold text-ink";
+      tdJob.textContent = job;
+
+      const tdTrigger = document.createElement("td");
+      tdTrigger.className = "px-3 py-3 align-top font-mono text-xs text-ink-secondary";
+      tdTrigger.textContent = "admin_manual";
+
+      const tdStatus = document.createElement("td");
+      tdStatus.className = "px-3 py-3 align-top";
+      const badge = document.createElement("span");
+      const tone =
+        status === "failed"
+          ? "border-terracotta bg-terracotta-soft text-terracotta"
+          : status === "partial"
+            ? "border-brass bg-brass-soft text-brass"
+            : "border-paddy bg-paddy-soft text-paddy";
+      badge.className = `inline-flex items-center rounded-full border px-2.5 py-1 text-xs font-semibold leading-none ${tone}`;
+      badge.textContent = status;
+      tdStatus.append(badge);
+
+      const tdMetrics = document.createElement("td");
+      tdMetrics.className = "max-w-md px-3 py-3 align-top font-mono text-xs text-ink-secondary";
+      tdMetrics.textContent = Object.entries(result)
+        .slice(0, 4)
+        .map(([k, v]) => `${k}: ${typeof v === "object" ? JSON.stringify(v) : String(v)}`)
+        .join(" · ");
+
+      const tdTime = document.createElement("td");
+      tdTime.className = "whitespace-nowrap px-4 py-3 align-top text-xs text-ink-muted";
+      tdTime.textContent = new Date().toLocaleString("en-US", {
+        timeZone: "Asia/Dhaka",
+        month: "short",
+        day: "numeric",
+        year: "numeric",
+        hour: "2-digit",
+        minute: "2-digit",
+      });
+
+      tr.append(tdJob, tdTrigger, tdStatus, tdMetrics, tdTime);
+      cronRunsTbody.prepend(tr);
+    }
+
+    cronButtons.forEach((btn) => {
+      btn.addEventListener("click", async () => {
+        const job = btn.dataset.cronTrigger;
+        if (!job || btn.disabled) {
+          return;
+        }
+
+        const originalText = btn.textContent ?? "";
+        cronButtons.forEach((b) => {
+          b.disabled = true;
+        });
+        btn.textContent = `Running ${job}...`;
+
+        try {
+          const response = await fetch("/api/v1/admin/cron-trigger", {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json",
+              "x-csrf-token": csrfToken,
+            },
+            body: JSON.stringify({ job }),
+          });
+
+          const payload = (await response.json().catch(() => ({}))) as {
+            ok?: boolean;
+            job?: string;
+            message?: string;
+            result?: Record<string, unknown>;
+          };
+
+          if (response.ok && payload.ok && payload.result) {
+            const summaryText = `Completed ${job} (admin_manual): ${JSON.stringify(payload.result)}`;
+            if (cronFeedbackEl) {
+              cronFeedbackEl.textContent = summaryText;
+              cronFeedbackEl.hidden = false;
+            }
+            const runStatus =
+              typeof payload.result.status === "string" ? payload.result.status : "success";
+            appendCronRunRow(job, runStatus, payload.result);
+            showFeedback(`Manual ${job} run completed and logged.`, "success");
+          } else {
+            showFeedback(
+              payload.message || `Manual ${job} trigger failed (status ${response.status}).`,
+              "error",
+            );
+          }
+        } catch {
+          showFeedback(`Network error while triggering ${job} worker.`, "error");
+        } finally {
+          cronButtons.forEach((b) => {
+            b.disabled = false;
+          });
+          btn.textContent = originalText;
+        }
+      });
+    });
+  </script>
+</AdminLayout>

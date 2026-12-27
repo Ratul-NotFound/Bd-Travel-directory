@@ -1,8 +1,14 @@
-import type { DistrictBundle } from "@64places/schema";
+import {
+  DistrictLiveOverrideInputSchema,
+  type DistrictBundle,
+  type DistrictLiveOverrideInput,
+} from "@64places/schema";
 import { and, desc, eq, gt, inArray, isNotNull, isNull, lte } from "drizzle-orm";
 import type { DbLike } from "../client.js";
 import {
   adminSessions,
+  adminUsers,
+  auditLogs,
   autonomousProposals,
   boostCampaigns,
   cronRuns,
@@ -10,8 +16,12 @@ import {
   monetizationSettings,
   partners,
   type AutonomousProposalRow,
+  type CronRunRow,
+  type DistrictLiveOverrideRow,
   type PartnerRow,
 } from "../schema.js";
+import { writeAuditLog, type RecentAuditLogEntry } from "./admin-ops.js";
+import { InvalidOverrideInputError } from "./overrides.js";
 
 const MS_PER_DAY = 86_400_000;
 
@@ -676,5 +686,293 @@ export async function upsertSeasonalSpotlightSetting(
     valueJson,
     updatedBy: null,
     updatedAt: now,
+  });
+}
+
+export class ProposalNotFoundError extends Error {
+  readonly code = "PROPOSAL_NOT_FOUND" as const;
+
+  constructor(proposalId: string) {
+    super(`Autonomous proposal ${proposalId} not found`);
+    this.name = "ProposalNotFoundError";
+  }
+}
+
+export class ProposalAlreadyResolvedError extends Error {
+  readonly code = "ALREADY_RESOLVED" as const;
+  readonly currentStatus: string;
+
+  constructor(proposalId: string, currentStatus: string) {
+    super(`Autonomous proposal ${proposalId} is already resolved (${currentStatus})`);
+    this.name = "ProposalAlreadyResolvedError";
+    this.currentStatus = currentStatus;
+  }
+}
+
+export interface ApplyAutonomousProposalParams {
+  proposalId: string;
+  adminUserId: string;
+  overrideInput?: DistrictLiveOverrideInput | null;
+  notes?: string;
+  ipHash?: string;
+  now?: Date;
+}
+
+export interface ApplyAutonomousProposalResult {
+  proposal: AutonomousProposalRow;
+  createdOverride: DistrictLiveOverrideRow | null;
+}
+
+export interface DismissAutonomousProposalParams {
+  proposalId: string;
+  adminUserId: string;
+  notes?: string;
+  ipHash?: string;
+  now?: Date;
+}
+
+function resolveOverridePayloadForApply(
+  proposal: AutonomousProposalRow,
+  explicitOverrideInput: DistrictLiveOverrideInput | null | undefined,
+): DistrictLiveOverrideInput | null {
+  if (explicitOverrideInput !== undefined && explicitOverrideInput !== null) {
+    const parsed = DistrictLiveOverrideInputSchema.safeParse(explicitOverrideInput);
+    if (!parsed.success) {
+      const issues = parsed.error.issues.map((issue) => ({
+        path: issue.path.join("."),
+        message: issue.message,
+      }));
+      throw new InvalidOverrideInputError(
+        issues[0]?.message ?? "Invalid district override input.",
+        issues,
+      );
+    }
+    return parsed.data;
+  }
+
+  const parsedPayload = DistrictLiveOverrideInputSchema.safeParse(proposal.proposedPayloadJson);
+  return parsedPayload.success ? parsedPayload.data : null;
+}
+
+/**
+ * Atomically resolves an `open` autonomous proposal as `approved`, creating a live
+ * `district_live_overrides` row when a valid override payload is present (or provided),
+ * and recording a `proposal.apply` audit log. Rejects already-resolved proposals with
+ * `ProposalAlreadyResolvedError` (`409 ALREADY_RESOLVED`).
+ */
+export async function applyAutonomousProposalTransaction(
+  db: DbLike,
+  params: ApplyAutonomousProposalParams,
+): Promise<ApplyAutonomousProposalResult> {
+  const now = params.now ?? new Date();
+
+  return db.transaction(async (tx) => {
+    const rows = await tx
+      .select()
+      .from(autonomousProposals)
+      .where(eq(autonomousProposals.id, params.proposalId));
+    const existing = rows.find((row) => row.id === params.proposalId);
+
+    if (!existing) {
+      throw new ProposalNotFoundError(params.proposalId);
+    }
+    if (existing.status !== "open") {
+      throw new ProposalAlreadyResolvedError(params.proposalId, existing.status);
+    }
+
+    const overrideInput = resolveOverridePayloadForApply(existing, params.overrideInput);
+
+    const updatedRows = await tx
+      .update(autonomousProposals)
+      .set({
+        status: "approved",
+        reviewedBy: params.adminUserId,
+        reviewedAt: now,
+      })
+      .where(
+        and(eq(autonomousProposals.id, params.proposalId), eq(autonomousProposals.status, "open")),
+      )
+      .returning();
+
+    const updatedProposal = updatedRows.find((row) => row.id === params.proposalId);
+    if (!updatedProposal) {
+      throw new ProposalAlreadyResolvedError(params.proposalId, existing.status);
+    }
+
+    let createdOverride: DistrictLiveOverrideRow | null = null;
+    if (overrideInput) {
+      const expiresAt = overrideInput.expiresAt ? new Date(overrideInput.expiresAt) : null;
+      const inserted = await tx
+        .insert(districtLiveOverrides)
+        .values({
+          districtSlug: overrideInput.districtSlug,
+          overrideType: overrideInput.overrideType,
+          titleEn: overrideInput.titleEn,
+          titleBn: overrideInput.titleBn,
+          bodyEn: overrideInput.bodyEn,
+          bodyBn: overrideInput.bodyBn,
+          severity: overrideInput.severity,
+          active: true,
+          expiresAt,
+          createdBy: params.adminUserId,
+          createdAt: now,
+          updatedAt: now,
+        })
+        .returning();
+
+      createdOverride = inserted[0] ?? null;
+      if (!createdOverride) {
+        throw new Error("Failed to insert district live override from proposal");
+      }
+    }
+
+    const trimmedNotes = params.notes?.trim();
+    await writeAuditLog(tx, {
+      adminUserId: params.adminUserId,
+      action: "proposal.apply",
+      targetType: "autonomous_proposal",
+      targetId: params.proposalId,
+      diffJson: {
+        source: existing.source,
+        districtSlug: existing.districtSlug,
+        previousStatus: existing.status,
+        nextStatus: "approved",
+        createdOverrideId: createdOverride?.id ?? null,
+        ...(trimmedNotes ? { notes: trimmedNotes } : {}),
+      },
+      ipHash: params.ipHash,
+    });
+
+    return {
+      proposal: updatedProposal,
+      createdOverride,
+    };
+  });
+}
+
+/**
+ * Atomically marks an `open` autonomous proposal as `dismissed` and writes a
+ * `proposal.dismiss` audit log. Rejects already-resolved proposals with
+ * `ProposalAlreadyResolvedError` (`409 ALREADY_RESOLVED`).
+ */
+export async function dismissAutonomousProposal(
+  db: DbLike,
+  params: DismissAutonomousProposalParams,
+): Promise<AutonomousProposalRow> {
+  const now = params.now ?? new Date();
+
+  return db.transaction(async (tx) => {
+    const rows = await tx
+      .select()
+      .from(autonomousProposals)
+      .where(eq(autonomousProposals.id, params.proposalId));
+    const existing = rows.find((row) => row.id === params.proposalId);
+
+    if (!existing) {
+      throw new ProposalNotFoundError(params.proposalId);
+    }
+    if (existing.status !== "open") {
+      throw new ProposalAlreadyResolvedError(params.proposalId, existing.status);
+    }
+
+    const updatedRows = await tx
+      .update(autonomousProposals)
+      .set({
+        status: "dismissed",
+        reviewedBy: params.adminUserId,
+        reviewedAt: now,
+      })
+      .where(
+        and(eq(autonomousProposals.id, params.proposalId), eq(autonomousProposals.status, "open")),
+      )
+      .returning();
+
+    const updatedProposal = updatedRows.find((row) => row.id === params.proposalId);
+    if (!updatedProposal) {
+      throw new ProposalAlreadyResolvedError(params.proposalId, existing.status);
+    }
+
+    const trimmedNotes = params.notes?.trim();
+    await writeAuditLog(tx, {
+      adminUserId: params.adminUserId,
+      action: "proposal.dismiss",
+      targetType: "autonomous_proposal",
+      targetId: params.proposalId,
+      diffJson: {
+        source: existing.source,
+        districtSlug: existing.districtSlug,
+        previousStatus: existing.status,
+        nextStatus: "dismissed",
+        ...(trimmedNotes ? { notes: trimmedNotes } : {}),
+      },
+      ipHash: params.ipHash,
+    });
+
+    return updatedProposal;
+  });
+}
+
+/**
+ * Lists recent `cron_runs` ordered newest-first.
+ */
+export async function listCronRuns(db: DbLike, limit = 25): Promise<CronRunRow[]> {
+  const safeLimit = Math.max(1, Math.min(200, Math.floor(limit)));
+  const rows = await db.select().from(cronRuns).orderBy(desc(cronRuns.startedAt)).limit(safeLimit);
+
+  return rows.sort((a, b) => b.startedAt.getTime() - a.startedAt.getTime()).slice(0, safeLimit);
+}
+
+/**
+ * Lists recent immutable `audit_logs` ordered newest-first with resolved admin actor metadata.
+ */
+export async function listAuditLogs(db: DbLike, limit = 50): Promise<RecentAuditLogEntry[]> {
+  const safeLimit = Math.max(1, Math.min(250, Math.floor(limit)));
+  const rows = await db
+    .select()
+    .from(auditLogs)
+    .orderBy(desc(auditLogs.createdAt))
+    .limit(safeLimit);
+
+  const sortedRows = [...rows]
+    .sort((a, b) => b.createdAt.getTime() - a.createdAt.getTime())
+    .slice(0, safeLimit);
+
+  const adminIds = Array.from(
+    new Set(
+      sortedRows
+        .map((row) => row.adminUserId)
+        .filter((id): id is string => typeof id === "string" && id.length > 0),
+    ),
+  );
+
+  const adminInfoById = new Map<string, { name: string; email: string }>();
+  if (adminIds.length > 0) {
+    const admins = await db
+      .select({
+        id: adminUsers.id,
+        name: adminUsers.name,
+        email: adminUsers.email,
+      })
+      .from(adminUsers)
+      .where(inArray(adminUsers.id, adminIds));
+    for (const admin of admins) {
+      adminInfoById.set(admin.id, { name: admin.name, email: admin.email });
+    }
+  }
+
+  return sortedRows.map((row) => {
+    const admin = row.adminUserId ? adminInfoById.get(row.adminUserId) : undefined;
+    return {
+      id: row.id,
+      adminUserId: row.adminUserId ?? null,
+      adminName: admin?.name ?? null,
+      adminEmail: admin?.email ?? null,
+      action: row.action,
+      targetType: row.targetType,
+      targetId: row.targetId,
+      diffJson: row.diffJson ?? {},
+      ipHash: row.ipHash,
+      createdAt: row.createdAt,
+    };
   });
 }
