@@ -1,0 +1,311 @@
+---
+import { BRAND_NAME, SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
+import type { District, Place } from "@64places/schema";
+import FaqSection from "../../components/seo/FaqSection.astro";
+import JsonLd from "../../components/seo/JsonLd.astro";
+import Badge from "../../components/ui/Badge.astro";
+import Breadcrumb from "../../components/ui/Breadcrumb.astro";
+import Button from "../../components/ui/Button.astro";
+import Card from "../../components/ui/Card.astro";
+import { DIVISION_CODES, DIVISION_META } from "../../data/bangladesh-map-paths.js";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { getContentSource } from "../../lib/content/index.js";
+import { isSupportedLocale, localizedPath, pickText, toBanglaDigits } from "../../lib/i18n.js";
+import { buildHubCollectionJsonLd, type FaqItem } from "../../lib/seo.js";
+
+export function getStaticPaths() {
+  return SUPPORTED_LOCALES.map((lang) => ({ params: { lang } }));
+}
+
+const langParam = Astro.params.lang ?? "en";
+const lang: SupportedLocale = isSupportedLocale(langParam) ? langParam : "en";
+const isBangla = lang === "bn";
+
+const source = getContentSource();
+const [districts, allPlaces] = await Promise.all([
+  source.listDistricts(),
+  source.listAllPlaces(),
+]);
+const districtBySlug = new Map<string, District>(districts.map((d) => [d.slug, d]));
+
+const flagshipDistricts = districts.filter((d) => d.tier === "flagship");
+const unescoPlaces = allPlaces.filter((p) => p.unescoFlag);
+
+const pickByCategories = (cats: readonly Place["category"][], limit = 6) =>
+  allPlaces.filter((p) => cats.includes(p.category)).slice(0, limit);
+
+const natureGroups = [
+  {
+    title: isBangla ? "সমুদ্র, সৈকত ও দ্বীপ" : "Beaches, Coast & Islands",
+    places: pickByCategories(["beach", "island"], 6),
+  },
+  {
+    title: isBangla ? "পাহাড় ও উপত্যকা" : "Hills, Valleys & Cloud Peaks",
+    places: pickByCategories(["hill"], 6),
+  },
+  {
+    title: isBangla ? "হাওর ও প্রকৃতি" : "Haors, Swamps & Mangroves",
+    places: pickByCategories(["haor", "nature"], 6),
+  },
+];
+
+const faqs: FaqItem[] = isBangla
+  ? [
+      {
+        question: "বাংলাদেশে ভ্রমণের সেরা জায়গা কোনগুলো?",
+        answer:
+          "কক্সবাজার সমুদ্র সৈকত ও সেন্ট মার্টিন, বান্দরবানের পাহাড়, সিলেটের রাতারগুল ও জাফলং, সুন্দরবন ও ষাট গম্বুজ মসজিদ, সোমপুর মহাবিহার এবং টাঙ্গুয়ার হাওর বাংলাদেশের অন্যতম সেরা দর্শনীয় স্থান।",
+      },
+      {
+        question: "বাংলাদেশ ভ্রমণের সবচেয়ে ভালো সময় কখন?",
+        answer:
+          "নভেম্বর থেকে ফেব্রুয়ারি (শীতকাল) সমুদ্র, পাহাড় ও ঐতিহ্য ভ্রমণের জন্য সবচেয়ে আরামদায়ক। বর্ষায় (জুন–সেপ্টেম্বর) সিলেট ও সুনামগঞ্জের হাওর সবচেয়ে সুন্দর থাকে।",
+      },
+      {
+        question: "বিদেশি পর্যটকদের জন্য কি কোনো এলাকায় পারমিট লাগে?",
+        answer:
+          "পার্বত্য চট্টগ্রামের বান্দরবান, রাঙামাটি ও খাগড়াছড়িতে বিদেশি ভ্রমণকারীদের জন্য ভ্রমণ অনুমতি (পারমিট) প্রয়োজন হয়।",
+      },
+    ]
+  : [
+      {
+        question: "What are the best places to visit in Bangladesh?",
+        answer:
+          "Top destinations include Cox's Bazar and St. Martin's Island, Bandarban's cloud peaks, Sylhet's Ratargul Swamp Forest and Sada Pathor, UNESCO-listed Sundarbans, Sixty Dome Mosque in Bagerhat, Somapura Mahavihara in Naogaon, and Tanguar Haor.",
+      },
+      {
+        question: "When is the best time to visit Bangladesh?",
+        answer:
+          "November to February offers cool, dry weather ideal for beaches, hills, and heritage sites. June to September brings lush tea gardens and full monsoon water across Sylhet and Sunamganj haors.",
+      },
+      {
+        question: "Do travelers need permits for any districts in Bangladesh?",
+        answer:
+          "Foreign visitors require advance regional permits for Bandarban, Rangamati, and Khagrachari in the Chittagong Hill Tracts.",
+      },
+    ];
+
+const copy = isBangla
+  ? {
+      title: `বাংলাদেশের সেরা দর্শনীয় স্থান ২০২৬ — ৬৪ জেলার ভ্রমণ গাইড | ${BRAND_NAME}`,
+      description:
+        "বাংলাদেশে ঘোরার সেরা জায়গা: কক্সবাজার, বান্দরবান, সিলেট, সুন্দরবন, ইউনেস্কো ঐতিহ্য ও ৬৪ জেলার ঢাকা থেকে দূরত্ব, ভাড়া ও যাওয়ার উপায়।",
+      eyebrow: "সেরা ভ্রমণ তালিকা",
+      heading: "বাংলাদেশের সেরা দর্শনীয় স্থান (৬৪ জেলার সম্পূর্ণ গাইড)",
+      lead: "সমুদ্র, পাহাড়, হাওর, ম্যানগ্রোভ বন ও হাজার বছরের ইউনেস্কো ঐতিহ্য—বাংলাদেশের কোথায় যাবেন, ঢাকা থেকে কীভাবে যাবেন এবং কত খরচ হবে সব এক জায়গায়।",
+      unescoTitle: "বাংলাদেশের ৩টি ইউনেস্কো বিশ্ব ঐতিহ্য",
+      flagshipTitle: "১০টি শীর্ষ ভ্রমণ জেলা",
+      divisionTitle: "৮ বিভাগ অনুযায়ী সব ৬৪ জেলা",
+      routesLink: "ঢাকা থেকে রুট ও ভাড়া →",
+    }
+  : {
+      title: `Best Places to Visit in Bangladesh (2026) — Top Destinations & Routes | ${BRAND_NAME}`,
+      description:
+        "Discover the best places to visit in Bangladesh (BD): Cox's Bazar, Bandarban, Sylhet, Sundarbans, UNESCO sites, and all 64 districts with Dhaka routes & fares.",
+      eyebrow: "Complete Pillar Guide",
+      heading: "Best Places to Visit in Bangladesh",
+      lead: "Explore verified highlights across all 64 districts—from the world's longest sea beach and Chittagong Hill Tracts to haor wetlands, regional kitchens, and UNESCO World Heritage sites.",
+      unescoTitle: "3 UNESCO World Heritage Landmarks",
+      flagshipTitle: "Top 10 Flagship Travel Districts",
+      divisionTitle: "Browse All 64 Districts by Division",
+      routesLink: "Dhaka Route & Fares →",
+    };
+
+const canonicalPath = `/${lang}/best-places-in-bangladesh`;
+const siteBase = Astro.site ?? Astro.url;
+const canonicalUrl = new URL(canonicalPath, siteBase).href;
+const jsonLd = buildHubCollectionJsonLd({
+  canonicalUrl,
+  name: copy.heading,
+  description: copy.description,
+  lang,
+  items: flagshipDistricts.map((d) => ({
+    name: pickText(d.name, lang),
+    url: new URL(`/${lang}/districts/${d.slug}`, siteBase).href,
+  })),
+  breadcrumbs: [
+    { name: isBangla ? "হোম" : "Home", url: new URL(`/${lang}/`, siteBase).href },
+    { name: copy.heading, url: canonicalUrl },
+  ],
+  faqs,
+});
+---
+
+<BaseLayout
+  title={copy.title}
+  description={copy.description}
+  lang={lang}
+  alternatePaths={{
+    en: "/en/best-places-in-bangladesh",
+    bn: "/bn/best-places-in-bangladesh",
+  }}
+  canonicalPath={canonicalPath}
+>
+  <JsonLd data={jsonLd} />
+
+  <div class="flex flex-col gap-12 pb-16">
+    <header class="hub-hero border-b border-border-subtle">
+      <div class="mx-auto flex max-w-6xl flex-col gap-5 px-4 py-8 sm:px-6 sm:py-12">
+        <Breadcrumb
+          lang={lang}
+          items={[
+            { label: isBangla ? "হোম" : "Home", href: localizedPath(lang, "/") },
+            { label: copy.heading },
+          ]}
+        />
+        <Badge variant="river" class="w-fit">{copy.eyebrow}</Badge>
+        <h1 class="type-display m-0 font-bold text-ink">{copy.heading}</h1>
+        <p class="m-0 max-w-3xl text-base leading-relaxed text-ink-secondary sm:text-lg">
+          {copy.lead}
+        </p>
+        <div class="flex flex-wrap gap-2 pt-1">
+          <Button href={localizedPath(lang, "/districts")} variant="primary">
+            {isBangla ? "সব ৬৪ জেলা দেখুন" : "Browse All 64 Districts"}
+          </Button>
+          <Button href={localizedPath(lang, "/plan")} variant="secondary">
+            {isBangla ? "ট্রিপ প্ল্যানার" : "Trip Cost Planner"}
+          </Button>
+        </div>
+      </div>
+    </header>
+
+    <div class="mx-auto flex w-full max-w-6xl flex-col gap-12 px-4 sm:px-6">
+      <!-- Top 10 Flagships -->
+      <section aria-labelledby="flagship-heading" class="flex flex-col gap-5">
+        <h2 id="flagship-heading" class="type-title m-0 font-bold text-ink">{copy.flagshipTitle}</h2>
+        <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          {
+            flagshipDistricts.map((d) => {
+              const name = pickText(d.name, lang);
+              const km = isBangla ? `${toBanglaDigits(d.distanceFromDhakaKm)} কিমি` : `${d.distanceFromDhakaKm} km`;
+              return (
+                <Card href={localizedPath(lang, `/districts/${d.slug}`)} padding="md">
+                  {d.heroMedia && (
+                    <div slot="media" class="aspect-[16/10] w-full bg-surface-muted">
+                      <img
+                        src={d.heroMedia.url}
+                        alt={pickText(d.heroMedia.alt, lang)}
+                        width="1200"
+                        height="750"
+                        loading="lazy"
+                        decoding="async"
+                        class="block h-full w-full object-cover"
+                      />
+                    </div>
+                  )}
+                  <div class="flex items-center justify-between gap-2">
+                    <Badge variant={DIVISION_META[d.division].badgeVariant}>
+                      {pickText(DIVISION_META[d.division].name, lang)}
+                    </Badge>
+                    <span class="text-xs font-semibold text-ink-muted">{km}</span>
+                  </div>
+                  <h3 class="m-0 text-lg font-bold text-ink">{name}</h3>
+                  {d.tagline && (
+                    <p class="m-0 line-clamp-2 text-sm text-ink-secondary">{pickText(d.tagline, lang)}</p>
+                  )}
+                </Card>
+              );
+            })
+          }
+        </div>
+      </section>
+
+      <!-- UNESCO -->
+      <section aria-labelledby="unesco-heading" class="flex flex-col gap-5">
+        <h2 id="unesco-heading" class="type-title m-0 font-bold text-ink">{copy.unescoTitle}</h2>
+        <div class="grid gap-5 sm:grid-cols-3">
+          {
+            unescoPlaces.map((place) => {
+              const district = districtBySlug.get(place.districtSlug);
+              const media = place.media[0];
+              return (
+                <Card href={localizedPath(lang, `/places/${place.slug}`)} padding="md">
+                  {media && (
+                    <div slot="media" class="aspect-[16/10] w-full bg-surface-muted">
+                      <img
+                        src={media.url}
+                        alt={pickText(media.alt, lang)}
+                        width="1200"
+                        height="750"
+                        loading="lazy"
+                        decoding="async"
+                        class="block h-full w-full object-cover"
+                      />
+                    </div>
+                  )}
+                  <Badge variant="terracotta" class="w-fit">UNESCO</Badge>
+                  <h3 class="m-0 text-lg font-bold text-ink">{pickText(place.name, lang)}</h3>
+                  <p class="m-0 text-xs font-semibold text-river">
+                    {district ? pickText(district.name, lang) : place.districtSlug}
+                  </p>
+                </Card>
+              );
+            })
+          }
+        </div>
+      </section>
+
+      <!-- By Terrain -->
+      {
+        natureGroups.map((group) => (
+          <section class="flex flex-col gap-4">
+            <h2 class="m-0 text-xl font-bold text-ink sm:text-2xl">{group.title}</h2>
+            <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {group.places.map((p) => {
+                const parent = districtBySlug.get(p.districtSlug);
+                return (
+                  <Card href={localizedPath(lang, `/places/${p.slug}`)} padding="sm">
+                    <h3 class="m-0 text-base font-bold text-ink">{pickText(p.name, lang)}</h3>
+                    <p class="m-0 text-xs font-semibold text-river">
+                      {parent ? pickText(parent.name, lang) : p.districtSlug}
+                    </p>
+                    <p class="m-0 line-clamp-2 text-xs text-ink-secondary">
+                      {pickText(p.story, lang)}
+                    </p>
+                  </Card>
+                );
+              })}
+            </div>
+          </section>
+        ))
+      }
+
+      <!-- All 64 by Division -->
+      <section aria-labelledby="all-divisions-heading" class="flex flex-col gap-5">
+        <h2 id="all-divisions-heading" class="type-title m-0 font-bold text-ink">{copy.divisionTitle}</h2>
+        <div class="grid gap-4 sm:grid-cols-2">
+          {
+            DIVISION_CODES.map((code) => {
+              const members = districts.filter((d) => d.division === code);
+              return (
+                <div class="rounded-2xl border border-border-subtle bg-card p-5 shadow-card">
+                  <h3 class="m-0 mb-3 text-base font-bold text-ink">
+                    {pickText(DIVISION_META[code].name, lang)} ({members.length})
+                  </h3>
+                  <div class="flex flex-wrap gap-1.5">
+                    {members.map((d) => (
+                      <a
+                        href={localizedPath(lang, `/districts/${d.slug}`)}
+                        class="rounded-full border border-border-subtle bg-surface-muted px-2.5 py-1 text-xs font-semibold text-ink no-underline hover:border-river hover:text-river"
+                      >
+                        {pickText(d.name, lang)}
+                      </a>
+                    ))}
+                  </div>
+                </div>
+              );
+            })
+          }
+        </div>
+      </section>
+    </div>
+
+    <FaqSection faqs={faqs} lang={lang} />
+  </div>
+</BaseLayout>
+
+<style>
+  .hub-hero {
+    background-color: color-mix(in srgb, var(--bg-card) 68%, var(--bg-app));
+  }
+</style>

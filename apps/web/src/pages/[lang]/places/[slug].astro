@@ -11,6 +11,9 @@ import { getContentSource } from "../../../lib/content/index.js";
 import { isSupportedLocale, localizedPath, pickText, toBanglaDigits } from "../../../lib/i18n.js";
 import { PLACE_CATEGORY_LABELS } from "../../../lib/labels.js";
 import { formatFareRange, formatMonthsLabel } from "../../../lib/routes.js";
+import { buildPlaceFaqItems, buildPlaceJsonLd } from "../../../lib/seo.js";
+import FaqSection from "../../../components/seo/FaqSection.astro";
+import JsonLd from "../../../components/seo/JsonLd.astro";
 
 export async function getStaticPaths() {
   const source = getContentSource();
@@ -54,6 +57,14 @@ const { place, district, routes, otherPlaces } = Astro.props;
 
 const placeName = pickText(place.name, lang);
 const districtName = pickText(district.name, lang);
+const canonicalPath = `/${lang}/places/${place.slug}`;
+const siteBase = Astro.site ?? Astro.url;
+const canonicalUrl = new URL(canonicalPath, siteBase).href;
+const placeJsonLd = buildPlaceJsonLd(place, district, routes, lang, canonicalUrl);
+const placeFaqs = buildPlaceFaqItems(place, district, routes, lang);
+const placeTitle = isBangla
+  ? `${placeName}, ${districtName} — প্রবেশ ফি, সময়সূচি ও যাওয়ার উপায় | ${BRAND_NAME}`
+  : `${placeName}, ${districtName} — Entry Fee, Hours & How to Go | ${BRAND_NAME}`;
 const primaryMedia = place.media[0];
 const isFree = place.entryFeeBdt && place.entryFeeBdt.min === 0 && place.entryFeeBdt.max === 0;
 const bestMonths = formatMonthsLabel(place.bestMonths, lang);
@@ -94,13 +105,14 @@ const copy = isBangla
 ---
 
 <BaseLayout
-  title={`${placeName}, ${districtName} | ${BRAND_NAME}`}
+  title={placeTitle}
   description={pickText(place.story, lang).slice(0, 155)}
   lang={lang}
   alternatePaths={{ en: `/en/places/${place.slug}`, bn: `/bn/places/${place.slug}` }}
-  canonicalPath={`/${lang}/places/${place.slug}`}
+  canonicalPath={canonicalPath}
   ogImage={primaryMedia?.url ?? district.heroMedia?.url}
 >
+  <JsonLd data={placeJsonLd} />
   <article
     data-pagefind-body
     data-pagefind-meta={`kind:place`}
@@ -217,6 +229,8 @@ const copy = isBangla
       }
 
       <QuickRoutePreview district={district} routes={routes} lang={lang} />
+
+      <FaqSection faqs={placeFaqs} lang={lang} />
 
       {
         otherPlaces.length > 0 && (

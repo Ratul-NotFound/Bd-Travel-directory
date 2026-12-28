@@ -1,0 +1,151 @@
+---
+import { BRAND_NAME, SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
+import type { DistrictBundle } from "@64places/schema";
+import RestaurantsSection from "../../../components/directory/RestaurantsSection.astro";
+import FaqSection from "../../../components/seo/FaqSection.astro";
+import JsonLd from "../../../components/seo/JsonLd.astro";
+import Badge from "../../../components/ui/Badge.astro";
+import Breadcrumb from "../../../components/ui/Breadcrumb.astro";
+import Button from "../../../components/ui/Button.astro";
+import Card from "../../../components/ui/Card.astro";
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import { getContentSource } from "../../../lib/content/index.js";
+import { isSupportedLocale, localizedPath, pickText } from "../../../lib/i18n.js";
+import { formatFareRange } from "../../../lib/routes.js";
+import { buildFoodDirectoryFaqItems, buildFoodDirectoryJsonLd } from "../../../lib/seo.js";
+
+export async function getStaticPaths() {
+  const source = getContentSource();
+  const districts = await source.listDistricts();
+  const bundles = await Promise.all(districts.map((d) => source.getDistrictBundle(d.slug)));
+
+  return SUPPORTED_LOCALES.flatMap((lang) =>
+    bundles
+      .filter((b): b is NonNullable<typeof b> => Boolean(b))
+      .map((bundle) => ({
+        params: { lang, slug: bundle.district.slug },
+        props: { bundle },
+      })),
+  );
+}
+
+export interface Props {
+  bundle: DistrictBundle;
+}
+
+const langParam = Astro.params.lang ?? "en";
+const lang: SupportedLocale = isSupportedLocale(langParam) ? langParam : "en";
+const isBangla = lang === "bn";
+const { bundle } = Astro.props;
+const { district, foods, restaurants = [] } = bundle;
+
+const districtName = pickText(district.name, lang);
+const canonicalPath = `/${lang}/food/in-${district.slug}`;
+const siteBase = Astro.site ?? Astro.url;
+const canonicalUrl = new URL(canonicalPath, siteBase).href;
+const jsonLd = buildFoodDirectoryJsonLd(bundle, lang, canonicalUrl);
+const faqs = buildFoodDirectoryFaqItems(bundle, lang);
+
+const title = isBangla
+  ? `${districtName}-এর বিখ্যাত খাবার ও সেরা রেস্তোরাঁ | ${BRAND_NAME}`
+  : `Famous Foods in ${districtName} & Best Local Restaurants | ${BRAND_NAME}`;
+
+const description = isBangla
+  ? `${districtName} ভ্রমণে কী খাবেন? জনপ্রিয় ঐতিহ্যবাহী খাবার, সম্ভাব্য দাম ও সেরা স্থানীয় রেস্তোরাঁর সম্পূর্ণ তালিকা দেখুন।`
+  : `What to eat in ${districtName}, Bangladesh: discover iconic regional dishes, typical BDT prices, and verified local eateries.`;
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  lang={lang}
+  alternatePaths={{
+    en: `/en/food/in-${district.slug}`,
+    bn: `/bn/food/in-${district.slug}`,
+  }}
+  canonicalPath={canonicalPath}
+  ogImage={foods[0]?.media.url ?? district.heroMedia?.url}
+>
+  <JsonLd data={jsonLd} />
+
+  <article class="flex flex-col gap-10 pb-16">
+    <header class="hub-hero border-b border-border-subtle">
+      <div class="mx-auto flex max-w-6xl flex-col gap-5 px-4 py-8 sm:px-6 sm:py-12">
+        <Breadcrumb
+          lang={lang}
+          items={[
+            { label: isBangla ? "হোম" : "Home", href: localizedPath(lang, "/") },
+            { label: isBangla ? "খাবার" : "Food", href: localizedPath(lang, "/food") },
+            { label: districtName },
+          ]}
+        />
+        <Badge variant="terracotta" class="w-fit">
+          {isBangla ? "আঞ্চলিক খাবার ও রেস্তোরাঁ" : "Local Cuisine & Dining"}
+        </Badge>
+        <h1 class="type-display m-0 font-bold text-ink">
+          {
+            isBangla
+              ? `${districtName}-এর বিখ্যাত খাবার ও কোথায় খাবেন`
+              : `Famous Foods & Where to Eat in ${districtName}`
+          }
+        </h1>
+        <p class="m-0 max-w-3xl text-base leading-relaxed text-ink-secondary sm:text-lg">
+          {description}
+        </p>
+
+        <div class="flex flex-wrap gap-2 pt-1">
+          <Button href={localizedPath(lang, `/districts/${district.slug}`)} variant="primary">
+            {isBangla ? `${districtName} ভ্রমণ গাইড` : `${districtName} Travel Guide`}
+          </Button>
+          <Button href={localizedPath(lang, `/routes/dhaka-to-${district.slug}`)} variant="secondary">
+            {isBangla ? `ঢাকা → ${districtName} রুট` : `Dhaka → ${districtName} Fares`}
+          </Button>
+        </div>
+      </div>
+    </header>
+
+    <div class="mx-auto flex w-full max-w-6xl flex-col gap-10 px-4 sm:px-6">
+      <section aria-labelledby="dishes-heading" class="flex flex-col gap-5">
+        <h2 id="dishes-heading" class="type-title m-0 font-bold text-ink">
+          {isBangla ? `${districtName}-এর বিশেষ খাবার` : `Must-Try Dishes in ${districtName}`}
+        </h2>
+        <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          {
+            foods.map((food) => (
+              <Card href={localizedPath(lang, `/food/${food.slug}`)} padding="md">
+                <div slot="media" class="aspect-[4/3] w-full bg-surface-muted">
+                  <img
+                    src={food.media.url}
+                    alt={pickText(food.media.alt, lang)}
+                    width={food.media.width ?? 1200}
+                    height={food.media.height ?? 900}
+                    loading="lazy"
+                    decoding="async"
+                    class="block h-full w-full object-cover"
+                  />
+                </div>
+                <Badge variant="river" class="w-fit">
+                  {formatFareRange(food.priceRangeBdt, lang)}
+                </Badge>
+                <h3 class="m-0 text-lg font-bold text-ink">{pickText(food.name, lang)}</h3>
+                <p class="m-0 line-clamp-2 text-sm text-ink-secondary">
+                  {pickText(food.description, lang)}
+                </p>
+              </Card>
+            ))
+          }
+        </div>
+      </section>
+
+      {restaurants.length > 0 && <RestaurantsSection restaurants={restaurants} districtName={districtName} lang={lang} />}
+    </div>
+
+    <FaqSection faqs={faqs} lang={lang} />
+  </article>
+</BaseLayout>
+
+<style>
+  .hub-hero {
+    background-color: color-mix(in srgb, var(--bg-card) 68%, var(--bg-app));
+  }
+</style>

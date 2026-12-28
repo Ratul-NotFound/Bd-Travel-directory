@@ -1,0 +1,150 @@
+---
+import { BRAND_NAME, SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
+import type { DistrictBundle, StayTier } from "@64places/schema";
+import FaqSection from "../../../components/seo/FaqSection.astro";
+import JsonLd from "../../../components/seo/JsonLd.astro";
+import Badge from "../../../components/ui/Badge.astro";
+import Breadcrumb from "../../../components/ui/Breadcrumb.astro";
+import Button from "../../../components/ui/Button.astro";
+import Card from "../../../components/ui/Card.astro";
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import { getContentSource } from "../../../lib/content/index.js";
+import { isSupportedLocale, localizedPath, pickText } from "../../../lib/i18n.js";
+import { formatFareRange } from "../../../lib/routes.js";
+import { buildStayDirectoryFaqItems, buildStayDirectoryJsonLd } from "../../../lib/seo.js";
+
+export async function getStaticPaths() {
+  const source = getContentSource();
+  const districts = await source.listDistricts();
+  const bundles = await Promise.all(districts.map((d) => source.getDistrictBundle(d.slug)));
+
+  return SUPPORTED_LOCALES.flatMap((lang) =>
+    bundles
+      .filter((b): b is NonNullable<typeof b> => Boolean(b))
+      .map((bundle) => ({
+        params: { lang, slug: bundle.district.slug },
+        props: { bundle },
+      })),
+  );
+}
+
+export interface Props {
+  bundle: DistrictBundle;
+}
+
+const langParam = Astro.params.lang ?? "en";
+const lang: SupportedLocale = isSupportedLocale(langParam) ? langParam : "en";
+const isBangla = lang === "bn";
+const { bundle } = Astro.props;
+const { district, stays } = bundle;
+
+const districtName = pickText(district.name, lang);
+const tierLabels: Record<StayTier, { en: string; bn: string }> = {
+  budget: { en: "Budget", bn: "বাজেট" },
+  mid: { en: "Mid-range", bn: "মাঝারি" },
+  luxury: { en: "Luxury", bn: "বিলাসবহুল" },
+  "eco-resort": { en: "Eco-resort", bn: "ইকো-রিসোর্ট" },
+};
+
+const canonicalPath = `/${lang}/stays/${district.slug}`;
+const siteBase = Astro.site ?? Astro.url;
+const canonicalUrl = new URL(canonicalPath, siteBase).href;
+const jsonLd = buildStayDirectoryJsonLd(bundle, lang, canonicalUrl);
+const faqs = buildStayDirectoryFaqItems(bundle, lang);
+
+const title = isBangla
+  ? `${districtName}-এ থাকার সেরা জায়গা, হোটেল ও রিসোর্ট ভাড়া | ${BRAND_NAME}`
+  : `Best Places to Stay in ${districtName} — Hotels, Resorts & Budget Stays | ${BRAND_NAME}`;
+
+const description = isBangla
+  ? `${districtName} ভ্রমণে বাজেট, মাঝারি ও রিসোর্ট মানের কোথায় থাকবেন, প্রতি রাতের ভাড়া ও এলাকার পরিচিতি জানুন।`
+  : `Compare verified places to stay in ${districtName}, Bangladesh — budget guesthouses, mid-range hotels, and resorts with nightly BDT rates and neighborhoods.`;
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  lang={lang}
+  alternatePaths={{ en: `/en/stays/${district.slug}`, bn: `/bn/stays/${district.slug}` }}
+  canonicalPath={canonicalPath}
+  ogImage={district.heroMedia?.url}
+>
+  <JsonLd data={jsonLd} />
+
+  <article class="flex flex-col gap-10 pb-16">
+    <header class="hub-hero border-b border-border-subtle">
+      <div class="mx-auto flex max-w-6xl flex-col gap-5 px-4 py-8 sm:px-6 sm:py-12">
+        <Breadcrumb
+          lang={lang}
+          items={[
+            { label: isBangla ? "হোম" : "Home", href: localizedPath(lang, "/") },
+            { label: districtName, href: localizedPath(lang, `/districts/${district.slug}`) },
+            { label: isBangla ? "থাকার জায়গা" : "Where to Stay" },
+          ]}
+        />
+        <Badge variant="paddy" class="w-fit">
+          {isBangla ? "আবাসন ও হোটেল গাইড" : "Hotels & Stays Directory"}
+        </Badge>
+        <h1 class="type-display m-0 font-bold text-ink">
+          {
+            isBangla
+              ? `${districtName}-এ থাকার সেরা জায়গা ও হোটেল`
+              : `Best Places to Stay in ${districtName}`
+          }
+        </h1>
+        <p class="m-0 max-w-3xl text-base leading-relaxed text-ink-secondary sm:text-lg">
+          {description}
+        </p>
+
+        <div class="flex flex-wrap gap-2 pt-1">
+          <Button href={localizedPath(lang, `/districts/${district.slug}`)} variant="primary">
+            {isBangla ? `${districtName} ভ্রমণ গাইড` : `${districtName} Travel Guide`}
+          </Button>
+          <Button href={localizedPath(lang, `/routes/dhaka-to-${district.slug}`)} variant="secondary">
+            {isBangla ? `ঢাকা → ${districtName} রুট` : `Dhaka → ${districtName} Fares`}
+          </Button>
+        </div>
+      </div>
+    </header>
+
+    <div class="mx-auto flex w-full max-w-6xl flex-col gap-8 px-4 sm:px-6">
+      <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        {
+          stays.map((stay) => (
+            <Card padding="md">
+              <div class="flex items-center justify-between gap-2">
+                <Badge variant="river">{pickText(tierLabels[stay.tier], lang)}</Badge>
+                <span class="text-xs font-bold text-river">
+                  {formatFareRange(stay.priceBandBdt, lang)}
+                </span>
+              </div>
+              <h2 class="m-0 text-lg font-bold text-ink">{pickText(stay.name, lang)}</h2>
+              <p class="m-0 text-xs font-semibold text-ink-muted">{pickText(stay.area, lang)}</p>
+              {stay.contactNote && (
+                <p class="m-0 text-sm text-ink-secondary">{pickText(stay.contactNote, lang)}</p>
+              )}
+              {stay.bookingUrl && (
+                <a
+                  href={stay.bookingUrl}
+                  target="_blank"
+                  rel={stay.isSponsored ? "sponsored noopener noreferrer" : "noopener noreferrer"}
+                  class="mt-auto text-xs font-bold text-river no-underline hover:underline"
+                >
+                  {isBangla ? "বুকিং তথ্য দেখুন →" : "Check Booking Details →"}
+                </a>
+              )}
+            </Card>
+          ))
+        }
+      </div>
+    </div>
+
+    <FaqSection faqs={faqs} lang={lang} />
+  </article>
+</BaseLayout>
+
+<style>
+  .hub-hero {
+    background-color: color-mix(in srgb, var(--bg-card) 68%, var(--bg-app));
+  }
+</style>

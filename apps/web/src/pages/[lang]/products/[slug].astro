@@ -10,6 +10,8 @@ import BaseLayout from "../../../layouts/BaseLayout.astro";
 import { getContentSource } from "../../../lib/content/index.js";
 import { isSupportedLocale, localizedPath, pickText, toBanglaDigits } from "../../../lib/i18n.js";
 import { formatFareRange } from "../../../lib/routes.js";
+import { buildProductJsonLd } from "../../../lib/seo.js";
+import JsonLd from "../../../components/seo/JsonLd.astro";
 
 export async function getStaticPaths() {
   const source = getContentSource();
@@ -61,6 +63,9 @@ const { product, district, routes, relatedProducts } = Astro.props;
 
 const productName = pickText(product.name, lang);
 const districtName = pickText(district.name, lang);
+const canonicalPath = `/${lang}/products/${product.slug}`;
+const siteBase = Astro.site ?? Astro.url;
+const productJsonLd = buildProductJsonLd(product, district, lang, new URL(canonicalPath, siteBase).href);
 const searchAliasText = Array.from(
   new Set([product.name.en, product.name.bn, ...product.searchAliases]),
 ).join(" ");
@@ -99,9 +104,10 @@ const copy = isBangla
   description={pickText(product.craftStory, lang).slice(0, 155)}
   lang={lang}
   alternatePaths={{ en: `/en/products/${product.slug}`, bn: `/bn/products/${product.slug}` }}
-  canonicalPath={`/${lang}/products/${product.slug}`}
+  canonicalPath={canonicalPath}
   ogImage={product.media.url}
 >
+  <JsonLd data={productJsonLd} />
   <article
     data-pagefind-body
     data-pagefind-meta="kind:product"

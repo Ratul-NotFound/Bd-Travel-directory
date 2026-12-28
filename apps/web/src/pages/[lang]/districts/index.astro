@@ -11,6 +11,8 @@ import { getContentSource } from "../../../lib/content/index.js";
 import { isSupportedLocale, localizedPath, pickText } from "../../../lib/i18n.js";
 import { TRANSPORT_MODE_LABELS, MONTH_OPTIONS, formatLocaleNumber } from "../../../lib/labels.js";
 import { formatMonthsLabel } from "../../../lib/routes.js";
+import { buildHubCollectionJsonLd } from "../../../lib/seo.js";
+import JsonLd from "../../../components/seo/JsonLd.astro";
 
 export function getStaticPaths() {
   return SUPPORTED_LOCALES.map((lang) => ({
@@ -115,6 +117,23 @@ const copy = isBangla
       countTemplate: "Showing {count} of 64 districts",
       capNotice: "You can save up to 12 districts in a trip plan.",
     };
+const canonicalPath = `/${lang}/districts`;
+const siteBase = Astro.site ?? Astro.url;
+const canonicalUrl = new URL(canonicalPath, siteBase).href;
+const districtsHubJsonLd = buildHubCollectionJsonLd({
+  canonicalUrl,
+  name: copy.heading,
+  description: copy.description,
+  lang,
+  items: districts.map((d) => ({
+    name: pickText(d.name, lang),
+    url: new URL(`/${lang}/districts/${d.slug}`, siteBase).href,
+  })),
+  breadcrumbs: [
+    { name: isBangla ? "হোম" : "Home", url: new URL(`/${lang}/`, siteBase).href },
+    { name: isBangla ? "জেলাসমূহ" : "Districts", url: canonicalUrl },
+  ],
+});
 ---
 
 <BaseLayout
@@ -122,8 +141,9 @@ const copy = isBangla
   description={copy.description}
   lang={lang}
   alternatePaths={{ en: "/en/districts", bn: "/bn/districts" }}
-  canonicalPath={`/${lang}/districts`}
+  canonicalPath={canonicalPath}
 >
+  <JsonLd data={districtsHubJsonLd} />
   <div class="flex flex-col gap-10 pb-16">
     <header class="directory-hero border-b border-border-subtle">
       <div class="mx-auto flex max-w-6xl flex-col gap-5 px-4 py-8 sm:px-6 sm:py-12">

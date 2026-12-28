@@ -4,7 +4,9 @@ import type { District, DistrictBundle, HeritageType, PlaceCategory, StayTier } 
 import { DIVISION_META } from "../../data/bangladesh-map-paths.js";
 import { localizedPath, pickText, toBanglaDigits } from "../../lib/i18n.js";
 import { filterActivePromotions } from "../../lib/promotions.js";
-import { formatFareRange, formatMonthsLabel } from "../../lib/routes.js";
+import { formatFareRange, formatMonthsLabel, formatDurationRange, sortDistrictRoutes } from "../../lib/routes.js";
+import { buildDistrictFaqItems } from "../../lib/seo.js";
+import FaqSection from "../seo/FaqSection.astro";
 import PromoSlot from "../promo/PromoSlot.astro";
 import LiveAdSlot from "../promo/LiveAdSlot.astro";
 import LiveDistrictNotice from "../promo/LiveDistrictNotice.astro";
@@ -33,6 +35,9 @@ const formatNum = (value: number): string =>
   isBangla ? toBanglaDigits(value) : value.toLocaleString("en-US");
 
 const bestMonthsText = district.bestMonths ? formatMonthsLabel(district.bestMonths, lang) : "";
+const sortedRoutes = sortDistrictRoutes(bundle.routes);
+const easiestRoute = sortedRoutes[0];
+const districtFaqs = buildDistrictFaqItems(bundle, lang);
 const placeBySlug = new Map(bundle.places.map((p) => [p.slug, p]));
 const traditions = bundle.traditions ?? [];
 const stories = bundle.stories ?? [];
@@ -262,9 +267,15 @@ const searchAliasText = Array.from(
             {district.foreignVisitorInfo && (
               <Button href="#essentials" variant="secondary">{copy.jumpEssentials}</Button>
             )}
-            <Button href="#places" variant="secondary">{copy.jumpPlaces}</Button>
-            <Button href="#food" variant="secondary">{copy.jumpFood}</Button>
-            <Button href="#routes" variant="primary">{copy.jumpRoutes}</Button>
+            <Button href={localizedPath(lang, `/routes/dhaka-to-${district.slug}`)} variant="primary">
+              {isBangla ? `ঢাকা → ${districtName} রুট ও ভাড়া` : `Dhaka → ${districtName} Fares`}
+            </Button>
+            <Button href={localizedPath(lang, `/stays/${district.slug}`)} variant="secondary">
+              {copy.jumpStay}
+            </Button>
+            <Button href={localizedPath(lang, `/food/in-${district.slug}`)} variant="secondary">
+              {copy.jumpFood}
+            </Button>
           </div>
         </div>
 
@@ -290,6 +301,48 @@ const searchAliasText = Array.from(
           )
         }
       </div>
+
+      <!-- Featured Snippet Quick-Answer Summary -->
+      <dl class="grid grid-cols-2 gap-3 rounded-xl border border-border-subtle bg-card p-4 shadow-card sm:grid-cols-4">
+        <div>
+          <dt class="text-[11px] font-bold uppercase tracking-wide text-ink-muted">
+            {copy.distanceLabel}
+          </dt>
+          <dd class="m-0 mt-1 text-sm font-bold text-ink sm:text-base">
+            {formatNum(district.distanceFromDhakaKm)} {copy.distanceSuffix}
+          </dd>
+        </div>
+        <div>
+          <dt class="text-[11px] font-bold uppercase tracking-wide text-ink-muted">
+            {isBangla ? "সবচেয়ে সহজ মাধ্যম" : "Easiest Route"}
+          </dt>
+          <dd class="m-0 mt-1 text-sm font-bold text-river sm:text-base">
+            {
+              easiestRoute
+                ? `${formatDurationRange(easiestRoute.totalDurationMin, lang)} · ${formatFareRange(easiestRoute.totalFareBdt, lang)}`
+                : isBangla
+                  ? "রাজধানী / স্থানীয় রুট"
+                  : "Local & Regional"
+            }
+          </dd>
+        </div>
+        <div>
+          <dt class="text-[11px] font-bold uppercase tracking-wide text-ink-muted">
+            {isBangla ? "সেরা দর্শনীয় স্থান" : "Top Attractions"}
+          </dt>
+          <dd class="m-0 mt-1 truncate text-sm font-semibold text-ink">
+            {bundle.places.slice(0, 2).map((p) => pickText(p.name, lang)).join(", ")}
+          </dd>
+        </div>
+        <div>
+          <dt class="text-[11px] font-bold uppercase tracking-wide text-ink-muted">
+            {copy.seasonLabel}
+          </dt>
+          <dd class="m-0 mt-1 text-sm font-semibold text-ink">
+            {bestMonthsText || (isBangla ? "সারা বছর" : "Year-round")}
+          </dd>
+        </div>
+      </dl>
     </div>
   </header>
 
@@ -970,6 +1023,16 @@ const searchAliasText = Array.from(
       )
     }
   </div>
+
+  <FaqSection
+    faqs={districtFaqs}
+    lang={lang}
+    heading={
+      isBangla
+        ? `${districtName} ভ্রমণ: সচরাচর জিজ্ঞাসিত প্রশ্ন`
+        : `${districtName} Travel FAQs`
+    }
+  />
 </article>
 
 <style>

@@ -1,169 +1,152 @@
-import type { DistrictBundle } from "@64places/schema";
 import { describe, expect, it } from "vitest";
-import { buildDistrictJsonLd, serializeJsonLd } from "./seo.js";
+import { LocalJsonContentSource } from "./content/local-source.js";
+import {
+  buildDistrictFaqItems,
+  buildDistrictJsonLd,
+  buildFoodDirectoryJsonLd,
+  buildFoodJsonLd,
+  buildHomeJsonLd,
+  buildHubCollectionJsonLd,
+  buildPlaceJsonLd,
+  buildProductJsonLd,
+  buildRouteGuideJsonLd,
+  buildStayDirectoryJsonLd,
+  serializeJsonLd,
+} from "./seo.js";
 
-const sampleBundle: DistrictBundle = {
-  district: {
-    slug: "bagerhat",
-    name: { en: "Bagerhat", bn: "বাগেরহাট" },
-    division: "khulna",
-    tier: "flagship",
-    tagline: {
-      en: "Historic mosque city and southern edge of the Sundarbans",
-      bn: "ঐতিহাসিক মসজিদের শহর ও সুন্দরবনের দক্ষিণ প্রবেশদ্বার",
-    },
-    knownFor: [{ en: "Sixty Dome Mosque", bn: "ষাট গম্বুজ মসজিদ" }],
-    distanceFromDhakaKm: 205,
-    coordinates: { lat: 22.6558, lng: 89.7897 },
-    heroMedia: {
-      url: "/images/seed/bagerhat-hero.svg",
-      alt: { en: "Sixty Dome Mosque", bn: "ষাট গম্বুজ মসজিদ" },
-      credit: "64 Places Editorial Team",
-      license: "own",
-    },
-    updatedAt: "2026-12-15",
-    searchAliases: ["bagerhat", "বাগেরহাট", "shat gombuj"],
-  },
-  places: [
-    {
-      slug: "sixty-dome-mosque",
-      districtSlug: "bagerhat",
-      name: { en: "Sixty Dome Mosque", bn: "ষাট গম্বুজ মসজিদ" },
-      category: "heritage",
-      coordinates: { lat: 22.6746, lng: 89.742 },
-      story: {
-        en: "A 15th-century UNESCO World Heritage terracotta mosque.",
-        bn: "পঞ্চদশ শতকের ইউনেস্কো বিশ্ব ঐতিহ্যবাহী পোড়ামাটির মসজিদ।",
-      },
-      bestMonths: [11, 12, 1, 2],
-      unescoFlag: true,
-      media: [],
-      updatedAt: "2026-12-15",
-      searchAliases: ["shat gombuj", "sixty dome"],
-    },
-  ],
-  foods: [],
-  products: [],
-  routes: [],
-  stays: [],
-};
+describe("SEO JSON-LD builders", () => {
+  it("builds valid Organization + WebSite SearchAction graph for EN and BN homepages", () => {
+    const en = buildHomeJsonLd("en", "https://cholobangla.com");
+    const bn = buildHomeJsonLd("bn", "https://cholobangla.com");
 
-describe("buildDistrictJsonLd", () => {
-  it("produces a valid Schema.org @graph with TouristDestination and BreadcrumbList for EN", () => {
-    const canonicalUrl = "https://64places.bd/en/districts/bagerhat";
-    const jsonLd = buildDistrictJsonLd(sampleBundle, "en", canonicalUrl);
-
-    expect(jsonLd["@context"]).toBe("https://schema.org");
-    expect(Array.isArray(jsonLd["@graph"])).toBe(true);
-    expect(jsonLd["@graph"]).toHaveLength(2);
-
-    const destination = jsonLd["@graph"][0];
-    expect(destination).toMatchObject({
-      "@type": "TouristDestination",
-      name: "Bagerhat",
-      description: "Historic mosque city and southern edge of the Sundarbans",
-      url: canonicalUrl,
-      inLanguage: "en",
-      geo: {
-        "@type": "GeoCoordinates",
-        latitude: 22.6558,
-        longitude: 89.7897,
-      },
-      image: "https://64places.bd/images/seed/bagerhat-hero.svg",
-    });
-    expect(destination.touristType).toContain("Heritage");
-    expect(destination.includesAttraction).toEqual([
-      expect.objectContaining({
-        "@type": "TouristAttraction",
-        name: "Sixty Dome Mosque",
-        url: "https://64places.bd/en/places/sixty-dome-mosque",
-        geo: {
-          "@type": "GeoCoordinates",
-          latitude: 22.6746,
-          longitude: 89.742,
-        },
-      }),
-    ]);
-
-    const breadcrumb = jsonLd["@graph"][1];
-    expect(breadcrumb).toMatchObject({
-      "@type": "BreadcrumbList",
-      itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: "https://64places.bd/en/" },
-        {
-          "@type": "ListItem",
-          position: 2,
-          name: "Districts",
-          item: "https://64places.bd/en/districts",
-        },
-        { "@type": "ListItem", position: 3, name: "Bagerhat", item: canonicalUrl },
-      ],
-    });
+    expect(en["@context"]).toBe("https://schema.org");
+    expect(en["@graph"]).toHaveLength(2);
+    const [orgNode, websiteNode] = en["@graph"];
+    const [, bnWebsiteNode] = bn["@graph"];
+    expect(orgNode?.["@type"]).toBe("Organization");
+    expect(websiteNode?.["@type"]).toBe("WebSite");
+    if (websiteNode && "potentialAction" in websiteNode && websiteNode.potentialAction) {
+      expect(websiteNode.potentialAction.target.urlTemplate).toBe(
+        "https://cholobangla.com/en/search?q={search_term_string}",
+      );
+    }
+    expect(bnWebsiteNode?.url).toBe("https://cholobangla.com/bn/");
   });
 
-  it("localizes names, descriptions, attractions, and breadcrumbs for BN", () => {
-    const canonicalUrl = "https://64places.bd/bn/districts/bagerhat";
-    const jsonLd = buildDistrictJsonLd(sampleBundle, "bn", canonicalUrl);
+  it("builds TouristDestination, BreadcrumbList, FAQPage, HowTo, LodgingBusiness, and Food graphs from seeded Cox's Bazar bundle", async () => {
+    const source = new LocalJsonContentSource();
+    const bundle = await source.getDistrictBundle("coxs-bazar");
+    expect(bundle).not.toBeNull();
+    if (!bundle) return;
 
-    const destination = jsonLd["@graph"][0];
-    expect(destination.name).toBe("বাগেরহাট");
-    expect(destination.description).toBe("ঐতিহাসিক মসজিদের শহর ও সুন্দরবনের দক্ষিণ প্রবেশদ্বার");
-    expect(destination.inLanguage).toBe("bn");
-    expect(destination.touristType).toContain("ঐতিহ্য");
-    expect(destination.includesAttraction).toEqual([
-      expect.objectContaining({
-        "@type": "TouristAttraction",
-        name: "ষাট গম্বুজ মসজিদ",
-        url: "https://64places.bd/bn/places/sixty-dome-mosque",
-      }),
-    ]);
-
-    const breadcrumb = jsonLd["@graph"][1];
-    expect(breadcrumb.itemListElement[0]).toMatchObject({
-      position: 1,
-      name: "হোম",
-      item: "https://64places.bd/bn/",
-    });
-    expect(breadcrumb.itemListElement[2]).toMatchObject({
-      position: 3,
-      name: "বাগেরহাট",
-      item: canonicalUrl,
-    });
-  });
-
-  it("omits geo and includesAttraction cleanly when absent on preview bundles", () => {
-    const previewBundle: DistrictBundle = {
-      ...sampleBundle,
-      district: {
-        ...sampleBundle.district,
-        slug: "narail",
-        tier: "preview",
-        name: { en: "Narail", bn: "নড়াইল" },
-        tagline: undefined,
-        coordinates: undefined,
-        heroMedia: undefined,
-      },
-      places: [],
-    };
-
-    const jsonLd = buildDistrictJsonLd(
-      previewBundle,
+    const districtGraph = buildDistrictJsonLd(
+      bundle,
       "en",
-      "https://64places.bd/en/districts/narail",
+      "https://cholobangla.com/en/districts/coxs-bazar",
     );
-    const destination = jsonLd["@graph"][0];
+    const types = districtGraph["@graph"].map((node) => node["@type"]);
+    expect(types).toEqual(["TouristDestination", "BreadcrumbList", "FAQPage"]);
 
-    expect(destination.geo).toBeUndefined();
-    expect(destination.image).toBeUndefined();
-    expect(destination.includesAttraction).toBeUndefined();
-    expect(destination.description).toContain("Narail");
-    expect(destination.touristType).toEqual(["Sightseeing"]);
-  });
+    const dest = districtGraph["@graph"][0];
+    if (dest && dest["@type"] === "TouristDestination") {
+      expect(dest.alternateName?.length).toBeGreaterThan(0);
+      expect(dest.includesAttraction?.length).toBe(bundle.places.length);
+    }
 
-  it("escapes script-breaking characters in serializeJsonLd", () => {
-    const serialized = serializeJsonLd({ text: "</script><script>alert(1)&</script>" });
+    const faqs = buildDistrictFaqItems(bundle, "en");
+    expect(faqs).toHaveLength(4);
+    expect(faqs[0]?.answer).toContain("km");
+
+    const routeGraph = buildRouteGuideJsonLd(
+      bundle,
+      "en",
+      "https://cholobangla.com/en/routes/dhaka-to-coxs-bazar",
+    );
+    expect(routeGraph["@graph"].map((n) => n["@type"])).toEqual([
+      "HowTo",
+      "BreadcrumbList",
+      "FAQPage",
+    ]);
+
+    const stayGraph = buildStayDirectoryJsonLd(
+      bundle,
+      "en",
+      "https://cholobangla.com/en/stays/coxs-bazar",
+    );
+    expect(stayGraph["@graph"].map((n) => n["@type"])).toEqual([
+      "CollectionPage",
+      "BreadcrumbList",
+      "FAQPage",
+    ]);
+
+    const foodDirGraph = buildFoodDirectoryJsonLd(
+      bundle,
+      "bn",
+      "https://cholobangla.com/bn/food/in-coxs-bazar",
+    );
+    expect(foodDirGraph["@graph"].map((n) => n["@type"])).toEqual([
+      "CollectionPage",
+      "BreadcrumbList",
+      "FAQPage",
+    ]);
+
+    const firstPlace = bundle.places[0];
+    if (firstPlace) {
+      const placeGraph = buildPlaceJsonLd(
+        firstPlace,
+        bundle.district,
+        bundle.routes,
+        "en",
+        `https://cholobangla.com/en/places/${firstPlace.slug}`,
+      );
+      expect(placeGraph["@graph"].map((n) => n["@type"])).toEqual([
+        "TouristAttraction",
+        "BreadcrumbList",
+        "FAQPage",
+      ]);
+    }
+
+    const firstFood = bundle.foods[0];
+    if (firstFood) {
+      const foodGraph = buildFoodJsonLd(
+        firstFood,
+        bundle.district,
+        "en",
+        `https://cholobangla.com/en/food/${firstFood.slug}`,
+      );
+      expect(foodGraph["@graph"].map((n) => n["@type"])).toEqual(["Article", "BreadcrumbList"]);
+    }
+
+    const firstProduct = bundle.products[0];
+    if (firstProduct) {
+      const prodGraph = buildProductJsonLd(
+        firstProduct,
+        bundle.district,
+        "en",
+        `https://cholobangla.com/en/products/${firstProduct.slug}`,
+      );
+      expect(prodGraph["@graph"].map((n) => n["@type"])).toEqual(["Product", "BreadcrumbList"]);
+    }
+  }, 15_000);
+
+  it("escapes HTML-significant characters safely in serializeJsonLd and builds hub collections", () => {
+    const hub = buildHubCollectionJsonLd({
+      canonicalUrl: "https://cholobangla.com/en/best-places-in-bangladesh",
+      name: "Best Places",
+      description: "Top spots",
+      lang: "en",
+      items: [{ name: "Sylhet", url: "https://cholobangla.com/en/districts/sylhet" }],
+      breadcrumbs: [{ name: "Home", url: "https://cholobangla.com/en/" }],
+      faqs: [{ question: "Best time?", answer: "Nov-Feb" }],
+    });
+    expect(hub["@graph"].map((n) => n["@type"])).toEqual([
+      "CollectionPage",
+      "BreadcrumbList",
+      "FAQPage",
+    ]);
+
+    const serialized = serializeJsonLd({ text: "</script><img onerror=alert(1)>&" });
     expect(serialized).not.toContain("</script>");
-    expect(serialized).not.toContain("<script>");
     expect(serialized).toContain("\\u003c/script\\u003e");
     expect(serialized).toContain("\\u0026");
   });

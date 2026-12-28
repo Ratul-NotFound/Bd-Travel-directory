@@ -1,0 +1,233 @@
+---
+import { BRAND_NAME, SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
+import type { District, Route } from "@64places/schema";
+import ForeignEssentialsBox from "../../../components/route/ForeignEssentialsBox.astro";
+import RouteSection from "../../../components/route/RouteSection.astro";
+import FaqSection from "../../../components/seo/FaqSection.astro";
+import JsonLd from "../../../components/seo/JsonLd.astro";
+import Badge from "../../../components/ui/Badge.astro";
+import Breadcrumb from "../../../components/ui/Breadcrumb.astro";
+import Button from "../../../components/ui/Button.astro";
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import { getContentSource } from "../../../lib/content/index.js";
+import { isSupportedLocale, localizedPath, pickText, toBanglaDigits } from "../../../lib/i18n.js";
+import { TRANSPORT_MODE_LABELS } from "../../../lib/labels.js";
+import { formatDurationRange, formatFareRange, sortDistrictRoutes } from "../../../lib/routes.js";
+import { buildRouteFaqItems, buildRouteGuideJsonLd } from "../../../lib/seo.js";
+
+export async function getStaticPaths() {
+  const source = getContentSource();
+  const districts = await source.listDistricts();
+  const bundles = await Promise.all(districts.map((d) => source.getDistrictBundle(d.slug)));
+
+  return SUPPORTED_LOCALES.flatMap((lang) =>
+    bundles
+      .filter((b): b is NonNullable<typeof b> => Boolean(b))
+      .map((bundle) => ({
+        params: { lang, slug: bundle.district.slug },
+        props: {
+          district: bundle.district,
+          routes: sortDistrictRoutes(bundle.routes),
+          bundle,
+        },
+      })),
+  );
+}
+
+export interface Props {
+  district: District;
+  routes: Route[];
+  bundle: Awaited<ReturnType<ReturnType<typeof getContentSource>["getDistrictBundle"]>>;
+}
+
+const langParam = Astro.params.lang ?? "en";
+const lang: SupportedLocale = isSupportedLocale(langParam) ? langParam : "en";
+const isBangla = lang === "bn";
+const { district, routes, bundle } = Astro.props;
+if (!bundle) {
+  throw new Error(`Missing district bundle for ${district.slug}`);
+}
+
+const districtName = pickText(district.name, lang);
+const kmNum = isBangla
+  ? toBanglaDigits(district.distanceFromDhakaKm)
+  : district.distanceFromDhakaKm.toLocaleString("en-US");
+const minFare = routes.length > 0 ? Math.min(...routes.map((r) => r.totalFareBdt.min)) : 0;
+const maxFare = routes.length > 0 ? Math.max(...routes.map((r) => r.totalFareBdt.max)) : 0;
+const easiest = routes[0];
+const fareLabel = routes.length > 0 ? formatFareRange({ min: minFare, max: maxFare }, lang) : "";
+
+const canonicalPath = `/${lang}/routes/dhaka-to-${district.slug}`;
+const siteBase = Astro.site ?? Astro.url;
+const canonicalUrl = new URL(canonicalPath, siteBase).href;
+const jsonLd = buildRouteGuideJsonLd(bundle, lang, canonicalUrl);
+const faqs = buildRouteFaqItems(bundle, lang);
+
+const title = isBangla
+  ? `ঢাকা থেকে ${districtName} যাওয়ার উপায়, দূরত্ব (${kmNum} কিমি) ও বাস-ট্রেন ভাড়া | ${BRAND_NAME}`
+  : `Dhaka to ${districtName}: Distance (${kmNum} km), Bus, Train & Flight Fare | ${BRAND_NAME}`;
+
+const description = isBangla
+  ? `ঢাকা থেকে ${districtName}-এর দূরত্ব ${kmNum} কিমি। বাস, ট্রেন, বিমান ও লঞ্চে যাওয়ার সহজ উপায়, টার্মিনাল, সময় এবং ভাড়া (${fareLabel || "বিস্তারিত"}) দেখুন।`
+  : `How to go from Dhaka to ${districtName} (${kmNum} km): compare bus, train, flight, and launch routes, departure hubs, durations, and fares (${fareLabel || "verified BDT"}).`;
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  lang={lang}
+  alternatePaths={{
+    en: `/en/routes/dhaka-to-${district.slug}`,
+    bn: `/bn/routes/dhaka-to-${district.slug}`,
+  }}
+  canonicalPath={canonicalPath}
+  ogImage={district.heroMedia?.url}
+>
+  <JsonLd data={jsonLd} />
+
+  <article class="flex flex-col gap-10 pb-16">
+    <header class="hub-hero border-b border-border-subtle">
+      <div class="mx-auto flex max-w-6xl flex-col gap-5 px-4 py-8 sm:px-6 sm:py-12">
+        <Breadcrumb
+          lang={lang}
+          items={[
+            { label: isBangla ? "হোম" : "Home", href: localizedPath(lang, "/") },
+            { label: districtName, href: localizedPath(lang, `/districts/${district.slug}`) },
+            { label: isBangla ? `ঢাকা → ${districtName}` : `Dhaka to ${districtName}` },
+          ]}
+        />
+        <Badge variant="river" class="w-fit">
+          {isBangla ? "রুট, দূরত্ব ও ভাড়া গাইড" : "Route, Distance & Fare Guide"}
+        </Badge>
+        <h1 class="type-display m-0 font-bold text-ink">
+          {
+            isBangla
+              ? `ঢাকা থেকে ${districtName}: দূরত্ব, ভাড়া ও যাওয়ার উপায়`
+              : `Dhaka to ${districtName}: Distance, Fares & How to Go`
+          }
+        </h1>
+        <p class="m-0 max-w-3xl text-base leading-relaxed text-ink-secondary sm:text-lg">
+          {description}
+        </p>
+
+        <!-- Answer Box -->
+        <dl class="grid grid-cols-2 gap-3 rounded-xl border border-border-subtle bg-card p-4 shadow-card sm:grid-cols-4">
+          <div>
+            <dt class="text-[11px] font-bold uppercase tracking-wide text-ink-muted">
+              {isBangla ? "দূরত্ব" : "Distance from Dhaka"}
+            </dt>
+            <dd class="m-0 mt-1 text-base font-bold text-ink">
+              {kmNum} {isBangla ? "কিমি" : "km"}
+            </dd>
+          </div>
+          <div>
+            <dt class="text-[11px] font-bold uppercase tracking-wide text-ink-muted">
+              {isBangla ? "সম্ভাব্য ভাড়া" : "Fare Range"}
+            </dt>
+            <dd class="m-0 mt-1 text-base font-bold text-river">{fareLabel || "—"}</dd>
+          </div>
+          <div>
+            <dt class="text-[11px] font-bold uppercase tracking-wide text-ink-muted">
+              {isBangla ? "সবচেয়ে সহজ মাধ্যম" : "Easiest Mode"}
+            </dt>
+            <dd class="m-0 mt-1 text-base font-bold text-ink">
+              {easiest ? pickText(TRANSPORT_MODE_LABELS[easiest.summaryMode], lang) : "—"}
+            </dd>
+          </div>
+          <div>
+            <dt class="text-[11px] font-bold uppercase tracking-wide text-ink-muted">
+              {isBangla ? "সময়" : "Typical Time"}
+            </dt>
+            <dd class="m-0 mt-1 text-base font-bold text-ink">
+              {easiest ? formatDurationRange(easiest.totalDurationMin, lang) : "—"}
+            </dd>
+          </div>
+        </dl>
+
+        <div class="flex flex-wrap gap-2 pt-1">
+          <Button href={localizedPath(lang, `/districts/${district.slug}`)} variant="primary">
+            {isBangla ? `${districtName} ভ্রমণ গাইড` : `Full ${districtName} Guide`}
+          </Button>
+          <Button href={localizedPath(lang, `/stays/${district.slug}`)} variant="secondary">
+            {isBangla ? "কোথায় থাকবেন" : "Where to Stay"}
+          </Button>
+          <Button href={localizedPath(lang, `/food/in-${district.slug}`)} variant="secondary">
+            {isBangla ? "বিখ্যাত খাবার" : "Famous Food"}
+          </Button>
+        </div>
+      </div>
+    </header>
+
+    <div class="mx-auto flex w-full max-w-6xl flex-col gap-10 px-4 sm:px-6">
+      <!-- Mode Comparison Table -->
+      {
+        routes.length > 0 && (
+          <section aria-labelledby="fare-table-heading" class="flex flex-col gap-4">
+            <h2 id="fare-table-heading" class="m-0 text-xl font-bold text-ink sm:text-2xl">
+              {isBangla
+                ? `ঢাকা থেকে ${districtName} ভাড়া ও সময়ের তুলনা`
+                : `Dhaka to ${districtName} Mode & Fare Comparison`}
+            </h2>
+            <div class="overflow-x-auto rounded-xl border border-border-subtle bg-card shadow-card">
+              <table class="w-full border-collapse text-left text-sm">
+                <thead class="border-b border-border-subtle bg-surface-muted text-xs uppercase tracking-wide text-ink-muted">
+                  <tr>
+                    <th class="px-4 py-3 font-bold">{isBangla ? "মাধ্যম" : "Mode"}</th>
+                    <th class="px-4 py-3 font-bold">{isBangla ? "ঢাকা ছাড়ার স্থান" : "Dhaka Hub"}</th>
+                    <th class="px-4 py-3 font-bold">{isBangla ? "সময়" : "Duration"}</th>
+                    <th class="px-4 py-3 font-bold">{isBangla ? "ভাড়া" : "Fare (BDT)"}</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-border-subtle">
+                  {routes.map((r) => (
+                    <tr>
+                      <td class="px-4 py-3 font-bold text-ink">
+                        {pickText(TRANSPORT_MODE_LABELS[r.summaryMode], lang)}
+                        {r.easiestBadge && (
+                          <span class="ml-2 rounded-full bg-river/15 px-2 py-0.5 text-[11px] font-semibold text-river">
+                            {isBangla ? "সবচেয়ে সহজ" : "Easiest"}
+                          </span>
+                        )}
+                      </td>
+                      <td class="px-4 py-3 text-ink-secondary">
+                        {r.legs[0] ? pickText(r.legs[0].fromHub, lang) : "Dhaka"}
+                      </td>
+                      <td class="px-4 py-3 text-ink-secondary">
+                        {formatDurationRange(r.totalDurationMin, lang)}
+                      </td>
+                      <td class="px-4 py-3 font-semibold text-river">
+                        {formatFareRange(r.totalFareBdt, lang)}
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </section>
+        )
+      }
+
+      <!-- Full Multi-Leg Breakdown -->
+      <RouteSection
+        routes={routes}
+        districtSlug={district.slug}
+        districtName={districtName}
+        lang={lang}
+      />
+
+      {
+        district.foreignVisitorInfo && (
+          <ForeignEssentialsBox info={district.foreignVisitorInfo} lang={lang} />
+        )
+      }
+    </div>
+
+    <FaqSection faqs={faqs} lang={lang} />
+  </article>
+</BaseLayout>
+
+<style>
+  .hub-hero {
+    background-color: color-mix(in srgb, var(--bg-card) 68%, var(--bg-app));
+  }
+</style>

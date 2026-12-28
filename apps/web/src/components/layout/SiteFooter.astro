@@ -10,6 +10,7 @@ const { lang = DEFAULT_LOCALE } = Astro.props;
 const isBangla = lang === "bn";
 
 const exploreLinks = [
+  { href: localizedPath(lang, "/best-places-in-bangladesh"), label: { en: "Best Places in BD", bn: "সেরা দর্শনীয় স্থান" } },
   { href: localizedPath(lang, "/districts"), label: { en: "All 64 Districts", bn: "সব ৬৪ জেলা" } },
   { href: localizedPath(lang, "/heritage"), label: { en: "Heritage & UNESCO", bn: "ঐতিহ্য ও ইউনেস্কো" } },
   { href: localizedPath(lang, "/gi-products"), label: { en: "GI Products", bn: "জিআই পণ্য" } },

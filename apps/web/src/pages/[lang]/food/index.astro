@@ -10,6 +10,8 @@ import { getContentSource } from "../../../lib/content/index.js";
 import { isSupportedLocale, localizedPath, pickText } from "../../../lib/i18n.js";
 import { formatLocaleNumber } from "../../../lib/labels.js";
 import { formatFareRange } from "../../../lib/routes.js";
+import { buildHubCollectionJsonLd } from "../../../lib/seo.js";
+import JsonLd from "../../../components/seo/JsonLd.astro";
 
 export function getStaticPaths() {
   return SUPPORTED_LOCALES.map((lang) => ({ params: { lang } }));
@@ -46,6 +48,23 @@ const copy = isBangla
       countTemplate: "Showing {count} dishes",
       spotsSuffix: "eateries",
     };
+const canonicalPath = `/${lang}/food`;
+const siteBase = Astro.site ?? Astro.url;
+const canonicalUrl = new URL(canonicalPath, siteBase).href;
+const foodHubJsonLd = buildHubCollectionJsonLd({
+  canonicalUrl,
+  name: copy.heading,
+  description: copy.description,
+  lang,
+  items: foods.map((f) => ({
+    name: pickText(f.name, lang),
+    url: new URL(`/${lang}/food/${f.slug}`, siteBase).href,
+  })),
+  breadcrumbs: [
+    { name: isBangla ? "হোম" : "Home", url: new URL(`/${lang}/`, siteBase).href },
+    { name: isBangla ? "খাবার" : "Food", url: canonicalUrl },
+  ],
+});
 ---
 
 <BaseLayout
@@ -53,8 +72,9 @@ const copy = isBangla
   description={copy.description}
   lang={lang}
   alternatePaths={{ en: "/en/food", bn: "/bn/food" }}
-  canonicalPath={`/${lang}/food`}
+  canonicalPath={canonicalPath}
 >
+  <JsonLd data={foodHubJsonLd} />
   <div class="flex flex-col gap-10 pb-16">
     <header class="hub-hero border-b border-border-subtle">
       <div class="mx-auto flex max-w-6xl flex-col gap-5 px-4 py-8 sm:px-6 sm:py-12">

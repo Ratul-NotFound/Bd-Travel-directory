@@ -10,6 +10,8 @@ import BaseLayout from "../../../layouts/BaseLayout.astro";
 import { getContentSource } from "../../../lib/content/index.js";
 import { isSupportedLocale, localizedPath, pickText, toBanglaDigits } from "../../../lib/i18n.js";
 import { formatFareRange } from "../../../lib/routes.js";
+import { buildFoodJsonLd } from "../../../lib/seo.js";
+import JsonLd from "../../../components/seo/JsonLd.astro";
 
 export async function getStaticPaths() {
   const source = getContentSource();
@@ -56,6 +58,9 @@ const { food, district, routes, relatedFoods } = Astro.props;
 
 const foodName = pickText(food.name, lang);
 const districtName = pickText(district.name, lang);
+const canonicalPath = `/${lang}/food/${food.slug}`;
+const siteBase = Astro.site ?? Astro.url;
+const foodJsonLd = buildFoodJsonLd(food, district, lang, new URL(canonicalPath, siteBase).href);
 const searchAliasText = Array.from(
   new Set([food.name.en, food.name.bn, ...food.searchAliases]),
 ).join(" ");
@@ -94,9 +99,10 @@ const copy = isBangla
   description={pickText(food.description, lang).slice(0, 155)}
   lang={lang}
   alternatePaths={{ en: `/en/food/${food.slug}`, bn: `/bn/food/${food.slug}` }}
-  canonicalPath={`/${lang}/food/${food.slug}`}
+  canonicalPath={canonicalPath}
   ogImage={food.media.url}
 >
+  <JsonLd data={foodJsonLd} />
   <article
     data-pagefind-body
     data-pagefind-meta="kind:food"
