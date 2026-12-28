@@ -1,5 +1,5 @@
 ---
-import { BRAND_NAME, SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
+import { SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
 import type { District, Heritage, Place } from "@64places/schema";
 import Badge from "../../components/ui/Badge.astro";
 import Breadcrumb from "../../components/ui/Breadcrumb.astro";
@@ -118,7 +118,7 @@ const filterOptions = [
 
 const copy = isBangla
   ? {
-      title: `বাংলাদেশের ইউনেস্কো বিশ্ব ঐতিহ্য ও প্রত্নতাত্ত্বিক নিদর্শন | ${BRAND_NAME}`,
+      title: `বাংলাদেশের ইউনেস্কো বিশ্ব ঐতিহ্য ও প্রত্নতাত্ত্বিক নিদর্শন`,
       description:
         "সুন্দরবন, ষাট গম্বুজ মসজিদ, সোমপুর মহাবিহারসহ বাংলাদেশের ইউনেস্কো বিশ্ব ঐতিহ্য ও ঐতিহাসিক স্থাপনার দ্বিভাষিক নির্দেশিকা।",
       eyebrow: "ঐতিহ্য ও ইতিহাস",
@@ -132,7 +132,7 @@ const copy = isBangla
       exploreGi: "জিআই পণ্য দেখুন",
     }
   : {
-      title: `UNESCO World Heritage & Cultural Sites of Bangladesh | ${BRAND_NAME}`,
+      title: `UNESCO World Heritage & Cultural Sites of Bangladesh`,
       description:
         "Discover Bangladesh's UNESCO World Heritage Sites, archaeological ruins, mosques, temples, and living cultural landmarks across all divisions.",
       eyebrow: "Heritage & History",

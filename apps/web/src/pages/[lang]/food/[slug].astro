@@ -1,5 +1,5 @@
 ---
-import { BRAND_NAME, SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
+import { SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
 import type { District, Food, Route } from "@64places/schema";
 import QuickRoutePreview from "../../../components/route/QuickRoutePreview.astro";
 import Badge from "../../../components/ui/Badge.astro";
@@ -10,7 +10,7 @@ import BaseLayout from "../../../layouts/BaseLayout.astro";
 import { getContentSource } from "../../../lib/content/index.js";
 import { isSupportedLocale, localizedPath, pickText, toBanglaDigits } from "../../../lib/i18n.js";
 import { formatFareRange } from "../../../lib/routes.js";
-import { buildFoodJsonLd } from "../../../lib/seo.js";
+import { buildFoodJsonLd, clampSeoDescription, clampSeoTitle } from "../../../lib/seo.js";
 import JsonLd from "../../../components/seo/JsonLd.astro";
 
 export async function getStaticPaths() {
@@ -58,9 +58,20 @@ const { food, district, routes, relatedFoods } = Astro.props;
 
 const foodName = pickText(food.name, lang);
 const districtName = pickText(district.name, lang);
-const canonicalPath = `/${lang}/food/${food.slug}`;
+const canonicalPath = `/${lang}/food/${food.slug}/`;
 const siteBase = Astro.site ?? Astro.url;
 const foodJsonLd = buildFoodJsonLd(food, district, lang, new URL(canonicalPath, siteBase).href);
+const foodTitle = clampSeoTitle(
+  isBangla
+    ? `${foodName} (${districtName}) — স্বাদ ও দাম`
+    : `${foodName} (${districtName}): Dish & Price Guide`,
+);
+const foodDescription = clampSeoDescription(
+  pickText(food.description, lang),
+  isBangla
+    ? `${districtName}-এর জনপ্রিয় খাবার; সম্ভাব্য মূল্য ও কোথায় খাবেন জানুন।`
+    : `Signature dish of ${districtName}, Bangladesh — BDT prices & where to try it.`,
+);
 const searchAliasText = Array.from(
   new Set([food.name.en, food.name.bn, ...food.searchAliases]),
 ).join(" ");
@@ -95,10 +106,10 @@ const copy = isBangla
 ---
 
 <BaseLayout
-  title={`${foodName} (${districtName}) — ${copy.titleSuffix} | ${BRAND_NAME}`}
-  description={pickText(food.description, lang).slice(0, 155)}
+  title={foodTitle}
+  description={foodDescription}
   lang={lang}
-  alternatePaths={{ en: `/en/food/${food.slug}`, bn: `/bn/food/${food.slug}` }}
+  alternatePaths={{ en: `/en/food/${food.slug}/`, bn: `/bn/food/${food.slug}/` }}
   canonicalPath={canonicalPath}
   ogImage={food.media.url}
 >
@@ -196,6 +207,36 @@ const copy = isBangla
             </p>
           )
         }
+      </section>
+
+      <section aria-labelledby="food-guide-tips" class="grid gap-5 md:grid-cols-2">
+        <div class="rounded-2xl border border-border-subtle bg-card p-6 shadow-card">
+          <h2 id="food-guide-tips" class="m-0 mb-3 text-lg font-bold text-ink">
+            {isBangla ? `${foodName} খাবার ও অর্ডার করার পরামর্শ` : `How to Order & Enjoy ${foodName}`}
+          </h2>
+          <p class="m-0 text-sm leading-relaxed text-ink-secondary">
+            {
+              isBangla
+                ? `${districtName} ভ্রমণে ${foodName} চেখে দেখতে মূল বাজার বা প্রতিষ্ঠিত খাবারের দোকানগুলো সবচেয়ে নির্ভরযোগ্য। পরিবেশনের আগে প্রতি প্লেট বা কেজি দরের (${formatFareRange(food.priceRangeBdt, "bn")}) হিসাব জেনে নেওয়া ভালো।`
+                : `When visiting ${districtName}, seek out busy, high-turnover kitchens or heritage sweet shops for the freshest ${foodName}. Typical portions cost ${formatFareRange(food.priceRangeBdt, "en")} depending on eatery tier and accompaniments.`
+            }
+          </p>
+        </div>
+        <div class="rounded-2xl border border-border-subtle bg-card p-6 shadow-card">
+          <h2 class="m-0 mb-3 text-lg font-bold text-ink">
+            {isBangla ? `${districtName}-এর সম্পূর্ণ খাবার তালিকা` : `Explore More Food in ${districtName}`}
+          </h2>
+          <p class="m-0 mb-3 text-sm leading-relaxed text-ink-secondary">
+            {
+              isBangla
+                ? `${districtName}-এর আরও আঞ্চলিক খাবার, সেরা রেস্তোরাঁ ও ঢাকা থেকে যাওয়ার সহজ পথ দেখতে জেলা খাবার ডিরেক্টরি ঘুরে দেখুন।`
+                : `Browse all curated regional dishes, top-rated local restaurants, and dining neighborhoods across ${districtName}.`
+            }
+          </p>
+          <Button href={localizedPath(lang, `/food/in-${district.slug}`)} variant="secondary">
+            {isBangla ? `${districtName}-এর সব খাবার →` : `All ${districtName} Food & Restaurants →`}
+          </Button>
+        </div>
       </section>
 
       <QuickRoutePreview district={district} routes={routes} lang={lang} />

@@ -1,5 +1,5 @@
 ---
-import { BRAND_NAME, SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
+import { SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
 import type { District, Route } from "@64places/schema";
 import ForeignEssentialsBox from "../../../components/route/ForeignEssentialsBox.astro";
 import RouteSection from "../../../components/route/RouteSection.astro";
@@ -13,7 +13,7 @@ import { getContentSource } from "../../../lib/content/index.js";
 import { isSupportedLocale, localizedPath, pickText, toBanglaDigits } from "../../../lib/i18n.js";
 import { TRANSPORT_MODE_LABELS } from "../../../lib/labels.js";
 import { formatDurationRange, formatFareRange, sortDistrictRoutes } from "../../../lib/routes.js";
-import { buildRouteFaqItems, buildRouteGuideJsonLd } from "../../../lib/seo.js";
+import { buildRouteFaqItems, buildRouteGuideJsonLd, clampSeoDescription, clampSeoTitle } from "../../../lib/seo.js";
 
 export async function getStaticPaths() {
   const source = getContentSource();
@@ -63,13 +63,17 @@ const canonicalUrl = new URL(canonicalPath, siteBase).href;
 const jsonLd = buildRouteGuideJsonLd(bundle, lang, canonicalUrl);
 const faqs = buildRouteFaqItems(bundle, lang);
 
-const title = isBangla
-  ? `ঢাকা থেকে ${districtName} যাওয়ার উপায়, দূরত্ব (${kmNum} কিমি) ও বাস-ট্রেন ভাড়া | ${BRAND_NAME}`
-  : `Dhaka to ${districtName}: Distance (${kmNum} km), Bus, Train & Flight Fare | ${BRAND_NAME}`;
+const title = clampSeoTitle(
+  isBangla
+    ? `ঢাকা থেকে ${districtName}: দূরত্ব (${kmNum} কিমি) ও ভাড়া`
+    : `Dhaka to ${districtName}: ${kmNum} km, Bus & Train Fare`,
+);
 
-const description = isBangla
-  ? `ঢাকা থেকে ${districtName}-এর দূরত্ব ${kmNum} কিমি। বাস, ট্রেন, বিমান ও লঞ্চে যাওয়ার সহজ উপায়, টার্মিনাল, সময় এবং ভাড়া (${fareLabel || "বিস্তারিত"}) দেখুন।`
-  : `How to go from Dhaka to ${districtName} (${kmNum} km): compare bus, train, flight, and launch routes, departure hubs, durations, and fares (${fareLabel || "verified BDT"}).`;
+const description = clampSeoDescription(
+  isBangla
+    ? `ঢাকা থেকে ${districtName}-এর দূরত্ব ${kmNum} কিমি। বাস, ট্রেন, বিমান ও লঞ্চে যাওয়ার উপায়, টার্মিনাল ও ভাড়া (${fareLabel || "বিস্তারিত"}) দেখুন।`
+    : `How to go from Dhaka to ${districtName} (${kmNum} km): compare bus, train & flight hubs, durations, and fares (${fareLabel || "verified BDT"}).`,
+);
 ---
 
 <BaseLayout

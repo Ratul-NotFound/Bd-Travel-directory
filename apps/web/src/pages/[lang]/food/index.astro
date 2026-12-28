@@ -1,5 +1,5 @@
 ---
-import { BRAND_NAME, SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
+import { SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
 import type { District } from "@64places/schema";
 import Badge from "../../../components/ui/Badge.astro";
 import Breadcrumb from "../../../components/ui/Breadcrumb.astro";
@@ -27,7 +27,7 @@ const districtBySlug = new Map<string, District>(districts.map((d) => [d.slug, d
 
 const copy = isBangla
   ? {
-      title: `বাংলাদেশের আঞ্চলিক ও ঐতিহ্যবাহী খাবার | ${BRAND_NAME}`,
+      title: `বাংলাদেশের আঞ্চলিক ও ঐতিহ্যবাহী খাবার`,
       description:
         "বগুড়ার দই, ঢাকার কাচ্চি বিরিয়ানি, খুলনার চুইঝালসহ বাংলাদেশের বিভিন্ন জেলার ঐতিহ্যবাহী খাবারের তালিকা ও সম্ভাব্য মূল্য।",
       eyebrow: "আঞ্চলিক রসনাতৃপ্তি",
@@ -38,7 +38,7 @@ const copy = isBangla
       spotsSuffix: "টি ঠিকানা",
     }
   : {
-      title: `Iconic Regional Foods of Bangladesh | ${BRAND_NAME}`,
+      title: `Iconic Regional Foods of Bangladesh`,
       description:
         "Explore signature dishes, sweets, and street-food traditions across Bangladesh with district origins, seasonality, and honest BDT price bands.",
       eyebrow: "Regional Kitchen",

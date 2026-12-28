@@ -1,5 +1,5 @@
 ---
-import { BRAND_NAME, SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
+import { SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
 import type { District, Place } from "@64places/schema";
 import FaqSection from "../../components/seo/FaqSection.astro";
 import JsonLd from "../../components/seo/JsonLd.astro";
@@ -87,7 +87,7 @@ const faqs: FaqItem[] = isBangla
 
 const copy = isBangla
   ? {
-      title: `বাংলাদেশের সেরা দর্শনীয় স্থান ২০২৬ — ৬৪ জেলার ভ্রমণ গাইড | ${BRAND_NAME}`,
+      title: `বাংলাদেশের সেরা দর্শনীয় স্থান — ৬৪ জেলার গাইড`,
       description:
         "বাংলাদেশে ঘোরার সেরা জায়গা: কক্সবাজার, বান্দরবান, সিলেট, সুন্দরবন, ইউনেস্কো ঐতিহ্য ও ৬৪ জেলার ঢাকা থেকে দূরত্ব, ভাড়া ও যাওয়ার উপায়।",
       eyebrow: "সেরা ভ্রমণ তালিকা",
@@ -99,9 +99,9 @@ const copy = isBangla
       routesLink: "ঢাকা থেকে রুট ও ভাড়া →",
     }
   : {
-      title: `Best Places to Visit in Bangladesh (2026) — Top Destinations & Routes | ${BRAND_NAME}`,
+      title: `Best Places to Visit in Bangladesh (64 Districts)`,
       description:
-        "Discover the best places to visit in Bangladesh (BD): Cox's Bazar, Bandarban, Sylhet, Sundarbans, UNESCO sites, and all 64 districts with Dhaka routes & fares.",
+        "Discover the best places to visit in Bangladesh: Cox's Bazar, Bandarban, Sylhet, Sundarbans, UNESCO sites, and all 64 districts with Dhaka routes & fares.",
       eyebrow: "Complete Pillar Guide",
       heading: "Best Places to Visit in Bangladesh",
       lead: "Explore verified highlights across all 64 districts—from the world's longest sea beach and Chittagong Hill Tracts to haor wetlands, regional kitchens, and UNESCO World Heritage sites.",

@@ -1,5 +1,5 @@
 ---
-import { BRAND_NAME, SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
+import { SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
 import type { DistrictBundle } from "@64places/schema";
 import RestaurantsSection from "../../../components/directory/RestaurantsSection.astro";
 import FaqSection from "../../../components/seo/FaqSection.astro";
@@ -12,7 +12,7 @@ import BaseLayout from "../../../layouts/BaseLayout.astro";
 import { getContentSource } from "../../../lib/content/index.js";
 import { isSupportedLocale, localizedPath, pickText } from "../../../lib/i18n.js";
 import { formatFareRange } from "../../../lib/routes.js";
-import { buildFoodDirectoryFaqItems, buildFoodDirectoryJsonLd } from "../../../lib/seo.js";
+import { buildFoodDirectoryFaqItems, buildFoodDirectoryJsonLd, clampSeoDescription, clampSeoTitle } from "../../../lib/seo.js";
 
 export async function getStaticPaths() {
   const source = getContentSource();
@@ -46,13 +46,17 @@ const canonicalUrl = new URL(canonicalPath, siteBase).href;
 const jsonLd = buildFoodDirectoryJsonLd(bundle, lang, canonicalUrl);
 const faqs = buildFoodDirectoryFaqItems(bundle, lang);
 
-const title = isBangla
-  ? `${districtName}-এর বিখ্যাত খাবার ও সেরা রেস্তোরাঁ | ${BRAND_NAME}`
-  : `Famous Foods in ${districtName} & Best Local Restaurants | ${BRAND_NAME}`;
+const title = clampSeoTitle(
+  isBangla
+    ? `${districtName}-এর বিখ্যাত খাবার ও রেস্তোরাঁ`
+    : `What to Eat in ${districtName}: Dishes & Restaurants`,
+);
 
-const description = isBangla
-  ? `${districtName} ভ্রমণে কী খাবেন? জনপ্রিয় ঐতিহ্যবাহী খাবার, সম্ভাব্য দাম ও সেরা স্থানীয় রেস্তোরাঁর সম্পূর্ণ তালিকা দেখুন।`
-  : `What to eat in ${districtName}, Bangladesh: discover iconic regional dishes, typical BDT prices, and verified local eateries.`;
+const description = clampSeoDescription(
+  isBangla
+    ? `${districtName} ভ্রমণে কী খাবেন? জনপ্রিয় ঐতিহ্যবাহী খাবার, সম্ভাব্য দাম ও সেরা স্থানীয় রেস্তোরাঁর সম্পূর্ণ তালিকা দেখুন।`
+    : `What to eat in ${districtName}, Bangladesh: discover iconic regional dishes, typical BDT prices, and verified local eateries.`,
+);
 ---
 
 <BaseLayout

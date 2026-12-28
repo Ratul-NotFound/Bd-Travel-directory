@@ -38,6 +38,10 @@ export default defineConfig({
           bn: "bn",
         },
       },
+      serialize: (item) => ({
+        ...item,
+        lastmod: new Date().toISOString(),
+      }),
       filter: (page) => {
         try {
           const { pathname } = new URL(page);

@@ -1,5 +1,5 @@
 ---
-import { BRAND_NAME, SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
+import { SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
 import type { District, RouteSummaryMode } from "@64places/schema";
 import Badge from "../../../components/ui/Badge.astro";
 import Breadcrumb from "../../../components/ui/Breadcrumb.astro";
@@ -58,7 +58,7 @@ const allValidSlugsJson = JSON.stringify(districts.map((d) => d.slug));
 
 const copy = isBangla
   ? {
-      title: `বাংলাদেশের সব ৬৪ জেলা — বিভাগ, মাস ও যাতায়াত ফিল্টার | ${BRAND_NAME}`,
+      title: `বাংলাদেশের সব ৬৪ জেলা — বিভাগ, মাস ও যাতায়াত ফিল্টার`,
       description:
         "বিভাগ, ফ্ল্যাগশিপ বা প্রিভিউ ধরন, ভ্রমণের সেরা মাস এবং বাস, ট্রেন, বিমান বা লঞ্চ অনুযায়ী বাংলাদেশের ৬৪টি জেলা খুঁজুন।",
       eyebrow: "সম্পূর্ণ ডিরেক্টরি",
@@ -88,7 +88,7 @@ const copy = isBangla
       capNotice: "একটি ভ্রমণ পরিকল্পনায় সর্বোচ্চ ১২টি জেলা সংরক্ষণ করা যায়।",
     }
   : {
-      title: `All 64 Districts of Bangladesh — Directory & Filters | ${BRAND_NAME}`,
+      title: `All 64 Districts of Bangladesh — Directory & Filters`,
       description:
         "Browse and filter all 64 districts of Bangladesh by division, flagship or preview tier, best travel month, and Dhaka transport mode.",
       eyebrow: "Complete Directory",

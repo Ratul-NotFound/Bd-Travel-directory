@@ -166,13 +166,45 @@ export function buildFaqPageJsonLd(canonicalUrl: string, faqs: readonly FaqItem[
   };
 }
 
-/**
- * Builds `Organization` + `WebSite` (with `SearchAction`) JSON-LD for the homepage.
- */
+export function clampSeoTitle(raw: string, maxLen = 60): string {
+  const clean = raw.replace(/\s+/g, " ").trim();
+  if (clean.length <= maxLen) return clean;
+  const sliced = clean.slice(0, maxLen - 1);
+  const lastSpace = sliced.lastIndexOf(" ");
+  return (
+    (lastSpace > Math.floor(maxLen * 0.55) ? sliced.slice(0, lastSpace) : sliced).trimEnd() + "…"
+  );
+}
+
+export function clampSeoDescription(
+  raw: string,
+  padSuffix = "",
+  maxLen = 155,
+  minLen = 115,
+): string {
+  let clean = raw.replace(/\s+/g, " ").trim();
+  if (clean.length < minLen && padSuffix) {
+    clean = `${clean.replace(/[.।!?]+$/, "")}. ${padSuffix}`.replace(/\s+/g, " ").trim();
+  }
+  if (clean.length <= maxLen) return clean;
+  const sliced = clean.slice(0, maxLen - 1);
+  const lastSpace = sliced.lastIndexOf(" ");
+  return (
+    (lastSpace > Math.floor(maxLen * 0.65) ? sliced.slice(0, lastSpace) : sliced).trimEnd() + "…"
+  );
+}
+
 export function buildHomeJsonLd(lang: SupportedLocale, origin = DEFAULT_ORIGIN) {
   const isBangla = lang === "bn";
   const resolvedOrigin = resolveOrigin(origin);
   const homeUrl = `${resolvedOrigin}/${lang}/`;
+  const envSameAs =
+    typeof import.meta !== "undefined" && import.meta.env?.PUBLIC_SOCIAL_SAME_AS
+      ? String(import.meta.env.PUBLIC_SOCIAL_SAME_AS)
+          .split(",")
+          .map((s) => s.trim())
+          .filter((s) => s.startsWith("https://"))
+      : [];
 
   return {
     "@context": "https://schema.org",
@@ -181,8 +213,15 @@ export function buildHomeJsonLd(lang: SupportedLocale, origin = DEFAULT_ORIGIN) 
         "@type": "Organization",
         "@id": `${resolvedOrigin}/#organization`,
         name: BRAND_NAME,
+        alternateName: ["Cholo Bangla", "চলোবাংলা", "CholoBangla Bangladesh Travel"],
         url: resolvedOrigin,
-        logo: `${resolvedOrigin}/icons/icon-192.svg`,
+        logo: {
+          "@type": "ImageObject",
+          url: `${resolvedOrigin}/icons/icon-192.png`,
+          width: 192,
+          height: 192,
+        },
+        ...(envSameAs.length > 0 ? { sameAs: envSameAs } : {}),
         description: isBangla
           ? "বাংলাদেশের ৬৪ জেলার ইতিহাস, দর্শনীয় স্থান, ঐতিহ্যবাহী খাবার, জিআই পণ্য ও ঢাকা থেকে যাওয়ার সহজ পথনির্দেশিকা।"
           : "Bilingual travel, heritage, food, and verified Dhaka transport guide covering all 64 districts of Bangladesh.",
@@ -192,17 +231,45 @@ export function buildHomeJsonLd(lang: SupportedLocale, origin = DEFAULT_ORIGIN) 
         "@id": `${resolvedOrigin}/#website`,
         url: homeUrl,
         name: BRAND_NAME,
+        alternateName: ["Cholo Bangla", "চলোবাংলা"],
         inLanguage: ["en", "bn"],
         publisher: { "@id": `${resolvedOrigin}/#organization` },
         potentialAction: {
           "@type": "SearchAction",
           target: {
             "@type": "EntryPoint",
-            urlTemplate: `${resolvedOrigin}/${lang}/search?q={search_term_string}`,
+            urlTemplate: `${resolvedOrigin}/${lang}/search/?q={search_term_string}`,
           },
           "query-input": "required name=search_term_string",
         },
       },
+    ],
+  };
+}
+
+export function buildWebPageJsonLd(options: {
+  canonicalUrl: string;
+  title: string;
+  description: string;
+  lang: SupportedLocale;
+  type?: "WebPage" | "AboutPage" | "ContactPage";
+  breadcrumbs: ReadonlyArray<{ name: string; url: string }>;
+}) {
+  const origin = resolveOrigin(options.canonicalUrl);
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": options.type ?? "WebPage",
+        "@id": `${options.canonicalUrl}#webpage`,
+        url: options.canonicalUrl,
+        name: options.title,
+        description: options.description,
+        inLanguage: options.lang,
+        isPartOf: { "@id": `${origin}/#website` },
+        about: { "@id": `${origin}/#organization` },
+      },
+      buildBreadcrumbJsonLd(options.canonicalUrl, options.breadcrumbs),
     ],
   };
 }

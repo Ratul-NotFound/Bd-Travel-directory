@@ -34,13 +34,23 @@ const {
   canonicalPath,
   noindex = false,
   robots,
-  ogImage = "/images/photos/dhaka.webp",
-  ogImageWidth = 1280,
-  ogImageHeight = 720,
+  ogImage = "/images/og-cholobangla.jpg",
+  ogImageWidth = 1200,
+  ogImageHeight = 630,
   ogImageAlt,
   ogType = "website",
   overlayHeader = false,
 } = Astro.props;
+
+const gscVerification = String(import.meta.env.PUBLIC_GSC_VERIFICATION ?? "").trim();
+const bingVerification = String(import.meta.env.PUBLIC_BING_VERIFICATION ?? "").trim();
+
+const normalizeSeoPath = (rawPath: string): string => {
+  if (!rawPath || rawPath === "/") return "/";
+  const [pathname = "/", hash = ""] = rawPath.split("#");
+  const normalized = pathname.endsWith("/") ? pathname : `${pathname}/`;
+  return hash ? `${normalized}#${hash}` : normalized;
+};
 
 const isBangla = lang === "bn";
 const resolvedDescription =
@@ -50,7 +60,7 @@ const resolvedDescription =
     : "Bilingual travel and heritage platform covering all 64 districts of Bangladesh.");
 
 const siteBase = Astro.site ?? Astro.url;
-const canonicalUrl = new URL(canonicalPath ?? Astro.url.pathname, siteBase).href;
+const canonicalUrl = new URL(normalizeSeoPath(canonicalPath ?? Astro.url.pathname), siteBase).href;
 const ogImageUrl = new URL(ogImage, siteBase).href;
 const ogLocale = isBangla ? "bn_BD" : "en_US";
 
@@ -60,7 +70,7 @@ const resolvedAlternates: Partial<Record<SupportedLocale, string>> = alternatePa
 };
 
 const xDefaultPath = resolvedAlternates[DEFAULT_LOCALE];
-const xDefaultUrl = xDefaultPath ? new URL(xDefaultPath, siteBase).href : undefined;
+const xDefaultUrl = xDefaultPath ? new URL(normalizeSeoPath(xDefaultPath), siteBase).href : undefined;
 const skipLabel = isBangla ? "মূল অংশে যান" : "Skip to main content";
 ---
 
@@ -75,6 +85,11 @@ const skipLabel = isBangla ? "মূল অংশে যান" : "Skip to main 
     <meta name="theme-color" content="#0f766e" />
     <link rel="manifest" href="/manifest.webmanifest" />
     <link rel="icon" type="image/svg+xml" href="/icons/icon-192.svg" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/icons/icon-48.png" />
+    <link rel="icon" type="image/png" sizes="96x96" href="/icons/icon-96.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png" />
+    {gscVerification && <meta name="google-site-verification" content={gscVerification} />}
+    {bingVerification && <meta name="msvalidate.01" content={bingVerification} />}
     {(robots || noindex) && <meta name="robots" content={robots ?? "noindex, follow"} />}
     <link rel="canonical" href={canonicalUrl} />
     <meta property="og:type" content={ogType} />
@@ -97,7 +112,11 @@ const skipLabel = isBangla ? "মূল অংশে যান" : "Skip to main 
       SUPPORTED_LOCALES.map((locale) => {
         const href = resolvedAlternates[locale];
         return href ? (
-          <link rel="alternate" hreflang={locale} href={new URL(href, siteBase).href} />
+          <link
+            rel="alternate"
+            hreflang={locale}
+            href={new URL(normalizeSeoPath(href), siteBase).href}
+          />
         ) : null;
       })
     }

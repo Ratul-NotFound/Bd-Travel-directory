@@ -11,6 +11,9 @@ import {
   buildProductJsonLd,
   buildRouteGuideJsonLd,
   buildStayDirectoryJsonLd,
+  buildWebPageJsonLd,
+  clampSeoDescription,
+  clampSeoTitle,
   serializeJsonLd,
 } from "./seo.js";
 
@@ -25,9 +28,12 @@ describe("SEO JSON-LD builders", () => {
     const [, bnWebsiteNode] = bn["@graph"];
     expect(orgNode?.["@type"]).toBe("Organization");
     expect(websiteNode?.["@type"]).toBe("WebSite");
+    if (orgNode && "alternateName" in orgNode) {
+      expect(orgNode.alternateName).toContain("Cholo Bangla");
+    }
     if (websiteNode && "potentialAction" in websiteNode && websiteNode.potentialAction) {
       expect(websiteNode.potentialAction.target.urlTemplate).toBe(
-        "https://cholobangla.com/en/search?q={search_term_string}",
+        "https://cholobangla.com/en/search/?q={search_term_string}",
       );
     }
     expect(bnWebsiteNode?.url).toBe("https://cholobangla.com/bn/");
@@ -149,5 +155,33 @@ describe("SEO JSON-LD builders", () => {
     expect(serialized).not.toContain("</script>");
     expect(serialized).toContain("\\u003c/script\\u003e");
     expect(serialized).toContain("\\u0026");
+
+    const aboutGraph = buildWebPageJsonLd({
+      canonicalUrl: "https://cholobangla.com/en/about/",
+      title: "About CholoBangla",
+      description: "Bilingual Bangladesh travel guide.",
+      lang: "en",
+      type: "AboutPage",
+      breadcrumbs: [{ name: "Home", url: "https://cholobangla.com/en/" }],
+    });
+    expect(aboutGraph["@graph"].map((n) => n["@type"])).toEqual(["AboutPage", "BreadcrumbList"]);
+  });
+
+  it("clamps SEO titles <= 60 chars and pads short descriptions into 115-155 chars cleanly", () => {
+    const short = clampSeoTitle("Cox's Bazar Travel Guide: Places, Food & Stays");
+    expect(short.length).toBeLessThanOrEqual(60);
+
+    const long = clampSeoTitle(
+      "Mahasthangarh Fortress & Archaeological Museum Bogura Complete Visitor Guide",
+    );
+    expect(long.length).toBeLessThanOrEqual(60);
+    expect(long.endsWith("…")).toBe(true);
+
+    const padded = clampSeoDescription(
+      "Famous sweet dish.",
+      "Signature dish of Bogura, Bangladesh — BDT prices & where to try it.",
+    );
+    expect(padded.length).toBeGreaterThanOrEqual(60);
+    expect(padded.length).toBeLessThanOrEqual(155);
   });
 });

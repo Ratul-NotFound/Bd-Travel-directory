@@ -1,5 +1,5 @@
 ---
-import { BRAND_NAME, SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
+import { SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
 import type { District, Product, Route } from "@64places/schema";
 import QuickRoutePreview from "../../../components/route/QuickRoutePreview.astro";
 import Badge from "../../../components/ui/Badge.astro";
@@ -10,7 +10,7 @@ import BaseLayout from "../../../layouts/BaseLayout.astro";
 import { getContentSource } from "../../../lib/content/index.js";
 import { isSupportedLocale, localizedPath, pickText, toBanglaDigits } from "../../../lib/i18n.js";
 import { formatFareRange } from "../../../lib/routes.js";
-import { buildProductJsonLd } from "../../../lib/seo.js";
+import { buildProductJsonLd, clampSeoDescription, clampSeoTitle } from "../../../lib/seo.js";
 import JsonLd from "../../../components/seo/JsonLd.astro";
 
 export async function getStaticPaths() {
@@ -66,6 +66,17 @@ const districtName = pickText(district.name, lang);
 const canonicalPath = `/${lang}/products/${product.slug}`;
 const siteBase = Astro.site ?? Astro.url;
 const productJsonLd = buildProductJsonLd(product, district, lang, new URL(canonicalPath, siteBase).href);
+const productTitle = clampSeoTitle(
+  isBangla
+    ? `${productName} (${districtName}) — জিআই ও কারুশিল্প`
+    : `${productName} (${districtName}): GI Craft Guide`,
+);
+const productDescription = clampSeoDescription(
+  pickText(product.craftStory, lang),
+  isBangla
+    ? `${districtName}-এর প্রামাণিক জিআই পণ্য ও কেনার তথ্য।`
+    : `Authentic ${districtName} regional craft, fair BDT prices & where to buy.`,
+);
 const searchAliasText = Array.from(
   new Set([product.name.en, product.name.bn, ...product.searchAliases]),
 ).join(" ");
@@ -100,8 +111,8 @@ const copy = isBangla
 ---
 
 <BaseLayout
-  title={`${productName} (${districtName}) | ${BRAND_NAME}`}
-  description={pickText(product.craftStory, lang).slice(0, 155)}
+  title={productTitle}
+  description={productDescription}
   lang={lang}
   alternatePaths={{ en: `/en/products/${product.slug}`, bn: `/bn/products/${product.slug}` }}
   canonicalPath={canonicalPath}

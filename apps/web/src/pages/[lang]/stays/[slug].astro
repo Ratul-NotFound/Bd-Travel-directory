@@ -1,5 +1,5 @@
 ---
-import { BRAND_NAME, SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
+import { SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
 import type { DistrictBundle, StayTier } from "@64places/schema";
 import FaqSection from "../../../components/seo/FaqSection.astro";
 import JsonLd from "../../../components/seo/JsonLd.astro";
@@ -9,9 +9,14 @@ import Button from "../../../components/ui/Button.astro";
 import Card from "../../../components/ui/Card.astro";
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import { getContentSource } from "../../../lib/content/index.js";
-import { isSupportedLocale, localizedPath, pickText } from "../../../lib/i18n.js";
-import { formatFareRange } from "../../../lib/routes.js";
-import { buildStayDirectoryFaqItems, buildStayDirectoryJsonLd } from "../../../lib/seo.js";
+import { formatBdt, isSupportedLocale, localizedPath, pickText, toBanglaDigits } from "../../../lib/i18n.js";
+import { formatFareRange, formatMonthsLabel, sortDistrictRoutes } from "../../../lib/routes.js";
+import {
+  buildStayDirectoryFaqItems,
+  buildStayDirectoryJsonLd,
+  clampSeoDescription,
+  clampSeoTitle,
+} from "../../../lib/seo.js";
 
 export async function getStaticPaths() {
   const source = getContentSource();
@@ -36,7 +41,7 @@ const langParam = Astro.params.lang ?? "en";
 const lang: SupportedLocale = isSupportedLocale(langParam) ? langParam : "en";
 const isBangla = lang === "bn";
 const { bundle } = Astro.props;
-const { district, stays } = bundle;
+const { district, stays, places, routes } = bundle;
 
 const districtName = pickText(district.name, lang);
 const tierLabels: Record<StayTier, { en: string; bn: string }> = {
@@ -46,26 +51,38 @@ const tierLabels: Record<StayTier, { en: string; bn: string }> = {
   "eco-resort": { en: "Eco-resort", bn: "ইকো-রিসোর্ট" },
 };
 
-const canonicalPath = `/${lang}/stays/${district.slug}`;
+const minRate = stays.length > 0 ? Math.min(...stays.map((s) => s.priceBandBdt.min)) : 1000;
+const maxRate = stays.length > 0 ? Math.max(...stays.map((s) => s.priceBandBdt.max)) : 5000;
+const rateRangeText = `${formatBdt(minRate, lang)}–${formatBdt(maxRate, lang)}`;
+const distinctAreas = Array.from(new Set(stays.map((s) => pickText(s.area, lang))));
+const bestMonths = district.bestMonths ? formatMonthsLabel(district.bestMonths, lang) : "";
+const sortedRoutes = sortDistrictRoutes(routes);
+const mainHub = sortedRoutes[0]?.legs[0] ? pickText(sortedRoutes[0].legs[0].toHub, lang) : districtName;
+
+const canonicalPath = `/${lang}/stays/${district.slug}/`;
 const siteBase = Astro.site ?? Astro.url;
 const canonicalUrl = new URL(canonicalPath, siteBase).href;
 const jsonLd = buildStayDirectoryJsonLd(bundle, lang, canonicalUrl);
 const faqs = buildStayDirectoryFaqItems(bundle, lang);
 
-const title = isBangla
-  ? `${districtName}-এ থাকার সেরা জায়গা, হোটেল ও রিসোর্ট ভাড়া | ${BRAND_NAME}`
-  : `Best Places to Stay in ${districtName} — Hotels, Resorts & Budget Stays | ${BRAND_NAME}`;
+const title = clampSeoTitle(
+  isBangla
+    ? `${districtName}-এ থাকার জায়গা: হোটেল ও ভাড়া`
+    : `Where to Stay in ${districtName}: Hotels & Prices`,
+);
 
-const description = isBangla
-  ? `${districtName} ভ্রমণে বাজেট, মাঝারি ও রিসোর্ট মানের কোথায় থাকবেন, প্রতি রাতের ভাড়া ও এলাকার পরিচিতি জানুন।`
-  : `Compare verified places to stay in ${districtName}, Bangladesh — budget guesthouses, mid-range hotels, and resorts with nightly BDT rates and neighborhoods.`;
+const description = clampSeoDescription(
+  isBangla
+    ? `${districtName} ভ্রমণে বাজেট, মাঝারি ও রিসোর্ট মানের হোটেল ও থাকার জায়গা (${rateRangeText}/রাত), সেরা এলাকা ও বুকিং টিপস দেখুন।`
+    : `Best places to stay in ${districtName}, Bangladesh: compare budget guesthouses, hotels & eco-resorts (${rateRangeText}/night) by area.`,
+);
 ---
 
 <BaseLayout
   title={title}
   description={description}
   lang={lang}
-  alternatePaths={{ en: `/en/stays/${district.slug}`, bn: `/bn/stays/${district.slug}` }}
+  alternatePaths={{ en: `/en/stays/${district.slug}/`, bn: `/bn/stays/${district.slug}/` }}
   canonicalPath={canonicalPath}
   ogImage={district.heroMedia?.url}
 >
@@ -103,40 +120,127 @@ const description = isBangla
           <Button href={localizedPath(lang, `/routes/dhaka-to-${district.slug}`)} variant="secondary">
             {isBangla ? `ঢাকা → ${districtName} রুট` : `Dhaka → ${districtName} Fares`}
           </Button>
+          <Button href={localizedPath(lang, `/food/in-${district.slug}`)} variant="secondary">
+            {isBangla ? "বিখ্যাত খাবার" : "Famous Food"}
+          </Button>
         </div>
       </div>
     </header>
 
-    <div class="mx-auto flex w-full max-w-6xl flex-col gap-8 px-4 sm:px-6">
-      <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-        {
-          stays.map((stay) => (
-            <Card padding="md">
-              <div class="flex items-center justify-between gap-2">
-                <Badge variant="river">{pickText(tierLabels[stay.tier], lang)}</Badge>
-                <span class="text-xs font-bold text-river">
-                  {formatFareRange(stay.priceBandBdt, lang)}
-                </span>
-              </div>
-              <h2 class="m-0 text-lg font-bold text-ink">{pickText(stay.name, lang)}</h2>
-              <p class="m-0 text-xs font-semibold text-ink-muted">{pickText(stay.area, lang)}</p>
-              {stay.contactNote && (
-                <p class="m-0 text-sm text-ink-secondary">{pickText(stay.contactNote, lang)}</p>
-              )}
-              {stay.bookingUrl && (
-                <a
-                  href={stay.bookingUrl}
-                  target="_blank"
-                  rel={stay.isSponsored ? "sponsored noopener noreferrer" : "noopener noreferrer"}
-                  class="mt-auto text-xs font-bold text-river no-underline hover:underline"
-                >
-                  {isBangla ? "বুকিং তথ্য দেখুন →" : "Check Booking Details →"}
-                </a>
-              )}
-            </Card>
-          ))
-        }
-      </div>
+    <div class="mx-auto flex w-full max-w-6xl flex-col gap-10 px-4 sm:px-6">
+      <!-- Stay Cards -->
+      <section aria-labelledby="stays-list-heading" class="flex flex-col gap-5">
+        <h2 id="stays-list-heading" class="type-title m-0 font-bold text-ink">
+          {isBangla ? "যাচাইকৃত হোটেল ও রিসোর্ট তালিকা" : `Curated Stays in ${districtName}`}
+        </h2>
+        <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          {
+            stays.map((stay) => (
+              <Card padding="md">
+                <div class="flex items-center justify-between gap-2">
+                  <Badge variant="river">{pickText(tierLabels[stay.tier], lang)}</Badge>
+                  <span class="text-xs font-bold text-river">
+                    {formatFareRange(stay.priceBandBdt, lang)}
+                  </span>
+                </div>
+                <h3 class="m-0 text-lg font-bold text-ink">{pickText(stay.name, lang)}</h3>
+                <p class="m-0 text-xs font-semibold text-ink-muted">{pickText(stay.area, lang)}</p>
+                {stay.contactNote && (
+                  <p class="m-0 text-sm text-ink-secondary">{pickText(stay.contactNote, lang)}</p>
+                )}
+                {stay.bookingUrl && (
+                  <a
+                    href={stay.bookingUrl}
+                    target="_blank"
+                    rel={stay.isSponsored ? "sponsored noopener noreferrer" : "noopener noreferrer"}
+                    class="mt-auto text-xs font-bold text-river no-underline hover:underline"
+                  >
+                    {isBangla ? "বুকিং তথ্য দেখুন →" : "Check Booking Details →"}
+                  </a>
+                )}
+              </Card>
+            ))
+          }
+        </div>
+      </section>
+
+      <!-- Nightly Budget & Tier Comparison Table -->
+      <section aria-labelledby="stay-budget-table" class="flex flex-col gap-4">
+        <h2 id="stay-budget-table" class="m-0 text-xl font-bold text-ink sm:text-2xl">
+          {isBangla ? `${districtName} হোটেল ভাড়ার তুলনা` : `${districtName} Nightly Rate Comparison`}
+        </h2>
+        <div class="overflow-x-auto rounded-xl border border-border-subtle bg-card shadow-card">
+          <table class="w-full border-collapse text-left text-sm">
+            <thead class="border-b border-border-subtle bg-surface-muted text-xs uppercase tracking-wide text-ink-muted">
+              <tr>
+                <th class="px-4 py-3 font-bold">{isBangla ? "হোটেলের নাম" : "Property"}</th>
+                <th class="px-4 py-3 font-bold">{isBangla ? "ধরন" : "Category"}</th>
+                <th class="px-4 py-3 font-bold">{isBangla ? "এলাকা" : "Neighborhood"}</th>
+                <th class="px-4 py-3 font-bold">{isBangla ? "প্রতি রাত" : "Nightly Rate"}</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-border-subtle">
+              {
+                stays.map((stay) => (
+                  <tr>
+                    <td class="px-4 py-3 font-bold text-ink">{pickText(stay.name, lang)}</td>
+                    <td class="px-4 py-3 text-ink-secondary">{pickText(tierLabels[stay.tier], lang)}</td>
+                    <td class="px-4 py-3 text-ink-secondary">{pickText(stay.area, lang)}</td>
+                    <td class="px-4 py-3 font-semibold text-river">
+                      {formatFareRange(stay.priceBandBdt, lang)}
+                    </td>
+                  </tr>
+                ))
+              }
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Neighborhood & Practical Check-in Guidance -->
+      <section aria-labelledby="stay-tips-heading" class="grid gap-5 md:grid-cols-2">
+        <div class="rounded-2xl border border-border-subtle bg-card p-6 shadow-card">
+          <h2 id="stay-tips-heading" class="m-0 mb-3 text-lg font-bold text-ink">
+            {isBangla ? `${districtName}-এ কোন এলাকায় থাকবেন` : `Choosing a Neighborhood in ${districtName}`}
+          </h2>
+          <p class="m-0 text-sm leading-relaxed text-ink-secondary">
+            {
+              isBangla
+                ? `${districtName} ভ্রমণে প্রধান আবাসন এলাকাগুলোর মধ্যে রয়েছে ${distinctAreas.join(", ")}। ঢাকা থেকে ${mainHub} হয়ে পৌঁছালে মূল শহর বা পর্যটন এলাকার কাছাকাছি হোটেল বেছে নিলে যাতায়াত সহজ হয়। কাছেই রয়েছে ${places.slice(0, 3).map((p) => pickText(p.name, "bn")).join(", ")}।`
+                : `Key stay zones in ${districtName} include ${distinctAreas.join(", ")}. Staying near ${mainHub} or central transit corridors makes early departures easy when visiting landmarks like ${places.slice(0, 3).map((p) => pickText(p.name, "en")).join(", ")}.`
+            }
+          </p>
+        </div>
+
+        <div class="rounded-2xl border border-border-subtle bg-card p-6 shadow-card">
+          <h2 class="m-0 mb-3 text-lg font-bold text-ink">
+            {isBangla ? "বুকিং ও চেক-ইন পরামর্শ" : "Booking, Peak Season & Check-In Tips"}
+          </h2>
+          <ul class="m-0 flex list-disc flex-col gap-2 pl-5 text-sm leading-relaxed text-ink-secondary">
+            <li>
+              {
+                isBangla
+                  ? `পরিচয়পত্র: বাংলাদেশের সব হোটেলে চেক-ইনের সময় জাতীয় পরিচয়পত্র (NID) বা বিদেশি ভ্রমণকারীদের জন্য বৈধ পাসপোর্ট ও ভিসা কপি আবশ্যক।`
+                  : `ID Requirement: All registered hotels in Bangladesh require a valid National ID (NID) for citizens or original passport with valid visa for foreign guests.`
+              }
+            </li>
+            <li>
+              {
+                isBangla
+                  ? `সেরা ও ব্যস্ত মৌসুম: ${bestMonths || "শীতকাল"} ও সরকারি ছুটির দিনগুলোতে ভাড়া ${toBanglaDigits(20)}–${toBanglaDigits(35)}% পর্যন্ত বাড়তে পারে, তাই আগে বুকিং করুন।`
+                  : `Peak Windows: Rates often rise 20–35% on weekends and public holidays${bestMonths ? ` during ${bestMonths}` : ""}; book mid-week for lower tariffs.`
+              }
+            </li>
+            <li>
+              {
+                isBangla
+                  ? `পেমেন্ট: বড় হোটেলগুলোতে কার্ড ও বিকাশ/নগদ চালু থাকলেও বাজেট গেস্টহাউসে নগদ টাকা সাথে রাখা নিরাপদ।`
+                  : `Payments: Major hotels accept cards and bKash/Nagad, while smaller guesthouses typically prefer BDT cash at check-in.`
+              }
+            </li>
+          </ul>
+        </div>
+      </section>
     </div>
 
     <FaqSection faqs={faqs} lang={lang} />

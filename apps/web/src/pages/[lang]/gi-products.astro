@@ -1,5 +1,5 @@
 ---
-import { BRAND_NAME, SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
+import { SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
 import type { District } from "@64places/schema";
 import Badge from "../../components/ui/Badge.astro";
 import Breadcrumb from "../../components/ui/Breadcrumb.astro";
@@ -33,7 +33,7 @@ const craftCount = products.length - giCount;
 
 const copy = isBangla
   ? {
-      title: `বাংলাদেশের ডিপিডিটি জিআই পণ্য ও আঞ্চলিক কারুশিল্প | ${BRAND_NAME}`,
+      title: `বাংলাদেশের জিআই পণ্য ও আঞ্চলিক কারুশিল্প`,
       description:
         "জামদানি, ইলিশ, ফজলি আম, শতরঞ্জিসহ বাংলাদেশের সরকারি ভৌগোলিক নির্দেশক (জিআই) স্বীকৃত পণ্য ও ঐতিহ্যবাহী কারুশিল্পের তালিকা।",
       eyebrow: "ডিপিডিটি জিআই ও হস্তশিল্প",
@@ -50,7 +50,7 @@ const copy = isBangla
       whereLabel: "উৎস:",
     }
   : {
-      title: `DPDT GI Certified Products & Regional Crafts of Bangladesh | ${BRAND_NAME}`,
+      title: `GI Certified Products & Regional Crafts of Bangladesh`,
       description:
         "Browse Bangladesh's DPDT-registered Geographical Indication (GI) products and heritage crafts with origin districts, stories, and price guides.",
       eyebrow: "DPDT GI & Craft Index",

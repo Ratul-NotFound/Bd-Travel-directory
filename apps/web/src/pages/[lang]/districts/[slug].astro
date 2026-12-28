@@ -1,5 +1,5 @@
 ---
-import { BRAND_NAME, SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
+import { SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
 import type { District, DistrictBundle } from "@64places/schema";
 import JsonLd from "../../../components/seo/JsonLd.astro";
 import DistrictFlagshipView from "../../../components/story/DistrictFlagshipView.astro";
@@ -7,7 +7,7 @@ import DistrictPreviewView from "../../../components/story/DistrictPreviewView.a
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import { getContentSource } from "../../../lib/content/index.js";
 import { isSupportedLocale, pickText } from "../../../lib/i18n.js";
-import { buildDistrictJsonLd } from "../../../lib/seo.js";
+import { buildDistrictJsonLd, clampSeoDescription, clampSeoTitle } from "../../../lib/seo.js";
 
 export async function getStaticPaths() {
   const distanceSq = (a: District, b: District): number => {
@@ -88,17 +88,23 @@ const isBangla = lang === "bn";
 const districtName = pickText(district.name, lang);
 
 const kmLabel = isBangla ? `${district.distanceFromDhakaKm} কিমি` : `${district.distanceFromDhakaKm} km`;
-const title = isBangla
-  ? `${districtName} ভ্রমণ গাইড — দর্শনীয় স্থান, ঢাকা থেকে দূরত্ব (${kmLabel}), খাবার ও হোটেল | ${BRAND_NAME}`
-  : `Best Places to Visit in ${districtName} — Distance from Dhaka (${kmLabel}), Fares, Food & Stays | ${BRAND_NAME}`;
+const title = clampSeoTitle(
+  isBangla
+    ? `${districtName} ভ্রমণ: স্থান, খাবার ও হোটেল`
+    : `${districtName} Travel Guide: Places, Food & Stays`,
+);
 
-const description = district.tagline
+const rawDescription = district.tagline
   ? isBangla
-    ? `${pickText(district.tagline, lang)} ঢাকা থেকে ${districtName} যাওয়ার উপায়, ভাড়া, খাবার ও হোটেল গাইড।`
-    : `${pickText(district.tagline, lang)} Verified Dhaka routes, fares, local dishes, and stays in ${districtName}.`
+    ? `${pickText(district.tagline, lang)} ঢাকা থেকে দূরত্ব ${kmLabel}—রুট, ভাড়া ও হোটেল গাইড।`
+    : `${pickText(district.tagline, lang)} (${kmLabel} from Dhaka: routes, fares & stays).`
   : isBangla
-    ? `${districtName} জেলার দর্শনীয় স্থান, ঢাকা থেকে যাওয়ার উপায়, ভাড়া, বিখ্যাত খাবার ও থাকার হোটেলের পূর্ণাঙ্গ গাইড।`
-    : `Discover the best places to visit in ${districtName}, Bangladesh — Dhaka distance, bus/train/flight fares, famous food, and stays.`;
+    ? `${districtName} জেলার দর্শনীয় স্থান, ঢাকা থেকে যাওয়ার উপায় (${kmLabel}), ভাড়া, বিখ্যাত খাবার ও হোটেল গাইড।`
+    : `Best places to visit in ${districtName} (${kmLabel} from Dhaka), bus & train fares, famous food, and stays.`;
+const description = clampSeoDescription(
+  rawDescription,
+  isBangla ? "চলোবাংলা ভ্রমণ নির্দেশিকা।" : "Verified Bangladesh travel guide on CholoBangla.",
+);
 
 const alternatePaths: Record<SupportedLocale, string> = {
   en: `/en/districts/${district.slug}`,

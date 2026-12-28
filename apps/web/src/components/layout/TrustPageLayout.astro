@@ -2,6 +2,8 @@
 import { BRAND_NAME, type SupportedLocale } from "@64places/config";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import { localizedPath } from "../../lib/i18n.js";
+import { buildWebPageJsonLd } from "../../lib/seo.js";
+import JsonLd from "../seo/JsonLd.astro";
 import Badge from "../ui/Badge.astro";
 import Breadcrumb from "../ui/Breadcrumb.astro";
 
@@ -16,16 +18,41 @@ export interface Props {
   updatedLabel?: string;
   noindex?: boolean;
   robots?: string;
+  schemaType?: "WebPage" | "AboutPage" | "ContactPage";
 }
 
-const { title, description, lang, slug, eyebrow, heading, lead, updatedLabel, noindex, robots } =
-  Astro.props;
+const {
+  title,
+  description,
+  lang,
+  slug,
+  eyebrow,
+  heading,
+  lead,
+  updatedLabel,
+  noindex,
+  robots,
+  schemaType = "WebPage",
+} = Astro.props;
 const isBangla = lang === "bn";
 const routePath = slug.startsWith("/") ? slug : `/${slug}`;
 const alternatePaths = {
   en: `/en${routePath}`,
   bn: `/bn${routePath}`,
 };
+const siteBase = Astro.site ?? Astro.url;
+const canonicalUrl = new URL(`/${lang}${routePath}/`, siteBase).href;
+const jsonLd = buildWebPageJsonLd({
+  canonicalUrl,
+  title: `${title} | ${BRAND_NAME}`,
+  description,
+  lang,
+  type: schemaType,
+  breadcrumbs: [
+    { name: isBangla ? "হোম" : "Home", url: new URL(`/${lang}/`, siteBase).href },
+    { name: heading, url: canonicalUrl },
+  ],
+});
 ---
 
 <BaseLayout
@@ -37,6 +64,7 @@ const alternatePaths = {
   noindex={noindex}
   robots={robots}
 >
+  <JsonLd data={jsonLd} />
   <article class="flex flex-col gap-10 pb-16">
     <header class="trust-hero border-b border-border-subtle">
       <div class="mx-auto flex max-w-4xl flex-col gap-4 px-4 py-8 sm:px-6 sm:py-12">
