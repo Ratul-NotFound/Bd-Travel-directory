@@ -1,5 +1,6 @@
-const CACHE_PREFIX = "64places-";
-const CACHE_NAME = `${CACHE_PREFIX}v2`;
+const LEGACY_CACHE_PREFIX = "64places-";
+const CACHE_PREFIX = "cholobangla-";
+const CACHE_NAME = `${CACHE_PREFIX}v3`;
 const PRECACHE_URLS = ["/en/offline/", "/bn/offline/", "/manifest.webmanifest"];
 
 self.addEventListener("install", (event) => {
@@ -18,7 +19,11 @@ self.addEventListener("activate", (event) => {
       .then((keys) =>
         Promise.all(
           keys
-            .filter((key) => key.startsWith(CACHE_PREFIX) && key !== CACHE_NAME)
+            .filter(
+              (key) =>
+                key.startsWith(LEGACY_CACHE_PREFIX) ||
+                (key.startsWith(CACHE_PREFIX) && key !== CACHE_NAME),
+            )
             .map((key) => caches.delete(key)),
         ),
       )

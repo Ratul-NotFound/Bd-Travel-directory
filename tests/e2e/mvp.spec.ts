@@ -125,6 +125,28 @@ test.describe("64 Places Phase 1 MVP Release Gate", () => {
     expect(raw).toMatch(/\/sw\.js\s+Cache-Control:\s*public,\s*max-age=0,\s*must-revalidate/);
   });
 
+  test("root (/) renders the direct landing page and navbar toggles EN <-> BN cleanly", async ({
+    page,
+  }) => {
+    const { pageErrors, consoleErrors } = trackConsoleAndPageErrors(page);
+    await enforceProductionHeaders(page);
+
+    await page.goto("/");
+    await expect(page.locator("html")).toHaveAttribute("lang", "en");
+    await expect(page.locator('svg a[data-district-slug="sylhet"]')).toBeVisible();
+
+    await page.locator('header a[hreflang="bn"]').first().click();
+    await page.waitForURL(/\/bn\/?$/);
+    await expect(page.locator("html")).toHaveAttribute("lang", "bn");
+
+    await page.locator('header a[hreflang="en"]').first().click();
+    await page.waitForURL(/\/en\/?$/);
+    await expect(page.locator("html")).toHaveAttribute("lang", "en");
+
+    expect(pageErrors).toEqual([]);
+    expect(consoleErrors).toEqual([]);
+  });
+
   test("landing map clicks navigate to flagship (Sylhet) and preview (Tangail) guides with zero errors", async ({
     page,
   }) => {
