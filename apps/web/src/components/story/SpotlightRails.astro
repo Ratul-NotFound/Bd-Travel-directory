@@ -1,7 +1,7 @@
 ---
 import type { SupportedLocale } from "@64places/config";
 import type { Food, LocalizedText, Place, Product } from "@64places/schema";
-import { formatBdt, localizedPath, pickText } from "../../lib/i18n.js";
+import { formatBdt, localizedPath, pickText, toBanglaDigits } from "../../lib/i18n.js";
 
 export interface Props {
   lang: SupportedLocale;
@@ -19,36 +19,49 @@ const districtLabel = (slug: string): string => {
   return entry ? pickText(entry, lang) : slug;
 };
 
+const formatIndex = (idx: number): string => {
+  const padded = String(idx + 1).padStart(2, "0");
+  return isBangla ? toBanglaDigits(padded) : padded;
+};
+
 const copy = isBangla
   ? {
+      foodEyebrow: "আঞ্চলিক রন্ধনশিল্প",
       foodTitle: "বাংলাদেশের সেরা খাবার",
       foodCta: "সব খাবার",
       foodRailAria: "ঐতিহ্যবাহী আঞ্চলিক খাবারের সারি",
       foodRevealLabel: "কোথায় পাবেন",
       foodHideLabel: "বন্ধ করুন",
       foodOpenLink: "গাইড",
+      unescoEyebrow: "বিশ্ব ঐতিহ্য ও কারুশিল্প",
       unescoTitle: "ইউনেস্কো ও জিআই ঐতিহ্য",
-      heritageCta: "ঐতিহ্য",
+      heritageCta: "ঐতিহ্য গাইড",
       giCta: "সব জিআই পণ্য",
-      unescoBadge: "ইউনেস্কো",
-      giBadge: "জিআই",
+      unescoBadge: "ইউনেস্কো ওয়ার্ল্ড হেরিটেজ",
+      unescoExplore: "জেলা গাইড দেখুন",
+      unescoTabsAria: "ইউনেস্কো ঐতিহ্যবাহী স্থান নির্বাচন করুন",
+      giBadge: "জিআই স্বীকৃত",
       giHeading: "স্বীকৃত জিআই কারুশিল্প ও স্বাদ",
       giRailAria: "সরকারি জিআই পণ্যের সারি",
       prevAria: "বামে সরান",
       nextAria: "ডানে সরান",
     }
   : {
+      foodEyebrow: "Regional Kitchens",
       foodTitle: "What to Eat",
       foodCta: "All food",
       foodRailAria: "Horizontal rail of iconic regional foods",
       foodRevealLabel: "Where to try",
       foodHideLabel: "Hide",
       foodOpenLink: "Guide",
+      unescoEyebrow: "World Heritage & Living Craft",
       unescoTitle: "UNESCO & GI Heritage",
-      heritageCta: "Heritage",
+      heritageCta: "Heritage Guide",
       giCta: "All GI crafts",
-      unescoBadge: "UNESCO",
-      giBadge: "GI Craft",
+      unescoBadge: "UNESCO World Heritage",
+      unescoExplore: "Explore District",
+      unescoTabsAria: "Select a UNESCO World Heritage site",
+      giBadge: "GI Certified",
       giHeading: "Registered GI Crafts & Flavors",
       giRailAria: "Horizontal rail of official GI certified products",
       prevAria: "Scroll left",
@@ -57,35 +70,78 @@ const copy = isBangla
 ---
 
 <div class="mx-auto flex w-full max-w-7xl flex-col gap-20 overflow-x-clip px-4 sm:px-6 lg:px-8">
-  <!-- 1. Cursor-Proximity Magnifying Culinary Carousel -->
+  <!-- 1. Tactile Culinary Tasting Rail -->
   <section aria-labelledby="food-rail-heading" class="flex flex-col gap-6">
-    <div class="flex flex-wrap items-center justify-between gap-4">
-      <h2 id="food-rail-heading" class="m-0 font-display text-3xl font-bold text-ink sm:text-4xl">
-        {copy.foodTitle}
-      </h2>
+    <div class="flex flex-wrap items-end justify-between gap-4">
+      <div class="flex flex-col gap-1.5">
+        <span class="text-xs font-semibold uppercase tracking-[0.14em] text-terracotta">
+          {copy.foodEyebrow}
+        </span>
+        <h2
+          id="food-rail-heading"
+          class="m-0 font-display text-3xl font-semibold text-ink sm:text-4xl"
+        >
+          {copy.foodTitle}
+        </h2>
+      </div>
 
       <div class="flex items-center gap-2">
         <button
           type="button"
           data-rail-prev="food-rail"
           aria-label={copy.prevAria}
-          class="touch-target hidden h-10 w-10 rounded-full border border-border-subtle bg-card text-sm font-bold text-ink hover:bg-card-hover sm:inline-flex"
+          class="btn-editorial-icon hidden sm:inline-flex"
         >
-          ←
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            class="h-4 w-4"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="m15 18-6-6 6-6"></path>
+          </svg>
         </button>
         <button
           type="button"
           data-rail-next="food-rail"
           aria-label={copy.nextAria}
-          class="touch-target hidden h-10 w-10 rounded-full border border-border-subtle bg-card text-sm font-bold text-ink hover:bg-card-hover sm:inline-flex"
+          class="btn-editorial-icon hidden sm:inline-flex"
         >
-          →
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            class="h-4 w-4"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="m9 18 6-6-6-6"></path>
+          </svg>
         </button>
         <a
           href={localizedPath(lang, "/food")}
-          class="touch-target rounded-full border border-border-strong bg-card px-4 text-xs font-semibold text-ink no-underline transition-colors hover:bg-card-hover"
+          class="btn-editorial-pill group border-border-strong text-ink"
         >
-          {copy.foodCta} →
+          <span>{copy.foodCta}</span>
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            class="svg-arrow-nudge h-3.5 w-3.5"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M5 12h14"></path>
+            <path d="m12 5 7 7-7 7"></path>
+          </svg>
         </a>
       </div>
     </div>
@@ -107,9 +163,9 @@ const copy = isBangla
             <div
               data-proximity-item
               style={`--stagger: ${Math.min(idx, 5)};`}
-              class="proximity-item reveal w-[74vw] max-w-[18.5rem] shrink-0 snap-start sm:w-[17.5rem]"
+              class="proximity-item reveal w-[76vw] max-w-[19rem] shrink-0 snap-start sm:w-[18rem]"
             >
-              <article class="flex h-full flex-col overflow-hidden rounded-2xl border border-border-subtle bg-card shadow-card transition-shadow hover:shadow-card-hover">
+              <article class="group flex h-full flex-col overflow-hidden rounded-3xl border border-border-subtle bg-card shadow-card transition-shadow hover:shadow-card-hover">
                 <div class="relative aspect-[4/3] w-full overflow-hidden bg-surface-muted">
                   <img
                     src={food.media.url}
@@ -119,31 +175,33 @@ const copy = isBangla
                     loading="lazy"
                     decoding="async"
                     draggable="false"
-                    class="block h-full w-full object-cover"
+                    class="block h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                   />
-                  <span class="absolute right-3 top-3 rounded-full bg-black/70 px-2.5 py-1 text-xs font-semibold text-white backdrop-blur-sm">
+                  <span class="tabular-nums absolute right-3 top-3 rounded-full border border-[#DDA14B]/35 bg-[#081312]/80 px-2.5 py-1 text-xs font-semibold text-[#F6E4BE] backdrop-blur-md">
                     {formatBdt(food.priceRangeBdt.min, lang)}–{formatBdt(food.priceRangeBdt.max, lang)}
                   </span>
                 </div>
 
-                <div class="flex flex-1 flex-col gap-2 p-4">
-                  <span class="text-xs font-semibold text-terracotta">
+                <div class="flex flex-1 flex-col gap-2 p-5">
+                  <span class="text-xs font-semibold uppercase tracking-wider text-terracotta">
                     {districtLabel(food.districtSlug)}
                   </span>
-                  <h3 class="m-0 font-display text-lg font-bold text-ink">
+                  <h3 class="m-0 font-display text-xl font-semibold text-ink">
                     {pickText(food.name, lang)}
                   </h3>
 
                   {topSpot && (
                     <div
                       id={panelId}
-                      class="accordion-panel rounded-xl bg-surface-muted"
+                      class="accordion-panel rounded-2xl bg-surface-muted"
                       data-open="false"
                       inert
                     >
                       <div class="accordion-panel-inner">
-                        <div class="flex flex-col gap-0.5 p-3 text-xs">
-                          <span class="font-bold text-terracotta">{pickText(topSpot.name, lang)}</span>
+                        <div class="flex flex-col gap-0.5 p-3.5 text-xs">
+                          <span class="font-semibold text-terracotta">
+                            {pickText(topSpot.name, lang)}
+                          </span>
                           {topSpot.area && (
                             <span class="text-ink-secondary">{pickText(topSpot.area, lang)}</span>
                           )}
@@ -152,7 +210,7 @@ const copy = isBangla
                     </div>
                   )}
 
-                  <div class="mt-auto flex items-center justify-between gap-2 pt-2">
+                  <div class="mt-auto flex items-center justify-between gap-2 pt-3">
                     {topSpot && (
                       <button
                         type="button"
@@ -162,16 +220,29 @@ const copy = isBangla
                         data-label-hide={copy.foodHideLabel}
                         aria-expanded="false"
                         aria-controls={panelId}
-                        class="touch-target rounded-full border border-border-strong bg-card px-3.5 text-xs font-semibold text-ink hover:bg-card-hover"
+                        class="touch-target rounded-full border border-border-strong bg-card px-3.5 text-xs font-semibold text-ink transition-colors hover:bg-card-hover"
                       >
                         {copy.foodRevealLabel}
                       </button>
                     )}
                     <a
                       href={localizedPath(lang, `/food/${food.slug}`)}
-                      class="touch-target ml-auto px-2 text-xs font-semibold text-river no-underline hover:underline"
+                      class="touch-target ml-auto inline-flex items-center gap-1 px-2 text-xs font-semibold text-river no-underline hover:underline"
                     >
-                      {copy.foodOpenLink} →
+                      <span>{copy.foodOpenLink}</span>
+                      <svg
+                        aria-hidden="true"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        class="svg-arrow-nudge h-3.5 w-3.5"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      >
+                        <path d="M5 12h14"></path>
+                        <path d="m12 5 7 7-7 7"></path>
+                      </svg>
                     </a>
                   </div>
                 </div>
@@ -183,88 +254,229 @@ const copy = isBangla
     </div>
   </section>
 
-  <!-- 2. Expanding 3-Panel UNESCO Showcase & Cursor-Proximity GI Rail -->
-  <section aria-labelledby="heritage-rail-heading" class="flex flex-col gap-8">
-    <div class="flex flex-wrap items-center justify-between gap-4">
-      <h2 id="heritage-rail-heading" class="m-0 font-display text-3xl font-bold text-ink sm:text-4xl">
-        {copy.unescoTitle}
-      </h2>
-      <div class="flex flex-wrap gap-2">
+  <!-- 2. Interactive Split-Stage UNESCO Heritage Spotlight & GI Craft Rail -->
+  <section aria-labelledby="heritage-rail-heading" class="flex flex-col gap-10">
+    <div class="flex flex-wrap items-end justify-between gap-4">
+      <div class="flex flex-col gap-1.5">
+        <span class="text-xs font-semibold uppercase tracking-[0.14em] text-brass">
+          {copy.unescoEyebrow}
+        </span>
+        <h2
+          id="heritage-rail-heading"
+          class="m-0 font-display text-3xl font-semibold text-ink sm:text-4xl"
+        >
+          {copy.unescoTitle}
+        </h2>
+      </div>
+      <div class="flex flex-wrap items-center gap-2">
         <a
           href={localizedPath(lang, "/heritage")}
-          class="touch-target rounded-full border border-border-strong bg-card px-4 text-xs font-semibold text-ink no-underline transition-colors hover:bg-card-hover"
+          class="btn-editorial-pill border-border-strong text-ink"
         >
           {copy.heritageCta}
         </a>
         <a
           href={localizedPath(lang, "/gi-products")}
-          class="touch-target px-3 text-xs font-semibold text-river no-underline hover:underline"
+          class="btn-editorial-pill group text-river"
         >
-          {copy.giCta} →
+          <span>{copy.giCta}</span>
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            class="svg-arrow-nudge h-3.5 w-3.5"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M5 12h14"></path>
+            <path d="m12 5 7 7-7 7"></path>
+          </svg>
         </a>
       </div>
     </div>
 
-    <!-- Expanding 3-Panel UNESCO Showcase -->
-    <div class="unesco-row grid gap-4 md:grid-cols-3 lg:flex lg:h-[360px] lg:gap-3">
-      {
-        unescoPlaces.map((place, idx) => (
-          <a
-            href={localizedPath(lang, `/districts/${place.districtSlug}#places`)}
-            style={`--stagger: ${idx};`}
-            class="unesco-panel reveal group relative flex min-h-[250px] flex-col justify-end overflow-hidden rounded-2xl bg-[#0F1418] p-6 text-white no-underline shadow-card hover:shadow-card-hover lg:min-h-0 lg:flex-1"
-          >
-            {place.media[0] && (
-              <img
-                src={place.media[0].url}
-                alt={pickText(place.media[0].alt, lang)}
-                width={place.media[0].width ?? 1280}
-                height={place.media[0].height ?? 720}
-                loading="lazy"
-                decoding="async"
-                class="unesco-img pointer-events-none absolute inset-0 h-full w-full object-cover"
-              />
-            )}
-            <div
-              aria-hidden="true"
-              class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-transparent"
-            />
-            <div class="relative z-10 flex flex-col gap-1.5">
-              <div class="flex items-center gap-2 text-xs">
-                <span class="rounded-full bg-white/20 px-2.5 py-0.5 font-semibold backdrop-blur-sm">
-                  {copy.unescoBadge}
-                </span>
-                <span class="text-white/80">{districtLabel(place.districtSlug)}</span>
-              </div>
-              <h3 class="m-0 font-display text-2xl font-bold text-white">
-                {pickText(place.name, lang)}
-              </h3>
-            </div>
-          </a>
-        ))
-      }
-    </div>
+    <!-- Split-Stage UNESCO Showcase (Left Visual Stage + Right 3 Selectable Index Cards) -->
+    {
+      unescoPlaces.length > 0 && (
+        <unesco-split-spotlight class="grid gap-5 lg:grid-cols-12 lg:items-stretch">
+          <!-- Left Visual Feature Stage (7 Cols) -->
+          <div class="relative min-h-[360px] overflow-hidden rounded-3xl bg-[#0A1716] shadow-card ring-1 ring-inset ring-white/10 lg:col-span-7 lg:min-h-[430px]">
+            {unescoPlaces.map((place, idx) => (
+              <div
+                data-unesco-stage={place.slug}
+                hidden={idx !== 0}
+                class="relative flex h-full min-h-[360px] flex-col justify-between p-6 text-[#FBF9F5] sm:p-8 lg:min-h-[430px]"
+              >
+                {place.media[0] && (
+                  <img
+                    src={place.media[0].url}
+                    alt={pickText(place.media[0].alt, lang)}
+                    width={place.media[0].width ?? 1280}
+                    height={place.media[0].height ?? 720}
+                    loading="lazy"
+                    decoding="async"
+                    class="pointer-events-none absolute inset-0 h-full w-full object-cover"
+                  />
+                )}
+                <div
+                  aria-hidden="true"
+                  class="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#071211]/92 via-[#091615]/35 to-[#071211]/20"
+                />
 
-    <!-- GI Crafts Cursor-Proximity & Drag-to-Scroll Strip -->
+                <div class="relative z-10 flex flex-wrap items-center gap-2">
+                  <span class="rounded-full border border-[#DDA14B]/45 bg-[#081312]/70 px-3 py-1 text-xs font-semibold text-[#F3D599] backdrop-blur-md">
+                    {copy.unescoBadge}
+                  </span>
+                  <span class="rounded-full border border-white/20 bg-[#081312]/55 px-3 py-1 text-xs font-medium text-white/90 backdrop-blur-md">
+                    {districtLabel(place.districtSlug)}
+                  </span>
+                </div>
+
+                <div class="relative z-10 flex flex-col gap-4 pt-10">
+                  <div class="flex flex-col gap-1.5">
+                    <h3 class="m-0 font-display text-3xl font-semibold text-white sm:text-4xl">
+                      {pickText(place.name, lang)}
+                    </h3>
+                    {place.story && (
+                      <p class="m-0 line-clamp-3 max-w-xl text-sm leading-relaxed text-[#E3DFD6] sm:text-base">
+                        {pickText(place.story, lang)}
+                      </p>
+                    )}
+                  </div>
+
+                  <div>
+                    <a
+                      href={localizedPath(lang, `/districts/${place.districtSlug}#places`)}
+                      class="group inline-flex min-h-[46px] items-center gap-2 rounded-full bg-[#FDFBF7] px-6 text-sm font-semibold text-[#11201F] no-underline shadow-sm transition-colors hover:bg-white"
+                    >
+                      <span>{copy.unescoExplore}</span>
+                      <svg
+                        aria-hidden="true"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        class="svg-arrow-nudge h-4 w-4"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      >
+                        <path d="M5 12h14"></path>
+                        <path d="m12 5 7 7-7 7"></path>
+                      </svg>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          <!-- Right Interactive Vertical Selector Stack (5 Cols) -->
+          <div
+            role="tablist"
+            aria-label={copy.unescoTabsAria}
+            class="flex flex-col justify-between gap-3.5 lg:col-span-5"
+          >
+            {unescoPlaces.map((place, idx) => (
+              <button
+                type="button"
+                role="tab"
+                data-unesco-tab={place.slug}
+                aria-selected={idx === 0 ? "true" : "false"}
+                class="unesco-tab group flex flex-1 items-center gap-4 rounded-2xl border border-border-subtle bg-card p-3.5 text-left shadow-card transition-all hover:border-border-strong hover:bg-card-hover sm:p-4"
+              >
+                <div class="relative h-20 w-24 shrink-0 overflow-hidden rounded-xl bg-surface-muted">
+                  {place.media[0] && (
+                    <img
+                      src={place.media[0].url}
+                      alt=""
+                      width="240"
+                      height="180"
+                      loading="lazy"
+                      decoding="async"
+                      class="block h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                    />
+                  )}
+                  <span class="tabular-nums absolute left-1.5 top-1.5 rounded-md bg-[#081312]/80 px-1.5 py-0.5 text-[10px] font-semibold text-[#F3D599]">
+                    {formatIndex(idx)}
+                  </span>
+                </div>
+
+                <div class="flex min-w-0 flex-1 flex-col gap-1">
+                  <span class="text-[11px] font-semibold uppercase tracking-wider text-brass">
+                    {districtLabel(place.districtSlug)}
+                  </span>
+                  <span class="font-display text-lg font-semibold leading-snug text-ink">
+                    {pickText(place.name, lang)}
+                  </span>
+                </div>
+
+                <span
+                  aria-hidden="true"
+                  class="unesco-tab-dot inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-border-subtle text-ink-muted transition-colors"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    class="h-3.5 w-3.5"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="m9 18 6-6-6-6"></path>
+                  </svg>
+                </span>
+              </button>
+            ))}
+          </div>
+        </unesco-split-spotlight>
+      )
+    }
+
+    <!-- GI Crafts Curated Strip -->
     <div class="flex flex-col gap-4">
       <div class="flex items-center justify-between gap-3">
-        <h3 class="m-0 font-display text-xl font-bold text-ink">{copy.giHeading}</h3>
+        <h3 class="m-0 font-display text-2xl font-semibold text-ink">{copy.giHeading}</h3>
         <div class="hidden items-center gap-2 sm:flex">
           <button
             type="button"
             data-rail-prev="gi-rail"
             aria-label={copy.prevAria}
-            class="touch-target h-9 w-9 rounded-full border border-border-subtle bg-card text-xs font-bold text-ink hover:bg-card-hover"
+            class="btn-editorial-icon"
           >
-            ←
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              class="h-4 w-4"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m15 18-6-6 6-6"></path>
+            </svg>
           </button>
           <button
             type="button"
             data-rail-next="gi-rail"
             aria-label={copy.nextAria}
-            class="touch-target h-9 w-9 rounded-full border border-border-subtle bg-card text-xs font-bold text-ink hover:bg-card-hover"
+            class="btn-editorial-icon"
           >
-            →
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              class="h-4 w-4"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m9 18 6-6-6-6"></path>
+            </svg>
           </button>
         </div>
       </div>
@@ -282,13 +494,13 @@ const copy = isBangla
           giProducts.map((product) => (
             <div
               data-proximity-item
-              class="proximity-item w-[68vw] max-w-[16.5rem] shrink-0 snap-start sm:w-[16rem]"
+              class="proximity-item w-[70vw] max-w-[17rem] shrink-0 snap-start sm:w-[16.5rem]"
             >
               <a
                 href={localizedPath(lang, `/districts/${product.districtSlug}#products`)}
-                class="group flex h-full flex-col overflow-hidden rounded-2xl border border-border-subtle bg-card no-underline shadow-card transition-shadow hover:shadow-card-hover"
+                class="group flex h-full flex-col overflow-hidden rounded-3xl border border-border-subtle bg-card no-underline shadow-card transition-shadow hover:shadow-card-hover"
               >
-                <div class="aspect-[4/3] w-full overflow-hidden bg-surface-muted">
+                <div class="relative aspect-[4/3] w-full overflow-hidden bg-surface-muted">
                   <img
                     src={product.media.url}
                     alt={pickText(product.media.alt, lang)}
@@ -297,19 +509,21 @@ const copy = isBangla
                     loading="lazy"
                     decoding="async"
                     draggable="false"
-                    class="block h-full w-full object-cover"
+                    class="block h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                   />
+                  <span class="absolute left-3 top-3 rounded-full border border-[#DDA14B]/40 bg-[#081312]/75 px-2.5 py-0.5 text-[11px] font-semibold text-[#F3D599] backdrop-blur-md">
+                    {copy.giBadge}
+                  </span>
                 </div>
 
                 <div class="flex flex-1 flex-col gap-1.5 p-4">
-                  <div class="flex items-center justify-between text-xs">
-                    <span class="font-semibold text-paddy">{copy.giBadge}</span>
-                    <span class="text-ink-muted">{districtLabel(product.districtSlug)}</span>
-                  </div>
-                  <h4 class="m-0 font-display text-base font-bold text-ink group-hover:text-river">
+                  <span class="text-xs font-medium text-ink-muted">
+                    {districtLabel(product.districtSlug)}
+                  </span>
+                  <h4 class="m-0 font-display text-lg font-semibold text-ink transition-colors group-hover:text-river">
                     {pickText(product.name, lang)}
                   </h4>
-                  <p class="m-0 mt-auto pt-1 text-xs font-semibold text-river">
+                  <p class="tabular-nums m-0 mt-auto pt-2 text-xs font-semibold text-river">
                     {formatBdt(product.priceRangeBdt.min, lang)}–
                     {formatBdt(product.priceRangeBdt.max, lang)}
                   </p>
@@ -356,45 +570,20 @@ const copy = isBangla
     transform-origin: center center;
   }
 
-  .unesco-panel {
-    transition:
-      flex-grow 480ms var(--ease-editorial),
-      opacity 320ms var(--ease-editorial),
-      transform 420ms var(--ease-editorial);
+  .unesco-tab[aria-selected="true"] {
+    border-color: var(--accent-river);
+    background-color: var(--bg-card-hover);
+    box-shadow: var(--shadow-card-hover);
   }
 
-  .unesco-img {
-    transition:
-      transform 560ms var(--ease-editorial),
-      filter 360ms var(--ease-editorial);
-  }
-
-  @media (min-width: 1024px) and (hover: hover) and (pointer: fine) {
-    .unesco-row:has(.unesco-panel:hover) .unesco-panel:not(:hover),
-    .unesco-row:has(.unesco-panel:focus-within) .unesco-panel:not(:focus-within) {
-      flex-grow: 0.72;
-    }
-
-    .unesco-row:has(.unesco-panel:hover) .unesco-panel:not(:hover) .unesco-img,
-    .unesco-row:has(.unesco-panel:focus-within) .unesco-panel:not(:focus-within) .unesco-img {
-      filter: brightness(0.75);
-    }
-
-    .unesco-panel:hover,
-    .unesco-panel:focus-within {
-      flex-grow: 2.2;
-    }
-
-    .unesco-panel:hover .unesco-img,
-    .unesco-panel:focus-within .unesco-img {
-      transform: scale(1.05);
-    }
+  .unesco-tab[aria-selected="true"] .unesco-tab-dot {
+    border-color: transparent;
+    background-color: var(--accent-river);
+    color: var(--text-on-accent);
   }
 
   @media (prefers-reduced-motion: reduce) {
-    .proximity-item,
-    .unesco-panel,
-    .unesco-img {
+    .proximity-item {
       transition: none !important;
       transform: none !important;
     }
@@ -402,6 +591,54 @@ const copy = isBangla
 </style>
 
 <script>
+  // Split-Stage UNESCO Interactive Switcher
+  class UnescoSplitSpotlight extends HTMLElement {
+    connectedCallback(): void {
+      const tabs = Array.from(this.querySelectorAll<HTMLButtonElement>("[data-unesco-tab]"));
+      const stages = Array.from(this.querySelectorAll<HTMLElement>("[data-unesco-stage]"));
+      if (tabs.length === 0 || stages.length === 0) return;
+
+      const activate = (slug: string) => {
+        for (const tab of tabs) {
+          tab.setAttribute("aria-selected", tab.dataset.unescoTab === slug ? "true" : "false");
+        }
+        for (const stage of stages) {
+          stage.hidden = stage.dataset.unescoStage !== slug;
+        }
+      };
+
+      const finePointer = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+
+      tabs.forEach((tab, idx) => {
+        tab.addEventListener("click", () => {
+          if (tab.dataset.unescoTab) activate(tab.dataset.unescoTab);
+        });
+
+        if (finePointer) {
+          tab.addEventListener("pointerenter", () => {
+            if (tab.dataset.unescoTab) activate(tab.dataset.unescoTab);
+          });
+        }
+
+        tab.addEventListener("keydown", (event) => {
+          if (event.key !== "ArrowDown" && event.key !== "ArrowUp") return;
+          event.preventDefault();
+          const delta = event.key === "ArrowDown" ? 1 : -1;
+          const nextIdx = (idx + delta + tabs.length) % tabs.length;
+          const nextTab = tabs[nextIdx];
+          if (nextTab?.dataset.unescoTab) {
+            activate(nextTab.dataset.unescoTab);
+            nextTab.focus();
+          }
+        });
+      });
+    }
+  }
+
+  if (!customElements.get("unesco-split-spotlight")) {
+    customElements.define("unesco-split-spotlight", UnescoSplitSpotlight);
+  }
+
   // Food "Where to try" toggles
   const flipButtons = Array.from(
     document.querySelectorAll<HTMLButtonElement>("[data-food-flip-btn]"),
@@ -501,10 +738,10 @@ const copy = isBangla
           const center = rect.left + rect.width / 2;
           const dist = Math.abs(pointerX - center);
           const influence = Math.max(0, 1 - dist / 420);
-          const scale = 0.965 + influence * 0.085;
-          const liftY = -(influence * 6);
+          const scale = 0.97 + influence * 0.065;
+          const liftY = -(influence * 5);
           item.style.transform = `translate3d(0, ${liftY.toFixed(1)}px, 0) scale(${scale.toFixed(3)})`;
-          item.style.opacity = `${(0.84 + influence * 0.16).toFixed(2)}`;
+          item.style.opacity = `${(0.86 + influence * 0.14).toFixed(2)}`;
         }
       };
 
