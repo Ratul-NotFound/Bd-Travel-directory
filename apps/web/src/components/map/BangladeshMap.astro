@@ -186,6 +186,16 @@ const orderedMapDistricts = [...BANGLADESH_MAP_DISTRICTS].sort((a, b) => {
   return a.slug.localeCompare(b.slug);
 });
 
+const spriteBySlug = new Map<string, { col: number; row: number; pos: string }>();
+const spriteOrder = [...BANGLADESH_MAP_DISTRICTS].sort((a, b) => a.slug.localeCompare(b.slug));
+spriteOrder.forEach((shape, idx) => {
+  const col = idx % 8;
+  const row = Math.floor(idx / 8);
+  const px = Number(((col / 7) * 100).toFixed(4));
+  const py = Number(((row / 7) * 100).toFixed(4));
+  spriteBySlug.set(shape.slug, { col, row, pos: `${px}% ${py}%` });
+});
+
 const defaultDistrict = districtBySlug.get("sylhet") ?? districtBySlug.get("dhaka") ?? districts[0];
 const defaultShape =
   BANGLADESH_MAP_DISTRICTS.find((d) => d.slug === defaultDistrict?.slug) ??
@@ -220,7 +230,7 @@ const clientPayload: Record<
     budgetText: string;
     tagline: string;
     landmarkName: string;
-    thumbUrl: string;
+    spritePos: string;
     knownFor: string[];
     href: string;
     heroUrl: string;
@@ -254,7 +264,7 @@ for (const shape of BANGLADESH_MAP_DISTRICTS) {
       : d.knownFor[0]
         ? pickText(d.knownFor[0], lang)
         : pickText(d.name, lang),
-    thumbUrl: `/images/map-thumbs/${d.slug}.webp`,
+    spritePos: spriteBySlug.get(shape.slug)?.pos ?? "0% 0%",
     knownFor: d.knownFor.slice(0, 3).map((item) => pickText(item, lang)),
     href: localizedPath(lang, `/districts/${d.slug}`),
     heroUrl: d.heroMedia?.url ?? `/images/seed/${d.slug}-hero.svg`,
@@ -422,16 +432,15 @@ const scaleWidthPct = ((MAP_SCALE_100KM_PX / MAP_VIEWBOX.width) * 100).toFixed(2
             data-map-tooltip
             hidden
             aria-hidden="true"
-            class="pointer-events-none absolute left-0 top-0 z-20 flex items-center gap-2.5 rounded-2xl border border-white/20 bg-[#081519]/92 p-1.5 pr-3 text-white shadow-2xl backdrop-blur-md"
+            style="background-color: rgba(8, 21, 25, 0.95);"
+            class="pointer-events-none absolute left-0 top-0 z-20 flex max-w-[270px] items-center gap-2.5 rounded-2xl border border-white/20 p-1.5 pr-3 text-white shadow-2xl backdrop-blur-md"
           >
-            <img
-              data-tooltip-img
-              src={`/images/map-thumbs/${defaultShape.slug}.webp`}
-              alt=""
-              width="52"
-              height="40"
-              class="h-10 w-13 shrink-0 rounded-xl object-cover"
-            />
+            <span
+              data-tooltip-thumb
+              aria-hidden="true"
+              style={`background-size: 800% 800%; background-position: ${spriteBySlug.get(defaultShape.slug)?.pos ?? "0% 0%"};`}
+              class="h-10 w-12 shrink-0 rounded-xl bg-surface-muted bg-no-repeat"
+            ></span>
             <div class="flex min-w-0 flex-col">
               <span data-tooltip-title class="truncate text-xs font-bold text-white"></span>
               <span data-tooltip-sub class="truncate text-[10px] font-medium text-emerald-300"></span>
@@ -505,37 +514,6 @@ const scaleWidthPct = ((MAP_SCALE_100KM_PX / MAP_VIEWBOX.width) * 100).toFixed(2
                 <stop offset="0%" stop-color="var(--accent-river)" stop-opacity="0" />
                 <stop offset="100%" stop-color="var(--accent-river)" stop-opacity="0.14" />
               </linearGradient>
-              <filter id="bd-country-shadow" x="-6%" y="-6%" width="112%" height="112%">
-                <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#081519" flood-opacity="0.14" />
-              </filter>
-
-              <!-- 64 Clipped Famous Landmark Photo Patterns (1 per District Border) -->
-              {
-                BANGLADESH_MAP_DISTRICTS.map((shape) => {
-                  const size = Math.max(shape.bbox.w, shape.bbox.h);
-                  const patX = Number((shape.bbox.x + shape.bbox.w / 2 - size / 2).toFixed(1));
-                  const patY = Number((shape.bbox.y + shape.bbox.h / 2 - size / 2).toFixed(1));
-                  return (
-                    <pattern
-                      id={`zilla-photo-${shape.slug}`}
-                      patternUnits="userSpaceOnUse"
-                      x={patX}
-                      y={patY}
-                      width={size}
-                      height={size}
-                    >
-                      <image
-                        href={`/images/map-thumbs/${shape.slug}.webp`}
-                        x="0"
-                        y="0"
-                        width={size}
-                        height={size}
-                        preserveAspectRatio="xMidYMid slice"
-                      />
-                    </pattern>
-                  );
-                })
-              }
             </defs>
 
             <!-- Bay of Bengal Southern Sea Wash -->
@@ -549,7 +527,7 @@ const scaleWidthPct = ((MAP_SCALE_100KM_PX / MAP_VIEWBOX.width) * 100).toFixed(2
             />
 
             <!-- Coordinate Graticule (Lat/Lng grid & margin deg markers) -->
-            <g pointer-events="none" class="bd-graticule">
+            <g pointer-events="none" aria-hidden="true" class="bd-graticule">
               {
                 MAP_LAT_LINES.map((line) => (
                   <g>
@@ -599,7 +577,7 @@ const scaleWidthPct = ((MAP_SCALE_100KM_PX / MAP_VIEWBOX.width) * 100).toFixed(2
             </g>
 
             <!-- Surrounding Regional Geographic Context -->
-            <g pointer-events="none">
+            <g pointer-events="none" aria-hidden="true">
               {
                 MAP_CONTEXT_LABELS.map((item) => (
                   <text
@@ -614,15 +592,33 @@ const scaleWidthPct = ((MAP_SCALE_100KM_PX / MAP_VIEWBOX.width) * 100).toFixed(2
               }
             </g>
 
-            <!-- Country Outer Drop Shadow -->
+            <!-- Country Soft Coastal Halo & Crisp Base -->
+            <path
+              d={BANGLADESH_SILHOUETTE_PATH}
+              fill="var(--accent-river)"
+              opacity="0.1"
+              transform="translate(3 5)"
+              pointer-events="none"
+            ></path>
             <path
               d={BANGLADESH_SILHOUETTE_PATH}
               fill="var(--bg-atlas-card)"
-              filter="url(#bd-country-shadow)"
               pointer-events="none"
             ></path>
 
-            <!-- 64 Official ADM2 Organic District Shapes (Division Tint + Famous Landmark Photo Fill) -->
+            <!-- Single Pre-Rendered High-DPI 64-District Landmark Photo Mosaic -->
+            <image
+              href="/images/map-thumbs/bd-64-photo-mosaic.webp"
+              x="0"
+              y="0"
+              width={MAP_VIEWBOX.width}
+              height={MAP_VIEWBOX.height}
+              preserveAspectRatio="none"
+              pointer-events="none"
+              class="bd-photo-mosaic"
+            />
+
+            <!-- 64 Official ADM2 Organic District Polygons (Interactive Tint + Sharp Borders) -->
             <g>
               {
                 BANGLADESH_MAP_DISTRICTS.map((shape) => {
@@ -645,12 +641,7 @@ const scaleWidthPct = ((MAP_SCALE_100KM_PX / MAP_VIEWBOX.width) * 100).toFixed(2
                       aria-label={ariaText}
                       class:list={["bd-district", meta.fillClass]}
                     >
-                      <path d={shape.path} class="bd-dist-tint" />
-                      <path
-                        d={shape.path}
-                        fill={`url(#zilla-photo-${shape.slug})`}
-                        class="bd-dist-photo"
-                      />
+                      <path d={shape.path} />
                     </a>
                   );
                 })
@@ -669,7 +660,7 @@ const scaleWidthPct = ((MAP_SCALE_100KM_PX / MAP_VIEWBOX.width) * 100).toFixed(2
             ></path>
 
             <!-- Hydrographic 7-River Network + Labels -->
-            <g pointer-events="none" class="bd-rivers-layer">
+            <g pointer-events="none" aria-hidden="true" class="bd-rivers-layer">
               {
                 BANGLADESH_RIVER_PATHS.map((river) => (
                   <g>
@@ -822,7 +813,7 @@ const scaleWidthPct = ((MAP_SCALE_100KM_PX / MAP_VIEWBOX.width) * 100).toFixed(2
             ></circle>
 
             <!-- Smart Bilingual District Labels (Flagships + Active + Zoom/Division/Toggle All 64) -->
-            <g pointer-events="none" class="bd-labels-layer">
+            <g pointer-events="none" aria-hidden="true" class="bd-labels-layer">
               {
                 BANGLADESH_MAP_DISTRICTS.map((shape) => {
                   const d = districtBySlug.get(shape.slug);
@@ -1008,7 +999,7 @@ const scaleWidthPct = ((MAP_SCALE_100KM_PX / MAP_VIEWBOX.width) * 100).toFixed(2
     </div>
 
     <!-- Photo-Thumb 64-District Directory Accordion -->
-    <details class="group rounded-2xl border border-border-atlas bg-atlas-card shadow-sm">
+    <details data-district-directory class="group rounded-2xl border border-border-atlas bg-atlas-card shadow-sm">
       <summary class="touch-target flex cursor-pointer list-none items-center justify-between gap-3 px-5 py-4 text-sm font-semibold text-atlas-ink hover:bg-card-hover">
         <span class="flex flex-wrap items-baseline gap-2">
           <span>{copy.quickListHeading}</span>
@@ -1037,16 +1028,11 @@ const scaleWidthPct = ((MAP_SCALE_100KM_PX / MAP_VIEWBOX.width) * 100).toFixed(2
                     data-active={shape.slug === defaultShape.slug ? "true" : "false"}
                     class="touch-target pill-link w-full justify-start gap-2 rounded-xl border border-border-atlas bg-app p-1.5 pr-2.5 text-left text-xs font-semibold text-ink no-underline hover:border-border-strong hover:bg-card-hover sm:text-sm"
                   >
-                    <img
-                      src={`/images/map-thumbs/${shape.slug}.webp`}
-                      alt=""
-                      width="32"
-                      height="32"
-                      loading="lazy"
-                      decoding="async"
+                    <span
                       aria-hidden="true"
-                      class="h-8 w-8 shrink-0 rounded-lg object-cover"
-                    />
+                      style={`background-size: 800% 800%; background-position: ${spriteBySlug.get(shape.slug)?.pos ?? "0% 0%"};`}
+                      class="atlas-dir-thumb h-8 w-8 shrink-0 rounded-lg bg-surface-muted bg-no-repeat"
+                    ></span>
                     <span class="truncate">{d ? pickText(d.name, lang) : pickText(shape.name, lang)}</span>
                     {isFlagship && <span class="sr-only">{` (${copy.tierFlagship})`}</span>}
                   </a>
@@ -1082,7 +1068,7 @@ const scaleWidthPct = ((MAP_SCALE_100KM_PX / MAP_VIEWBOX.width) * 100).toFixed(2
     budgetText: string;
     tagline: string;
     landmarkName: string;
-    thumbUrl: string;
+    spritePos: string;
     knownFor: string[];
     href: string;
     heroUrl: string;
@@ -1129,7 +1115,7 @@ const scaleWidthPct = ((MAP_SCALE_100KM_PX / MAP_VIEWBOX.width) * 100).toFixed(2
 
       const viewportEl = this.querySelector<HTMLElement>("[data-map-viewport]");
       const tooltipEl = this.querySelector<HTMLElement>("[data-map-tooltip]");
-      const tooltipImgEl = this.querySelector<HTMLImageElement>("[data-tooltip-img]");
+      const tooltipThumbEl = this.querySelector<HTMLElement>("[data-tooltip-thumb]");
       const tooltipTitleEl = this.querySelector<HTMLElement>("[data-tooltip-title]");
       const tooltipSubEl = this.querySelector<HTMLElement>("[data-tooltip-sub]");
       const imgEl = this.querySelector<HTMLImageElement>("[data-inspector-img]");
@@ -1413,10 +1399,11 @@ const scaleWidthPct = ((MAP_SCALE_100KM_PX / MAP_VIEWBOX.width) * 100).toFixed(2
             return;
           }
           const rect = viewportEl.getBoundingClientRect();
-          tx = Math.min(Math.max(8, Math.round(clientX - rect.left + 12)), Math.max(8, rect.width - 245));
-          ty = Math.min(Math.max(8, Math.round(clientY - rect.top - 58)), Math.max(8, rect.height - 62));
-          if (tooltipImgEl && tooltipImgEl.getAttribute("src") !== data.thumbUrl) {
-            tooltipImgEl.src = data.thumbUrl;
+          if (tooltipThumbEl) {
+            if (!tooltipThumbEl.style.backgroundImage) {
+              tooltipThumbEl.style.backgroundImage = "url('/images/map-thumbs/bd-64-sprite.webp')";
+            }
+            tooltipThumbEl.style.backgroundPosition = data.spritePos;
           }
           if (tooltipTitleEl) {
             tooltipTitleEl.textContent = `${data.name} (${data.altName}) · ${data.distanceText}`;
@@ -1425,6 +1412,16 @@ const scaleWidthPct = ((MAP_SCALE_100KM_PX / MAP_VIEWBOX.width) * 100).toFixed(2
             tooltipSubEl.textContent = `★ ${data.landmarkName}`;
           }
           tooltipEl.hidden = false;
+          const tipW = tooltipEl.offsetWidth || 270;
+          const tipH = tooltipEl.offsetHeight || 54;
+          const rawX = clientX - rect.left + 14;
+          const flippedX = clientX - rect.left - tipW - 12;
+          const chosenX = rawX + tipW > rect.width - 8 && flippedX >= 8 ? flippedX : rawX;
+          tx = Math.min(Math.max(8, Math.round(chosenX)), Math.max(8, Math.round(rect.width - tipW - 8)));
+          ty = Math.min(
+            Math.max(8, Math.round(clientY - rect.top - tipH - 10)),
+            Math.max(8, Math.round(rect.height - tipH - 8)),
+          );
           if (!rafId) rafId = window.requestAnimationFrame(paintTooltip);
         };
 
@@ -1447,6 +1444,15 @@ const scaleWidthPct = ((MAP_SCALE_100KM_PX / MAP_VIEWBOX.width) * 100).toFixed(2
         });
       }
 
+      const directoryEl = this.querySelector<HTMLDetailsElement>("[data-district-directory]");
+      if (directoryEl) {
+        directoryEl.addEventListener("toggle", () => {
+          if (directoryEl.open) {
+            directoryEl.dataset.spriteReady = "true";
+          }
+        });
+      }
+
       applyDivisionFilter(activeDivision);
     }
   }
@@ -1457,6 +1463,14 @@ const scaleWidthPct = ((MAP_SCALE_100KM_PX / MAP_VIEWBOX.width) * 100).toFixed(2
 </script>
 
 <style>
+  .atlas-dir-thumb {
+    background-image: none;
+  }
+
+  [data-sprite-ready="true"] .atlas-dir-thumb {
+    background-image: url("/images/map-thumbs/bd-64-sprite.webp");
+  }
+
   .bd-map-svg {
     transform-origin: center center;
     transition: transform var(--duration-slow) var(--ease-editorial);
@@ -1485,99 +1499,110 @@ const scaleWidthPct = ((MAP_SCALE_100KM_PX / MAP_VIEWBOX.width) * 100).toFixed(2
     font-style: italic;
   }
 
-  .bd-district .bd-dist-tint {
-    stroke: var(--bg-atlas-card);
-    stroke-width: 0.9;
-    stroke-linejoin: round;
-    fill-opacity: 0.72;
-    transition:
-      opacity var(--duration-fast) var(--ease-snappy),
-      fill-opacity var(--duration-fast) var(--ease-snappy);
+  .bd-photo-mosaic {
+    opacity: 1;
+    transition: opacity var(--duration-fast) var(--ease-snappy);
   }
 
-  .bd-district .bd-dist-photo {
-    stroke: rgba(255, 255, 255, 0.88);
+  bangladesh-district-map[data-layer_photos="false"] .bd-photo-mosaic {
+    opacity: 0;
+  }
+
+  .bd-district path {
+    stroke: rgba(255, 255, 255, 0.9);
     stroke-width: 1.05;
     stroke-linejoin: round;
-    opacity: 0.88;
+    fill-opacity: 0.08;
     transition:
       opacity var(--duration-fast) var(--ease-snappy),
-      filter var(--duration-fast) var(--ease-snappy),
+      fill-opacity var(--duration-fast) var(--ease-snappy),
       stroke-width var(--duration-fast) var(--ease-snappy);
   }
 
-  bangladesh-district-map[data-layer_photos="false"] .bd-dist-photo {
-    opacity: 0 !important;
-    pointer-events: none;
+  bangladesh-district-map[data-layer_photos="false"] .bd-district path {
+    stroke: var(--bg-atlas-card);
+    stroke-width: 0.9;
+    fill-opacity: 0.72;
   }
 
-  .bd-district[data-tier="flagship"] .bd-dist-tint {
+  bangladesh-district-map[data-layer_photos="false"] .bd-district[data-tier="flagship"] path {
     fill-opacity: 0.92;
   }
 
-  .bd-district[data-tier="flagship"] .bd-dist-photo {
-    opacity: 0.95;
-  }
-
-  .bd-district.div-dhaka .bd-dist-tint {
+  .bd-district.div-dhaka path {
     fill: var(--accent-terracotta);
   }
-  .bd-district.div-mymensingh .bd-dist-tint {
+  .bd-district.div-mymensingh path {
     fill: color-mix(in srgb, var(--accent-terracotta) 72%, var(--accent-brass-fill));
   }
-  .bd-district.div-chattogram .bd-dist-tint {
+  .bd-district.div-chattogram path {
     fill: var(--accent-river);
   }
-  .bd-district.div-barishal .bd-dist-tint {
+  .bd-district.div-barishal path {
     fill: color-mix(in srgb, var(--accent-river) 66%, var(--accent-paddy));
   }
-  .bd-district.div-khulna .bd-dist-tint {
+  .bd-district.div-khulna path {
     fill: var(--accent-paddy);
   }
-  .bd-district.div-sylhet .bd-dist-tint {
+  .bd-district.div-sylhet path {
     fill: color-mix(in srgb, var(--accent-paddy) 70%, var(--accent-river));
   }
-  .bd-district.div-rajshahi .bd-dist-tint {
+  .bd-district.div-rajshahi path {
     fill: var(--accent-brass-fill);
   }
-  .bd-district.div-rangpur .bd-dist-tint {
+  .bd-district.div-rangpur path {
     fill: color-mix(in srgb, var(--accent-brass-fill) 74%, var(--accent-terracotta));
   }
 
-  .bd-district:hover .bd-dist-tint,
-  .bd-district:focus-visible .bd-dist-tint,
-  .bd-district[data-active="true"] .bd-dist-tint {
+  .bd-district:hover path,
+  .bd-district:focus-visible path,
+  .bd-district[data-active="true"] path {
+    fill-opacity: 0.14;
+    stroke: #10b981;
+    stroke-width: 2.1;
+  }
+
+  bangladesh-district-map[data-layer_photos="false"] .bd-district:hover path,
+  bangladesh-district-map[data-layer_photos="false"] .bd-district:focus-visible path,
+  bangladesh-district-map[data-layer_photos="false"] .bd-district[data-active="true"] path {
     fill-opacity: 1;
     stroke: var(--text-primary);
     stroke-width: 1.65;
-  }
-
-  .bd-district:hover .bd-dist-photo,
-  .bd-district:focus-visible .bd-dist-photo,
-  .bd-district[data-active="true"] .bd-dist-photo {
-    opacity: 1;
-    filter: brightness(1.08) saturate(1.12);
-    stroke: #10b981;
-    stroke-width: 2;
   }
 
   .bd-district:focus-visible {
     outline: none;
   }
 
-  bangladesh-district-map[data-active-division]:not([data-active-division="all"]) .bd-district {
-    opacity: 0.2;
+  bangladesh-district-map[data-active-division]:not([data-active-division="all"]) .bd-district path {
+    fill: var(--bg-atlas-card);
+    fill-opacity: 0.82;
   }
 
-  bangladesh-district-map[data-active-division="dhaka"] .bd-district[data-division="dhaka"],
-  bangladesh-district-map[data-active-division="chattogram"] .bd-district[data-division="chattogram"],
-  bangladesh-district-map[data-active-division="rajshahi"] .bd-district[data-division="rajshahi"],
-  bangladesh-district-map[data-active-division="khulna"] .bd-district[data-division="khulna"],
-  bangladesh-district-map[data-active-division="barishal"] .bd-district[data-division="barishal"],
-  bangladesh-district-map[data-active-division="sylhet"] .bd-district[data-division="sylhet"],
-  bangladesh-district-map[data-active-division="rangpur"] .bd-district[data-division="rangpur"],
-  bangladesh-district-map[data-active-division="mymensingh"] .bd-district[data-division="mymensingh"] {
-    opacity: 1;
+  bangladesh-district-map[data-active-division]:not([data-active-division="all"]) .bd-district {
+    opacity: 0.92;
+  }
+
+  bangladesh-district-map[data-active-division="dhaka"] .bd-district[data-division="dhaka"] path,
+  bangladesh-district-map[data-active-division="chattogram"] .bd-district[data-division="chattogram"] path,
+  bangladesh-district-map[data-active-division="rajshahi"] .bd-district[data-division="rajshahi"] path,
+  bangladesh-district-map[data-active-division="khulna"] .bd-district[data-division="khulna"] path,
+  bangladesh-district-map[data-active-division="barishal"] .bd-district[data-division="barishal"] path,
+  bangladesh-district-map[data-active-division="sylhet"] .bd-district[data-division="sylhet"] path,
+  bangladesh-district-map[data-active-division="rangpur"] .bd-district[data-division="rangpur"] path,
+  bangladesh-district-map[data-active-division="mymensingh"] .bd-district[data-division="mymensingh"] path {
+    fill-opacity: 0.08;
+  }
+
+  bangladesh-district-map[data-layer_photos="false"][data-active-division="dhaka"] .bd-district[data-division="dhaka"] path,
+  bangladesh-district-map[data-layer_photos="false"][data-active-division="chattogram"] .bd-district[data-division="chattogram"] path,
+  bangladesh-district-map[data-layer_photos="false"][data-active-division="rajshahi"] .bd-district[data-division="rajshahi"] path,
+  bangladesh-district-map[data-layer_photos="false"][data-active-division="khulna"] .bd-district[data-division="khulna"] path,
+  bangladesh-district-map[data-layer_photos="false"][data-active-division="barishal"] .bd-district[data-division="barishal"] path,
+  bangladesh-district-map[data-layer_photos="false"][data-active-division="sylhet"] .bd-district[data-division="sylhet"] path,
+  bangladesh-district-map[data-layer_photos="false"][data-active-division="rangpur"] .bd-district[data-division="rangpur"] path,
+  bangladesh-district-map[data-layer_photos="false"][data-active-division="mymensingh"] .bd-district[data-division="mymensingh"] path {
+    fill-opacity: 0.92;
   }
 
   /* Smart District Labels: crisp dark ink & white halo across photographic fills */
@@ -1714,9 +1739,9 @@ const scaleWidthPct = ((MAP_SCALE_100KM_PX / MAP_VIEWBOX.width) * 100).toFixed(2
 
   @media (prefers-reduced-motion: reduce) {
     .bd-map-svg,
+    .bd-photo-mosaic,
     [data-active-ring],
-    .bd-district .bd-dist-tint,
-    .bd-district .bd-dist-photo,
+    .bd-district path,
     .bd-active-arc {
       animation: none !important;
       transition: none !important;
