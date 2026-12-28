@@ -7,9 +7,10 @@ import vercel from "@astrojs/vercel";
 import { defineConfig } from "astro/config";
 
 const useVercelAdapter = process.env.VERCEL === "1" || process.env.ASTRO_ADAPTER === "vercel";
+const siteOrigin = process.env.SITE_ORIGIN || "https://cholobangla.vercel.app";
 
 export default defineConfig({
-  site: "https://cholobangla.com",
+  site: siteOrigin,
   output: "static",
   adapter: useVercelAdapter ? vercel() : node({ mode: "standalone" }),
   security: {

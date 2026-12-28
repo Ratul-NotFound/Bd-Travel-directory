@@ -106,7 +106,7 @@ export interface DistrictJsonLdGraph {
   "@graph": Array<TouristDestinationJsonLd | BreadcrumbListJsonLd | FaqPageJsonLd>;
 }
 
-const DEFAULT_ORIGIN = "https://cholobangla.com";
+const DEFAULT_ORIGIN = "https://cholobangla.vercel.app";
 
 function resolveOrigin(canonicalUrl: string): string {
   try {

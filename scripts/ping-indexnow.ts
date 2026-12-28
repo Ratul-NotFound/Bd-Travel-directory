@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 
-const SITE_HOST = process.env.INDEXNOW_HOST ?? "cholobangla.com";
+const SITE_HOST = process.env.INDEXNOW_HOST ?? "cholobangla.vercel.app";
 const KEY = "4f8e2a9c6b1d47e3905c8a2d7b1e4f60";
 const KEY_LOCATION = `https://${SITE_HOST}/${KEY}.txt`;
 const SITEMAP_PATH = path.resolve(process.cwd(), "apps/web/dist/client/sitemap-0.xml");

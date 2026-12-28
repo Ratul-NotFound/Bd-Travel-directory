@@ -1,9 +1,0 @@
-User-agent: *
-Allow: /
-Disallow: /admin
-Disallow: /admin/
-Disallow: /api/
-Disallow: /en/partner/status
-Disallow: /bn/partner/status
-
-Sitemap: https://cholobangla.com/sitemap-index.xml

@@ -110,7 +110,9 @@ test.describe("Phase 3 Monetization, Admin & Deployment Release Gate", () => {
     expect(robotsRes.status()).toBe(200);
     const robotsTxt = await robotsRes.text();
     expect(robotsTxt).toContain("Disallow: /admin");
-    expect(robotsTxt).toContain("Sitemap: https://cholobangla.com/sitemap-index.xml");
+    expect(robotsTxt).toMatch(
+      /Sitemap: https:\/\/cholobangla\.(?:vercel\.app|com)\/sitemap-index\.xml/,
+    );
 
     const envExample = fs.readFileSync(envExamplePath, "utf8");
     for (const key of [
