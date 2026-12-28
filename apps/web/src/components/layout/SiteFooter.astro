@@ -47,21 +47,21 @@ const emergencyNumber = isBangla ? "৯৯৯" : "999";
 const currentYear = new Date().getFullYear();
 ---
 
-<footer class="border-t border-white/10 bg-[#091413] text-[#F4F1EA]">
+<footer class="bg-[#081216] text-[#F4F6F5]">
   <div class="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-6 lg:grid-cols-12 lg:px-8 lg:py-16">
     <!-- Brand & Mission -->
     <div class="flex flex-col gap-4 lg:col-span-4">
       <a
         href={localizedPath(lang, "/")}
-        class="touch-target w-fit justify-start gap-2.5 rounded-full px-1 text-white no-underline transition-opacity hover:opacity-90"
+        class="touch-target w-fit justify-start gap-2.5 rounded-xl px-1 text-white no-underline hover:opacity-90"
       >
         <span
           aria-hidden="true"
-          class="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-[#0B544F] font-display text-sm font-semibold text-white ring-1 ring-[#DDA14B]/45"
+          class="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-[#0F766E] to-[#084440] font-display text-sm font-extrabold tracking-tight text-white ring-1 ring-white/20"
         >
           {isBangla ? "৬৪" : "64"}
         </span>
-        <span class="font-display text-xl font-semibold tracking-tight">{BRAND_NAME}</span>
+        <span class="font-display text-xl font-bold tracking-tight">{BRAND_NAME}</span>
       </a>
       <p class="m-0 max-w-sm text-sm leading-relaxed text-[#B2BCC4]">{tagline}</p>
       <p class="m-0 max-w-sm text-xs text-[#8E9BA5]">{editorialNote}</p>
@@ -114,15 +114,10 @@ const currentYear = new Date().getFullYear();
       <h2 class="m-0 text-sm font-semibold text-white">
         {isBangla ? "সহায়তা কেন্দ্র" : "Traveler Help"}
       </h2>
-      <div class="flex flex-col gap-1.5 rounded-2xl border border-[#DDA14B]/25 bg-white/[0.04] p-4">
-        <span class="inline-flex items-center gap-1.5 text-xs text-[#C7C2B6]">
-          <span aria-hidden="true" class="h-1.5 w-1.5 rounded-full bg-[#DDA14B]"></span>
-          {emergencyLabel}
-        </span>
-        <span class="tabular-nums font-display text-3xl font-semibold tracking-tight text-white">
-          {emergencyNumber}
-        </span>
-        <span class="text-xs text-[#9AA6A3]">
+      <div class="flex flex-col gap-1.5 rounded-2xl border border-white/12 bg-white/[0.04] p-4 backdrop-blur-sm">
+        <span class="text-xs text-[#B2C0C4]">{emergencyLabel}</span>
+        <span class="tabular-nums font-display text-2xl font-extrabold text-white">{emergencyNumber}</span>
+        <span class="text-xs text-[#88999E]">
           {isBangla ? "ট্যুরিস্ট পুলিশ ও জরুরি সেবা" : "24/7 Police, Fire & Medical"}
         </span>
       </div>

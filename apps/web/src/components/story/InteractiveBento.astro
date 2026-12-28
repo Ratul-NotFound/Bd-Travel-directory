@@ -22,16 +22,16 @@ interface BentoMeta {
 }
 
 const BENTO_CONFIG: Record<string, BentoMeta> = {
-  sylhet: { category: "hills", vibe: { en: "Tea Estates & Haor", bn: "চা বাগান ও হাওর" } },
-  "coxs-bazar": { category: "coast", vibe: { en: "Endless Bay Shore", bn: "বিশ্বের দীর্ঘতম সৈকত" } },
-  bandarban: { category: "hills", vibe: { en: "Cloud Peaks & Ridges", bn: "মেঘের পাহাড়" } },
-  khulna: { category: "wild", vibe: { en: "UNESCO Mangrove Creeks", bn: "সুন্দরবন জলপথ" } },
-  bagerhat: { category: "heritage", vibe: { en: "15th-Century Domes", bn: "সুলতানি গম্বুজ" } },
-  dhaka: { category: "heritage", vibe: { en: "River Capital & Mughal Craft", bn: "বুড়িগঙ্গা ও ঐতিহ্য" } },
-  rangamati: { category: "hills", vibe: { en: "Emerald Kaptai Lake", bn: "কাপ্তাই হ্রদ" } },
-  bogura: { category: "heritage", vibe: { en: "Ancient Pundranagara", bn: "মহাস্থানগড়" } },
-  naogaon: { category: "heritage", vibe: { en: "Paharpur Monastery", bn: "পাহাড়পুর বিহার" } },
-  patuakhali: { category: "coast", vibe: { en: "Kuakata Sunrise Coast", bn: "কুয়াকাটা সূর্যোদয়" } },
+  sylhet: { category: "hills", vibe: { en: "Tea & Haor", bn: "চা ও হাওর" } },
+  "coxs-bazar": { category: "coast", vibe: { en: "Endless Shore", bn: "দীর্ঘতম সৈকত" } },
+  bandarban: { category: "hills", vibe: { en: "Cloud Peaks", bn: "মেঘের পাহাড়" } },
+  khulna: { category: "wild", vibe: { en: "Mangrove Creeks", bn: "সুন্দরবন জলপথ" } },
+  bagerhat: { category: "heritage", vibe: { en: "Sultanate Domes", bn: "সুলতানি গম্বুজ" } },
+  dhaka: { category: "heritage", vibe: { en: "River Capital", bn: "বুড়িগঙ্গা ও ঐতিহ্য" } },
+  rangamati: { category: "hills", vibe: { en: "Emerald Lake", bn: "কাপ্তাই হ্রদ" } },
+  bogura: { category: "heritage", vibe: { en: "Ancient Citadel", bn: "মহাস্থানগড়" } },
+  naogaon: { category: "heritage", vibe: { en: "Monastery Ruins", bn: "পাহাড়পুর বিহার" } },
+  patuakhali: { category: "coast", vibe: { en: "Sunrise Coast", bn: "সূর্যোদয়ের সাগর" } },
 };
 
 const orderedSlugs = [
@@ -51,12 +51,14 @@ const bySlug = new Map(flagshipDistricts.map((d) => [d.slug, d]));
 const orderedDistricts = [
   ...orderedSlugs.map((slug) => bySlug.get(slug)).filter((d): d is District => Boolean(d)),
   ...flagshipDistricts.filter((d) => !orderedSlugs.includes(d.slug)),
-].slice(0, 10);
+];
 
-const FEATURED_COUNT = 6;
+const rows = [orderedDistricts.slice(0, 5), orderedDistricts.slice(5, 10)].filter(
+  (row) => row.length > 0,
+);
 
 const categories: Array<{ id: "all" | BentoCategory; label: { en: string; bn: string } }> = [
-  { id: "all", label: { en: `All (${orderedDistricts.length})`, bn: `সব (${formatNum(orderedDistricts.length)})` } },
+  { id: "all", label: { en: "All (10)", bn: "সব (১০)" } },
   { id: "hills", label: { en: "Hills & Tea", bn: "পাহাড় ও চা" } },
   { id: "coast", label: { en: "Coast & Sea", bn: "সমুদ্রসৈকত" } },
   { id: "heritage", label: { en: "Heritage", bn: "ঐতিহ্য" } },
@@ -65,52 +67,32 @@ const categories: Array<{ id: "all" | BentoCategory; label: { en: string; bn: st
 
 const copy = isBangla
   ? {
-      eyebrow: "নির্বাচিত ১০টি প্রধান জেলা",
-      heading: "শীর্ষ গন্তব্যসমূহ",
+      eyebrow: "শীর্ষস্থানীয় ১০ জেলা",
+      heading: "শীর্ষ গন্তব্য",
       viewAll: "সব ৬৪ জেলা",
       distanceSuffix: "কিমি",
-      explore: "গাইড দেখুন",
+      explore: "দেখুন",
       filterAria: "গন্তব্যের ধরন অনুযায়ী ফিল্টার",
-      showMore: `আরও ${formatNum(Math.max(0, orderedDistricts.length - FEATURED_COUNT))}টি প্রধান জেলা দেখুন`,
-      showLess: "সংক্ষিপ্ত তালিকা দেখুন",
     }
   : {
-      eyebrow: "Curated Flagship Guides",
+      eyebrow: "Flagship Guides",
       heading: "Top Destinations",
       viewAll: "All 64 Districts",
       distanceSuffix: "km",
       explore: "Explore",
       filterAria: "Filter top destinations by terrain",
-      showMore: `Show all ${orderedDistricts.length} flagship guides`,
-      showLess: "Show featured 6",
     };
-
-const getCardSpanClasses = (idx: number): string => {
-  if (idx === 0) return "bento-card-hero lg:col-span-7 lg:row-span-2 min-h-[340px] lg:min-h-[452px]";
-  if (idx === 1 || idx === 2) return "bento-card-side lg:col-span-5 min-h-[218px]";
-  if (idx >= 3 && idx <= 5) return "bento-card-mid lg:col-span-4 min-h-[268px]";
-  return "bento-card-extra lg:col-span-3 min-h-[236px]";
-};
 ---
 
-<section
-  aria-labelledby="bento-heading"
-  class="mx-auto flex w-full max-w-7xl flex-col gap-7 px-4 sm:px-6 lg:px-8"
->
-  <interactive-bento-grid
-    data-explore-label={copy.explore}
-    data-label-more={copy.showMore}
-    data-label-less={copy.showLess}
-    data-featured-count={String(FEATURED_COUNT)}
-    class="relative flex flex-col gap-6"
-  >
-    <!-- Editorial Section Header & Terrain Filter Bar -->
-    <div class="flex flex-col justify-between gap-5 lg:flex-row lg:items-end">
+<section aria-labelledby="bento-heading" class="mx-auto flex w-full max-w-7xl flex-col gap-6 px-4 sm:px-6 lg:px-8">
+  <interactive-bento-grid data-explore-label={copy.explore} class="relative flex flex-col gap-6">
+    <!-- Unified Modern Section Header & Filter Strip -->
+    <div class="flex flex-col justify-between gap-4 lg:flex-row lg:items-end">
       <div class="flex flex-col gap-1.5">
-        <span class="text-xs font-semibold uppercase tracking-[0.14em] text-brass">
+        <span class="text-xs font-bold uppercase tracking-wider text-river">
           {copy.eyebrow}
         </span>
-        <h2 id="bento-heading" class="m-0 font-display text-3xl font-semibold text-ink sm:text-4xl">
+        <h2 id="bento-heading" class="m-0 font-display text-3xl font-bold text-ink sm:text-4xl">
           {copy.heading}
         </h2>
       </div>
@@ -123,7 +105,7 @@ const getCardSpanClasses = (idx: number): string => {
                 type="button"
                 data-bento-filter={cat.id}
                 aria-pressed={idx === 0 ? "true" : "false"}
-                class="bento-pill btn-editorial-pill"
+                class="bento-pill btn-chip border border-border-subtle bg-card text-ink-secondary shadow-sm hover:border-border-strong hover:bg-card-hover hover:text-ink"
               >
                 {pickText(cat.label, lang)}
               </button>
@@ -133,239 +115,125 @@ const getCardSpanClasses = (idx: number): string => {
 
         <a
           href={localizedPath(lang, "/districts")}
-          class="btn-editorial-pill group border-border-strong text-ink"
+          class="btn-action border border-border-strong bg-card text-ink shadow-sm hover:bg-card-hover"
         >
-          <span>{copy.viewAll}</span>
-          <svg
-            aria-hidden="true"
-            viewBox="0 0 24 24"
-            fill="none"
-            class="svg-arrow-nudge h-3.5 w-3.5"
-            stroke="currentColor"
-            stroke-width="2"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-          >
-            <path d="M5 12h14"></path>
-            <path d="m12 5 7 7-7 7"></path>
-          </svg>
+          {copy.viewAll} →
         </a>
       </div>
     </div>
 
-    <!-- Floating Magnetic Cursor Pill (Fine Pointer Desktops Only) -->
+    <!-- Floating Magnetic Cursor Follower Pill (Desktop Pointer Only) -->
     <div
       data-bento-cursor
       aria-hidden="true"
-      class="bento-cursor pointer-events-none fixed left-0 top-0 z-30 hidden rounded-full border border-[#DDA14B]/40 bg-[#091615]/95 px-3.5 py-1.5 text-xs font-semibold whitespace-nowrap text-[#FDFBF7] shadow-2xl backdrop-blur-md lg:block"
+      class="bento-cursor pointer-events-none fixed left-0 top-0 z-30 hidden rounded-full bg-white px-4 py-1.5 text-xs font-bold whitespace-nowrap text-[#081216] shadow-2xl ring-1 ring-black/10 lg:block"
     ></div>
 
-    <!-- True 12-Column Asymmetric Editorial Grid -->
-    <div
-      data-bento-grid
-      data-filtered="false"
-      class="bento-asymmetric-grid grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-12 lg:gap-5"
-    >
+    <!-- 2 Interactive Expanding Accordion Rows (5 + 5 panels) -->
+    <div class="flex flex-col gap-4 sm:gap-5">
       {
-        orderedDistricts.map((district, idx) => {
-          const meta = BENTO_CONFIG[district.slug] ?? {
-            category: "heritage" as const,
-            vibe: district.tagline ?? district.name,
-          };
-          const districtName = pickText(district.name, lang);
-          const isExtra = idx >= FEATURED_COUNT;
-          return (
-            <a
-              href={localizedPath(lang, `/districts/${district.slug}`)}
-              data-bento-card
-              data-bento-index={String(idx)}
-              data-bento-cat={meta.category}
-              data-district-name={districtName}
-              hidden={isExtra}
-              style={`--stagger: ${Math.min(idx, 5)};`}
-              class:list={[
-                "bento-card reveal group relative flex flex-col justify-between overflow-hidden rounded-3xl bg-[#0A1716] p-5 text-[#FBF9F5] no-underline shadow-card ring-1 ring-inset ring-white/10 transition-shadow hover:shadow-card-hover sm:p-6",
-                getCardSpanClasses(idx),
-              ]}
-            >
-              {district.heroMedia && (
-                <img
-                  src={district.heroMedia.url}
-                  alt={pickText(district.heroMedia.alt, lang)}
-                  width={district.heroMedia.width ?? 1280}
-                  height={district.heroMedia.height ?? 720}
-                  loading="lazy"
-                  decoding="async"
-                  class="bento-img pointer-events-none absolute inset-0 h-full w-full object-cover"
-                />
-              )}
-
-              <!-- Soft Coastal Vignette -->
-              <div
-                aria-hidden="true"
-                class="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#071211]/90 via-[#091615]/25 to-[#071211]/15"
-              />
-
-              <!-- GPU Composited Cursor Spotlight Glow -->
-              <div aria-hidden="true" class="bento-glow pointer-events-none absolute inset-0"></div>
-
-              <!-- Top Metadata Row -->
-              <div class="relative z-10 flex items-center justify-between gap-2">
-                <span class="rounded-full border border-white/20 bg-[#081312]/55 px-3 py-1 text-[11px] font-medium text-[#F4EFE4] backdrop-blur-md">
-                  {pickText(meta.vibe, lang)}
-                </span>
-                <span class="tabular-nums rounded-full border border-[#DDA14B]/35 bg-[#081312]/65 px-3 py-1 text-[11px] font-semibold text-[#F3D599] backdrop-blur-md">
-                  {formatNum(district.distanceFromDhakaKm)} {copy.distanceSuffix}
-                </span>
-              </div>
-
-              <!-- Bottom Title & Action Row -->
-              <div class="relative z-10 flex items-end justify-between gap-3 pt-8">
-                <div class="flex min-w-0 flex-col gap-1">
-                  <h3
-                    class:list={[
-                      "m-0 font-display font-semibold text-white",
-                      idx === 0 ? "text-3xl sm:text-4xl" : "text-xl sm:text-2xl",
-                    ]}
-                  >
-                    {districtName}
-                  </h3>
-                  {idx === 0 && district.tagline && (
-                    <p class="m-0 hidden max-w-md text-sm text-[#DFDBD2] sm:block">
-                      {pickText(district.tagline, lang)}
-                    </p>
-                  )}
-                </div>
-
-                <span
-                  aria-hidden="true"
-                  class="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-white/25 bg-white/15 text-white backdrop-blur-md transition-colors group-hover:border-[#DDA14B] group-hover:bg-[#FDFBF7] group-hover:text-[#0B2321]"
+        rows.map((rowDistricts, rowIndex) => (
+          <div
+            data-expand-row
+            class="expand-row grid grid-cols-1 gap-4 sm:grid-cols-2 lg:flex lg:h-[380px] lg:gap-3"
+          >
+            {rowDistricts.map((district, idx) => {
+              const meta = BENTO_CONFIG[district.slug] ?? {
+                category: "heritage" as const,
+                vibe: district.tagline ?? district.name,
+              };
+              const districtName = pickText(district.name, lang);
+              return (
+                <a
+                  href={localizedPath(lang, `/districts/${district.slug}`)}
+                  data-bento-card
+                  data-bento-cat={meta.category}
+                  data-district-name={districtName}
+                  style={`--stagger: ${rowIndex * 2 + idx};`}
+                  class="expand-panel reveal group relative flex min-h-[228px] flex-col justify-between overflow-hidden rounded-2xl border border-white/10 bg-[#081216] p-5 text-white no-underline shadow-card lg:min-h-0 lg:flex-1"
                 >
-                  <svg
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    class="svg-arrow-nudge h-4 w-4"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <path d="M5 12h14"></path>
-                    <path d="m12 5 7 7-7 7"></path>
-                  </svg>
-                </span>
-              </div>
-            </a>
-          );
-        })
+                  {district.heroMedia && (
+                    <img
+                      src={district.heroMedia.url}
+                      alt={pickText(district.heroMedia.alt, lang)}
+                      width={district.heroMedia.width ?? 1280}
+                      height={district.heroMedia.height ?? 720}
+                      loading="lazy"
+                      decoding="async"
+                      class="expand-img pointer-events-none absolute inset-0 h-full w-full object-cover"
+                    />
+                  )}
+
+                  <div
+                    aria-hidden="true"
+                    class="expand-scrim pointer-events-none absolute inset-0 bg-gradient-to-t from-[#061014]/90 via-[#061014]/25 to-[#061014]/15"
+                  />
+
+                  <div class="relative z-10 flex justify-end">
+                    <span class="tabular-nums rounded-full border border-white/15 bg-[#081519]/60 px-2.5 py-1 text-xs font-semibold text-white/95 backdrop-blur-md">
+                      {formatNum(district.distanceFromDhakaKm)} {copy.distanceSuffix}
+                    </span>
+                  </div>
+
+                  <div class="relative z-10 flex items-end justify-between gap-2">
+                    <div class="flex min-w-0 flex-col gap-0.5">
+                      <span class="expand-vibe truncate text-xs font-semibold text-emerald-300">
+                        {pickText(meta.vibe, lang)}
+                      </span>
+                      <h3 class="m-0 truncate font-display text-xl font-bold text-white sm:text-2xl">
+                        {districtName}
+                      </h3>
+                    </div>
+
+                    <span
+                      aria-hidden="true"
+                      class="expand-cta inline-flex min-h-[36px] shrink-0 items-center rounded-full bg-white px-3.5 text-xs font-semibold text-[#081216] shadow-sm lg:hidden"
+                    >
+                      {copy.explore} →
+                    </span>
+                  </div>
+                </a>
+              );
+            })}
+          </div>
+        ))
       }
     </div>
-
-    {
-      orderedDistricts.length > FEATURED_COUNT && (
-        <div class="flex justify-center pt-1">
-          <button
-            type="button"
-            data-bento-toggle-all
-            aria-expanded="false"
-            class="btn-editorial-pill border-border-strong px-6 text-ink"
-          >
-            <span data-toggle-label>{copy.showMore}</span>
-            <svg
-              aria-hidden="true"
-              viewBox="0 0 24 24"
-              fill="none"
-              class="h-4 w-4 transition-transform"
-              stroke="currentColor"
-              stroke-width="2"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-            >
-              <path d="m6 9 6 6 6-6"></path>
-            </svg>
-          </button>
-        </div>
-      )
-    }
   </interactive-bento-grid>
 </section>
 
 <script>
   class InteractiveBentoGrid extends HTMLElement {
     connectedCallback(): void {
-      const grid = this.querySelector<HTMLElement>("[data-bento-grid]");
       const filterBtns = Array.from(this.querySelectorAll<HTMLButtonElement>("[data-bento-filter]"));
+      const rows = Array.from(this.querySelectorAll<HTMLElement>("[data-expand-row]"));
       const cards = Array.from(this.querySelectorAll<HTMLAnchorElement>("[data-bento-card]"));
-      const toggleBtn = this.querySelector<HTMLButtonElement>("[data-bento-toggle-all]");
-      const toggleLabel = toggleBtn?.querySelector<HTMLElement>("[data-toggle-label]");
       const cursorPill = this.querySelector<HTMLElement>("[data-bento-cursor]");
-
       const exploreLabel = this.dataset.exploreLabel ?? "Explore";
-      const labelMore = this.dataset.labelMore ?? "Show all 10 flagship guides";
-      const labelLess = this.dataset.labelLess ?? "Show featured 6";
-      const featuredCount = Number(this.dataset.featuredCount ?? "6");
-
-      if (!grid || cards.length === 0) return;
-
-      let activeCat = "all";
-      let expanded = false;
-
-      const syncCards = () => {
-        const isFiltered = activeCat !== "all";
-        grid.dataset.filtered = isFiltered ? "true" : "false";
-
-        for (const card of cards) {
-          const idx = Number(card.dataset.bentoIndex ?? "0");
-          if (isFiltered) {
-            card.hidden = card.dataset.bentoCat !== activeCat;
-          } else {
-            card.hidden = !expanded && idx >= featuredCount;
-          }
-          if (!card.hidden) {
-            card.classList.add("is-visible");
-          }
-        }
-
-        if (toggleBtn) {
-          toggleBtn.hidden = isFiltered;
-          toggleBtn.setAttribute("aria-expanded", expanded ? "true" : "false");
-          if (toggleLabel) {
-            toggleLabel.textContent = expanded ? labelLess : labelMore;
-          }
-        }
-      };
+      if (cards.length === 0) return;
 
       for (const btn of filterBtns) {
         btn.addEventListener("click", () => {
-          activeCat = btn.dataset.bentoFilter ?? "all";
+          const cat = btn.dataset.bentoFilter ?? "all";
           for (const b of filterBtns) {
             b.setAttribute("aria-pressed", b === btn ? "true" : "false");
           }
-          syncCards();
+          for (const card of cards) {
+            card.hidden = cat !== "all" && card.dataset.bentoCat !== cat;
+          }
+          for (const row of rows) {
+            const visibleInRow = Array.from(
+              row.querySelectorAll<HTMLAnchorElement>("[data-bento-card]"),
+            ).filter((c) => !c.hidden).length;
+            row.hidden = visibleInRow === 0;
+          }
         });
       }
 
-      toggleBtn?.addEventListener("click", () => {
-        expanded = !expanded;
-        syncCards();
-      });
-
-      // Desktop fine-pointer GPU spotlight & smooth magnetic cursor pill
+      // Smooth rAF-lerped magnetic cursor pill on fine-pointer desktops
       const finePointer = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
       const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-      if (!finePointer || reduceMotion) return;
-
-      for (const card of cards) {
-        card.addEventListener("pointermove", (event) => {
-          const rect = card.getBoundingClientRect();
-          const x = ((event.clientX - rect.left) / rect.width) * 100;
-          const y = ((event.clientY - rect.top) / rect.height) * 100;
-          card.style.setProperty("--mx", `${x.toFixed(1)}%`);
-          card.style.setProperty("--my", `${y.toFixed(1)}%`);
-        });
-      }
-
-      if (!cursorPill) return;
+      if (!cursorPill || !finePointer || reduceMotion) return;
 
       let targetX = 0;
       let targetY = 0;
@@ -375,8 +243,8 @@ const getCardSpanClasses = (idx: number): string => {
       let rafId = 0;
 
       const tick = () => {
-        currentX += (targetX - currentX) * 0.22;
-        currentY += (targetY - currentY) * 0.22;
+        currentX += (targetX - currentX) * 0.2;
+        currentY += (targetY - currentY) * 0.2;
         cursorPill.style.transform = `translate3d(${currentX.toFixed(1)}px, ${currentY.toFixed(1)}px, 0)`;
         if (
           visible &&
@@ -392,39 +260,39 @@ const getCardSpanClasses = (idx: number): string => {
         if (!rafId) rafId = window.requestAnimationFrame(tick);
       };
 
-      grid.addEventListener("pointerenter", (event) => {
-        currentX = event.clientX + 18;
-        currentY = event.clientY + 18;
-        targetX = currentX;
-        targetY = currentY;
-        visible = true;
-        cursorPill.style.opacity = "1";
-      });
-
-      grid.addEventListener("pointermove", (event) => {
-        targetX = event.clientX + 18;
-        targetY = event.clientY + 18;
-        const hovered =
-          event.target instanceof Element
-            ? event.target.closest<HTMLElement>("[data-bento-card]")
-            : null;
-        if (hovered?.dataset.districtName) {
-          cursorPill.textContent = `${exploreLabel} ${hovered.dataset.districtName}`;
+      for (const row of rows) {
+        row.addEventListener("pointerenter", (event) => {
+          currentX = event.clientX + 16;
+          currentY = event.clientY + 16;
+          targetX = currentX;
+          targetY = currentY;
+          visible = true;
           cursorPill.style.opacity = "1";
-        } else {
-          cursorPill.style.opacity = "0";
-        }
-        startLoop();
-      });
+        });
 
-      grid.addEventListener("pointerleave", () => {
-        visible = false;
-        cursorPill.style.opacity = "0";
-        if (rafId) {
-          window.cancelAnimationFrame(rafId);
-          rafId = 0;
-        }
-      });
+        row.addEventListener("pointermove", (event) => {
+          targetX = event.clientX + 16;
+          targetY = event.clientY + 16;
+          const hovered =
+            event.target instanceof Element
+              ? event.target.closest<HTMLElement>("[data-bento-card]")
+              : null;
+          if (hovered?.dataset.districtName) {
+            cursorPill.textContent = `${exploreLabel} ${hovered.dataset.districtName} →`;
+            cursorPill.style.opacity = "1";
+          }
+          startLoop();
+        });
+
+        row.addEventListener("pointerleave", () => {
+          visible = false;
+          cursorPill.style.opacity = "0";
+          if (rafId) {
+            window.cancelAnimationFrame(rafId);
+            rafId = 0;
+          }
+        });
+      }
     }
   }
 
@@ -442,49 +310,58 @@ const getCardSpanClasses = (idx: number): string => {
 
   .bento-cursor {
     opacity: 0;
-    transition: opacity 150ms var(--ease-snappy);
+    transition: opacity 160ms var(--ease-snappy);
     will-change: transform, opacity;
   }
 
-  .bento-img {
-    transition: transform 640ms var(--ease-editorial);
+  .expand-panel {
+    transition:
+      flex-grow 480ms var(--ease-editorial),
+      opacity 320ms var(--ease-editorial),
+      transform 420ms var(--ease-editorial);
   }
 
-  .bento-card:hover .bento-img,
-  .bento-card:focus-visible .bento-img {
-    transform: scale(1.045);
+  .expand-img {
+    transition:
+      transform 560ms var(--ease-editorial),
+      filter 360ms var(--ease-editorial);
   }
 
-  .bento-glow {
-    opacity: 0;
-    background: radial-gradient(
-      340px circle at var(--mx, 50%) var(--my, 50%),
-      rgba(221, 161, 75, 0.22),
-      transparent 70%
-    );
-    transition: opacity 260ms var(--ease-editorial);
+  .expand-vibe {
+    transition: opacity 260ms var(--ease-snappy);
   }
 
-  .bento-card:hover .bento-glow {
-    opacity: 1;
-  }
+  @media (min-width: 1024px) and (hover: hover) and (pointer: fine) {
+    .expand-row:has(.expand-panel:hover) .expand-panel:not(:hover),
+    .expand-row:has(.expand-panel:focus-within) .expand-panel:not(:focus-within) {
+      flex-grow: 0.65;
+    }
 
-  /* When filtered by a specific terrain, use balanced 3-up cards with zero orphan spans */
-  @media (min-width: 1024px) {
-    .bento-asymmetric-grid[data-filtered="true"] .bento-card {
-      grid-column: span 4 / span 4;
-      grid-row: span 1 / span 1;
-      min-height: 280px;
+    .expand-row:has(.expand-panel:hover) .expand-panel:not(:hover) .expand-img,
+    .expand-row:has(.expand-panel:focus-within) .expand-panel:not(:focus-within) .expand-img {
+      filter: brightness(0.75);
+    }
+
+    .expand-row:has(.expand-panel:hover) .expand-panel:not(:hover) .expand-vibe,
+    .expand-row:has(.expand-panel:focus-within) .expand-panel:not(:focus-within) .expand-vibe {
+      opacity: 0;
+    }
+
+    .expand-panel:hover,
+    .expand-panel:focus-within {
+      flex-grow: 3.3;
+    }
+
+    .expand-panel:hover .expand-img,
+    .expand-panel:focus-within .expand-img {
+      transform: scale(1.05);
     }
   }
 
-  [data-bento-toggle-all][aria-expanded="true"] svg {
-    transform: rotate(180deg);
-  }
-
   @media (prefers-reduced-motion: reduce) {
-    .bento-img,
-    .bento-glow,
+    .expand-panel,
+    .expand-img,
+    .expand-vibe,
     .bento-cursor {
       transition: none !important;
       transform: none !important;

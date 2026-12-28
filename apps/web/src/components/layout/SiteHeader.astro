@@ -59,25 +59,28 @@ const utilityNavLabel = isBangla ? "ভাষা, অনুসন্ধান �
     overlay ? "fixed inset-x-0 top-0" : "sticky top-0 border-b border-border-subtle bg-glass backdrop-blur-md",
   ]}
 >
-  <div class="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-2.5 sm:px-6 lg:px-8">
-    <!-- Editorial Tourism Wordmark -->
+  <div class="mx-auto flex max-w-7xl items-center justify-between gap-2 px-3 py-3 sm:gap-3 sm:px-6 lg:px-8">
+    <!-- Modern Geometric Brand Wordmark -->
     <a
       href={homeHref}
-      class="header-brand touch-target shrink-0 gap-2.5 rounded-full px-1.5 no-underline transition-opacity hover:opacity-90"
+      class="header-brand touch-target shrink-0 gap-2 rounded-xl px-0.5 no-underline transition-opacity hover:opacity-90 sm:gap-2.5 sm:px-1.5"
     >
       <span
         aria-hidden="true"
-        class="brand-mark inline-flex h-9 w-9 items-center justify-center rounded-xl bg-river font-display text-sm font-semibold text-on-accent shadow-sm ring-1 ring-[#DDA14B]/45"
+        class="brand-mark inline-flex h-8 w-8 items-center justify-center rounded-xl bg-gradient-to-br from-[#0F766E] to-[#084440] font-display text-xs font-extrabold tracking-tight text-white shadow-sm ring-1 ring-white/25 sm:h-9 sm:w-9 sm:text-sm"
       >
         {isBangla ? "৬৪" : "64"}
       </span>
-      <span class="font-display text-lg font-semibold tracking-tight sm:text-xl">
+      <span class="font-display text-base font-bold tracking-tight sm:text-xl">
         {BRAND_NAME}
       </span>
     </a>
 
-    <!-- Centered Editorial Navigation -->
-    <nav aria-label={primaryNavLabel} class="hidden items-center gap-1 lg:flex">
+    <!-- Floating Architectural Navigation Dock -->
+    <nav
+      aria-label={primaryNavLabel}
+      class="header-nav-dock hidden items-center gap-1 rounded-full p-1 lg:flex"
+    >
       {
         navItems.map((item) => {
           const active = isActivePath(item.href);
@@ -86,7 +89,7 @@ const utilityNavLabel = isBangla ? "ভাষা, অনুসন্ধান �
               href={item.href}
               aria-current={active ? "page" : undefined}
               data-active={active ? "true" : "false"}
-              class="header-nav-link touch-target rounded-full px-3.5 text-[13.5px] font-medium whitespace-nowrap no-underline transition-colors"
+              class="header-nav-link inline-flex min-h-[38px] items-center rounded-full px-4 text-sm font-semibold whitespace-nowrap no-underline transition-colors"
             >
               {pickText(item.label, lang)}
             </a>
@@ -96,12 +99,12 @@ const utilityNavLabel = isBangla ? "ভাষা, অনুসন্ধান �
     </nav>
 
     <!-- Utility Controls -->
-    <div role="group" aria-label={utilityNavLabel} class="flex items-center gap-1.5 sm:gap-2">
+    <div role="group" aria-label={utilityNavLabel} class="flex shrink-0 items-center gap-1.5 sm:gap-2">
       <a
         href={searchHref}
         data-search-trigger
         aria-label={searchAriaLabel}
-        class="header-pill touch-target gap-1.5 rounded-full border px-3.5 text-sm font-medium no-underline transition-colors"
+        class="header-pill btn-icon gap-2 border text-sm font-medium no-underline sm:w-auto sm:px-3.5"
       >
         <svg
           aria-hidden="true"
@@ -117,6 +120,12 @@ const utilityNavLabel = isBangla ? "ভাষা, অনুসন্ধান �
           <path d="m20 20-3.5-3.5"></path>
         </svg>
         <span class="hidden sm:inline">{searchLabel}</span>
+        <kbd
+          aria-hidden="true"
+          class="hidden rounded-md border border-current/20 px-1.5 py-0.5 font-mono text-[11px] leading-none opacity-65 xl:inline-block"
+        >
+          /
+        </kbd>
       </a>
 
       <a
@@ -124,7 +133,7 @@ const utilityNavLabel = isBangla ? "ভাষা, অনুসন্ধান �
         hreflang={otherLang}
         lang={otherLang}
         aria-label={switchAriaLabel}
-        class="header-pill touch-target rounded-full border px-3.5 text-sm font-semibold no-underline transition-colors"
+        class="header-pill btn-chip border px-3 text-xs font-semibold no-underline sm:px-4 sm:text-sm"
       >
         {switchLabel}
       </a>
@@ -134,7 +143,7 @@ const utilityNavLabel = isBangla ? "ভাষা, অনুসন্ধান �
         data-theme-toggle
         aria-label={themeToggleLabel}
         aria-pressed="false"
-        class="header-pill touch-target rounded-full border px-2.5 transition-colors"
+        class="header-pill btn-icon border"
       >
         <svg
           aria-hidden="true"
@@ -171,7 +180,7 @@ const utilityNavLabel = isBangla ? "ভাষা, অনুসন্ধান �
         aria-label={menuToggleLabel}
         aria-expanded="false"
         aria-controls="mobile-nav-drawer"
-        class="header-pill touch-target rounded-full border px-2.5 transition-colors lg:hidden"
+        class="header-pill btn-icon border lg:hidden"
       >
         <svg
           aria-hidden="true"
@@ -254,16 +263,20 @@ const utilityNavLabel = isBangla ? "ভাষা, অনুসন্ধান �
   .site-header .header-brand {
     color: var(--text-primary);
   }
+  .site-header .header-nav-dock {
+    background-color: color-mix(in srgb, var(--bg-surface-muted) 72%, transparent);
+    border: 1px solid var(--border-subtle);
+  }
   .site-header .header-nav-link {
     color: var(--text-secondary);
   }
   .site-header .header-nav-link:hover {
-    background-color: var(--bg-card-hover);
+    background-color: var(--bg-card);
     color: var(--text-primary);
   }
   .site-header .header-nav-link[data-active="true"] {
-    background-color: var(--accent-river-soft);
-    color: var(--accent-river);
+    background-color: var(--accent-river);
+    color: var(--text-on-accent);
   }
   .site-header .header-pill {
     border-color: var(--border-subtle);
@@ -275,27 +288,38 @@ const utilityNavLabel = isBangla ? "ভাষা, অনুসন্ধান �
     background-color: var(--bg-card-hover);
   }
 
-  /* Transparent overlay over hero photography */
+  /* Transparent overlay dock over hero photography */
   .site-header[data-overlay-header="true"][data-scrolled="false"] {
-    background: linear-gradient(to bottom, rgba(7, 19, 18, 0.72), rgba(7, 19, 18, 0));
+    background: linear-gradient(to bottom, rgba(8, 17, 21, 0.72), rgba(8, 17, 21, 0));
   }
   .site-header[data-overlay-header="true"][data-scrolled="false"] .header-brand,
   .site-header[data-overlay-header="true"][data-scrolled="false"] .header-nav-link {
-    color: #fbfaf7;
+    color: #ffffff;
+  }
+  .site-header[data-overlay-header="true"][data-scrolled="false"] .header-nav-dock {
+    background-color: rgba(8, 17, 21, 0.36);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
   }
   .site-header[data-overlay-header="true"][data-scrolled="false"] .header-nav-link:hover {
-    background-color: rgba(255, 255, 255, 0.14);
+    background-color: rgba(255, 255, 255, 0.16);
     color: #ffffff;
+  }
+  .site-header[data-overlay-header="true"][data-scrolled="false"] .header-nav-link[data-active="true"] {
+    background-color: #ffffff;
+    color: #0b161b;
   }
   .site-header[data-overlay-header="true"][data-scrolled="false"] .header-pill {
     border-color: rgba(255, 255, 255, 0.24);
-    background-color: rgba(9, 21, 20, 0.45);
-    color: #fbfaf7;
+    background-color: rgba(8, 17, 21, 0.42);
+    color: #ffffff;
     backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
   }
   .site-header[data-overlay-header="true"][data-scrolled="false"] .header-pill:hover {
-    border-color: rgba(221, 161, 75, 0.55);
-    background-color: rgba(255, 255, 255, 0.18);
+    border-color: rgba(255, 255, 255, 0.42);
+    background-color: rgba(255, 255, 255, 0.2);
   }
 
   /* Scrolled frosted glass state */

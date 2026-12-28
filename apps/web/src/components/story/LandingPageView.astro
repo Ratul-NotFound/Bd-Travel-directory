@@ -17,6 +17,9 @@ export interface Props {
 const { lang = DEFAULT_LOCALE } = Astro.props;
 const isBangla = lang === "bn";
 
+const formatNum = (value: number): string =>
+  isBangla ? toBanglaDigits(value) : value.toLocaleString("en-US");
+
 const source = getContentSource();
 const [districts, allPlaces, allFoods, allProducts] = await Promise.all([
   source.listDistricts(),
@@ -43,10 +46,73 @@ const stats = {
   unescoSites: unescoPlaces.length,
 };
 
-const formatLedgerNum = (value: number, padTwo = false): string => {
-  const raw = padTwo ? String(value).padStart(2, "0") : String(value);
-  return isBangla ? toBanglaDigits(raw) : raw;
-};
+const pulseCards = isBangla
+  ? [
+      {
+        metric: `${formatNum(stats.districts)} জেলা`,
+        label: "৮ বিভাগের পূর্ণাঙ্গ মানচিত্র ও গাইড",
+        href: localizedPath(lang, "/districts"),
+        accent: "bg-river",
+      },
+      {
+        metric: "ঢাকা থেকে রুট",
+        label: "বাস, ট্রেন, বিমান ও লঞ্চের ভাড়া ও সময়",
+        href: localizedPath(lang, "/discover"),
+        accent: "bg-paddy",
+      },
+      {
+        metric: `${formatNum(stats.foods)}+ খাবার ও ${formatNum(stats.giProducts)} জিআই`,
+        label: "প্রামাণিক স্বাদ ও সরকারি জিআই কারুশিল্প",
+        href: localizedPath(lang, "/food"),
+        accent: "bg-terracotta",
+      },
+      {
+        metric: "অফলাইন পিডব্লিউএ",
+        label: "কোনো অ্যাড ট্র্যাকার নয় · ভ্রমণে সাথে থাকে",
+        href: localizedPath(lang, "/bangladesh-essentials"),
+        accent: "bg-brass-fill",
+      },
+    ]
+  : [
+      {
+        metric: `${formatNum(stats.districts)} Districts`,
+        label: "Mapped across all 8 divisions",
+        href: localizedPath(lang, "/districts"),
+        accent: "bg-river",
+      },
+      {
+        metric: "Dhaka Routes",
+        label: "Bus, rail, river & air fare guides",
+        href: localizedPath(lang, "/discover"),
+        accent: "bg-paddy",
+      },
+      {
+        metric: `${formatNum(stats.foods)}+ Dishes & GI`,
+        label: "Regional kitchens & GI-certified crafts",
+        href: localizedPath(lang, "/food"),
+        accent: "bg-terracotta",
+      },
+      {
+        metric: "Offline Ready",
+        label: "Zero ad trackers · Built for low signal",
+        href: localizedPath(lang, "/bangladesh-essentials"),
+        accent: "bg-brass-fill",
+      },
+    ];
+
+const tripMoods = isBangla
+  ? [
+      { label: "পাহাড় ও চা", href: localizedPath(lang, "/discover?style=nature") },
+      { label: "সমুদ্র ও দ্বীপ", href: localizedPath(lang, "/discover?style=beach") },
+      { label: "ঐতিহ্য ও ইতিহাস", href: localizedPath(lang, "/discover?style=heritage") },
+      { label: "খাবারের সন্ধান", href: localizedPath(lang, "/food") },
+    ]
+  : [
+      { label: "Hills & Tea", href: localizedPath(lang, "/discover?style=nature") },
+      { label: "Coast & Sea", href: localizedPath(lang, "/discover?style=beach") },
+      { label: "Heritage Trail", href: localizedPath(lang, "/discover?style=heritage") },
+      { label: "Food Trail", href: localizedPath(lang, "/food") },
+    ];
 
 const copy = isBangla
   ? {
@@ -54,34 +120,21 @@ const copy = isBangla
       description:
         "বাংলাদেশের সব ৬৪ জেলার দর্শনীয় স্থান, ঐতিহ্যবাহী খাবার, জিআই পণ্য ও ঢাকা থেকে যাওয়ার সহজ পথনির্দেশিকা।",
       ctaEssentials: "ভ্রমণের প্রয়োজনীয় তথ্য",
-      closingEyebrow: "পরবর্তী ভ্রমণ পরিকল্পনা",
+      closingEyebrow: "পরিকল্পনা শুরু করুন",
       closingTitle: "আপনার বাংলাদেশ ভ্রমণের রুট তৈরি করুন",
-      closingLead:
-        "জেলা বেছে নিন, ঢাকা থেকে যাওয়ার সেরা মাধ্যম দেখুন এবং বাজেট ও সময় অনুযায়ী রুট সাজান।",
+      closingLead: "কয়দিন থাকবেন ও কোথায় যাবেন—তাৎক্ষণিক বাজেট ও ঢাকা থেকে যাওয়ার পথ পান।",
       closingCta: "ট্রিপ প্ল্যানার",
-      ledger: [
-        { value: formatLedgerNum(stats.districts), label: "বাংলাদেশের সব জেলা" },
-        { value: formatLedgerNum(stats.divisions, true), label: "বিভাগভিত্তিক মানচিত্র" },
-        { value: formatLedgerNum(2, true), label: "EN ও বাংলা সংস্করণ" },
-        { value: "অফলাইন", label: "ভ্রমণে ইন্টারনেট ছাড়াই প্রস্তুত" },
-      ],
     }
   : {
       title: `${BRAND_NAME} — Bilingual Travel & Heritage Guide to All 64 Districts`,
       description:
         "Explore all 64 districts of Bangladesh with verified multi-leg Dhaka routes, iconic foods, GI products, and heritage stories.",
       ctaEssentials: "Travel Essentials",
-      closingEyebrow: "Start Your Journey",
+      closingEyebrow: "Trip Builder",
       closingTitle: "Plan Your Route Across Bangladesh",
       closingLead:
-        "Compare verified multi-leg routes from Dhaka, estimate BDT trip budgets, and save offline-ready district guides.",
+        "Pick a travel mood or build a custom multi-district itinerary with verified BDT transport costs.",
       closingCta: "Open Trip Planner",
-      ledger: [
-        { value: formatLedgerNum(stats.districts), label: "Districts Covered" },
-        { value: formatLedgerNum(stats.divisions, true), label: "Divisions Mapped" },
-        { value: formatLedgerNum(2, true), label: "EN & বাংলা Editions" },
-        { value: "Offline", label: "Cached Field Guides" },
-      ],
     };
 ---
 
@@ -92,7 +145,7 @@ const copy = isBangla
   alternatePaths={{ en: "/en/", bn: "/bn/" }}
   overlayHeader={true}
 >
-  <div class="flex flex-col gap-16 pb-16 sm:gap-20 sm:pb-24">
+  <div class="flex flex-col gap-14 pb-16 sm:gap-20 sm:pb-24">
     <HeroSection
       lang={lang}
       stats={stats}
@@ -100,13 +153,47 @@ const copy = isBangla
       giProducts={giProducts}
     />
 
-    <!-- True 12-Col Asymmetric Editorial Bento Grid -->
+    <!-- Traveler Pulse Concept Strip: Modern Key Indicators Between Hero & Collapsible Grid -->
+    <section
+      aria-label={isBangla ? "মূল ভ্রমণ তথ্য" : "Platform Highlights"}
+      class="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8"
+    >
+      <div class="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
+        {
+          pulseCards.map((item) => (
+            <a
+              href={item.href}
+              class="interactive-lift group flex items-center gap-3.5 rounded-2xl border border-border-subtle bg-card px-5 py-4 no-underline shadow-card transition-colors hover:border-border-strong hover:bg-card-hover"
+            >
+              <span
+                aria-hidden="true"
+                class:list={["h-10 w-1.5 shrink-0 rounded-full", item.accent]}
+              />
+              <div class="min-w-0 flex-1">
+                <p class="tabular-nums m-0 font-display text-base font-bold text-ink group-hover:text-river">
+                  {item.metric}
+                </p>
+                <p class="m-0 truncate text-xs text-ink-secondary">{item.label}</p>
+              </div>
+              <span
+                aria-hidden="true"
+                class="text-sm font-semibold text-ink-muted transition-transform group-hover:translate-x-0.5 group-hover:text-river"
+              >
+                →
+              </span>
+            </a>
+          ))
+        }
+      </div>
+    </section>
+
+    <!-- Preserved Interactive Collapsible / Expanding 5+5 Bento Grid -->
     <InteractiveBento lang={lang} flagshipDistricts={flagshipDistricts} />
 
-    <!-- Warm Interactive 64-District Map Explorer -->
+    <!-- Estuarine 64-District Interactive Map Explorer -->
     <BangladeshMap lang={lang} districts={districts} />
 
-    <!-- Tactile Culinary Tasting Rail + Interactive Split-Stage UNESCO & GI Showcase -->
+    <!-- Culinary Carousel + Preserved 3-Panel Expanding UNESCO Showcase + GI Craft Strip -->
     <SpotlightRails
       lang={lang}
       foods={allFoods}
@@ -115,24 +202,9 @@ const copy = isBangla
       districtNamesBySlug={districtNamesBySlug}
     />
 
-    <!-- Architectural Hairline Metric Ledger + Photographic Departure Banner -->
-    <section class="mx-auto flex w-full max-w-7xl flex-col gap-12 px-4 sm:px-6 lg:px-8">
-      <dl class="m-0 grid grid-cols-2 divide-y divide-border-subtle border-y border-border-subtle sm:grid-cols-4 sm:divide-x sm:divide-y-0">
-        {
-          copy.ledger.map((item) => (
-            <div class="flex flex-col gap-1 px-4 py-6 sm:px-6">
-              <dt class="order-2 text-xs font-semibold uppercase tracking-[0.12em] text-ink-muted">
-                {item.label}
-              </dt>
-              <dd class="tabular-nums order-1 m-0 font-display text-3xl font-semibold text-ink sm:text-4xl">
-                {item.value}
-              </dd>
-            </div>
-          ))
-        }
-      </dl>
-
-      <div class="relative overflow-hidden rounded-3xl bg-[#091514] px-6 py-12 text-[#FBF9F5] shadow-card-hover ring-1 ring-inset ring-white/10 sm:px-12 sm:py-16">
+    <!-- Interactive Photographic Departure Launchpad -->
+    <section class="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="relative overflow-hidden rounded-3xl border border-white/10 bg-[#081216] px-6 py-12 text-white shadow-card-hover sm:px-12 sm:py-16">
         <img
           src="/images/photos/coxs-bazar.webp"
           alt=""
@@ -145,44 +217,43 @@ const copy = isBangla
         />
         <div
           aria-hidden="true"
-          class="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#071211]/92 via-[#091615]/65 to-[#071211]/30"
+          class="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#061216]/95 via-[#07181B]/78 to-[#0B2E2B]/40"
         />
-        <div class="relative z-10 flex flex-col items-start justify-between gap-8 lg:flex-row lg:items-center">
-          <div class="flex max-w-xl flex-col gap-2.5">
-            <span class="text-xs font-semibold uppercase tracking-[0.14em] text-[#DDA14B]">
+        <div class="relative z-10 flex flex-col justify-between gap-8 lg:flex-row lg:items-end">
+          <div class="flex max-w-2xl flex-col gap-4">
+            <span class="w-fit rounded-full border border-emerald-400/35 bg-emerald-400/15 px-3 py-1 text-xs font-semibold tracking-wide text-emerald-200">
               {copy.closingEyebrow}
             </span>
-            <h2 class="m-0 font-display text-3xl font-semibold text-white sm:text-4xl">
+            <h2 class="m-0 font-display text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
               {copy.closingTitle}
             </h2>
-            <p class="m-0 text-sm leading-relaxed text-[#DFDBD2] sm:text-base">
+            <p class="m-0 text-sm leading-relaxed text-white/80 sm:text-base">
               {copy.closingLead}
             </p>
+            <div class="flex flex-wrap gap-2 pt-1">
+              {
+                tripMoods.map((mood) => (
+                  <a
+                    href={mood.href}
+                    class="inline-flex min-h-[38px] items-center rounded-full border border-white/22 bg-white/10 px-4 text-xs font-semibold text-white no-underline backdrop-blur-sm transition-colors hover:border-white/45 hover:bg-white/20"
+                  >
+                    {mood.label}
+                  </a>
+                ))
+              }
+            </div>
           </div>
 
-          <div class="flex shrink-0 flex-wrap items-center gap-3">
+          <div class="flex shrink-0 flex-wrap gap-3">
             <a
               href={localizedPath(lang, "/plan")}
-              class="group inline-flex min-h-[46px] items-center gap-2 rounded-full bg-[#FDFBF7] px-6 text-sm font-semibold text-[#11201F] no-underline shadow-sm transition-colors hover:bg-white"
+              class="btn-hero bg-white text-[#081216] shadow-lg hover:bg-emerald-50"
             >
-              <span>{copy.closingCta}</span>
-              <svg
-                aria-hidden="true"
-                viewBox="0 0 24 24"
-                fill="none"
-                class="svg-arrow-nudge h-4 w-4"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M5 12h14"></path>
-                <path d="m12 5 7 7-7 7"></path>
-              </svg>
+              {copy.closingCta} →
             </a>
             <a
               href={localizedPath(lang, "/bangladesh-essentials")}
-              class="inline-flex min-h-[46px] items-center rounded-full border border-[#DDA14B]/45 bg-[#0A1716]/55 px-6 text-sm font-semibold text-[#F6E9D2] no-underline backdrop-blur-md transition-colors hover:bg-[#DDA14B]/20"
+              class="btn-hero border border-white/30 bg-white/10 text-white backdrop-blur-md hover:border-white/50 hover:bg-white/20"
             >
               {copy.ctaEssentials}
             </a>

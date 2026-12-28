@@ -125,7 +125,7 @@ test.describe("64 Places Phase 1 MVP Release Gate", () => {
     expect(raw).toMatch(/\/sw\.js\s+Cache-Control:\s*public,\s*max-age=0,\s*must-revalidate/);
   });
 
-  test("root (/) renders the direct landing page, interactive hero/bento/UNESCO controls, and navbar EN <-> BN toggle", async ({
+  test("root (/) renders the direct landing page and navbar toggles EN <-> BN cleanly", async ({
     page,
   }) => {
     const { pageErrors, consoleErrors } = trackConsoleAndPageErrors(page);
@@ -135,31 +135,6 @@ test.describe("64 Places Phase 1 MVP Release Gate", () => {
     await expect(page.locator("html")).toHaveAttribute("lang", "en");
     await expect(page.locator('svg a[data-district-slug="sylhet"]')).toBeVisible();
 
-    // Hero 01-05 destination scrubber switches active backdrop + destination deck
-    const coxsBtn = page.locator('[data-scene-btn="coxs-bazar"]');
-    await coxsBtn.click();
-    await expect(coxsBtn).toHaveAttribute("aria-pressed", "true");
-    await expect(page.locator('[data-scene-meta="coxs-bazar"]')).toBeVisible();
-
-    // Asymmetric Bento terrain filter & Show all 10 toggle
-    await page.locator('[data-bento-filter="hills"]').click();
-    await expect(page.locator("[data-bento-grid]")).toHaveAttribute("data-filtered", "true");
-    await expect(page.locator('[data-bento-card][data-bento-cat="coast"]').first()).toBeHidden();
-    await page.locator('[data-bento-filter="all"]').click();
-    const toggleAll = page.locator("[data-bento-toggle-all]");
-    await toggleAll.click();
-    await expect(toggleAll).toHaveAttribute("aria-expanded", "true");
-
-    // Split-Stage UNESCO tab switches active stage panel
-    const secondUnescoTab = page.locator("[data-unesco-tab]").nth(1);
-    const secondSlug = await secondUnescoTab.getAttribute("data-unesco-tab");
-    await secondUnescoTab.click();
-    await expect(secondUnescoTab).toHaveAttribute("aria-selected", "true");
-    if (secondSlug) {
-      await expect(page.locator(`[data-unesco-stage="${secondSlug}"]`)).toBeVisible();
-    }
-
-    // Navbar language toggle switches EN <-> BN cleanly
     await page.locator('header a[hreflang="bn"]').first().click();
     await page.waitForURL(/\/bn\/?$/);
     await expect(page.locator("html")).toHaveAttribute("lang", "bn");

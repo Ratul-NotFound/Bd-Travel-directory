@@ -258,9 +258,9 @@ importers:
       '@astrojs/vercel':
         specifier: 9.0.5
         version: 9.0.5(astro@5.18.2(@types/node@20.19.43)(@vercel/functions@2.2.13)(jiti@1.21.7)(rollup@4.71.1)(supports-color@7.2.0)(tsx@4.23.16)(typescript@5.9.3)(yaml@2.9.1))(react@18.3.1)(rollup@4.71.1)(supports-color@7.2.0)
-      '@fontsource-variable/fraunces':
-        specifier: ^5.3.2
-        version: 5.3.2
+      '@fontsource-variable/outfit':
+        specifier: ^6.0.0
+        version: 6.0.0
       '@fontsource-variable/plus-jakarta-sans':
         specifier: ^5.3.1
         version: 5.3.1
@@ -2019,8 +2019,8 @@ packages:
   '@floating-ui/utils@0.2.13':
     resolution: {integrity: sha512-5dSoJ3TQsGLtUbvINWs/cpQv8VIzMF7s3axJYsYdhE7D8CFVwT60c3RTEuXZVCmwlIp36dqaeBQ5mvy4c0A2jg==}
 
-  '@fontsource-variable/fraunces@5.3.2':
-    resolution: {integrity: sha512-OGyiJOTaae2Wf6PO26LGuXTAgZTV11gb0vqs+F6xpmk5OkUvnCArlIT//2yV78XgYGvrgDPUJzC4Gq9jdso7DQ==}
+  '@fontsource-variable/outfit@6.0.0':
+    resolution: {integrity: sha512-hwzsy4fgMO65Rmb3brRQT2LE3EhrgPX7iK+gHWy/hoqcOCPSWXjHmKgtbR0Of690AaCdJ8p0WN6NxHqRHr1T9A==}
 
   '@fontsource-variable/plus-jakarta-sans@5.3.1':
     resolution: {integrity: sha512-gAU0yNCltN+rvUKNdc5KkVfI8fli4yNd9LFvxQd+EQ7qArbV9CmcfrrDQMZvKYQat6XDqpQSOVZr0OKOJopqEg==}
@@ -9417,7 +9417,7 @@ snapshots:
 
   '@floating-ui/utils@0.2.13': {}
 
-  '@fontsource-variable/fraunces@5.3.2': {}
+  '@fontsource-variable/outfit@6.0.0': {}
 
   '@fontsource-variable/plus-jakarta-sans@5.3.1': {}
 

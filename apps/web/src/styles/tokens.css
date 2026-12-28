@@ -1,71 +1,76 @@
 /**
- * Delta Editorial Design System Tokens — CholoBangla
- * Warm Alabaster, Deep Bengal Emerald & Burnished Brass HSL architecture.
+ * Modern Estuarine Design System Tokens — CholoBangla
+ * Monsoon Mist & Mangrove Emerald (Light) / Estuarine Night Glass (Dark).
+ * All color tokens use HSL for perceptual balance and WCAG AA+ contrast.
  */
 
 :root {
   color-scheme: light;
 
-  /* Core semantic surfaces (Warm Alabaster & Soft Porcelain) */
-  --bg-app: hsl(38 42% 97%);
-  --bg-card: hsl(36 33% 99%);
-  --bg-card-hover: hsl(36 28% 94%);
-  --bg-surface-muted: hsl(36 26% 91%);
-  --bg-glass: hsl(38 42% 97% / 0.88);
-  --bg-glass-fallback: hsl(38 42% 97%);
+  /* Core semantic surfaces (Monsoon Mist & Architectural Ivory) */
+  --bg-app: hsl(40 28% 98%);
+  --bg-card: hsl(0 0% 100%);
+  --bg-card-hover: hsl(172 18% 95%);
+  --bg-surface-muted: hsl(172 18% 94%);
+  --bg-glass: hsl(40 28% 98% / 0.86);
+  --bg-glass-fallback: hsl(40 28% 98%);
 
-  /* Interactive Atlas surface (Warm Parchment Linen in light, Deep Emerald Obsidian in dark) */
-  --bg-atlas: hsl(36 30% 92%);
-  --bg-atlas-card: hsl(36 33% 99%);
-  --border-atlas: hsl(34 18% 82%);
-  --text-atlas: hsl(192 30% 11%);
-  --text-atlas-muted: hsl(195 16% 32%);
+  /* Interactive Atlas surface */
+  --bg-atlas: hsl(174 22% 93%);
+  --bg-atlas-card: hsl(0 0% 100%);
+  --border-atlas: hsl(194 18% 83%);
+  --text-atlas: hsl(198 32% 11%);
+  --text-atlas-muted: hsl(198 16% 32%);
 
-  /* Ink & typography colors (Deep Coastal Emerald-Slate) */
-  --text-primary: hsl(192 30% 11%);
-  --text-secondary: hsl(195 16% 32%);
-  --text-muted: hsl(196 14% 37%);
+  /* Ink & typography colors (Deep Marine Charcoal) */
+  --text-primary: hsl(198 32% 11%);
+  --text-secondary: hsl(198 16% 32%);
+  --text-muted: hsl(198 12% 42%);
   --text-on-accent: hsl(0 0% 100%);
 
-  /* Signature Palette: Deep Bengal Emerald, Paddy Leaf, Terracotta & Burnished Brass */
-  --accent-river: hsl(174 78% 18%);
-  --accent-river-hover: hsl(174 82% 13%);
-  --accent-river-soft: hsl(174 42% 91%);
+  /* Mangrove Emerald primary accent */
+  --accent-river: hsl(172 76% 22%);
+  --accent-river-hover: hsl(172 80% 16%);
+  --accent-river-soft: hsl(172 48% 91%);
+  --accent-river-glow: hsl(172 80% 34% / 0.24);
 
-  --accent-paddy: hsl(148 46% 24%);
-  --accent-paddy-soft: hsl(146 36% 91%);
+  --accent-paddy: hsl(150 54% 24%);
+  --accent-paddy-soft: hsl(150 38% 91%);
 
-  --accent-terracotta: hsl(15 64% 38%);
-  --accent-terracotta-hover: hsl(15 68% 30%);
-  --accent-terracotta-soft: hsl(16 54% 92%);
+  /* Folk Clay terracotta for regional food & craft accents */
+  --accent-terracotta: hsl(14 74% 38%);
+  --accent-terracotta-hover: hsl(14 76% 31%);
+  --accent-terracotta-soft: hsl(14 64% 92%);
 
-  --accent-brass: hsl(36 80% 27%);
-  --accent-brass-fill: hsl(39 76% 52%);
-  --accent-brass-soft: hsl(40 68% 90%);
+  /* Golden Bengal Silk heritage badges */
+  --accent-brass: hsl(36 80% 30%);
+  --accent-brass-fill: hsl(38 82% 44%);
+  --accent-brass-soft: hsl(40 72% 90%);
 
   /* Borders & focus */
-  --border-subtle: hsl(36 20% 85%);
-  --border-strong: hsl(196 14% 66%);
-  --focus-ring: hsl(174 78% 24%);
+  --border-subtle: hsl(198 14% 87%);
+  --border-strong: hsl(198 16% 68%);
+  --focus-ring: hsl(172 76% 28%);
 
-  /* Elevation */
-  --shadow-card: 0 2px 14px hsl(192 30% 11% / 0.05);
-  --shadow-card-hover: 0 18px 40px hsl(192 30% 11% / 0.11);
+  /* Elevation & depth */
+  --shadow-card: 0 2px 14px hsl(198 30% 10% / 0.05), 0 1px 2px hsl(198 30% 10% / 0.04);
+  --shadow-card-hover: 0 16px 36px hsl(198 30% 10% / 0.1), 0 2px 8px hsl(198 30% 10% / 0.05);
 
-  /* Typography stacks (bundled @fontsource WOFF2 fonts) */
-  --font-display: "Fraunces Variable", "Fraunces", Georgia, serif;
+  /* Modern Geometric Display + Sans + Bangla stacks (no serif fallback) */
+  --font-display:
+    "Outfit Variable", "Outfit", "Plus Jakarta Sans Variable", system-ui, -apple-system, sans-serif;
   --font-sans:
     "Plus Jakarta Sans Variable", "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
   --font-bangla: "Hind Siliguri", "Noto Sans Bengali", "Nirmala UI", sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 
-  /* Fluid mobile-first editorial type scale */
+  /* Fluid mobile-first modular type scale */
   --text-caption: clamp(0.8125rem, 0.79rem + 0.12vw, 0.875rem);
-  --text-body: clamp(0.96875rem, 0.92rem + 0.24vw, 1.0625rem);
-  --text-h3: clamp(1.15rem, 1.04rem + 0.45vw, 1.4rem);
-  --text-h2: clamp(1.55rem, 1.25rem + 1.05vw, 2.25rem);
-  --text-h1: clamp(2rem, 1.5rem + 1.9vw, 3rem);
-  --text-display: clamp(2.35rem, 1.75rem + 2.8vw, 4.15rem);
+  --text-body: clamp(0.96875rem, 0.92rem + 0.22vw, 1.0625rem);
+  --text-h3: clamp(1.15rem, 1.05rem + 0.45vw, 1.45rem);
+  --text-h2: clamp(1.65rem, 1.35rem + 1.2vw, 2.35rem);
+  --text-h1: clamp(2rem, 1.55rem + 1.9vw, 2.95rem);
+  --text-display: clamp(2.35rem, 1.7rem + 2.7vw, 4.1rem);
 
   /* 8-point spacing scale */
   --space-1: 0.25rem;
@@ -78,65 +83,66 @@
   --space-16: 4rem;
 
   /* Radii */
-  --radius-sm: 0.375rem;
-  --radius-md: 0.75rem;
-  --radius-lg: 1rem;
+  --radius-sm: 0.5rem;
+  --radius-md: 0.875rem;
+  --radius-lg: 1.25rem;
   --radius-full: 9999px;
 
-  /* Compositor-safe motion tokens */
+  /* Compositor-safe spring motion tokens */
   --ease-editorial: cubic-bezier(0.16, 1, 0.3, 1);
   --ease-snappy: cubic-bezier(0.2, 0.8, 0.2, 1);
   --duration-fast: 150ms;
-  --duration-normal: 260ms;
+  --duration-normal: 250ms;
   --duration-slow: 420ms;
 }
 
 [data-theme="dark"] {
   color-scheme: dark;
 
-  /* Core semantic surfaces (Deep Emerald Obsidian) */
-  --bg-app: hsl(192 28% 7%);
-  --bg-card: hsl(192 24% 11%);
-  --bg-card-hover: hsl(192 22% 15%);
-  --bg-surface-muted: hsl(192 22% 13%);
-  --bg-glass: hsl(192 28% 8% / 0.88);
-  --bg-glass-fallback: hsl(192 28% 8%);
+  /* Core semantic surfaces (Estuarine Night Glass) */
+  --bg-app: hsl(198 30% 7%);
+  --bg-card: hsl(198 25% 11%);
+  --bg-card-hover: hsl(198 22% 15%);
+  --bg-surface-muted: hsl(198 22% 14%);
+  --bg-glass: hsl(198 30% 8% / 0.84);
+  --bg-glass-fallback: hsl(198 30% 8%);
 
   /* Interactive Atlas surface */
-  --bg-atlas: hsl(192 26% 9%);
-  --bg-atlas-card: hsl(192 24% 12%);
-  --border-atlas: hsl(192 16% 21%);
-  --text-atlas: hsl(38 28% 94%);
-  --text-atlas-muted: hsl(194 14% 70%);
+  --bg-atlas: hsl(198 28% 9%);
+  --bg-atlas-card: hsl(198 24% 12%);
+  --border-atlas: hsl(198 18% 21%);
+  --text-atlas: hsl(42 25% 96%);
+  --text-atlas-muted: hsl(198 14% 72%);
 
   /* Ink & typography colors */
-  --text-primary: hsl(38 28% 94%);
-  --text-secondary: hsl(194 14% 72%);
-  --text-muted: hsl(194 12% 60%);
-  --text-on-accent: hsl(192 30% 7%);
+  --text-primary: hsl(42 25% 96%);
+  --text-secondary: hsl(198 14% 72%);
+  --text-muted: hsl(198 12% 60%);
+  --text-on-accent: hsl(198 30% 7%);
 
-  /* Signature accents tuned for obsidian slate contrast */
-  --accent-river: hsl(172 58% 52%);
-  --accent-river-hover: hsl(172 64% 60%);
-  --accent-river-soft: hsl(174 34% 16%);
+  /* Luminous Mangrove Jade accents for dark glass */
+  --accent-river: hsl(170 68% 48%);
+  --accent-river-hover: hsl(170 74% 58%);
+  --accent-river-soft: hsl(174 38% 16%);
+  --accent-river-glow: hsl(170 72% 52% / 0.24);
 
-  --accent-paddy: hsl(146 48% 56%);
-  --accent-paddy-soft: hsl(144 30% 16%);
+  --accent-paddy: hsl(150 52% 54%);
+  --accent-paddy-soft: hsl(150 32% 16%);
 
-  --accent-terracotta: hsl(16 78% 66%);
-  --accent-terracotta-hover: hsl(16 82% 72%);
-  --accent-terracotta-soft: hsl(16 36% 18%);
+  --accent-terracotta: hsl(16 82% 66%);
+  --accent-terracotta-hover: hsl(16 86% 72%);
+  --accent-terracotta-soft: hsl(16 38% 18%);
 
-  --accent-brass: hsl(40 82% 64%);
-  --accent-brass-fill: hsl(40 80% 58%);
-  --accent-brass-soft: hsl(38 38% 18%);
+  --accent-brass: hsl(42 86% 62%);
+  --accent-brass-fill: hsl(42 82% 56%);
+  --accent-brass-soft: hsl(40 38% 18%);
 
   /* Borders & focus */
-  --border-subtle: hsl(192 16% 19%);
-  --border-strong: hsl(192 14% 33%);
-  --focus-ring: hsl(172 58% 56%);
+  --border-subtle: hsl(198 18% 20%);
+  --border-strong: hsl(198 16% 34%);
+  --focus-ring: hsl(170 68% 54%);
 
-  /* Elevation */
-  --shadow-card: 0 2px 18px hsl(192 40% 2% / 0.45);
-  --shadow-card-hover: 0 18px 40px hsl(192 40% 2% / 0.65);
+  /* Elevation & depth */
+  --shadow-card: 0 4px 20px hsl(198 40% 2% / 0.5), inset 0 1px 0 hsl(0 0% 100% / 0.04);
+  --shadow-card-hover: 0 18px 40px hsl(198 40% 2% / 0.65), inset 0 1px 0 hsl(0 0% 100% / 0.07);
 }
