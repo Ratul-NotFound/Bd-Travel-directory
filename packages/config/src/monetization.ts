@@ -1,6 +1,6 @@
 /**
  * Monetization constants, 64-district pricing tiers, slot capacities,
- * and safe default public configuration for 64 Places.
+ * and safe default public configuration for CholoBangla.
  */
 
 export const OFFICIAL_DISTRICT_SLUGS = [

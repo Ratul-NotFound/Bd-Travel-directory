@@ -1,9 +1,18 @@
 import { describe, expect, it } from "vitest";
-import { BANGLADESH_BOUNDS, BRAND_NAME, DEFAULT_LOCALE, SUPPORTED_LOCALES } from "./index.js";
+import {
+  BANGLADESH_BOUNDS,
+  BRAND_NAME,
+  BRAND_NAME_BN,
+  DEFAULT_LOCALE,
+  SITE_ORIGIN,
+  SUPPORTED_LOCALES,
+} from "./index.js";
 
 describe("@64places/config constants", () => {
   it("exports brand name and supported locales", () => {
-    expect(BRAND_NAME).toBe("64 Places");
+    expect(BRAND_NAME).toBe("CholoBangla");
+    expect(BRAND_NAME_BN).toBe("চলোবাংলা");
+    expect(SITE_ORIGIN).toBe("https://cholobangla.com");
     expect(SUPPORTED_LOCALES).toEqual(["en", "bn"]);
     expect(DEFAULT_LOCALE).toBe("en");
   });

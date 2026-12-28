@@ -9,14 +9,14 @@ import { defineConfig } from "astro/config";
 const useVercelAdapter = process.env.VERCEL === "1" || process.env.ASTRO_ADAPTER === "vercel";
 
 export default defineConfig({
-  site: "https://64places.bd",
+  site: "https://cholobangla.com",
   output: "static",
   adapter: useVercelAdapter ? vercel() : node({ mode: "standalone" }),
   security: {
     checkOrigin: false,
     allowedDomains: [
-      { hostname: "64places.bd", protocol: "https" },
-      { hostname: "**.64places.bd", protocol: "https" },
+      { hostname: "cholobangla.com", protocol: "https" },
+      { hostname: "**.cholobangla.com", protocol: "https" },
       { hostname: "**.vercel.app", protocol: "https" },
       ...(useVercelAdapter
         ? []

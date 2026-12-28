@@ -110,7 +110,7 @@ test.describe("Phase 3 Monetization, Admin & Deployment Release Gate", () => {
     expect(robotsRes.status()).toBe(200);
     const robotsTxt = await robotsRes.text();
     expect(robotsTxt).toContain("Disallow: /admin");
-    expect(robotsTxt).toContain("Sitemap: https://64places.bd/sitemap-index.xml");
+    expect(robotsTxt).toContain("Sitemap: https://cholobangla.com/sitemap-index.xml");
 
     const envExample = fs.readFileSync(envExamplePath, "utf8");
     for (const key of [
@@ -212,7 +212,7 @@ test.describe("Phase 3 Monetization, Admin & Deployment Release Gate", () => {
       const { pageErrors, consoleErrors } = trackConsoleAndPageErrors(page);
 
       await page.goto("/admin/login", { waitUntil: "networkidle" });
-      await page.fill("#admin-email", "e2e-admin@64places.bd");
+      await page.fill("#admin-email", "e2e-admin@cholobangla.com");
       await page.fill("#admin-password", "E2E-Test-Password-2026!");
 
       await Promise.all([page.waitForURL(/\/admin\/?$/), page.click("#login-submit")]);

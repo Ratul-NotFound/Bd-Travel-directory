@@ -50,7 +50,7 @@ export interface CronAiRefreshDeps extends ExecuteAiRefreshOptions {
 
 function buildGeminiOverridePrompt(ticket: AutonomousProposalRow): string {
   return [
-    "You are an editorial assistant for 64 Places (Bangladesh 64-district travel guide).",
+    "You are an editorial assistant for CholoBangla (Bangladesh 64-district travel guide).",
     "Convert the following open field ticket into a JSON object matching this exact schema:",
     JSON.stringify({
       districtSlug: ticket.districtSlug ?? "dhaka",

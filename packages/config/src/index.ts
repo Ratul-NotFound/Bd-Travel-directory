@@ -1,7 +1,11 @@
 /**
- * Shared site-wide constants for 64 Places.
+ * Shared site-wide constants for CholoBangla.
  */
-export const BRAND_NAME = "64 Places" as const;
+export const BRAND_NAME = "CholoBangla" as const;
+
+export const BRAND_NAME_BN = "চলোবাংলা" as const;
+
+export const SITE_ORIGIN = "https://cholobangla.com" as const;
 
 export const SUPPORTED_LOCALES = ["en", "bn"] as const;
 

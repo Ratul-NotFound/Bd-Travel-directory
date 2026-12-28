@@ -18,7 +18,7 @@ import {
 } from "@64places/db";
 import { normalizeTrxId } from "@64places/schema";
 
-export const E2E_ADMIN_EMAIL = "e2e-admin@64places.bd";
+export const E2E_ADMIN_EMAIL = "e2e-admin@cholobangla.com";
 export const E2E_ADMIN_PASSWORD = "E2E-Test-Password-2026!";
 
 type StoreTableName =

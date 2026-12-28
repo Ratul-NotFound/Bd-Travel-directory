@@ -1,9 +1,10 @@
 import { createHash, timingSafeEqual } from "node:crypto";
 import process from "node:process";
+import { BRAND_NAME, SITE_ORIGIN } from "@64places/config";
 import type { LifecycleNotificationEvent, LifecycleNotifier } from "@64places/db";
 
-const DEFAULT_SITE_ORIGIN = "https://64places.bd";
-const DEFAULT_RESEND_FROM = "64 Places <noreply@64places.bd>";
+const DEFAULT_SITE_ORIGIN = SITE_ORIGIN;
+const DEFAULT_RESEND_FROM = `${BRAND_NAME} <noreply@cholobangla.com>`;
 const NOTIFIER_TIMEOUT_MS = 4_000;
 const RESEND_EMAILS_ENDPOINT = "https://api.resend.com/emails";
 
@@ -113,7 +114,7 @@ function buildRenewalEmailHtml(
 ): string {
   return [
     `<p>Hello ${escapeHtml(event.partnerNameEn)},</p>`,
-    `<p>Your 64 Places featured campaign (<strong>${escapeHtml(event.trackingCode)}</strong>) for <strong>${escapeHtml(event.districtSlug)}</strong> (${escapeHtml(event.slot)}) is expiring within <strong>${windowLabel}</strong> on ${escapeHtml(event.endsAt.toISOString())}.</p>`,
+    `<p>Your ${escapeHtml(BRAND_NAME)} featured campaign (<strong>${escapeHtml(event.trackingCode)}</strong>) for <strong>${escapeHtml(event.districtSlug)}</strong> (${escapeHtml(event.slot)}) is expiring within <strong>${windowLabel}</strong> on ${escapeHtml(event.endsAt.toISOString())}.</p>`,
     `<p><a href="${escapeHtml(renewalUrl)}">Renew your placement here</a></p>`,
   ].join("");
 }
@@ -175,8 +176,8 @@ export function createRenewalNotifier(config: CreateRenewalNotifierConfig = {}):
         {
           from: fromEmail,
           to: [recipientEmail],
-          subject: `[64 Places] Featured campaign ${event.trackingCode} expires in ${windowLabel}`,
-          text: `Your 64 Places featured campaign (${event.trackingCode}) for ${event.districtSlug} (${event.slot}) expires on ${event.endsAt.toISOString()}. Renew here: ${renewalUrl}`,
+          subject: `[${BRAND_NAME}] Featured campaign ${event.trackingCode} expires in ${windowLabel}`,
+          text: `Your ${BRAND_NAME} featured campaign (${event.trackingCode}) for ${event.districtSlug} (${event.slot}) expires on ${event.endsAt.toISOString()}. Renew here: ${renewalUrl}`,
           html: buildRenewalEmailHtml(event, renewalUrl, windowLabel),
         },
         {

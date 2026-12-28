@@ -150,7 +150,7 @@ export async function initiateSslcommerzSession(
     product_category: params.productCategory ?? "Travel Promotion",
     product_profile: "non-physical-goods",
     cus_name: params.customerName,
-    cus_email: params.customerEmail?.trim() || "merchant@64places.bd",
+    cus_email: params.customerEmail?.trim() || "merchant@cholobangla.com",
     cus_add1: params.customerAddress?.trim() || "Bangladesh",
     cus_city: params.customerCity?.trim() || "Dhaka",
     cus_country: "Bangladesh",

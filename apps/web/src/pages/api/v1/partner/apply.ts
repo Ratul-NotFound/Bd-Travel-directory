@@ -278,7 +278,7 @@ export async function handlePartnerApplyPost(
       {
         tranId: result.trackingCode,
         amountBdt: result.amountBdt,
-        productName: `64 Places ${input.slot} (${input.durationDays}d) - ${input.districtSlug}`,
+        productName: `CholoBangla ${input.slot} (${input.durationDays}d) - ${input.districtSlug}`,
         customerName: input.ownerName,
         customerEmail: input.ownerEmail,
         customerPhone: input.ownerPhone,

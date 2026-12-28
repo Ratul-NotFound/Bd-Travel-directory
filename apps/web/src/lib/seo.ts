@@ -64,7 +64,7 @@ export interface DistrictJsonLdGraph {
   "@graph": [TouristDestinationJsonLd, BreadcrumbListJsonLd];
 }
 
-const DEFAULT_ORIGIN = "https://64places.bd";
+const DEFAULT_ORIGIN = "https://cholobangla.com";
 
 function resolveOrigin(canonicalUrl: string): string {
   try {

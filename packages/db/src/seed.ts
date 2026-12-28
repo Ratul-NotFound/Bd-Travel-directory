@@ -83,7 +83,7 @@ export async function seedDatabase(
   const password = options.adminPassword;
   if (options.seedAdmin === true && email && password) {
     const passwordHash = hashPassword(password);
-    const name = options.adminName?.trim() || "64 Places Owner";
+    const name = options.adminName?.trim() || "CholoBangla Owner";
     await db
       .insert(adminUsers)
       .values({

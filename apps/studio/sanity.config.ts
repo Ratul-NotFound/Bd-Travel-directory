@@ -10,8 +10,8 @@ const projectId =
 const dataset = env.SANITY_STUDIO_DATASET?.trim() || env.SANITY_DATASET?.trim() || "production";
 
 export default defineConfig({
-  name: "64-places-studio",
-  title: "64 Places Editorial Studio",
+  name: "cholobangla-studio",
+  title: "CholoBangla Editorial Studio",
   projectId,
   dataset,
   plugins: [structureTool()],

@@ -1,7 +1,8 @@
 import { Buffer } from "node:buffer";
 import process from "node:process";
+import { SITE_ORIGIN } from "@64places/config";
 
-const DEFAULT_FALLBACK_SITE_ORIGIN = "https://64places.bd";
+const DEFAULT_FALLBACK_SITE_ORIGIN = SITE_ORIGIN;
 
 export const TRACKING_CODE_RE = /^64P-\d{4}-[A-Z0-9]{4,}$/;
 
