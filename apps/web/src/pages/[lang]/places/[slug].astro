@@ -119,6 +119,8 @@ const copy = isBangla
   alternatePaths={{ en: `/en/places/${place.slug}`, bn: `/bn/places/${place.slug}` }}
   canonicalPath={canonicalPath}
   ogImage={primaryMedia?.url ?? district.heroMedia?.url}
+  geoPosition={place.coordinates}
+  geoPlaceName={`${placeName}, ${districtName}, Bangladesh`}
 >
   <JsonLd data={placeJsonLd} />
   <article

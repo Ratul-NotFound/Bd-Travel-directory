@@ -147,8 +147,8 @@ const copy = isBangla
   title={copy.title}
   description={copy.description}
   lang={lang}
-  alternatePaths={{ en: "/en/", bn: "/bn/" }}
-  canonicalPath={canonicalPath ?? `/${lang}/`}
+  alternatePaths={{ en: "/", bn: "/bn/" }}
+  canonicalPath={canonicalPath ?? (lang === "en" ? "/" : "/bn/")}
   overlayHeader={true}
 >
   <JsonLd data={homeJsonLd} />

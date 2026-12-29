@@ -1,0 +1,25 @@
+# CholoBangla — Bilingual Bangladesh Travel & Heritage Guide (All 64 Districts)
+
+> Official travel directory covering all 64 districts of Bangladesh in English and Bangla (`বাংলা`), featuring verified Dhaka bus, train, flight, and launch routes with BDT fares, curated attractions, regional dishes, hotels/resorts, UNESCO World Heritage sites, and DPDT Geographical Indication (GI) crafts.
+
+## Canonical Home & Pillar Hubs
+- [CholoBangla Home (English)](https://cholobangla.vercel.app/)
+- [CholoBangla Home (Bangla)](https://cholobangla.vercel.app/bn/)
+- [Best Places to Visit in Bangladesh](https://cholobangla.vercel.app/en/best-places-in-bangladesh/)
+- [All 64 Districts Directory](https://cholobangla.vercel.app/en/districts/)
+- [UNESCO World Heritage & Cultural Sites](https://cholobangla.vercel.app/en/heritage/)
+- [Iconic Regional Foods of Bangladesh](https://cholobangla.vercel.app/en/food/)
+- [DPDT GI Products & Crafts](https://cholobangla.vercel.app/en/gi-products/)
+- [Trip Cost & Route Planner](https://cholobangla.vercel.app/en/plan/)
+
+## Flagship Destinations & Dhaka Routes
+- [Cox's Bazar Travel Guide](https://cholobangla.vercel.app/en/districts/coxs-bazar/) | [Dhaka to Cox's Bazar Distance & Fares](https://cholobangla.vercel.app/en/routes/dhaka-to-coxs-bazar/) | [Where to Stay in Cox's Bazar](https://cholobangla.vercel.app/en/stays/coxs-bazar/)
+- [Sylhet Travel Guide](https://cholobangla.vercel.app/en/districts/sylhet/) | [Dhaka to Sylhet Distance & Fares](https://cholobangla.vercel.app/en/routes/dhaka-to-sylhet/) | [What to Eat in Sylhet](https://cholobangla.vercel.app/en/food/in-sylhet/)
+- [Bandarban Travel Guide](https://cholobangla.vercel.app/en/districts/bandarban/) | [Dhaka to Bandarban Distance & Fares](https://cholobangla.vercel.app/en/routes/dhaka-to-bandarban/)
+- [Rangamati Travel Guide](https://cholobangla.vercel.app/en/districts/rangamati/) | [Dhaka to Rangamati Distance & Fares](https://cholobangla.vercel.app/en/routes/dhaka-to-rangamati/)
+- [Dhaka Travel Guide](https://cholobangla.vercel.app/en/districts/dhaka/) | [Where to Stay in Dhaka](https://cholobangla.vercel.app/en/stays/dhaka/)
+- [Khulna & Sundarbans Travel Guide](https://cholobangla.vercel.app/en/districts/khulna/) | [Dhaka to Khulna Distance & Fares](https://cholobangla.vercel.app/en/routes/dhaka-to-khulna/)
+- [Bagerhat Sixty Dome Mosque Guide](https://cholobangla.vercel.app/en/districts/bagerhat/)
+- [Naogaon Paharpur Somapura Mahavihara Guide](https://cholobangla.vercel.app/en/districts/naogaon/)
+- [Bogura Mahasthangarh Guide](https://cholobangla.vercel.app/en/districts/bogura/)
+- [Patuakhali & Kuakata Guide](https://cholobangla.vercel.app/en/districts/patuakhali/)

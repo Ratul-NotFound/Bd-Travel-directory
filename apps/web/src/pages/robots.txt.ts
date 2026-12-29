@@ -14,6 +14,7 @@ export const GET: APIRoute = ({ site }) => {
     "Disallow: /bn/partner/status",
     "",
     `Sitemap: ${origin}/sitemap-index.xml`,
+    `Sitemap: ${origin}/sitemap-images.xml`,
     "",
   ].join("\n");
 

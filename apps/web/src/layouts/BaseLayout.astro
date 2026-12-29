@@ -23,6 +23,8 @@ export interface Props {
   ogImageHeight?: number;
   ogImageAlt?: string;
   ogType?: "website" | "article";
+  geoPosition?: { lat: number; lng: number };
+  geoPlaceName?: string;
   overlayHeader?: boolean;
 }
 
@@ -39,6 +41,8 @@ const {
   ogImageHeight = 630,
   ogImageAlt,
   ogType = "website",
+  geoPosition,
+  geoPlaceName,
   overlayHeader = false,
 } = Astro.props;
 
@@ -83,6 +87,19 @@ const skipLabel = isBangla ? "মূল অংশে যান" : "Skip to main 
     <meta name="description" content={resolvedDescription} />
     <meta name="color-scheme" content="light dark" />
     <meta name="theme-color" content="#0f766e" />
+    <meta name="application-name" content={BRAND_NAME} />
+    <meta name="apple-mobile-web-app-title" content={BRAND_NAME} />
+    <meta name="author" content={BRAND_NAME} />
+    <meta name="geo.region" content="BD" />
+    <meta name="geo.placename" content={geoPlaceName ?? "Bangladesh"} />
+    {
+      geoPosition && (
+        <>
+          <meta name="geo.position" content={`${geoPosition.lat};${geoPosition.lng}`} />
+          <meta name="ICBM" content={`${geoPosition.lat}, ${geoPosition.lng}`} />
+        </>
+      )
+    }
     <link rel="manifest" href="/manifest.webmanifest" />
     <link rel="icon" type="image/svg+xml" href="/icons/icon-192.svg" />
     <link rel="icon" type="image/png" sizes="48x48" href="/icons/icon-48.png" />
@@ -90,7 +107,10 @@ const skipLabel = isBangla ? "মূল অংশে যান" : "Skip to main 
     <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png" />
     {gscVerification && <meta name="google-site-verification" content={gscVerification} />}
     {bingVerification && <meta name="msvalidate.01" content={bingVerification} />}
-    {(robots || noindex) && <meta name="robots" content={robots ?? "noindex, follow"} />}
+    <meta
+      name="robots"
+      content={robots ?? (noindex ? "noindex, follow" : "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1")}
+    />
     <link rel="canonical" href={canonicalUrl} />
     <meta property="og:type" content={ogType} />
     <meta property="og:site_name" content={BRAND_NAME} />

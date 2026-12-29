@@ -68,6 +68,10 @@ export interface TouristDestinationJsonLd {
   geo?: GeoCoordinatesJsonLd;
   image?: string;
   includesAttraction?: TouristAttractionJsonLd[];
+  speakable?: {
+    "@type": "SpeakableSpecification";
+    cssSelector: string[];
+  };
 }
 
 export interface BreadcrumbListItemJsonLd {
@@ -197,7 +201,7 @@ export function clampSeoDescription(
 export function buildHomeJsonLd(lang: SupportedLocale, origin = DEFAULT_ORIGIN) {
   const isBangla = lang === "bn";
   const resolvedOrigin = resolveOrigin(origin);
-  const homeUrl = `${resolvedOrigin}/${lang}/`;
+  const homeUrl = lang === "en" ? `${resolvedOrigin}/` : `${resolvedOrigin}/${lang}/`;
   const envSameAs =
     typeof import.meta !== "undefined" && import.meta.env?.PUBLIC_SOCIAL_SAME_AS
       ? String(import.meta.env.PUBLIC_SOCIAL_SAME_AS)
@@ -268,6 +272,10 @@ export function buildWebPageJsonLd(options: {
         inLanguage: options.lang,
         isPartOf: { "@id": `${origin}/#website` },
         about: { "@id": `${origin}/#organization` },
+        speakable: {
+          "@type": "SpeakableSpecification",
+          cssSelector: ["h1", "[data-speakable-summary]"],
+        },
       },
       buildBreadcrumbJsonLd(options.canonicalUrl, options.breadcrumbs),
     ],
@@ -414,6 +422,10 @@ export function buildDistrictJsonLd(
     containedInPlace: {
       "@type": "AdministrativeArea",
       name: isBangla ? `${divisionName} বিভাগ, বাংলাদেশ` : `${divisionName} Division, Bangladesh`,
+    },
+    speakable: {
+      "@type": "SpeakableSpecification",
+      cssSelector: ["h1", "[data-speakable-summary]"],
     },
   };
 

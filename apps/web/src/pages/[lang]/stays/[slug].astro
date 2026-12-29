@@ -85,6 +85,8 @@ const description = clampSeoDescription(
   alternatePaths={{ en: `/en/stays/${district.slug}/`, bn: `/bn/stays/${district.slug}/` }}
   canonicalPath={canonicalPath}
   ogImage={district.heroMedia?.url}
+  geoPosition={district.coordinates}
+  geoPlaceName={`${districtName}, Bangladesh`}
 >
   <JsonLd data={jsonLd} />
 

@@ -1,0 +1,199 @@
+---
+import { SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
+import type { DistrictBundle } from "@64places/schema";
+import FaqSection from "../../components/seo/FaqSection.astro";
+import JsonLd from "../../components/seo/JsonLd.astro";
+import Badge from "../../components/ui/Badge.astro";
+import Breadcrumb from "../../components/ui/Breadcrumb.astro";
+import Button from "../../components/ui/Button.astro";
+import { DIVISION_META } from "../../data/bangladesh-map-paths.js";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { getContentSource } from "../../lib/content/index.js";
+import { isSupportedLocale, localizedPath, pickText, toBanglaDigits } from "../../lib/i18n.js";
+import { TRANSPORT_MODE_LABELS } from "../../lib/labels.js";
+import { formatDurationRange, formatFareRange, sortDistrictRoutes } from "../../lib/routes.js";
+import { buildHubCollectionJsonLd, type FaqItem } from "../../lib/seo.js";
+
+export function getStaticPaths() {
+  return SUPPORTED_LOCALES.map((lang) => ({ params: { lang } }));
+}
+
+const langParam = Astro.params.lang ?? "en";
+const lang: SupportedLocale = isSupportedLocale(langParam) ? langParam : "en";
+const isBangla = lang === "bn";
+
+const source = getContentSource();
+const districts = await source.listDistricts();
+const bundles = (await Promise.all(districts.map((d) => source.getDistrictBundle(d.slug))))
+  .filter((b): b is DistrictBundle => Boolean(b))
+  .sort((a, b) => a.district.distanceFromDhakaKm - b.district.distanceFromDhakaKm);
+
+const rows = bundles.map((bundle) => {
+  const routes = sortDistrictRoutes(bundle.routes);
+  const easiest = routes[0];
+  const minFare = routes.length > 0 ? Math.min(...routes.map((r) => r.totalFareBdt.min)) : 0;
+  const maxFare = routes.length > 0 ? Math.max(...routes.map((r) => r.totalFareBdt.max)) : 0;
+  return {
+    district: bundle.district,
+    easiest,
+    fareText: routes.length > 0 ? formatFareRange({ min: minFare, max: maxFare }, lang) : "—",
+    modes: Array.from(new Set(routes.map((r) => pickText(TRANSPORT_MODE_LABELS[r.summaryMode], lang)))),
+  };
+});
+
+const faqs: FaqItem[] = isBangla
+  ? [
+      {
+        question: "ঢাকা থেকে সব ৬৪ জেলার দূরত্ব ও ভাড়া কীভাবে দেখবেন?",
+        answer:
+          "এই তালিকায় ঢাকা থেকে বাংলাদেশের সব ৬৪ জেলার দূরত্ব (কিমি), বাস/ট্রেন/বিমান/লঞ্চের রুট, সময় এবং সম্ভাব্য ভাড়া সাজানো রয়েছে।",
+      },
+      {
+        question: "ঢাকা থেকে সবচেয়ে দূরে ও সবচেয়ে কাছে কোন জেলা?",
+        answer:
+          "ঢাকার সবচেয়ে কাছের জেলাগুলোর মধ্যে রয়েছে নারায়ণগঞ্জ, গাজীপুর ও মুন্সীগঞ্জ (২০–৪০ কিমি), আর সবচেয়ে দূরবর্তী জেলার মধ্যে পঞ্চগড়, কক্সবাজার ও বান্দরবান (৩২০–৪৪০ কিমি)।",
+      },
+    ]
+  : [
+      {
+        question: "What is the distance and fare from Dhaka to all 64 districts?",
+        answer:
+          "This reference table compares distance from Dhaka (km), available bus, train, flight, and launch modes, typical travel time, and BDT fare ranges for every district in Bangladesh.",
+      },
+      {
+        question: "Which districts are closest and farthest from Dhaka?",
+        answer:
+          "Nearby districts like Narayanganj, Gazipur, and Munshiganj sit 20–40 km from Dhaka, while border and coastal hubs like Panchagarh, Cox's Bazar, and Teknaf/Bandarban range 320–440 km.",
+      },
+    ];
+
+const title = isBangla
+  ? "ঢাকা থেকে ৬৪ জেলার দূরত্ব, রুট ও ভাড়ার তালিকা"
+  : "Dhaka to All 64 Districts: Distance, Routes & Fare";
+const description = isBangla
+  ? "ঢাকা থেকে বাংলাদেশের সব ৬৪ জেলার দূরত্ব (কিমি), বাস, ট্রেন, বিমান ও লঞ্চ ভাড়া এবং সময় এক তালিকায় দেখুন।"
+  : "Compare distance from Dhaka (km), travel time, and bus, train, flight & launch fares (BDT) for all 64 districts of Bangladesh.";
+
+const canonicalPath = `/${lang}/dhaka-to-all-districts/`;
+const siteBase = Astro.site ?? Astro.url;
+const canonicalUrl = new URL(canonicalPath, siteBase).href;
+const jsonLd = buildHubCollectionJsonLd({
+  canonicalUrl,
+  name: title,
+  description,
+  lang,
+  items: rows.map((r) => ({
+    name: `${pickText(r.district.name, lang)} (${r.district.distanceFromDhakaKm} km)`,
+    url: new URL(`/${lang}/routes/dhaka-to-${r.district.slug}/`, siteBase).href,
+  })),
+  breadcrumbs: [
+    { name: isBangla ? "হোম" : "Home", url: new URL(`/${lang}/`, siteBase).href },
+    { name: title, url: canonicalUrl },
+  ],
+  faqs,
+});
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  lang={lang}
+  alternatePaths={{ en: "/en/dhaka-to-all-districts/", bn: "/bn/dhaka-to-all-districts/" }}
+  canonicalPath={canonicalPath}
+>
+  <JsonLd data={jsonLd} />
+
+  <article class="flex flex-col gap-10 pb-16">
+    <header class="hub-hero border-b border-border-subtle">
+      <div class="mx-auto flex max-w-6xl flex-col gap-5 px-4 py-8 sm:px-6 sm:py-12">
+        <Breadcrumb
+          lang={lang}
+          items={[
+            { label: isBangla ? "হোম" : "Home", href: localizedPath(lang, "/") },
+            { label: isBangla ? "ঢাকা → ৬৪ জেলা" : "Dhaka to 64 Districts" },
+          ]}
+        />
+        <Badge variant="river" class="w-fit">
+          {isBangla ? "সম্পূর্ণ দূরত্ব ও ভাড়ার সূচি" : "Master Distance & Fare Index"}
+        </Badge>
+        <h1 class="type-display m-0 font-bold text-ink">{title}</h1>
+        <p data-speakable-summary class="m-0 max-w-3xl text-base leading-relaxed text-ink-secondary sm:text-lg">
+          {description}
+        </p>
+        <div class="flex flex-wrap gap-2 pt-1">
+          <Button href={localizedPath(lang, "/best-places-in-bangladesh")} variant="primary">
+            {isBangla ? "সেরা দর্শনীয় স্থান" : "Best Places in BD"}
+          </Button>
+          <Button href={localizedPath(lang, "/plan")} variant="secondary">
+            {isBangla ? "ট্রিপ কস্ট ক্যালকুলেটর" : "Trip Cost Planner"}
+          </Button>
+        </div>
+      </div>
+    </header>
+
+    <div class="mx-auto w-full max-w-6xl px-4 sm:px-6">
+      <div class="overflow-x-auto rounded-2xl border border-border-subtle bg-card shadow-card">
+        <table class="w-full border-collapse text-left text-sm">
+          <thead class="border-b border-border-subtle bg-surface-muted text-xs uppercase tracking-wide text-ink-muted">
+            <tr>
+              <th class="px-4 py-3 font-bold">{isBangla ? "জেলা" : "District"}</th>
+              <th class="px-4 py-3 font-bold">{isBangla ? "বিভাগ" : "Division"}</th>
+              <th class="px-4 py-3 font-bold">{isBangla ? "দূরত্ব" : "Distance"}</th>
+              <th class="px-4 py-3 font-bold">{isBangla ? "মাধ্যম" : "Modes"}</th>
+              <th class="px-4 py-3 font-bold">{isBangla ? "সময়" : "Time"}</th>
+              <th class="px-4 py-3 font-bold">{isBangla ? "ভাড়া (৳)" : "Fare (BDT)"}</th>
+              <th class="px-4 py-3 font-bold">{isBangla ? "রুট গাইড" : "Route"}</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-border-subtle">
+            {
+              rows.map((r) => {
+                const name = pickText(r.district.name, lang);
+                const km = isBangla
+                  ? `${toBanglaDigits(r.district.distanceFromDhakaKm)} কিমি`
+                  : `${r.district.distanceFromDhakaKm} km`;
+                return (
+                  <tr class="hover:bg-card-hover">
+                    <td class="px-4 py-3 font-bold text-ink">
+                      <a
+                        href={localizedPath(lang, `/districts/${r.district.slug}`)}
+                        class="text-ink no-underline hover:text-river hover:underline"
+                      >
+                        {name}
+                      </a>
+                    </td>
+                    <td class="px-4 py-3 text-ink-secondary">
+                      {pickText(DIVISION_META[r.district.division].name, lang)}
+                    </td>
+                    <td class="tabular-nums px-4 py-3 font-semibold text-ink">{km}</td>
+                    <td class="px-4 py-3 text-xs text-ink-secondary">{r.modes.join(", ") || "—"}</td>
+                    <td class="px-4 py-3 text-ink-secondary">
+                      {r.easiest ? formatDurationRange(r.easiest.totalDurationMin, lang) : "—"}
+                    </td>
+                    <td class="tabular-nums px-4 py-3 font-semibold text-river">{r.fareText}</td>
+                    <td class="px-4 py-3">
+                      <a
+                        href={localizedPath(lang, `/routes/dhaka-to-${r.district.slug}`)}
+                        class="text-xs font-bold text-river no-underline hover:underline"
+                      >
+                        {isBangla ? "বিস্তারিত →" : "Fares →"}
+                      </a>
+                    </td>
+                  </tr>
+                );
+              })
+            }
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <FaqSection faqs={faqs} lang={lang} />
+  </article>
+</BaseLayout>
+
+<style>
+  .hub-hero {
+    background-color: color-mix(in srgb, var(--bg-card) 68%, var(--bg-app));
+  }
+</style>

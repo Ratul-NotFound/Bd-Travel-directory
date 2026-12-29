@@ -69,6 +69,8 @@ const description = clampSeoDescription(
   }}
   canonicalPath={canonicalPath}
   ogImage={foods[0]?.media.url ?? district.heroMedia?.url}
+  geoPosition={district.coordinates}
+  geoPlaceName={`${districtName}, Bangladesh`}
 >
   <JsonLd data={jsonLd} />
 
