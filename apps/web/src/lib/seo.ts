@@ -1130,6 +1130,143 @@ export function buildWebApplicationJsonLd(options: {
   };
 }
 
+export function estimateTourBudgetRange(
+  bundle: DistrictBundle,
+  days: number,
+): { min: number; max: number } {
+  const routes = sortDistrictRoutes(bundle.routes);
+  const minRoundTrip =
+    routes.length > 0 ? Math.min(...routes.map((r) => r.totalFareBdt.min)) * 2 : 0;
+  const maxRoundTrip =
+    routes.length > 0 ? Math.max(...routes.map((r) => r.totalFareBdt.max)) * 2 : 0;
+  const budget = bundle.district.dailyBudgetBdt;
+  const dailyMin = budget ? budget.budget.min : 1500;
+  const dailyMax = budget ? budget.mid.max : 4500;
+  return {
+    min: Math.round(dailyMin * days + minRoundTrip),
+    max: Math.round(dailyMax * days + maxRoundTrip),
+  };
+}
+
+export function buildTourFaqItems(
+  bundle: DistrictBundle,
+  days: number,
+  lang: SupportedLocale,
+): FaqItem[] {
+  const { district, places } = bundle;
+  const isBangla = lang === "bn";
+  const districtName = pickText(district.name, lang);
+  const cost = estimateTourBudgetRange(bundle, days);
+  const costText = formatFareRange(cost, lang);
+  const daysText = isBangla ? toBanglaDigits(days) : String(days);
+  const topPlaces = places.slice(0, 4).map((p) => pickText(p.name, lang));
+  const months = district.bestMonths ? formatMonthsLabel(district.bestMonths, lang) : "";
+
+  if (isBangla) {
+    return [
+      {
+        question: `${districtName} ${daysText} দিনের ভ্রমণে মোট কত খরচ হয়?`,
+        answer: `ঢাকা থেকে যাতায়াত, হোটেল ও খাবারসহ ${daysText} দিনের ভ্রমণে মাথাপিছু সম্ভাব্য বাজেট ${costText} (বাজেট থেকে মাঝারি মানভেদে পরিবর্তনশীল)।`,
+      },
+      {
+        question: `${daysText} দিনের ${districtName} ট্যুর প্ল্যানে কী কী দেখবেন?`,
+        answer: `প্রস্তাবিত ভ্রমণসূচিতে রয়েছে ${topPlaces.join(", ")}।`,
+      },
+      {
+        question: `${districtName} ট্যুরের জন্য সেরা সময় কখন?`,
+        answer: months
+          ? `সবচেয়ে উপযুক্ত সময় হলো ${months}।`
+          : `শীত ও শুষ্ক মৌসুম ভ্রমণের জন্য সবচেয়ে আরামদায়ক।`,
+      },
+    ];
+  }
+
+  return [
+    {
+      question: `How much does a ${days}-day ${districtName} tour cost from Dhaka?`,
+      answer: `Including round-trip Dhaka transport, stays, and meals, a ${days}-day trip typically costs ${costText} per person across budget to mid-range tiers.`,
+    },
+    {
+      question: `What places are covered in this ${days}-day ${districtName} itinerary?`,
+      answer: `Key stops include ${topPlaces.join(", ")}.`,
+    },
+    {
+      question: `When is the best season for this ${districtName} tour plan?`,
+      answer: months
+        ? `Recommended months are ${months}.`
+        : `Cooler, dry months generally provide the smoothest highway and sightseeing conditions.`,
+    },
+  ];
+}
+
+export function buildTouristTripJsonLd(
+  bundle: DistrictBundle,
+  days: number,
+  lang: SupportedLocale,
+  canonicalUrl: string,
+) {
+  const { district, places } = bundle;
+  const origin = resolveOrigin(canonicalUrl);
+  const normCanonical = withTrailingSlashUrl(canonicalUrl);
+  const districtName = pickText(district.name, lang);
+  const isBangla = lang === "bn";
+  const cost = estimateTourBudgetRange(bundle, days);
+  const daysText = isBangla ? toBanglaDigits(days) : String(days);
+
+  const trip = {
+    "@type": "TouristTrip",
+    "@id": `${normCanonical}#trip`,
+    name: isBangla
+      ? `${districtName} ${daysText} দিনের ভ্রমণ পরিকল্পনা`
+      : `${days}-Day ${districtName} Tour Plan & Itinerary`,
+    description: isBangla
+      ? `ঢাকা থেকে যাতায়াত, দিনভিত্তিক ভ্রমণসূচি ও বাজেটসহ ${districtName}-এর ${daysText} দিনের ট্যুর গাইড।`
+      : `Day-by-day ${days}-day ${districtName} travel itinerary with Dhaka transport fares, stays, and BDT cost breakdown.`,
+    url: normCanonical,
+    inLanguage: lang,
+    ...(district.heroMedia?.url ? { image: new URL(district.heroMedia.url, origin).href } : {}),
+    touristType: isBangla ? "অবকাশ ও ঐতিহ্য ভ্রমণ" : "Sightseeing & Cultural Travel",
+    itinerary: {
+      "@type": "ItemList",
+      numberOfItems: places.length,
+      itemListElement: places.map((place, idx) => ({
+        "@type": "ListItem",
+        position: idx + 1,
+        name: pickText(place.name, lang),
+        url: `${origin}/${lang}/places/${place.slug}/`,
+      })),
+    },
+    offers: {
+      "@type": "AggregateOffer",
+      priceCurrency: "BDT",
+      lowPrice: cost.min,
+      highPrice: cost.max,
+      availability: "https://schema.org/InStock",
+      url: normCanonical,
+    },
+    provider: { "@id": `${origin}/#organization` },
+  };
+
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      trip,
+      buildBreadcrumbJsonLd(normCanonical, [
+        {
+          name: isBangla ? "হোম" : "Home",
+          url: lang === "en" ? `${origin}/` : `${origin}/${lang}/`,
+        },
+        { name: districtName, url: `${origin}/${lang}/districts/${district.slug}/` },
+        {
+          name: isBangla ? `${daysText} দিনের ট্যুর প্ল্যান` : `${days}-Day Tour Plan`,
+          url: normCanonical,
+        },
+      ]),
+      buildFaqPageJsonLd(normCanonical, buildTourFaqItems(bundle, days, lang)),
+    ],
+  };
+}
+
 /**
  * Safely serializes JSON-LD so embedded content can never break out of a `<script>` tag.
  */

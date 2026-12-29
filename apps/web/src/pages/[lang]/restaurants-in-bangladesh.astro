@@ -1,0 +1,203 @@
+---
+import { SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
+import type { DistrictBundle } from "@64places/schema";
+import FaqSection from "../../components/seo/FaqSection.astro";
+import JsonLd from "../../components/seo/JsonLd.astro";
+import Badge from "../../components/ui/Badge.astro";
+import Breadcrumb from "../../components/ui/Breadcrumb.astro";
+import Button from "../../components/ui/Button.astro";
+import { DIVISION_CODES, DIVISION_META } from "../../data/bangladesh-map-paths.js";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { getContentSource } from "../../lib/content/index.js";
+import { isSupportedLocale, localizedPath, pickText, toBanglaDigits } from "../../lib/i18n.js";
+import { formatFareRange } from "../../lib/routes.js";
+import { buildHubCollectionJsonLd, clampSeoDescription, clampSeoTitle, type FaqItem } from "../../lib/seo.js";
+
+export function getStaticPaths() {
+  return SUPPORTED_LOCALES.map((lang) => ({ params: { lang } }));
+}
+
+const langParam = Astro.params.lang ?? "en";
+const lang: SupportedLocale = isSupportedLocale(langParam) ? langParam : "en";
+const isBangla = lang === "bn";
+
+const source = getContentSource();
+const districts = await source.listDistricts();
+const bundles = (await Promise.all(districts.map((d) => source.getDistrictBundle(d.slug)))).filter(
+  (b): b is DistrictBundle => Boolean(b),
+);
+
+const totalRestaurants = bundles.reduce((sum, b) => sum + (b.restaurants?.length ?? 0), 0);
+const byDivision = DIVISION_CODES.map((code) => ({
+  code,
+  name: pickText(DIVISION_META[code].name, lang),
+  items: bundles.filter((b) => b.district.division === code),
+}));
+
+const faqs: FaqItem[] = isBangla
+  ? [
+      {
+        question: "বাংলাদেশের কোন কোন জেলার খাবার ও রেস্তোরাঁ সবচেয়ে বিখ্যাত?",
+        answer:
+          "পুরান ঢাকার কাচ্চি ও বাকরখানি, চট্টগ্রামের মেজবানি, সিলেটের সাতকড়া মাংস, বগুড়ার দই, খুলনার চুইঝাল ও কুমিল্লার রসমালাই দেশজুড়ে জনপ্রিয়।",
+      },
+      {
+        question: "প্রতি জেলার রেস্তোরাঁয় মাথাপিছু খাবারের খরচ কেমন হয়?",
+        answer: "স্থানীয় জনপ্রিয় রেস্তোরাঁ ও মিষ্টির দোকানে সাধারণত মাথাপিছু ৳১৫০–৳৮০০ টাকার মধ্যে মানসম্মত খাবার পাওয়া যায়।",
+      },
+    ]
+  : [
+      {
+        question: "Which cities and dishes are Bangladesh's top culinary destinations?",
+        answer:
+          "Old Dhaka for kacchi biryani and bakarkhani, Chattogram for mezbani beef, Sylhet for satkora curries, Bogura for clay-pot doi, Khulna for chuijhal, and Cumilla for rasmalai.",
+      },
+      {
+        question: "How much does a meal cost at local restaurants in Bangladesh?",
+        answer: "Established local eateries and sweet shops typically cost ৳150–৳800 per person depending on city and seafood/meat dishes.",
+      },
+    ];
+
+const title = clampSeoTitle(
+  isBangla
+    ? "বাংলাদেশের সেরা রেস্তোরাঁ ও আঞ্চলিক খাবার (৬৪ জেলা)"
+    : "Best Restaurants & Local Food in Bangladesh (64 Districts)",
+);
+const description = clampSeoDescription(
+  isBangla
+    ? `বাংলাদেশের ৬৪ জেলার ${toBanglaDigits(totalRestaurants)}+ ঐতিহ্যবাহী রেস্তোরাঁ, মিষ্টির দোকান, জনপ্রিয় পদ ও মাথাপিছু খাবারের খরচ দেখুন।`
+    : `Discover ${totalRestaurants}+ curated local restaurants, sweet shops, and street-food spots across all 64 districts of Bangladesh.`,
+);
+
+const canonicalPath = `/${lang}/restaurants-in-bangladesh/`;
+const siteBase = Astro.site ?? Astro.url;
+const canonicalUrl = new URL(canonicalPath, siteBase).href;
+const jsonLd = buildHubCollectionJsonLd({
+  canonicalUrl,
+  name: title,
+  description,
+  lang,
+  items: bundles.slice(0, 64).map((b) => ({
+    name: isBangla
+      ? `${pickText(b.district.name, "bn")} খাবার ও রেস্তোরাঁ`
+      : `Restaurants in ${pickText(b.district.name, "en")}`,
+    url: new URL(`/${lang}/food/in-${b.district.slug}/`, siteBase).href,
+  })),
+  breadcrumbs: [
+    { name: isBangla ? "হোম" : "Home", url: new URL(lang === "en" ? "/" : `/${lang}/`, siteBase).href },
+    { name: isBangla ? "খাবার" : "Food", url: new URL(`/${lang}/food/`, siteBase).href },
+    { name: title, url: canonicalUrl },
+  ],
+  faqs,
+});
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  lang={lang}
+  alternatePaths={{
+    en: "/en/restaurants-in-bangladesh/",
+    bn: "/bn/restaurants-in-bangladesh/",
+  }}
+  canonicalPath={canonicalPath}
+>
+  <JsonLd data={jsonLd} />
+
+  <article data-pagefind-body class="flex flex-col gap-10 pb-16">
+    <header class="hub-hero border-b border-border-subtle">
+      <div class="mx-auto flex max-w-6xl flex-col gap-5 px-4 py-8 sm:px-6 sm:py-12">
+        <Breadcrumb
+          lang={lang}
+          items={[
+            { label: isBangla ? "হোম" : "Home", href: localizedPath(lang, "/") },
+            { label: isBangla ? "খাবার" : "Food", href: localizedPath(lang, "/food") },
+            { label: isBangla ? "রেস্তোরাঁ গাইড" : "Restaurants" },
+          ]}
+        />
+        <div class="flex flex-wrap items-center gap-2">
+          <Badge variant="terracotta">
+            {isBangla ? `${toBanglaDigits(totalRestaurants)}+ রেস্তোরাঁ ও খাবারের ঠিকানা` : `${totalRestaurants}+ Curated Eateries`}
+          </Badge>
+          <time datetime="2026-12-30" class="text-xs font-semibold text-ink-muted">
+            {isBangla ? "হালনাগাদ: ২০২৬-১২-৩০" : "Updated: 2026-12-30"}
+          </time>
+        </div>
+        <h1 class="type-display m-0 font-bold text-ink">
+          {
+            isBangla
+              ? "বাংলাদেশের ৬৪ জেলার সেরা রেস্তোরাঁ ও ঐতিহ্যবাহী খাবার"
+              : "Best Restaurants & Local Kitchens Across Bangladesh"
+          }
+        </h1>
+        <p data-speakable-summary class="m-0 max-w-3xl text-base leading-relaxed text-ink-secondary sm:text-lg">
+          {description}
+        </p>
+        <div class="flex flex-wrap gap-2 pt-1">
+          <Button href={localizedPath(lang, "/food")} variant="primary">
+            {isBangla ? "সব ঐতিহ্যবাহী খাবার" : "Iconic Dishes Index"}
+          </Button>
+          <Button href={localizedPath(lang, "/hotels-in-bangladesh")} variant="secondary">
+            {isBangla ? "হোটেল ও রিসোর্ট" : "Hotels & Resorts"}
+          </Button>
+        </div>
+      </div>
+    </header>
+
+    <div class="mx-auto flex w-full max-w-6xl flex-col gap-10 px-4 sm:px-6">
+      {
+        byDivision.map((div) => (
+          <section class="flex flex-col gap-4">
+            <h2 class="m-0 text-xl font-bold text-ink sm:text-2xl">
+              <a
+                href={localizedPath(lang, `/divisions/${div.code}`)}
+                class="text-ink no-underline hover:text-river hover:underline"
+              >
+                {div.name} ({div.items.length}) →
+              </a>
+            </h2>
+            <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {div.items.map((b) => {
+                const topRest = (b.restaurants ?? [])[0];
+                const topDish = b.foods[0];
+                return (
+                  <div class="flex flex-col gap-2 rounded-2xl border border-border-subtle bg-card p-5 shadow-card">
+                    <div class="flex items-center justify-between gap-2">
+                      <span class="text-sm font-bold text-ink">{pickText(b.district.name, lang)}</span>
+                      {topRest && (
+                        <span class="text-xs font-bold text-river">
+                          {formatFareRange(topRest.pricePerPersonBdt, lang)}
+                        </span>
+                      )}
+                    </div>
+                    {topRest && (
+                      <p class="m-0 text-xs text-ink-secondary">
+                        {pickText(topRest.name, lang)} · {topDish ? pickText(topDish.name, lang) : ""}
+                      </p>
+                    )}
+                    <a
+                      href={localizedPath(lang, `/food/in-${b.district.slug}`)}
+                      class="mt-auto text-xs font-bold text-river no-underline hover:underline"
+                    >
+                      {isBangla
+                        ? `খাবার ও রেস্তোরাঁ (${toBanglaDigits((b.restaurants ?? []).length)}) →`
+                        : `See ${(b.restaurants ?? []).length} eateries & dishes →`}
+                    </a>
+                  </div>
+                );
+              })}
+            </div>
+          </section>
+        ))
+      }
+    </div>
+
+    <FaqSection faqs={faqs} lang={lang} />
+  </article>
+</BaseLayout>
+
+<style>
+  .hub-hero {
+    background-color: color-mix(in srgb, var(--bg-card) 68%, var(--bg-app));
+  }
+</style>

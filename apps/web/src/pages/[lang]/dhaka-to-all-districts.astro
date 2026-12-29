@@ -126,11 +126,20 @@ const jsonLd = buildHubCollectionJsonLd({
           {description}
         </p>
         <div class="flex flex-wrap gap-2 pt-1">
-          <Button href={localizedPath(lang, "/best-places-in-bangladesh")} variant="primary">
-            {isBangla ? "সেরা দর্শনীয় স্থান" : "Best Places in BD"}
+          <Button href={localizedPath(lang, "/transport/bus-tickets-from-dhaka")} variant="primary">
+            {isBangla ? "বাস টিকেট মূল্য" : "Bus Ticket Prices"}
           </Button>
-          <Button href={localizedPath(lang, "/plan")} variant="secondary">
-            {isBangla ? "ট্রিপ কস্ট ক্যালকুলেটর" : "Trip Cost Planner"}
+          <Button href={localizedPath(lang, "/transport/train-tickets-from-dhaka")} variant="secondary">
+            {isBangla ? "ট্রেন টিকেট মূল্য" : "Train Ticket Prices"}
+          </Button>
+          <Button href={localizedPath(lang, "/transport/flight-tickets-bangladesh")} variant="secondary">
+            {isBangla ? "বিমান টিকেট মূল্য" : "Flight Ticket Prices"}
+          </Button>
+          <Button href={localizedPath(lang, "/transport/launch-routes-from-dhaka")} variant="secondary">
+            {isBangla ? "লঞ্চ টিকেট মূল্য" : "Launch Ticket Prices"}
+          </Button>
+          <Button href={localizedPath(lang, "/best-places-in-bangladesh")} variant="secondary">
+            {isBangla ? "সেরা দর্শনীয় স্থান" : "Best Places in BD"}
           </Button>
         </div>
       </div>

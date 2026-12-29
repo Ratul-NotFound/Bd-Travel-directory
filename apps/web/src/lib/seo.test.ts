@@ -11,6 +11,8 @@ import {
   buildProductJsonLd,
   buildRouteGuideJsonLd,
   buildStayDirectoryJsonLd,
+  buildTourFaqItems,
+  buildTouristTripJsonLd,
   buildWebPageJsonLd,
   clampSeoDescription,
   clampSeoTitle,
@@ -133,6 +135,20 @@ describe("SEO JSON-LD builders", () => {
       );
       expect(prodGraph["@graph"].map((n) => n["@type"])).toEqual(["Product", "BreadcrumbList"]);
     }
+
+    const days = bundle.itineraries?.[0]?.durationDays ?? 2;
+    const tourGraph = buildTouristTripJsonLd(
+      bundle,
+      days,
+      "en",
+      "https://cholobangla.vercel.app/en/tours/coxs-bazar/",
+    );
+    expect(tourGraph["@graph"].map((n) => n["@type"])).toEqual([
+      "TouristTrip",
+      "BreadcrumbList",
+      "FAQPage",
+    ]);
+    expect(buildTourFaqItems(bundle, days, "en")).toHaveLength(3);
   }, 15_000);
 
   it("escapes HTML-significant characters safely in serializeJsonLd and builds hub collections", () => {

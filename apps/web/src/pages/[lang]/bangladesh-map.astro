@@ -1,0 +1,189 @@
+---
+import { SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
+import BangladeshMap from "../../components/map/BangladeshMap.astro";
+import FaqSection from "../../components/seo/FaqSection.astro";
+import JsonLd from "../../components/seo/JsonLd.astro";
+import Badge from "../../components/ui/Badge.astro";
+import Breadcrumb from "../../components/ui/Breadcrumb.astro";
+import Button from "../../components/ui/Button.astro";
+import { DIVISION_META } from "../../data/bangladesh-map-paths.js";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { getContentSource } from "../../lib/content/index.js";
+import { isSupportedLocale, localizedPath, pickText, toBanglaDigits } from "../../lib/i18n.js";
+import { buildHubCollectionJsonLd, clampSeoDescription, clampSeoTitle, type FaqItem } from "../../lib/seo.js";
+
+export function getStaticPaths() {
+  return SUPPORTED_LOCALES.map((lang) => ({ params: { lang } }));
+}
+
+const langParam = Astro.params.lang ?? "en";
+const lang: SupportedLocale = isSupportedLocale(langParam) ? langParam : "en";
+const isBangla = lang === "bn";
+
+const source = getContentSource();
+const [districts, allPlaces] = await Promise.all([
+  source.listDistricts(),
+  source.listAllPlaces(),
+]);
+
+const sortedDistricts = [...districts].sort((a, b) =>
+  pickText(a.name, lang).localeCompare(pickText(b.name, lang)),
+);
+const latestUpdated =
+  districts.map((d) => d.updatedAt).sort().reverse()[0] ?? "2026-12-30";
+
+const faqs: FaqItem[] = isBangla
+  ? [
+      {
+        question: "বাংলাদেশে মোট কয়টি জেলা ও বিভাগ রয়েছে?",
+        answer: "বাংলাদেশে ৮টি বিভাগ এবং ৬৪টি জেলা রয়েছে, যা এই ইন্টারেক্টিভ মানচিত্রে প্রতিটি জেলার আসল সীমানা ও ছবিসহ দেখানো হয়েছে।",
+      },
+      {
+        question: "মানচিত্রে প্রতিটি জেলার কী কী তথ্য পাওয়া যাবে?",
+        answer: "যেকোনো জেলায় হোভার বা ক্লিক করলে ঢাকা থেকে দূরত্ব, প্রধান দর্শনীয় স্থান, সেরা মৌসুম, দৈনিক বাজেট ও পূর্ণাঙ্গ গাইডের লিংক পাওয়া যায়।",
+      },
+    ]
+  : [
+      {
+        question: "How many districts and divisions are on the Bangladesh map?",
+        answer: "Bangladesh has 8 divisions and 64 districts (zillas), each mapped with real geographic boundaries, major rivers, and signature landmark photos.",
+      },
+      {
+        question: "What travel data can I inspect on this Bangladesh map?",
+        answer: "Hover or tap any district to check Dhaka distance (km), signature attractions, best travel months, daily BDT budget, and direct route guides.",
+      },
+    ];
+
+const title = clampSeoTitle(
+  isBangla
+    ? "বাংলাদেশের ৬৪ জেলার মানচিত্র ও ভ্রমণ লোকেশন গাইড"
+    : "Bangladesh 64 Districts Interactive Travel Map & GPS",
+);
+const description = clampSeoDescription(
+  isBangla
+    ? "বাংলাদেশের ৮ বিভাগ ও ৬৪ জেলার ইন্টারেক্টিভ ছবির মানচিত্র, জিপিএস কোঅর্ডিনেট, নদ-নদী ও ঢাকা থেকে দূরত্ব দেখুন।"
+    : "Explore the interactive 64-district photographic map of Bangladesh with 8 divisions, 7 major rivers, GPS coordinates, and Dhaka distances.",
+);
+
+const canonicalPath = `/${lang}/bangladesh-map/`;
+const siteBase = Astro.site ?? Astro.url;
+const canonicalUrl = new URL(canonicalPath, siteBase).href;
+const jsonLd = buildHubCollectionJsonLd({
+  canonicalUrl,
+  name: title,
+  description,
+  lang,
+  items: sortedDistricts.map((d) => ({
+    name: pickText(d.name, lang),
+    url: new URL(`/${lang}/districts/${d.slug}/`, siteBase).href,
+  })),
+  breadcrumbs: [
+    { name: isBangla ? "হোম" : "Home", url: new URL(lang === "en" ? "/" : `/${lang}/`, siteBase).href },
+    { name: isBangla ? "বাংলাদেশ মানচিত্র" : "Bangladesh Map", url: canonicalUrl },
+  ],
+  faqs,
+});
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  lang={lang}
+  alternatePaths={{ en: "/en/bangladesh-map/", bn: "/bn/bangladesh-map/" }}
+  canonicalPath={canonicalPath}
+  ogImage="/images/map-thumbs/bd-64-photo-mosaic.webp"
+>
+  <JsonLd data={jsonLd} />
+
+  <article data-pagefind-body class="flex flex-col gap-10 pb-16">
+    <header class="hub-hero border-b border-border-subtle">
+      <div class="mx-auto flex max-w-7xl flex-col gap-4 px-4 py-8 sm:px-6 lg:px-8">
+        <Breadcrumb
+          lang={lang}
+          items={[
+            { label: isBangla ? "হোম" : "Home", href: localizedPath(lang, "/") },
+            { label: isBangla ? "বাংলাদেশ মানচিত্র" : "Bangladesh Map" },
+          ]}
+        />
+        <div class="flex flex-wrap items-center gap-2">
+          <Badge variant="river">{isBangla ? "ভৌগোলিক মানচিত্র ও জিপিএস" : "Interactive Atlas & GPS"}</Badge>
+          <time datetime={latestUpdated} class="text-xs font-semibold text-ink-muted">
+            {isBangla ? `হালনাগাদ: ${toBanglaDigits(latestUpdated)}` : `Updated: ${latestUpdated}`}
+          </time>
+        </div>
+        <h1 class="type-display m-0 font-bold text-ink">
+          {isBangla ? "বাংলাদেশের ৬৪ জেলার ইন্টারেক্টিভ মানচিত্র" : "Bangladesh 64 Districts Interactive Map"}
+        </h1>
+        <p data-speakable-summary class="m-0 max-w-3xl text-base leading-relaxed text-ink-secondary sm:text-lg">
+          {description}
+        </p>
+        <div class="flex flex-wrap gap-2 pt-1">
+          <Button href={localizedPath(lang, "/dhaka-to-all-districts")} variant="primary">
+            {isBangla ? "ঢাকা → ৬৪ জেলা দূরত্ব ও ভাড়া" : "Dhaka to All 64 Districts Fares"}
+          </Button>
+          <Button href={localizedPath(lang, "/best-places-in-bangladesh")} variant="secondary">
+            {isBangla ? "সেরা দর্শনীয় স্থান" : "Best Places in BD"}
+          </Button>
+        </div>
+      </div>
+    </header>
+
+    <BangladeshMap lang={lang} districts={districts} places={allPlaces} />
+
+    <section aria-labelledby="gps-table-heading" class="mx-auto flex w-full max-w-7xl flex-col gap-4 px-4 sm:px-6 lg:px-8">
+      <h2 id="gps-table-heading" class="type-title m-0 font-bold text-ink">
+        {isBangla ? "সব ৬৪ জেলার জিপিএস কোঅর্ডিনেট ও দূরত্ব" : "All 64 Districts GPS Coordinates & Dhaka Distance"}
+      </h2>
+      <div class="overflow-x-auto rounded-2xl border border-border-subtle bg-card shadow-card">
+        <table class="w-full border-collapse text-left text-sm">
+          <thead class="border-b border-border-subtle bg-surface-muted text-xs uppercase tracking-wide text-ink-muted">
+            <tr>
+              <th class="px-4 py-3 font-bold">{isBangla ? "জেলা" : "District"}</th>
+              <th class="px-4 py-3 font-bold">{isBangla ? "বিভাগ" : "Division"}</th>
+              <th class="px-4 py-3 font-bold">{isBangla ? "ঢাকা থেকে" : "From Dhaka"}</th>
+              <th class="px-4 py-3 font-bold">{isBangla ? "অবস্থান (GPS)" : "Coordinates"}</th>
+              <th class="px-4 py-3 font-bold">{isBangla ? "ট্যুর প্ল্যান" : "Tour Plan"}</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-border-subtle">
+            {
+              sortedDistricts.map((d) => (
+                <tr class="hover:bg-card-hover">
+                  <td class="px-4 py-2.5 font-bold">
+                    <a href={localizedPath(lang, `/districts/${d.slug}`)} class="text-ink no-underline hover:text-river hover:underline">
+                      {pickText(d.name, lang)}
+                    </a>
+                  </td>
+                  <td class="px-4 py-2.5 text-ink-secondary">
+                    <a href={localizedPath(lang, `/divisions/${d.division}`)} class="text-ink-secondary no-underline hover:text-river hover:underline">
+                      {pickText(DIVISION_META[d.division].name, lang)}
+                    </a>
+                  </td>
+                  <td class="tabular-nums px-4 py-2.5 font-semibold text-ink">
+                    {isBangla ? `${toBanglaDigits(d.distanceFromDhakaKm)} কিমি` : `${d.distanceFromDhakaKm} km`}
+                  </td>
+                  <td class="font-mono px-4 py-2.5 text-xs text-ink-muted">
+                    {d.coordinates ? `${d.coordinates.lat.toFixed(2)}°N, ${d.coordinates.lng.toFixed(2)}°E` : "—"}
+                  </td>
+                  <td class="px-4 py-2.5 text-xs font-bold">
+                    <a href={localizedPath(lang, `/tours/${d.slug}`)} class="text-river no-underline hover:underline">
+                      {isBangla ? "ট্যুর গাইড →" : "Itinerary →"}
+                    </a>
+                  </td>
+                </tr>
+              ))
+            }
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <FaqSection faqs={faqs} lang={lang} />
+  </article>
+</BaseLayout>
+
+<style>
+  .hub-hero {
+    background-color: color-mix(in srgb, var(--bg-card) 68%, var(--bg-app));
+  }
+</style>

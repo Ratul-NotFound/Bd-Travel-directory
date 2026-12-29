@@ -1,0 +1,287 @@
+---
+import { SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
+import type { DistrictBundle, Itinerary, Place } from "@64places/schema";
+import FaqSection from "../../../components/seo/FaqSection.astro";
+import JsonLd from "../../../components/seo/JsonLd.astro";
+import Badge from "../../../components/ui/Badge.astro";
+import Breadcrumb from "../../../components/ui/Breadcrumb.astro";
+import Button from "../../../components/ui/Button.astro";
+import Card from "../../../components/ui/Card.astro";
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import { getContentSource } from "../../../lib/content/index.js";
+import { isSupportedLocale, localizedPath, pickText, toBanglaDigits } from "../../../lib/i18n.js";
+import { formatFareRange, formatMonthsLabel, sortDistrictRoutes } from "../../../lib/routes.js";
+import {
+  buildTourFaqItems,
+  buildTouristTripJsonLd,
+  clampSeoDescription,
+  clampSeoTitle,
+  estimateTourBudgetRange,
+} from "../../../lib/seo.js";
+
+export async function getStaticPaths() {
+  const source = getContentSource();
+  const districts = await source.listDistricts();
+  const bundles = await Promise.all(districts.map((d) => source.getDistrictBundle(d.slug)));
+
+  return SUPPORTED_LOCALES.flatMap((lang) =>
+    bundles
+      .filter((b): b is DistrictBundle => Boolean(b))
+      .map((bundle) => ({
+        params: { lang, slug: bundle.district.slug },
+        props: { bundle },
+      })),
+  );
+}
+
+export interface Props {
+  bundle: DistrictBundle;
+}
+
+const langParam = Astro.params.lang ?? "en";
+const lang: SupportedLocale = isSupportedLocale(langParam) ? langParam : "en";
+const isBangla = lang === "bn";
+const { bundle } = Astro.props;
+const { district, places, foods, stays } = bundle;
+const itineraries: readonly Itinerary[] = bundle.itineraries ?? [];
+const primaryItinerary = itineraries[0];
+const days = primaryItinerary?.durationDays ?? 2;
+
+const districtName = pickText(district.name, lang);
+const daysText = isBangla ? toBanglaDigits(days) : String(days);
+const estCost = estimateTourBudgetRange(bundle, days);
+const estCostText = formatFareRange(estCost, lang);
+const bestMonths = district.bestMonths ? formatMonthsLabel(district.bestMonths, lang) : "";
+const sortedRoutes = sortDistrictRoutes(bundle.routes);
+const easiestRoute = sortedRoutes[0];
+const placeBySlug = new Map<string, Place>(places.map((p) => [p.slug, p]));
+
+const canonicalPath = `/${lang}/tours/${district.slug}/`;
+const siteBase = Astro.site ?? Astro.url;
+const canonicalUrl = new URL(canonicalPath, siteBase).href;
+const jsonLd = buildTouristTripJsonLd(bundle, days, lang, canonicalUrl);
+const faqs = buildTourFaqItems(bundle, days, lang);
+
+const title = clampSeoTitle(
+  isBangla
+    ? `${districtName} ${daysText} দিনের ট্যুর প্ল্যান ও বাজেট`
+    : `${days}-Day ${districtName} Tour Plan & Budget (BDT)`,
+);
+
+const description = clampSeoDescription(
+  isBangla
+    ? `ঢাকা থেকে ${districtName} ${daysText} দিনের সম্পূর্ণ ট্যুর প্ল্যান: দিনভিত্তিক দর্শনীয় স্থান, বাস/ট্রেন ভাড়া, হোটেল ও সম্ভাব্য খরচ (${estCostText})।`
+    : `${days}-day ${districtName} tour plan from Dhaka: day-by-day sightseeing itinerary, transport fares, hotel picks, and total cost (${estCostText}).`,
+);
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  lang={lang}
+  alternatePaths={{ en: `/en/tours/${district.slug}/`, bn: `/bn/tours/${district.slug}/` }}
+  canonicalPath={canonicalPath}
+  ogImage={district.heroMedia?.url}
+  geoPosition={district.coordinates}
+  geoPlaceName={`${districtName}, Bangladesh`}
+>
+  <JsonLd data={jsonLd} />
+
+  <article data-pagefind-body class="flex flex-col gap-10 pb-16">
+    <header class="hub-hero border-b border-border-subtle">
+      <div class="mx-auto flex max-w-6xl flex-col gap-5 px-4 py-8 sm:px-6 sm:py-12">
+        <Breadcrumb
+          lang={lang}
+          items={[
+            { label: isBangla ? "হোম" : "Home", href: localizedPath(lang, "/") },
+            { label: districtName, href: localizedPath(lang, `/districts/${district.slug}`) },
+            { label: isBangla ? `${daysText} দিনের ট্যুর` : `${days}-Day Tour` },
+          ]}
+        />
+        <div class="flex flex-wrap items-center gap-2">
+          <Badge variant="river">
+            {isBangla ? `${daysText} দিনের ভ্রমণসূচি` : `${days}-Day Tour Itinerary`}
+          </Badge>
+          <time datetime={district.updatedAt} class="text-xs font-semibold text-ink-muted">
+            {isBangla ? `হালনাগাদ: ${toBanglaDigits(district.updatedAt)}` : `Updated: ${district.updatedAt}`}
+          </time>
+        </div>
+        <h1 class="type-display m-0 font-bold text-ink">
+          {
+            isBangla
+              ? `${districtName} ${daysText} দিনের ট্যুর প্ল্যান, রুট ও খরচ`
+              : `${days}-Day ${districtName} Tour Plan & Cost Guide`
+          }
+        </h1>
+        <p class="m-0 max-w-3xl text-base leading-relaxed text-ink-secondary sm:text-lg">
+          {primaryItinerary ? pickText(primaryItinerary.summary, lang) : description}
+        </p>
+
+        <dl
+          data-speakable-summary
+          class="grid grid-cols-2 gap-3 rounded-xl border border-border-subtle bg-card p-4 shadow-card sm:grid-cols-4"
+        >
+          <div>
+            <dt class="text-[11px] font-bold uppercase tracking-wide text-ink-muted">
+              {isBangla ? "সময়কাল" : "Duration"}
+            </dt>
+            <dd class="m-0 mt-1 text-base font-bold text-ink">
+              {isBangla ? `${daysText} দিন` : `${days} Days`}
+            </dd>
+          </div>
+          <div>
+            <dt class="text-[11px] font-bold uppercase tracking-wide text-ink-muted">
+              {isBangla ? "সম্ভাব্য বাজেট" : "Est. Total Budget"}
+            </dt>
+            <dd class="m-0 mt-1 text-base font-bold text-river">{estCostText}</dd>
+          </div>
+          <div>
+            <dt class="text-[11px] font-bold uppercase tracking-wide text-ink-muted">
+              {isBangla ? "ঢাকা থেকে দূরত্ব" : "From Dhaka"}
+            </dt>
+            <dd class="m-0 mt-1 text-base font-bold text-ink">
+              {
+                isBangla
+                  ? `${toBanglaDigits(district.distanceFromDhakaKm)} কিমি`
+                  : `${district.distanceFromDhakaKm} km`
+              }
+            </dd>
+          </div>
+          <div>
+            <dt class="text-[11px] font-bold uppercase tracking-wide text-ink-muted">
+              {isBangla ? "সেরা মৌসুম" : "Best Season"}
+            </dt>
+            <dd class="m-0 mt-1 text-base font-bold text-ink">
+              {bestMonths || (isBangla ? "সারা বছর" : "Year-round")}
+            </dd>
+          </div>
+        </dl>
+
+        <div class="flex flex-wrap gap-2 pt-1">
+          <Button href={localizedPath(lang, `/routes/dhaka-to-${district.slug}`)} variant="primary">
+            {isBangla ? `ঢাকা → ${districtName} টিকেট ও ভাড়া` : `Dhaka → ${districtName} Fares`}
+          </Button>
+          <Button href={localizedPath(lang, `/stays/${district.slug}`)} variant="secondary">
+            {isBangla ? "হোটেল ও রিসোর্ট" : "Hotels & Stays"}
+          </Button>
+          <Button href={localizedPath(lang, `/food/in-${district.slug}`)} variant="secondary">
+            {isBangla ? "কোথায় কী খাবেন" : "Food & Restaurants"}
+          </Button>
+          <Button href={localizedPath(lang, "/plan")} variant="secondary">
+            {isBangla ? "কাস্টম ট্রিপ ক্যালকুলেটর" : "Trip Budget Calculator"}
+          </Button>
+        </div>
+      </div>
+    </header>
+
+    <div class="mx-auto flex w-full max-w-6xl flex-col gap-10 px-4 sm:px-6">
+      <section aria-labelledby="day-plan-heading" class="flex flex-col gap-5">
+        <h2 id="day-plan-heading" class="type-title m-0 font-bold text-ink">
+          {
+            isBangla
+              ? `${districtName} দিনভিত্তিক ভ্রমণ পরিকল্পনা`
+              : `Day-by-Day ${districtName} Itinerary`
+          }
+        </h2>
+        <div class="grid gap-5 md:grid-cols-2">
+          {
+            primaryItinerary ? (
+              primaryItinerary.days.map((day) => (
+                <Card padding="md">
+                  <Badge variant="paddy" class="w-fit">
+                    {isBangla ? `দিন ${toBanglaDigits(day.dayNumber)}` : `Day ${day.dayNumber}`}
+                  </Badge>
+                  <h3 class="m-0 text-lg font-bold text-ink">{pickText(day.title, lang)}</h3>
+                  <p class="m-0 text-sm leading-relaxed text-ink-secondary">
+                    {pickText(day.summary, lang)}
+                  </p>
+                  {day.placeSlugs.length > 0 && (
+                    <div class="flex flex-wrap gap-1.5 pt-2">
+                      {day.placeSlugs.map((slug) => {
+                        const pl = placeBySlug.get(slug);
+                        return (
+                          <a
+                            href={localizedPath(lang, `/places/${slug}`)}
+                            class="rounded-full border border-border-subtle bg-surface-muted px-3 py-1 text-xs font-semibold text-river no-underline hover:border-river"
+                          >
+                            {pl ? pickText(pl.name, lang) : slug} →
+                          </a>
+                        );
+                      })}
+                    </div>
+                  )}
+                </Card>
+              ))
+            ) : (
+              <Card padding="md">
+                <h3 class="m-0 text-lg font-bold text-ink">{districtName} Highlights</h3>
+                <p class="m-0 text-sm text-ink-secondary">
+                  {places.map((p) => pickText(p.name, lang)).join(", ")}
+                </p>
+              </Card>
+            )
+          }
+        </div>
+      </section>
+
+      <section class="grid gap-5 md:grid-cols-3">
+        <div class="rounded-2xl border border-border-subtle bg-card p-5 shadow-card">
+          <h2 class="m-0 mb-2 text-base font-bold text-ink">
+            {isBangla ? "১. ঢাকা থেকে যাওয়া" : "1. Getting There from Dhaka"}
+          </h2>
+          <p class="m-0 mb-3 text-sm text-ink-secondary">
+            {easiestRoute
+              ? isBangla
+                ? `সহজতম রুট: ${formatFareRange(easiestRoute.totalFareBdt, "bn")} মাথাপিছু।`
+                : `Easiest route from Dhaka starts around ${formatFareRange(easiestRoute.totalFareBdt, "en")} per person.`
+              : districtName}
+          </p>
+          <a
+            href={localizedPath(lang, `/routes/dhaka-to-${district.slug}`)}
+            class="text-xs font-bold text-river no-underline hover:underline"
+          >
+            {isBangla ? "সব বাস/ট্রেন/ফ্লাইট রুট →" : "Compare Bus, Train & Flights →"}
+          </a>
+        </div>
+
+        <div class="rounded-2xl border border-border-subtle bg-card p-5 shadow-card">
+          <h2 class="m-0 mb-2 text-base font-bold text-ink">
+            {isBangla ? "২. কোথায় থাকবেন" : "2. Recommended Stays"}
+          </h2>
+          <p class="m-0 mb-3 text-sm text-ink-secondary">
+            {stays.slice(0, 3).map((s) => pickText(s.name, lang)).join(", ")}
+          </p>
+          <a
+            href={localizedPath(lang, `/stays/${district.slug}`)}
+            class="text-xs font-bold text-river no-underline hover:underline"
+          >
+            {isBangla ? "সব হোটেল ও ভাড়া →" : "Compare Hotel Rates →"}
+          </a>
+        </div>
+
+        <div class="rounded-2xl border border-border-subtle bg-card p-5 shadow-card">
+          <h2 class="m-0 mb-2 text-base font-bold text-ink">
+            {isBangla ? "৩. অবশ্য-আস্বাদ্য খাবার" : "3. Must-Try Local Food"}
+          </h2>
+          <p class="m-0 mb-3 text-sm text-ink-secondary">
+            {foods.slice(0, 3).map((f) => pickText(f.name, lang)).join(", ")}
+          </p>
+          <a
+            href={localizedPath(lang, `/food/in-${district.slug}`)}
+            class="text-xs font-bold text-river no-underline hover:underline"
+          >
+            {isBangla ? "খাবার ও রেস্তোরাঁ গাইড →" : "See Dishes & Restaurants →"}
+          </a>
+        </div>
+      </section>
+    </div>
+
+    <FaqSection faqs={faqs} lang={lang} />
+  </article>
+</BaseLayout>
+
+<style>
+  .hub-hero {
+    background-color: color-mix(in srgb, var(--bg-card) 68%, var(--bg-app));
+  }
+</style>

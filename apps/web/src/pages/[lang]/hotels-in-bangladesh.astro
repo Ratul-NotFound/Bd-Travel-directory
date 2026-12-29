@@ -1,0 +1,204 @@
+---
+import { SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
+import type { DistrictBundle, StayTier } from "@64places/schema";
+import FaqSection from "../../components/seo/FaqSection.astro";
+import JsonLd from "../../components/seo/JsonLd.astro";
+import Badge from "../../components/ui/Badge.astro";
+import Breadcrumb from "../../components/ui/Breadcrumb.astro";
+import Button from "../../components/ui/Button.astro";
+import { DIVISION_CODES, DIVISION_META } from "../../data/bangladesh-map-paths.js";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { getContentSource } from "../../lib/content/index.js";
+import { isSupportedLocale, localizedPath, pickText, toBanglaDigits } from "../../lib/i18n.js";
+import { formatFareRange } from "../../lib/routes.js";
+import { buildHubCollectionJsonLd, clampSeoDescription, clampSeoTitle, type FaqItem } from "../../lib/seo.js";
+
+export function getStaticPaths() {
+  return SUPPORTED_LOCALES.map((lang) => ({ params: { lang } }));
+}
+
+const langParam = Astro.params.lang ?? "en";
+const lang: SupportedLocale = isSupportedLocale(langParam) ? langParam : "en";
+const isBangla = lang === "bn";
+
+const source = getContentSource();
+const districts = await source.listDistricts();
+const bundles = (await Promise.all(districts.map((d) => source.getDistrictBundle(d.slug)))).filter(
+  (b): b is DistrictBundle => Boolean(b),
+);
+
+const totalStays = bundles.reduce((sum, b) => sum + b.stays.length, 0);
+const tierLabels: Record<StayTier, { en: string; bn: string }> = {
+  budget: { en: "Budget", bn: "বাজেট" },
+  mid: { en: "Mid-range", bn: "মাঝারি" },
+  luxury: { en: "Luxury", bn: "বিলাসবহুল" },
+  "eco-resort": { en: "Eco-resort", bn: "ইকো-রিসোর্ট" },
+};
+
+const byDivision = DIVISION_CODES.map((code) => ({
+  code,
+  name: pickText(DIVISION_META[code].name, lang),
+  items: bundles
+    .filter((b) => b.district.division === code)
+    .sort((a, b) => (a.district.tier === b.district.tier ? 0 : a.district.tier === "flagship" ? -1 : 1)),
+}));
+
+const faqs: FaqItem[] = isBangla
+  ? [
+      {
+        question: "বাংলাদেশে হোটেল ও রিসোর্টের ভাড়া সাধারণত কত হয়?",
+        answer:
+          "বাজেট গেস্টহাউস ৳৮০০–৳২,০০০, মাঝারি মানের হোটেল ৳২,৫০০–৳৬,০০০ এবং কক্সবাজার, সিলেট বা বান্দরবানের ইকো-রিসোর্ট ও বিলাসবহুল হোটেল প্রতি রাত ৳৭,০০০–৳২০,০০০+ পর্যন্ত হতে পারে।",
+      },
+      {
+        question: "বাংলাদেশে হোটেলে উঠতে কী কাগজপত্র লাগে?",
+        answer: "বাংলাদেশি নাগরিকদের জাতীয় পরিচয়পত্র (NID) এবং বিদেশি অতিথিদের মূল পাসপোর্ট ও বৈধ ভিসা দেখাতে হয়।",
+      },
+    ]
+  : [
+      {
+        question: "What are typical hotel and resort prices in Bangladesh?",
+        answer:
+          "Budget guesthouses average ৳800–৳2,000/night, mid-range hotels ৳2,500–৳6,000/night, and luxury hotels or eco-resorts in Cox's Bazar, Sylhet, and Bandarban range ৳7,000–৳20,000+/night.",
+      },
+      {
+        question: "What ID is required to check in at hotels in Bangladesh?",
+        answer: "Bangladeshi citizens must present a National ID (NID), and foreign visitors must carry their original passport with a valid visa.",
+      },
+    ];
+
+const title = clampSeoTitle(
+  isBangla
+    ? "বাংলাদেশের সেরা হোটেল ও রিসোর্ট (৬৪ জেলা ও ভাড়া)"
+    : "Best Hotels & Resorts in Bangladesh (64 Districts)",
+);
+const description = clampSeoDescription(
+  isBangla
+    ? `বাংলাদেশের ৮ বিভাগ ও ৬৪ জেলার ${toBanglaDigits(totalStays)}+ যাচাইকৃত হোটেল, ইকো-রিসোর্ট ও বাজেট আবাসনের প্রতি রাতের ভাড়া দেখুন।`
+    : `Compare ${totalStays}+ curated hotels, eco-resorts, and budget guesthouses across all 64 districts of Bangladesh with BDT nightly rates.`,
+);
+
+const canonicalPath = `/${lang}/hotels-in-bangladesh/`;
+const siteBase = Astro.site ?? Astro.url;
+const canonicalUrl = new URL(canonicalPath, siteBase).href;
+const jsonLd = buildHubCollectionJsonLd({
+  canonicalUrl,
+  name: title,
+  description,
+  lang,
+  items: bundles.slice(0, 64).map((b) => ({
+    name: isBangla
+      ? `${pickText(b.district.name, "bn")} হোটেল`
+      : `Hotels in ${pickText(b.district.name, "en")}`,
+    url: new URL(`/${lang}/stays/${b.district.slug}/`, siteBase).href,
+  })),
+  breadcrumbs: [
+    { name: isBangla ? "হোম" : "Home", url: new URL(lang === "en" ? "/" : `/${lang}/`, siteBase).href },
+    { name: title, url: canonicalUrl },
+  ],
+  faqs,
+});
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  lang={lang}
+  alternatePaths={{ en: "/en/hotels-in-bangladesh/", bn: "/bn/hotels-in-bangladesh/" }}
+  canonicalPath={canonicalPath}
+>
+  <JsonLd data={jsonLd} />
+
+  <article data-pagefind-body class="flex flex-col gap-10 pb-16">
+    <header class="hub-hero border-b border-border-subtle">
+      <div class="mx-auto flex max-w-6xl flex-col gap-5 px-4 py-8 sm:px-6 sm:py-12">
+        <Breadcrumb
+          lang={lang}
+          items={[
+            { label: isBangla ? "হোম" : "Home", href: localizedPath(lang, "/") },
+            { label: isBangla ? "হোটেল ও রিসোর্ট" : "Hotels & Resorts" },
+          ]}
+        />
+        <div class="flex flex-wrap items-center gap-2">
+          <Badge variant="paddy">
+            {isBangla ? `${toBanglaDigits(totalStays)}+ হোটেল ও রিসোর্ট` : `${totalStays}+ Curated Stays`}
+          </Badge>
+          <time datetime="2026-12-30" class="text-xs font-semibold text-ink-muted">
+            {isBangla ? "হালনাগাদ: ২০২৬-১২-৩০" : "Updated: 2026-12-30"}
+          </time>
+        </div>
+        <h1 class="type-display m-0 font-bold text-ink">
+          {
+            isBangla
+              ? "বাংলাদেশের সব ৬৪ জেলার সেরা হোটেল ও রিসোর্ট"
+              : "Best Hotels, Eco-Resorts & Stays Across Bangladesh"
+          }
+        </h1>
+        <p data-speakable-summary class="m-0 max-w-3xl text-base leading-relaxed text-ink-secondary sm:text-lg">
+          {description}
+        </p>
+        <div class="flex flex-wrap gap-2 pt-1">
+          <Button href={localizedPath(lang, "/best-places-in-bangladesh")} variant="primary">
+            {isBangla ? "সেরা দর্শনীয় স্থান" : "Best Places in BD"}
+          </Button>
+          <Button href={localizedPath(lang, "/dhaka-to-all-districts")} variant="secondary">
+            {isBangla ? "ঢাকা থেকে রুট ও ভাড়া" : "Dhaka Fares & Routes"}
+          </Button>
+        </div>
+      </div>
+    </header>
+
+    <div class="mx-auto flex w-full max-w-6xl flex-col gap-10 px-4 sm:px-6">
+      {
+        byDivision.map((div) => (
+          <section class="flex flex-col gap-4">
+            <h2 class="m-0 text-xl font-bold text-ink sm:text-2xl">
+              <a
+                href={localizedPath(lang, `/divisions/${div.code}`)}
+                class="text-ink no-underline hover:text-river hover:underline"
+              >
+                {div.name} ({div.items.length}) →
+              </a>
+            </h2>
+            <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {div.items.map((b) => {
+                const topStay = b.stays[0];
+                const minP = b.stays.length > 0 ? Math.min(...b.stays.map((s) => s.priceBandBdt.min)) : 1000;
+                const maxP = b.stays.length > 0 ? Math.max(...b.stays.map((s) => s.priceBandBdt.max)) : 4000;
+                return (
+                  <div class="flex flex-col gap-2 rounded-2xl border border-border-subtle bg-card p-5 shadow-card">
+                    <div class="flex items-center justify-between gap-2">
+                      <span class="text-sm font-bold text-ink">{pickText(b.district.name, lang)}</span>
+                      <span class="text-xs font-bold text-river">{formatFareRange({ min: minP, max: maxP }, lang)}</span>
+                    </div>
+                    {topStay && (
+                      <p class="m-0 text-xs text-ink-secondary">
+                        {pickText(topStay.name, lang)} · {pickText(tierLabels[topStay.tier], lang)}
+                      </p>
+                    )}
+                    <a
+                      href={localizedPath(lang, `/stays/${b.district.slug}`)}
+                      class="mt-auto text-xs font-bold text-river no-underline hover:underline"
+                    >
+                      {isBangla
+                        ? `সব হোটেল দেখুন (${toBanglaDigits(b.stays.length)}) →`
+                        : `View all ${b.stays.length} stays →`}
+                    </a>
+                  </div>
+                );
+              })}
+            </div>
+          </section>
+        ))
+      }
+    </div>
+
+    <FaqSection faqs={faqs} lang={lang} />
+  </article>
+</BaseLayout>
+
+<style>
+  .hub-hero {
+    background-color: color-mix(in srgb, var(--bg-card) 68%, var(--bg-app));
+  }
+</style>

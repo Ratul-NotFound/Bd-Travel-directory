@@ -1,0 +1,318 @@
+---
+import { SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
+import type { District, TransportMode } from "@64places/schema";
+import FaqSection from "../../../components/seo/FaqSection.astro";
+import JsonLd from "../../../components/seo/JsonLd.astro";
+import Badge from "../../../components/ui/Badge.astro";
+import Breadcrumb from "../../../components/ui/Breadcrumb.astro";
+import Button from "../../../components/ui/Button.astro";
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import { getContentSource } from "../../../lib/content/index.js";
+import { isSupportedLocale, localizedPath, toBanglaDigits } from "../../../lib/i18n.js";
+import { formatDurationRange, formatFareRange } from "../../../lib/routes.js";
+import { buildHubCollectionJsonLd, clampSeoDescription, clampSeoTitle, type FaqItem } from "../../../lib/seo.js";
+
+interface ModeSpec {
+  slug: string;
+  mode: TransportMode;
+  enTitle: string;
+  bnTitle: string;
+  enHeading: string;
+  bnHeading: string;
+  enLead: string;
+  bnLead: string;
+}
+
+interface TicketRow {
+  districtSlug: string;
+  districtNameEn: string;
+  districtNameBn: string;
+  distanceKm: number;
+  fromHubEn: string;
+  fromHubBn: string;
+  toHubEn: string;
+  toHubBn: string;
+  operators: string[];
+  durationMin: { min: number; max: number };
+  fareBdt: { min: number; max: number };
+}
+
+export async function getStaticPaths() {
+  const modeSpecs: readonly ModeSpec[] = [
+    {
+      slug: "bus-tickets-from-dhaka",
+      mode: "bus",
+      enTitle: "Bus Ticket Prices from Dhaka to All Districts",
+      bnTitle: "ঢাকা থেকে সব জেলার বাসের টিকেট ও ভাড়ার তালিকা",
+      enHeading: "Dhaka Intercity Bus Ticket Prices & Terminals",
+      bnHeading: "ঢাকা থেকে আন্তঃজেলা বাস টিকেট মূল্য ও কাউন্টার তালিকা",
+      enLead:
+        "Compare AC, Non-AC, and Sleeper bus ticket prices, departure terminals (Sayedabad, Gabtoli, Mohakhali, Abdullahpur), and travel times across Bangladesh.",
+      bnLead:
+        "ঢাকার সায়েদাবাদ, গাবতলী, মহাখালী ও আব্দুল্লাহপুর থেকে দেশের বিভিন্ন জেলার এসি/নন-এসি ও স্লিপার বাসের ভাড়া, অপারেটর ও সময় দেখুন।",
+    },
+    {
+      slug: "train-tickets-from-dhaka",
+      mode: "train",
+      enTitle: "Bangladesh Train Ticket Prices & Routes from Dhaka",
+      bnTitle: "ঢাকা থেকে ট্রেনের টিকেট মূল্য ও আন্তঃনগর রুট",
+      enHeading: "Dhaka Intercity Train Ticket Prices & Routes",
+      bnHeading: "কমলাপুর ও বিমানবন্দর স্টেশন থেকে আন্তঃনগর ট্রেন ভাড়া",
+      enLead:
+        "Verified Shovon Chair, Snigdha, and AC berth/seat train fare ranges and durations from Kamalapur & Dhaka Airport Railway Stations.",
+      bnLead:
+        "কমলাপুর ও ঢাকা বিমানবন্দর রেলওয়ে স্টেশন থেকে বিভিন্ন জেলার আন্তঃনগর ট্রেনের শোভন চেয়ার, স্নিগ্ধা ও এসি সিটের ভাড়া ও সময় দেখুন।",
+    },
+    {
+      slug: "flight-tickets-bangladesh",
+      mode: "air",
+      enTitle: "Domestic Flight Ticket Prices in Bangladesh (DAC)",
+      bnTitle: "বাংলাদেশে অভ্যন্তরীণ বিমানের টিকেট ও ভাড়া (DAC)",
+      enHeading: "Bangladesh Domestic Flight Routes & Ticket Prices",
+      bnHeading: "ঢাকা থেকে অভ্যন্তরীণ ফ্লাইট রুট ও সম্ভাব্য টিকেট মূল্য",
+      enLead:
+        "Compare domestic airfares and flight times from Hazrat Shahjalal International Airport (DAC) to Cox's Bazar, Sylhet, Chattogram, Jashore, Saidpur, Rajshahi & Barishal.",
+      bnLead:
+        "হযরত শাহজালাল আন্তর্জাতিক বিমানবন্দর (DAC) থেকে কক্সবাজার, সিলেট, চট্টগ্রাম, যশোর, সৈয়দপুর, রাজশাহী ও বরিশালের ফ্লাইট সময় ও ভাড়া দেখুন।",
+    },
+    {
+      slug: "launch-routes-from-dhaka",
+      mode: "launch",
+      enTitle: "Sadarghat Launch Ticket Prices & River Routes",
+      bnTitle: "সদরঘাট লঞ্চ টিকেট মূল্য ও নৌপথের সময়সূচি",
+      enHeading: "Dhaka Sadarghat Launch Routes, Decks & Cabin Fares",
+      bnHeading: "ঢাকা সদরঘাট থেকে লঞ্চ রুট, ডেক ও কেবিন ভাড়ার তালিকা",
+      enLead:
+        "Check overnight river launch deck, chair, and VIP cabin ticket prices from Dhaka Sadarghat Terminal to Barishal, Patuakhali, Bhola, Chandpur & Kuakata.",
+      bnLead:
+        "ঢাকা সদরঘাট লঞ্চ টার্মিনাল থেকে বরিশাল, পটুয়াখালী, ভোলা ও চাঁদপুর রুটের ডেক, চেয়ার ও কেবিন ভাড়ার তালিকা দেখুন।",
+    },
+  ];
+
+  const source = getContentSource();
+  const districts = await source.listDistricts();
+  const bundles = await Promise.all(districts.map((d) => source.getDistrictBundle(d.slug)));
+  const bySlug = new Map<string, District>(districts.map((d) => [d.slug, d]));
+
+  return SUPPORTED_LOCALES.flatMap((lang) =>
+    modeSpecs.map((spec) => {
+      const rows: TicketRow[] = [];
+      const seenDistricts = new Set<string>();
+      for (const b of bundles) {
+        if (!b) continue;
+        const d = bySlug.get(b.district.slug);
+        if (!d) continue;
+        for (const r of b.routes) {
+          for (const leg of r.legs) {
+            if (leg.mode !== spec.mode) continue;
+            if (seenDistricts.has(d.slug) && leg.mode !== "air") continue;
+            seenDistricts.add(d.slug);
+            rows.push({
+              districtSlug: d.slug,
+              districtNameEn: d.name.en,
+              districtNameBn: d.name.bn,
+              distanceKm: d.distanceFromDhakaKm,
+              fromHubEn: leg.fromHub.en,
+              fromHubBn: leg.fromHub.bn,
+              toHubEn: leg.toHub.en,
+              toHubBn: leg.toHub.bn,
+              operators: leg.operators.slice(0, 3),
+              durationMin: leg.durationMin,
+              fareBdt: leg.fareBdt,
+            });
+          }
+        }
+      }
+      rows.sort((a, b) => a.distanceKm - b.distanceKm);
+      return {
+        params: { lang, mode: spec.slug },
+        props: { spec, rows },
+      };
+    }),
+  );
+}
+
+export interface Props {
+  spec: ModeSpec;
+  rows: TicketRow[];
+}
+
+const langParam = Astro.params.lang ?? "en";
+const lang: SupportedLocale = isSupportedLocale(langParam) ? langParam : "en";
+const isBangla = lang === "bn";
+const { spec, rows } = Astro.props;
+
+const title = clampSeoTitle(isBangla ? spec.bnTitle : spec.enTitle);
+const description = clampSeoDescription(isBangla ? spec.bnLead : spec.enLead);
+const heading = isBangla ? spec.bnHeading : spec.enHeading;
+
+const faqs: FaqItem[] = isBangla
+  ? [
+      {
+        question: `${spec.bnTitle} কীভাবে যাচাই করা হয়েছে?`,
+        answer:
+          "প্রতিটি ভাড়া সাধারণ নন-এসি/এসি বা শোভন/স্নিগ্ধা/কেবিন শ্রেণির সীমা অনুযায়ী সাজানো হয়েছে; ঈদ ও ছুটির মৌসুমে ভাড়া কিছুটা পরিবর্তিত হতে পারে।",
+      },
+      {
+        question: "অনলাইনে ও কাউন্টারে টিকেট কাটার নিয়ম কী?",
+        answer:
+          "বাস ও ট্রেনের টিকেট অফিসিয়াল কাউন্টার বা অনুমোদিত অনলাইন পোর্টাল থেকে জাতীয় পরিচয়পত্র (NID) দিয়ে সংগ্রহ করা যায়।",
+      },
+    ]
+  : [
+      {
+        question: `How accurate are these ${spec.mode} ticket prices?`,
+        answer:
+          "Listed BDT ranges cover standard economy through AC/sleeper or cabin tiers; seasonal holiday surcharges may apply during Eid or winter weekends.",
+      },
+      {
+        question: "How far in advance should travelers book tickets?",
+        answer:
+          "For weekend departures and winter/Eid peaks, book intercity train, AC sleeper bus, and launch cabin tickets 3–10 days ahead.",
+      },
+    ];
+
+const canonicalPath = `/${lang}/transport/${spec.slug}/`;
+const siteBase = Astro.site ?? Astro.url;
+const canonicalUrl = new URL(canonicalPath, siteBase).href;
+const jsonLd = buildHubCollectionJsonLd({
+  canonicalUrl,
+  name: heading,
+  description,
+  lang,
+  items: rows.slice(0, 64).map((r) => ({
+    name: `${isBangla ? r.districtNameBn : r.districtNameEn} (${formatFareRange(r.fareBdt, lang)})`,
+    url: new URL(`/${lang}/routes/dhaka-to-${r.districtSlug}/`, siteBase).href,
+  })),
+  breadcrumbs: [
+    { name: isBangla ? "হোম" : "Home", url: new URL(lang === "en" ? "/" : `/${lang}/`, siteBase).href },
+    {
+      name: isBangla ? "ঢাকা → ৬৪ জেলা" : "Dhaka to 64 Districts",
+      url: new URL(`/${lang}/dhaka-to-all-districts/`, siteBase).href,
+    },
+    { name: heading, url: canonicalUrl },
+  ],
+  faqs,
+});
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  lang={lang}
+  alternatePaths={{
+    en: `/en/transport/${spec.slug}/`,
+    bn: `/bn/transport/${spec.slug}/`,
+  }}
+  canonicalPath={canonicalPath}
+>
+  <JsonLd data={jsonLd} />
+
+  <article data-pagefind-body class="flex flex-col gap-10 pb-16">
+    <header class="hub-hero border-b border-border-subtle">
+      <div class="mx-auto flex max-w-6xl flex-col gap-5 px-4 py-8 sm:px-6 sm:py-12">
+        <Breadcrumb
+          lang={lang}
+          items={[
+            { label: isBangla ? "হোম" : "Home", href: localizedPath(lang, "/") },
+            {
+              label: isBangla ? "ঢাকা → ৬৪ জেলা" : "Dhaka Routes",
+              href: localizedPath(lang, "/dhaka-to-all-districts"),
+            },
+            { label: heading },
+          ]}
+        />
+        <div class="flex flex-wrap items-center gap-2">
+          <Badge variant="river">{isBangla ? "টিকেট ও ভাড়া সূচি" : "Ticket Prices & Fares"}</Badge>
+          <time datetime="2026-12-30" class="text-xs font-semibold text-ink-muted">
+            {isBangla ? "হালনাগাদ: ২০২৬-১২-৩০" : "Updated: 2026-12-30"}
+          </time>
+        </div>
+        <h1 class="type-display m-0 font-bold text-ink">{heading}</h1>
+        <p data-speakable-summary class="m-0 max-w-3xl text-base leading-relaxed text-ink-secondary sm:text-lg">
+          {isBangla ? spec.bnLead : spec.enLead}
+        </p>
+
+        <div class="flex flex-wrap gap-2 pt-1">
+          <Button href={localizedPath(lang, "/transport/bus-tickets-from-dhaka")} variant="secondary">
+            {isBangla ? "বাস টিকেট" : "Bus Tickets"}
+          </Button>
+          <Button href={localizedPath(lang, "/transport/train-tickets-from-dhaka")} variant="secondary">
+            {isBangla ? "ট্রেন টিকেট" : "Train Tickets"}
+          </Button>
+          <Button href={localizedPath(lang, "/transport/flight-tickets-bangladesh")} variant="secondary">
+            {isBangla ? "বিমান টিকেট" : "Domestic Flights"}
+          </Button>
+          <Button href={localizedPath(lang, "/transport/launch-routes-from-dhaka")} variant="secondary">
+            {isBangla ? "লঞ্চ রুট" : "Launch Routes"}
+          </Button>
+        </div>
+      </div>
+    </header>
+
+    <div class="mx-auto w-full max-w-6xl px-4 sm:px-6">
+      <div class="overflow-x-auto rounded-2xl border border-border-subtle bg-card shadow-card">
+        <table class="w-full border-collapse text-left text-sm">
+          <thead class="border-b border-border-subtle bg-surface-muted text-xs uppercase tracking-wide text-ink-muted">
+            <tr>
+              <th class="px-4 py-3 font-bold">{isBangla ? "গন্তব্য জেলা" : "Destination"}</th>
+              <th class="px-4 py-3 font-bold">{isBangla ? "দূরত্ব" : "Distance"}</th>
+              <th class="px-4 py-3 font-bold">{isBangla ? "ছাড়ার স্থান" : "From Hub"}</th>
+              <th class="px-4 py-3 font-bold">{isBangla ? "অপারেটর" : "Operators"}</th>
+              <th class="px-4 py-3 font-bold">{isBangla ? "সময়" : "Duration"}</th>
+              <th class="px-4 py-3 font-bold">{isBangla ? "টিকেট মূল্য (৳)" : "Ticket Price"}</th>
+              <th class="px-4 py-3 font-bold">{isBangla ? "রুট" : "Guide"}</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-border-subtle">
+            {
+              rows.map((r) => (
+                <tr class="hover:bg-card-hover">
+                  <td class="px-4 py-3 font-bold">
+                    <a
+                      href={localizedPath(lang, `/districts/${r.districtSlug}`)}
+                      class="text-ink no-underline hover:text-river hover:underline"
+                    >
+                      {isBangla ? r.districtNameBn : r.districtNameEn}
+                    </a>
+                  </td>
+                  <td class="tabular-nums px-4 py-3 text-ink-secondary">
+                    {isBangla ? `${toBanglaDigits(r.distanceKm)} কিমি` : `${r.distanceKm} km`}
+                  </td>
+                  <td class="px-4 py-3 text-ink-secondary">
+                    {isBangla ? r.fromHubBn : r.fromHubEn}
+                  </td>
+                  <td class="px-4 py-3 text-xs text-ink-secondary">
+                    {r.operators.join(", ") || "—"}
+                  </td>
+                  <td class="px-4 py-3 text-ink-secondary">
+                    {formatDurationRange(r.durationMin, lang)}
+                  </td>
+                  <td class="tabular-nums px-4 py-3 font-bold text-river">
+                    {formatFareRange(r.fareBdt, lang)}
+                  </td>
+                  <td class="px-4 py-3 text-xs font-bold">
+                    <a
+                      href={localizedPath(lang, `/routes/dhaka-to-${r.districtSlug}`)}
+                      class="text-river no-underline hover:underline"
+                    >
+                      {isBangla ? "বিস্তারিত →" : "All Modes →"}
+                    </a>
+                  </td>
+                </tr>
+              ))
+            }
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <FaqSection faqs={faqs} lang={lang} />
+  </article>
+</BaseLayout>
+
+<style>
+  .hub-hero {
+    background-color: color-mix(in srgb, var(--bg-card) 68%, var(--bg-app));
+  }
+</style>

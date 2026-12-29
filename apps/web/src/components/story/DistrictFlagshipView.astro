@@ -272,6 +272,9 @@ const searchAliasText = Array.from(
             <Button href={localizedPath(lang, `/routes/dhaka-to-${district.slug}`)} variant="primary">
               {isBangla ? `ঢাকা → ${districtName} রুট ও ভাড়া` : `Dhaka → ${districtName} Fares`}
             </Button>
+            <Button href={localizedPath(lang, `/tours/${district.slug}`)} variant="secondary">
+              {isBangla ? "ট্যুর প্ল্যান" : "Tour Plan"}
+            </Button>
             <Button href={localizedPath(lang, `/stays/${district.slug}`)} variant="secondary">
               {copy.jumpStay}
             </Button>
