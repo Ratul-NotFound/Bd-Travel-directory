@@ -1,6 +1,7 @@
 ---
-import { BRAND_NAME, SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
+import { SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
 import type { District } from "@64places/schema";
+import JsonLd from "../../components/seo/JsonLd.astro";
 import Badge from "../../components/ui/Badge.astro";
 import Breadcrumb from "../../components/ui/Breadcrumb.astro";
 import Button from "../../components/ui/Button.astro";
@@ -11,6 +12,7 @@ import { getContentSource } from "../../lib/content/index.js";
 import { isSupportedLocale, localizedPath, pickText } from "../../lib/i18n.js";
 import { formatLocaleNumber } from "../../lib/labels.js";
 import { formatMonthsLabel } from "../../lib/routes.js";
+import { buildWebApplicationJsonLd } from "../../lib/seo.js";
 import { DEFAULT_MAX_TRIP_ITEMS } from "../../lib/trip-plan.js";
 
 export function getStaticPaths() {
@@ -44,7 +46,7 @@ const districtMetaJson = JSON.stringify(
 
 const copy = isBangla
   ? {
-      title: `বাংলাদেশ ভ্রমণ পরিকল্পনা ও শেয়ারযোগ্য ট্রিপ বিল্ডার | ${BRAND_NAME}`,
+      title: `বাংলাদেশ ভ্রমণ পরিকল্পনা ও ট্রিপ বাজেট বিল্ডার`,
       description:
         "সর্বোচ্চ ১২টি জেলা সংরক্ষণ করুন, মোট দূরত্ব দেখুন এবং লিংক শেয়ার করে নিজের বাংলাদেশ ভ্রমণ পরিকল্পনা তৈরি করুন।",
       eyebrow: "ব্যক্তিগত ট্রিপ বিল্ডার",
@@ -88,7 +90,7 @@ const copy = isBangla
       calcTotal: "সম্ভাব্য মোট খরচ",
     }
   : {
-      title: `Trip Planner & Saved Bangladesh Itinerary | ${BRAND_NAME}`,
+      title: `Trip Planner & Budget Calculator — Bangladesh`,
       description:
         "Save up to 12 Bangladesh districts, track combined distance and permit alerts, and share your custom plan with a single URL.",
       eyebrow: "Interactive Trip Builder",
@@ -131,15 +133,29 @@ const copy = isBangla
       calcFoodLocal: "Food & Local Transport",
       calcTotal: "Estimated Group Total",
     };
+const canonicalPath = `/${lang}/plan/`;
+const siteBase = Astro.site ?? Astro.url;
+const canonicalUrl = new URL(canonicalPath, siteBase).href;
+const jsonLd = buildWebApplicationJsonLd({
+  canonicalUrl,
+  name: copy.heading,
+  description: copy.description,
+  lang,
+  breadcrumbs: [
+    { name: isBangla ? "হোম" : "Home", url: new URL(lang === "en" ? "/" : `/${lang}/`, siteBase).href },
+    { name: copy.heading, url: canonicalUrl },
+  ],
+});
 ---
 
 <BaseLayout
   title={copy.title}
   description={copy.description}
   lang={lang}
-  alternatePaths={{ en: "/en/plan", bn: "/bn/plan" }}
-  canonicalPath={`/${lang}/plan`}
+  alternatePaths={{ en: "/en/plan/", bn: "/bn/plan/" }}
+  canonicalPath={canonicalPath}
 >
+  <JsonLd data={jsonLd} />
   <div
     class="flex flex-col gap-10 pb-16"
     data-trip-planner

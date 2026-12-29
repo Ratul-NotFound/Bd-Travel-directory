@@ -1,6 +1,7 @@
 ---
-import { BRAND_NAME, SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
+import { SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
 import type { District } from "@64places/schema";
+import JsonLd from "../../components/seo/JsonLd.astro";
 import Badge from "../../components/ui/Badge.astro";
 import Breadcrumb from "../../components/ui/Breadcrumb.astro";
 import Button from "../../components/ui/Button.astro";
@@ -8,6 +9,7 @@ import Card from "../../components/ui/Card.astro";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import { getContentSource } from "../../lib/content/index.js";
 import { isSupportedLocale, localizedPath, pickText } from "../../lib/i18n.js";
+import { buildWebPageJsonLd } from "../../lib/seo.js";
 
 export function getStaticPaths() {
   return SUPPORTED_LOCALES.map((lang) => ({ params: { lang } }));
@@ -28,7 +30,7 @@ const getDistrict = (slug: string): District | undefined => districtBySlug.get(s
 
 const copy = isBangla
   ? {
-      title: `বাংলাদেশ ভ্রমণের প্রয়োজনীয় তথ্য — ভিসা, সিম, টাকা ও পারমিট | ${BRAND_NAME}`,
+      title: `বাংলাদেশ ভ্রমণের তথ্য — ভিসা, সিম, টাকা ও পারমিট`,
       description:
         "বিদেশি ও প্রথমবার ভ্রমণকারীদের জন্য ভিসা-অন-অ্যারাইভাল, এয়ারপোর্ট সিম নিবন্ধন, এটিএম/বিকাশ/নগদ, পার্বত্য চট্টগ্রাম ও সুন্দরবন পারমিট এবং ৯৯৯ জরুরি সহায়তা।",
       eyebrow: "ভ্রমণ প্রস্তুতি নির্দেশিকা",
@@ -48,7 +50,7 @@ const copy = isBangla
       viewPermitGuide: "পারমিট ও গাইড দেখুন",
     }
   : {
-      title: `Bangladesh Travel Essentials — Visa, SIM, Cash & Permits | ${BRAND_NAME}`,
+      title: `Bangladesh Travel Essentials: Visa, SIM, Cash & Permits`,
       description:
         "Practical survival guide for foreign and first-time visitors to Bangladesh: Visa-on-Arrival, airport SIM registration, cash/ATMs/bKash, CHT and Sundarbans permits, and 999 emergency help.",
       eyebrow: "Visitor Survival Guide",
@@ -123,15 +125,29 @@ const etiquetteItems = isBangla
       "Always ask permission before photographing locals, especially inside indigenous communities across the Chattogram Hill Tracts.",
       "Winter (Nov–Feb) offers the easiest travel weather; monsoon (Jun–Sep) transforms haors and waterfalls but requires extra buffer time for rain and river swells.",
     ];
+const canonicalPath = `/${lang}/bangladesh-essentials/`;
+const siteBase = Astro.site ?? Astro.url;
+const canonicalUrl = new URL(canonicalPath, siteBase).href;
+const jsonLd = buildWebPageJsonLd({
+  canonicalUrl,
+  title: copy.title,
+  description: copy.description,
+  lang,
+  breadcrumbs: [
+    { name: isBangla ? "হোম" : "Home", url: new URL(lang === "en" ? "/" : `/${lang}/`, siteBase).href },
+    { name: copy.heading, url: canonicalUrl },
+  ],
+});
 ---
 
 <BaseLayout
   title={copy.title}
   description={copy.description}
   lang={lang}
-  alternatePaths={{ en: "/en/bangladesh-essentials", bn: "/bn/bangladesh-essentials" }}
-  canonicalPath={`/${lang}/bangladesh-essentials`}
+  alternatePaths={{ en: "/en/bangladesh-essentials/", bn: "/bn/bangladesh-essentials/" }}
+  canonicalPath={canonicalPath}
 >
+  <JsonLd data={jsonLd} />
   <article class="flex flex-col gap-12 pb-16">
     <header class="hub-hero border-b border-border-subtle">
       <div class="mx-auto flex max-w-5xl flex-col gap-5 px-4 py-8 sm:px-6 sm:py-12">

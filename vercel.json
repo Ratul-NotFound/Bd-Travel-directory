@@ -68,6 +68,15 @@
       ]
     },
     {
+      "source": "/(sitemap-index.xml|sitemap-0.xml|sitemap-images.xml|robots.txt|llms.txt|rss.xml)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600, s-maxage=86400"
+        }
+      ]
+    },
+    {
       "source": "/admin",
       "headers": [
         {

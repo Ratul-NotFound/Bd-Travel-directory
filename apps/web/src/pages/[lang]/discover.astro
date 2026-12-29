@@ -1,5 +1,6 @@
 ---
-import { BRAND_NAME, SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
+import { SUPPORTED_LOCALES, type SupportedLocale } from "@64places/config";
+import JsonLd from "../../components/seo/JsonLd.astro";
 import Badge from "../../components/ui/Badge.astro";
 import Breadcrumb from "../../components/ui/Breadcrumb.astro";
 import Card from "../../components/ui/Card.astro";
@@ -10,6 +11,7 @@ import { isSupportedLocale, localizedPath, pickText } from "../../lib/i18n.js";
 import { buildDirectoryIndexEntry } from "../../lib/intelligence.js";
 import { formatLocaleNumber } from "../../lib/labels.js";
 import { formatFareRange, formatMonthsLabel } from "../../lib/routes.js";
+import { buildHubCollectionJsonLd } from "../../lib/seo.js";
 
 export function getStaticPaths() {
   return SUPPORTED_LOCALES.map((lang) => ({ params: { lang } }));
@@ -44,7 +46,7 @@ const tagFilters = [
 
 const copy = isBangla
   ? {
-      title: `স্মার্ট ভ্রমণ অনুসন্ধান — কোথায় যাবেন | ${BRAND_NAME}`,
+      title: `স্মার্ট ভ্রমণ অনুসন্ধান — কোথায় যাবেন`,
       description: "মাস, বাজেট, যাতায়াতের সময় ও পছন্দ অনুযায়ী ৬৪ জেলার সেরা ভ্রমণ গন্তব্য খুঁজে নিন।",
       eyebrow: "স্মার্ট ভ্রমণ সুপারিশ",
       heading: "আপনার জন্য উপযুক্ত জেলা খুঁজে নিন",
@@ -70,7 +72,7 @@ const copy = isBangla
       emptyBody: "সময় বা বাজেটের সীমা বাড়িয়ে অথবা কিছু ফিল্টার সরিয়ে আবার চেষ্টা করুন।",
     }
   : {
-      title: `Smart Destination Finder — Where Should I Go? | ${BRAND_NAME}`,
+      title: `Smart Destination Finder — Where to Go in Bangladesh`,
       description: "Rank and discover all 64 Bangladesh districts by season, transit hours from Dhaka, daily budget, and travel style.",
       eyebrow: "Intelligent Discovery Engine",
       heading: "Where Should You Go in Bangladesh?",
@@ -95,15 +97,33 @@ const copy = isBangla
       emptyTitle: "No zillas match this filter combination",
       emptyBody: "Increase your transit window or daily budget, or clear one of the style tags.",
     };
+const canonicalPath = `/${lang}/discover/`;
+const siteBase = Astro.site ?? Astro.url;
+const canonicalUrl = new URL(canonicalPath, siteBase).href;
+const jsonLd = buildHubCollectionJsonLd({
+  canonicalUrl,
+  name: copy.heading,
+  description: copy.description,
+  lang,
+  items: districts.map((d) => ({
+    name: pickText(d.name, lang),
+    url: new URL(`/${lang}/districts/${d.slug}/`, siteBase).href,
+  })),
+  breadcrumbs: [
+    { name: isBangla ? "হোম" : "Home", url: new URL(lang === "en" ? "/" : `/${lang}/`, siteBase).href },
+    { name: isBangla ? "কোথায় যাবেন" : "Discover", url: canonicalUrl },
+  ],
+});
 ---
 
 <BaseLayout
   title={copy.title}
   description={copy.description}
   lang={lang}
-  alternatePaths={{ en: "/en/discover", bn: "/bn/discover" }}
-  canonicalPath={`/${lang}/discover`}
+  alternatePaths={{ en: "/en/discover/", bn: "/bn/discover/" }}
+  canonicalPath={canonicalPath}
 >
+  <JsonLd data={jsonLd} />
   <div class="flex flex-col gap-8 pb-16" data-discover-root data-lang={lang} data-showing={copy.showingPrefix} data-suffix={copy.ofSuffix}>
     <header class="hub-hero border-b border-border-subtle">
       <div class="mx-auto flex max-w-6xl flex-col gap-4 px-4 py-8 sm:px-6 sm:py-10">

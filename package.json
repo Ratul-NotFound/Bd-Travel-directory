@@ -24,7 +24,8 @@
     "validate:seed": "tsx scripts/validate-seed.ts",
     "audit:completeness": "tsx scripts/audit-completeness.ts",
     "check:budget": "tsx scripts/check-bundle-budget.ts",
-    "check:csp": "tsx scripts/check-csp-hashes.ts"
+    "check:csp": "tsx scripts/check-csp-hashes.ts",
+    "check:seo": "tsx scripts/check-seo-integrity.ts"
   },
   "dependencies": {
     "zod": "^3.24.2"

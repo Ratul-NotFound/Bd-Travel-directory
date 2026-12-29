@@ -46,6 +46,9 @@ export default defineConfig({
       filter: (page) => {
         try {
           const { pathname } = new URL(page);
+          if (pathname === "/en/" || pathname === "/en") {
+            return false;
+          }
           return !/\/(?:offline|search|styleguide|admin|partner\/status|api)(?:\/|$)/.test(
             pathname,
           );

@@ -120,6 +120,27 @@ function resolveOrigin(canonicalUrl: string): string {
   }
 }
 
+function withTrailingSlashUrl(rawUrl: string): string {
+  try {
+    const parsed = new URL(rawUrl);
+    if (parsed.pathname !== "/" && !parsed.pathname.endsWith("/")) {
+      parsed.pathname = `${parsed.pathname}/`;
+    }
+    return parsed.href;
+  } catch {
+    return rawUrl;
+  }
+}
+
+function toIsoDuration(totalMinutes: number): string {
+  const safeMin = Math.max(15, Math.round(totalMinutes));
+  const hours = Math.floor(safeMin / 60);
+  const mins = safeMin % 60;
+  if (hours === 0) return `PT${mins}M`;
+  if (mins === 0) return `PT${hours}H`;
+  return `PT${hours}H${mins}M`;
+}
+
 function collectAlternateNames(
   name: LocalizedText,
   aliases: readonly string[] | undefined,
@@ -143,14 +164,15 @@ export function buildBreadcrumbJsonLd(
   canonicalUrl: string,
   items: ReadonlyArray<{ name: string; url: string }>,
 ): BreadcrumbListJsonLd {
+  const normalizedCanonical = withTrailingSlashUrl(canonicalUrl);
   return {
     "@type": "BreadcrumbList",
-    "@id": `${canonicalUrl}#breadcrumb`,
+    "@id": `${normalizedCanonical}#breadcrumb`,
     itemListElement: items.map((entry, idx) => ({
       "@type": "ListItem",
       position: idx + 1,
       name: entry.name,
-      item: entry.url,
+      item: withTrailingSlashUrl(entry.url),
     })),
   };
 }
@@ -446,7 +468,7 @@ export function buildDistrictJsonLd(
       const attraction: TouristAttractionJsonLd = {
         "@type": "TouristAttraction",
         name: pickText(place.name, lang),
-        url: `${origin}/${lang}/places/${place.slug}`,
+        url: `${origin}/${lang}/places/${place.slug}/`,
         description: pickText(place.story, lang),
         geo: {
           "@type": "GeoCoordinates",
@@ -592,13 +614,15 @@ export function buildRouteGuideJsonLd(
 
   const howTo: Record<string, unknown> = {
     "@type": "HowTo",
-    "@id": `${canonicalUrl}#howto`,
+    "@id": `${withTrailingSlashUrl(canonicalUrl)}#howto`,
     name: isBangla
       ? `ঢাকা থেকে ${districtName} যাওয়ার উপায়`
       : `How to Go from Dhaka to ${districtName}`,
     description: isBangla
       ? `ঢাকা থেকে ${districtName}-এর দূরত্ব, বাস/ট্রেন/বিমান/লঞ্চ ভাড়া ও সময়সূচি।`
       : `Complete Dhaka to ${districtName} distance, verified bus, rail, flight, or launch fares and travel steps.`,
+    ...(bestRoute ? { totalTime: toIsoDuration(bestRoute.totalDurationMin.max) } : {}),
+    ...(district.heroMedia?.url ? { image: new URL(district.heroMedia.url, origin).href } : {}),
     step: steps,
   };
 
@@ -767,18 +791,22 @@ export function buildFoodJsonLd(
   const districtName = pickText(district.name, lang);
   const isBangla = lang === "bn";
 
+  const normCanonical = withTrailingSlashUrl(canonicalUrl);
   return {
     "@context": "https://schema.org",
     "@graph": [
       {
         "@type": "Article",
-        "@id": `${canonicalUrl}#article`,
+        "@id": `${normCanonical}#article`,
+        mainEntityOfPage: { "@type": "WebPage", "@id": normCanonical },
         headline: isBangla
           ? `${foodName} (${districtName}) — আঞ্চলিক খাবার গাইড`
           : `${foodName} (${districtName}) — Regional Food Guide`,
         description: pickText(food.description, lang),
         inLanguage: lang,
         image: new URL(food.media.url, origin).href,
+        author: { "@id": `${origin}/#organization` },
+        publisher: { "@id": `${origin}/#organization` },
         about: {
           "@type": "Thing",
           name: foodName,
@@ -788,13 +816,17 @@ export function buildFoodJsonLd(
           "@type": "Place",
           name: `${districtName}, Bangladesh`,
         },
+        datePublished: food.updatedAt,
         dateModified: food.updatedAt,
       },
-      buildBreadcrumbJsonLd(canonicalUrl, [
-        { name: isBangla ? "হোম" : "Home", url: `${origin}/${lang}/` },
-        { name: isBangla ? "খাবার" : "Food", url: `${origin}/${lang}/food` },
-        { name: districtName, url: `${origin}/${lang}/food/in-${district.slug}` },
-        { name: foodName, url: canonicalUrl },
+      buildBreadcrumbJsonLd(normCanonical, [
+        {
+          name: isBangla ? "হোম" : "Home",
+          url: lang === "en" ? `${origin}/` : `${origin}/${lang}/`,
+        },
+        { name: isBangla ? "খাবার" : "Food", url: `${origin}/${lang}/food/` },
+        { name: districtName, url: `${origin}/${lang}/food/in-${district.slug}/` },
+        { name: foodName, url: normCanonical },
       ]),
     ],
   };
@@ -864,6 +896,10 @@ export function buildStayDirectoryJsonLd(
             item: {
               "@type": "LodgingBusiness",
               name: pickText(stay.name, lang),
+              url: stay.bookingUrl ?? withTrailingSlashUrl(canonicalUrl),
+              ...(district.heroMedia?.url
+                ? { image: new URL(district.heroMedia.url, origin).href }
+                : {}),
               priceRange: formatFareRange(stay.priceBandBdt, lang),
               address: {
                 "@type": "PostalAddress",
@@ -952,7 +988,7 @@ export function buildFoodDirectoryJsonLd(
             "@type": "ListItem",
             position: idx + 1,
             name: pickText(food.name, lang),
-            url: `${origin}/${lang}/food/${food.slug}`,
+            url: `${origin}/${lang}/food/${food.slug}/`,
           })),
         },
       },
@@ -977,12 +1013,13 @@ export function buildProductJsonLd(
   const districtName = pickText(district.name, lang);
   const isBangla = lang === "bn";
 
+  const normCanonical = withTrailingSlashUrl(canonicalUrl);
   return {
     "@context": "https://schema.org",
     "@graph": [
       {
         "@type": "Product",
-        "@id": `${canonicalUrl}#product`,
+        "@id": `${normCanonical}#product`,
         name: productName,
         alternateName: collectAlternateNames(product.name, product.searchAliases, lang),
         description: pickText(product.craftStory, lang),
@@ -998,11 +1035,22 @@ export function buildProductJsonLd(
           "@type": "Brand",
           name: `${districtName} Artisans`,
         },
+        offers: {
+          "@type": "AggregateOffer",
+          priceCurrency: "BDT",
+          lowPrice: product.priceRangeBdt.min,
+          highPrice: product.priceRangeBdt.max,
+          availability: "https://schema.org/InStock",
+          url: normCanonical,
+        },
       },
-      buildBreadcrumbJsonLd(canonicalUrl, [
-        { name: isBangla ? "হোম" : "Home", url: `${origin}/${lang}/` },
-        { name: isBangla ? "জিআই পণ্য" : "GI Products", url: `${origin}/${lang}/gi-products` },
-        { name: productName, url: canonicalUrl },
+      buildBreadcrumbJsonLd(normCanonical, [
+        {
+          name: isBangla ? "হোম" : "Home",
+          url: lang === "en" ? `${origin}/` : `${origin}/${lang}/`,
+        },
+        { name: isBangla ? "জিআই পণ্য" : "GI Products", url: `${origin}/${lang}/gi-products/` },
+        { name: productName, url: normCanonical },
       ]),
     ],
   };
@@ -1017,9 +1065,10 @@ export function buildHubCollectionJsonLd(options: {
   breadcrumbs: ReadonlyArray<{ name: string; url: string }>;
   faqs?: readonly FaqItem[];
 }) {
+  const normCanonical = withTrailingSlashUrl(options.canonicalUrl);
   const collectionNode = {
     "@type": "CollectionPage",
-    "@id": `${options.canonicalUrl}#collection`,
+    "@id": `${normCanonical}#collection`,
     name: options.name,
     description: options.description,
     inLanguage: options.lang,
@@ -1029,22 +1078,55 @@ export function buildHubCollectionJsonLd(options: {
         "@type": "ListItem",
         position: idx + 1,
         name: item.name,
-        url: item.url,
+        url: withTrailingSlashUrl(item.url),
       })),
     },
   };
   const graph: Array<{ "@type": string }> = [
     collectionNode,
-    buildBreadcrumbJsonLd(options.canonicalUrl, options.breadcrumbs),
+    buildBreadcrumbJsonLd(normCanonical, options.breadcrumbs),
   ];
 
   if (options.faqs && options.faqs.length > 0) {
-    graph.push(buildFaqPageJsonLd(options.canonicalUrl, options.faqs));
+    graph.push(buildFaqPageJsonLd(normCanonical, options.faqs));
   }
 
   return {
     "@context": "https://schema.org",
     "@graph": graph,
+  };
+}
+
+export function buildWebApplicationJsonLd(options: {
+  canonicalUrl: string;
+  name: string;
+  description: string;
+  lang: SupportedLocale;
+  breadcrumbs: ReadonlyArray<{ name: string; url: string }>;
+}) {
+  const origin = resolveOrigin(options.canonicalUrl);
+  const normCanonical = withTrailingSlashUrl(options.canonicalUrl);
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "@id": `${normCanonical}#app`,
+        name: options.name,
+        description: options.description,
+        url: normCanonical,
+        applicationCategory: "TravelApplication",
+        operatingSystem: "Any",
+        inLanguage: options.lang,
+        publisher: { "@id": `${origin}/#organization` },
+        offers: {
+          "@type": "Offer",
+          price: "0",
+          priceCurrency: "BDT",
+        },
+      },
+      buildBreadcrumbJsonLd(normCanonical, options.breadcrumbs),
+    ],
   };
 }
 

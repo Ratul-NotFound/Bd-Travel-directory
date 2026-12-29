@@ -143,7 +143,7 @@ const jsonLd = buildHubCollectionJsonLd({
 >
   <JsonLd data={jsonLd} />
 
-  <div class="flex flex-col gap-12 pb-16">
+  <div data-pagefind-body class="flex flex-col gap-12 pb-16">
     <header class="hub-hero border-b border-border-subtle">
       <div class="mx-auto flex max-w-6xl flex-col gap-5 px-4 py-8 sm:px-6 sm:py-12">
         <Breadcrumb
@@ -153,7 +153,12 @@ const jsonLd = buildHubCollectionJsonLd({
             { label: copy.heading },
           ]}
         />
-        <Badge variant="river" class="w-fit">{copy.eyebrow}</Badge>
+        <div class="flex flex-wrap items-center gap-2">
+          <Badge variant="river" class="w-fit">{copy.eyebrow}</Badge>
+          <time datetime="2026-12-30" class="text-xs font-semibold text-ink-muted">
+            {isBangla ? "হালনাগাদ: ২০২৬-১২-৩০" : "Updated: 2026-12-30"}
+          </time>
+        </div>
         <h1 class="type-display m-0 font-bold text-ink">{copy.heading}</h1>
         <p class="m-0 max-w-3xl text-base leading-relaxed text-ink-secondary sm:text-lg">
           {copy.lead}
@@ -162,8 +167,20 @@ const jsonLd = buildHubCollectionJsonLd({
           <Button href={localizedPath(lang, "/districts")} variant="primary">
             {isBangla ? "সব ৬৪ জেলা দেখুন" : "Browse All 64 Districts"}
           </Button>
-          <Button href={localizedPath(lang, "/plan")} variant="secondary">
-            {isBangla ? "ট্রিপ প্ল্যানার" : "Trip Cost Planner"}
+          <Button href={localizedPath(lang, "/dhaka-to-all-districts")} variant="secondary">
+            {isBangla ? "ঢাকা → ৬৪ জেলা ভাড়া" : "Dhaka to 64 Districts"}
+          </Button>
+          <Button href={localizedPath(lang, "/collections/beaches-and-islands")} variant="secondary">
+            {isBangla ? "সমুদ্র ও দ্বীপ" : "Beaches & Islands"}
+          </Button>
+          <Button href={localizedPath(lang, "/collections/hill-tracts-and-mountains")} variant="secondary">
+            {isBangla ? "পাহাড় ও পার্বত্য" : "Hill Tracts"}
+          </Button>
+          <Button href={localizedPath(lang, "/collections/haors-and-monsoon")} variant="secondary">
+            {isBangla ? "বর্ষা ও হাওর" : "Monsoon & Haors"}
+          </Button>
+          <Button href={localizedPath(lang, "/collections/winter-in-bangladesh")} variant="secondary">
+            {isBangla ? "শীতকালীন ভ্রমণ" : "Winter Picks"}
           </Button>
         </div>
       </div>
@@ -280,7 +297,12 @@ const jsonLd = buildHubCollectionJsonLd({
               return (
                 <div class="rounded-2xl border border-border-subtle bg-card p-5 shadow-card">
                   <h3 class="m-0 mb-3 text-base font-bold text-ink">
-                    {pickText(DIVISION_META[code].name, lang)} ({members.length})
+                    <a
+                      href={localizedPath(lang, `/divisions/${code}`)}
+                      class="text-ink no-underline hover:text-river hover:underline"
+                    >
+                      {pickText(DIVISION_META[code].name, lang)} ({members.length}) →
+                    </a>
                   </h3>
                   <div class="flex flex-wrap gap-1.5">
                     {members.map((d) => (

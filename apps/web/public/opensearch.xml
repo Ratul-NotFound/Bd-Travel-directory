@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OpenSearchDescription xmlns="http://a9.com/-/spec/opensearch/1.1/">
+  <ShortName>CholoBangla</ShortName>
+  <Description>Search all 64 districts, places, foods, routes, and GI crafts of Bangladesh.</Description>
+  <InputEncoding>UTF-8</InputEncoding>
+  <Url type="text/html" method="get" template="https://cholobangla.vercel.app/en/search/?q={searchTerms}" />
+</OpenSearchDescription>

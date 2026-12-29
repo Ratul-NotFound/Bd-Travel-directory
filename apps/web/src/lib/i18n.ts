@@ -12,15 +12,24 @@ export function isSupportedLocale(value: string): value is SupportedLocale {
 }
 
 /**
- * Builds a locale-prefixed path for the given language, normalizing `/` or `""` to `/{lang}/`.
+ * Builds a locale-prefixed path for the given language with canonical trailing-slash parity,
+ * preserving `?query` and `#hash` fragments cleanly.
  */
 export function localizedPath(lang: SupportedLocale, path: string): string {
   const trimmed = path.trim();
   if (trimmed === "" || trimmed === "/") {
     return `/${lang}/`;
   }
-  const normalized = trimmed.startsWith("/") ? trimmed : `/${trimmed}`;
-  return `/${lang}${normalized}`;
+  const hashIdx = trimmed.indexOf("#");
+  const withoutHash = hashIdx >= 0 ? trimmed.slice(0, hashIdx) : trimmed;
+  const hashPart = hashIdx >= 0 ? trimmed.slice(hashIdx) : "";
+  const queryIdx = withoutHash.indexOf("?");
+  const rawPathname = queryIdx >= 0 ? withoutHash.slice(0, queryIdx) : withoutHash;
+  const queryPart = queryIdx >= 0 ? withoutHash.slice(queryIdx) : "";
+
+  const normalized = rawPathname.startsWith("/") ? rawPathname : `/${rawPathname}`;
+  const withSlash = normalized.endsWith("/") ? normalized : `${normalized}/`;
+  return `/${lang}${withSlash}${queryPart}${hashPart}`;
 }
 
 /**

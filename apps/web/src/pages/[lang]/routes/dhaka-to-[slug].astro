@@ -91,7 +91,7 @@ const description = clampSeoDescription(
 >
   <JsonLd data={jsonLd} />
 
-  <article class="flex flex-col gap-10 pb-16">
+  <article data-pagefind-body class="flex flex-col gap-10 pb-16">
     <header class="hub-hero border-b border-border-subtle">
       <div class="mx-auto flex max-w-6xl flex-col gap-5 px-4 py-8 sm:px-6 sm:py-12">
         <Breadcrumb
@@ -102,9 +102,14 @@ const description = clampSeoDescription(
             { label: isBangla ? `ঢাকা → ${districtName}` : `Dhaka to ${districtName}` },
           ]}
         />
-        <Badge variant="river" class="w-fit">
-          {isBangla ? "রুট, দূরত্ব ও ভাড়া গাইড" : "Route, Distance & Fare Guide"}
-        </Badge>
+        <div class="flex flex-wrap items-center gap-2">
+          <Badge variant="river" class="w-fit">
+            {isBangla ? "রুট, দূরত্ব ও ভাড়া গাইড" : "Route, Distance & Fare Guide"}
+          </Badge>
+          <time datetime={district.updatedAt} class="text-xs font-semibold text-ink-muted">
+            {isBangla ? `হালনাগাদ: ${toBanglaDigits(district.updatedAt)}` : `Updated: ${district.updatedAt}`}
+          </time>
+        </div>
         <h1 class="type-display m-0 font-bold text-ink">
           {
             isBangla

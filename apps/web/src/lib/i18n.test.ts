@@ -17,8 +17,12 @@ describe("i18n utilities", () => {
     it("prefixes paths with the target locale and normalizes root paths", () => {
       expect(localizedPath("en", "/")).toBe("/en/");
       expect(localizedPath("bn", "")).toBe("/bn/");
-      expect(localizedPath("en", "/districts/sylhet")).toBe("/en/districts/sylhet");
-      expect(localizedPath("bn", "districts/sylhet")).toBe("/bn/districts/sylhet");
+      expect(localizedPath("en", "/districts/sylhet")).toBe("/en/districts/sylhet/");
+      expect(localizedPath("bn", "districts/sylhet")).toBe("/bn/districts/sylhet/");
+      expect(localizedPath("en", "/districts/sylhet#heritage")).toBe(
+        "/en/districts/sylhet/#heritage",
+      );
+      expect(localizedPath("en", "/discover?style=beach")).toBe("/en/discover/?style=beach");
       expect(localizedPath("bn", "/gi-products/")).toBe("/bn/gi-products/");
     });
   });
