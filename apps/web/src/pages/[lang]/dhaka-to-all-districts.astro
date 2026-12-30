@@ -202,6 +202,24 @@ const jsonLd = buildHubCollectionJsonLd({
       </div>
     </div>
 
+    <div class="mx-auto w-full max-w-6xl px-4 sm:px-6">
+      <div class="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-border-subtle bg-surface-muted px-5 py-4 text-xs text-ink-secondary">
+        <span>
+          {
+            isBangla
+              ? "কোনো জেলার দূরত্ব বা ভাড়ার তথ্য হালনাগাদ করতে চাইলে আমাদের জানান।"
+              : "Notice an updated highway distance or BDT fare?"
+          }
+        </span>
+        <a
+          href={localizedPath(lang, "/contact?topic=outdated")}
+          class="font-bold text-river no-underline hover:underline"
+        >
+          {isBangla ? "সংশোধন পাঠান →" : "Report Fare Correction →"}
+        </a>
+      </div>
+    </div>
+
     <FaqSection faqs={faqs} lang={lang} />
   </article>
 </BaseLayout>

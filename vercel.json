@@ -68,7 +68,7 @@
       ]
     },
     {
-      "source": "/(sitemap-index.xml|sitemap-0.xml|sitemap-images.xml|robots.txt|llms.txt|rss.xml)",
+      "source": "/(sitemap-index\\.xml|sitemap-0\\.xml|sitemap-images\\.xml|robots\\.txt|llms\\.txt|rss\\.xml|opensearch\\.xml)",
       "headers": [
         {
           "key": "Cache-Control",

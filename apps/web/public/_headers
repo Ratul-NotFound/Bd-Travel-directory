@@ -18,6 +18,27 @@
 /sw.js
   Cache-Control: public, max-age=0, must-revalidate
 
+/sitemap-index.xml
+  Cache-Control: public, max-age=3600, s-maxage=86400
+
+/sitemap-0.xml
+  Cache-Control: public, max-age=3600, s-maxage=86400
+
+/sitemap-images.xml
+  Cache-Control: public, max-age=3600, s-maxage=86400
+
+/robots.txt
+  Cache-Control: public, max-age=3600, s-maxage=86400
+
+/llms.txt
+  Cache-Control: public, max-age=3600, s-maxage=86400
+
+/rss.xml
+  Cache-Control: public, max-age=3600, s-maxage=86400
+
+/opensearch.xml
+  Cache-Control: public, max-age=3600, s-maxage=86400
+
 /admin*
   X-Robots-Tag: noindex, nofollow, noarchive
   Cache-Control: no-store

@@ -250,6 +250,24 @@ const description = clampSeoDescription(
       </section>
     </div>
 
+    <div class="mx-auto w-full max-w-6xl px-4 sm:px-6">
+      <div class="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-border-subtle bg-surface-muted px-5 py-4 text-xs text-ink-secondary">
+        <span>
+          {
+            isBangla
+              ? "হোটেলের ভাড়া বা ঠিকানা পরিবর্তিত হলে আমাদের জানান।"
+              : "Noticed a room rate change or closed property?"
+          }
+        </span>
+        <a
+          href={localizedPath(lang, `/contact?topic=outdated&district=${district.slug}`)}
+          class="font-bold text-river no-underline hover:underline"
+        >
+          {isBangla ? "তথ্য সংশোধন জানান →" : "Report Outdated Stay Info →"}
+        </a>
+      </div>
+    </div>
+
     <FaqSection faqs={faqs} lang={lang} />
   </article>
 </BaseLayout>

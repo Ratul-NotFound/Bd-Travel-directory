@@ -135,6 +135,47 @@ function main(): void {
     }
   }
 
+  for (const requiredFile of [
+    "robots.txt",
+    "sitemap-index.xml",
+    "sitemap-images.xml",
+    "rss.xml",
+    "opensearch.xml",
+    "llms.txt",
+  ]) {
+    const targetPath = path.join(DIST_CLIENT, requiredFile);
+    if (!fs.existsSync(targetPath)) {
+      errors.push(`[missing-discovery-file] ${requiredFile}`);
+    }
+  }
+
+  const robotsPath = path.join(DIST_CLIENT, "robots.txt");
+  if (fs.existsSync(robotsPath)) {
+    const robotsTxt = fs.readFileSync(robotsPath, "utf8");
+    if (!robotsTxt.includes("sitemap-index.xml") || !robotsTxt.includes("sitemap-images.xml")) {
+      errors.push(
+        "[robots-missing-sitemaps] robots.txt must declare sitemap-index.xml and sitemap-images.xml",
+      );
+    }
+  }
+
+  const imageSitemapPath = path.join(DIST_CLIENT, "sitemap-images.xml");
+  if (fs.existsSync(imageSitemapPath)) {
+    const imgXml = fs.readFileSync(imageSitemapPath, "utf8");
+    const imgCount = (imgXml.match(/<image:image>/g) ?? []).length;
+    if (imgCount < 500) {
+      errors.push(`[sitemap-images-too-small] expected >= 500 images, got ${imgCount}`);
+    }
+  }
+
+  const rssPath = path.join(DIST_CLIENT, "rss.xml");
+  if (fs.existsSync(rssPath)) {
+    const rssXml = fs.readFileSync(rssPath, "utf8");
+    if (!rssXml.includes('<rss version="2.0"') || !rssXml.includes("<item>")) {
+      errors.push("[invalid-rss] rss.xml missing RSS 2.0 channel/items");
+    }
+  }
+
   if (errors.length > 0) {
     console.error(`SEO integrity check failed with ${errors.length} issue(s):`);
     for (const err of errors.slice(0, 30)) {
